@@ -1674,7 +1674,7 @@ const MR = {
       rest: ['홧김에 그만두는 결정은 피하세요.', '서류 마감과 일정을 두 번 확인하세요.']
     },
     baby: {
-      up:   ['병원 상담이나 검진 일정을 이 달에 잡아 보세요.', '둘이 아이 이야기를 천천히 나눠 보세요.', '몸을 편하게 하는 생활 리듬을 이 달에 맞춰 두세요.'],
+      up:   ['병원 일정은 의료진과 상의해 정하시고, 이 달은 마음 준비·대화에 힘을 실어 보세요.', '둘이 아이 이야기를 천천히 나눠 보세요.', '몸을 편하게 하는 생활 리듬을 이 달에 맞춰 두세요.'],
       keep: ['잠과 식사를 일정하게 지키는 데 집중하세요.', '필요한 검사 목록을 미리 정리해 두세요.'],
       rest: ['무리한 일정과 과로를 줄이세요.', '마음이 조급해지기 쉬우니 쉬는 날을 먼저 정해 두세요.']
     }
@@ -1735,7 +1735,7 @@ function qAnswer(q, c) {
            (b0 ? ` 마음을 꺼내기 좋은 흐름은 ${b0.label}에 가장 강해요. ${L0.why} ${L0.todo}` : '') + tail;
   }
   if (t === 'decide') {
-    return `결정은 ${c.nm}이 하시는 거예요. 다만 언제 움직이면 덜 흔들릴지는 짚어 드릴 수 있어요.` +
+    return `결정은 직접 하시는 거예요. 다만 언제 움직이면 덜 흔들릴지는 짚어 드릴 수 있어요.` +
            (b0 ? ` 움직이기 좋은 흐름은 ${b0.label}이에요. ${L0.why}` : '') + tail +
            ` 지금 할 수 있는 것: 결정 전에 바꾸고 싶은 이유 세 가지를 적어 두세요.`;
   }
@@ -1857,7 +1857,7 @@ function whenChartHtml(cat,we){
     return '<div class="wcg-col '+cls+'" aria-label="'+v(aria)+'"><span class="wcg-rk">'+(r||"")+'</span><div class="wcg-track"><i style="height:'+h+'%"></i></div><span class="wcg-mo'+(i===0?' has-yr':'')+'">'+yl+'</span><span class="wcg-gz">'+v(wcgGz(m))+'</span></div>';
   }).join("");
   var m1=top[0],L1=wcgML(cat,m1,0);
-  var best="love"===cat?"인연이 가까워지는 흐름이 가장 강한 달":"work"===cat?"움직이기 좋은 흐름이 가장 강한 달":"아이 소식이 가까워지는 흐름이 가장 강한 달";
+  var best="love"===cat?"인연이 가까워지는 흐름이 가장 강한 달":"work"===cat?"움직이기 좋은 흐름이 가장 강한 달":"아이 소식을 바라는 마음에 흐름이 실리는 달";
   var next=top.length>1?" · 다음은 "+v(top.slice(1).map(function(m){return wcgMonthLabel(m)}).join(" · ")):"";
   return '<section class="pg dk me wcg">'
    +'<div class="wcg-hd"><p class="wcg-eb">앞으로 12개월 · 월별 흐름 그래프</p><h2>'+v(we)+'</h2><p class="wcg-sub">태어난 날 기준 월운(月運) 간지와 원국의 합·충·삼합으로 본 달마다의 흐름이에요</p></div>'

@@ -1,0 +1,1036 @@
+{
+  "meta": {
+    "locale": "ja",
+    "version": "1.0.0",
+    "updated": "2026-12-20",
+    "direction": "ltr",
+    "status": "todo"
+  },
+  "seo": {
+    "title": "",
+    "description": "",
+    "og_title": "",
+    "og_description": ""
+  },
+  "formats": {
+    "month": "",
+    "year_month": "",
+    "month_day": "",
+    "short_year_month": "",
+    "price": "",
+    "name_suffix": "",
+    "default_name": "",
+    "guest_name": ""
+  },
+  "common": {
+    "brand": "",
+    "brand_tagline": "",
+    "back_aria": "",
+    "coming_soon": "",
+    "loading_image_fallback": "",
+    "scroll_hint": "",
+    "save_poca": "",
+    "copy_link": "",
+    "copy_done": "",
+    "copy_manual": "",
+    "copy_text": "",
+    "poca_done": "",
+    "poca_fail": "",
+    "toast_saved_poca": "",
+    "toast_fail_poca": ""
+  },
+  "intro": {
+    "eyebrow": "",
+    "title": "",
+    "sub": "",
+    "skip": ""
+  },
+  "hero": {
+    "aria": "",
+    "eyebrow": "",
+    "title": "",
+    "sub": "",
+    "free_label": "",
+    "free_desc": "",
+    "paid_label": "",
+    "paid_desc": "",
+    "trust": [
+      "",
+      ""
+    ],
+    "points": [
+      "",
+      "",
+      ""
+    ],
+    "top_cta": "",
+    "dock": {
+      "main": "",
+      "sub": "",
+      "small": ""
+    }
+  },
+  "landing": {
+    "sample": {
+      "eyebrow": "",
+      "title": "",
+      "sub": "",
+      "figures": [
+        {
+          "title": "",
+          "desc": "",
+          "badge": "",
+          "alt": ""
+        },
+        {
+          "title": "",
+          "desc": "",
+          "badge": "",
+          "alt": ""
+        },
+        {
+          "title": "",
+          "desc": "",
+          "badge": "",
+          "alt": ""
+        }
+      ]
+    },
+    "basis": {
+      "eyebrow": "",
+      "title": "",
+      "steps": [
+        {
+          "num": "",
+          "title": "",
+          "body": "",
+          "example": ""
+        },
+        {
+          "num": "",
+          "title": "",
+          "body": ""
+        },
+        {
+          "num": "",
+          "title": "",
+          "body": ""
+        }
+      ],
+      "notes": [
+        "",
+        ""
+      ]
+    },
+    "footer": {
+      "brand_tag": "",
+      "biz_name": "",
+      "biz_note": "",
+      "links": {
+        "terms": "",
+        "privacy": "",
+        "refund": ""
+      },
+      "contact": "",
+      "disclaimer": [
+        "",
+        "",
+        ""
+      ],
+      "copyright": ""
+    }
+  },
+  "progress": [
+    "",
+    "",
+    ""
+  ],
+  "form": {
+    "topic": {
+      "num": "",
+      "title": "",
+      "sub": "",
+      "topics": {
+        "love": {
+          "label": "",
+          "desc": "",
+          "title": "",
+          "subtitle": ""
+        },
+        "work": {
+          "label": "",
+          "desc": "",
+          "title": "",
+          "subtitle": ""
+        },
+        "baby": {
+          "label": "",
+          "desc": "",
+          "title": "",
+          "subtitle": ""
+        }
+      }
+    },
+    "birth": {
+      "num": "",
+      "title": "",
+      "sub": "",
+      "name_label": "",
+      "name_placeholder": "",
+      "name_hint": "",
+      "birth_label": "",
+      "solar": "",
+      "lunar": "",
+      "year": "",
+      "month": "",
+      "day": "",
+      "leap": "",
+      "time_label": "",
+      "gender_label": "",
+      "female": "",
+      "male": "",
+      "unknown_time": "",
+      "city_label": "",
+      "city_hint": "",
+      "partner_gender_label": "",
+      "privacy_note": "",
+      "cta": "",
+      "cta_sub": "",
+      "foot": ""
+    },
+    "errors": {
+      "year_range": "",
+      "lunar_limit": "",
+      "lunar_invalid": "",
+      "date_invalid": "",
+      "time_required": "",
+      "date_required": "",
+      "time_required_glass": "",
+      "questions_max": ""
+    }
+  },
+  "question": {
+    "say": "",
+    "ask": "",
+    "state_label": "",
+    "state_hint": "",
+    "partner_birth_summary": "",
+    "partner_birth_hint": "",
+    "pregnancy_label": "",
+    "pregnancy_hint": "",
+    "weeks_label": "",
+    "weeks_placeholder": "",
+    "due_label": "",
+    "due_calc": "",
+    "worry_label": "",
+    "worry_hint": "",
+    "chips_hint": "",
+    "cta": "",
+    "errors": {
+      "state_or_worry": "",
+      "due_invalid": "",
+      "weeks_range": "",
+      "weeks_invalid": "",
+      "partner_birth_invalid": ""
+    },
+    "loading": {
+      "say_prefix": "",
+      "say": "",
+      "title_8": "",
+      "title_6": ""
+    },
+    "qst": {
+      "love": {
+        "placeholder": "",
+        "chips": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "states": [
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          }
+        ]
+      },
+      "work": {
+        "placeholder": "",
+        "chips": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "states": [
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          }
+        ]
+      },
+      "baby": {
+        "placeholder": "",
+        "chips": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "states": [
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          },
+          {
+            "key": "",
+            "label": ""
+          }
+        ]
+      }
+    }
+  },
+  "buttons": {
+    "hero_go": "",
+    "dock_main": "",
+    "dock_sub": "",
+    "form_cta": "",
+    "form_cta_sub": "",
+    "question_cta": "",
+    "legacy_submit": "",
+    "restart": "",
+    "save_poca": "",
+    "copy_link": "",
+    "buy": "",
+    "price_card_aria": ""
+  },
+  "result": {
+    "titles": {
+      "cover": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "cover_question": "",
+      "cover_worry": "",
+      "illust_ilgan": "",
+      "illust_ilgan_eb": "",
+      "page_ilgan_eb": "",
+      "page_ilgan_ld": "",
+      "page_five_title": "",
+      "page_five_eb": "",
+      "page_five2_eb": "",
+      "page_five2_ld": "",
+      "page_manifest_title": "",
+      "page_manifest_sub4": "",
+      "page_manifest_sub6": "",
+      "page_p6": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "page_p6_sub": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "page_why_eb": "",
+      "page_why_ld": "",
+      "page_due_title": "",
+      "page_due_sub": "",
+      "page_dream_title": "",
+      "page_dream_sub": "",
+      "page_love_partner_title": "",
+      "page_love_partner_sub": "",
+      "page_love_next_title": "",
+      "page_love_next_sub": "",
+      "page_work_eb": "",
+      "page_work_ld_fit": "",
+      "page_work_ld_default": "",
+      "page_when_by_state": {
+        "love": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "work": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "baby": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "page_chart_eyebrow": "",
+      "page_chart_sub": "",
+      "page_chart_legend": "",
+      "page_chart_note": "",
+      "page_chart_best": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "page_chart_rank1": "",
+      "page_chart_next": "",
+      "page_months_eyebrow": "",
+      "page_months": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "page_months_sub": "",
+      "page_months_note_baby": "",
+      "page_months_note_default": "",
+      "page_flow_word": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "lock_title": {
+        "love": "",
+        "work": "",
+        "baby": ""
+      },
+      "fold_why": "",
+      "fold_sub": "",
+      "fold_five_sub": "",
+      "fold_p6_sub": ""
+    },
+    "labels": {
+      "worry": "",
+      "state_now": "",
+      "top_months": "",
+      "reason": "",
+      "how": "",
+      "today_do": "",
+      "star_love": "",
+      "star_work": "",
+      "star_baby": "",
+      "default_star": "",
+      "month_rank": "",
+      "month_count_unit": "",
+      "ten_god_col": "",
+      "sinsal_col": "",
+      "heaven_col": "",
+      "earth_col": "",
+      "earth_ten_god_col": "",
+      "hidden_col": "",
+      "wolun_col": "",
+      "rels_empty": "",
+      "pillar_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "ten_gods": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "elements": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "day_master_label": "",
+      "day_master_short": "",
+      "health_note": ""
+    },
+    "status": {
+      "wake": "",
+      "brand": "",
+      "tag": "",
+      "day_master_quality": "",
+      "strength_axis": "",
+      "radar_caption": "",
+      "evidence": "",
+      "element_note": "",
+      "bound": "",
+      "note": "",
+      "strength_words": [
+        "",
+        "",
+        ""
+      ],
+      "strength_short": [
+        "",
+        "",
+        ""
+      ],
+      "axes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "axis_center": "",
+      "tendency": {
+        "most": "",
+        "full": "",
+        "even": "",
+        "calm": "",
+        "empty": ""
+      },
+      "radar_aria": ""
+    }
+  },
+  "price": {
+    "heading": {
+      "love": "",
+      "work": "",
+      "baby": ""
+    },
+    "note": "",
+    "aria": "",
+    "currency": "",
+    "unit": "",
+    "cards": [
+      {
+        "id": "",
+        "name": "",
+        "amount": 990,
+        "price_label": "",
+        "badge": "",
+        "desc": {
+          "love": "",
+          "work": "",
+          "baby": "",
+          "baby_due": ""
+        }
+      },
+      {
+        "id": "",
+        "name": "",
+        "amount": 9900,
+        "price_label": "",
+        "badge": "",
+        "features": {
+          "love": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "work": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "baby": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      {
+        "id": "",
+        "name": "",
+        "amount": 19800,
+        "price_label": "",
+        "badge": "",
+        "features": [
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "buy": "",
+    "paynote_selected": "",
+    "paynote_ready": "",
+    "paynote_after": "",
+    "product_names": [
+      "",
+      "",
+      ""
+    ]
+  },
+  "lock": {
+    "say": "",
+    "worry_block_title": "",
+    "state_now": "",
+    "paid_follow_title": "",
+    "paid_follow_note": "",
+    "preview_title": "",
+    "preview_swipe": "",
+    "locked_list": {
+      "first_rank_days": "",
+      "avoid_days": "",
+      "love_dir": "",
+      "love_partner_face": "",
+      "work_dir": "",
+      "baby_due_days": "",
+      "baby_due_months": "",
+      "baby_due_chart": "",
+      "baby_dream": "",
+      "baby_look": "",
+      "caution_month": ""
+    },
+    "preview_captions": {
+      "love": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      "work": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      "baby": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    },
+    "teaser": {
+      "eyebrow": "",
+      "gather": "",
+      "keep": "",
+      "leak": "",
+      "risk_title": "",
+      "risk_advice": "",
+      "weak_default": ""
+    },
+    "footer_small": "",
+    "footer_baby": "",
+    "footer_baby_ivf": "",
+    "footer_baby_default": "",
+    "links": {
+      "terms": "",
+      "refund": "",
+      "privacy": ""
+    }
+  },
+  "p6deep": {
+    "love": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "work": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "baby": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "p6h": {
+    "love": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "work": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "baby": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "month_reason": {
+    "why": {
+      "hap": "",
+      "samhap": "",
+      "star": "",
+      "saeng": "",
+      "same": "",
+      "chung": "",
+      "hyung": "",
+      "geuk": "",
+      "plain": ""
+    },
+    "todo": {
+      "love": {
+        "up": [
+          "",
+          "",
+          ""
+        ],
+        "keep": [
+          "",
+          ""
+        ],
+        "rest": [
+          "",
+          ""
+        ]
+      },
+      "work": {
+        "up": [
+          "",
+          "",
+          ""
+        ],
+        "keep": [
+          "",
+          ""
+        ],
+        "rest": [
+          "",
+          ""
+        ]
+      },
+      "baby": {
+        "up": [
+          "",
+          "",
+          ""
+        ],
+        "keep": [
+          "",
+          ""
+        ],
+        "rest": [
+          "",
+          ""
+        ]
+      }
+    },
+    "tone_labels": {
+      "up": "",
+      "keep": "",
+      "rest": ""
+    },
+    "default_star": "",
+    "inside_replace": {
+      "from": "",
+      "to": ""
+    }
+  },
+  "qroute": {
+    "labels": {
+      "when": "",
+      "who": "",
+      "decide": "",
+      "rel": "",
+      "self": "",
+      "default": ""
+    },
+    "match_order": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "default_branch": "",
+    "patterns": {
+      "when": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "who": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "decide": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rel": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "self": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "answers": {
+      "when": {
+        "lead": "",
+        "next": "",
+        "body": "",
+        "tail": "",
+        "hint": ""
+      },
+      "who": {
+        "what": {
+          "love": "",
+          "work": "",
+          "baby": ""
+        },
+        "core": "",
+        "with_best": ""
+      },
+      "rel": {
+        "core": "",
+        "with_best": "",
+        "tail": ""
+      },
+      "decide": {
+        "core": "",
+        "with_best": "",
+        "tail": "",
+        "action": ""
+      },
+      "self": {
+        "core": "",
+        "with_best": ""
+      }
+    }
+  }
+}

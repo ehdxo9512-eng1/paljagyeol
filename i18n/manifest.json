@@ -1,0 +1,22 @@
+{
+  "default": "ko",
+  "updated": "2026-12-20",
+  "locales": {
+    "ko": {
+      "file": "ko.json",
+      "status": "live"
+    },
+    "en": {
+      "file": null,
+      "template": "en.template.json",
+      "status": "todo"
+    },
+    "ja": {
+      "file": null,
+      "template": "ja.template.json",
+      "status": "todo"
+    }
+  },
+  "loader": "index.html #pj-i18n-boot -> PJ_I18N.load() : locales[lang].file 이 있을 때만 fetch",
+  "note": "문장을 채운 뒤 en.template.json -> en.json 으로 저장하고 manifest.json 의 locales.en.file 을 'en.json' 으로 바꾸면 ?lang=en 에서 로드됩니다. (DOM 치환은 다음 단계 연결)"
+}

@@ -336,7 +336,8 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .st-bars .bl b{font-weight:700;color:#fff8f0;line-height:1.18}
 .st-bars .bl span{color:var(--gold);font-weight:700;white-space:nowrap;font-size:9.8px}
 .st-bars .bt{height:9px;border-radius:5px;background:#ffffff14;overflow:hidden}
-.st-bars .bt i{display:block;height:100%;border-radius:5px;background:repeating-linear-gradient(135deg,#f4cd88 0,#f4cd88 6px,#c2203c 6px,#c2203c 12px);box-shadow:inset 0 1px 0 #ffffff55}
+.st-bars .bt i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#e2b857,#d9482b);box-shadow:inset 0 1px 0 #ffffff55}
+.st-bars .br:last-child .bt i{background:linear-gradient(90deg,#f4cd88,#d9a23e)}
 .st-evi{border:1px solid #ffffff1f;border-radius:11px;background:#ffffff08;padding:9px 11px;font-size:11px;line-height:1.5;color:#d5c5bc;margin:0}
 .st-evi b{color:var(--gold2)}
 .st-evi .el{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
@@ -839,7 +840,7 @@ function stHtml(t,n,w){var d=stData(t),D=t.D,le=h[D];var els=p.ko.map(function(q
  +'<div class="st-top"><div class="st-face"><img src="img/ilgan_'+D+'.jpg" alt="'+le.ko[0]+' 일러스트"></div><div class="st-nm"><small>일간 물상 · '+e[D]+'('+MJ_ELH[D>>1]+')</small><h2>'+le.ko[0]+'</h2><p><b>'+d.strWord+'</b> · '+ST_AX[d.top][0]+' 기운이 가장 두터워요</p></div></div>'
  +'<div class="st-mid"><div class="st-radar">'+stRadar(d)+'<p class="st-cap">점수가 아니라 여덟 글자에 몇 개씩 있는지를 그린 경향이에요</p></div><div class="st-bars">'+stBars(d)+'</div></div>'
  +'<p class="st-evi"><b>근거</b> · 일간 '+e[D]+' '+le.ko[0]+' · 십신은 '+ST_AX[d.top][1]+'('+ST_AX[d.top][0]+') '+d.g[d.top]+'개로 가장 두터움 · 중심은 '+d.strWord+' · 오행 개수(지장간 포함)<span class="el">'+els+'</span></p>'
- +'<p class="st-bound"><b>여기까지가 무료 맛보기예요.</b> 날짜를 찍고, 무엇을 하고 무엇을 피할지는 이어서 열려요.</p>'
+ +'<p class="st-bound"><b>아래로 넘기면 내 명식표와 무료 풀이가 이어져요.</b> 정확한 날짜·대처법은 마지막 유료에서 열려요.</p>'
  +'<div class="st-acts"><button type="button" data-poca>포카 저장하기</button><button type="button" data-copy>링크 복사</button></div>'
  +'<p class="st-note">점수·퍼센트가 아닌 여덟 글자의 개수와 강약 경향만 보여 드려요 · 참고용</p>'
  +'</div></section>';}
@@ -877,9 +878,9 @@ function stPoca(t){var d=stData(t),D=t.D,le=h[D];var img=new Image();
   var by=852;x.textAlign="left";
   for(i=0;i<5;i++){x.fillStyle="#fff8f0";x.font='700 26px "Gothic A1", sans-serif';x.fillText(ST_AX[i][0],470,by+22);x.textAlign="right";x.fillStyle="#f4cd88";x.font='700 22px "Gothic A1", sans-serif';x.fillText(d.g[i]+"개 · "+stTend(d.g[i],d.mx),990,by+22);x.textAlign="left";
    stRR(x,470,by+32,520,16,8);x.fillStyle="#ffffff1c";x.fill();
-   var w=Math.max(30,Math.round(520*d.g[i]/d.mx));x.save();stRR(x,470,by+32,w,16,8);x.clip();x.fillStyle="#f4cd88";x.fillRect(470,by+32,w,16);x.fillStyle="#c2203c";var st=Math.max(1,Math.floor(w/26));for(var k=0;k<st;k++)x.fillRect(470+k*26+13,by+32,13,16);x.restore();by+=60;}
+   var w=Math.max(30,Math.round(520*d.g[i]/d.mx));x.save();stRR(x,470,by+32,w,16,8);x.clip();var bg1=x.createLinearGradient(470,0,470+w,0);bg1.addColorStop(0,"#e2b857");bg1.addColorStop(1,"#d9482b");x.fillStyle=bg1;x.fillRect(470,by+32,w,16);x.restore();by+=60;}
   x.fillStyle="#fff8f0";x.font='700 26px "Gothic A1", sans-serif';x.fillText("중심",470,by+22);x.textAlign="right";x.fillStyle="#f4cd88";x.font='700 22px "Gothic A1", sans-serif';x.fillText(d.strWord,990,by+22);x.textAlign="left";
-  var cw=Math.max(30,Math.round(520*Math.max(.15,Math.min(.95,d.ratio))));stRR(x,470,by+32,cw,16,8);x.save();stRR(x,470,by+32,cw,16,8);x.clip();x.fillStyle="#e5bf87";x.fillRect(470,by+32,cw,16);x.fillStyle="#7a1a2c";var cs=Math.max(1,Math.floor(cw/26));for(var ci=0;ci<cs;ci++)x.fillRect(470+ci*26+13,by+32,13,16);x.restore();
+  var cw=Math.max(30,Math.round(520*Math.max(.15,Math.min(.95,d.ratio))));stRR(x,470,by+32,cw,16,8);x.save();stRR(x,470,by+32,cw,16,8);x.clip();var bg2=x.createLinearGradient(470,0,470+cw,0);bg2.addColorStop(0,"#f4cd88");bg2.addColorStop(1,"#d9a23e");x.fillStyle=bg2;x.fillRect(470,by+32,cw,16);x.restore();
   x.textAlign="center";x.fillStyle="#d5c5bc";x.font='500 24px "Gothic A1", sans-serif';x.fillText("근거 · 오행 "+p.ko.map(function(q,k){return q+" "+d.el[k];}).join(" · ")+" (지장간 포함)",540,1254);
   x.fillStyle="#8e8079";x.font='500 21px "Gothic A1", sans-serif';x.fillText("paljagyeol.com · 재미와 참고용",540,1290);
  }

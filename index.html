@@ -362,8 +362,11 @@ html.ov-lock,html.ov-lock body{overflow:hidden}
 .ghead{display:flex;align-items:baseline;gap:8px;margin:0 0 10px}
 .gtitle{font:700 18px/1.2 Hahmlet,serif;color:#fff8f0}
 .gsub{font-size:12px;color:#b9a9a1;margin-left:auto}
-.gtp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.gtp button{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:7px 7px 9px;border:1px solid #ffffff2e;border-radius:14px;background:#0a0f1ecc;cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+.gtp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.gtp button{position:relative;grid-column:span 2;display:flex;flex-direction:column;align-items:center;gap:6px;padding:7px 7px 9px;border:1px solid #ffffff2e;border-radius:14px;background:#0a0f1ecc;cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+/* fix38: 5갈래 — 아랫줄 2개(재물·돈길, 사람·관계)를 윗줄과 같은 카드 크기로 가운데 정렬 */
+.gtp button:nth-child(4){grid-column:2/span 2}
+.gtp button:nth-child(5){grid-column:4/span 2}
 .gtp img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:9px;display:block}
 .gtp .gtxt{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
 .gtp b{font:700 15.5px/1.25 Hahmlet,serif;color:#f7ece4}
@@ -1380,9 +1383,11 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 /* ===== 2026-12-20 fix23-c: 입구 2칸·3칸 카드 행·열·칸 기준 통일 ===== */
 .gq{align-items:stretch}
 .gq button{padding:11px 12px 12px;gap:4px;min-height:112px}
-.gq .gqr1{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;min-height:20px}
-.gq .gqic{white-space:nowrap;font-size:10.5px;line-height:1.2}
-.gq .gqbdg{flex:none;display:inline-flex;align-items:center;justify-content:center;height:20px;min-width:38px;padding:0 8px;border-radius:999px;background:#f4cd88;color:#2a1607;font:700 10.5px/1 "Gothic A1",sans-serif;font-style:normal;letter-spacing:0}
+.gq .gqr1{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:6px;width:100%;min-height:20px}
+/* fix38: 상단 라벨/배지 행 분리 — 배지가 라벨 위로 파고들지 않게 각자 칸에 고정 */
+.gq .gqr1>*{min-width:0}
+.gq .gqic{min-width:0;overflow:hidden;white-space:nowrap;font-size:10.5px;line-height:1.2}
+.gq .gqbdg{flex:none;justify-self:end;display:inline-flex;align-items:center;justify-content:center;height:20px;min-width:38px;padding:0 8px;border-radius:999px;background:#f4cd88;color:#2a1607;font:700 10.5px/1 "Gothic A1",sans-serif;font-style:normal;letter-spacing:0}
 .gq b{display:block;width:100%;min-height:1.25em;font:700 15px/1.25 Hahmlet,serif;margin:0}
 .gq .gqs{display:block;width:100%;min-height:2.72em;font-size:10.6px;line-height:1.36;color:#c9b7ad;word-break:keep-all}
 .gtp{align-items:stretch}
@@ -1416,11 +1421,13 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 @keyframes gqBadge{0%,100%{background-position:100% 0;box-shadow:0 0 0 1px #fff2cc88,0 0 8px #f4cd8873}50%{background-position:0 0;box-shadow:0 0 0 1px #fff2ccdd,0 0 15px #f4cd88cc}}
 @keyframes gqTitle{0%{background-position:120% 0}100%{background-position:-120% 0}}
 @media(prefers-reduced-motion:reduce){
- .gsec-free .gtitle,.gq.gqfree .gqtoday,.gq.gqfree .gqtoday .gqbdg{animation:none !important}
- .gq.gqfree .gqtoday::before{display:none}
+ .gsec-free .gtitle,.gq.gqfree .gqtoday,.gq.gqfree .gqtoday .gqbdg,.gq.gqfree .gqnew,.gq.gqfree .gqnew .gqbdg.gqprice{animation:none !important}
+ .gq.gqfree .gqtoday::before,.gq.gqfree .gqnew::before{display:none}
  .gsec-free .gtitle{-webkit-text-fill-color:#ffe3ac;color:#ffe3ac;background:none}
  .gq.gqfree .gqtoday{border-color:#f4cd88b3;box-shadow:0 0 0 1px #f4cd8855,0 6px 20px -10px #f4cd8880,inset 0 1px 0 #f4cd8833}
  .gq.gqfree .gqtoday .gqbdg{background:#f4cd88;box-shadow:0 0 0 1px #fff2ccaa,0 0 10px #f4cd8899}
+ .gq.gqfree .gqnew{border-color:#f4cd88a6;box-shadow:0 0 0 1px #f4cd8840,0 6px 20px -10px #f4cd8873,inset 0 1px 0 #f4cd8830}
+ .gq.gqfree .gqnew .gqbdg.gqprice{background:#f4cd88;box-shadow:0 0 0 1px #fff2ccaa,0 0 12px #f4cd8873}
 }
 
 /* ===== 2026-12-20 fix25: 뮤즈 fix23 재검수 11건 + 스티어링 3건 ===== */
@@ -1525,11 +1532,25 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .gcity-list li .gc-reg{font-size:11px;color:#a99b95;flex:none;margin-left:auto}
 .gcity-list li.gc-none{cursor:default;color:#b9a9a1;font-size:13.5px;justify-content:flex-start}
 /* ===== 2026-12-20 fix34: 입구 — 2027 신년 결 990원 카드 · 꿈 따로 분리 ===== */
-.gq.gqfree .gqnew{border-color:#f4cd8899;background:linear-gradient(180deg,#1d2346fa 0,#111834fb 55%,#0b1024fc 100%);box-shadow:0 0 0 1px #f4cd8826,inset 0 1px 0 #ffffff1c}
+/* fix38: 신년운세 990원 카드에도 은은한 금빛 반짝이(호흡광·스윕·가격 배지 광택).
+   왼쪽 무료 카드의 기존 반짝임은 그대로 두고, 오른쪽 유료 카드도 같은 결로 빛나되 더 느리고 약하게 → 글씨 읽기 방해 0, 유료 쪽 시선 유도 */
+.gq.gqfree .gqnew{border-color:#f4cd88a6;background:linear-gradient(180deg,#1f2648fa 0,#121a36fb 55%,#0b1024fc 100%);box-shadow:0 0 0 1px #f4cd8833,0 6px 20px -10px #f4cd8873,inset 0 1px 0 #f4cd8830;animation:gqNewBreath 4.4s ease-in-out infinite}
+.gq.gqfree .gqnew::before{content:"";position:absolute;top:-30%;bottom:-30%;left:-64%;width:48%;background:linear-gradient(100deg,#f4cd8800 0,#ffe9b542 36%,#fff7e09e 50%,#ffe9b542 64%,#f4cd8800 100%);transform:translateX(0) skewX(-18deg);pointer-events:none;mix-blend-mode:screen;animation:gqNewSweep 5.6s cubic-bezier(.45,.05,.35,1) infinite}
 .gq.gqfree .gqnew .gqic{color:#f4cd88}
-.gq.gqfree .gqnew .gqbdg.gqprice{background:linear-gradient(100deg,#f4cd88 0,#ffe9b5 55%,#f4cd88 100%);color:#2a1607;font-size:11.5px;font-weight:800;min-width:46px;letter-spacing:0;box-shadow:0 0 0 1px #fff2ccaa,0 0 12px #f4cd8873}
+.gq.gqfree .gqnew .gqbdg.gqprice{background:linear-gradient(100deg,#e7b257 0,#f4cd88 26%,#fff6d8 48%,#f4cd88 70%,#e7b257 100%);background-size:220% 100%;color:#2a1607;font-size:11.5px;font-weight:800;min-width:46px;letter-spacing:0;box-shadow:0 0 0 1px #fff2ccaa,0 0 12px #f4cd8873;animation:gqNewBadge 3.9s ease-in-out infinite}
 .gq.gqfree .gqnew .gqs{color:#d6c4b9}
 .gq.gqfree .gqnew:hover{border-color:#f4cd88e6}
+.gq.gqfree .gqnew b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.gq.gqfree .gqnew b .gqyr{letter-spacing:0;font-variant-numeric:tabular-nums}
+@keyframes gqNewBreath{0%,100%{box-shadow:0 0 0 1px #f4cd882e,0 6px 18px -10px #f4cd8866,inset 0 1px 0 #f4cd8826}50%{box-shadow:0 0 0 1px #f4cd8880,0 8px 26px -8px #f4cd88b3,inset 0 1px 0 #f4cd8850}}
+@keyframes gqNewSweep{0%{transform:translateX(0) skewX(-18deg)}58%,100%{transform:translateX(440%) skewX(-18deg)}}
+@keyframes gqNewBadge{0%,100%{background-position:100% 0;box-shadow:0 0 0 1px #fff2cc99,0 0 10px #f4cd8873}50%{background-position:0 0;box-shadow:0 0 0 1px #fff2cce6,0 0 16px #f4cd88cc}}
+@media(max-width:359px){
+ .gq .gqr1{column-gap:4px}
+ .gq .gqic{font-size:10px;letter-spacing:0}
+ .gq.gqfree .gqnew .gqbdg.gqprice{min-width:42px;padding:0 6px;font-size:11px}
+ .gq.gqfree .gqnew b{font-size:13.5px}
+}
 .gq.gqone{grid-template-columns:1fr}
 .gq.gqone button{min-height:0;padding:12px 13px 13px}
 .gsec-dream .gtitle{font-size:16px;color:#e9d7cb}
@@ -1967,7 +1988,7 @@ const _e=ie("lantern_end")?"lantern_end":"guide_close";xe+=he(_e,"baby"===n&&2==
   <div class="ghead"><span class="gtitle">오늘 바로 보는 결</span><span class="gsub">오늘 하루 가볍게</span></div>
   <div class="gq gqfree">
    <button type="button" class="gqtoday" data-ovl="today" aria-label="오늘의 운세 무료로 보기"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M10.1 1.6a6.5 6.5 0 1 0 4.3 11.1A5.4 5.4 0 0 1 10.1 1.6Z"/></svg></i> 오늘의 운세</span><em class="gqbdg">무료</em></span><b>오늘 하루 내 결</b><span class="gqs">생년월일로 오늘 일진과 내 일간을 봐요 (시각은 선택)</span></button>
-   <button type="button" class="gqnew" data-ovl="newyear" aria-label="2027 신년 결 · 990원"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 .9l1.5 4.4 4.4 1.5-4.4 1.5L8 12.7 6.5 8.3 2.1 6.8l4.4-1.5z"/></svg></i> 신년운세</span><em class="gqbdg gqprice">990원</em></span><b>2027 신년 결</b><span class="gqs">내 여덟 글자로 읽는 새해 흐름과 힘이 붙는 달</span></button>
+   <button type="button" class="gqnew" data-ovl="newyear" aria-label="2027 신년 결 · 990원"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 .9l1.5 4.4 4.4 1.5-4.4 1.5L8 12.7 6.5 8.3 2.1 6.8l4.4-1.5z"/></svg></i> 신년운세</span><em class="gqbdg gqprice">990원</em></span><b><span class="gqyr">2027</span> 신년 결</b><span class="gqs">내 여덟 글자로 읽는 새해 흐름과 힘이 붙는 달</span></button>
   </div>
  </div>
  <div class="gsec gsec-dream">

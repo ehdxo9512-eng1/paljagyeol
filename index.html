@@ -701,6 +701,7 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .main.off,.main:disabled{background:#3a2a33;color:#a99595;border:1px dashed #7a6464}
 /* M) 입력 폼 오와 열 맞춤: 라벨 1줄·보조 설명은 인풋 아래·같은 열 박스 높이 통일 */
 .glb small{display:none}
+.glb small.req{display:inline}
 .gsub2{display:block;font-size:11px;line-height:1.35;color:#b9a9a1;margin-top:4px}
 .g2col{align-items:start}
 .g2col>.grow{display:flex;flex-direction:column;min-height:0;margin-bottom:0;align-self:start;height:auto}
@@ -1848,6 +1849,7 @@ const _e=ie("lantern_end")?"lantern_end":"guide_close";xe+=he(_e,"baby"===n&&2==
  </div>
  <div class="gsec">
   <div class="ghead"><span class="gtitle">태어난 날과 시</span><span class="gsub">생년월일만 넣으면 돼요</span></div>
+   <p class="qreq"><span class="reqdot">●</span> 표시는 꼭 필요한 칸이에요. 나머지는 비워 두셔도 돼요 · <span id="qreqMust">생년월일·성별·태어난 도시${G==="love"?"·그려 볼 인연":""}</span></p>
   <div class="grow"><label class="glb" for="xn">이름</label><input class="gin" id="xn" maxlength="20" autocomplete="off" placeholder="이름이나 별칭을 적어 주세요" value="${v(m("nm").value)}"><span class="gsub2">풀이에서 부를 호칭이에요 · 선택</span></div>
   <div class="grow">
    <div class="growrow"><span class="glb">생년월일 <small class="req">필수</small></span><div class="gseg" id="xc"><button type="button" aria-pressed="${m("sol").checked}">양력</button><button type="button" aria-pressed="${m("lun").checked}">음력</button></div></div>
@@ -1872,7 +1874,6 @@ const _e=ie("lantern_end")?"lantern_end":"guide_close";xe+=he(_e,"baby"===n&&2==
   </div>
   <p class="gnote"><b>적어 주신 날짜는 여덟 글자를 세우는 데만 써요.</b><span class="gnote2">이 화면 밖으로 보내거나 저장하지 않고, 입력한 값은 이 기기 안에서만 계산해요.</span></p>
  </div>
- <p class="qreq"><span class="reqdot">●</span> 표시는 꼭 필요한 칸이에요. 나머지는 비워 두셔도 돼요 · <span id="qreqMust">생년월일·성별·태어난 도시${G==="love"?"·그려 볼 인연":""}</span></p>
  <button type="button" class="main gcta" data-go>무료로 내 여덟 글자 펼치기</button>
  <p class="gfoot"><b>가입·카드 등록 없이 바로 펼쳐 보기</b></p>
 </div>`},

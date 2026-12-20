@@ -903,12 +903,16 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 #strip .pg.fl{padding:30px var(--pgpad) 28px}
 
 /* 접기(왜 이런 결인가요) */
-#strip .pg .fold{margin-top:18px;border-top:1px solid var(--hair);padding-top:0}
-#strip .pg .fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:13px 0 2px;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--ebc);line-height:1.4}
+/* fix39: 행 전체가 눌리는 알약 버튼 — "펼쳐 보기 ▾"(펼치면 "접기 ▴"), 라벨과 같은 13px·터치 높이 48px */
+#strip .pg .fold{margin-top:16px;border-top:1px solid var(--hair);padding-top:10px}
+#strip .pg .fold>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t p" "fh p";align-items:center;column-gap:10px;row-gap:1px;min-height:48px;padding:8px 11px 8px 13px;border:1px solid #f4cd8838;border-radius:12px;background:#ffffff08;color:var(--ebc);line-height:1.35;transition:border-color .15s,background .15s}
 #strip .pg .fold>summary::-webkit-details-marker{display:none}
-#strip .pg .fold>summary::after{content:"＋";margin-left:auto;font-size:13px;font-weight:400;line-height:1;color:var(--ebc);opacity:.9}
-#strip .pg .fold[open]>summary::after{content:"－"}
-#strip .pg .fold>summary .fh{margin-left:4px;font-weight:500;font-size:11.5px;letter-spacing:.01em;color:#b59d97}
+#strip .pg .fold>summary .fold-t{grid-area:t;min-width:0;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--ebc);white-space:nowrap}
+#strip .pg .fold>summary .fh{grid-area:fh;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-left:0;font-weight:500;font-size:11.5px;letter-spacing:.01em;color:#b9a29c}
+#strip .pg .fold>summary::after{grid-area:p;content:"펼쳐 보기 ▾";justify-self:end;align-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border:1px solid #f4cd8899;border-radius:999px;background:#f4cd881f;color:#f4cd88;font-family:"Gothic A1","Noto Sans KR","Noto Sans CJK KR",sans-serif;font-size:13px;font-weight:700;line-height:1.1;letter-spacing:.01em;white-space:nowrap;transition:background .15s,border-color .15s}
+#strip .pg .fold[open]>summary{border-color:#f4cd8873;background:#f4cd8814}
+#strip .pg .fold[open]>summary::after{content:"접기 ▴";border-color:#f4cd88c4;background:#f4cd8829}
+#strip .pg .fold>summary:hover{border-color:#f4cd8873}
 #strip .pg .fold>*:not(summary){margin-top:10px}
 
 /* 용어 풀이 — 상자 대신 얇은 구분선(1px solid #ffffff16) */
@@ -1306,7 +1310,7 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 
 /* 2026-12-20: 초롱 카드(2쪽) 밤하늘 별 + 청사초롱 불빛 주인공 · 쓴 날 · 내 결 한 줄 */
 .pg.stat{background:linear-gradient(180deg,#0a1232 0,#0b1330 24%,#080d20 56%,#070a17 100%)}
-.pg.stat::before{background:radial-gradient(58% 26% at 50% 8%,#ffcf8a7a 0,#ffb45a30 44%,#ffb45a00 100%),radial-gradient(86% 40% at 50% 0,#3d102780 0,#3d102700 100%),radial-gradient(60% 30% at 50% 100%,#141c3a88 0,#141c3a00 100%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27240%27%20height%3D%27240%27%3E%3Cg%20fill%3D%27%23fff7e6%27%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2726%27%20r%3D%271%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%2764%27%20cy%3D%2712%27%20r%3D%27.8%27%20opacity%3D%27.34%27%2F%3E%3Ccircle%20cx%3D%27112%27%20cy%3D%2744%27%20r%3D%271.2%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27158%27%20cy%3D%2718%27%20r%3D%27.9%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%27206%27%20cy%3D%2752%27%20r%3D%271%27%20opacity%3D%27.46%27%2F%3E%3Ccircle%20cx%3D%2736%27%20cy%3D%2784%27%20r%3D%27.8%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%2788%27%20cy%3D%27102%27%20r%3D%27.9%27%20opacity%3D%27.4%27%2F%3E%3Ccircle%20cx%3D%27142%27%20cy%3D%2790%27%20r%3D%27.7%27%20opacity%3D%27.28%27%2F%3E%3Ccircle%20cx%3D%27188%27%20cy%3D%27118%27%20r%3D%271.1%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27222%27%20cy%3D%2798%27%20r%3D%27.8%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%27150%27%20r%3D%27.9%27%20opacity%3D%27.36%27%2F%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%27172%27%20r%3D%271.1%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27118%27%20cy%3D%27158%27%20r%3D%27.8%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%27190%27%20r%3D%271%27%20opacity%3D%27.42%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27164%27%20r%3D%27.8%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%27214%27%20r%3D%271%27%20opacity%3D%27.44%27%2F%3E%3Ccircle%20cx%3D%2796%27%20cy%3D%27228%27%20r%3D%27.7%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27222%27%20r%3D%27.9%27%20opacity%3D%27.38%27%2F%3E%3Ccircle%20cx%3D%27198%27%20cy%3D%27232%27%20r%3D%271%27%20opacity%3D%27.4%27%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%27%23ffe2a8%27%3E%3Cpath%20d%3D%27M96%2014l2%205.2%205.2%202-5.2%202-2%205.2-2-5.2-5.2-2%205.2-2z%27%20opacity%3D%27.55%27%2F%3E%3Cpath%20d%3D%27M206%20138l1.6%204.2%204.2%201.6-4.2%201.6-1.6%204.2-1.6-4.2-4.2-1.6%204.2-1.6z%27%20opacity%3D%27.42%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/240px 240px repeat}
+.pg.stat::before{background:radial-gradient(58% 26% at 50% 8%,#ffcf8a7a 0,#ffb45a30 44%,#ffb45a00 100%),radial-gradient(86% 40% at 50% 0,#3d102780 0,#3d102700 100%),radial-gradient(60% 30% at 50% 100%,#141c3a88 0,#141c3a00 100%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27240%27%20height%3D%27240%27%3E%3Cg%20fill%3D%27%23fff7e6%27%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2726%27%20r%3D%271%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%2764%27%20cy%3D%2712%27%20r%3D%27.8%27%20opacity%3D%27.34%27%2F%3E%3Ccircle%20cx%3D%27112%27%20cy%3D%2744%27%20r%3D%271.2%27%20opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%27158%27%20cy%3D%2718%27%20r%3D%27.9%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%27206%27%20cy%3D%2752%27%20r%3D%271%27%20opacity%3D%27.46%27%2F%3E%3Ccircle%20cx%3D%2736%27%20cy%3D%2784%27%20r%3D%27.8%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%2788%27%20cy%3D%27102%27%20r%3D%27.9%27%20opacity%3D%27.4%27%2F%3E%3Ccircle%20cx%3D%27142%27%20cy%3D%2790%27%20r%3D%27.7%27%20opacity%3D%27.28%27%2F%3E%3Ccircle%20cx%3D%27188%27%20cy%3D%27118%27%20r%3D%271.1%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27222%27%20cy%3D%2798%27%20r%3D%27.8%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%27150%27%20r%3D%27.9%27%20opacity%3D%27.36%27%2F%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%27172%27%20r%3D%271.1%27%20opacity%3D%27.5%27%2F%3E%3Ccircle%20cx%3D%27118%27%20cy%3D%27158%27%20r%3D%27.8%27%20opacity%3D%27.32%27%2F%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%27190%27%20r%3D%271%27%20opacity%3D%27.42%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27164%27%20r%3D%27.8%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%27214%27%20r%3D%271%27%20opacity%3D%27.44%27%2F%3E%3Ccircle%20cx%3D%2796%27%20cy%3D%27228%27%20r%3D%27.7%27%20opacity%3D%27.3%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27222%27%20r%3D%27.9%27%20opacity%3D%27.38%27%2F%3E%3Ccircle%20cx%3D%27198%27%20cy%3D%27232%27%20r%3D%271%27%20opacity%3D%27.4%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/240px 240px repeat}
 .st-sky{position:relative;display:flex;justify-content:center;height:60px;margin:-10px 0 -6px}
 .st-sky::before{content:"";position:absolute;left:50%;top:-12px;width:290px;height:196px;transform:translateX(-50%);background:radial-gradient(closest-side,#ffcf8a80 0,#ffb45a38 42%,#ffb45a00 100%);pointer-events:none}
 .st-chorong{position:relative;z-index:1;display:block;width:47px;height:auto;filter:drop-shadow(0 0 14px #ffbe6ea6) drop-shadow(0 0 36px #ff9d4d66)}
@@ -1601,6 +1605,77 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .ny-rowh .ny-tag{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:700;color:#f4cd88;background:#f4cd8818;border:1px solid #f4cd8855;border-radius:999px;padding:1px 7px;white-space:nowrap}
 .ny-row p{font-size:12px;line-height:1.6;color:#d9c9c0;margin:0}
 @media(min-width:900px){.ny-title{font-size:27px}.ny-overview p{font-size:15px}}
+
+/* ===== 2026-12-20 fix39: 2쪽 초롱 카드 여백 규칙 하나로 통일 · 별 겹침 제거 · 펼쳐 보기 알약 ===== */
+/* 카드 안쪽 여백·섹션 사이 간격을 한 값으로 */
+#strip .pg.stat{padding-top:16px;padding-bottom:16px}
+#strip .pg.stat .stc{gap:8px}
+/* 초롱 빛 번짐을 줄이고(빈 공간) 제목 줄에 숨통 */
+#strip .pg.stat .st-sky{height:48px;margin:-4px 0 0}
+#strip .pg.stat .st-sky::before{top:-8px;width:236px;height:126px}
+#strip .pg.stat .st-open{gap:8px;margin:0;padding:2px 0}
+/* "팔자결 초롱 카드" ↔ 이름표: 높이·기준선 일치, 오른쪽 끝을 카드 안쪽 선에 맞춤 */
+#strip .pg.stat .st-hd{align-items:center;gap:10px;padding-right:0;margin:0;min-height:28px}
+#strip .pg.stat .st-brand{display:inline-flex;align-items:center;gap:5px;min-height:28px;line-height:1.15}
+#strip .pg.stat .st-tag{display:inline-flex;align-items:center;min-height:28px;padding:0 10px;line-height:1.15}
+#strip .pg.stat .st-date{margin:0;line-height:1.5}
+/* 사주 카드: 그림↔글자 간격을 당기고 글줄은 왼쪽 기준선 하나로·줄간격 숨통 */
+#strip .pg.stat .st-top{gap:9px;padding:7px 10px}
+#strip .pg.stat .st-nm{flex:1;min-width:0;text-align:left}
+#strip .pg.stat .mc{margin:0}
+#strip .pg.stat .st-acts{margin-top:0}
+#strip .pg.stat .st-nm small{line-height:1.35}
+#strip .pg.stat .st-nm h2{margin:2px 0 4px;line-height:1.25}
+#strip .pg.stat .st-nm p{line-height:1.55}
+/* 여덟 글자 타일: 한자+라벨을 한 덩이로 세로 중앙 */
+#strip .pg.stat .mc-cell{justify-content:center;align-items:center;gap:0;padding:1px 2px 0}
+#strip .pg.stat .mc-cell b{display:block;line-height:1.15}
+#strip .pg.stat .mc-cell i{display:block;line-height:1.2;margin-top:1px}
+/* 오행 막대: 제목→첫 막대·막대 사이 간격 축소, 라벨 오른쪽 정렬로 막대 시작 위치 고정 */
+#strip .pg.stat .mc-h{margin-bottom:3px}
+#strip .pg.stat .mc-bars{gap:2px}
+#strip .pg.stat .mc-bar{grid-template-columns:32px 1fr 26px;gap:8px}
+#strip .pg.stat .mc-bar b{text-align:right;line-height:1.1}
+#strip .pg.stat .mc-bc{line-height:1.1}
+/* 초록 참고 박스: 제목↔큰 글자 붙이고 본문 줄간격을 다른 본문과 같은 리듬으로 */
+#strip .pg.stat .mc-good{gap:4px 5px;padding:8px 11px}
+#strip .pg.stat .mc-good p{line-height:1.65}
+#strip .pg.stat .mc-good p span{line-height:1.6;margin-top:3px}
+/* 하단: 버튼↔안내 문장 사이 빈 상태줄이 자리 차지하지 않게 */
+#strip .pg.stat .st-msg{margin:4px 0 0}
+#strip .pg.stat .st-msg:empty{display:none}
+@media(min-width:900px){
+  #strip .pg.stat .stc{gap:13px}
+  #strip .pg.stat .st-sky{height:96px;margin:-12px 0 0}
+  #strip .pg.stat .st-sky::before{width:420px;height:210px;top:-10px}
+  #strip .pg.stat .st-hd{min-height:32px}
+  #strip .pg.stat .st-brand,#strip .pg.stat .st-tag{min-height:32px}
+  #strip .pg.stat .st-tag{padding:0 12px}
+  #strip .pg.stat .st-top{gap:16px;padding:14px 16px}
+  #strip .pg.stat .st-nm h2{margin:3px 0 5px}
+  #strip .pg.stat .mc-bar{grid-template-columns:44px 1fr 36px;gap:10px}
+  #strip .pg.stat .mc-good{gap:5px 5px;padding:11px 14px}
+}
+
+/* ===== 2026-12-20 fix39: fix38 보완 — 신년운세 반짝이 확산·990원 배지 또렷 + 5갈래 부제목 한 단계 밝게 ===== */
+.gq.gqfree .gqnew .gqic{overflow:visible}
+.gq.gqfree .gqnew .gqic i{position:relative;width:15px;height:15px;filter:drop-shadow(0 0 3px #f4cd88cc) drop-shadow(0 0 8px #f4cd8870);animation:gqNewStar 4.4s ease-in-out infinite}
+.gq.gqfree .gqnew .gqic i svg{width:15px;height:15px}
+.gq.gqfree .gqnew::after{right:-26px;top:-30px;width:104px;height:104px;background:radial-gradient(circle,#f4cd8847 0,#f4cd881f 42%,#f4cd8800 72%);animation:gqNewHalo 4.4s ease-in-out infinite}
+.gq.gqfree .gqnew::before{left:-70%;width:62%;background:linear-gradient(100deg,#f4cd8800 0,#ffe9b536 32%,#fff7e08c 50%,#ffe9b536 68%,#f4cd8800 100%)}
+.gq.gqfree .gqnew .gqbdg.gqprice{min-width:50px;padding:0 9px;font-size:12px;font-weight:800;letter-spacing:0;background:linear-gradient(100deg,#e7b257 0,#f4cd88 24%,#fff8e3 48%,#f4cd88 72%,#e7b257 100%);background-size:220% 100%;box-shadow:0 0 0 1.5px #fff6d8e6,0 0 0 3px #f4cd8833,0 0 16px #f4cd88a6,inset 0 1px 0 #ffffff80}
+@keyframes gqNewStar{0%,100%{filter:drop-shadow(0 0 2px #f4cd8899) drop-shadow(0 0 5px #f4cd8855);transform:scale(.96)}50%{filter:drop-shadow(0 0 4px #f6d79ee6) drop-shadow(0 0 11px #f4cd88a6);transform:scale(1.08)}}
+@keyframes gqNewHalo{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .gq.gqfree .gqnew .gqic i,.gq.gqfree .gqnew::after{animation:none !important}
+  .gq.gqfree .gqnew .gqic i{filter:drop-shadow(0 0 3px #f4cd88aa)}
+  .gq.gqfree .gqnew::after{opacity:.8}
+}
+.gtp .gtsub{color:#dccdc1}
+@media(max-width:359px){
+  .gq.gqfree .gqnew .gqbdg.gqprice{min-width:44px;padding:0 7px;font-size:11.5px}
+  .gtp .gtsub{color:#dccdc1}
+}
 </style></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -2889,7 +2964,7 @@ function stData(t){var D=t.D,g=[0,0,0,0,0],el=t.nh||t.n||[0,0,0,0,0];t.P.forEach
 function stCells(t){var P=t.P,i,out='<span class="mc-rl">천간</span>';for(i=0;i<4;i++){if(i<P.length){var s0=P[i][0];out+='<div class="mc-cell mc-e'+(s0>>1)+(i===2?' mc-day':'')+'"><b>'+MJ_S[s0]+'</b><i>'+p.ko[s0>>1]+'</i>'+'</div>';}else out+='<div class="mc-cell mc-ghost"><b>?</b><i>시각 없음</i></div>';}out+='<span class="mc-rl">지지</span>';for(i=0;i<4;i++){if(i<P.length){var b0=P[i][1],be=MJ_BE[b0];out+='<div class="mc-cell mc-e'+be+'"><b>'+MJ_B[b0]+'</b><i>'+p.ko[be]+'</i></div>';}else out+='<div class="mc-cell mc-ghost"><b>?</b><i>시각 없음</i></div>';}out+='<span class="mc-rl"></span><span class="mc-pil">년</span><span class="mc-pil">월</span><span class="mc-pil mc-dayp">일</span><span class="mc-pil">시</span>';return out;}
 function stElBars(d){var rows="",i;for(i=0;i<5;i++){var w=Math.max(6,Math.round(d.el[i]/d.emx*100));rows+='<div class="mc-bar mc-e'+i+'"><b>'+p.ko[i]+'</b><span class="mc-bt"><i style="width:'+w+'%"></i></span><span class="mc-bc">'+d.el[i]+'개</span></div>';}return rows;}
 function stGood(d){var s='<div class="mc-good mc-e'+d.help+'"><span class="mc-gk">곁에 두면 좋은 기운(참고)</span><b>'+MJ_EL[d.help]+'('+MJ_ELH[d.help]+')</b>';if(d.yongWhy)s+='<p>'+v(d.yongWhy)+'<span>함께 돕는 기운 '+MJ_EL[d.hui]+'('+MJ_ELH[d.hui]+') · 넘치면 부담이 될 수 있는 기운 '+MJ_EL[d.gi]+'('+MJ_ELH[d.gi]+')</span></p>';return s+'</div>';}
-function tonePass(){try{var strip=m("strip");if(!strip)return;var pgAll=[].slice.call(strip.querySelectorAll(":scope > .pg"));pgAll.forEach(function(pg){if(pg.classList.contains("fl")&&!pg.classList.contains("wj")&&!pg.querySelector(".fold")){var tx=pg.querySelector(".tx");if(tx){var ps=[].slice.call(tx.children).filter(function(n){return n.tagName==="P";});if(ps.length>2){var d=document.createElement("details");d.className="fold";var s=document.createElement("summary");s.innerHTML='왜 이런 결인가요<span class="fh">핵심 뒤에 숨은 근거와 활용</span>';d.appendChild(s);var wrap=document.createElement("div");wrap.className="tx";ps.slice(2).forEach(function(x){wrap.appendChild(x);});d.appendChild(wrap);tx.parentNode.insertBefore(d,tx.nextSibling);}}}if(pg.classList.contains("p5x")){var ex=pg.querySelector(".ex");if(ex&&!ex.closest("details")){var ed=document.createElement("details");ed.className="fold exfold";var es=document.createElement("summary");es.innerHTML='왜 이런 결인가요<span class="fh">다섯 기운, 이런 사람이에요</span>';ed.appendChild(es);ex.parentNode.insertBefore(ed,ex);ed.appendChild(ex);}}if(pg.classList.contains("p6pg")){var p6=pg.querySelector(".p6");if(p6){var blk=[].slice.call(p6.querySelectorAll(":scope > .p6s"));if(blk.length===4){var rd=document.createElement("details");rd.className="fold";var rs=document.createElement("summary");rs.innerHTML='왜 이런 결인가요<span class="fh">근거와 오늘 해볼 것</span>';rd.appendChild(rs);var rb=document.createElement("div");rb.className="foldbody";var h0=blk[0].querySelector("h4");if(h0&&h0.textContent.trim()==="왜 이런 결인가요")h0.style.display="none";rb.appendChild(blk[0]);rb.appendChild(blk[3]);rd.appendChild(rb);var p6r=p6.querySelector(".p6r");if(p6r)p6.insertBefore(rd,p6r);else p6.appendChild(rd);}}}var gls=[].slice.call(pg.querySelectorAll(".gl"));gls.forEach(function(gl){if(gl.classList.contains("when-gl"))return;if(gl.closest("details"))return;var fd=document.createElement("details");fd.className="fold glfold";var fs=document.createElement("summary");fs.innerHTML='이 쪽에 쓴 용어<span class="fh">어려운 말만 짚어요</span>';fd.appendChild(fs);gl.parentNode.insertBefore(fd,gl);fd.appendChild(gl);});});}catch(e){}}
+function tonePass(){try{var strip=m("strip");if(!strip)return;var pgAll=[].slice.call(strip.querySelectorAll(":scope > .pg"));pgAll.forEach(function(pg){if(pg.classList.contains("fl")&&!pg.classList.contains("wj")&&!pg.querySelector(".fold")){var tx=pg.querySelector(".tx");if(tx){var ps=[].slice.call(tx.children).filter(function(n){return n.tagName==="P";});if(ps.length>2){var d=document.createElement("details");d.className="fold";var s=document.createElement("summary");s.innerHTML='<span class="fold-t">왜 이런 결인가요</span><span class="fh">핵심 뒤에 숨은 근거와 활용</span>';d.appendChild(s);var wrap=document.createElement("div");wrap.className="tx";ps.slice(2).forEach(function(x){wrap.appendChild(x);});d.appendChild(wrap);tx.parentNode.insertBefore(d,tx.nextSibling);}}}if(pg.classList.contains("p5x")){var ex=pg.querySelector(".ex");if(ex&&!ex.closest("details")){var ed=document.createElement("details");ed.className="fold exfold";var es=document.createElement("summary");es.innerHTML='<span class="fold-t">왜 이런 결인가요</span><span class="fh">다섯 기운, 이런 사람이에요</span>';ed.appendChild(es);ex.parentNode.insertBefore(ed,ex);ed.appendChild(ex);}}if(pg.classList.contains("p6pg")){var p6=pg.querySelector(".p6");if(p6){var blk=[].slice.call(p6.querySelectorAll(":scope > .p6s"));if(blk.length===4){var rd=document.createElement("details");rd.className="fold";var rs=document.createElement("summary");rs.innerHTML='<span class="fold-t">왜 이런 결인가요</span><span class="fh">근거와 오늘 해볼 것</span>';rd.appendChild(rs);var rb=document.createElement("div");rb.className="foldbody";var h0=blk[0].querySelector("h4");if(h0&&h0.textContent.trim()==="왜 이런 결인가요")h0.style.display="none";rb.appendChild(blk[0]);rb.appendChild(blk[3]);rd.appendChild(rb);var p6r=p6.querySelector(".p6r");if(p6r)p6.insertBefore(rd,p6r);else p6.appendChild(rd);}}}var gls=[].slice.call(pg.querySelectorAll(".gl"));gls.forEach(function(gl){if(gl.classList.contains("when-gl"))return;if(gl.closest("details"))return;var fd=document.createElement("details");fd.className="fold glfold";var fs=document.createElement("summary");fs.innerHTML='<span class="fold-t">이 쪽에 쓴 용어</span><span class="fh">어려운 말만 짚어요</span>';fd.appendChild(fs);gl.parentNode.insertBefore(fd,gl);fd.appendChild(gl);});});}catch(e){}}
 function teaserHtml(){try{if(!pjY||!pjY.length||!pjX||!pjWorst)return "";
 var bars=pjY.map(function(mm){var V=pjVerdict(mm);var cc=V.tone==="up"?"hi":(V.tone==="rest"?"low":"mid");var hh=V.tone==="up"?100:(V.tone==="rest"?34:64);return '<i class="'+cc+'" style="height:'+hh+'%"></i>';}).join("");
 var reasons=(pjWorst.why&&pjWorst.why.length)?pjWorst.why.map(function(x){x=String(x).trim();if(!/[.!?…]$/.test(x))x+=".";return x;}):["기운이 잠시 약해지는 달이에요."];var full=reasons.join(" ");

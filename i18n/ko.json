@@ -725,6 +725,58 @@
      "prev_baby_5",
      "나는 이런 부모"
     ]
+   ],
+   "wealth": [
+    [
+     "prev_wealth_0",
+     "내 돈의 그릇"
+    ],
+    [
+     "prev_wealth_1",
+     "돈이 들어오는 길"
+    ],
+    [
+     "prev_wealth_2",
+     "새는 때와 막는 법"
+    ],
+    [
+     "prev_wealth_3",
+     "열두 달 돈의 흐름"
+    ],
+    [
+     "prev_wealth_4",
+     "내 돈의 근거"
+    ],
+    [
+     "prev_wealth_5",
+     "앞으로 다섯 해"
+    ]
+   ],
+   "relation": [
+    [
+     "prev_relation_0",
+     "곁의 사람과의 결"
+    ],
+    [
+     "prev_relation_1",
+     "사람 사이의 내 자리"
+    ],
+    [
+     "prev_relation_2",
+     "잘 맞는 결, 부딪히는 결"
+    ],
+    [
+     "prev_relation_3",
+     "귀인이 닿는 때"
+    ],
+    [
+     "prev_relation_4",
+     "열두 달 관계의 흐름"
+    ],
+    [
+     "prev_relation_5",
+     "앞으로 다섯 해"
+    ]
    ]
   },
   "teaser": {

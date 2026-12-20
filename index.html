@@ -1786,6 +1786,8 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .mz-col.up .mz-track i{background:linear-gradient(180deg,#ffe7b0,#f4cd88 62%,#d9a94f)}
 .mz-col.keep .mz-track i{background:#7d624d}
 .mz-col.rest .mz-track i{background:#6e2738}
+.mz-col.nl .mz-track i{background:linear-gradient(180deg,#c8b49a,#8f7d68);opacity:.42;filter:blur(1.4px) saturate(.6)}
+.mz-col.nl .mz-mo{color:#b3a59d}
 .mz-mo{margin:6px 0 0;font-size:9.5px;line-height:1.1;color:#bfaea6;letter-spacing:-.04em;white-space:nowrap}
 .mz-col.up .mz-mo{color:#e9d2a0}
 .mz-leg{margin:8px 0 0;font-size:10.5px;line-height:1.45;color:#a99b95;text-align:center}
@@ -1874,9 +1876,9 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 <h2 class="sec-h">이런 결과를 받아요</h2>
 <p class="sec-s">실제 무료 결과 화면이에요. 초롱 카드부터 명식표까지 옆으로 넘겨 보세요.</p>
 <div class="samp-grid">
-<figure><img src="img/sample_card.jpg?v=20261220d" alt="2쪽 초롱 카드 예시"><figcaption><b>2쪽 · 초롱 카드</b> 여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)<span>무료 8쪽에 수록</span></figcaption></figure>
-<figure><img src="img/sample_ilgan.jpg?v=20261220d" alt="3쪽 타고난 나는 일간 물상 예시"><figcaption><b>3쪽 · 타고난 나는</b> 일간 물상 그림과 타고난 결 · 남에게 보이는 성격과 강점 · 잘 맞는 일의 힌트<span>무료 8쪽에 수록</span></figcaption></figure>
-<figure><img src="img/sample_mst.jpg?v=20261220d" alt="7쪽 정통 만세력 명식표 예시"><figcaption><b>7쪽 · 정통 만세력 명식표</b> 년→월→일→시 순서 · 십신 · 지장간 · 12운성 · 신살 · 합충 · 조후 · 격국(참고)<span>무료 8쪽에 수록</span></figcaption></figure>
+<figure><img src="img/sample_card.jpg?v=20261220d" alt="2쪽 초롱 카드 예시"><figcaption><b>2쪽 · 초롱 카드</b> 여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)<span>무료 미리보기에 수록</span></figcaption></figure>
+<figure><img src="img/sample_ilgan.jpg?v=20261220d" alt="3쪽 타고난 나는 일간 물상 예시"><figcaption><b>3쪽 · 타고난 나는</b> 일간 물상 그림과 타고난 결 · 남에게 보이는 성격과 강점 · 잘 맞는 일의 힌트<span>무료 미리보기에 수록</span></figcaption></figure>
+<figure><img src="img/sample_mst.jpg?v=20261220d" alt="7쪽 정통 만세력 명식표 예시"><figcaption><b>7쪽 · 정통 만세력 명식표</b> 년→월→일→시 순서 · 십신 · 지장간 · 12운성 · 신살 · 합충 · 조후 · 격국(참고)<span>무료 미리보기에 수록</span></figcaption></figure>
 </div>
 </section>
 <section class="sec" id="basis">
@@ -3062,12 +3064,10 @@ function mzTail(n,w,t,l){
  X+='<section class="pg dk me mz mz11"><div class="glow"></div><div class="mz-wrap"><header><h2>'+P.p11[0]+'</h2></header><p class="mz-line">'+P.p11[1]+'</p>'+mzPane(3,4)+'<button type="button" class="mz-cta" data-mz="19800">19,800원 · 열두 달 + 고민 3개 답 + PDF</button></div></section>';
  // 12쪽
  X+='<section class="pg dk me mz mz12"><div class="glow"></div><div class="mz-wrap"><header><h2>'+P.p12[0]+'</h2></header><p class="mz-line">'+P.p12[1]+'</p>'+mzPane(5,5)+'<p class="mz-more">아래로 내리면 계속 이어져요 ↓</p></div></section>';
- // 13쪽 — 그래프 실루엣(막대 높이·톤 윤곽 유지, 달 이름 ■월·값 가림)
- var cols="";
- if(typeof pjY!=="undefined"&&pjY&&pjY.length===12){
-  cols=pjY.map(function(m,i){var V=pjVerdict(m),hh=V.tone==="up"?100:(V.tone==="rest"?34:64),cl=V.tone==="up"?"up":(V.tone==="rest"?"rest":"keep");
-   return '<div class="mz-col '+cl+'" aria-hidden="true"><div class="mz-track"><i style="height:'+hh+'%"></i></div><span class="mz-mo">■월</span></div>';}).join("");
- }
+ // 13쪽 — 그래프 실루엣(실제 달 점수·순서와 무관한 고정 중립 실루엣: 높이 48~68% 완만 파동, 단일 톤·달 이름 ■월)
+ var NL_H=[54,59,64,66,63,58,53,50,52,57,62,65];
+ var cols=NL_H.map(function(hh){
+  return '<div class="mz-col nl" aria-hidden="true"><div class="mz-track"><i style="height:'+hh+'%"></i></div><span class="mz-mo">■월</span></div>';}).join("");
  X+='<section class="pg dk me mz mz13"><div class="glow"></div><div class="mz-wrap"><header><h2>'+P.p13[0]+'</h2></header><p class="mz-line">'+P.p13[1]+'</p><div class="mz-chart" role="img" aria-label="앞으로 열두 달 월별 흐름 그래프 · 달 이름과 값은 가려 두었어요">'+cols+'</div><p class="mz-leg">금색: 힘이 붙는 세 달 · 갈색: 이어 가기 좋은 달 · 붉은색: 잠시 지키는 달</p><button type="button" class="mz-cta" data-mz="990">990원 · 가장 밝은 달 1개 열기</button></div></section>';
  // 14쪽 — 달 칩(■월·상태 칩만, 근거·할 일은 가림)
  var rows="";

@@ -24,15 +24,15 @@
   },
   "common": {
     "brand": "팔자결",
-    "brand_tagline": "여덟 글자로 그 '때'를 짚어 드리는 결",
+    "brand_tagline": "여덟 글자로 그대의 '때'를 짚어 드려요",
     "back_aria": "뒤로",
     "coming_soon": "준비 중이에요",
-    "loading_image_fallback": "비슷한 그림이에요. 맞는 그림은 준비 중이에요",
+    "loading_image_fallback": "그림은 분위기를 담은 예시예요",
     "scroll_hint": "아래로 내리시면 이어져요",
     "save_poca": "내 초롱 카드 간직하기",
     "copy_link": "친구에게 초롱 건네기",
     "copy_done": "초롱을 건넬 주소를 복사했어요 · 친구에게 보내 보세요",
-    "copy_manual": "주소창의 주소를 복사해 주세요",
+    "copy_manual": "자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.",
     "copy_text": "팔자결에서 내 초롱 카드를 봤어요 — {image} · {url}",
     "poca_done": "한지 명식 쪽지를 간직했어요 — 이미지 파일을 확인해 보세요",
     "poca_fail": "한지 명식 쪽지 간직하기를 준비하지 못했어요",
@@ -49,11 +49,11 @@
     "aria": "팔자결 소개",
     "eyebrow": "24절기 정통 만세력 · 내 사주 풀이",
     "title": "그대가 태어난 날의 여덟 글자,<br>그 안에 그대의 <em>때</em>가<br>적혀 있어요",
-    "sub": "무료로 내 사주와 타고난 결, 가까워지는 계절까지 먼저 보여 드려요. 달 안의 흐름과 대처법, 궁금한 질문의 답은 유료 풀이에서 열려요.",
+    "sub": "무료로 내 사주와 타고난 결, 열두 달 흐름을 먼저 보여 드려요.",
     "free_label": "무료 15쪽",
     "free_desc": "명식표 · 일간 풀이 · 타고난 결 · 열두 달 흐름",
     "paid_label": "유료",
-    "paid_desc": "달 안의 흐름과 대처법 · 질문 답",
+    "paid_desc": "달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
     "trust": [
       "가입·카드 등록 없이 바로 펼쳐 보기"
     ],
@@ -125,7 +125,7 @@
       ]
     },
     "footer": {
-      "brand_tag": "여덟 글자로 그 '때'를 짚어 드리는 결",
+      "brand_tag": "여덟 글자로 그대의 '때'를 짚어 드려요",
       "biz_name": "상호 팔자결",
       "biz_note": "",
       "links": {
@@ -186,7 +186,7 @@
       "year": "년",
       "month": "월",
       "day": "일",
-      "leap": "윤달에 태어났습니다",
+      "leap": "윤달에 태어났어요",
       "time_label": "태어난 시각",
       "gender_label": "성별",
       "female": "여성",
@@ -199,16 +199,15 @@
       "cta": "무료로 내 여덟 글자 펼치기",
       "cta_sub": "",
       "foot": "<b>가입·카드 등록 없이 바로 펼쳐 보기</b>",
-      "time_hint": "눌러서 시계로 고르세요 · 비워 두시면 태어난 시간을 확인할 수 없어요.",
-      "leap_hint": "음력이 윤달이면 '윤달에 태어났습니다'도 체크해 주세요",
+      "time_hint": "눌러서 시계로 고르세요 · 비워 두시면 시각 없이 여섯 글자로 읽어 드려요. 시각까지 알면 더 세밀해져요.",
+      "leap_hint": "음력이 윤달이면 '윤달에 태어났어요'도 체크해 주세요",
       "gender_hint": "대운과 기운을 읽는 기준이에요",
-      "partner_gender_hint": "인연의 별을 읽을 쪽이에요",
-      "time_assure": "시간을 모르셔도 괜찮아요. 다만 태어난 시각까지 알면 더 세밀하게 읽어 드릴 수 있어요."
+      "partner_gender_hint": "인연의 별을 읽을 쪽이에요"
     },
     "errors": {
       "year_range": "1921년부터 2026년 사이의 생년월일을 넣어 주세요.",
-      "lunar_limit": "음력은 2025년까지 계산할 수 있어요. 양력으로 넣어 주세요.",
-      "lunar_invalid": "그 해에 없는 음력 날짜예요. 윤달 표시와 날짜를 한 번 더 확인해 주세요.",
+      "lunar_limit": "음력은 2025년까지 바꿔 드려요. 그 뒤 날짜는 양력으로 넣어 주세요.",
+      "lunar_invalid": "그해에는 없는 음력 날짜예요. 윤달 여부와 날짜를 한 번 더 봐 주세요.",
       "date_invalid": "달력에 없는 날짜예요. 한 번 더 확인해 주세요.",
       "time_required": "태어난 시각을 넣어 주시거나 '태어난 시각을 몰라요'를 체크해 주세요.",
       "date_required": "년, 월, 일을 모두 적어 주세요.",
@@ -222,7 +221,7 @@
     "state_label": "지금 상태",
     "state_hint": "선택 · 안 고르셔도 괜찮아요",
     "partner_birth_summary": "그분 생일을 안다면 (선택)",
-    "partner_birth_hint": "몰라도 괜찮아요 · 비워 두셔도 돼요",
+    "partner_birth_hint": "모르셔도 괜찮아요 · 비워 두셔도 돼요",
     "pregnancy_label": "임신 중이라면",
     "pregnancy_hint": "하나만 아셔도 돼요 · 선택",
     "weeks_label": "지금 주수",
@@ -238,7 +237,7 @@
       "due_invalid": "출산 예정일을 다시 확인해 주세요.",
       "weeks_range": "주수는 1에서 42 사이로 적어 주세요.",
       "weeks_invalid": "주수를 다시 확인해 주세요.",
-      "partner_birth_invalid": "그분 생일을 다시 확인해 주세요. 몰라도 비워 두셔도 돼요."
+      "partner_birth_invalid": "그분 생일을 다시 확인해 주세요. 모르시면 비워 두셔도 돼요."
     },
     "loading": {
       "say_prefix": "{name}님의 ",
@@ -351,7 +350,7 @@
       "page_five2_ld": "그런데 일간 하나로는 다 알 수 없어요. {eight} 전체에 다섯 기운이 얼마나 들었는지도 같이 봐야 해요.",
       "page_manifest_title": "만세력 명식표",
       "page_manifest_sub4": "절기 시각과 지장간까지 반영한 정통 원국표예요",
-      "page_manifest_sub6": "정통 원국표예요 · 태어난 시각 미입력(해·달·날 여섯 글자 기준)",
+      "page_manifest_sub6": "정통 원국표예요 · 태어난 시각 없이 해·달·날 여섯 글자로 봤어요",
       "page_p6": {
         "love": "사랑할 때 나는",
         "work": "일할 때 나는",
@@ -492,7 +491,7 @@
       "day_master_label": "일간",
       "day_master_short": "일간",
       "health_note": "의학적 진단이나 성별 확인이 아니며 초음파와 검사를 대신하지 않아요. 출혈, 복통 같은 이상이 있으면 산부인과 전문의와 상담하세요.",
-      "time_unknown_short": "시간 미입력"
+      "time_unknown_short": "시각 없음"
     },
     "status": {
       "wake": "초롱에 불이 들어왔어요. 그대의 {eight}예요",
@@ -535,7 +534,7 @@
       "chart_title8": "여덟 글자 오행 배치",
       "chart_title6": "여섯 글자 오행 배치",
       "chart_caption8": "여덟 글자를 천간·지지로 나눠 오행 색으로 놓았어요",
-      "chart_caption6": "태어난 시각을 몰라 여섯 글자만 놓았어요",
+      "chart_caption6": "태어난 시각 없이 해·달·날 여섯 글자로 봤어요",
       "balance_title": "다섯 기운 균형",
       "balance_caption": "지장간까지 더한 다섯 기운 개수예요 · 합이 8보다 클 수 있어요",
       "good_energy": "곁에 두면 좋은 기운",
@@ -638,7 +637,7 @@
     "state_now": "지금 상태 · {state}",
     "paid_follow_title": "유료에서 이어서 답할 질문",
     "paid_follow_note": "유료 풀이의 ‘내 질문에 대한 따로 쓴 답변’에서 이어서 드려요.",
-    "preview_title": "결제하면 이런 걸 보여 드려요 (예시)",
+    "preview_title": "유료 풀이에서는 이런 내용을 받아요 (예시)",
     "preview_swipe": "← 카드를 옆으로 넘겨 보세요 →",
     "locked_list": {
       "first_rank_days": "가장 힘이 붙는 달 안에서 힘이 실리기 쉬운 날 5일(참고): ■■일, ■■일, ■■일, ■■일, ■■일",

@@ -1392,24 +1392,28 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
  .gtp .gtsub{font-size:9.6px}
 }
 
-/* ===== 2026-12-20 fix31: 오늘 바로 보는 결 — 무료 진입 금빛 강조 연출 ===== */
+/* ===== 2026-12-20 fix31: 오늘 바로 보는 결 — 무료 진입 금빛 강조 연출 =====
+   fix33: 금빛 광택 스윕·호흡광·강조 테두리는 '오늘 하루 내 결'(gqtoday) 카드에만 →
+   꿈해석(gqdream) 카드는 차분한 기본/약한 테두리로 낮춰 대비를 분명히 */
 .gsec-free .gtitle{background:linear-gradient(100deg,#f4cd88 0,#fff3d1 28%,#ffe3ac 50%,#fff3d1 72%,#f4cd88 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:gqTitle 6s linear infinite}
-.gq.gqfree button{border-color:#f4cd88b3;background:linear-gradient(180deg,#1f284bfa 0,#141c37fb 52%,#0e152cfc 100%);box-shadow:0 0 0 1px #f4cd8845,0 6px 22px -10px #f4cd8878,inset 0 1px 0 #f4cd8838;animation:gqBreath 3.6s ease-in-out infinite}
-.gq.gqfree button:nth-child(2){animation-delay:-1.5s}
-.gq.gqfree button::before{content:"";position:absolute;top:-30%;bottom:-30%;left:-62%;width:52%;background:linear-gradient(100deg,#f4cd8800 0,#ffe9b55c 34%,#fff7e0d6 50%,#ffe9b55c 66%,#f4cd8800 100%);transform:translateX(0) skewX(-18deg);pointer-events:none;mix-blend-mode:screen;animation:gqSweep 4.4s cubic-bezier(.45,.05,.35,1) infinite}
-.gq.gqfree button:nth-child(2)::before{animation-delay:.6s}
-.gq.gqfree .gqbdg{background:linear-gradient(100deg,#e7b257 0,#f4cd88 26%,#fff6d8 48%,#f4cd88 70%,#e7b257 100%);background-size:220% 100%;box-shadow:0 0 0 1px #fff2cc99,0 0 12px #f4cd8899;animation:gqBadge 3.2s ease-in-out infinite}
-.gq.gqfree button:nth-child(2) .gqbdg{animation-delay:-1.1s}
+.gq.gqfree .gqtoday{border-color:#f4cd88b3;background:linear-gradient(180deg,#1f284bfa 0,#141c37fb 52%,#0e152cfc 100%);box-shadow:0 0 0 1px #f4cd8845,0 6px 22px -10px #f4cd8878,inset 0 1px 0 #f4cd8838;animation:gqBreath 3.6s ease-in-out infinite}
+.gq.gqfree .gqtoday::before{content:"";position:absolute;top:-30%;bottom:-30%;left:-62%;width:52%;background:linear-gradient(100deg,#f4cd8800 0,#ffe9b55c 34%,#fff7e0d6 50%,#ffe9b55c 66%,#f4cd8800 100%);transform:translateX(0) skewX(-18deg);pointer-events:none;mix-blend-mode:screen;animation:gqSweep 4.4s cubic-bezier(.45,.05,.35,1) infinite}
+.gq.gqfree .gqtoday .gqbdg{background:linear-gradient(100deg,#e7b257 0,#f4cd88 26%,#fff6d8 48%,#f4cd88 70%,#e7b257 100%);background-size:220% 100%;box-shadow:0 0 0 1px #fff2cc99,0 0 12px #f4cd8899;animation:gqBadge 3.2s ease-in-out infinite}
+.gq.gqfree .gqdream{border-color:#f4cd8838;background:linear-gradient(180deg,#171d36f2 0,#0c1224f7 100%);box-shadow:inset 0 1px 0 #ffffff10}
+.gq.gqfree .gqdream::after{display:none}
+.gq.gqfree .gqdream .gqic{color:#c9b6a4}
+.gq.gqfree .gqdream .gqbdg{background:#f4cd8824;color:#e5bf87;box-shadow:inset 0 0 0 1px #f4cd8866}
+.gq.gqfree .gqdream:hover{border-color:#f4cd8873}
 @keyframes gqSweep{0%{transform:translateX(0) skewX(-18deg)}62%,100%{transform:translateX(430%) skewX(-18deg)}}
 @keyframes gqBreath{0%,100%{box-shadow:0 0 0 1px #f4cd8840,0 6px 20px -10px #f4cd8870,inset 0 1px 0 #f4cd8833}50%{box-shadow:0 0 0 1px #f4cd8880,0 8px 26px -8px #f4cd88ad,inset 0 1px 0 #f4cd8855}}
 @keyframes gqBadge{0%,100%{background-position:100% 0;box-shadow:0 0 0 1px #fff2cc88,0 0 8px #f4cd8873}50%{background-position:0 0;box-shadow:0 0 0 1px #fff2ccdd,0 0 15px #f4cd88cc}}
 @keyframes gqTitle{0%{background-position:120% 0}100%{background-position:-120% 0}}
 @media(prefers-reduced-motion:reduce){
- .gsec-free .gtitle,.gq.gqfree button,.gq.gqfree .gqbdg{animation:none !important}
- .gq.gqfree button::before{display:none}
+ .gsec-free .gtitle,.gq.gqfree .gqtoday,.gq.gqfree .gqtoday .gqbdg{animation:none !important}
+ .gq.gqfree .gqtoday::before{display:none}
  .gsec-free .gtitle{-webkit-text-fill-color:#ffe3ac;color:#ffe3ac;background:none}
- .gq.gqfree button{border-color:#f4cd88b3;box-shadow:0 0 0 1px #f4cd8855,0 6px 20px -10px #f4cd8880,inset 0 1px 0 #f4cd8833}
- .gq.gqfree .gqbdg{background:#f4cd88;box-shadow:0 0 0 1px #fff2ccaa,0 0 10px #f4cd8899}
+ .gq.gqfree .gqtoday{border-color:#f4cd88b3;box-shadow:0 0 0 1px #f4cd8855,0 6px 20px -10px #f4cd8880,inset 0 1px 0 #f4cd8833}
+ .gq.gqfree .gqtoday .gqbdg{background:#f4cd88;box-shadow:0 0 0 1px #fff2ccaa,0 0 10px #f4cd8899}
 }
 
 /* ===== 2026-12-20 fix25: 뮤즈 fix23 재검수 11건 + 스티어링 3건 ===== */
@@ -1879,8 +1883,8 @@ const _e=ie("lantern_end")?"lantern_end":"guide_close";xe+=he(_e,"baby"===n&&2==
  <div class="gsec gsec-free">
   <div class="ghead"><span class="gtitle">오늘 바로 보는 결</span><span class="gsub">오늘 하루 가볍게</span></div>
   <div class="gq gqfree">
-   <button type="button" data-ovl="today" aria-label="오늘의 운세 무료로 보기"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M10.1 1.6a6.5 6.5 0 1 0 4.3 11.1A5.4 5.4 0 0 1 10.1 1.6Z"/></svg></i> 오늘의 운세</span><em class="gqbdg">무료</em></span><b>오늘 하루 내 결</b><span class="gqs">생년월일로 오늘 일진과 내 일간을 봐요 (시각은 선택)</span></button>
-   <button type="button" data-ovl="dream" aria-label="꿈해석 · 핵심 무료 + 990원 심화"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 1c.5 3.5 1.5 4.5 5 5-3.5.5-4.5 1.5-5 5-.5-3.5-1.5-4.5-5-5 3.5-.5 4.5-1.5 5-5Z"/></svg></i> 꿈해석</span><em class="gqbdg">핵심 무료</em></span><b>꿈 한 장 풀이</b><span class="gqs">꾼 꿈을 적으면 한 장으로 풀어 드려요 · 더 깊게는 990원</span></button>
+   <button type="button" class="gqtoday" data-ovl="today" aria-label="오늘의 운세 무료로 보기"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M10.1 1.6a6.5 6.5 0 1 0 4.3 11.1A5.4 5.4 0 0 1 10.1 1.6Z"/></svg></i> 오늘의 운세</span><em class="gqbdg">무료</em></span><b>오늘 하루 내 결</b><span class="gqs">생년월일로 오늘 일진과 내 일간을 봐요 (시각은 선택)</span></button>
+   <button type="button" class="gqdream" data-ovl="dream" aria-label="꿈해석 · 무료 + 990원 심화"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 1c.5 3.5 1.5 4.5 5 5-3.5.5-4.5 1.5-5 5-.5-3.5-1.5-4.5-5-5 3.5-.5 4.5-1.5 5-5Z"/></svg></i> 꿈해석</span><em class="gqbdg">무료</em></span><b>꿈 한 장 풀이</b><span class="gqs">꾼 꿈을 적으면 한 장으로 풀어 드려요 · 더 깊게는 990원</span></button>
   </div>
  </div>
  <div class="gsec">
@@ -3053,7 +3057,7 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     if(usedOv)lun=!!ovBirth.lunar;
     var leapChk=usedOv?!!ovBirth.leap:!!(m('xk')&&m('xk').checked);
     ovBody.innerHTML='<div class="dr-wrap">'
-      +'<p class="ov-eb">꿈해석 · 핵심 무료 + 990원 심화</p>'
+      +'<p class="ov-eb">꿈해석 · 무료 + 990원 심화</p>'
       +'<h2 class="ov-h2">어떤 꿈을 꾸셨나요?</h2>'
       +'<p class="ov-sub">꾼 꿈을 편하게 적어 주시면 핵심은 무료로, 더 깊게는 990원 심화로 풀어 드려요. 마음에 남은 장면 하나면 충분해요.</p>'
       +'<div class="ov-card">'

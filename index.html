@@ -909,9 +909,9 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 #strip .pg .fold>summary::-webkit-details-marker{display:none}
 #strip .pg .fold>summary .fold-t{grid-area:t;min-width:0;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--ebc);white-space:nowrap}
 #strip .pg .fold>summary .fh{grid-area:fh;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-left:0;font-weight:500;font-size:11.5px;letter-spacing:.01em;color:#b9a29c}
-#strip .pg .fold>summary::after{grid-area:p;content:"펼쳐 보기 ▾";justify-self:end;align-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border:1px solid #f4cd8899;border-radius:999px;background:#f4cd881f;color:#f4cd88;font-family:"Gothic A1","Noto Sans KR","Noto Sans CJK KR",sans-serif;font-size:13px;font-weight:700;line-height:1.1;letter-spacing:.01em;white-space:nowrap;transition:background .15s,border-color .15s}
+#strip .pg .fold>summary::after{grid-area:p;content:"펼쳐 보기";justify-self:end;align-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border:1px solid #f4cd8899;border-radius:999px;background:#f4cd881f;color:#f4cd88;font-family:"Gothic A1","Noto Sans KR","Noto Sans CJK KR",sans-serif;font-size:13px;font-weight:700;line-height:1.1;letter-spacing:.01em;white-space:nowrap;transition:background .15s,border-color .15s}
 #strip .pg .fold[open]>summary{border-color:#f4cd8873;background:#f4cd8814}
-#strip .pg .fold[open]>summary::after{content:"접기 ▴";border-color:#f4cd88c4;background:#f4cd8829}
+#strip .pg .fold[open]>summary::after{content:"접기";border-color:#f4cd88c4;background:#f4cd8829}
 #strip .pg .fold>summary:hover{border-color:#f4cd8873}
 #strip .pg .fold>*:not(summary){margin-top:10px}
 
@@ -1176,8 +1176,8 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .qopt{margin:10px 0 2px;border:1px solid #ffffff1f;border-radius:12px;background:#ffffff08;padding:0 12px}
 .qopt>summary{list-style:none;cursor:pointer;padding:11px 0;font-size:14px;font-weight:700;color:#f4cd88;text-align:center}
 .qopt>summary::-webkit-details-marker{display:none}
-.qopt>summary::after{content:" ▾";font-size:11px;opacity:.8}
-.qopt[open]>summary::after{content:" ▴"}
+.qopt>summary::after{content:"";font-size:11px;opacity:.8}
+.qopt[open]>summary::after{content:""}
 .qopt .dg{margin-top:2px}
 .qopt .qhint{margin:8px 0 10px}
 .qopt .qlab{margin:12px 0 6px}
@@ -1379,8 +1379,8 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .nextact .gh.pri{border-color:#f4cd88a6;color:#f4cd88}
 .mstd summary{cursor:pointer;list-style:none;color:#e5bf87;font-weight:700;font-size:12.5px;line-height:1.55}
 .mstd summary::-webkit-details-marker{display:none}
-.mstd summary:before{content:"▸ ";font-size:11px}
-.mstd[open] summary:before{content:"▾ "}
+.mstd summary:before{content:"";font-size:11px}
+.mstd[open] summary:before{content:""}
 .mstd p{margin:4px 0 0;font-size:12px;line-height:1.55;color:#d9c9bf}
 .mxr small{font-weight:600;color:#b9a9a1;font-size:10.5px}
 .ov-two label .ovhint{font-size:10.5px;line-height:1.4;color:#a99b95}

@@ -36,7 +36,7 @@
 })();
 </script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap">
 <style>:root{color-scheme:dark;--e0:#3fa37c;--e1:#e0405a;--e2:#e0a52e;--e3:#cfd6e4;--e4:#5b83d6}*{box-sizing:border-box;min-width:0}html{background:#05070f}body{margin:0;background:#05070f;color:#f7ece4;font:17px/1.6 "Gothic A1","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-x:clip}h1,h2,h3,p,dl,dd,ul,ol,figure{margin:0}button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
 .han{font-family:"Noto Serif KR","Noto Serif CJK KR",serif}
 #result{background:#070a14;padding:0}#strip{width:390px;margin:auto}.pg{position:relative;width:390px;height:693px;overflow:hidden;background:#090d19;color:#f7ece4;break-after:page;break-inside:avoid}.pg:last-child{break-after:auto}.pg>*{position:absolute}.pg>img{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
@@ -1965,6 +1965,127 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 /* ===== 2026-12-21 fix49: 오늘의 운세 결과 진입 시 상단 가림 방지 ===== */
 .td-wrap.td-done>.ov-eb,.td-wrap.td-done>.ov-h2,.td-wrap.td-done>.ov-sub,.td-wrap.td-done>.ov-card{display:none}
 .td-again{display:flex;width:fit-content;align-items:center;justify-content:center;margin:14px auto 0;min-height:42px;padding:8px 16px;border:1px solid #ffffff2e;border-radius:999px;background:#0b1020cc;color:#e5bf87;font-size:12.5px;font-weight:700;cursor:pointer}
+
+/* ===== 2026-12-21 fix50: 오늘의 운세 1페이지 풀 구성 · 꿈해석 키워드/감정칩 + 뮤즈 타이포 4원칙 + PC 히어로 2열 ===== */
+.ov-hint2{margin:5px 0 0;font-size:11px;line-height:1.55;color:#a99b95}
+/* 타이포 4원칙: 본문 400·행간 1.75 안팎, 문단 간격 한 줄, 제목-본문 1.5배, 명조는 포인트만 */
+.td-full{padding:18px 17px 16px}
+.td-head{font-size:12px;font-weight:600;line-height:1.55;letter-spacing:.01em;color:#b9a8a0;margin:0 0 8px}
+.td-bandday{margin:0 0 12px;padding:12px 13px;border:1px solid #f4cd8866;border-radius:13px;background:linear-gradient(180deg,#f4cd881c,#f4cd8808);font:600 14px/1.75 "Noto Serif KR",serif;color:#faefdf;word-break:keep-all}
+.td-band{display:flex;gap:8px;align-items:flex-start;margin:0 0 14px;padding:9px 11px;border:1px solid #ffffff17;border-radius:13px;background:#070a1473}
+.td-bandchip{flex:none;font-size:10.5px;line-height:1.5;font-weight:700;color:#e5bf87;background:#f4cd8821;border:1px solid #f4cd8866;border-radius:999px;padding:1px 9px}
+.td-band p{margin:0;font-size:12.4px;font-weight:400;line-height:1.72;color:#cfbeb7;word-break:keep-all}
+.td-full .td-title{font:700 28px/1.42 "Noto Serif KR",serif;letter-spacing:-.01em;margin:0 0 24px}
+.td-total{margin:0 0 18px;padding:13px 13px 0;border-radius:14px;border:1px solid #ffffff1c;background:#070a1473}
+.td-total p{margin:0 0 14px;font-size:13.6px;font-weight:400;line-height:1.76;color:#e9ddd6;word-break:keep-all}
+.td-full .td-cols{gap:10px;margin:0 0 8px;align-items:stretch}
+.td-full .td-box{display:flex;flex-direction:column;padding:13px 13px 14px}
+.td-full .td-box p{margin:0 0 14px;font-size:10.8px;font-weight:800;letter-spacing:.07em}
+.td-full .td-box ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.td-full .td-box li{position:relative;padding:0 0 0 12px;font-size:13.2px;line-height:1.65;font-weight:400;color:#f3e8e1;word-break:keep-all}
+.td-full .td-box li::before{content:"";position:absolute;left:1px;top:9px;width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.7}/* 챙길 것 / 피할 것 3줄판(DF_GC) — 첫 줄(제목 줄)만 명조 700, 나머지 두 줄 400 */
+.td-full .td-box .td-gc b{display:block;margin:0 0 9px;font:700 14.5px/1.5 "Noto Serif KR",serif;letter-spacing:-.005em;color:#fff8f0;word-break:keep-all}
+.td-full .td-box .td-gc p{margin:0 0 12px;font-size:12.7px;font-weight:400;line-height:1.7;color:#e6d9d2;word-break:keep-all}
+.td-full .td-box .td-gc p:last-child{margin-bottom:0}
+.td-secs{margin:4px 0 0}
+.td-sec{padding:16px 0 8px;border-top:1px solid #ffffff17}
+.td-sec:first-child{border-top:0;padding-top:6px}
+.td-sec h4{margin:0 0 22px;font:700 14px/1.4 "Noto Serif KR",serif;letter-spacing:.02em;color:#f4cd88}
+.td-sec p{margin:0 0 14px;font-size:13.3px;font-weight:400;line-height:1.76;color:#e6d9d2;word-break:keep-all}
+.td-sec p:last-child{margin-bottom:6px}
+.td-flow{margin:14px 0 0;padding:14px 13px 8px;border-radius:14px;border:1px solid #ffffff1c;background:#070a1473}
+.td-flow h4{margin:0 0 22px;font:700 14px/1.4 "Noto Serif KR",serif;letter-spacing:.02em;color:#f4cd88}
+.td-fl{display:grid;grid-template-columns:42px 1fr;gap:9px;align-items:baseline;padding:7px 0;border-top:1px dashed #ffffff17}
+.td-fl:first-of-type{border-top:0;padding-top:0}
+.td-fl span{font-size:11.5px;line-height:1.6;font-weight:700;color:#d9b67f}
+.td-fl p{margin:0;font-size:13.1px;font-weight:400;line-height:1.74;color:#e6d9d2;word-break:keep-all}
+.td-mini{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 0}
+.td-mini>div{padding:12px 13px;border-radius:13px;border:1px solid #ffffff1c;background:#070a1473}
+.td-mini span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;color:#d9b67f;margin:0 0 9px}
+.td-mini b{display:block;font-size:13.2px;font-weight:400;line-height:1.66;color:#f0e5de;word-break:keep-all}
+.td-mini .td-wordv{font:700 14.5px/1.6 "Noto Serif KR",serif;color:#fff8f0}
+.td-tom{margin:10px 0 0;padding:12px 13px;border-radius:13px;border:1px solid #ffffff1c;background:#070a1473}
+.td-tom span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;color:#d9b67f;margin:0 0 9px}
+.td-tom p{margin:0;font-size:13.1px;font-weight:400;line-height:1.74;color:#e6d9d2;word-break:keep-all}
+.td-cta{margin:14px 0 0;padding:14px 14px 15px;border-radius:16px;border:1px solid #f4cd8899;background:linear-gradient(180deg,#3a1428 0,#1b1024 60%,#0b1020 100%);box-shadow:inset 0 1px 0 #ffffff26}
+.td-cta h4{margin:0 0 22px;font:700 17px/1.5 "Noto Serif KR",serif;color:#fff8f0}
+.td-cta p{margin:0 0 14px;font-size:12.6px;font-weight:400;line-height:1.76;color:#d9c9c0;word-break:keep-all}
+.td-cta .main{margin-top:0}
+.td-free{display:block;width:100%;min-height:48px;margin-top:8px;border:1px solid #f4cd8877;border-radius:13px;background:#0b1020cc;color:#f4cd88;font-size:14px;font-weight:700;cursor:pointer}
+.td-why{margin:16px 0 0;padding-top:11px;border-top:1px solid #ffffff14;font-size:11.2px;line-height:1.7;color:#9c8d86}
+.td-why b{font-family:"Noto Serif KR",serif}
+/* 꿈해석 fix50 */
+.dr-emo button[aria-pressed=true]{background:#f4cd88;color:#2a1607;font-weight:700}
+.dr-full .dr-title{font:700 28px/1.42 "Noto Serif KR",serif;letter-spacing:-.01em;margin:2px 0 24px}
+.dr-lead{font-size:14px;font-weight:400;line-height:1.78;color:#f3e9e2;margin:0 0 16px;padding:12px 13px;border-radius:13px;border:1px solid #f4cd8866;background:#f4cd880f;word-break:keep-all}
+.dr-body p{font-size:13.5px;font-weight:400;line-height:1.78;color:#e6d9d2;margin:0 0 14px;word-break:keep-all}
+.dr-body p:last-child{margin-bottom:0}
+.dr-do{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 0}
+.dr-do>div{padding:12px 13px;border-radius:13px;border:1px solid #ffffff22;background:#070a1480}
+.dr-do b{display:block;margin-bottom:12px;font:700 11.5px/1.4 "Noto Serif KR",serif;letter-spacing:.04em}
+.dr-do .dr-todo{border-color:#f4cd8870;background:#f4cd880f}
+.dr-do .dr-todo b{color:#f4cd88}
+.dr-do .dr-dont{border-color:#c2203c66;background:#c2203c12}
+.dr-do .dr-dont b{color:#f0a4ae}
+.dr-do p{margin:0;font-size:13px;font-weight:400;line-height:1.72;color:#f0e2d8;word-break:keep-all}
+.dr-narrow{margin:16px 0 0;padding:14px 13px 12px;border-radius:15px;border:1px solid #ffffff26;background:#070a1480}
+.dr-narrowhd{margin:0 0 22px;font:700 15px/1.5 "Noto Serif KR",serif;color:#f4cd88}
+.dr-nrow{display:grid;grid-template-columns:36px 1fr;gap:8px;align-items:start;padding:9px 0;border-top:1px dashed #ffffff17}
+.dr-nrow:first-of-type{border-top:0}
+.dr-nrow>span{padding-top:7px;font-size:11px;font-weight:700;color:#d9b67f}
+.dr-nrow .dr-chips{margin:0;gap:6px}
+.dr-netc{margin:6px 0 0;height:42px;font-size:14px}
+.dr-nout{margin:12px 0 0;padding:12px 13px;border-radius:12px;border:1px solid #f4cd8866;background:#f4cd880f}
+.dr-nout p{margin:0 0 14px;font-size:13.2px;font-weight:400;line-height:1.76;color:#f0e5de;word-break:keep-all}
+.dr-nout p:last-child{margin-bottom:0}
+.dr-nout .dr-nstep{border-top:1px dashed #ffffff22;padding-top:8px;color:#f4cd88;font-weight:600}
+.dr-nextbtns{display:grid;gap:8px;margin-top:10px}
+.dr-ny{display:block;width:100%;min-height:48px;border:1px solid #f4cd8877;border-radius:13px;background:#0b1020cc;color:#f4cd88;font-size:14px;font-weight:700;cursor:pointer}
+.dr-freebox{margin:16px 0 0;padding:13px 13px 14px;border-radius:15px;border:1px solid #ffffff26;background:#0b1020cc}
+.dr-freebox p{margin:0 0 12px;font-size:12.6px;font-weight:400;line-height:1.74;color:#d9c9c0;word-break:keep-all}
+.dr-freebox .td-free{margin-top:0}
+.dr-pay{margin-top:16px}
+.dr-pay h3{font-family:"Noto Serif KR",serif;line-height:1.5}
+.dr-pay li{font-weight:400;line-height:1.72}
+.dr-me{line-height:1.74}
+.dr-me b{font-family:"Noto Serif KR",serif}
+/* 신년 결 결과 카드 타이포 정렬 */
+.ny-title{font-family:"Noto Serif KR",Hahmlet,serif;line-height:1.4}
+.ny-overview h3{font-family:"Noto Serif KR",Hahmlet,serif;line-height:1.45;margin-bottom:12px}
+.ny-overview p{font-weight:400;line-height:1.76;margin-bottom:12px}
+.ny-overview p:last-child{margin-bottom:0}
+.ny-bestlb,.ny-bm b{font-family:"Noto Serif KR",Hahmlet,serif}
+.ny-why{font-weight:400;line-height:1.72}
+.ny-row p{font-weight:400;line-height:1.72}
+.ov-h2{font-family:"Noto Serif KR",Hahmlet,serif;line-height:1.42}
+.mjx .mx-g,.td-gz{font-family:"Noto Serif KR",serif}
+/* PC(900px~) 히어로 타이포 + (1100px~) 좌우 2열 밸런스(글 52 : 사진 48, 사진 높이=왼쪽 글 덩어리) */
+@media(min-width:900px){
+ .hcopy h1{font:700 clamp(30px,2.95vw,40px)/1.46 "Noto Serif KR",serif;letter-spacing:-.01em}
+ .hcopy h1 br{display:none}
+ .hsub{font-size:15px;font-weight:400;line-height:1.75}
+ .hval li{font-size:14px;font-weight:400;line-height:1.7}
+ .hsum li{font-size:12.6px;font-weight:400;line-height:1.7;color:#cdbbb2}
+}
+@media(min-width:1100px){
+ #app.landing{grid-template-columns:minmax(0,1.09fr) minmax(0,420px);column-gap:30px;max-width:1240px}
+ #app.landing #hero{display:grid;grid-template-columns:52fr 48fr;column-gap:20px;align-items:stretch;align-self:start}
+ #app.landing #hero .hin{grid-column:1;grid-row:1;height:auto;padding:0;justify-content:center;gap:22px;align-self:stretch}
+ #app.landing #hero .hbgi{grid-column:2;grid-row:1;display:block;position:relative;inset:auto;width:100%;max-width:none;height:100%;min-height:440px;margin:0;border-radius:22px;border:1px solid #e5bf8759;background:#0b1020 url(img/guide_cover.jpg) 50% 16%/cover no-repeat;box-shadow:0 24px 60px #000b}
+ #app.landing #hero .hbgi::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,#05070f00 62%,#05070f59 100%);pointer-events:none}
+ #app.landing #step{max-width:420px}
+ .htop b{font:700 25px/1.2 "Noto Serif KR",serif;letter-spacing:.02em}
+ .hcopy .heyebrow{font:600 12.5px/1.5 "Pretendard Variable",Pretendard,"Gothic A1",sans-serif;letter-spacing:.12em;margin-bottom:10px}
+ .hsub{margin-top:14px}
+ .hval{margin-top:18px;gap:8px}
+ .hcta{margin-top:20px}
+ .hsum{margin-top:20px;gap:9px}
+}
+/* 모바일 첫 화면: 사진 폭을 글 폭과 같게(양옆 20px 동일 여백) */
+@media(max-width:899px){
+ #app.landing #hero .hbgi{left:20px;right:20px;width:auto;border-radius:0 0 22px 22px;background-position:50% 14%}
+}
+@media(max-width:370px){.td-mini{grid-template-columns:1fr}.dr-do{grid-template-columns:1fr}}
 </style></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -2400,7 +2521,7 @@ m("lock").addEventListener("click",e=>{const c=e.target.closest(".pc");if(c){prS
  <div class="gsec gsec-free">
   <div class="ghead"><span class="gtitle">오늘 바로 보는 결</span><span class="gsub">오늘 하루 가볍게</span></div>
   <div class="gq gqfree">
-   <button type="button" class="gqtoday" data-ovl="today" aria-label="오늘의 운세 무료로 보기"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M10.1 1.6a6.5 6.5 0 1 0 4.3 11.1A5.4 5.4 0 0 1 10.1 1.6Z"/></svg></i> 오늘의 운세</span><em class="gqbdg">무료</em></span><b>오늘 하루 내 결</b><span class="gqs">생년월일로 오늘의 결을 봐요 (시각은 선택)</span></button>
+   <button type="button" class="gqtoday" data-ovl="today" aria-label="오늘의 운세 무료로 보기"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M10.1 1.6a6.5 6.5 0 1 0 4.3 11.1A5.4 5.4 0 0 1 10.1 1.6Z"/></svg></i> 오늘의 운세</span><em class="gqbdg">무료</em></span><b>오늘 하루 내 결</b><span class="gqs">생년월일만 넣으면 오늘의 결을 봐요</span></button>
    <button type="button" class="gqnew" data-ovl="newyear" aria-label="2027 신년 결 · 990원"><span class="gqr1"><span class="gqic"><i class="gqi" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 .9l1.5 4.4 4.4 1.5-4.4 1.5L8 12.7 6.5 8.3 2.1 6.8l4.4-1.5z"/></svg></i> 신년운세</span><em class="gqbdg gqprice">990원</em></span><b><span class="gqyr">2027</span> 신년 결</b><span class="gqs">내 여덟 글자로 읽는 새해 흐름과 힘이 붙는 달</span></button>
   </div>
  </div>
@@ -3698,11 +3819,8 @@ addEventListener("scroll",updDock,{passive:!0});addEventListener("resize",updDoc
  addEventListener("keydown",function(){ if(!done) fin(); },{once:true});
 })();
 
-/* ===== daily.js (클로드, 2026-12-20) — 오늘의 운세 문안 ===== */
-// 오늘의 운세(무료 입구) — 오늘 일진 천간 vs 내 일간 → 십신 10가지 × 3종
-// 금지: 돈 액수·단정·확률·성별. 날짜별로 같은 사람에게 같은 문장(시드 = 날짜+일간).
+/* ===== daily.js (클로드, 2026-12-20) — 십신 계산 (fix50: 문안은 daily_full.js로 교체) ===== */
 const DY_STEM='甲乙丙丁戊己庚辛壬癸';
-// 오행 0목1화2토3금4수, 음양 0양1음
 function dyEl(s){return Math.floor(DY_STEM.indexOf(s)/2);}
 function dyYY(s){return DY_STEM.indexOf(s)%2;}
 function dySipsin(me,today){
@@ -3710,57 +3828,307 @@ function dySipsin(me,today){
   const d=(b-a+5)%5; // 0 같음,1 내가 생함,2 내가 극함,3 나를 극함,4 나를 생함
   return [['비견','겁재'],['식신','상관'],['편재','정재'],['편관','정관'],['편인','정인']][d][same?0:1];
 }
-const DAILY={
- '비견':[
-  {t:'나란히 걷는 날',m:'나와 닮은 기운이 들어와 마음이 단단해지는 날이에요. 혼자 끌고 가기보다 뜻이 맞는 사람과 나눠 들면 일이 가벼워져요.',do:'같은 목표를 가진 사람에게 먼저 말 걸기',dont:'내 방식만 고집하기'},
-  {t:'중심이 서는 날',m:'흔들리던 생각이 제자리를 찾기 쉬운 날이에요. 미뤄 둔 결정을 차분히 정리해 보세요.',do:'할 일 세 가지만 적고 하나씩 끝내기',dont:'남과 비교하며 조급해하기'},
-  {t:'내 몫을 챙기는 날',m:'스스로를 돌볼 힘이 생기는 날이에요. 남의 부탁보다 내 일의 순서를 먼저 세워 두면 하루가 덜 지쳐요.',do:'나를 위한 시간 30분 비워 두기',dont:'거절하지 못해 일 떠안기'}],
- '겁재':[
-  {t:'경쟁의 바람이 부는 날',m:'주변과 기운이 부딪히기 쉬운 날이에요. 이기려 하기보다 내 선을 지키는 쪽이 결이 편해요.',do:'중요한 약속은 글로 남기기',dont:'충동적으로 지갑 열기'},
-  {t:'힘을 나누는 날',m:'함께하는 일에서 내 몫이 줄어드는 듯 느껴질 수 있어요. 큰 그림을 보면 나눈 만큼 돌아오는 날이에요.',do:'도움받은 사람에게 고마움 전하기',dont:'서운함을 그 자리에서 터뜨리기'},
-  {t:'속도를 고르는 날',m:'마음이 앞서기 쉬운 날이에요. 한 박자 늦춰 확인하면 실수를 줄일 수 있어요.',do:'보내기 전에 한 번 더 읽기',dont:'남의 말만 듣고 바로 움직이기'}],
- '식신':[
-  {t:'손끝이 풀리는 날',m:'내 안의 재주가 자연스럽게 흘러나오는 날이에요. 만들고 쓰고 요리하는 일에 기운이 잘 실려요.',do:'작은 것 하나 직접 만들어 보기',dont:'하던 일을 중간에 놓기'},
-  {t:'여유가 깃드는 날',m:'마음이 느긋해지고 몸이 편안함을 찾는 날이에요. 잘 먹고 잘 쉬는 것도 오늘의 할 일이에요.',do:'좋아하는 음식 천천히 먹기',dont:'잠을 줄여 가며 버티기'},
-  {t:'말이 부드러워지는 날',m:'내 말이 상대에게 편하게 닿는 날이에요. 미뤄 둔 부탁이나 제안을 꺼내기 좋아요.',do:'고마운 사람에게 짧은 안부 보내기',dont:'농담이 지나치게 길어지기'}],
- '상관':[
-  {t:'생각이 번뜩이는 날',m:'새로운 생각이 잘 떠오르는 날이에요. 다만 말이 날카로워지기 쉬우니 표현은 한 번 다듬어서 꺼내세요.',do:'떠오른 생각을 메모해 두기',dont:'윗사람 앞에서 바로 반박하기'},
-  {t:'틀을 넘는 날',m:'익숙한 방식이 답답하게 느껴질 수 있어요. 작은 범위에서 새 방법을 시험해 보면 좋아요.',do:'평소와 다른 길로 걸어 보기',dont:'규칙을 한꺼번에 깨기'},
-  {t:'표현하고 싶은 날',m:'마음속 말을 꺼내고 싶어지는 날이에요. 글이나 그림처럼 남는 방식으로 풀면 오해가 적어요.',do:'하고 싶은 말을 글로 먼저 써 보기',dont:'감정이 올라온 채로 메시지 보내기'}],
- '편재':[
-  {t:'발이 넓어지는 날',m:'바깥 활동에 기운이 실리는 날이에요. 새 사람, 새 장소에서 뜻밖의 연결이 생기기 쉬워요.',do:'미뤄 둔 연락 하나 하기',dont:'즉흥적으로 큰 결정 내리기'},
-  {t:'흐름이 바쁜 날',m:'여러 일이 한꺼번에 움직이는 날이에요. 우선순위만 정해 두면 바쁨이 기회로 바뀌어요.',do:'오늘 끝낼 것 하나 정하기',dont:'이것저것 벌여 놓기'},
-  {t:'손에 쥘 것을 고르는 날',m:'눈에 들어오는 것이 많은 날이에요. 다 잡으려 하기보다 꼭 필요한 하나를 고르세요.',do:'사기 전에 하루 미뤄 보기',dont:'분위기에 휩쓸린 약속'}],
- '정재':[
-  {t:'차곡차곡 쌓는 날',m:'꼼꼼함이 빛나는 날이에요. 정리와 계획처럼 손이 많이 가는 일이 오늘은 수월해요.',do:'가계부나 일정표 정리하기',dont:'귀찮은 일을 내일로 미루기'},
-  {t:'약속이 단단해지는 날',m:'한 말을 지키는 힘이 생기는 날이에요. 신뢰가 쌓이는 만큼 관계도 편안해져요.',do:'작은 약속부터 지키기',dont:'지키기 어려운 말 꺼내기'},
-  {t:'생활이 정돈되는 날',m:'일상의 리듬을 되찾기 좋은 날이에요. 방 한 칸, 서랍 하나 정리만 해도 마음이 가벼워져요.',do:'서랍 하나 비우기',dont:'충동구매로 기분 풀기'}],
- '편관':[
-  {t:'긴장이 감도는 날',m:'해야 할 일과 압박이 동시에 들어오는 날이에요. 맞서기보다 순서대로 처리하면 생각보다 빨리 풀려요.',do:'가장 무거운 일부터 30분만 하기',dont:'밤늦게까지 무리하기'},
-  {t:'버티는 힘이 드는 날',m:'조금 버거운 상황을 견디는 힘이 생기는 날이에요. 몸이 먼저 신호를 보내면 꼭 쉬어 가세요.',do:'스트레칭과 물 자주 마시기',dont:'몸의 피로를 모른 척하기'},
-  {t:'결단이 필요한 날',m:'미뤄 둔 문제를 마주하게 되는 날이에요. 다 해결하려 하지 말고 오늘 할 수 있는 만큼만 정리해요.',do:'걱정되는 일 하나 적고 할 일로 바꾸기',dont:'사람과 정면으로 부딪히기'}],
- '정관':[
-  {t:'자리가 반듯해지는 날',m:'질서와 책임감이 살아나는 날이에요. 맡은 일을 깔끔하게 마무리하면 인정받기 쉬워요.',do:'보고·제출할 것 먼저 끝내기',dont:'규칙을 대충 넘기기'},
-  {t:'신뢰를 얻는 날',m:'차분하고 바른 태도가 눈에 띄는 날이에요. 말보다 행동으로 보여 주면 결이 더 빛나요.',do:'약속 시간 10분 일찍 가기',dont:'뒷말에 끼어들기'},
-  {t:'틀 안에서 편한 날',m:'정해진 일정대로 움직일 때 마음이 편한 날이에요. 새 일보다 하던 일을 다듬기 좋아요.',do:'하루 일정을 아침에 정해 두기',dont:'갑자기 계획 뒤집기'}],
- '편인':[
-  {t:'생각이 깊어지는 날',m:'혼자만의 시간에 기운이 모이는 날이에요. 공부, 독서, 조용한 정리가 잘 맞아요.',do:'짧은 글 한 편 천천히 읽기',dont:'사람 많은 자리에서 오래 버티기'},
-  {t:'직감이 서는 날',m:'설명하기 어려운 감이 잘 맞는 날이에요. 다만 감만 믿기보다 한 번 확인하고 움직이세요.',do:'떠오른 감을 적어 두기',dont:'확인 없이 단정하기'},
-  {t:'쉼이 필요한 날',m:'생각이 많아져 마음이 무거울 수 있어요. 오늘은 잠깐 멈춰 쉬는 것이 다음 걸음을 가볍게 해요.',do:'일찍 잠자리에 들기',dont:'걱정을 밤새 붙들기'}],
- '정인':[
-  {t:'도움이 닿는 날',m:'주변의 따뜻한 손길이 들어오는 날이에요. 혼자 끙끙대지 말고 조언을 구하면 길이 보여요.',do:'믿는 사람에게 고민 하나 털어놓기',dont:'도움을 괜히 사양하기'},
-  {t:'배움이 스며드는 날',m:'새로 배운 것이 잘 머리에 남는 날이에요. 미뤄 둔 공부나 자격 준비를 다시 시작하기 좋아요.',do:'강의나 책 한 단원 끝내기',dont:'한꺼번에 많이 하려 하기'},
-  {t:'마음이 놓이는 날',m:'불안하던 마음이 조금씩 가라앉는 날이에요. 가족이나 오래된 사람과의 시간이 힘이 돼요.',do:'가족에게 안부 전화하기',dont:'혼자서만 결론 내리기'}]
+
+/* ===== fix50: daily_full.js (클로드, 2026-12-21) — 오늘의 운세 한 페이지 문안 ===== */
+// 오늘의 운세 한 페이지 문안 (클로드, 2026-12-21) — 생년월일만, 시간 입력 없음
+// 근거: 오늘 일진 천간 vs 내 일간 = 십신. 띠는 보조 한 줄. 같은 날·같은 일간이면 같은 문장.
+// 금지: 돈 액수·확률·단정·성별. 색·숫자는 '재미로 보는'으로 표기.
+
+var DF = {
+비견:{t:"내 편이 늘어나는 날",
+ total:["나와 닮은 사람과 손발이 잘 맞는 하루예요.","혼자 끌고 가던 일을 나눠 들면 속도가 붙어요.","다만 고집이 부딪히기 쉬우니 한 걸음 물러서는 여유도 챙기세요."],
+ good:["함께하는 일·팀 작업","운동이나 몸 쓰는 약속"],
+ care:["내 방식만 고집하기","남과 나를 비교하기"],
+ work:["동료와 역할을 나누면 일이 빨라져요.","공동 지출은 오늘 정리해 두면 깔끔해요."],
+ people:["오래 못 본 친구에게 연락이 닿기 좋아요.","의견이 갈리면 결론보다 이유를 먼저 들어 주세요."],
+ body:["몸이 가벼워 활동량을 늘리기 좋아요.","무리한 승부욕은 근육을 피곤하게 해요."],
+ am:"오전에는 혼자 정리하던 일을 공유해 보세요.",pm:"오후에는 함께 움직이는 일이 술술 풀려요.",eve:"저녁에는 편한 사람과 짧은 수다가 힘이 돼요.",
+ word:"같이 가면 멀리 가요."},
+겁재:{t:"승부욕이 살아나는 날",
+ total:["지기 싫은 마음이 힘으로 바뀌는 하루예요.","미뤄 둔 일을 밀어붙이기에 좋은 흐름이에요.","대신 지갑과 말은 평소보다 한 번 더 단속하세요."],
+ good:["미뤄 둔 일 끝내기","새 목표 세우기"],
+ care:["충동구매","경쟁심에 하는 말"],
+ work:["마감이 급한 일부터 밀어붙이면 성과가 나요.","남이 권하는 지출은 하루 미뤄 보세요."],
+ people:["경쟁 상대가 오히려 자극이 돼요.","가까운 사이일수록 돈 얘기는 짧게 하세요."],
+ body:["에너지가 넘쳐 움직이고 싶은 날이에요.","과식이나 과음으로 풀지 않게 조심하세요."],
+ am:"오전에는 가장 미뤄 둔 일 하나를 먼저 처리하세요.",pm:"오후에는 결정을 서두르지 말고 한 번 더 확인하세요.",eve:"저녁에는 땀 흘리는 운동으로 열기를 빼 주세요.",
+ word:"이기는 것보다 끝내는 게 먼저예요."},
+식신:{t:"손끝이 즐거운 날",
+ total:["만들고 표현하는 일이 잘 풀리는 하루예요.","맛있는 것과 작은 즐거움이 마음을 넉넉하게 해요.","하고 싶은 걸 하나쯤은 꼭 해 보세요."],
+ good:["요리·글쓰기·만들기","새 취미 시작"],
+ care:["게으름으로 번지는 여유","몸에 무거운 야식"],
+ work:["아이디어를 적어 두면 쓸모가 생겨요.","작은 결과물을 보여 주기 좋은 날이에요."],
+ people:["밥 한 끼 같이 먹는 자리가 관계를 부드럽게 해요.","칭찬 한마디가 오늘은 크게 돌아와요."],
+ body:["입맛이 돌고 기운이 차는 날이에요.","먹는 양만 조금 덜어 주세요."],
+ am:"오전에는 하고 싶은 일의 첫 줄을 적어 보세요.",pm:"오후에는 만든 것을 누군가에게 보여 주세요.",eve:"저녁에는 좋아하는 음식으로 하루를 마무리하세요.",
+ word:"즐거운 일이 결과도 남겨요."},
+상관:{t:"말과 재치가 빛나는 날",
+ total:["생각이 빠르고 말솜씨가 살아나는 하루예요.","틀을 깨는 아이디어가 눈에 띄어요.","다만 윗사람 앞에서는 말의 온도를 한 번 낮추세요."],
+ good:["발표·제안","새로운 방식 시도"],
+ care:["윗사람과의 말다툼","즉흥적인 약속"],
+ work:["불편했던 방식을 고칠 제안을 내 보세요.","보고는 짧고 부드럽게 하면 통해요."],
+ people:["재치 있는 말이 분위기를 살려요.","농담이 상처가 되지 않게 상대 표정을 살피세요."],
+ body:["머리가 바빠 쉽게 피로해져요.","잠들기 전 화면을 일찍 끄면 좋아요."],
+ am:"오전에는 머릿속 아이디어를 메모로 붙잡아 두세요.",pm:"오후에는 제안이나 발표를 하기 좋아요.",eve:"저녁에는 말보다 음악이나 산책으로 머리를 식히세요.",
+ word:"좋은 말은 부드럽게 해야 들려요."},
+편재:{t:"발이 넓어지는 날",
+ total:["움직일수록 기회가 보이는 하루예요.","새 사람과 새 정보가 들어오기 쉬워요.","넓게 보되 큰 결정은 정리한 뒤에 하세요."],
+ good:["외출·미팅","정보 모으기"],
+ care:["큰 지출 즉흥 결정","약속 겹치기"],
+ work:["밖에서 만나는 사람에게서 힌트를 얻어요.","새 제안은 조건을 적어 두고 하루 뒤에 답하세요."],
+ people:["처음 만난 사람과도 대화가 잘 통해요.","약속은 시간보다 여유 있게 잡으세요."],
+ body:["활동량이 많아 다리가 피곤할 수 있어요.","물을 자주 챙겨 마셔 주세요."],
+ am:"오전에는 연락을 돌리고 일정을 잡기 좋아요.",pm:"오후에는 밖으로 나가 사람을 만나 보세요.",eve:"저녁에는 오늘 들은 정보를 한 줄씩 정리하세요.",
+ word:"넓게 보고 천천히 고르세요."},
+정재:{t:"차곡차곡 쌓이는 날",
+ total:["꼼꼼함이 그대로 결과로 남는 하루예요.","정리와 계획이 잘 되는 흐름이에요.","작은 약속을 지키는 것이 오늘의 운을 키워요."],
+ good:["가계부·일정 정리","마무리 작업"],
+ care:["사소한 일에 예민해지기","융통성 없는 고집"],
+ work:["미뤄 둔 서류와 정산을 끝내기 좋아요.","꾸준히 해 온 일이 인정받기 쉬워요."],
+ people:["약속을 지키는 모습이 믿음을 줘요.","잔소리처럼 들리지 않게 말끝을 부드럽게 하세요."],
+ body:["규칙적인 식사가 컨디션을 지켜 줘요.","오래 앉아 있었다면 허리를 자주 펴 주세요."],
+ am:"오전에는 오늘 할 일을 세 개만 적어 보세요.",pm:"오후에는 적은 순서대로 하나씩 끝내 보세요.",eve:"저녁에는 내일 쓸 것을 미리 챙겨 두세요.",
+ word:"작은 정리가 큰 여유가 돼요."},
+편관:{t:"버티는 힘이 시험받는 날",
+ total:["일이 몰리고 책임이 커지는 하루예요.","부담스럽지만 잘 넘기면 실력으로 남아요.","무리하지 말고 우선순위부터 세우세요."],
+ good:["급한 일 처리","결단이 필요한 일"],
+ care:["감정적인 맞대응","과로"],
+ work:["급한 일부터 순서를 정하면 숨이 트여요.","도움이 필요하면 혼자 버티지 말고 말하세요."],
+ people:["날카로운 말을 들어도 하루만 넘겨 보세요.","가까운 사람에게 힘든 걸 짧게 털어놓으세요."],
+ body:["긴장으로 어깨와 목이 뭉치기 쉬워요.","따뜻한 물로 몸을 풀어 주세요."],
+ am:"오전에는 가장 무거운 일을 먼저 끝내세요.",pm:"오후에는 갑작스러운 요청에 한 번 숨 고르고 답하세요.",eve:"저녁에는 일 생각을 내려놓고 일찍 쉬세요.",
+ word:"오늘 버틴 만큼 내일이 가벼워요."},
+정관:{t:"믿음을 얻는 날",
+ total:["원칙대로 하면 인정받는 하루예요.","맡은 자리에서 차분히 해내는 모습이 돋보여요.","격식 있는 자리에서도 편하게 나를 보여 줄 수 있어요."],
+ good:["공식 일정·면담","약속과 마감 지키기"],
+ care:["틀에 갇힌 생각","남의 시선 의식"],
+ work:["보고와 결재가 순조롭게 넘어가요.","규칙을 지킨 일이 평가로 돌아와요."],
+ people:["예의 바른 태도가 좋은 인상을 남겨요.","부탁은 정중하게 하면 쉽게 받아들여져요."],
+ body:["생활 리듬이 안정되는 날이에요.","규칙적인 수면을 지켜 주세요."],
+ am:"오전에는 공식적인 연락과 보고를 먼저 하세요.",pm:"오후에는 맡은 일을 깔끔하게 마무리하세요.",eve:"저녁에는 나를 위한 작은 보상을 챙기세요.",
+ word:"바르게 한 일은 늦게라도 보여요."},
+편인:{t:"감이 예민해지는 날",
+ total:["직감과 생각이 깊어지는 하루예요.","혼자 공부하거나 정리하는 일이 잘 맞아요.","걱정이 커지면 글로 적어 크기를 줄여 보세요."],
+ good:["공부·자료 조사","혼자만의 시간"],
+ care:["지나친 의심","생각만 하고 미루기"],
+ work:["남이 못 본 부분을 짚어 낼 수 있어요.","혼자 집중할 시간을 일정에 먼저 넣어 두세요."],
+ people:["말수가 줄어도 괜찮은 날이에요.","오해가 생기면 바로 물어보는 편이 나아요."],
+ body:["생각이 많아 잠이 얕아지기 쉬워요.","가벼운 스트레칭이 머리를 맑게 해요."],
+ am:"오전에는 공부나 자료 정리에 집중해 보세요.",pm:"오후에는 떠오른 생각을 짧게 적어 두세요.",eve:"저녁에는 조용한 곳에서 혼자 쉬는 시간을 가지세요.",
+ word:"생각은 적으면 가벼워져요."},
+정인:{t:"도움이 들어오는 날",
+ total:["누군가의 도움과 배려가 닿는 하루예요.","배우고 받아들이는 일이 잘 풀려요.","받은 만큼 고맙다는 말을 꼭 전해 주세요."],
+ good:["배우기·상담받기","서류·자격 준비"],
+ care:["남에게만 기대기","결정을 미루기"],
+ work:["선배나 윗사람의 조언이 길을 열어 줘요.","공부한 것을 일에 바로 써 보기 좋아요."],
+ people:["가족이나 오랜 인연이 힘이 돼요.","고마운 사람에게 짧은 안부를 보내세요."],
+ body:["마음이 안정되어 푹 쉬기 좋은 날이에요.","따뜻한 차 한 잔이 도움이 돼요."],
+ am:"오전에는 궁금한 걸 물어보고 배우기 좋아요.",pm:"오후에는 받은 조언을 하나 실천해 보세요.",eve:"저녁에는 고마운 사람에게 연락해 보세요.",
+ word:"받은 도움을 기억하면 운이 이어져요."}
 };
-// dateKey 예: '2026-12-20', meStem: 내 일간, todayStem: 오늘 일진 천간
-function dailyFortune(meStem,todayStem,dateKey){
-  const ss=dySipsin(meStem,todayStem);
-  let h=0; for(const c of dateKey+meStem) h=(h*31+c.charCodeAt(0))>>>0;
-  const v=DAILY[ss][h%3];
-  return {sipsin:ss,title:v.t,text:v.m,do:v.do,dont:v.dont,
-    note:'오늘의 결을 가볍게 읽은 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.'};
+
+// 띠 한 줄 (입춘 기준 해의 지지) — 子丑寅卯辰巳午未申酉戌亥
+var DF_BAND=[
+ ["쥐띠","눈치와 재치가 빠른 쥐띠, 오늘은 작은 기회를 먼저 알아봐요."],
+ ["소띠","꾸준함이 무기인 소띠, 오늘은 서두르지 않을수록 일이 풀려요."],
+ ["범띠","추진력이 강한 범띠, 오늘은 앞장서되 주변 속도도 살펴 주세요."],
+ ["토끼띠","섬세한 토끼띠, 오늘은 부드러운 말 한마디가 힘이 돼요."],
+ ["용띠","포부가 큰 용띠, 오늘은 큰 그림을 작은 계획으로 쪼개 보세요."],
+ ["뱀띠","생각이 깊은 뱀띠, 오늘은 직감을 믿되 확인은 한 번 더 하세요."],
+ ["말띠","활동적인 말띠, 오늘은 움직이는 만큼 기운이 살아나요."],
+ ["양띠","다정한 양띠, 오늘은 챙겨 주는 만큼 나도 챙겨 주세요."],
+ ["원숭이띠","재주 많은 원숭이띠, 오늘은 한 가지에 집중하면 빛나요."],
+ ["닭띠","꼼꼼한 닭띠, 오늘은 정리한 만큼 마음이 가벼워져요."],
+ ["개띠","의리 있는 개띠, 오늘은 믿는 사람과 함께하면 든든해요."],
+ ["돼지띠","넉넉한 돼지띠, 오늘은 여유 속에서 좋은 소식이 들려요."]
+];
+
+// 재미로 보는 오늘의 색·숫자 — 오늘 일진 천간의 오행 기준(하도 수)
+var DF_LUCK=[
+ {el:"나무",color:"초록·연두",num:"3·8"},
+ {el:"불",color:"빨강·주황",num:"2·7"},
+ {el:"흙",color:"노랑·베이지",num:"5·10"},
+ {el:"쇠",color:"흰색·은색",num:"4·9"},
+ {el:"물",color:"검정·남색",num:"1·6"}
+];
+
+// 한 페이지 조립: ss=오늘 십신, band=띠 지지 인덱스, dayEl=오늘 천간 오행, ssTomorrow=내일 십신
+function dfPage(name,dateLabel,ss,band,dayEl,ssTomorrow,dayBranch){
+  var d=DF[ss],b=DF_BAND[band],l=DF_LUCK[dayEl],tm=DF[ssTomorrow];
+  if(!d||!b||!l)return null;
+  return {
+    head:dateLabel+" · "+name+"님의 오늘",
+    title:d.t,
+    bandDay:(dayBranch==null)?"":dfBandDay(band,dayBranch),
+    band:b[1],
+    total:d.total,
+    good:DF_GC[ss].g, care:DF_GC[ss].c, // [제목, 왜, 오늘 이렇게] — 제목만 굵게
+    sections:[["일·돈",d.work],["사람",d.people],["컨디션",d.body]],
+    flow:[["오전",d.am],["오후",d.pm],["저녁",d.eve]],
+    luck:"재미로 보는 오늘의 색 "+l.color+" · 숫자 "+l.num,
+    word:d.word,
+    tomorrow:tm?("내일은 '"+tm.t+"'이에요. 2027년 한 해 흐름은 신년운세에서 이어 볼 수 있어요."):"",
+    note:"오늘 일진과 내 일간의 관계로 본 참고용 풀이예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요."
+  };
 }
-if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
+if(typeof module!=="undefined")module.exports={DF,DF_BAND,DF_LUCK,dfPage};
+
+// 띠 × 오늘 일진 지지 관계 한 줄 (피클 fix50 ①용). b=내 띠 지지, d=오늘 일진 지지 (0=子 … 11=亥)
+var DF_HAP6=[1,0,11,10,9,8,7,6,5,4,3,2]; // 육합 짝
+function dfBandDay(b,d){
+  if((b+6)%12===d) return "오늘은 내 띠와 일진이 마주 서는 날이에요. 이동과 말은 한 번 더 살피세요.";
+  if(DF_HAP6[b]===d) return "오늘은 내 띠와 일진이 손을 잡는 날이에요. 부탁과 약속이 잘 통해요.";
+  if((d-b+12)%4===0&&d!==b) return "오늘은 내 띠와 일진이 같은 편에 서는 날이에요. 함께하는 일이 수월해요.";
+  if(d===b) return "오늘은 내 띠의 날이에요. 내 페이스대로 움직이면 편해요.";
+  return "오늘은 내 띠와 일진이 무난하게 어울리는 날이에요.";
+}
+if(typeof module!=="undefined")module.exports.dfBandDay=dfBandDay;
+
+// 챙길 것/피할 것 3줄판 (제목 · 왜 · 오늘 이렇게) — 뮤즈 기준
+var DF_GC={
+"비견":{g:["함께하는 일","오늘은 내 편이 늘어나는 기운이라 혼자보다 둘이 빨라요.","미뤄 둔 공동 작업이나 운동 약속을 하나 잡아 보세요."],
+       c:["남과 비교하기","같은 기운끼리 만나 자꾸 견주게 되는 날이에요.","비교가 떠오르면 어제의 나와만 견줘 보세요."]},
+"겁재":{g:["미뤄 둔 일 끝내기","승부욕이 살아나 마무리 힘이 붙는 날이에요.","오래 묵힌 일 하나를 골라 오늘 안에 끝내 보세요."],
+       c:["충동구매","이기고 싶은 마음이 지갑으로 번지기 쉬워요.","사고 싶은 게 생기면 장바구니에만 두고 내일 다시 보세요."]},
+"식신":{g:["손으로 만드는 일","손끝이 즐거워 만드는 만큼 기분이 풀리는 날이에요.","요리 한 끼, 글 한 단락처럼 작게 하나 완성해 보세요."],
+       c:["늘어지는 여유","편안함이 게으름으로 번지기 쉬운 날이에요.","쉬기 전에 할 일 하나만 먼저 끝내 두세요."]},
+"상관":{g:["발표·제안","말과 재치가 잘 먹히는 날이에요.","미뤄 둔 의견을 짧게 정리해서 한 번 꺼내 보세요."],
+       c:["윗사람과의 말다툼","말이 날카롭게 나가기 쉬운 날이에요.","반박하고 싶을 땐 세 번 숨 쉬고 질문으로 바꿔 보세요."]},
+"편재":{g:["사람 만나기","발이 넓어져 새 정보와 기회가 들어오는 날이에요.","연락 끊긴 지인에게 안부 한 줄 보내 보세요."],
+       c:["즉흥적인 큰 지출","돈이 잘 도는 만큼 쉽게 나가기도 해요.","큰 결제는 하루 미뤄 보세요."]},
+"정재":{g:["정리·마무리","차곡차곡 쌓는 힘이 좋은 날이에요.","가계부나 일정표를 10분만 정리해 보세요."],
+       c:["사소한 일에 예민해지기","꼼꼼함이 지나쳐 날이 서기 쉬워요.","작은 실수는 오늘은 그냥 넘겨 주세요."]},
+"편관":{g:["급한 일 처리","버티는 힘이 시험받는 만큼 결단도 빨라지는 날이에요.","가장 급한 일 하나를 오전에 먼저 끝내세요."],
+       c:["감정적인 맞대응","압박이 들어오면 맞받아치고 싶어지는 날이에요.","답장은 바로 하지 말고 한 시간 뒤에 보내세요."]},
+"정관":{g:["약속과 마감 지키기","믿음을 얻기 좋은 날이에요.","오늘 마감 하나를 정해진 시간보다 먼저 내 보세요."],
+       c:["남의 시선 의식","잘 보이려다 내 뜻을 놓치기 쉬워요.","결정 전에 내가 원하는 게 뭔지 한 줄 적어 보세요."]},
+"편인":{g:["혼자 파고들기","감이 예민해 공부와 조사가 잘 되는 날이에요.","궁금했던 것 하나를 30분만 찾아보세요."],
+       c:["생각만 하고 미루기","생각이 많아져 손이 늦어지기 쉬워요.","떠오른 일은 5분 안에 첫 걸음부터 떼 보세요."]},
+"정인":{g:["배우고 묻기","도움이 들어오는 날이라 물으면 답이 와요.","막힌 일 하나를 아는 사람에게 물어보세요."],
+       c:["결정 미루기","기대고 싶은 마음에 선택을 넘기기 쉬워요.","작은 결정 하나는 오늘 내 손으로 정해 보세요."]}
+};
+if(typeof module!=="undefined")module.exports.DF_GC=DF_GC;
+
+
+/* ===== fix50: dream_kw.js (클로드, 2026-12-21) — 꿈해석 키워드·감정 풀이 ===== */
+// 꿈해석 키워드 풀이 (클로드, 2026-12-21)
+// 순서: ①적은 꿈 장면 그대로 → ②상징 풀이 → ③세부(크기·행동) → ④그때 감정에 따른 차이 → ⑤가까운 시기 할 것/하지 말 것
+// 금지: 금액·확률·단정·성별·태몽 확정. '~로 보는 경우가 많아요'처럼 전통 해석임을 밝힘.
+// 키워드를 못 잡으면 일반 풀이임을 솔직히 밝히고 감정·장소·등장인물 칩으로 좁힘.
+
+var DR_EMO=["시원했어요","기분 좋았어요","무서웠어요","부끄러웠어요","찜찜했어요"];
+
+var DR=[
+{id:"poop",k:["똥","대변","변기","응가"],w:3,t:"똥 꿈",
+ sym:"전통 해몽에서 똥은 쌓여 있던 것이 밖으로 나오는 장면이라, 재물이나 좋은 소식이 들어오는 꿈으로 보는 경우가 많아요. 내 안에 묵혀 둔 걱정을 털어 내는 꿈으로도 읽어요.",
+ detail:[[/큰|엄청|많|산더미|거대/,"똥이 클수록, 양이 많을수록 들어오는 몫이 크다고 풀이해요. 그만큼 그동안 참고 쌓아 둔 것도 많았다는 뜻이에요."],
+         [/싸|누|보았|봤/,"내가 직접 싸는 꿈은 막혀 있던 일이 내 손으로 풀리는 흐름으로 봐요. 남이 싸는 걸 본 꿈보다 내 몫이 더 분명해요."],
+         [/밟|묻|뒤집어/,"똥을 밟거나 몸에 묻는 꿈은 뜻밖의 재물이나 기회가 붙는 꿈으로 풀이해요."],
+         [/치우|닦|물 내리|씻/,"똥을 치우거나 물을 내리는 꿈은 들어온 것을 흘려보낼 수 있다는 신호로 봐요. 가까운 시기에는 지출을 한 번 더 살펴보세요."]],
+ emo:{"시원했어요":"싸고 나서 시원했다면 묵은 걱정이 풀리는 쪽에 더 가까워요. 미뤄 둔 일을 정리하기 좋은 때예요.",
+      "기분 좋았어요":"기분이 좋았다면 들어오는 쪽 풀이가 더 힘을 얻어요. 작은 기회도 그냥 넘기지 마세요.",
+      "부끄러웠어요":"남이 볼까 부끄러웠다면 드러내지 못한 마음이 있다는 뜻이에요. 털어놓을 사람을 한 명 정해 보세요.",
+      "찜찜했어요":"찜찜했다면 정리하지 못한 일이 마음에 남아 있다는 신호예요. 작은 것부터 하나씩 치워 보세요.",
+      "무서웠어요":"무서웠다면 감당하기 어려운 일이 겹쳐 있다는 뜻으로 봐요. 혼자 떠안지 말고 나눠 맡기세요."},
+ todo:"가까운 시기에는 미뤄 둔 정리와 연락을 하나씩 끝내 보세요.",dont:"들뜬 마음에 큰 지출이나 무리한 약속은 하지 마세요."},
+{id:"snake",k:["뱀","구렁이","독사"],w:3,t:"뱀 꿈",
+ sym:"뱀은 지혜와 변화, 끈질긴 기운을 상징해요. 전통 해몽에서는 귀한 인연이나 좋은 기회가 다가오는 꿈으로 많이 봐요.",
+ detail:[[/물|깨물|물렸/,"뱀에게 물리는 꿈은 기회가 나에게 단단히 붙는 꿈으로 풀이해요."],
+         [/큰|구렁이|커다/,"뱀이 클수록 다가오는 일의 무게도 크다고 봐요."],
+         [/여러|많|떼/,"뱀이 여러 마리면 일이 한꺼번에 몰릴 수 있다는 뜻으로 봐요."],
+         [/죽|잡/,"뱀을 잡거나 죽이는 꿈은 걸림돌을 내 힘으로 넘는 흐름이에요."]],
+ emo:{"무서웠어요":"무서웠다면 새 변화가 아직 부담스럽다는 마음이에요. 서두르지 말고 한 단계씩 받아들이세요.",
+      "기분 좋았어요":"편안했다면 다가오는 변화를 잘 맞을 준비가 되어 있다는 뜻이에요.",
+      "찜찜했어요":"찜찜했다면 가까운 사람 중 마음이 쓰이는 관계가 있는지 살펴보세요."},
+ todo:"새로 들어오는 제안과 사람을 차분히 살펴보세요.",dont:"겁이 난다고 기회를 바로 밀어내지는 마세요."},
+{id:"teeth",k:["이빨","치아","이가 빠","이 빠","이빠","앞니","어금니","니가 빠"],w:3,t:"이빨 빠지는 꿈",
+ sym:"이빨은 내 힘과 버팀목을 뜻해요. 이빨이 빠지는 꿈은 큰 변화나 마음의 불안을 비추는 꿈으로 많이 봐요.",
+ detail:[[/피/,"피가 나며 빠졌다면 아픈 만큼 정리되는 일이 있다는 풀이예요."],
+         [/앞니/,"앞니가 빠지는 꿈은 남 앞에 보이는 모습이나 말에 신경이 쓰인다는 뜻으로 풀어요."],
+         [/한 개|하나/,"하나만 빠졌다면 작은 변화로 그칠 가능성이 커요."],
+         [/여러|다 빠|우수수/,"여러 개가 빠졌다면 한꺼번에 바뀌는 일이 생길 수 있어요. 일정을 여유 있게 잡으세요."],
+         [/새로|다시 나/,"새 이가 나는 꿈은 정리 뒤에 새 시작이 온다는 뜻이에요."]],
+ emo:{"무서웠어요":"무서웠다면 요즘 놓칠까 걱정되는 것이 있다는 마음이에요. 걱정을 글로 적어 크기를 줄여 보세요.",
+      "시원했어요":"시원했다면 오래 신경 쓰이던 것을 내려놓을 때라는 뜻으로 봐요.",
+      "찜찜했어요":"찜찜했다면 가족이나 가까운 사람에게 안부를 한 번 전해 보세요."},
+ todo:"가까운 사람에게 안부를 전하고 내 컨디션을 먼저 챙기세요.",dont:"불안한 마음에 급한 결정을 내리지는 마세요."},
+{id:"fly",k:["날아","날았","하늘을 날","하늘을 나는"],w:3,t:"하늘을 나는 꿈",
+ sym:"하늘을 나는 꿈은 답답함에서 벗어나고 싶은 마음, 그리고 일이 높이 올라가는 흐름을 함께 보여 줘요.",
+ detail:[[/날아다니|날아오르/,"하늘을 자유롭게 날아다녔다면 가 보고 싶은 곳이나 벗어나고 싶은 자리가 있다는 뜻이에요."],
+         [/높이|구름|멀리/,"높이 멀리 날았다면 목표를 크게 잡아도 좋은 때라는 풀이예요."],
+         [/떨어|추락/,"날다가 떨어졌다면 욕심을 조금 덜어 내라는 신호로 봐요."],
+         [/낮게|겨우|힘들/,"낮게 겨우 날았다면 하고 싶은 일이 아직 손에 덜 잡혔다는 뜻이에요."]],
+ emo:{"기분 좋았어요":"자유롭고 좋았다면 지금 가는 방향이 나와 잘 맞는다는 뜻이에요.",
+      "무서웠어요":"무서웠다면 커진 기대가 부담으로 느껴지는 거예요. 한 단계씩 나눠 보세요.",
+      "시원했어요":"시원했다면 막혀 있던 마음이 풀리는 때예요."},
+ todo:"미뤄 둔 도전 하나를 작게 시작해 보세요.",dont:"한 번에 너무 높이 뛰려고 무리하지는 마세요."},
+{id:"chase",k:["쫓기","쫓겨","쫓아","도망","추격"],w:3,t:"쫓기는 꿈",
+ sym:"쫓기는 꿈은 피하고 싶은 일이나 미뤄 둔 숙제가 마음을 따라오고 있다는 신호로 많이 봐요.",
+ detail:[[/잡혔|잡히/,"끝내 잡혔다면 미뤄 둔 일을 마주할 때가 왔다는 뜻이에요. 생각보다 어렵지 않을 수 있어요."],
+         [/숨|피했|도망쳤/,"잘 숨거나 도망쳤다면 지금은 잠시 거리를 두는 것도 괜찮다는 풀이예요."],
+         [/사람|누군가|모르는/,"모르는 사람에게 쫓겼다면 이름 붙이지 못한 걱정이에요. 걱정을 하나씩 적어 보세요."],
+         [/동물|개|호랑이|짐승/,"동물에게 쫓겼다면 힘에 부치는 일이 있다는 신호예요. 도움을 청해 보세요."]],
+ emo:{"무서웠어요":"무서웠다면 몸과 마음이 지쳐 있다는 뜻이에요. 오늘은 일찍 쉬어 주세요.",
+      "찜찜했어요":"찜찜했다면 마무리하지 못한 일이 하나 있을 거예요. 가장 작은 것부터 끝내 보세요."},
+ todo:"피하던 일 하나를 정해 가장 작은 단계만 해 보세요.",dont:"계속 미루며 혼자 끌어안고 있지는 마세요."},
+{id:"water",k:["바다","강물","홍수","파도","물에","물이","물속","물가","계곡"],w:1,t:"물 꿈",
+ sym:"맑은 물은 재물과 감정의 흐름이 순하게 풀리는 꿈으로, 흙탕물은 마음이 복잡하다는 꿈으로 봐요.",
+ detail:[[/맑|깨끗/,"맑은 물이었다면 일이 순하게 흘러가는 때예요."],[/흙탕|더러|탁/,"탁한 물이었다면 감정을 정리할 시간이 필요해요."],[/홍수|넘치|파도/,"물이 넘쳤다면 감정이나 일이 한꺼번에 몰릴 수 있어요."]],
+ emo:{"기분 좋았어요":"편안했다면 흐름을 믿고 따라가도 좋아요.","무서웠어요":"무서웠다면 감당할 만큼만 받아들이세요."},
+ todo:"감정을 한 번 적어 정리해 보세요.",dont:"감정이 클 때 큰 결정을 내리지는 마세요."},
+{id:"fire",k:["불이 나","불이 났","불길","화재","타오르","불타"],w:2,t:"불 꿈",
+ sym:"활활 타오르는 불은 일이 크게 일어나고 기세가 오르는 꿈으로 많이 봐요.",
+ detail:[[/집|건물/,"집에 불이 났다면 집안에 활기가 도는 흐름으로 풀이해요."],[/끄|꺼/,"불을 껐다면 오르던 기세가 잠시 쉬어 간다는 뜻이에요."]],
+ emo:{"무서웠어요":"무서웠다면 서두르는 마음을 한 번 눌러 주세요.","기분 좋았어요":"기분 좋았다면 하던 일에 힘을 더 실어도 좋아요."},
+ todo:"하던 일에 힘을 실어 보세요.",dont:"화난 마음으로 말하지는 마세요."},
+{id:"death",k:["죽는","죽었","죽음","장례"],w:2,t:"죽는 꿈",
+ sym:"꿈에서의 죽음은 끝이 아니라 한 시기가 마무리되고 새로 시작되는 꿈으로 많이 봐요.",
+ detail:[[/내가|제가|나는/,"내가 죽는 꿈은 낡은 습관을 벗고 새로 시작하는 흐름이에요."],[/가족|부모|엄마|아빠/,"가족이 죽는 꿈은 그 사람과의 관계가 새로 바뀌는 시기로 봐요. 실제 일과는 다르게 보는 게 전통 해석이에요."]],
+ emo:{"무서웠어요":"무서웠다면 요즘 변화가 크게 느껴지는 거예요. 마음을 다독여 주세요.","시원했어요":"홀가분했다면 정리할 것을 정리할 때예요."},
+ todo:"끝내고 싶은 습관 하나를 정해 보세요.",dont:"꿈을 나쁜 일의 예고로 단정하지는 마세요."},
+{id:"pig",k:["돼지"],w:3,t:"돼지 꿈",
+ sym:"돼지는 전통적으로 복과 재물을 상징해 좋은 꿈으로 많이 봐요.",
+ detail:[[/새끼|여러|많/,"돼지가 여러 마리면 좋은 일이 여럿 겹치는 흐름이에요."],[/안|품/,"돼지를 안았다면 들어오는 몫이 내 것이 되는 꿈이에요."]],
+ emo:{"기분 좋았어요":"기분 좋았다면 작은 기회도 놓치지 마세요."},
+ todo:"미뤄 둔 신청이나 지원을 해 보세요.",dont:"꿈만 믿고 무리한 돈 결정은 하지 마세요."},
+{id:"exam",k:["시험","시험장"],w:2,t:"시험 보는 꿈",
+ sym:"시험 꿈은 평가받는 상황에 대한 긴장을 비추는 꿈으로 많이 봐요.",
+ detail:[[/못|늦|망/,"시험을 망치거나 늦은 꿈은 준비가 부족하다고 느끼는 마음이에요."],[/잘|합격|풀었/,"잘 풀었다면 준비한 만큼 결과가 따라오는 흐름이에요."]],
+ emo:{"무서웠어요":"긴장했다면 준비 목록을 적어 보세요."},
+ todo:"준비할 것을 목록으로 적어 보세요.",dont:"결과를 미리 걱정하며 손을 놓지는 마세요."}
+];
+
+// 적은 꿈에서 키워드 찾기 (가장 먼저 나온 것이 주제, 두 번째는 덧붙임)
+function drMatch(text){
+  var hits=[];
+  DR.forEach(function(d){var pos=-1;d.k.forEach(function(k){var i=text.indexOf(k);if(i>=0&&(pos<0||i<pos))pos=i;});if(pos>=0)hits.push([pos,d]);});
+  hits.sort(function(a,b){return ((b[1].w||1)-(a[1].w||1))||(a[0]-b[0]);});
+  return hits.map(function(h){return h[1];});
+}
+
+// 풀이 조립: text=적은 꿈, emo=고른 감정(없으면 null)
+function drRead(text,emo){
+  var t=String(text||"").trim().slice(0,80);
+  var m=drMatch(t);
+  if(!m.length){
+    return {generic:true,
+      paras:["적어 주신 꿈 「"+t+"」 — 아직 따로 정리된 풀이가 없어요. 그래서 큰 흐름으로 먼저 읽어 드려요.",
+             "꿈에서 가장 또렷했던 감정·장소·사람을 고르면 더 가깝게 풀어 드릴게요."],
+      chips:{감정:DR_EMO.concat(["기타(직접 적기)"]),장소:["집","학교·회사","물가","낯선 곳","기타(직접 적기)"],사람:["가족","연인·옛 연인","친구","모르는 사람","기타(직접 적기)"]}};
+  }
+  var d=m[0],p=[];
+  p.push("「"+t+"」 — "+d.t+"이에요. "+d.sym);
+  d.detail.forEach(function(x){if(x[0].test(t))p.push(x[1]);});
+  if(emo&&d.emo[emo])p.push(d.emo[emo]);
+  else if(emo)p.push("그때 "+emo.replace(/어요$/,"던")+" 마음도 함께 기억해 두세요. 꿈의 감정이 지금 마음과 가장 가까워요.");
+  if(m[1]){var s1=m[1].sym.split(". ")[0];if(!/\.$/.test(s1))s1+=".";p.push("함께 나온 "+m[1].t+"도 같이 볼게요. "+s1);}
+  return {generic:false,title:d.t,paras:p,todo:d.todo,dont:d.dont,
+    note:"전통 해몽을 바탕으로 한 참고 풀이예요. 꿈으로 앞일을 단정하지 않아요."};
+}
+if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
+
+
+
 
 
 /* ===== 2026-12-20: 오늘의 운세(무료) · 꿈해석(990원 단품) 오버레이 (엔진 MJ_chart · 클로드 daily.js 재사용) ===== */
@@ -3772,10 +4140,7 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     if(!m('tdY'))return;
     var cal=m('tdCal')?m('tdCal').querySelector('[aria-pressed=true]'):null;
     var lu=!!(cal&&cal.getAttribute('data-v')==='lun');
-    var tt=m('tdT'); var rt=tt?(tt.value||'').trim():'';
-    var nt=rt?(normTime24(rt)||''):'';
-    var u=!!(m('tdU')&&m('tdU').checked);
-    ovBirth={y:(m('tdY').value||'').trim(),m:(m('tdM').value||'').trim(),d:(m('tdD').value||'').trim(),t:(u?'':nt),unk:(u||!rt||!nt),lunar:lu,leap:!!(m('tdLeap')&&m('tdLeap').checked)};
+    ovBirth={y:(m('tdY').value||'').trim(),m:(m('tdM').value||'').trim(),d:(m('tdD').value||'').trim(),t:'',unk:true,lunar:lu,leap:!!(m('tdLeap')&&m('tdLeap').checked)};
   }
 
   function pad2(n){return (n<10?'0':'')+n;}
@@ -3846,68 +4211,37 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     return MJ_chart(r);
   }
 
-  /* ---------- 오늘의 운세 ---------- */
-  function tdDateText(t){
-    var p0=t.P[0],p1=t.P[1],p2=t.P[2];
-    return t.y+'년 '+t.m+'월 '+t.d+'일 ('+t.wd+') · '+MJ_S[p0[0]]+MJ_B[p0[1]]+'년 '+MJ_S[p1[0]]+MJ_B[p1[1]]+'월 '+MJ_S[p2[0]]+MJ_B[p2[1]]+'일';
+  /* ---------- 오늘의 운세 (fix50: daily_full.js · 생년월일만 · 입춘 기준 띠 · dfBandDay) ---------- */
+  function tdDateShort(t){return t.y+'년 '+t.m+'월 '+t.d+'일 ('+t.wd+')';}
+  function tdNextChart(){
+    var tp=todayParts();
+    var d=new Date(Date.UTC(tp.y,tp.m-1,tp.d+1));
+    return MJ_chart({y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),h:12,mi:0,unknown:false,tz:'Asia/Seoul',lon:126.98,male:true});
   }
-  var TD_LAB=['년지','월지','일지','시지'];
-  function tdRelLine(ch,t){
-    var out=[], i, b, tok, nm;
-    var HAP={0:5,5:0,1:6,6:1,2:7,7:2,3:8,8:3,4:9,9:4}, SCH={0:6,6:0,1:7,7:1,2:8,8:2,3:9,9:3};
-    var ts=t.P[2][0], tb=t.P[2][1];
-    if(HAP[ts]===ch.D) out.push('오늘 천간이 내 일간과 합을 이뤄요');
-    if(SCH[ts]===ch.D) out.push('오늘 천간이 내 일간과 부딪히는 자리예요');
-    var pairs=[[0,1],[2,11],[3,10],[4,9],[5,8],[6,7]], tri=[[8,0,4],[11,3,7],[2,6,10],[5,9,1]], hy=[[2,5],[5,8],[2,8],[1,10],[10,7],[1,7],[0,3]], pa=[[0,9],[1,4],[2,11],[3,6],[5,8],[7,10]], hae=[[0,7],[1,6],[2,5],[3,4],[8,11],[9,10]];
-    function has(arr){for(var k=0;k<arr.length;k++){var p=arr[k]; if((tb===p[0]&&b===p[1])||(tb===p[1]&&b===p[0]))return true;}return false;}
-    function inTri(g){return g.indexOf(tb)>=0&&g.indexOf(b)>=0;}
-    /* 같은 지지(예: 월지·일지가 모두 子)는 묶어서 한 번만 말해요 */
-    var groups=[], gi={};
-    for(i=0;i<ch.P.length;i++){
-      b=ch.P[i][1];
-      if(!gi[b]){gi[b]={b:b,labs:[]}; groups.push(gi[b]);}
-      gi[b].labs.push(TD_LAB[i]);
-    }
-    for(i=0;i<groups.length;i++){
-      b=groups[i].b; nm=JO_HJ[MJ_B[b]]; tok=groups[i].labs.join('·')+' '+nm+'('+MJ_B[b]+')';
-      if(b===tb){ if([4,6,9,11].indexOf(b)>=0) out.push(jo(tok,'과','와')+' 같은 글자가 겹쳐요'); continue; }
-      if((tb-b+12)%12===6){out.push(jo(tok,'과','와')+' 부딪혀요(충)');continue;}
-      if(has(pairs)){out.push(jo(tok,'과','와')+' 합을 이뤄요');continue;}
-      if(inTri(tri[0])||inTri(tri[1])||inTri(tri[2])||inTri(tri[3])){out.push(jo(tok,'과','와')+' 같은 기운으로 모여요');continue;}
-      if(has(hy)){out.push(jo(tok,'과','와')+' 어긋나기 쉬워요');continue;}
-      if(has(pa)){out.push(jo(tok,'과','와')+' 자리가 흔들려요');continue;}
-      if(has(hae)){out.push(jo(tok,'과','와')+' 엇갈리기 쉬워요');}
-    }
-    if(!out.length) return '내 원국 지지와 두드러진 합·충은 없어요.';
-    return out.slice(0,3).join(' · ')+' — 이 관계까지 참고해 가볍게 읽어 주세요.';
-  }
-
   function renderToday(){
     var filled=(typeof je!=='undefined'&&je&&je.b);
     var xy=m('xy'),xm=m('xm'),xd=m('xd');
     var py=xy&&xy.value?xy.value:(filled?m('yy').value:'');
     var pm=xm&&xm.value?xm.value:(filled?m('mm').value:'');
     var pd=xd&&xd.value?xd.value:(filled?m('dd').value:'');
-    var xt=m('xt'); var pt=(xt&&xt.value)?(normTime24(xt.value)||xt.value):'';
-    var pu=!!((m('xu')&&m('xu').checked)&&!pt);
     var xc=m('xc'), lun=false;
     if(xc){var onb=xc.querySelector('[aria-pressed=true]'); lun=!!(onb&&onb.textContent==='음력');}
     var t=todayChart();
     ovBody.innerHTML='<div class="td-wrap">'
       +'<p class="ov-eb">오늘의 운세 · 무료</p>'
       +'<h2 class="ov-h2">오늘 하루, 내 기운은<br>어떤 결로 흐를까요</h2>'
-      +'<p class="ov-sub" id="tdDate">'+v(tdDateText(t))+'</p>'
+      +'<p class="ov-sub" id="tdDate">'+v(tdDateShort(t))+'</p>'
       +'<div class="ov-card">'
       +'<div class="ov-calrow"><span class="ov-lab" style="margin:0">태어난 날</span><div class="ov-seg" id="tdCal"><button type="button" data-v="sol" aria-pressed="'+(lun?'false':'true')+'">양력</button><button type="button" data-v="lun" aria-pressed="'+(lun?'true':'false')+'">음력</button></div></div>'
       +'<div class="ov-dg"><label>년<input class="ov-inp" id="tdY" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1995" value="'+v(py)+'"></label><label>월<input class="ov-inp" id="tdM" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="05" value="'+v(pm)+'"></label><label>일<input class="ov-inp" id="tdD" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="15" value="'+v(pd)+'"></label></div>'
       +'<label class="ov-ck" id="tdLeapRow" style="margin:0 0 4px" '+(lun?'':'hidden')+'><input type="checkbox" id="tdLeap" '+((m('xk')&&m('xk').checked&&lun)?'checked':'')+'>윤달에 태어났어요</label>'
-      +'<div class="ov-gtime"><label class="ov-tlab" for="tdT">태어난 시각 (선택)</label><input class="ov-inp gtime" id="tdT" type="time" autocomplete="off" value="'+v(pt)+'" '+(pu?'disabled':'')+'><p class="ovhint ov-gthint">비워 두면 여섯 글자만 보여요. 시각까지 넣으면 여덟 글자로 더 세밀하게 봐요.</p><label class="ov-ck ov-gtck"><input type="checkbox" id="tdU" '+(pu?'checked':'')+'>태어난 시각을 몰라요</label></div>'
+      +'<p class="ov-hint2">생년월일만 넣으면 돼요. 오늘의 운세는 태어난 시각 없이 봐요.</p>'
       +'<p class="ov-err" id="tdErr" role="alert" hidden></p>'
       +'<button type="button" class="main" id="tdGo">오늘의 결 보기 (무료)</button>'
       +'<p class="ov-note">적어 주신 정보는 사주를 읽는 데만 써요. 이 화면 밖으로 보내거나 저장하지 않아요.</p>'
       +'</div><div id="tdOut"></div></div>';
     syncTdBirth();
-    ovAdv(['tdY','tdM','tdD'],function(){ var tt=m('tdT'); if(tt&&!tt.disabled){ try{ tt.focus(); }catch(e){} } });
+    ovAdv(['tdY','tdM','tdD'],null);
   }
   function tdGo(){
     var err=m('tdErr'); if(err)err.hidden=true;
@@ -3915,115 +4249,80 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     var lunar=!!(cal&&cal.getAttribute('data-v')==='lun');
     var ys=m('tdY').value.trim(), ms=m('tdM').value.trim(), ds=m('tdD').value.trim();
     if(!ys||!ms||!ds){showErr(err,'년, 월, 일을 모두 적어 주세요.');return;}
-    var tt=m('tdT'); var rawT=(tt.value||'').trim(); var nt=rawT?normTime24(rawT):'';
-    if(!m('tdU').checked&&rawT&&!nt){showErr(err,"태어난 시각을 넣어 주시거나 '태어난 시각을 몰라요'를 체크해 주세요.");return;}
-    var unk=m('tdU').checked||!rawT;
     var t=todayChart();
-    var ch=chartOf({y:+ys,m:+ms,d:+ds,t:(nt||'12:00'),unknown:unk,lunar:lunar,leap:m('tdLeap')&&m('tdLeap').checked});
+    var ch=chartOf({y:+ys,m:+ms,d:+ds,t:'12:00',unknown:true,lunar:lunar,leap:m('tdLeap')&&m('tdLeap').checked});
     if(typeof ch==='string'){showErr(err,ch);return;}
-    var meStem=MJ_S[ch.D], tStem=MJ_S[t.D];
+    var meStem=MJ_S[ch.D], tStem=MJ_S[t.D], meEl=MJ_EL[ch.D>>1];
     var out=m('tdOut');
-    if(typeof dailyFortune!=='function'||!meStem||!tStem){out.innerHTML='';return;}
-    var f=dailyFortune(meStem,tStem,t.key);
-    if(!f||!f.title){out.innerHTML='';return;}
-    var dEl=MJ_EL[ch.D>>1];
-    var p2=t.P[2], gz=MJ_S[p2[0]]+MJ_B[p2[1]], gzKo=JO_HJ[MJ_S[p2[0]]]+JO_HJ[MJ_B[p2[1]]];
-    var rel=tdRelLine(ch,t);
-    out.innerHTML='<div class="td-res" id="tdRes">'
-      +'<div class="td-hd"><span class="td-chip">오늘의 운세 · 무료</span><span class="td-date">'+v(tdDateText(t))+'</span></div>'
-      +'<p class="td-for">내 일간 <b>'+meStem+'('+dEl+')</b> · 오늘 일진 <b class="td-gz">'+gz+'('+gzKo+')</b> · <b>'+v(f.sipsin)+'</b></p>'
-      +'<h3 class="td-title">'+v(f.title)+'</h3>'
-      +'<p class="td-text">'+v(f.text)+'</p>'
-      +'<div class="td-cols"><div class="td-box keep"><p>챙길 것</p><b>'+v(f.do)+'</b></div><div class="td-box avoid"><p>피할 것</p><b>'+v(f.dont)+'</b></div></div>'
-      +'<p class="td-rel"><b>내 원국과의 관계</b> '+v(rel)+'</p>'
-      +'<p class="td-why">근거: 오늘 '+gz+'일의 천간 '+jo(tStem,'은','는')+' 내 일간 '+meStem+'에게 '+v(f.sipsin)+'의 기운이에요. '+(ch.P.length===4?'시주까지 여덟 글자':'시각 미입력이라 여섯 글자')+' 원국 기준으로 읽었어요.</p>'
-      +'<p class="td-disc">이 풀이는 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.</p>'
+    if(typeof dfPage!=='function'||!meStem||!tStem){out.innerHTML='';return;}
+    var ss=dySipsin(meStem,tStem);
+    var nxt=tdNextChart();
+    var ssTom=nxt?dySipsin(meStem,MJ_S[nxt.D]):'';
+    var band=ch.P[0][1];                    /* 입춘 기준 년지 → 12띠 (子 쥐 ~ 亥 돼지) */
+    var todayBranch=t.P[2][1];              /* 오늘 일진 지지 */
+    var dayEl=Math.floor(t.D/2);             /* 오늘 일진 천간 오행 */
+    var nmEl=m('xn'); var nm=nmEl&&nmEl.value?nmEl.value.trim():'';
+    var dateLabel=tdDateShort(t);
+    var pg=dfPage(nm||'', dateLabel, ss, band, dayEl, ssTom, todayBranch);
+    if(!pg){out.innerHTML='';return;}
+    var bandName=DF_BAND[band]?DF_BAND[band][0]:'';
+    var bandday=pg.bandDay||((typeof dfBandDay==='function')?dfBandDay(band,todayBranch):'');
+    var gz=MJ_S[t.P[2][0]]+MJ_B[t.P[2][1]];
+    var gzKo=JO_HJ[MJ_S[t.P[2][0]]]+JO_HJ[MJ_B[t.P[2][1]]];
+    var headText=nm?pg.head:dateLabel+' · 오늘의 결';
+    var luckText=String(pg.luck||'').replace(/^재미로 보는 /,'');
+    var secsHtml='';
+    (pg.sections||[]).forEach(function(sec){
+      secsHtml+='<div class="td-sec"><h4>'+v(sec[0])+'</h4>'+sec[1].map(function(x){return '<p>'+v(x)+'</p>';}).join('')+'</div>';
+    });
+    var flowHtml=(pg.flow||[]).map(function(f){return '<div class="td-fl"><span>'+v(f[0])+'</span><p>'+v(f[1])+'</p></div>';}).join('');
+    var gcCard=function(cls,lab,arr){
+      arr=arr||[];
+      var inner='';
+      if(arr.length>=3){ inner='<b>'+v(arr[0])+'</b>'+arr.slice(1).map(function(x){return '<p>'+v(x)+'</p>';}).join(''); }
+      else{ inner=arr.map(function(x){return '<p>'+v(x)+'</p>';}).join(''); }
+      return '<div class="td-box '+cls+'"><p>'+lab+'</p><div class="td-gc">'+inner+'</div></div>';
+    };
+    var gcHtml=gcCard('keep','챙길 것',pg.good)+gcCard('avoid','피할 것',pg.care);
+    out.innerHTML='<div class="td-res td-full" id="tdRes">'
+      +'<div class="td-hd"><span class="td-chip">오늘의 운세 · 무료</span><span class="td-date">'+v(dateLabel)+'</span></div>'
+      +'<p class="td-head">'+v(headText)+'</p>'
+      +(bandday?'<div class="td-bandday" id="tdBandDay">'+v(bandday)+'</div>':'')
+      +'<div class="td-band"><span class="td-bandchip">'+v(bandName)+'</span><p>'+v(pg.band)+'</p></div>'
+      +'<h3 class="td-title" id="tdTitle">'+v(pg.title)+'</h3>'
+      +'<div class="td-total">'+(pg.total||[]).map(function(x){return '<p>'+v(x)+'</p>';}).join('')+'</div>'
+      +'<div class="td-cols">'+gcHtml+'</div>'
+      +'<div class="td-secs">'+secsHtml+'</div>'
+      +'<div class="td-flow"><h4>오늘의 흐름</h4>'+flowHtml+'</div>'
+      +'<div class="td-mini"><div><span>오늘의 색·숫자 (재미로)</span><b class="td-luckv">'+v(luckText)+'</b></div>'
+      +'<div><span>오늘의 한마디</span><b class="td-wordv" id="tdWord">'+v(pg.word)+'</b></div></div>'
+      +'<div class="td-tom"><span>내일 한 줄</span><p>'+v(pg.tomorrow||'')+'</p></div>'
+      +'<div class="td-cta"><h4>내일과 2027년은 어떻게 흐를까요</h4><p>2027 신년운세에서 한 해 흐름과 비교적 밝게 잡히는 달을 이어 볼 수 있어요. 오늘의 결을 내 여덟 글자 전체로도 풀어 드려요.</p>'
+      +'<button type="button" class="main" data-ovl="newyear">2027 신년운세 990원 보기</button>'
+      +'<button type="button" class="td-free" id="tdFree">무료로 내 사주 보기 (다섯 갈래)</button></div>'
+      +'<p class="td-why">근거: 오늘 '+v(gz)+'('+v(gzKo)+')일의 천간 '+tStem+'('+v(MJ_EL[dayEl])+')이 내 일간 '+meStem+'('+v(meEl)+')에게 '+v(ss)+' 기운으로 들어왔어요 · 입춘 기준 '+v(bandName)+'.</p>'
+      +'<p class="td-disc">'+v(pg.note)+'</p>'
       +'</div>'
       +'<button type="button" class="td-again" id="tdAgain">다른 생년월일로 다시 넣기</button>';
     var tw=out.parentElement; if(tw)tw.classList.add('td-done');
     try{ovBody.scrollTop=0;}catch(e){}
   }
 
-  /* ---------- 꿈해석 (990원 단품) ---------- */
-  var DREAM_CHIPS=['물이 넘쳐나는 꿈','불이 나는 꿈','높은 곳에서 떨어지는 꿈','누군가 쫓아오는 꿈','돈이나 열쇠를 줍는 꿈','뱀이 나오는 꿈','하늘을 나는 꿈','아기가 웃는 꿈'];
-  var DREAM=[
-    {k:'water',re:/물|바다|강|호수|수영|파도|홍수|비가|소나기|우물|샘물|잠수|눈물/g,name:'물',el:4,
-     title:'물 — 흐르는 마음의 결',
-     core:'감정과 새 기운이 차오르는 꿈 — 흐르게 두면 길이 열려요.',
-     body:['꿈속 물은 마음속 감정과 새로 들어오는 기운을 상징해요. 맑고 잔잔한 물일수록 마음이 정돈되어 가는 중이고, 넘치거나 흐린 물은 감정이 벅차 오르니 잠시 쉬어 가라는 신호로 읽어요.','재물과 기회가 흘러 들어오는 자리로도 보지만, 그 크기를 단정하지는 않아요. 물의 빛깔과 그때 기분을 떠올리면 꿈의 결이 더 또렷해져요.'],
-     step:'오늘은 참았던 말 한두 마디를 편하게 꺼내 보거나, 물 한 잔 천천히 마시며 마음의 속도를 낮춰 보세요.'},
-    {k:'fire',re:/불이|불꽃|화재|불길|타는|태워|불에|불을|불빛|횃불|촛불|모닥불|용광로|연기가|불이 나/g,name:'불',el:1,
-     title:'불 — 타오르는 의욕의 결',
-     core:'열정이 올라오는 꿈 — 불을 쓸 자리를 골라 보세요.',
-     body:['꿈속 불은 의욕과 표현 욕구가 살아나는 기운이에요. 불이 밝고 따뜻하면 앞에 나서고 싶은 마음이 커진 때이고, 불이 꺼지거나 연기가 나면 힘을 너무 쏟아 지친 것은 아닌지 살펴보라는 신호로 읽어요.','불이 다툼으로 번지기 쉬운 자리이기도 해요. 말이 날카로워질 것 같으면 한 박자 쉬어 가는 편이 좋아요.'],
-     step:'오늘은 미뤄 둔 일 하나를 골라 짧게 불을 지펴 보세요. 말이 세게 나갈 신호가 느껴지면 한 박자 쉬고 전하세요.'},
-    {k:'height',re:/높은\s?곳|높은\s?데|높은\s?자리|절벽|지붕|옥상|꼭대기|떨어|추락|아찔|높이|계단|탑|산 위/g,name:'높은 곳',el:2,
-     title:'높은 곳 — 시야를 넓히려는 결',
-     core:'높은 자리에 서는 꿈 — 시야가 열리는 대신 발밑을 살펴요.',
-     body:['높은 곳에 오르는 꿈은 더 넓게 보고 싶은 마음과 형편이 달라지려는 기운을 상징해요. 떨어지는 꿈은 불안과 부담이 키워진 것이라, 쌓아 둔 일이 너무 무거운지 돌아보라는 신호로 읽어요.','높이라는 상징은 오르내림의 흐름이지 좋고 나쁨의 점수가 아니에요.'],
-     step:'오늘은 목표를 크게 잡기보다 지금 내딛는 발판 하나를 확인해 보세요. 불안이 올라오면 숨을 길게 내쉬며 주변을 천천히 둘러보세요.'},
-    {k:'chase',re:/쫓|도망|숨었|숨는|뒤따라|피해 달아/g,name:'쫓기는 꿈',el:3,
-     title:'쫓기는 꿈 — 밀려오는 부담의 결',
-     core:'등 뒤의 무언가가 나를 몰아가는 꿈 — 책임이 무거울 때 자주 와요.',
-     body:['쫓기는 꿈은 해야 할 일이나 기대가 나를 재촉하고 있다는 신호로 읽어요. 도망쳐 숨는 꿈은 잠시 피하고 싶은 마음이 크다는 뜻이고, 돌아서서 마주 보는 꿈은 그 부담을 정면으로 다룰 준비가 되었다는 뜻으로 봐요.','빠르게 달아나지 말고 호흡을 고르라는 가르침도 있어요. 숨이 차는 장면이었다면 요즘 나를 재촉하는 것이 무엇인지 한 번 들여다보세요.'],
-     step:'오늘은 쫓아오는 느낌의 정체를 한 줄로 적어 보세요. 할 일 목록을 세 줄로 줄이면 마음이 한결 가벼워져요.'},
-    {k:'money',re:/돈|지폐|동전|보석|열쇠|자물쇠|가방|상자|줍|보물|보따리/g,name:'돈·열쇠',el:3,
-     title:'돈과 열쇠 — 기회를 잡는 결',
-     core:'돈이나 열쇠가 눈에 들어온 꿈 — 문을 여는 자리가 가까워요.',
-     body:['꿈속 돈은 힘과 기회, 열쇠는 닫힌 것을 여는 해법을 상징해요. 돈을 줍는 꿈은 기회가 눈앞에 온 신호이고, 잃거나 빼앗기는 꿈은 내 몫이 새어 나가고 있지 않은지 살펴보라는 뜻이에요.','열쇠가 손에 들어왔다면, 미뤄 둔 연락이나 지원 한 번이 문을 열 수 있어요.'],
-     step:'오늘은 미뤄 둔 연락·서류·지원 중 하나를 골라 첫 단추만 끼워 보세요.'},
-    {k:'snake',re:/뱀|구렁이|이무기/g,name:'뱀',el:2,
-     title:'뱀 — 조용히 바뀌는 결',
-     core:'뱀은 탈바꿈의 상징 — 겉은 조용해도 안이 바뀌는 때.',
-     body:['뱀은 허물을 벗는 동물이라 변화와 재생, 숨은 지혜를 상징해요. 뱀이 나를 물지 않고 지나가면 새로운 기운이 슬며시 들어오는 자리로, 놀라게 했다면 익숙한 자리에서 낯선 일이 생긴다는 신호로 읽어요.','전통 꿈풀이에서 뱀은 재물과도 이어지지만, 그 크기를 점치지는 않아요.'],
-     step:'오늘은 평소와 다른 길로 한 번 다녀오거나, 오래 안 보던 사람에게 짧게 안부를 보내 보세요.'},
-    {k:'baby',re:/아기|갓난|임신|출산|포대기|아이가|아이를|아이는|아이의/g,name:'아기',el:2,
-     title:'아기 — 새로 시작하는 결',
-     core:'아이의 웃음은 새 씨앗 — 시작이 가까워졌다는 신호.',
-     body:['꿈속 아기는 아직 모습을 드러내지 않은 새 시작과 순수한 마음을 상징해요. 아기가 웃으면 시작하는 일이 마음에 잘 맞는다는 뜻이고, 우는 꿈은 돌봄이 필요한 부분이 있다는 신호로 읽어요.','아이가 누구인지 기억나지 않아도 괜찮아요. 꿈은 점이 아니라 마음이 보내는 참고 쪽지예요.'],
-     step:'오늘은 오래전부터 마음에 두었던 작은 시작 하나를 적어 보세요. 첫 한 걸음은 아주 작아도 괜찮아요.'},
-    {k:'fly',re:/하늘을 날|날아|날개|비행|구름 위|떠올라|하늘/g,name:'하늘·날개',el:1,
-     title:'하늘과 날개 — 기운이 오르는 결',
-     core:'떠오르는 꿈은 시야와 기세가 열리는 날.',
-     body:['하늘을 나는 꿈은 일상의 무게에서 벗어나 넓게 보고 싶은 마음이 커진 때예요. 자유롭게 날면 아이디어와 기세가 오르는 자리로, 높이 오르다 힘들어했다면 목표를 조금 낮추어 쉬어 가라는 신호로 읽어요.','하늘에 닿았다는 느낌이 편안했다면 지금의 방향을 믿어 보셔도 좋아요.'],
-     step:'오늘은 미뤄 둔 아이디어 하나를 메모로 남기고, 하나만 골라 첫 줄을 쓰세요.'},
-    {k:'house',re:/집|마당|대문|창문|부엌|화장실|방에|방이|방을|문이|문을/g,name:'집',el:2,
-     title:'집 — 나를 담는 그릇의 결',
-     core:'집과 방은 내 자리 — 지금 내가 머무는 곳을 돌아보는 꿈.',
-     body:['꿈속 집은 나를 둘러싼 생활 터전과 마음의 그릇을 상징해요. 낯선 집은 생활이 바뀌고 싶다는 마음, 반가운 집은 사람과 일이 자리를 잡아 가는 흐름으로 읽어요.','문이 열려 있으면 새 기회가 들어오고, 잠겨 있으면 한 번 더 살피라는 신호로 봐요.'],
-     step:'오늘은 책상이나 현관처럼 눈에 띄는 곳 한 군데만 치워 보세요. 자리가 정돈되면 마음도 따라 정돈돼요.'},
-    {k:'dead',re:/죽|장례|무덤|시체|유령|귀신|상복|제사/g,name:'죽음·장례',el:3,
-     title:'죽음·장례 — 끝과 새 시작의 결',
-     core:'죽음이 보이는 꿈은 끝이 아니라 새로 시작하는 자리.',
-     body:['전통 꿈풀이에서 죽음을 보는 꿈은 오히려 오래 이어진 일이 매듭지어지고 새 씨앗이 싹튼다는 뜻으로 읽어요. 보고 싶은 사람이 나왔다면 그리움이 깊어진 때라는 신호이고, 두렵게 느껴졌다면 손에서 놓아야 할 일이 있는지 살펴보라는 뜻이에요.','꿈속 감정이 평온했다면 정리와 시작이 함께 오는 결로 봐요.'],
-     step:'오늘은 정리하고 싶은 일 하나를 골라 작은 매듭을 지어 보세요. 내일의 할 일을 세 줄만 적어 두어도 좋아요.'},
-    {k:'teeth',re:/이빨|이가 빠|이가 흔|이를 뽑|치아|이가 나/g,name:'이',el:0,
-     title:'이 — 말과 뿌리의 결',
-     core:'이가 빠지는 꿈은 말과 뿌리를 돌보라는 신호.',
-     body:['꿈속 이는 말과 식사, 뿌리처럼 나를 지탱하는 힘을 상징해요. 이가 빠지는 꿈은 지쳐서 기운이 빠진 때라는 뜻으로, 말을 조심하거나 몸의 휴식이 필요하다는 신호로 읽어요.','이가 새로 나거나 하얗게 보였다면 기운이 다시 차오르는 자리예요.'],
-     step:'오늘은 말을 한 번 더 부드럽게 다듬고, 잠자리를 30분 앞당겨 기운을 채워 보세요.'}
-  ];
-  var DREAM_FALLBACK={k:'generic',name:'이름 없는 꿈',el:-1,
-    title:'이름 없는 꿈 — 마음이 보낸 쪽지',
-    core:'꿈의 인상만 남았다면 마음의 결이 보낸 신호예요.',
-    body:['꿈에 나온 장면 중 가장 마음에 남은 한 가지를 떠올려 보세요. 편안했다면 지금 흐름이 마음에 맞는다는 뜻이고, 답답하거나 무서웠다면 쉬어 가야 할 곳이 있다는 신호로 읽어요.','꿈은 점이나 예언이 아니라, 마음이 나에게 보내는 참고 쪽지예요. 기억나는 장면을 몇 마디 더 적으면 결이 더 또렷해져요.'],
-    step:'오늘은 꿈에서 가장 기억에 남는 장면과 그때의 기분을 한 줄로 적어 보세요.'};
+  /* ---------- 꿈해석 (fix50: dream_kw.js 키워드·감정칩 맞춤 풀이 · 일반 풀이는 990원 버튼 없음) ---------- */
+  var DREAM_CHIPS=['존나 큰 똥을 싸는 꿈','큰 뱀이 집으로 들어오는 꿈','앞니가 빠지는 꿈','하늘을 날아다니는 꿈','누군가에게 쫓기는 꿈','맑은 물에서 헤엄치는 꿈','집에 불이 나는 꿈','돼지가 안기는 꿈'];
+  var DR_EL={poop:2,snake:2,teeth:0,fly:1,chase:3,water:4,fire:1,death:3,pig:2,exam:2};
+  var DR_NARROW={e:['감정',['시원했어요','기분 좋았어요','무서웠어요','부끄러웠어요','찜찜했어요']],p:['장소',['집','학교·회사','물가','낯선 곳']],s:['사람',['가족','연인·옛 연인','친구','모르는 사람']]};
+  var DR_N_EMO={'시원했어요':'꿈에서 시원함을 느꼈다면 묵은 것이 하나 풀릴 때가 가까웠다는 신호로 봐요.','기분 좋았어요':'꿈에서 기분이 좋았다면 마음이 바라는 쪽으로 흐름이 열리고 있다는 뜻으로 봐요.','무서웠어요':'꿈에서 무서웠다면 요즘 마음을 조이는 일이 있다는 신호예요. 오늘은 그 일을 작게 나눠 보세요.','부끄러웠어요':'꿈에서 부끄러웠다면 남에게 보이지 못한 마음이 있다는 뜻이에요. 믿는 사람에게 한 번은 꺼내 보세요.','찜찜했어요':'꿈에서 찜찜함이 남았다면 마무리하지 못한 일이 마음에 걸쳐 있다는 신호예요. 작은 것부터 하나 정리해 보세요.'};
+  var DR_N_PLACE={'집':'집은 나를 둘러싼 생활 터전과 마음의 그릇을 상징해요. 지금 내가 머무는 자리의 분위기를 살펴보세요.','학교·회사':'학교·회사는 평가와 관계가 오가는 자리예요. 그곳에서 누구와 어떤 자세로 있었는지 떠올려 보세요.','물가':'물가는 감정과 흐름이 오가는 자리예요. 물이 맑았는지 넘쳤는지에 따라 마음의 속도를 가늠해 보세요.','낯선 곳':'낯선 곳은 아직 가 보지 않은 자리나 새로운 시작을 향한 마음이에요. 겁보다 호기심이 컸는지 떠올려 보세요.'};
+  var DR_N_PERSON={'가족':'가족이 나왔다면 가까운 사이에서 전하지 못한 말이나 챙김을 떠올려 볼 때예요.','연인·옛 연인':'연인이나 옛 연인이 나왔다면 지금 마음의 빈자리나 그리움이 꿈에 비친 것으로 봐요.','친구':'친구가 나왔다면 함께 있을 때의 편안함이나 하고 싶었던 수다가 꿈에 비친 것으로 봐요.','모르는 사람':'모르는 사람이 나왔다면 아직 이름 붙이지 못한 낯선 걱정이나 기대가 꿈에 비친 것으로 봐요.'};
+  var DR_N_STEP={'시원했어요':'오늘의 한 걸음: 미뤄 둔 정리나 연락을 하나만 끝내 보세요.','기분 좋았어요':'오늘의 한 걸음: 떠오른 좋은 생각 하나를 바로 적어 두세요.','무서웠어요':'오늘의 한 걸음: 걱정을 한 줄 적고 가장 작은 일 하나만 해 보세요.','부끄러웠어요':'오늘의 한 걸음: 믿는 사람에게 안부 한마디를 먼저 보내 보세요.','찜찜했어요':'오늘의 한 걸음: 마음에 걸린 일 하나를 메모로 꺼내 두세요.','':'오늘의 한 걸음: 꿈에서 남은 장면 하나와 그때 기분을 한 줄로 적어 보세요.'};
+  var drNar={e:'',p:'',s:'',te:'',tp:'',ts:''};
+  var drLastQ='';
 
-  function dreamMatch(txt){
-    var scored=[], i, d, mm;
-    for(i=0;i<DREAM.length;i++){
-      d=DREAM[i]; mm=txt.match(d.re); var sc=mm?mm.length:0;
-      if(sc>0) scored.push({d:d,sc:sc,i:i});
-    }
-    scored.sort(function(a,b){return b.sc-a.sc||a.i-b.i;});
-    var main=scored.length?scored[0].d:DREAM_FALLBACK;
-    var others=scored.slice(1,3).map(function(x){return x.d.name;});
-    return {main:main,others:others};
-  }
   function dreamMeText(ch,d){
     if(!ch) return '생년월일을 넣으면 이 꿈이 내 일간 기운과 어떻게 맞닿는지도 함께 풀어 드려요.';
+    if(!d||d.el<0) return '꿈에 뚜렷한 상징이 없어 맺음말로 가볍게 풀었어요. 기억나는 장면을 한 줄 더 적으면 결을 맞춰 드려요.';
     var dEl=ch.D>>1, e=d.el, ms=MJ_S[ch.D], dn=MJ_EL[dEl];
-    if(e<0) return '꿈에 뚜렷한 상징이 없어 맺음말로 가볍게 풀었어요. 기억나는 장면을 한 줄 더 적으면 결을 맞춰 드려요.';
     var en=MJ_EL[e];
     var r=((e-dEl)%5+5)%5, s;
     if(r===0) s='꿈의 '+en+' 기운이 내 일간 '+ms+'('+dn+')과 같은 결이라, 내 마음이 그대로 꿈에 드러난 꿈이에요. 내 첫 느낌을 믿어 보세요.';
@@ -4034,6 +4333,51 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     if(ch.help===e) s+=' 내게 보태면 좋은 기운('+MJ_ELH[e]+')과도 겹치는 꿈이라, 오늘은 그 결을 곁에 두면 마음이 한결 편해요.';
     else if(ch.gi===e) s+=' 내게 지나치면 부담이 될 수 있는 기운('+MJ_ELH[e]+')과 겹쳐서, 오늘은 조금 덜어 내고 쉬는 쪽이 좋아요.';
     return s;
+  }
+
+  function drJ(w,a,b){var s=String(w||'').trim();var c=s.slice(-1);var k=c.charCodeAt(0)-0xAC00;if(!(k>=0&&k<11172)){var mm=s.match(/[가-힣](?=[^가-힣]*$)/);k=mm?(mm[0].charCodeAt(0)-0xAC00):-1;}return (k>=0&&k<11172&&k%28)?a:b;}
+  function drNarText(qsrc){
+    var e=drNar.e==='__etc'?(drNar.te||''):drNar.e;
+    var p=drNar.p==='__etc'?(drNar.tp||''):drNar.p;
+    var s=drNar.s==='__etc'?(drNar.ts||''):drNar.s;
+    if(!e&&!p&&!s) return '<p>아래에서 감정·장소·사람을 하나 골라 보시면, 적어 주신 꿈 「'+v(qsrc)+'」'+v(drJ(qsrc,'을','를'))+' 그 결에 맞춰 다시 읽어 드려요.</p>';
+    var ps=[], lead='「'+qsrc+'」'+drJ(qsrc,'은','는')+' ';
+    if(p&&s) lead+=p+'에서 '+s+drJ(s,'과','와')+' 얽힌 장면';
+    else if(p) lead+=p+'에서 벌어진 장면';
+    else if(s) lead+=s+drJ(s,'과','와')+' 얽힌 장면';
+    else lead+='그때 기분이 가장 또렷했던 장면';
+    lead+='으로 다시 읽어 볼게요.';
+    ps.push(lead);
+    if(e) ps.push(DR_N_EMO[e]||('그때 '+e+' 마음이 가장 또렷했던 꿈이에요. 그 감정이 지금 내 마음과 가까운 곳을 가리켜요.'));
+    if(p) ps.push(DR_N_PLACE[p]||('그 장소에서의 장면은 그곳에서 느낀 기분과 함께 읽어 보세요.'));
+    if(s) ps.push(DR_N_PERSON[s]||('그 사람과의 장면은 그 관계에서 마음이 가는 곳을 보여 줘요.'));
+    var step=DR_N_STEP[e]||DR_N_STEP[''];
+    return ps.map(function(x){return '<p>'+v(x)+'</p>';}).join('')+'<p class="dr-nstep">'+v(step)+'</p>';
+  }
+  function drNarUpd(){
+    var out=m('drNOut'); if(!out)return;
+    out.innerHTML=drNarText(drLastQ);
+  }
+  function drNarClick(btn){
+    var g=btn.getAttribute('data-g'); if(!g)return;
+    var row=btn.closest('.dr-nrow'); if(!row)return;
+    var isEtc=btn.hasAttribute('data-etc');
+    var was=btn.getAttribute('aria-pressed')==='true';
+    Array.prototype.forEach.call(row.querySelectorAll('.dr-chips button'),function(b){b.setAttribute('aria-pressed','false');});
+    var inp=row.querySelector('.dr-netc'); if(inp)inp.hidden=true;
+    if(was){
+      if(g==='e')drNar.e=''; else if(g==='p')drNar.p=''; else drNar.s='';
+    }else{
+      btn.setAttribute('aria-pressed','true');
+      if(isEtc){
+        if(inp){inp.hidden=false; try{inp.focus();}catch(e){}}
+        if(g==='e')drNar.e='__etc'; else if(g==='p')drNar.p='__etc'; else drNar.s='__etc';
+      }else{
+        var vv=btn.getAttribute('data-v')||'';
+        if(g==='e')drNar.e=vv; else if(g==='p')drNar.p=vv; else drNar.s=vv;
+      }
+    }
+    drNarUpd();
   }
 
   function renderDream(){
@@ -4048,21 +4392,25 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     var py=usedOv?ovBirth.y:fby, pm=usedOv?ovBirth.m:fbm, pd=usedOv?ovBirth.d:fbd;
     if(usedOv)lun=!!ovBirth.lunar;
     var leapChk=usedOv?!!ovBirth.leap:!!(m('xk')&&m('xk').checked);
+    drNar={e:'',p:'',s:'',te:'',tp:'',ts:''}; drLastQ='';
     ovBody.innerHTML='<div class="dr-wrap">'
-      +'<p class="ov-eb">꿈해석 · 무료 + 990원 심화</p>'
+      +'<p class="ov-eb">꿈해석 · 무료</p>'
       +'<h2 class="ov-h2">어떤 꿈을 꾸셨나요?</h2>'
-      +'<p class="ov-sub">꾼 꿈을 편하게 적어 주시면 핵심은 무료로, 더 깊게는 990원 심화로 풀어 드려요. 마음에 남은 장면 하나면 충분해요.</p>'
+      +'<p class="ov-sub">꾼 꿈을 편하게 적어 주시면 상징과 세부, 그때 감정까지 함께 풀어 드려요. 마음에 남은 장면 하나면 충분해요.</p>'
       +'<div class="ov-card">'
       +'<label class="ov-lab" for="drTxt">꾼 꿈</label>'
-      +'<textarea class="ov-ta" id="drTxt" maxlength="300" placeholder="예: 맑은 물에서 헤엄치다 높은 곳으로 올라가는 꿈을 꿨어요"></textarea>'
+      +'<textarea class="ov-ta" id="drTxt" maxlength="300" placeholder="예: 큰 뱀이 집으로 들어오는 꿈"></textarea>'
       +'<p class="dr-cnt"><span id="drCnt">0</span>/300 · 기억나는 장면만 적어도 좋아요</p>'
       +'<div class="dr-chips" id="drChips" role="group" aria-label="자주 꾸는 꿈 예시">'+DREAM_CHIPS.map(function(c){return '<button type="button" data-c="'+v(c)+'">'+v(c)+'</button>';}).join('')+'</div>'
+      +'<div class="dr-sep"><span>그때 기분은 어땠나요? (선택)</span></div>'
+      +'<div class="dr-chips dr-emo" id="drEmo" role="group" aria-label="꿈에서 느낀 감정">'+DR_EMO.map(function(e){return '<button type="button" data-e="'+v(e)+'" aria-pressed="false">'+v(e)+'</button>';}).join('')+'</div>'
+      +'<p class="ov-hint2">고르지 않아도 괜찮아요. 고르면 그 감정에 맞춰 한 문단을 더 풀어 드려요.</p>'
       +'<div class="dr-sep"><span>내 기운과 함께 보기 (선택)</span></div>'
       +'<div class="ov-calrow"><span style="font-size:11.5px;color:#c9b7ad">생년월일을 넣으면 내 일간 기운과 이어 풀어요</span><div class="ov-seg" id="drCal"><button type="button" data-v="sol" aria-pressed="'+(lun?'false':'true')+'">양력</button><button type="button" data-v="lun" aria-pressed="'+(lun?'true':'false')+'">음력</button></div></div>'
       +'<div class="ov-dg"><label>년<input class="ov-inp" id="drY" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1995" value="'+v(py)+'"></label><label>월<input class="ov-inp" id="drM" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="05" value="'+v(pm)+'"></label><label>일<input class="ov-inp" id="drD" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="15" value="'+v(pd)+'"></label></div>'
       +'<label class="ov-ck" id="drLeapRow" style="margin:0 0 4px" '+(lun?'':'hidden')+'><input type="checkbox" id="drLeap" '+((leapChk&&lun)?'checked':'')+'>윤달에 태어났어요</label>'
       +'<p class="ov-err" id="drErr" role="alert" hidden></p>'
-      +'<button type="button" class="main" id="drGo">꿈 한 장 핵심 풀이 보기</button>'
+      +'<button type="button" class="main" id="drGo">꿈 한 장 풀이 보기</button>'
       +'<p class="ov-note">꿈 내용과 생년월일은 이 화면 밖으로 보내거나 저장하지 않고, 이 브라우저 안에서만 풀이에 써요</p>'
       +'</div><div id="drOut"></div></div>';
     ovAdv(['drY','drM','drD'],null);
@@ -4077,39 +4425,75 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     var ch=null;
     if(ys||ms||ds){
       if(!(ys&&ms&&ds)){showErr(err,'년·월·일을 모두 적거나, 모두 비워 주세요.');return;}
-      var useOv=!!(ovBirth&&ovBirth.y===ys&&ovBirth.m===ms&&ovBirth.d===ds&&ovBirth.t&&!ovBirth.unk);
-      ch=chartOf({y:+ys,m:+ms,d:+ds,t:(useOv?ovBirth.t:''),unknown:(useOv?false:true),lunar:lunar,leap:m('drLeap')&&m('drLeap').checked});
+      ch=chartOf({y:+ys,m:+ms,d:+ds,t:'12:00',unknown:true,lunar:lunar,leap:m('drLeap')&&m('drLeap').checked});
       if(typeof ch==='string'){showErr(err,ch);return;}
     }
-    var hit=dreamMatch(txt), main=hit.main, others=hit.others;
-    var sym=main.name+(others.length?' · '+others.join(' · '):'');
+    var emoBtn=m('drEmo')?m('drEmo').querySelector('[aria-pressed=true]'):null;
+    var emo=emoBtn?emoBtn.getAttribute('data-e'):null;
     var qsrc=txt.replace(/\s+/g,' ').trim();
-    var quote=qsrc.length>58?qsrc.slice(0,58)+'…':qsrc;
-    if(!/[.!?…]$/.test(quote))quote+='.';
+    if(typeof drRead!=='function'){return;}
+    var r=drRead(qsrc,emo);
+    var hit=(typeof drMatch==='function')?drMatch(qsrc):[];
+    var main=(!r.generic&&hit.length)?hit[0]:null;
+    drLastQ=qsrc;
+    drNar={e:(emo&&!r.generic?'':(emo||'')),p:'',s:'',te:'',tp:'',ts:''};
+    if(r.generic)drNar.e=(emo||'');
+    var paras=r.paras||[];
+    var bodyHtml='';
+    if(r.generic){
+      bodyHtml=paras.map(function(p){return '<p>'+v(p)+'</p>';}).join('');
+    }else{
+      bodyHtml='<p class="dr-lead">'+v(paras[0]||'')+'</p>'+paras.slice(1).map(function(p){return '<p>'+v(p)+'</p>';}).join('');
+    }
+    var doHtml='';
+    if(!r.generic&&(r.todo||r.dont)){
+      doHtml='<div class="dr-do"><div class="dr-todo"><b>할 것</b><p>'+v(r.todo||'')+'</p></div><div class="dr-dont"><b>하지 말 것</b><p>'+v(r.dont||'')+'</p></div></div>';
+    }
+    var narrowHtml='';
+    if(r.generic){
+      narrowHtml='<div class="dr-narrow" id="drNar"><p class="dr-narrowhd">꿈의 결을 조금 더 좁혀 볼까요?</p>';
+      ['e','p','s'].forEach(function(g){
+        var lab=DR_NARROW[g][0], opts=DR_NARROW[g][1];
+        var pre=(g==='e'&&drNar.e&&drNar.e!=='__etc')?drNar.e:'';
+        narrowHtml+='<div class="dr-nrow"><span>'+v(lab)+'</span><div><div class="dr-chips">'
+          +opts.map(function(o){return '<button type="button" data-g="'+g+'" data-v="'+v(o)+'" aria-pressed="'+(pre===o?'true':'false')+'">'+v(o)+'</button>';}).join('')
+          +'<button type="button" data-g="'+g+'" data-etc="1" aria-pressed="false">기타(직접 적기)</button>'
+          +'</div><input class="ov-inp dr-netc" id="drN_'+g+'" hidden maxlength="20" autocomplete="off" placeholder="직접 적어 주세요" aria-label="'+v(lab)+' 직접 적기"></div></div>';
+      });
+      narrowHtml+='<div class="dr-nout" id="drNOut" aria-live="polite">'+drNarText(qsrc)+'</div></div>';
+    }
     var meHtml='';
     if(ch){
-      meHtml='<div class="dr-me"><b>내 기운과 연결</b> 일간 '+MJ_S[ch.D]+'('+MJ_EL[ch.D>>1]+') 기준 — '+v(dreamMeText(ch,main))+'</div>';
+      var mm=main?{el:(DR_EL[main.id]===undefined?-1:DR_EL[main.id]),name:main.t}:{el:-1,name:''};
+      meHtml='<div class="dr-me"><b>내 기운과 연결</b> 일간 '+MJ_S[ch.D]+'('+MJ_EL[ch.D>>1]+') 기준 — '+v(dreamMeText(ch,mm))+'</div>';
     }else{
-      meHtml='<div class="dr-me"><b>내 기운과 연결</b> '+v(dreamMeText(null,main))+'</div>';
+      meHtml='<div class="dr-me"><b>내 기운과 연결</b> '+v(dreamMeText(null,{el:-1}))+'</div>';
     }
-    m('drOut').innerHTML='<div class="dr-res" id="drRes">'
-      +'<div class="dr-hd"><span class="dr-kick">꿈 한 장 핵심 풀이 · 무료</span><span class="dr-sym">꿈에 보인 결: '+v(sym)+'</span></div>'
-      +'<h3 class="dr-title">'+v(main.title)+'</h3>'
-      +'<p class="dr-quote">“'+v(quote)+'”</p>'
-      +'<p class="dr-core">'+v(/[.!?…]$/.test(main.core)?main.core:main.core+'.')+'</p>'
-      +'<div class="dr-body">'+main.body.map(function(p,ix){p=String(p||'').trim();if(ix===0&&!/[.!?…]$/.test(p))p+='.';return '<p>'+v(p)+'</p>';}).join('')+'</div>'
-      +'<div class="dr-step"><b>오늘의 한 걸음</b>'+v(main.step)+'</div>'
-      +meHtml
-      +'<div class="dr-pay"><span class="eb">꿈해석 · 990원 심화</span><h3>이 꿈을 내 사주에 더 깊이 맞춰 보기</h3>'
-      +'<ul><li>꿈에 함께 나온 상징까지 세부 풀이</li><li>내 원국·일간과 꿈 기운의 관계</li><li>요즘 흐름에 맞춘 조언 한 장</li></ul>'
-      +'<button type="button" class="main" id="drBuy">990원 결제하기 (준비 중)</button>'
-      +'<p class="dr-pn" id="drPn">PG 연동 준비 중이에요. 결제가 열리면 이 화면에서 바로 결제하실 수 있어요.</p></div>'
-      +'<p class="td-disc">꿈 풀이는 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.</p>'
+    var ctaHtml;
+    if(r.generic){
+      /* 일반 풀이에는 990원 결제 버튼을 띄우지 않는다 (뮤즈 확정) */
+      ctaHtml='<div class="dr-freebox"><p>꿈의 결을 내 여덟 글자에 비춰 보려면 무료 내 사주에서 이어 볼 수 있어요.</p><button type="button" class="td-free" id="drFree">무료로 내 사주 보기 (다섯 갈래)</button></div>';
+    }else{
+      ctaHtml='<div class="dr-pay"><span class="eb">이어서 보기</span><h3>꿈의 결을 내 사주에 비춰 보기</h3>'
+        +'<ul><li>무료 내 사주 — 연애·결혼 / 일·이직 / 재물·돈길 / 사람·관계 / 임신·아기 다섯 갈래</li>'
+        +'<li>2027 신년운세 990원 — 새해 흐름과 비교적 밝게 잡히는 달</li>'
+        +'<li>꿈해석 990원 심화 — 이 꿈을 내 사주에 더 깊이 맞춘 풀이 (결제 준비 중)</li></ul>'
+        +'<div class="dr-nextbtns"><button type="button" class="main" id="drFree">무료로 내 사주 보기 (다섯 갈래)</button>'
+        +'<button type="button" class="dr-ny" data-ovl="newyear">2027 신년운세 990원 보기</button></div>'
+        +'<p class="dr-pn" id="drPn">모든 풀이는 이 브라우저 안에서만 계산해요. 결제가 열리면 이 화면에서 바로 이어서 보실 수 있어요.</p></div>';
+    }
+    var titleHtml=(!r.generic&&r.title)?'<h3 class="dr-title">'+v(r.title)+'</h3>':'';
+    var disc=r.note?r.note+' 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.':'이 풀이는 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.';
+    m('drOut').innerHTML='<div class="dr-res dr-full" id="drRes">'
+      +'<div class="dr-hd"><span class="dr-kick">'+(r.generic?'꿈 한 장 풀이 · 일반 풀이':'꿈 한 장 핵심 풀이 · 무료')+'</span></div>'
+      +titleHtml
+      +'<div class="dr-body">'+bodyHtml+'</div>'
+      +doHtml+narrowHtml+meHtml+ctaHtml
+      +'<p class="td-disc">'+v(disc)+'</p>'
       +'<button type="button" class="dr-again" id="drAgain">다른 꿈 풀어 보기</button>'
       +'</div>';
     var res=m('drRes'); if(res&&res.scrollIntoView){try{res.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}}
   }
-
 
   /* ---------- 2027 신년 결 (정미년 · 990원) — 클로드 newyear.js 연결(뮤즈 수정 1건 포함) ---------- */
   var NY_STEM='甲乙丙丁戊己庚辛壬癸';
@@ -4276,6 +4660,14 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     ovCloseT=setTimeout(function(){ if(!ov.classList.contains('open')){ov.hidden=true; document.documentElement.classList.remove('ov-lock');} }, 280);
   }
 
+  function goFree(){
+    closeOv();
+    setTimeout(function(){
+      var g=document.querySelector('.gcta')||document.querySelector('.glass');
+      if(g&&g.scrollIntoView){try{g.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
+      var xn=m('xn'); if(xn){try{xn.focus({preventScroll:true});}catch(e){}}
+    },320);
+  }
   ov.addEventListener('click',function(ev){
     var t=ev.target;
     if(t===ov){closeOv();return;}
@@ -4287,19 +4679,22 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     if(t.closest('#nyGo')){nyGo();return;}
     if(t.closest('#nyBuy')){prToast('결제 준비 중이에요 · 2027 신년 결 990원');var npn=m('nyPn');if(npn)npn.textContent='2027 신년 결 990원을 골라 두셨어요. 결제는 아직 준비 중이라, 열리면 이 화면에서 바로 하실 수 있어요.';return;}
     if(t.closest('#tdGo')){syncTdBirth();tdGo();return;}
+    if(t.closest('#tdFree')||t.closest('#drFree')){goFree();return;}
     var db=t.closest('#drCal button');
     if(db){var dbox=m('drCal');Array.prototype.forEach.call(dbox.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b===db?'true':'false');});m('drLeapRow').hidden=db.getAttribute('data-v')!=='lun';return;}
     var chip=t.closest('#drChips button');
     if(chip){var ta=m('drTxt');ta.value=chip.getAttribute('data-c')||'';var cnt=m('drCnt');if(cnt)cnt.textContent=ta.value.length;Array.prototype.forEach.call(m('drChips').querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b===chip?'true':'false');});try{ta.focus();}catch(e){}return;}
+    var eb=t.closest('#drEmo button');
+    if(eb){var ea=eb.getAttribute('aria-pressed')==='true';Array.prototype.forEach.call(m('drEmo').querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',(b===eb&&!ea)?'true':'false');});return;}
+    var nr=t.closest('#drNar .dr-chips button');
+    if(nr){drNarClick(nr);return;}
     if(t.closest('#drGo')){drGo();return;}
-    if(t.closest('#drBuy')){prToast('결제 준비 중이에요 · 꿈해석 990원 단품');var pn=m('drPn');if(pn)pn.textContent='꿈해석 990원 단품 결제를 골라 두셨어요. 결제는 아직 준비 중이라, 열리면 이 화면에서 바로 하실 수 있어요.';return;}
-    if(t.closest('#drAgain')){var dt=m('drTxt');if(dt){ovBody.scrollTop=0;try{dt.focus();}catch(e){}}return;}
+    if(t.closest('#drAgain')){var o=m('drOut');if(o){o.innerHTML='';}try{ovBody.scrollTop=0;}catch(e){}var dt=m('drTxt');if(dt){try{dt.focus();}catch(e){}}return;}
     if(t.closest('#tdAgain')){var tw2=ovBody.querySelector('.td-wrap');if(tw2)tw2.classList.remove('td-done');var o2=m('tdOut');if(o2)o2.innerHTML='';try{ovBody.scrollTop=0;}catch(e){}return;}
   });
   ov.addEventListener('change',function(ev){
-    if(ev.target&&ev.target.id==='tdU'){var tt=m('tdT'); if(tt) tt.disabled=ev.target.checked;}
     if(ev.target&&ev.target.id==='nyU'){var ntt=m('nyT'); if(ntt) ntt.disabled=ev.target.checked;}
-    if(ev.target&&(ev.target.id==='tdU'||ev.target.id==='tdLeap'||ev.target.id==='tdT'))syncTdBirth();
+    if(ev.target&&ev.target.id==='tdLeap')syncTdBirth();
   });
   ov.addEventListener('input',function(ev){
     var el=ev.target, id=el&&el.id;
@@ -4308,12 +4703,16 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
       var lim=/Y$/.test(id)?4:2;
       el.value=el.value.replace(/[^0-9]/g,'').slice(0,lim);
     }
-    if(id==='tdY'||id==='tdM'||id==='tdD'||id==='tdT')syncTdBirth();
+    if(id==='tdY'||id==='tdM'||id==='tdD')syncTdBirth();
     if(id==='drTxt'){var c=m('drCnt'); if(c)c.textContent=el.value.length;}
+    if(id==='drN_e'){drNar.te=el.value;drNarUpd();}
+    if(id==='drN_p'){drNar.tp=el.value;drNarUpd();}
+    if(id==='drN_s'){drNar.ts=el.value;drNarUpd();}
   });
   ov.addEventListener('keydown',function(ev){
-    if(ev.key==='Enter'&&(ev.target.id==='tdY'||ev.target.id==='tdM'||ev.target.id==='tdD'||ev.target.id==='tdT')){ev.preventDefault();tdGo();}
+    if(ev.key==='Enter'&&(ev.target.id==='tdY'||ev.target.id==='tdM'||ev.target.id==='tdD')){ev.preventDefault();tdGo();}
     if(ev.key==='Enter'&&(ev.target.id==='nyY'||ev.target.id==='nyM'||ev.target.id==='nyD'||ev.target.id==='nyT')){ev.preventDefault();nyGo();}
+    if(ev.key==='Enter'&&(ev.target.id==='drN_e'||ev.target.id==='drN_p'||ev.target.id==='drN_s')){ev.preventDefault();return;}
     if(ev.key==='Escape'){closeOv();}
   });
   document.addEventListener('input',function(ev){

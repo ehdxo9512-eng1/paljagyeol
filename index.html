@@ -1961,6 +1961,10 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 .mstd[open] summary .ms-o{display:inline}
 /* ⑦ 2쪽 카드 문장 줄바꿈(함께 두터워요 넘침 방지) */
 #strip .pg.stat .st-el{white-space:normal;word-break:keep-all}
+
+/* ===== 2026-12-21 fix49: 오늘의 운세 결과 진입 시 상단 가림 방지 ===== */
+.td-wrap.td-done>.ov-eb,.td-wrap.td-done>.ov-h2,.td-wrap.td-done>.ov-sub,.td-wrap.td-done>.ov-card{display:none}
+.td-again{display:flex;width:fit-content;align-items:center;justify-content:center;margin:14px auto 0;min-height:42px;padding:8px 16px;border:1px solid #ffffff2e;border-radius:999px;background:#0b1020cc;color:#e5bf87;font-size:12.5px;font-weight:700;cursor:pointer}
 </style></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -2051,7 +2055,7 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 <footer class="sec foot">
 <div class="foot-brand">팔자결<span>여덟 글자로 그대의 '때'를 짚어 드려요</span></div>
 <p class="flinks"><a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="refund.html">환불 규정</a></p>
-<p class="fcontact">문의·환불: <a href="mailto:ehdxo9512@gmail.com">ehdxo9512@gmail.com</a> · 사업자 정보는 등록이 끝나면 이곳에 함께 적어 둘게요.</p>
+<p class="fcontact">문의: <a href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a> · 사업자 정보는 등록이 끝나면 이곳에 함께 적어 둘게요.</p>
 <p class="disc"><span>이 풀이는 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.</span><span>풀이 글과 그림은 AI로 만들었어요.</span><span>임신·태몽 풀이는 의학적 진단이나 성별 확인이 아니며 병원 검사·진료를 대신하지 않아요.</span></p>
 <p class="copy">© 팔자결 · paljagyeol.com</p>
 </footer>
@@ -3075,7 +3079,7 @@ function whenMonthListHtml(cat){
   var rows=pjY.map(function(m,i){
    var L=wcgML(cat,m,i),V=pjVerdict(m),r=V.rank;
    var d=new Date(m.from),mo=d.getUTCMonth()+1,sn=d.getUTCFullYear()+"년 ";
-   return '<li class="tone-'+L.tone+(r?' rk':'')+'"><div class="wcm-h"><b>'+sn+mo+'월</b><span class="gz">'+v(wcgGz(m))+'월</span><span class="tb '+L.tone+'">'+v(r===1?'가장 힘이 붙는 달':(L.label||toneLb[L.tone]))+'</span></div>'
+   return '<li class="tone-'+L.tone+(r?' rk':'')+'"><div class="wcm-h"><b>'+sn+mo+'월</b><span class="gz">'+v(wcgGz(m))+'월</span><span class="tb '+L.tone+'">'+v(r===1?'비교적 밝게 잡히는 달':(L.label||toneLb[L.tone]))+'</span></div>'
     +'<p class="wcm-w">'+v(L.why)+'</p>'
     +(L.todo?'<p class="wcm-t"><b>이렇게</b> '+v(L.todo)+'</p>':'')+'</li>';
   }).join("");
@@ -3327,8 +3331,8 @@ function whenChartHtml(cat,we){
   }).join("");
   var m1=top[0],L1=wcgML(cat,m1,0);
   var why1=String(L1.why||"").split(". ")[0]; if(why1&&!/[.!?]$/.test(why1))why1+=".";
-  var best="가장 힘이 붙는 달";
-  var next=top.length>1?" · 다음은 "+v(top.slice(1).map(function(m){return wcgMonthLabel(m)}).join(" · ")):"";
+  var best="비교적 밝게 잡히는 달";
+  var next=top.length>1?" · 함께 볼 달은 "+v(top.slice(1).map(function(m){return wcgMonthLabel(m)}).join(" · ")):"";
   return '<section class="pg dk me wcg">'
    +'<div class="wcg-hd"><p class="wcg-eb">앞으로 12개월 · 월별 흐름 그래프</p><h2>'+v(we)+'</h2><p class="wcg-sub">태어난 날 기준 월운(月運) 간지와 원국의 합·충·삼합으로 본 달마다의 흐름이에요</p></div>'
    +'<div class="wcg-best"><span class="lb">'+v(best)+'</span><div class="mm"><b>'+v(wcgYearMonth(m1))+'</b><span>'+v(wcgGz(m1))+'월 · '+v(wcgRange(m1))+'</span></div><p class="wh"><b>근거</b> '+v(why1)+'</p>'+(next?'<p class="wh wto"><span class="nx">'+next+'</span></p>':'')+'</div>'
@@ -3934,8 +3938,10 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
       +'<p class="td-rel"><b>내 원국과의 관계</b> '+v(rel)+'</p>'
       +'<p class="td-why">근거: 오늘 '+gz+'일의 천간 '+jo(tStem,'은','는')+' 내 일간 '+meStem+'에게 '+v(f.sipsin)+'의 기운이에요. '+(ch.P.length===4?'시주까지 여덟 글자':'시각 미입력이라 여섯 글자')+' 원국 기준으로 읽었어요.</p>'
       +'<p class="td-disc">이 풀이는 참고용 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.</p>'
-      +'</div>';
-    var res=m('tdRes'); if(res&&res.scrollIntoView){try{res.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}}
+      +'</div>'
+      +'<button type="button" class="td-again" id="tdAgain">다른 생년월일로 다시 넣기</button>';
+    var tw=out.parentElement; if(tw)tw.classList.add('td-done');
+    try{ovBody.scrollTop=0;}catch(e){}
   }
 
   /* ---------- 꿈해석 (990원 단품) ---------- */
@@ -4146,11 +4152,11 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
   }
   function nyLabel(m){return m.y1+'년 '+m.m1+'월';}
   function nyRange(m){var a=m.m1+'월 '+m.d1+'일',b=(m.y2!==m.y1?m.y2+'년 ':'')+m.m2+'월 '+m.d2+'일';return a+' ~ '+b;}
-  function nyStrength(m){return m.v>=5?'가장 힘이 붙는 달':(m.v===4?'힘이 붙는 달':(m.v===3?'이어 가기 좋은 달':(m.v===2?'잠시 지키는 달':'쉬어 가는 달')));}
+  function nyStrength(m){return m.v>=5?'힘이 크게 붙는 달':(m.v===4?'힘이 붙는 달':(m.v===3?'이어 가기 좋은 달':(m.v===2?'잠시 지키는 달':'쉬어 가는 달')));}
   function nyWhy(ch,m){
     var dmS=MJ_S[ch.D], dmEl=MJ_EL[ch.D>>1];
     var ssEl=MJ_EL[m.s>>1], bEl=MJ_EL[MJ_BE[m.b]];
-    var s=nyLabel(m)+'은 '+m.gz+'('+m.gzKo+')월로, 천간 '+MJ_S[m.s]+'('+ssEl+')'+jo(MJ_S[m.s],'이','가')+' 내 일간 '+dmS+'('+dmEl+')에게 '+m.ss+'의 기운으로 들어와요. ';
+    var s=nyLabel(m)+'은 '+m.gz+'('+m.gzKo+')월로, 천간 '+jo(MJ_S[m.s]+'('+ssEl+')','이','가')+' 내 일간 '+dmS+'('+dmEl+')에게 '+m.ss+'의 기운으로 들어와요. ';
     var plus=[];
     if((m.s>>1)===ch.help) plus.push('천간의 '+ssEl+' 기운이 내게 보태 주는 기운');
     if(MJ_BE[m.b]===ch.help) plus.push('월지의 '+bEl+' 기운이 내게 보태 주는 기운');
@@ -4192,7 +4198,7 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     ovBody.innerHTML='<div class="ny-wrap">'
       +'<p class="ov-eb">2027 신년 결 · 990원</p>'
       +'<h2 class="ov-h2">2027년 정미(丁未)년,<br>그대의 한 해 결</h2>'
-      +'<p class="ov-sub">생년월일을 넣으면 2027년 한 해 총평과 가장 힘이 붙는 달 하나를 먼저 보여 드려요. 열두 달 전체는 990원으로 펼쳐져요.</p>'
+      +'<p class="ov-sub">생년월일을 넣으면 2027년 한 해 총평과 비교적 밝게 잡히는 달 하나를 먼저 보여 드려요. 열두 달 전체는 990원으로 펼쳐져요.</p>'
       +'<div class="ov-card">'
       +'<div class="ov-calrow"><span class="ov-lab" style="margin:0">태어난 날</span><div class="ov-seg" id="nyCal"><button type="button" data-v="sol" aria-pressed="'+(lun?'false':'true')+'">양력</button><button type="button" data-v="lun" aria-pressed="'+(lun?'true':'false')+'">음력</button></div></div>'
       +'<div class="ov-dg"><label>년<input class="ov-inp" id="nyY" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1995" value="'+v(py)+'"></label><label>월<input class="ov-inp" id="nyM" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="05" value="'+v(pm)+'"></label><label>일<input class="ov-inp" id="nyD" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="15" value="'+v(pd)+'"></label></div>'
@@ -4225,7 +4231,7 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     var bi=nyBest(arr), best=arr[bi];
     var dmS=MJ_S[ch.D], dmEl=MJ_EL[ch.D>>1];
     var yc=newYear(dmS,'丁','2027년 정미(丁未)년',{label:nyLabel(best),why:nyWhy(ch,best)});
-    var bestHtml='<div class="ny-best"><span class="ny-bestlb">가장 힘이 붙는 달</span><div class="ny-bm"><b>'+v(nyLabel(best))+'</b><span>'+v(best.gzKo)+'월 · '+v(best.ss)+' · '+v(nyRange(best))+'</span></div><p class="ny-why"><b>근거</b> '+v(nyWhy(ch,best))+'</p></div>';
+    var bestHtml='<div class="ny-best"><span class="ny-bestlb">비교적 밝게 잡히는 달</span><div class="ny-bm"><b>'+v(nyLabel(best))+'</b><span>'+v(best.gzKo)+'월 · '+v(best.ss)+' · '+v(nyRange(best))+'</span></div><p class="ny-why"><b>근거</b> '+v(nyWhy(ch,best))+'</p></div>';
     var rest;
     if(nyPaid){
       var rows=arr.filter(function(_,i){return i!==bi;}).map(function(m){
@@ -4288,6 +4294,7 @@ if(typeof module!=='undefined') module.exports={dySipsin,dailyFortune,DAILY};
     if(t.closest('#drGo')){drGo();return;}
     if(t.closest('#drBuy')){prToast('결제 준비 중이에요 · 꿈해석 990원 단품');var pn=m('drPn');if(pn)pn.textContent='꿈해석 990원 단품 결제를 골라 두셨어요. 결제는 아직 준비 중이라, 열리면 이 화면에서 바로 하실 수 있어요.';return;}
     if(t.closest('#drAgain')){var dt=m('drTxt');if(dt){ovBody.scrollTop=0;try{dt.focus();}catch(e){}}return;}
+    if(t.closest('#tdAgain')){var tw2=ovBody.querySelector('.td-wrap');if(tw2)tw2.classList.remove('td-done');var o2=m('tdOut');if(o2)o2.innerHTML='';try{ovBody.scrollTop=0;}catch(e){}return;}
   });
   ov.addEventListener('change',function(ev){
     if(ev.target&&ev.target.id==='tdU'){var tt=m('tdT'); if(tt) tt.disabled=ev.target.checked;}

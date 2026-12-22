@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>팔자결 · 주문 재열람</title>
+<style>
+  :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; --bad:#ff9c9c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(120% 80% at 80% 0%, #1b2654 0%, #0b1026 55%, #070a18 100%); min-height:100vh; color:var(--ink); font:16px/1.7 "Pretendard Variable", Pretendard, "Noto Sans CJK KR", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 28px 16px 60px; }
+  .brand { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-weight:800; font-size:24px; color:var(--gold); letter-spacing:.04em; margin-bottom:4px; }
+  .sub { color:var(--mut); font-size:14px; margin-bottom:20px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin-bottom:14px; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px dashed rgba(169,180,214,.16); font-size:14.5px; }
+  .row:last-child { border-bottom:0; }
+  .row .k { color:var(--mut); flex:0 0 auto; }
+  .row .v { text-align:right; font-weight:600; }
+  h1 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:22px; margin:0 0 8px; line-height:1.4; }
+  .status-title { display:flex; align-items:center; gap:8px; font-weight:800; font-size:18px; margin-bottom:6px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--gold2); flex:0 0 auto; }
+  .dot.ok { background:var(--ok); } .dot.bad { background:var(--bad); }
+  .spin { width:16px; height:16px; border-radius:50%; border:2px solid rgba(244,213,138,.3); border-top-color:var(--gold2); animation:sp .9s linear infinite; flex:0 0 auto; }
+  @keyframes sp { to { transform: rotate(360deg); } }
+  .msg { color:#dfe4f3; font-size:15px; margin:4px 0 0; }
+  .hint { color:var(--mut); font-size:13px; margin-top:8px; }
+  /* 큰 주 버튼 2개: 저장/열람 + 링크 복사 */
+  .actions { display:grid; gap:10px; margin-top:14px; }
+  .main { display:block; width:100%; text-align:center; padding:17px 16px; border-radius:14px; border:0; cursor:pointer; font-weight:800; font-size:18px; text-decoration:none; letter-spacing:.01em; }
+  .main.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; box-shadow:0 6px 18px rgba(231,198,128,.18); }
+  .main.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+  .main.ghost.solid { background:rgba(244,213,138,.16); font-size:16px; padding:14px 16px; }
+  .main[hidden] { display:none; }
+  .main:disabled { opacity:.5; cursor:not-allowed; }
+  .copy-ok { color:var(--ok); font-size:13.5px; margin-top:8px; min-height:1.2em; text-align:center; }
+  .err { color:var(--bad); font-size:13.5px; margin-top:8px; white-space:pre-wrap; }
+  .meta { color:var(--mut); font-size:12.5px; margin-top:10px; line-height:1.6; }
+  details { margin-top:10px; }
+  summary { cursor:pointer; color:var(--gold2); font-size:14px; font-weight:700; }
+  .fixgrid { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin-top:10px; }
+  label.f { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); }
+  input, select { font:inherit; font-size:14px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:0; }
+  input[type=checkbox] { width:auto; }
+  .ck { display:flex; align-items:center; gap:6px; margin-top:10px; font-size:13.5px; color:var(--mut); }
+  .foot { color:#8d97b8; font-size:12px; margin-top:18px; line-height:1.7; }
+  .badge { font-size:12px; border:1px solid var(--line); border-radius:20px; padding:1px 9px; color:var(--gold2); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <div class="sub">주문 확인 · 유료 리포트 재열람</div>
+
+  <div class="card">
+    <h1 id="pname">{{ order.productName }}</h1>
+    <div class="row"><span class="k">결제 금액</span><span class="v">{{ '{:,}'.format(order.amount) }}원</span></div>
+    <div class="row"><span class="k">주문번호</span><span class="v" style="font-size:12.5px;word-break:break-all">{{ order.orderId }}</span></div>
+    <div class="row"><span class="k">결제수단</span><span class="v" id="paymethod">{{ order.payMethod }}</span></div>
+    <div class="row"><span class="k">주문 시각</span><span class="v" style="font-size:13px" id="createdat">{{ order.createdAt }}</span></div>
+  </div>
+
+  <div class="card" id="statusCard">
+    <div class="status-title" id="stTitle"><span class="spin"></span> 상태를 확인하고 있어요</div>
+    <p class="msg" id="stMsg"></p>
+    <div class="actions">
+      <a class="main gold" id="downloadBtn" href="#" hidden>PDF 저장</a>
+      <a class="main gold" id="screenBtn" href="#" hidden>화면 열람하기</a>
+      <button class="main ghost solid" id="copyBtn" type="button" hidden>링크 복사</button>
+    </div>
+    <div class="copy-ok" id="copyOk"></div>
+    <button class="main ghost" id="retryBtn" type="button" hidden style="margin-top:10px">다시 만들기</button>
+    <div class="err" id="errBox" hidden></div>
+    <div class="meta" id="metaBox"></div>
+  </div>
+
+  <div class="card" id="refundCard" hidden>
+    <div class="row" style="border:0;padding:0"><span class="k">환불</span><span class="v" style="font-weight:500;font-size:13px">결과물이 준비되지 않으면 문의 주세요. 바로 전액 환불해 드려요.</span></div>
+    <details id="refundDetails">
+      <summary>환불 요청하기</summary>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <input id="refundReason" type="text" placeholder="환불 사유 (예: 단순 변심)" value="단순 변심" style="flex:1">
+        <button class="main ghost" id="refundBtn" type="button" style="width:auto;margin:0;padding:10px 14px;font-size:14px">환불 요청</button>
+      </div>
+      <p class="hint">결제를 취소하면 이 재열람 링크의 열람도 함께 닫혀요.</p>
+    </details>
+  </div>
+
+  <div class="card" id="regenCard" hidden>
+    <details id="regenDetails">
+      <summary>생년월일을 잘못 넣었나요? · 무료 재생성 <span id="regenLeft"></span></summary>
+      <p class="hint">받기 전이거나 이름·생년월일·시각을 <b>단순 오타 수준</b>으로 잘못 넣었을 때 <b>1회 무료</b>로 다시 만들어 드려요. 다른 분의 사주로 바꾸려면 새로 구매해 주세요.</p>
+      <div class="fixgrid">
+        <label class="f">년 <input id="fixY" type="number" min="1921" max="2026" inputmode="numeric"></label>
+        <label class="f">월 <input id="fixM" type="number" min="1" max="12" inputmode="numeric"></label>
+        <label class="f">일 <input id="fixD" type="number" min="1" max="31" inputmode="numeric"></label>
+      </div>
+      <label class="f" style="margin-top:8px">태어난 시각 <input id="fixT" type="time"></label>
+      <label class="ck"><input id="fixUnknown" type="checkbox"> 태어난 시각을 몰라요</label>
+      <button class="main ghost" id="regenBtn" type="button">고친 정보로 무료 재생성</button>
+      <div class="err" id="regenErr" hidden></div>
+    </details>
+  </div>
+
+  <div class="foot">
+    <b style="color:var(--gold2)">잠깐!</b> 결제 완료 화면에서 <b>링크 복사</b>로 이 주소를 꼭 저장해 두세요. 이메일로 보내 드리지 않아요.<br>
+    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>
+    PDF로 내려받아 저장하면 기간 제한 없이 소장할 수 있어요. (990원 상품은 화면으로만 보여 드리고 PDF는 없어요.)<br>
+    {% if checkout_ui %}링크를 잃어버렸다면 주문번호·생년월일·결제수단 3가지로 <a href="/checkout#find" style="color:var(--gold2)">다시 찾기</a>를 이용해 주세요.<br>{% endif %}
+    팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+  </div>
+</div>
+
+<script>
+const TOKEN = {{ token | tojson }};
+const CONTACT = {{ contact_email | tojson }};
+const RETENTION_DAYS = {{ retention_days }};
+const CHECKOUT_UI = {{ checkout_ui | tojson }};
+let state = {{ order | tojson }};
+const $ = (id) => document.getElementById(id);
+const PAYLABEL = { card: '카드', kakaopay: '카카오페이', tosspay: '토스페이' };
+const kst = (s) => { if (!s) return '-'; try { return new Date(s).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return s; } };
+let timer = null;
+
+function setTitle(text, cls, spin) {
+  const el = $('stTitle');
+  el.innerHTML = '';
+  if (spin) { const s = document.createElement('span'); s.className = 'spin'; el.appendChild(s); }
+  else { const d = document.createElement('span'); d.className = 'dot ' + (cls || ''); el.appendChild(d); }
+  el.appendChild(document.createTextNode(text));
+}
+
+async function copyLink() {
+  const url = state.reportUrl || location.origin + '/report/' + TOKEN;
+  let ok = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(url); ok = true; }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  $('copyOk').textContent = ok ? '링크를 복사했어요. 메신저나 메모에 붙여 두세요.' : '자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.';
+  setTimeout(() => { $('copyOk').textContent = ''; }, 4000);
+}
+
+function render() {
+  const o = state;
+  const isScreen = o.deliverableType === 'screen';
+  $('pname').textContent = o.productName;
+  $('paymethod').textContent = PAYLABEL[o.payMethod] || o.payMethod || '-';
+  $('createdat').textContent = kst(o.createdAt);
+  $('downloadBtn').hidden = true;
+  $('screenBtn').hidden = true;
+  $('copyBtn').hidden = true;
+  $('retryBtn').hidden = true;
+  $('errBox').hidden = true;
+  $('metaBox').textContent = '';
+  $('refundCard').hidden = !o.canRefund;
+  $('regenCard').hidden = !(o.status === 'paid' && o.regenRemaining > 0);
+  $('regenLeft').textContent = o.regenRemaining > 0 ? '(' + o.regenRemaining + '회 남음)' : '(사용 완료)';
+
+  if (o.status === 'pending') {
+    setTitle('결제를 기다리고 있어요', '', false);
+    $('stMsg').textContent = '결제가 끝나면 이 화면에 결과물이 자동으로 나타나요.';
+    if (CHECKOUT_UI) {
+      const a = document.createElement('a');
+      a.className = 'main gold'; a.href = '/checkout'; a.textContent = '결제 화면으로 돌아가기';
+      if (!$('goCheckout')) { a.id = 'goCheckout'; $('statusCard').appendChild(a); } else { $('goCheckout').hidden = false; }
+    }
+    schedulePoll(4000);
+    return;
+  }
+  if ($('goCheckout')) $('goCheckout').hidden = true;
+
+  if (o.status === 'failed') {
+    setTitle('결제에 실패했어요', 'bad', false);
+    $('stMsg').textContent = '결제가 완료되지 않아 결과물이 만들어지지 않았어요. 다시 결제해 주세요.';
+    if (CHECKOUT_UI) {
+      const a = document.createElement('a'); a.className = 'main gold'; a.href = '/checkout'; a.textContent = '다시 결제하기';
+      if (!$('goCheckout')) { a.id = 'goCheckout'; $('statusCard').appendChild(a); } else { $('goCheckout').hidden = false; }
+    }
+    return;
+  }
+  if (o.status === 'cancelled') {
+    setTitle('취소된 주문이에요', '', false);
+    $('stMsg').textContent = '이 주문은 취소되었습니다. 새로 주문해 주세요.';
+    return;
+  }
+  if (o.status === 'refunded') {
+    setTitle('환불이 완료됐어요', '', false);
+    $('stMsg').textContent = '환불을 접수했어요. 결제 수단에 따라 실제 반영까지 며칠 걸릴 수 있어요. 환불된 주문의 다시 보기 링크는 더 이상 열 수 없어요.';
+    $('metaBox').textContent = '환불 시각 ' + kst(o.refundedAt);
+    return;
+  }
+
+  // paid — 990원 화면 제공 상품 (screen)
+  if (isScreen) {
+    if (o.screenStatus === 'ready') {
+      setTitle('화면이 준비됐어요', 'ok', false);
+      $('stMsg').textContent = '아래 버튼으로 화면을 여세요. 이 상품은 PDF를 만들지 않아요. 링크를 복사해 두면 기간 안에 다시 볼 수 있어요.';
+      const s = $('screenBtn'); s.href = '/report/' + encodeURIComponent(TOKEN) + '/screen'; s.hidden = false;
+      $('copyBtn').hidden = false;
+      $('metaBox').textContent = '화면 제공 · PDF 없음';
+      return;
+    }
+    if (o.screenStatus === 'failed') {
+      setTitle('화면을 만들지 못했어요', 'bad', false);
+      $('stMsg').textContent = '다시 해도 안 되면 문의 주세요. 바로 전액 환불해 드려요.';
+      $('retryBtn').hidden = false;
+      $('metaBox').textContent = '문의: ' + CONTACT;
+      return;
+    }
+    setTitle('화면을 준비하고 있어요', '', true);
+    $('stMsg').textContent = '보통 15초 안쪽 걸려요. 이 화면은 자동으로 새로 고쳐져요.';
+    $('metaBox').textContent = '';
+    schedulePoll(1500);
+    return;
+  }
+
+  // paid — PDF 상품 (9,900·19,800)
+  if (o.pdfStatus === 'ready') {
+    setTitle('PDF가 준비됐어요', 'ok', false);
+    $('stMsg').textContent = '아래 큰 버튼으로 PDF를 저장하거나 링크를 복사해 두세요. PDF는 기간 제한 없이 보관하세요. 다시 보기 링크는 오늘부터 ' + RETENTION_DAYS + '일 열려요.';
+    const d = $('downloadBtn'); d.href = '/report/' + encodeURIComponent(TOKEN) + '/pdf'; d.hidden = false;
+    $('copyBtn').hidden = false;
+    const parts = [];
+    if (o.pdfPages) parts.push(o.pdfPages + '쪽');
+    if (o.pdfBytes) parts.push((o.pdfBytes / 1048576).toFixed(2) + 'MB');
+    $('metaBox').textContent = parts.join(' · ');
+    return;
+  }
+  if (o.pdfStatus === 'failed') {
+    setTitle('PDF를 만들지 못했어요', 'bad', false);
+    $('stMsg').textContent = '다시 해도 안 되면 문의 주세요. 바로 전액 환불해 드려요.';
+    $('retryBtn').hidden = false;
+    $('metaBox').textContent = '문의: ' + CONTACT;
+    return;
+  }
+  setTitle(o.pdfStatus === 'none' ? 'PDF 생성을 준비하고 있어요' : 'PDF를 만들고 있어요', '', true);
+  $('stMsg').textContent = '보통 30초 안쪽 걸려요. 이 화면은 자동으로 새로 고쳐져요.';
+  $('metaBox').textContent = '';
+  schedulePoll(1500);
+}
+
+function schedulePoll(ms) {
+  clearTimeout(timer);
+  timer = setTimeout(poll, ms);
+}
+
+async function poll() {
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN), { cache: 'no-store' });
+    if (r.ok) { const j = await r.json(); if (j.order) { state = j.order; } }
+  } catch (e) { /* 네트워크 잠시 끊김 → 다음에 다시 */ }
+  render();
+}
+
+$('copyBtn').addEventListener('click', copyLink);
+
+$('retryBtn').addEventListener('click', async () => {
+  $('retryBtn').disabled = true;
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/retry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = '요청에 실패했어요. 잠시 후 다시 시도해 주세요.'; }
+  $('retryBtn').disabled = false;
+  render();
+});
+
+$('refundBtn').addEventListener('click', async () => {
+  if (!confirm('환불을 요청할까요? 환불이 완료되면 결과물을 더는 볼 수 없어요.')) return;
+  $('refundBtn').disabled = true;
+  try {
+    const reason = $('refundReason').value || '고객 환불 요청';
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/refund', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ reason }) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = '환불 요청에 실패했어요.'; }
+  $('refundBtn').disabled = false;
+  render();
+});
+
+$('fixUnknown').addEventListener('change', () => { $('fixT').disabled = $('fixUnknown').checked; });
+$('regenBtn').addEventListener('click', async () => {
+  $('regenErr').hidden = true;
+  const y = $('fixY').value, m = $('fixM').value, d = $('fixD').value;
+  if (!y || !m || !d) { $('regenErr').hidden = false; $('regenErr').textContent = '고친 생년월일을 넣어 주세요.'; return; }
+  $('regenBtn').disabled = true;
+  try {
+    const body = { reason: '생년월일 입력 오류 정정', corrected: { birth: { calendar: 'solar', y: Number(y), m: Number(m), d: Number(d), time: $('fixUnknown').checked ? null : ($('fixT').value || null), unknownTime: $('fixUnknown').checked } } };
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/regenerate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok) { $('regenErr').hidden = false; $('regenErr').textContent = (j.error && j.error.message) || '재생성 요청에 실패했어요.'; }
+  } catch (e) { $('regenErr').hidden = false; $('regenErr').textContent = '재생성 요청에 실패했어요.'; }
+  $('regenBtn').disabled = false;
+  render();
+});
+
+render();
+if (state.status === 'paid' && (['none', 'queued', 'processing'].includes(state.pdfStatus) || ['none', 'queued', 'processing'].includes(state.screenStatus))) schedulePoll(1500);
+</script>
+</body>
+</html>

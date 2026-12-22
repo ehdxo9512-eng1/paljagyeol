@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>팔자결 · 보관 기간 만료</title>
+<style>
+  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:#f3ead7; font:16px/1.75 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:keep-all; }
+  .wrap { max-width:520px; margin:0 auto; padding:48px 18px; text-align:center; }
+  .brand { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-weight:800; font-size:24px; color:#e7c680; letter-spacing:.04em; margin-bottom:26px; }
+  h1 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:22px; margin:0 0 10px; line-height:1.45; }
+  p { color:#a9b4d6; font-size:14.5px; margin:0 0 14px; }
+  a.btn { display:inline-block; margin-top:14px; padding:14px 22px; border-radius:12px; background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; font-weight:800; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <h1>보관 기간이 지나 삭제되었어요</h1>
+  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>
+     기간이 끝나면 입력값(생년월일·질문 등)과 PDF·화면 데이터를 지체 없이 삭제합니다.</p>
+  <p>PDF로 내려받아 저장하셨다면 그 파일은 기간 제한 없이 소장하실 수 있어요.</p>
+  <p style="font-size:13.5px">문의: <a href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}" style="color:#f4d58a">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p>
+  {% if checkout_ui %}<a class="btn" href="/checkout">새로 주문하기</a>{% endif %}
+</div>
+</body>
+</html>

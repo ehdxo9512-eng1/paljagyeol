@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>팔자결 · {{ screen.title }}</title>
+<style>
+  :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:var(--ink); font:16px/1.8 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:keep-all; overflow-wrap:break-word; }
+  .wrap { max-width:640px; margin:0 auto; padding:28px 16px 64px; }
+  .brand { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-weight:800; font-size:24px; color:var(--gold); letter-spacing:.04em; }
+  .sub { color:var(--mut); font-size:13.5px; margin:2px 0 18px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin-bottom:14px; }
+  h1 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:24px; margin:0 0 6px; line-height:1.4; color:#fff6df; }
+  h2 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:19px; margin:0 0 10px; line-height:1.45; color:var(--gold2); }
+  p { margin:0 0 12px; }
+  .muted { color:var(--mut); font-size:13px; }
+  .chip { display:inline-block; font-size:12.5px; border:1px solid var(--line); border-radius:20px; padding:2px 10px; color:var(--gold2); margin-bottom:8px; }
+  .hero { text-align:center; padding:26px 18px; }
+  .hero .big { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:30px; color:var(--gold2); line-height:1.35; margin:6px 0; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed rgba(169,180,214,.16); font-size:14.5px; }
+  .row:last-child { border-bottom:0; }
+  .row .k { color:var(--gold2); font-weight:700; flex:0 0 auto; }
+  .row .v { text-align:right; color:#e6e9f5; }
+  .month { border:1px solid rgba(169,180,214,.16); border-radius:12px; padding:12px 13px; margin-bottom:9px; background:rgba(7,10,24,.35); }
+  .month b { font-family:"Gowun Batang","Noto Serif CJK KR",serif; color:var(--gold2); font-size:16px; }
+  .month .tag { float:right; font-size:12px; color:#1a1408; background:var(--gold2); border-radius:20px; padding:1px 9px; font-weight:800; }
+  .month p { margin:6px 0 0; font-size:14px; color:#dfe4f3; }
+  .section { margin-bottom:14px; }
+  .section h2 { margin-bottom:8px; }
+  .section .body { font-size:15px; color:#e9ecf7; }
+  .actions { display:grid; gap:10px; margin-top:16px; }
+  .btn { display:block; width:100%; text-align:center; padding:16px; border-radius:14px; text-decoration:none; font-weight:800; font-size:17px; border:0; cursor:pointer; }
+  .btn.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; }
+  .btn.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+  .copy-ok { color:var(--ok); font-size:13.5px; margin-top:8px; min-height:1.2em; text-align:center; }
+  .foot { color:#8d97b8; font-size:12px; margin-top:18px; line-height:1.7; }
+  .pill { display:inline-block; border:1px solid var(--line); border-radius:20px; padding:1px 9px; font-size:12px; color:var(--gold2); }
+  /* 2026-12-21 fix55 — 990 '핵심 한 장' 구조 복원: 목차 목록 · 소제목/핵심/근거/해보기 · 직업 카드/목록 · 달력 표 */
+  .hero .ans { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-size:23px; line-height:1.4; color:#fff6df; margin:8px 0 6px; }
+  .hero .when { display:inline-block; font-size:12.5px; font-weight:800; color:#1a1408; background:var(--gold2); border-radius:20px; padding:2px 11px; margin-bottom:10px; }
+  .hero .lead { font-size:15px; line-height:1.7; color:#e9ecf7; margin:4px 0 14px; }
+  .hero .toc-h { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:15px; color:var(--gold); margin:14px 0 8px; padding-top:12px; border-top:1px solid var(--line); }
+  .toc { list-style:none; margin:0; padding:0; display:grid; gap:7px; text-align:left; }
+  .toc li { display:flex; gap:10px; align-items:flex-start; padding:9px 11px; border:1px solid rgba(169,180,214,.18); border-radius:10px; background:rgba(7,10,24,.35); }
+  .toc .tn { flex:0 0 auto; min-width:22px; font-weight:800; color:var(--gold2); font-size:13px; line-height:1.5; }
+  .toc b { display:block; font-size:14.5px; color:#fff6df; line-height:1.45; font-weight:800; }
+  .toc .tx { display:block; font-size:12.5px; color:var(--mut); line-height:1.45; margin-top:2px; }
+  .sec-body { font-size:15px; color:#e9ecf7; line-height:1.72; word-break:keep-all; }
+  .sec-body h3 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:16.5px; color:var(--gold2); margin:16px 0 6px; line-height:1.4; }
+  .sec-body h4 { font-size:14px; color:var(--gold2); margin:12px 0 4px; }
+  .sec-body p { margin:0 0 10px; }
+  /* 2026-12-22 fix57 — 핵심 문장(core)/근거(why) 문단 분리 · 해 보기/피하기(act) 문단 분리 */
+  .sec-body p.core { margin:0 0 6px; }
+  .sec-body p.why { margin:0 0 12px; }
+  .sec-body p.act { margin:0 0 8px; padding-left:10px; border-left:3px solid rgba(231,198,128,.45); }
+  .sec-body p.act b.gd { margin-right:4px; }
+  .sec-body .sub { font-size:13px; font-weight:700; color:var(--gold); margin:-4px 0 10px; }
+  .sec-body .small { font-size:12.5px; line-height:1.55; color:var(--mut); }
+  .sec-body .lead { font-weight:700; color:#fff6df; }
+  .sec-body b.gd { color:var(--gold2); }
+  .sec-body .tline { font-size:12.5px; color:var(--mut); margin:4px 0 10px; }
+  .sec-body .tline b { color:var(--gold2); }
+  .sec-body .term { border-left:3px solid var(--gold); background:rgba(231,198,128,.08); border-radius:0 10px 10px 0; padding:8px 11px; font-size:12.8px; line-height:1.55; color:#dfe4f3; margin:8px 0; }
+  .sec-body .term p { margin:0; }
+  .sec-body .term p + p { margin-top:4px; }
+  .sec-body .whybox { background:rgba(181,18,46,.16); border:1px solid rgba(255,109,134,.3); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#ffd9df; margin:10px 0; }
+  .sec-body .whybox b { color:#ff8fa0; margin-right:4px; }
+  .sec-body .force { background:rgba(127,224,176,.1); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#c9f3de; margin:10px 0; }
+  .sec-body .how { background:rgba(120,160,255,.12); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#d5e0ff; margin:10px 0; }
+  .sec-body .force b, .sec-body .how b { display:block; font-size:12px; margin-bottom:2px; }
+  .sec-body .force p, .sec-body .how p { margin:0; }
+  .sec-body .tlgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:8px 0 12px; }
+  .sec-body .tl { border:1px solid var(--line); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); }
+  .sec-body .tl .medal { display:none; }
+  .sec-body .tl b { display:block; font-size:12px; color:var(--gold); margin-bottom:3px; }
+  .sec-body .tl p { margin:0; font-size:13.5px; line-height:1.5; color:#f2f4fb; }
+  .sec-body .jlist { list-style:none; padding:0; margin:6px 0 12px; display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .sec-body .jlist li { border:1px solid var(--line); border-radius:10px; padding:8px 10px; font-size:13.5px; line-height:1.45; background:rgba(231,198,128,.07); color:#fff6df; }
+  .sec-body .jlist.weak li { background:rgba(169,180,214,.08); border-color:rgba(169,180,214,.25); color:#e6e9f5; }
+  .sec-body .cals2 { margin:8px 0 10px; }
+  .sec-body .cal { border:1px solid var(--line); border-radius:12px; padding:10px 10px 12px; background:rgba(7,10,24,.35); }
+  .sec-body .cal h3 { margin:0 0 6px; text-align:center; font-size:16px; color:var(--gold2); }
+  .sec-body .cal div { display:grid; grid-template-columns:repeat(7,1fr); text-align:center; font-size:13px; line-height:27px; }
+  .sec-body .cal i { font-style:normal; font-size:11px; color:var(--mut); }
+  .sec-body .cal u { text-decoration:none; color:#dfe4f3; }
+  .sec-body .cal .on { background:var(--gold2); color:#1a1408; font-weight:800; border-radius:50%; width:25px; height:25px; line-height:25px; margin:1px auto; }
+  .sec-body .daylist { display:grid; gap:0; margin:6px 0 10px; }
+  .sec-body .dayrow { display:flex; gap:10px; align-items:flex-start; font-size:13.5px; padding:8px 0; border-bottom:1px dashed rgba(169,180,214,.16); }
+  .sec-body .dayrow b { flex:0 0 auto; color:var(--gold2); }
+  .sec-body .dayrow span { color:#e6e9f5; }
+  .sec-body .gyeolbox { margin-top:12px; padding:10px 0 0; border-top:1px solid var(--line); font-size:13.5px; line-height:1.6; color:#dfe4f3; }
+  .sec-body .gyeolbox b { display:block; color:var(--gold2); font-size:12px; margin-bottom:2px; }
+  .sec-body .gyeolbox p { margin:0; }
+  .sec-body .gbars { display:grid; gap:6px; margin:8px 0; }
+  .sec-body .gbar { display:flex; align-items:center; gap:8px; font-size:12.5px; }
+  .sec-body .gbar b { flex:0 0 26px; color:var(--gold2); }
+  .sec-body .gtrack { flex:1; height:8px; border-radius:6px; background:rgba(169,180,214,.15); overflow:hidden; }
+  .sec-body .gtrack i { display:block; height:100%; border-radius:6px; }
+  .sec-body .gbar em { font-style:normal; font-weight:800; color:#fff6df; min-width:12px; text-align:right; }
+  .sec-body .gbar small { color:var(--mut); font-size:11px; }
+  .sec-body .ghint { font-size:12px; color:var(--mut); margin:0 0 8px; }
+  .sec-body .gblock { border:1px solid var(--line); border-radius:10px; background:rgba(7,10,24,.35); padding:8px 11px; margin-bottom:7px; }
+  .sec-body .gblock small { display:block; font-size:11.5px; color:var(--gold); font-weight:700; }
+  .sec-body .gblock b { display:block; font-size:14px; color:#fff6df; margin:1px 0; }
+  .sec-body .gblock p { margin:0; font-size:12.5px; color:var(--mut); }
+  .sec-body .mcards { display:grid; gap:8px; margin:8px 0 10px; }
+  .sec-body .mc { border:1px solid var(--line); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); }
+  .sec-body .mc .rk { display:inline-block; min-width:20px; font-weight:800; color:var(--gold2); font-size:12px; }
+  .sec-body .mc .hd b { display:block; font-size:14px; color:#fff6df; }
+  .sec-body .mc .hd em { font-style:normal; font-size:12px; color:var(--gold); }
+  .sec-body .mc p { font-size:13px; margin:5px 0 0; }
+  .sec-body .mc p.ssm { font-weight:700; color:var(--gold2); }
+  .sec-body .mdet { border:1px solid rgba(169,180,214,.18); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); margin-bottom:8px; }
+  .sec-body .mdet .mh b { font-size:14px; color:#fff6df; }
+  .sec-body .mdet .mh em { font-style:normal; font-size:12px; color:var(--gold); margin-left:6px; }
+  .sec-body .mdet p { font-size:13px; margin:5px 0 0; }
+  .sec-body .mdet p i { font-style:normal; font-weight:800; color:var(--gold2); margin-right:5px; }
+  .sec-body .mdet p.ssm { font-weight:700; color:var(--gold2); }
+  .sec-body .mdet p.av { color:var(--mut); }
+  .sec-body .mchart { display:none; }
+  .sec-body .ilgr { border:1px solid var(--line); border-radius:10px; padding:7px 11px; font-size:12.5px; color:var(--gold); margin:0 0 8px; }
+  .sec-body .ilgr img { display:none; }
+  .sec-body table { width:100%; border-collapse:collapse; font-size:13px; margin:6px 0 10px; }
+  .sec-body th, .sec-body td { border:1px solid var(--line); padding:5px 6px; text-align:center; }
+  .sec-body th { color:var(--gold2); background:rgba(7,10,24,.35); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <div class="sub">화면 열람 · {{ order.productName }} <span class="pill">PDF 없음</span></div>
+
+  {% if screen.type == 'newyear' %}
+    {% set d = screen.data %}
+    <div class="card hero">
+      <div class="chip">{{ d.chip or '2027 신년운세' }}</div>
+      <div class="muted">{{ d.sub or '' }}</div>
+      <h1>{{ d.title or screen.title }}</h1>
+      <div class="big">{{ d.bestb or '' }}</div>
+      <div class="muted">{{ d.bestlb or '힘이 붙는 달' }}{% if d.bests %} · {{ d.bests }}{% endif %}</div>
+      {% if d.why %}<p style="margin-top:12px">{{ d.why }}</p>{% endif %}
+    </div>
+    {% if d.oh3 or d.body %}
+    <div class="card">
+      <h2>{{ d.oh3 or '한 해 총평' }}</h2>
+      <p>{{ d.body or '' }}</p>
+      {% if d.care %}<p class="muted">{{ d.care }}</p>{% endif %}
+    </div>
+    {% endif %}
+    <div class="card">
+      <h2>열두 달 전체</h2>
+      {% for r in d.rows %}
+        <div class="month"><span class="tag">{{ r.tag }}</span><b>{{ r.h }}{% if r.gz %} · {{ r.gz }}{% endif %}</b><p>{{ r.p }}</p></div>
+      {% endfor %}
+      {% if d.note %}<p class="muted" style="margin-top:8px">{{ d.note }}</p>{% endif %}
+    </div>
+  {% elif screen.type == 'topic' %}
+    {% if screen.summary and (screen.summary.answer or screen.summary.toc) %}
+    <div class="card hero">
+      {# 2026-12-22 fix57 — 상단 배지('일·이직 · 핵심 한 장')가 큰 제목과 글자 그대로 중복되어 배지를 뺐다 #}
+      <h1>{{ screen.title }}</h1>
+      {% if screen.summary.answer %}<div class="ans">{{ screen.summary.answer }}</div>{% endif %}
+      {% if screen.summary.when %}<div class="when">{{ screen.summary.when }}</div>{% endif %}
+      {% if screen.summary.lead %}<p class="lead">{{ screen.summary.lead }}</p>{% endif %}
+      {% if screen.summary.toc %}
+      <h2 class="toc-h">목차</h2>
+      <ol class="toc">
+        {% for r in screen.summary.toc %}
+        <li><span class="tn">{{ r.tn }}</span><div><b>{{ r.b }}</b>{% if r.tx %}<span class="tx">{{ r.tx }}</span>{% endif %}</div></li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+      {% if screen.summary.note %}<p class="muted" style="margin:10px 0 0">{{ screen.summary.note }}</p>{% endif %}
+    </div>
+    {% else %}
+    <div class="card">
+      <h1>{{ screen.title }}</h1>
+      {% if screen.summary %}<p style="color:#e9ecf7">{{ screen.summary.text or screen.summary.lead or '' }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% for s in screen.sections %}
+      <div class="card section"{% if s.cls %} data-sec="{{ s.cls }}"{% endif %}>
+        <h2>{{ s.head }}</h2>
+        {% if s.html %}<div class="sec-body">{{ s.html | safe }}</div>{% else %}<div class="body">{{ s.text }}</div>{% endif %}
+      </div>
+    {% endfor %}
+  {% else %}
+    <div class="card">
+      <div class="chip">꿈해석 심화</div>
+      <h1>{{ screen.title }}</h1>
+      <p>{{ screen.message or '' }}</p>
+      {% if screen.dream %}
+        <div class="row"><span class="k">꿈</span><span class="v">{{ screen.dream.text }}</span></div>
+        {% if screen.dream.emotion %}<div class="row"><span class="k">감정</span><span class="v">{{ screen.dream.emotion }}</span></div>{% endif %}
+        {% if screen.dream.place %}<div class="row"><span class="k">장소</span><span class="v">{{ screen.dream.place }}</span></div>{% endif %}
+        {% if screen.dream.person %}<div class="row"><span class="k">사람</span><span class="v">{{ screen.dream.person }}</span></div>{% endif %}
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <p class="muted" style="text-align:center">{{ screen.notice or '화면으로 보는 상품이에요. PDF는 제공되지 않아요.' }}</p>
+
+  <div class="actions">
+    <button class="btn gold" id="copyBtn" type="button">링크 복사</button>
+    <a class="btn ghost" href="/report/{{ token }}">주문 재열람 페이지로</a>
+  </div>
+  <div class="copy-ok" id="copyOk"></div>
+
+  <div class="foot">
+    다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
+    팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+  </div>
+</div>
+<script>
+const REPORT_URL = {{ order.reportUrl | tojson }};
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  let ok = false;
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(REPORT_URL); ok = true; } } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea'); ta.value = REPORT_URL; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  document.getElementById('copyOk').textContent = ok ? '링크를 복사했어요. 메신저나 메모에 붙여 두세요.' : '자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.';
+  setTimeout(() => { document.getElementById('copyOk').textContent = ''; }, 4000);
+});
+</script>
+</body>
+</html>

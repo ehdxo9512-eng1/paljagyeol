@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>팔자결 · 결제</title>
+<style>
+  :root { --navy:#0b1026; --card:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --bad:#ff9c9c; --ok:#8fe6bd; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); color:var(--ink); font:15.5px/1.65 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:keep-all; overflow-wrap:break-word; }
+  .wrap { max-width:620px; margin:0 auto; padding:24px 16px 70px; }
+  .brand { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-weight:800; font-size:26px; color:var(--gold); letter-spacing:.04em; }
+  .sub { color:var(--mut); font-size:13.5px; margin:2px 0 18px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:18px 16px; margin-bottom:14px; }
+  h2 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:18px; margin:0 0 12px; }
+  .prods { display:grid; gap:9px; }
+  .prod { display:flex; gap:10px; align-items:flex-start; padding:13px 13px; border:1px solid var(--line); border-radius:12px; cursor:pointer; background:rgba(7,10,24,.35); }
+  .prod input { margin-top:4px; accent-color:#e7c680; }
+  .prod b { display:block; font-size:15.5px; }
+  .prod .pr { color:var(--gold2); font-weight:800; font-size:17px; margin-left:auto; white-space:nowrap; }
+  .prod small { color:var(--mut); font-size:12.5px; display:block; line-height:1.5; }
+  .prod.hot { border-color:rgba(244,213,138,.65); background:rgba(231,198,128,.08); }
+  .badge { font-size:11px; background:var(--gold2); color:#1a1408; border-radius:20px; padding:1px 7px; font-weight:800; margin-left:5px; vertical-align:1px; }
+  .tag { font-size:11px; border:1px solid var(--line); color:var(--gold2); border-radius:20px; padding:0 6px; margin-left:5px; vertical-align:1px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
+  .grid.two { grid-template-columns:repeat(2,1fr); }
+  label.f { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); margin-bottom:9px; }
+  input[type=text], input[type=number], input[type=time], select, textarea { font:inherit; font-size:14.5px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:9px; padding:10px 11px; width:100%; min-width:0; }
+  textarea { resize:vertical; min-height:54px; }
+  .ck { display:flex; align-items:center; gap:7px; font-size:13.5px; color:var(--mut); margin:4px 0 10px; }
+  .ck input { accent-color:#e7c680; }
+  .pays { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .pay { display:flex; align-items:center; justify-content:center; gap:6px; border:1px solid var(--line); border-radius:11px; padding:11px 6px; cursor:pointer; font-weight:700; font-size:14px; background:rgba(7,10,24,.35); }
+  .pay input { accent-color:#e7c680; }
+  .pay:has(input:checked) { border-color:var(--gold2); background:rgba(231,198,128,.12); }
+  .btn { display:block; width:100%; padding:15px 16px; border-radius:12px; border:0; font-weight:800; font-size:17px; cursor:pointer; background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; margin-top:6px; text-decoration:none; text-align:center; }
+  .btn:disabled { opacity:.5; cursor:not-allowed; }
+  .btn.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); font-size:15px; padding:13px; }
+  .btn.big { font-size:18px; padding:17px 16px; }
+  .log { font-size:13.5px; color:#dfe4f3; white-space:pre-wrap; line-height:1.65; }
+  .log .ok { color:var(--ok); } .log .err { color:var(--bad); }
+  .hint { color:var(--mut); font-size:12.5px; line-height:1.6; margin-top:8px; }
+  [hidden] { display:none !important; }
+  a.go { display:inline-block; color:var(--gold2); font-weight:700; margin-top:8px; }
+  .done-actions { display:grid; gap:10px; margin-top:12px; }
+  .copy-ok { color:var(--ok); font-size:13.5px; min-height:1.2em; text-align:center; margin-top:8px; }
+  .findgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .findrow { display:grid; grid-template-columns:1fr; gap:8px; }
+  #findResult { margin-top:12px; font-size:14px; }
+  #findResult a { color:var(--gold2); font-weight:800; word-break:break-all; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <div class="sub">결제수단: 카드 · 카카오페이 · 토스페이</div>
+
+  <div class="card">
+    <h2>1. 상품 고르기</h2>
+    <div class="prods" id="prods"></div>
+    <p class="hint">990원 2종(신년운세 · 핵심 한 장)은 <b>화면으로 보기 · PDF 없음</b>, 9,900원·19,800원만 PDF를 만듭니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. 사주 정보</h2>
+    <label class="f">이름 (선택) <input id="name" type="text" maxlength="20" placeholder="홍길동"></label>
+    <div id="topicWrap">
+      <div class="grid two">
+        <label class="f">갈래 <select id="topic"></select></label>
+        <label class="f">지금 상황 <select id="status"></select></label>
+      </div>
+      <div id="qWrap"></div>
+    </div>
+    <div class="grid">
+      <label class="f">태어난 해 <input id="by" type="number" min="1921" max="2026" placeholder="1995" inputmode="numeric"></label>
+      <label class="f">월 <input id="bm" type="number" min="1" max="12" placeholder="5" inputmode="numeric"></label>
+      <label class="f">일 <input id="bd" type="number" min="1" max="31" placeholder="15" inputmode="numeric"></label>
+    </div>
+    <div class="grid two">
+      <label class="f">달력 <select id="cal"><option value="solar">양력</option><option value="lunar">음력</option></select></label>
+      <label class="f">출생 도시 <select id="city"></select></label>
+    </div>
+    <label class="f">태어난 시각 <input id="time" type="time"></label>
+    <label class="ck"><input id="unknown" type="checkbox"> 태어난 시각을 몰라요</label>
+    <div class="grid two">
+      <label class="f">성별 <select id="gender"><option value="female">여성</option><option value="male">남성</option></select></label>
+      <label class="f">달력 윤달 <select id="leapWrap" disabled><option value="">(양력)</option></select></label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. 결제수단</h2>
+    <div class="pays" id="pays"></div>
+    <div id="mockBox" hidden>
+      <label class="f" style="margin-top:12px">모의 PG 결과 (테스트용)
+        <select id="mockOutcome">
+          <option value="paid">결제 성공</option>
+          <option value="failed">결제 실패</option>
+          <option value="tamper">금액 변조 시도 (서버가 거절해야 함)</option>
+          <option value="wrongmethod">허용 외 수단(네이버페이) 시도</option>
+        </select>
+      </label>
+    </div>
+    <label class="ck"><input id="ckAge" type="checkbox"> 만 19세 이상이에요</label>
+    <label class="ck"><input id="ckRefund" type="checkbox"> 풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요</label>
+    <button class="btn" id="payBtn" disabled>결제하기</button>
+    <p class="hint" id="modeHint"></p>
+  </div>
+
+  <div class="card" id="doneCard" hidden>
+    <h2 id="doneTitle">결제가 완료됐어요</h2>
+    <p class="hint" id="doneMsg" style="font-size:14px;color:#dfe4f3"></p>
+    <div class="done-actions">
+      <a class="btn big" id="donePdfBtn" href="#" hidden>PDF 저장</a>
+      <a class="btn big" id="doneScreenBtn" href="#" hidden>화면 열람하기</a>
+      <button class="btn ghost big" id="doneCopyBtn" type="button">링크 복사</button>
+    </div>
+    <div class="copy-ok" id="doneCopyOk"></div>
+    <p class="hint" id="doneStatus"></p>
+    <a class="go" id="doneReportLink" href="#">재열람 페이지에서 보기 →</a>
+  </div>
+
+  <div class="card" id="logCard" hidden>
+    <h2>진행 상황</h2>
+    <div class="log" id="log"></div>
+  </div>
+
+  <div class="card" id="findCard">
+    <h2 id="find">주문을 잃어버렸나요? · 다시 찾기</h2>
+    <p class="hint" style="margin-top:0">이메일로 링크를 보내지 않아요. <b>주문번호 + 생년월일 + 결제수단</b> 3가지가 모두 맞아야 재열람 링크를 다시 알려 드려요.</p>
+    <label class="f">주문번호 (예: pj-...) <input id="findOrderId" type="text" autocomplete="off" placeholder="pj-..."></label>
+    <div class="findgrid">
+      <label class="f">태어난 해 <input id="findY" type="number" min="1921" max="2026" placeholder="1995" inputmode="numeric"></label>
+      <label class="f">월 <input id="findM" type="number" min="1" max="12" placeholder="5" inputmode="numeric"></label>
+      <label class="f">일 <input id="findD" type="number" min="1" max="31" placeholder="15" inputmode="numeric"></label>
+    </div>
+    <label class="f">결제수단
+      <select id="findPay">
+        <option value="card">카드</option>
+        <option value="kakaopay">카카오페이</option>
+        <option value="tosspay">토스페이</option>
+      </select>
+    </label>
+    <button class="btn ghost" id="findBtn" type="button">재열람 링크 다시 찾기</button>
+    <div id="findResult"></div>
+  </div>
+</div>
+
+<script>
+/* QA 목업 프리뷰 — 서버 /api/config(PORTONE_MODE=mock) 공개 응답을 내장. 비밀값·실결제키 없음. */
+window.__PJ_QA_MOCK_CONFIG__ = {"mode":"mock","currency":"KRW","storeId":null,"channels":{"card":null,"kakaopay":null,"tosspay":null},"payMethods":[{"id":"card","label":"카드","portone":{"payMethod":"CARD"}},{"id":"kakaopay","label":"카카오페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"KAKAOPAY"}}},{"id":"tosspay","label":"토스페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"TOSSPAY"}}}],"products":[{"id":"newyear_990","name":"2027 신년운세 (화면으로 보기)","price":990,"kind":"newyear","topic":"newyear","questions":0,"description":"2027 정미년 한 해 총평 + 힘이 붙는 달 + 열두 달 전체 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_990","name":"핵심 한 장 (화면으로 보기)","price":990,"kind":"topic","topic":null,"questions":0,"description":"고른 갈래의 핵심 풀이 1장 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_9900","name":"자세히 보기 (한 주제 · PDF 19~24쪽)","price":9900,"kind":"topic","topic":null,"questions":1,"description":"핵심 한 장 + 내 고민 1개 답 + 12개월 흐름(연애는 좋은 석 달) + 다섯 해 · PDF 19~24쪽","deliverable":"pdf","pdfIncluded":true,"pages":"19~24쪽"},{"id":"topic_19800","name":"한 주제 깊이 (고민 3개 답 · PDF 30~32쪽)","price":19800,"kind":"topic","topic":null,"questions":3,"description":"9,900원 내용 모두 + 고민 3개 답 + 12개월 달력 + PDF 30~32쪽","deliverable":"pdf","pdfIncluded":true,"pages":"30~32쪽"}],"topics":[{"id":"love","label":"연애·결혼","statuses":["지금은 혼자예요","썸이 있어요","연애 중이에요","결혼을 앞두고 있어요","헤어진 사람이 생각나요"],"sampleQuestion":"제 인연은 언제쯤 나타나나요?"},{"id":"work","label":"일·이직","statuses":["취업을 준비하고 있어요","이직을 생각하고 있어요","시험을 준비하고 있어요","내 일을 시작하고 싶어요","쉬면서 방향을 찾고 있어요"],"sampleQuestion":"지금 회사를 옮겨도 될까요?"},{"id":"baby","label":"임신·아기","statuses":["자연스럽게 기다리고 있어요","시험관이나 인공수정을 준비해요","지금 임신 중이에요","언젠가 아이를 갖고 싶어요"],"sampleQuestion":"아이 기운이 가장 강한 때는 언제인가요?"},{"id":"wealth","label":"재물·돈길","statuses":["직장에서 월급 받아요","사업·가게를 해요","프리랜서·부업 중이에요","학생·취업 준비 중이에요"],"sampleQuestion":"모으기 좋은 때가 궁금해요"},{"id":"relation","label":"사람·관계","statuses":["가족 사이가 고민이에요","직장·동료 사이가 고민이에요","친구 사이가 고민이에요","모임·이웃 사이가 고민이에요"],"sampleQuestion":"사람 사이의 내 결과 힘이 붙는 달이 궁금해요"}],"paymentWindow":{"sdkUrl":"https://cdn.portone.io/v2/browser-sdk-develop.js"},"reportRetentionDays":30,"freeRegenerations":1,"refundSlaHours":24,"autoRefundEnabled":false};
+(function () {
+  var cfg = window.__PJ_QA_MOCK_CONFIG__;
+  var realFetch = window.fetch ? window.fetch.bind(window) : null;
+  window.fetch = function (url, opts) {
+    var u = (typeof url === "string") ? url : ((url && url.url) || "");
+    if (u === "/api/config" || /\/api\/config(\?|$)/.test(u)) {
+      var body = JSON.stringify(cfg);
+      if (typeof Response === "function") return Promise.resolve(new Response(body, { status: 200, headers: { "Content-Type": "application/json" } }));
+      return Promise.resolve({ ok: true, status: 200, json: function () { return Promise.resolve(cfg); } });
+    }
+    if (realFetch) return realFetch(url, opts);
+    return Promise.reject(new Error("QA 정적 프리뷰: 서버 API 없음"));
+  };
+})();
+</script>
+<script>
+const $ = (id) => document.getElementById(id);
+const CITIES = ['서울','인천','대전','광주','대구','부산','강릉','제주','수원','춘천','청주','전주','창원','포항','울산','세종','천안','여수','목포','원주'];
+const PAY_ORDER = ['card','kakaopay','tosspay'];
+let CFG = null, PRODUCTS = {}, TOPICS = {};
+let doneTimer = null, lastOrder = null;
+
+function log(msg, cls) {
+  $('logCard').hidden = false;
+  const line = document.createElement('div');
+  if (cls) line.className = cls;
+  line.textContent = msg;
+  $('log').appendChild(line);
+}
+
+async function copyText(text) {
+  let ok = false;
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(text); ok = true; } } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  return ok;
+}
+
+async function boot() {
+  CFG = await (await fetch('/api/config')).json();
+  CFG.products.forEach(p => PRODUCTS[p.id] = p);
+  CFG.topics.forEach(t => TOPICS[t.id] = t);
+
+  $('prods').innerHTML = CFG.products.map((p) => `
+    <label class="prod ${p.id === 'topic_19800' ? 'hot' : ''}">
+      <input type="radio" name="prod" value="${p.id}" ${p.id === 'topic_19800' ? 'checked' : ''}>
+      <span><b>${p.name}${p.id === 'topic_19800' ? '<span class="badge">추천</span>' : ''}${p.deliverable === 'screen' ? '<span class="tag">화면 · PDF 없음</span>' : ''}</b><small>${p.description}</small></span>
+      <span class="pr">${p.price.toLocaleString('ko-KR')}원</span>
+    </label>`).join('');
+  $('prods').addEventListener('change', syncProduct);
+
+  $('topic').innerHTML = CFG.topics.map(t => `<option value="${t.id}">${t.label}</option>`).join('');
+  $('topic').addEventListener('change', syncStatus);
+  $('city').innerHTML = CITIES.map(c => `<option>${c}</option>`).join('');
+  $('pays').innerHTML = CFG.payMethods.map(m => `
+    <label class="pay"><input type="radio" name="pay" value="${m.id}" ${m.id === 'card' ? 'checked' : ''}>${m.label}</label>`).join('');
+
+  const isMock = CFG.mode === 'mock';
+  $('mockBox').hidden = !isMock;
+  $('modeHint').textContent = isMock
+    ? 'PORTONE_MODE=mock — 내장 모의 PG로 주문→결제검증→결과물 생성→재열람까지 검증합니다. 실제 돈은 나가지 않아요.'
+    : 'PortOne V2 ' + CFG.mode + ' 모드 — 결제창에서 실제(또는 테스트) 결제를 진행합니다.';
+
+  $('unknown').addEventListener('change', () => { $('time').disabled = $('unknown').checked; });
+  $('cal').addEventListener('change', () => { $('leapWrap').disabled = $('cal').value !== 'lunar'; });
+  $('payBtn').addEventListener('click', pay);
+  $('ckAge').addEventListener('change', syncPayBtn);
+  $('ckRefund').addEventListener('change', syncPayBtn);
+  $('doneCopyBtn').addEventListener('click', async () => {
+    if (!lastOrder) return;
+    const ok = await copyText(lastOrder.reportUrl);
+    $('doneCopyOk').textContent = ok ? '링크를 복사했어요. 메신저나 메모에 붙여 두세요.' : '자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.';
+    setTimeout(() => { $('doneCopyOk').textContent = ''; }, 4000);
+  });
+  $('findBtn').addEventListener('click', lookup);
+  if (location.hash === '#find') $('findCard').scrollIntoView();
+  syncProduct();
+  syncPayBtn();
+}
+
+// 2026-12-22 fix58 — 만 19세·청약철회 제한 확인 2개를 모두 체크해야 결제 버튼이 열린다
+function syncPayBtn() {
+  const ok = $('ckAge').checked && $('ckRefund').checked;
+  $('payBtn').disabled = !ok;
+}
+
+function selectedProduct() {
+  return PRODUCTS[document.querySelector('input[name=prod]:checked').value];
+}
+
+function syncProduct() {
+  const p = selectedProduct();
+  const isTopic = p.kind === 'topic';
+  $('topicWrap').hidden = !isTopic;
+  const need = isTopic ? p.questions : 0;
+  let html = '';
+  for (let i = 1; i <= need; i++) {
+    const t = TOPICS[$('topic').value] || CFG.topics[0];
+    const ph = i === 1 ? (t.sampleQuestion || '가장 궁금한 질문') : (i === 2 ? '더 알고 싶은 것 (선택 아님 · 필수 입력)' : '하나 더');
+    html += `<label class="f">질문 ${i} <textarea class="q" maxlength="120" placeholder="${ph}"></textarea></label>`;
+  }
+  if (isTopic && need === 0) html = '<p class="hint">핵심 한 장은 질문 없이 갈래와 생년월일만으로 보여 드려요.</p>';
+  $('qWrap').innerHTML = html;
+  syncStatus();
+}
+
+function syncStatus() {
+  const t = TOPICS[$('topic').value] || CFG.topics[0];
+  $('status').innerHTML = t.statuses.map((s) => `<option>${s}</option>`).join('');
+  document.querySelectorAll('#qWrap textarea.q').forEach((el, i) => {
+    if (i === 0) el.placeholder = t.sampleQuestion;
+  });
+}
+
+function buildPayload() {
+  const p = selectedProduct();
+  const questions = [...document.querySelectorAll('#qWrap textarea.q')].map(el => el.value.trim()).filter(Boolean);
+  const payload = {
+    productId: p.id,
+    payMethod: document.querySelector('input[name=pay]:checked').value,
+    customerName: $('name').value.trim() || undefined,
+    birth: {
+      calendar: $('cal').value,
+      y: Number($('by').value), m: Number($('bm').value), d: Number($('bd').value),
+      time: $('unknown').checked ? null : ($('time').value || null),
+      unknownTime: $('unknown').checked,
+      city: $('city').value,
+      gender: $('gender').value,
+    },
+  };
+  if (p.kind === 'topic') {
+    payload.topic = $('topic').value;
+    payload.questions = questions;
+    payload.statusLabel = $('status').value;
+  } else {
+    payload.questions = [];
+  }
+  return payload;
+}
+
+function validate(payload, p) {
+  const b = payload.birth;
+  if (!b.y || !b.m || !b.d) return '생년월일을 모두 넣어 주세요.';
+  if (!b.unknownTime && !b.time) return '태어난 시각을 넣거나 "시각을 몰라요"를 체크해 주세요.';
+  if (p.kind === 'topic' && payload.questions.length !== p.questions) return `질문 ${p.questions}개를 모두 적어 주세요.`;
+  if (!$('ckAge').checked) return '만 19세 이상이에요를 확인해 주세요.';
+  if (!$('ckRefund').checked) return '풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요를 확인해 주세요.';
+  return null;
+}
+
+function idempotencyFor(payload) {
+  const hash = JSON.stringify(payload);
+  let st = {};
+  try { st = JSON.parse(sessionStorage.getItem('pj_checkout_idem') || '{}'); } catch (e) {}
+  if (st.hash !== hash || !st.key) {
+    st = { hash, key: (crypto.randomUUID ? crypto.randomUUID() : 'idem-' + Date.now() + '-' + Math.random().toString(16).slice(2)) };
+    sessionStorage.setItem('pj_checkout_idem', JSON.stringify(st));
+  }
+  return st.key;
+}
+
+async function loadPortOneSdk() {
+  if (window.PortOne && window.PortOne.requestPayment) return window.PortOne;
+  await new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = CFG.paymentWindow.sdkUrl;
+    s.onload = resolve; s.onerror = () => reject(new Error('PortOne SDK를 불러오지 못했어요.'));
+    document.head.appendChild(s);
+  });
+  return window.PortOne;
+}
+
+function showDone(order) {
+  lastOrder = order;
+  const isScreen = order.deliverableType === 'screen';
+  $('doneCard').hidden = false;
+  $('doneCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  $('doneReportLink').href = order.reportUrl;
+  $('doneCopyBtn').hidden = false;
+  $('donePdfBtn').hidden = true;
+  $('doneScreenBtn').hidden = true;
+  clearInterval(doneTimer);
+  const refresh = (o) => {
+    lastOrder = o;
+    if (isScreen) {
+      $('doneTitle').textContent = o.screenStatus === 'ready' ? '결제가 완료됐어요 · 화면이 준비됐어요' : (o.screenStatus === 'failed' ? '결제는 됐지만 화면 생성에 실패했어요' : '결제가 완료됐어요 · 화면을 준비하고 있어요');
+      $('doneMsg').textContent = o.screenStatus === 'ready' ? '아래 버튼으로 화면을 여세요. 이 상품은 PDF를 만들지 않아요.' : '화면이 준비되면 아래 버튼으로 열 수 있어요. 이 화면은 자동으로 바뀌어요.';
+      const sb = $('doneScreenBtn');
+      sb.href = o.reportUrl; sb.hidden = false;
+      if (o.screenStatus === 'ready') { sb.textContent = '화면 열람하기'; sb.classList.remove('ghost'); }
+      else { sb.textContent = '재열람 페이지에서 상태 보기'; }
+      $('doneStatus').textContent = o.screenStatus === 'failed' ? '재열람 페이지에서 다시 시도해 주세요.' : (o.screenStatus === 'ready' ? '' : '화면 준비 중…');
+      if (['ready', 'failed'].includes(o.screenStatus)) clearInterval(doneTimer);
+    } else {
+      const ready = o.pdfStatus === 'ready';
+      $('doneTitle').textContent = ready ? '결제가 완료됐어요 · PDF가 준비됐어요' : (o.pdfStatus === 'failed' ? '결제는 됐지만 PDF 생성에 실패했어요' : '결제가 완료됐어요 · PDF를 만들고 있어요');
+      $('doneMsg').textContent = ready ? '아래 큰 버튼으로 PDF를 저장하거나 링크를 복사해 두세요. PDF는 기간 제한 없이 보관하세요. 다시 보기 링크는 오늘부터 30일 열려요.' : 'PDF가 준비되면 아래 PDF 저장 버튼이 열려요. 이 화면은 자동으로 바뀌어요.';
+      const db = $('donePdfBtn');
+      db.href = '/report/' + encodeURIComponent(o.orderToken) + '/pdf';
+      db.hidden = false;
+      if (ready) { db.classList.remove('ghost'); db.removeAttribute('aria-disabled'); db.textContent = 'PDF 저장'; }
+      else { db.classList.add('ghost'); db.setAttribute('aria-disabled', 'true'); db.textContent = o.pdfStatus === 'failed' ? 'PDF 다시 만들기 (재열람 페이지)' : 'PDF 준비 중…'; }
+      $('doneStatus').textContent = ready ? (o.pdfPages ? o.pdfPages + '쪽 · ' + (o.pdfBytes / 1048576).toFixed(2) + 'MB' : '') : (o.pdfStatus === 'failed' ? '재열람 페이지에서 다시 시도해 주세요.' : 'PDF 생성 중…');
+      if (['ready', 'failed'].includes(o.pdfStatus)) clearInterval(doneTimer);
+    }
+  };
+  refresh(order);
+  doneTimer = setInterval(async () => {
+    if (!lastOrder) return;
+    try {
+      const r = await fetch('/api/orders/' + encodeURIComponent(lastOrder.orderToken), { cache: 'no-store' });
+      if (r.ok) { const j = await r.json(); if (j.order) refresh(j.order); }
+    } catch (e) {}
+  }, 1000);
+}
+
+async function pay() {
+  const btn = $('payBtn');
+  const p = selectedProduct();
+  const payload = buildPayload();
+  const bad = validate(payload, p);
+  if (bad) { log('입력 확인: ' + bad, 'err'); return; }
+  btn.disabled = true;
+  $('log').innerHTML = '';
+  $('doneCard').hidden = true;
+  try {
+    const idem = idempotencyFor(payload);
+    log('① 주문 생성 요청…');
+    let r = await fetch('/api/orders', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Idempotency-Key': idem }, body: JSON.stringify({ idempotencyKey: idem, ...payload }) });
+    let j = await r.json();
+    if (!r.ok) { log('주문 생성 실패: ' + (j.error ? j.error.code + ' · ' + j.error.message : r.status), 'err'); syncPayBtn(); return; }
+    let order = j.order;
+    log(`   주문 ${order.orderId} · ${order.productName} · ${order.amount.toLocaleString('ko-KR')}원 · ${order.deliverableType === 'screen' ? '화면 제공(PDF 없음)' : 'PDF 생성'}` + (j.idempotentReplay ? ' (같은 요청 재생 — 기존 주문 재사용)' : ''), 'ok');
+
+    if (CFG.mode === 'mock') {
+      const outcome = $('mockOutcome').value;
+      const mock = { paymentId: order.paymentId, outcome: outcome === 'paid' || outcome === 'tamper' || outcome === 'wrongmethod' ? 'paid' : outcome };
+      if (outcome === 'tamper') mock.amount = 990;
+      if (outcome === 'wrongmethod') { mock.method = 'naverpay'; mock.easyPayProvider = 'NAVERPAY'; }
+      log('② 모의 PG 결제 요청… (' + outcome + ')');
+      const mr = await fetch('/api/mock/payments', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(mock) });
+      const mj = await mr.json();
+      if (!mr.ok) { log('모의 결제 실패: ' + (mj.error ? mj.error.message : mr.status), 'err'); syncPayBtn(); return; }
+      log(`   모의 PG 응답: ${mj.status} · ${JSON.stringify(mj.amount)} · ${mj.method.type}${mj.method.provider ? ' ' + mj.method.provider : ''}`, 'ok');
+    } else {
+      log('② PortOne 결제창 호출…');
+      const method = CFG.payMethods.find(m => m.id === payload.payMethod);
+      const channelKey = CFG.channels[payload.payMethod];
+      if (!CFG.storeId || !channelKey) throw new Error(`PORTONE_STORE_ID 또는 ${payload.payMethod} 채널키가 설정되지 않았어요.`);
+      const PortOne = await loadPortOneSdk();
+      const req = {
+        storeId: CFG.storeId, channelKey, paymentId: order.paymentId,
+        orderName: order.productName, totalAmount: order.amount, currency: 'KRW',
+        ...method.portone,
+      };
+      const res = await PortOne.requestPayment(req);
+      if (!res || res.code) {
+        const msg = (res && res.message) || '결제가 취소되었거나 실패했어요.';
+        log('   결제창 응답: ' + msg, 'err');
+        await fetch('/api/payments/fail', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: order.paymentId, code: (res && res.code) || 'CLIENT_CANCEL', message: msg }) }).catch(() => {});
+        syncPayBtn(); return;
+      }
+      log('   결제창 완료: ' + res.paymentId, 'ok');
+    }
+
+    log('③ 서버 결제 검증…');
+    r = await fetch('/api/payments/complete', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentId: order.paymentId }) });
+    j = await r.json();
+    if (!r.ok) {
+      log('결제 검증 거절: ' + (j.error ? j.error.code + ' · ' + j.error.message : r.status), 'err');
+      if (j.order && j.order.orderToken) {
+        const a = document.createElement('a'); a.className = 'go'; a.href = j.order.reportUrl; a.textContent = '주문 상태 보기 →'; $('log').appendChild(a);
+      }
+      syncPayBtn(); return;
+    }
+    order = j.order;
+    log(`   검증 통과 · 상태 ${order.status} · ${order.deliverableType === 'screen' ? '화면 ' + order.screenStatus : 'PDF ' + order.pdfStatus}`, 'ok');
+    showDone(order);
+    syncPayBtn();
+  } catch (e) {
+    log('오류: ' + (e && e.message ? e.message : e), 'err');
+    syncPayBtn();
+  }
+}
+
+async function lookup() {
+  const box = $('findResult');
+  box.innerHTML = '';
+  const orderId = $('findOrderId').value.trim();
+  const y = Number($('findY').value), m = Number($('findM').value), d = Number($('findD').value);
+  if (!orderId || !y || !m || !d) { box.textContent = '주문번호와 생년월일을 모두 넣어 주세요.'; box.style.color = 'var(--bad)'; return; }
+  const btn = $('findBtn'); btn.disabled = true;
+  try {
+    const r = await fetch('/api/orders/lookup', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ orderId, birth: { y, m, d }, payMethod: $('findPay').value }),
+    });
+    const j = await r.json();
+    if (!r.ok) {
+      box.textContent = (j.error && j.error.message) || '주문 정보를 찾지 못했어요.';
+      box.style.color = 'var(--bad)';
+    } else {
+      box.style.color = 'var(--ok)';
+      box.innerHTML = '<b>찾았어요!</b> 재열람 링크: <a href="' + j.reportUrl + '">' + j.reportUrl + '</a><br>';
+      const a = document.createElement('a'); a.className = 'btn ghost'; a.href = j.reportUrl; a.textContent = '재열람 페이지 열기'; a.style.marginTop = '8px';
+      box.appendChild(a);
+      const c = document.createElement('button'); c.className = 'btn ghost'; c.type = 'button'; c.textContent = '링크 복사'; c.style.marginTop = '8px';
+      c.addEventListener('click', async () => { const ok = await copyText(j.reportUrl); c.textContent = ok ? '복사했어요!' : '복사 실패 — 주소를 직접 복사해 주세요'; setTimeout(() => { c.textContent = '링크 복사'; }, 2500); });
+      box.appendChild(c);
+    }
+  } catch (e) {
+    box.textContent = '요청에 실패했어요. 잠시 후 다시 시도해 주세요.'; box.style.color = 'var(--bad)';
+  }
+  btn.disabled = false;
+}
+
+boot().catch(e => { log('설정을 불러오지 못했어요: ' + e.message, 'err'); });
+</script>
+</body>
+</html>

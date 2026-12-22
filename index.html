@@ -3009,10 +3009,12 @@ function bdGuard(cfg){
    }
    if(id===cfg.m){
     digits=digits.slice(0,2);
+    if(digits==="0"){el.value="0";return;}
     if(digits){var n=+digits;if(n<1||n>12){el.value="";say(el,"월은 1~12까지예요");return;}var yv=String(els[0].value||"");if(yv.length===4){var tm=bdToday();if(+yv===tm.y&&n>tm.m){el.value="";say(el,FUT);return;}}digits=String(n);}
     el.value=digits;clampD();return;
    }
    digits=digits.slice(0,2);
+   if(digits==="0"){el.value="0";return;}
    if(digits){var dn=+digits,md=maxDay(),s=ymd();if(dn<1||dn>md){el.value="";say(el,dayMsg());return;}if(s.y&&s.m&&isFuture(s.y,s.m,dn)){el.value="";say(el,FUT);return;}digits=String(dn);}
    el.value=digits;
   });

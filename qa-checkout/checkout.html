@@ -63,6 +63,7 @@
   .city-list li.gc-none { cursor:default; color:var(--mut); font-size:13.5px; justify-content:flex-start; }
   .city-hint { display:block; font-size:12.5px; line-height:1.5; color:var(--mut); }
   .city-field.picked .city-hint { color:var(--gold2); font-weight:700; }
+  input.bad { border-color:var(--bad)!important; box-shadow:inset 0 0 0 1px var(--bad)!important; }
 </style>
 </head>
 <body>
@@ -361,6 +362,7 @@ async function boot() {
   }
 
   $('unknown').addEventListener('change', () => { $('time').disabled = $('unknown').checked; });
+  ['by','bm','bd'].forEach(id => { const e = $(id); if (e) e.addEventListener('input', () => e.classList.remove('bad')); });
   $('cal').addEventListener('change', () => {
     const lunar = $('cal').value === 'lunar';
     $('leapWrap').disabled = !lunar;
@@ -480,10 +482,44 @@ function buildPayload() {
   return payload;
 }
 
+const BD_LUN = "3801a4b275364b46016a93501ad423436b543012b6320195b222293740014972962c964701e4a3601ea52552da944015b534012b623332ae410192e307392d4901c953801d4a2663b4a4501b69350156d254255b430125d320192d212392b4001a952873a954701b4a3601b552652ad544014db340125b2333257420152b308352b490169538016aa27635aa4501ab535014b624434ae4301a5732015272132d263901d952972d55470156a36019ad265295d45014ae3301a4e2243a4d4101d253083aa94801b543701d6a27632da460195b350149b244349b4301a4b32a364b50016a539016d428636b548012b6360195b26529374501497340164b2232d4a4001ea53082da949015ad38012b6275326e460192e3501c962343c954201d4a3101da52122b55390156c287355b480125d370192d255392b4401a953301b4a223374a4001b553092ab549014ba3801a5b2752a57460152b3501a95244369542016aa3101ad52122ab540014b628634ae";
+function checkoutBirthCheck(b) {
+  const y = +b.y, m = +b.m, d = +b.d, lun = b.calendar === 'lunar';
+  if (!b.y || !b.m || !b.d) { let f = ''; if (!b.y) f += 'y'; if (!b.m) f += 'm'; if (!b.d) f += 'd'; return { msg: '년, 월, 일을 모두 적어 주세요.', f: f }; }
+  if (!(y >= 1921 && y <= 2026) || !Number.isInteger(y)) return { msg: '태어난 해를 다시 확인해 주세요.', f: 'y' };
+  if (!(m >= 1 && m <= 12) || !Number.isInteger(m)) return { msg: '월은 1~12 사이로 적어 주세요.', f: 'm' };
+  const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-').map(Number);
+  if (lun) {
+    if (y > 2025) return { msg: '음력은 2025년까지 바꿔 드려요. 그 뒤 날짜는 양력으로 넣어 주세요.', f: 'y' };
+    const row = BD_LUN.substr(7 * (y - 1921), 7), lm = parseInt(row[2], 16), bits = parseInt(row.slice(3), 16).toString(2).slice(1);
+    const ix = m - 1 + ((lm && m > lm) ? 1 : 0), mx = bits[ix] === '1' ? 30 : 29;
+    if (!(d >= 1 && d <= mx) || !Number.isInteger(d)) return { msg: '음력 ' + y + '년 ' + m + '월은 ' + mx + '일까지 있어요.', f: 'd' };
+    let r = +row.slice(0, 2) + d; for (let j = 0; j < ix; j++) r += bits[j] === '1' ? 30 : 29;
+    const dd = new Date(Date.UTC(y, 0, r)), sy = dd.getUTCFullYear(), sm = dd.getUTCMonth() + 1, sd = dd.getUTCDate();
+    if (sy > p[0] || (sy === p[0] && (sm > p[1] || (sm === p[1] && sd > p[2])))) return { msg: '오늘 이후 날짜는 넣을 수 없어요.', f: 'd' };
+  } else {
+    const mx = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    if (!(d >= 1 && d <= mx) || !Number.isInteger(d)) {
+      if (m === 2 && mx === 28) return { msg: y + '년 2월은 28일까지 있어요.', f: 'd' };
+      return { msg: m + '월은 ' + mx + '일까지 있어요.', f: 'd' };
+    }
+    if (y > p[0] || (y === p[0] && (m > p[1] || (m === p[1] && d > p[2])))) return { msg: '오늘 이후 날짜는 넣을 수 없어요.', f: 'd' };
+  }
+  return null;
+}
+function paintBirthBad(f) {
+  ['by', 'bm', 'bd'].forEach((id, i) => { const el = $(id); if (el) el.classList.toggle('bad', !!f && f.indexOf('ymd'[i]) >= 0); });
+}
+function bdErrCheck(b) {
+  const r = checkoutBirthCheck(b);
+  paintBirthBad(r ? r.f : '');
+  return r ? r.msg : null;
+}
 function validate(payload, p) {
   if (!p) return '상품을 먼저 골라 주세요.';
   const b = payload.birth;
-  if (!b.y || !b.m || !b.d) return '생년월일을 모두 넣어 주세요.';
+  const _bdErr = bdErrCheck(b);
+  if (_bdErr) return _bdErr;
   if (!b.unknownTime && !b.time) return '태어난 시각을 넣거나 "시각을 몰라요"를 체크해 주세요.';
   if (!b.city) return '태어난 도시를 검색해서 골라 주세요.';
   if (p.kind === 'topic') {

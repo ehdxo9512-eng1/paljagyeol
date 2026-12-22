@@ -35,3 +35,7 @@
 - 출생 도시: 20곳 고르기 → 메인(pages-repo/index.html)과 같은 검색·자동완성 목록(국내 39 · 해외 34 = 73곳)
 - 목업 전용 문구(`PORTONE_MODE=mock` 안내·`모의 PG 결과` 칸)는 `mode === "mock"` 렌더에서만 만든다. 실서비스(`mode != "mock"`) 렌더에는 0건(문구·DOM 모두).
 - `checkout-mock.html`의 내장 목업 설정은 2026-12-22 갱신 `PORTONE_MODE=mock` `/api/config` 응답과 같습니다(`storeId: null`, `channels` 전부 `null`).
+
+## 2026-12-22 fix66 갱신
+- `checkout.html`: 생년월일 검증 문구 7종(빈칸·월 1~12·없는 날·평년 2/29·미래·연도 범위·음력 날수) + 틀린 칸 빨간 테두리(`bad`) 반영 (본문 index.html과 같은 규칙·문구).
+- `checkout-mock.html`: 내장 목업 `/api/config`의 relation 갈래 label을 `인연·귀인`으로 동기화.

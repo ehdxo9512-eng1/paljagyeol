@@ -64,6 +64,7 @@
   .city-list li.gc-none { cursor:default; color:var(--mut); font-size:13.5px; justify-content:flex-start; }
   .city-hint { display:block; font-size:12.5px; line-height:1.5; color:var(--mut); }
   .city-field.picked .city-hint { color:var(--gold2); font-weight:700; }
+  input.bad { border-color:var(--bad)!important; box-shadow:inset 0 0 0 1px var(--bad)!important; }
 </style>
 </head>
 <body>
@@ -166,7 +167,7 @@
 
 <script>
 /* QA 목업 프리뷰 — 서버 /api/config(PORTONE_MODE=mock) 공개 응답을 내장. 비밀값·실결제키 없음. */
-window.__PJ_QA_MOCK_CONFIG__ = {"mode":"mock","currency":"KRW","storeId":null,"channels":{"card":null,"kakaopay":null,"tosspay":null},"payMethods":[{"id":"card","label":"카드","portone":{"payMethod":"CARD"}},{"id":"kakaopay","label":"카카오페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"KAKAOPAY"}}},{"id":"tosspay","label":"토스페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"TOSSPAY"}}}],"products":[{"id":"newyear_990","name":"2027 신년운세 (화면으로 보기)","price":990,"kind":"newyear","topic":"newyear","questions":0,"description":"2027 정미년 한 해 총평 + 힘이 붙는 달 + 열두 달 전체 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_990","name":"핵심 한 장 (화면으로 보기)","price":990,"kind":"topic","topic":null,"questions":0,"description":"고른 갈래의 핵심 풀이 1장 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_9900","name":"자세히 보기 (한 주제 · PDF 19~24쪽)","price":9900,"kind":"topic","topic":null,"questions":1,"description":"핵심 한 장 + 내 고민 1개 답 + 12개월 흐름(연애는 좋은 석 달) + 다섯 해 · PDF 19~24쪽","deliverable":"pdf","pdfIncluded":true,"pages":"19~24쪽"},{"id":"topic_19800","name":"한 주제 깊이 (고민 3개 답 · PDF 30~32쪽)","price":19800,"kind":"topic","topic":null,"questions":3,"description":"9,900원 내용 모두 + 고민 3개 답 + 12개월 달력 + PDF 30~32쪽","deliverable":"pdf","pdfIncluded":true,"pages":"30~32쪽"}],"topics":[{"id":"love","label":"연애·결혼","statuses":["지금은 혼자예요","썸이 있어요","연애 중이에요","결혼을 앞두고 있어요","헤어진 사람이 생각나요"],"sampleQuestion":"제 인연은 언제쯤 나타나나요?"},{"id":"work","label":"일·이직","statuses":["취업을 준비하고 있어요","이직을 생각하고 있어요","시험을 준비하고 있어요","내 일을 시작하고 싶어요","쉬면서 방향을 찾고 있어요"],"sampleQuestion":"지금 회사를 옮겨도 될까요?"},{"id":"baby","label":"임신·아기","statuses":["자연스럽게 기다리고 있어요","시험관이나 인공수정을 준비해요","지금 임신 중이에요","언젠가 아이를 갖고 싶어요"],"sampleQuestion":"아이 기운이 가장 강한 때는 언제인가요?"},{"id":"wealth","label":"재물·돈길","statuses":["직장에서 월급 받아요","사업·가게를 해요","프리랜서·부업 중이에요","학생·취업 준비 중이에요"],"sampleQuestion":"모으기 좋은 때가 궁금해요"},{"id":"relation","label":"사람·관계","statuses":["가족 사이가 고민이에요","직장·동료 사이가 고민이에요","친구 사이가 고민이에요","모임·이웃 사이가 고민이에요"],"sampleQuestion":"사람 사이의 내 결과 힘이 붙는 달이 궁금해요"}],"paymentWindow":{"sdkUrl":"https://cdn.portone.io/v2/browser-sdk-develop.js"},"reportRetentionDays":30,"freeRegenerations":1,"refundSlaHours":24,"autoRefundEnabled":false};
+window.__PJ_QA_MOCK_CONFIG__ = {"mode":"mock","currency":"KRW","storeId":null,"channels":{"card":null,"kakaopay":null,"tosspay":null},"payMethods":[{"id":"card","label":"카드","portone":{"payMethod":"CARD"}},{"id":"kakaopay","label":"카카오페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"KAKAOPAY"}}},{"id":"tosspay","label":"토스페이","portone":{"payMethod":"EASY_PAY","easyPay":{"easyPayProvider":"TOSSPAY"}}}],"products":[{"id":"newyear_990","name":"2027 신년운세 (화면으로 보기)","price":990,"kind":"newyear","topic":"newyear","questions":0,"description":"2027 정미년 한 해 총평 + 힘이 붙는 달 + 열두 달 전체 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_990","name":"핵심 한 장 (화면으로 보기)","price":990,"kind":"topic","topic":null,"questions":0,"description":"고른 갈래의 핵심 풀이 1장 · 화면으로 보기 · PDF 없음","deliverable":"screen","pdfIncluded":false,"pages":null},{"id":"topic_9900","name":"자세히 보기 (한 주제 · PDF 19~24쪽)","price":9900,"kind":"topic","topic":null,"questions":1,"description":"핵심 한 장 + 내 고민 1개 답 + 12개월 흐름(연애는 좋은 석 달) + 다섯 해 · PDF 19~24쪽","deliverable":"pdf","pdfIncluded":true,"pages":"19~24쪽"},{"id":"topic_19800","name":"한 주제 깊이 (고민 3개 답 · PDF 30~32쪽)","price":19800,"kind":"topic","topic":null,"questions":3,"description":"9,900원 내용 모두 + 고민 3개 답 + 12개월 달력 + PDF 30~32쪽","deliverable":"pdf","pdfIncluded":true,"pages":"30~32쪽"}],"topics":[{"id":"love","label":"연애·결혼","statuses":["지금은 혼자예요","썸이 있어요","연애 중이에요","결혼을 앞두고 있어요","헤어진 사람이 생각나요"],"sampleQuestion":"제 인연은 언제쯤 나타나나요?"},{"id":"work","label":"일·이직","statuses":["취업을 준비하고 있어요","이직을 생각하고 있어요","시험을 준비하고 있어요","내 일을 시작하고 싶어요","쉬면서 방향을 찾고 있어요"],"sampleQuestion":"지금 회사를 옮겨도 될까요?"},{"id":"baby","label":"임신·아기","statuses":["자연스럽게 기다리고 있어요","시험관이나 인공수정을 준비해요","지금 임신 중이에요","언젠가 아이를 갖고 싶어요"],"sampleQuestion":"아이 기운이 가장 강한 때는 언제인가요?"},{"id":"wealth","label":"재물·돈길","statuses":["직장에서 월급 받아요","사업·가게를 해요","프리랜서·부업 중이에요","학생·취업 준비 중이에요"],"sampleQuestion":"모으기 좋은 때가 궁금해요"},{"id":"relation","label":"인연·귀인","statuses":["가족 사이가 고민이에요","직장·동료 사이가 고민이에요","친구 사이가 고민이에요","모임·이웃 사이가 고민이에요"],"sampleQuestion":"사람 사이의 내 결과 힘이 붙는 달이 궁금해요"}],"paymentWindow":{"sdkUrl":"https://cdn.portone.io/v2/browser-sdk-develop.js"},"reportRetentionDays":30,"freeRegenerations":1,"refundSlaHours":24,"autoRefundEnabled":false};
 (function () {
   var cfg = window.__PJ_QA_MOCK_CONFIG__;
   var realFetch = window.fetch ? window.fetch.bind(window) : null;
@@ -380,6 +381,7 @@ async function boot() {
   }
 
   $('unknown').addEventListener('change', () => { $('time').disabled = $('unknown').checked; });
+  ['by','bm','bd'].forEach(id => { const e = $(id); if (e) e.addEventListener('input', () => e.classList.remove('bad')); });
   $('cal').addEventListener('change', () => {
     const lunar = $('cal').value === 'lunar';
     $('leapWrap').disabled = !lunar;
@@ -499,10 +501,44 @@ function buildPayload() {
   return payload;
 }
 
+const BD_LUN = "3801a4b275364b46016a93501ad423436b543012b6320195b222293740014972962c964701e4a3601ea52552da944015b534012b623332ae410192e307392d4901c953801d4a2663b4a4501b69350156d254255b430125d320192d212392b4001a952873a954701b4a3601b552652ad544014db340125b2333257420152b308352b490169538016aa27635aa4501ab535014b624434ae4301a5732015272132d263901d952972d55470156a36019ad265295d45014ae3301a4e2243a4d4101d253083aa94801b543701d6a27632da460195b350149b244349b4301a4b32a364b50016a539016d428636b548012b6360195b26529374501497340164b2232d4a4001ea53082da949015ad38012b6275326e460192e3501c962343c954201d4a3101da52122b55390156c287355b480125d370192d255392b4401a953301b4a223374a4001b553092ab549014ba3801a5b2752a57460152b3501a95244369542016aa3101ad52122ab540014b628634ae";
+function checkoutBirthCheck(b) {
+  const y = +b.y, m = +b.m, d = +b.d, lun = b.calendar === 'lunar';
+  if (!b.y || !b.m || !b.d) { let f = ''; if (!b.y) f += 'y'; if (!b.m) f += 'm'; if (!b.d) f += 'd'; return { msg: '년, 월, 일을 모두 적어 주세요.', f: f }; }
+  if (!(y >= 1921 && y <= 2026) || !Number.isInteger(y)) return { msg: '태어난 해를 다시 확인해 주세요.', f: 'y' };
+  if (!(m >= 1 && m <= 12) || !Number.isInteger(m)) return { msg: '월은 1~12 사이로 적어 주세요.', f: 'm' };
+  const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-').map(Number);
+  if (lun) {
+    if (y > 2025) return { msg: '음력은 2025년까지 바꿔 드려요. 그 뒤 날짜는 양력으로 넣어 주세요.', f: 'y' };
+    const row = BD_LUN.substr(7 * (y - 1921), 7), lm = parseInt(row[2], 16), bits = parseInt(row.slice(3), 16).toString(2).slice(1);
+    const ix = m - 1 + ((lm && m > lm) ? 1 : 0), mx = bits[ix] === '1' ? 30 : 29;
+    if (!(d >= 1 && d <= mx) || !Number.isInteger(d)) return { msg: '음력 ' + y + '년 ' + m + '월은 ' + mx + '일까지 있어요.', f: 'd' };
+    let r = +row.slice(0, 2) + d; for (let j = 0; j < ix; j++) r += bits[j] === '1' ? 30 : 29;
+    const dd = new Date(Date.UTC(y, 0, r)), sy = dd.getUTCFullYear(), sm = dd.getUTCMonth() + 1, sd = dd.getUTCDate();
+    if (sy > p[0] || (sy === p[0] && (sm > p[1] || (sm === p[1] && sd > p[2])))) return { msg: '오늘 이후 날짜는 넣을 수 없어요.', f: 'd' };
+  } else {
+    const mx = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    if (!(d >= 1 && d <= mx) || !Number.isInteger(d)) {
+      if (m === 2 && mx === 28) return { msg: y + '년 2월은 28일까지 있어요.', f: 'd' };
+      return { msg: m + '월은 ' + mx + '일까지 있어요.', f: 'd' };
+    }
+    if (y > p[0] || (y === p[0] && (m > p[1] || (m === p[1] && d > p[2])))) return { msg: '오늘 이후 날짜는 넣을 수 없어요.', f: 'd' };
+  }
+  return null;
+}
+function paintBirthBad(f) {
+  ['by', 'bm', 'bd'].forEach((id, i) => { const el = $(id); if (el) el.classList.toggle('bad', !!f && f.indexOf('ymd'[i]) >= 0); });
+}
+function bdErrCheck(b) {
+  const r = checkoutBirthCheck(b);
+  paintBirthBad(r ? r.f : '');
+  return r ? r.msg : null;
+}
 function validate(payload, p) {
   if (!p) return '상품을 먼저 골라 주세요.';
   const b = payload.birth;
-  if (!b.y || !b.m || !b.d) return '생년월일을 모두 넣어 주세요.';
+  const _bdErr = bdErrCheck(b);
+  if (_bdErr) return _bdErr;
   if (!b.unknownTime && !b.time) return '태어난 시각을 넣거나 "시각을 몰라요"를 체크해 주세요.';
   if (!b.city) return '태어난 도시를 검색해서 골라 주세요.';
   if (p.kind === 'topic') {

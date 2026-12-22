@@ -2196,6 +2196,12 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 /* m1 추가: 고민 칩 누르는 면적 31→36px, 일간 그림 바위(庚) 피사체 중심 */
 .hchips button{min-height:36px}
 img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
+/* m2: 360~430 제목 줄바꿈 · 무료/유료 줄 고아 단어 */
+@media(max-width:500px){#hero h1 br.dt{display:none}}
+@media(min-width:501px){#hero h1 br.mb{display:none}}
+.hval span{text-wrap:balance;word-break:keep-all}
+/* fix65 (2026-12-22): 상태·고민 화면 제목 위 현재 갈래 이름 한 줄 */
+.hgtopic{margin:0 0 4px;font:700 12.5px/1.4 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;letter-spacing:.08em;color:#f4cd88;text-align:center;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 </style></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -2251,7 +2257,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 <div class="htop"><b>팔자결</b><button type="button" id="heroGo">무료로 보기</button></div>
 <div class="hcopy">
 <p class="heyebrow">24절기 정통 만세력 · 내 사주 풀이</p>
-<h1>그대가 태어난 날의 여덟 글자,<br>그 안에 그대의 <em>때가</em><br> 적혀 있어요</h1>
+<h1>그대가 태어난 날의<br class="mb"> 여덟 글자,<br class="dt"> 그 안에<br class="mb"> 그대의 <em>때가</em><br class="dt"> 적혀 있어요</h1>
 <p class="hsub"><span class="nw">내 사주와 타고난 결,</span> <span class="nw">흐름의 첫머리를 무료로 먼저 보여 드려요.</span></p>
 <ul class="hval">
 <li><b>무료</b><span>정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기</span></li>
@@ -2810,6 +2816,7 @@ v(){
   return `<div class="qone hq" data-topic="${G}">
  <p class="hstepn" aria-hidden="true"><b id="hqn">1</b> / 2</p>
  <section class="hstep" id="hq1" aria-label="1단계 지금 상황">
+  <p class="hgtopic">${De[G][0]} 풀이</p>
   <h2 class="hask">${T.title}</h2>
   <p class="hsub">안 골라도 돼요</p>
   <div class="hlist" id="xa" role="group" aria-label="지금 상태 선택">
@@ -2820,6 +2827,7 @@ v(){
   <button type="button" class="hnext" id="hnext1">다음</button>
  </section>
  <section class="hstep" id="hq2" aria-label="2단계 고민" hidden>
+  <p class="hgtopic">${De[G][0]} 풀이</p>
   <h2 class="hask sm">가장 궁금한 걸 한 줄로 적어 주세요</h2>
   <p class="hsub">비워 두면 큰 흐름으로 읽어 드려요</p>
   <input class="hworry" id="xw" maxlength="60" autocomplete="off" aria-label="가장 궁금한 것" placeholder="한 줄이면 충분해요" value="${v(je.worry||"")}">
@@ -5036,4 +5044,118 @@ Ye(),ae("love"),oe();setTimeout(function(){try{if(window.__pjApplyHash)window.__
 (function(){try{document.querySelectorAll('.samp-grid figure').forEach(function(f){var im=f.querySelector('img');if(!im||f.dataset.lb)return;f.dataset.lb='1';var b=document.createElement('span');b.className='samp-ex';b.textContent='예시 화면 · 눌러서 크게';var fc=f.querySelector('figcaption');(fc||f).appendChild(b);f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label',(im.alt||'예시')+' 크게 보기');
 function open(){var o=document.createElement('div');o.className='samp-lb';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.innerHTML='<button type="button" class="samp-lbx" aria-label="닫기">닫기 ✕</button><p class="samp-lbt">예시 화면이에요 · 그림 속 버튼은 눌리지 않아요</p><img alt="">';var i=o.querySelector('img');i.src=(im.currentSrc||im.src).replace('_480.','_776.');i.alt=im.alt;function close(){o.remove();document.removeEventListener('keydown',k);try{f.focus()}catch(e){}}function k(e){if(e.key==='Escape')close()}o.addEventListener('click',function(e){if(e.target===o||e.target.classList.contains('samp-lbx'))close()});document.addEventListener('keydown',k);document.body.appendChild(o);o.querySelector('.samp-lbx').focus()}
 f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})})}catch(e){}})();
-</script></body></html>
+</script><script>
+/* fix65 (2026-12-22): 유입경로 추적 — checkout-server/INTEGRATION.md §6
+   수집값: entry_channel · utm_source · utm_campaign · referrer_host(호스트만) + 판정용 utm_medium·클릭ID
+   개인정보 원문(이름·생년월일·질문·전체 URL 경로/쿼리)은 저장·전송하지 않습니다. */
+(function(){
+  "use strict";
+  var KEY="pj_entry_v1";
+  var EC=["ad","search","direct","unknown"];
+  var SE=["naver.com","daum.net","bing.com","nate.com","zum.com","duckduckgo.com","yahoo.com","yandex.com"];
+  function qget(q,k){ try{var v=q.get(k); return v==null?"":String(v);}catch(e){return "";} }
+  function sUtm(v){ if(v==null)return ""; return String(v).trim().toLowerCase().replace(/[^a-z0-9_-]+/g,"").slice(0,64); }
+  function sHost(v){
+    if(v==null)return ""; var s=String(v).trim(); if(!s)return "";
+    try{
+      var u=new URL(s.indexOf("://")>=0?s:("https://"+s));
+      var h=String(u.hostname||"").toLowerCase().replace(/\.+$/,"");
+      if(!h||h.length>128||!/^[a-z0-9.-]+$/.test(h))return "";
+      if(h.indexOf(".")<0&&h!=="localhost")return "";
+      return h;
+    }catch(e){ return ""; }
+  }
+  function isSearch(h){
+    if(!h)return false; h=String(h).toLowerCase();
+    if(h==="google.com"||h.indexOf("google.")===0||h.indexOf(".google.")>=0)return true;
+    for(var i=0;i<SE.length;i++){var s=SE[i]; if(h===s||h.slice(-(s.length+1))==="."+s)return true;}
+    return false;
+  }
+  function sCh(v){ v=String(v==null?"":v).trim().toLowerCase(); return EC.indexOf(v)>=0?v:""; }
+  function isSite(h){ return h==="paljagyeol.com"||(h.length>15&&h.slice(-15)===".paljagyeol.com"); }
+  function classify(s){
+    if(s.utm_source||s.utm_medium||s.utm_campaign||s.gclid||s.fbclid||s.ttclid||s.kclid)return "ad";
+    if(s.referrer_host){
+      if(isSearch(s.referrer_host))return "search";
+      if(isSite(s.referrer_host))return "direct";
+      return sCh(s.entry_channel)||"unknown";
+    }
+    return "direct";
+  }
+  function clean(s,ch){
+    var o={entry_channel:ch||classify(s),utm_source:s.utm_source||"",utm_campaign:s.utm_campaign||"",referrer_host:s.referrer_host||""};
+    if(s.utm_medium)o.utm_medium=s.utm_medium;
+    if(s.gclid)o.gclid=s.gclid; if(s.fbclid)o.fbclid=s.fbclid;
+    if(s.ttclid)o.ttclid=s.ttclid; if(s.kclid)o.kclid=s.kclid;
+    return o;
+  }
+  function fresh(){
+    var q=null; try{q=new URLSearchParams(location.search||"");}catch(e){}
+    var g=function(k){ return q?(qget(q,k)||qget(q,({utm_source:"utmSource",utm_medium:"utmMedium",utm_campaign:"utmCampaign",entry_channel:"entryChannel"})[k]||k)):""; };
+    var s={
+      entry_channel: sCh(g("entry_channel")),
+      utm_source: sUtm(g("utm_source")),
+      utm_medium: sUtm(g("utm_medium")),
+      utm_campaign: sUtm(g("utm_campaign")),
+      referrer_host: sHost(document.referrer),
+      gclid: sUtm(qget(q,"gclid")),
+      fbclid: sUtm(qget(q,"fbclid")),
+      ttclid: sUtm(qget(q,"ttclid")),
+      kclid: sUtm(qget(q,"kclid"))
+    };
+    return clean(s,classify(s));
+  }
+  function load(){ try{var j=JSON.parse(sessionStorage.getItem(KEY)||"null"); if(j&&j.entry_channel)return j;}catch(e){} return null; }
+  function save(o){ try{sessionStorage.setItem(KEY,JSON.stringify(o));}catch(e){} }
+  var cur=null;
+  try{
+    var st=load(), fr=fresh();
+    if(!st){ cur=fr; save(cur); }
+    else if(fr.entry_channel==="ad"){ cur=fr; save(cur); }
+    else if(st.entry_channel==="direct"&&fr.entry_channel!=="direct"){ cur=fr; save(cur); }
+    else{ cur=st; }
+  }catch(e){ cur={entry_channel:"direct",utm_source:"",utm_campaign:"",referrer_host:""}; }
+  if(!cur||!cur.entry_channel)cur={entry_channel:"direct",utm_source:"",utm_campaign:"",referrer_host:""};
+  function payload(){
+    var o={entry_channel:cur.entry_channel,utm_source:cur.utm_source||"",utm_campaign:cur.utm_campaign||"",referrer_host:cur.referrer_host||""};
+    ["utm_medium","gclid","fbclid","ttclid","kclid"].forEach(function(k){ if(cur[k])o[k]=cur[k]; });
+    return o;
+  }
+  function query(){
+    var p=payload(),q=[];
+    Object.keys(p).forEach(function(k){ if(p[k]!=="")q.push(encodeURIComponent(k)+"="+encodeURIComponent(p[k])); });
+    return q.join("&");
+  }
+  function appendToUrl(url){ var u=String(url||""),qs=query(); if(!qs)return u; return u+(u.indexOf("?")>=0?"&":"?")+qs; }
+  function attach(body){
+    var p=payload(),o={};
+    if(body&&typeof body==="object"){ Object.keys(body).forEach(function(k){ o[k]=body[k]; }); }
+    Object.keys(p).forEach(function(k){ if(o[k]===undefined||o[k]===null||o[k]==="")o[k]=p[k]; });
+    return o;
+  }
+  var api={get:function(){return payload();},payload:payload,query:query,appendToUrl:appendToUrl,attach:attach};
+  try{ window.PJEntry=api; }catch(e){}
+  try{
+    if(typeof window.fetch==="function"&&!window.__pjEntryFetch){
+      window.__pjEntryFetch=true;
+      var of=window.fetch;
+      window.fetch=function(input,init){
+        try{
+          var url=(typeof input==="string")?input:(input&&input.url)||"";
+          var method=((init&&init.method)||(input&&input.method)||"GET").toUpperCase();
+          if(method==="POST"&&/\/api\/orders(\?|#|$)/.test(url)&&init&&typeof init.body==="string"){
+            var b=JSON.parse(init.body);
+            if(b&&typeof b==="object"&&!Array.isArray(b)){
+              var ni={}; Object.keys(init).forEach(function(k){ ni[k]=init[k]; });
+              ni.body=JSON.stringify(attach(b));
+              return of.call(window,input,ni);
+            }
+          }
+        }catch(e){}
+        return of.apply(window,arguments);
+      };
+    }
+  }catch(e){}
+})();
+</script>
+</body></html>

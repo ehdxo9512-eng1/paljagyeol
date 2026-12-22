@@ -16,7 +16,7 @@
   h2 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:18px; margin:0 0 12px; }
   .prods { display:grid; gap:9px; }
   .prod { display:flex; gap:10px; align-items:flex-start; padding:13px 13px; border:1px solid var(--line); border-radius:12px; cursor:pointer; background:rgba(7,10,24,.35); }
-  .prod input { margin-top:4px; accent-color:#e7c680; }
+  .prod input { margin-top:4px; accent-color:#e7c680; width:18px; height:18px; flex:none; }
   .prod b { display:block; font-size:15.5px; }
   .prod .pr { color:var(--gold2); font-weight:800; font-size:17px; margin-left:auto; white-space:nowrap; }
   .prod small { color:var(--mut); font-size:12.5px; display:block; line-height:1.5; }
@@ -26,10 +26,10 @@
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
   .grid.two { grid-template-columns:repeat(2,1fr); }
   label.f { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); margin-bottom:9px; }
-  input[type=text], input[type=number], input[type=time], select, textarea { font:inherit; font-size:14.5px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:9px; padding:10px 11px; width:100%; min-width:0; }
+  input[type=text], input[type=number], input[type=time], input[type=search], select, textarea { font:inherit; font-size:14.5px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:9px; padding:10px 11px; width:100%; min-width:0; }
   textarea { resize:vertical; min-height:54px; }
-  .ck { display:flex; align-items:center; gap:7px; font-size:13.5px; color:var(--mut); margin:4px 0 10px; }
-  .ck input { accent-color:#e7c680; }
+  .ck { display:flex; align-items:center; gap:9px; font-size:13.5px; color:var(--mut); margin:2px 0 4px; min-height:44px; padding:6px 2px; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .ck input { accent-color:#e7c680; width:20px; height:20px; flex:none; }
   .pays { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
   .pay { display:flex; align-items:center; justify-content:center; gap:6px; border:1px solid var(--line); border-radius:11px; padding:11px 6px; cursor:pointer; font-weight:700; font-size:14px; background:rgba(7,10,24,.35); }
   .pay input { accent-color:#e7c680; }
@@ -49,6 +49,21 @@
   .findrow { display:grid; grid-template-columns:1fr; gap:8px; }
   #findResult { margin-top:12px; font-size:14px; }
   #findResult a { color:var(--gold2); font-weight:800; word-break:break-all; }
+  /* 출생 도시 검색 — 메인(pages-repo/index.html)의 검색·자동완성과 같은 방식 */
+  .city-field { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); margin-bottom:9px; }
+  .city-ac { position:relative; width:100%; }
+  .city-ac input[type=search] { padding-right:36px; }
+  .city-ac input[type=search]::-webkit-search-cancel-button { display:none; }
+  .city-ck { position:absolute; right:9px; top:50%; transform:translateY(-50%); display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:var(--gold2); color:#1c120c; font:800 14px/1 "Gothic A1",sans-serif; pointer-events:none; }
+  .city-list { position:absolute; left:0; right:0; top:calc(100% + 4px); z-index:40; margin:0; padding:6px; list-style:none; background:linear-gradient(180deg,#151d38 0,#0a0f22 100%); border:1px solid rgba(244,213,138,.66); border-radius:14px; box-shadow:0 20px 48px rgba(0,0,0,.9); max-height:260px; overflow-y:auto; overscroll-behavior:contain; }
+  .city-list li { display:flex; align-items:center; gap:8px; min-height:44px; padding:10px 12px; border-radius:9px; font-size:15.5px; line-height:1.3; color:var(--ink); cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .city-list li + li { margin-top:2px; }
+  .city-list li.on { background:rgba(244,213,138,.16); color:#fff8f0; }
+  .city-list li.cur span { color:var(--gold2); font-weight:800; }
+  .city-list li .gc-reg { font-size:11px; color:var(--mut); flex:none; margin-left:auto; }
+  .city-list li.gc-none { cursor:default; color:var(--mut); font-size:13.5px; justify-content:flex-start; }
+  .city-hint { display:block; font-size:12.5px; line-height:1.5; color:var(--mut); }
+  .city-field.picked .city-hint { color:var(--gold2); font-weight:700; }
 </style>
 </head>
 <body>
@@ -65,11 +80,12 @@
   <div class="card">
     <h2>2. 사주 정보</h2>
     <label class="f">이름 (선택) <input id="name" type="text" maxlength="20" placeholder="홍길동"></label>
-    <div id="topicWrap">
+    <div id="topicWrap" hidden>
       <div class="grid two">
         <label class="f">갈래 <select id="topic"></select></label>
         <label class="f">지금 상황 <select id="status"></select></label>
       </div>
+      <label class="f" id="etcWrap" hidden>상황 직접 적기 <input id="statusEtc" type="text" maxlength="60" autocomplete="off" placeholder="예: 휴직 중이에요"></label>
       <div id="qWrap"></div>
     </div>
     <div class="grid">
@@ -79,12 +95,21 @@
     </div>
     <div class="grid two">
       <label class="f">달력 <select id="cal"><option value="solar">양력</option><option value="lunar">음력</option></select></label>
-      <label class="f">출생 도시 <select id="city"></select></label>
+      <label class="f">성별 <select id="gender"><option value="female">여성</option><option value="male">남성</option></select></label>
+    </div>
+    <div class="city-field" id="cityField">
+      <label for="cityQ">출생 도시</label>
+      <div class="city-ac">
+        <input id="cityQ" type="search" autocomplete="off" placeholder="도시 검색 (예: 부산)" aria-label="태어난 도시 검색" role="combobox" aria-expanded="false" aria-controls="cityList" aria-autocomplete="list" aria-haspopup="listbox">
+        <span class="city-ck" id="cityCk" aria-hidden="true" hidden>✓</span>
+        <ul class="city-list" id="cityList" role="listbox" aria-label="도시 목록" hidden></ul>
+      </div>
+      <input type="hidden" id="city" value="">
+      <span class="city-hint" id="cityHint" aria-live="polite">태어난 곳을 검색해서 고르면 그 동네 기준으로 시각을 맞춰요</span>
     </div>
     <label class="f">태어난 시각 <input id="time" type="time"></label>
     <label class="ck"><input id="unknown" type="checkbox"> 태어난 시각을 몰라요</label>
-    <div class="grid two">
-      <label class="f">성별 <select id="gender"><option value="female">여성</option><option value="male">남성</option></select></label>
+    <div class="grid two" id="leapRow" hidden>
       <label class="f">달력 윤달 <select id="leapWrap" disabled><option value="">(양력)</option></select></label>
     </div>
   </div>
@@ -92,20 +117,12 @@
   <div class="card">
     <h2>3. 결제수단</h2>
     <div class="pays" id="pays"></div>
-    <div id="mockBox" hidden>
-      <label class="f" style="margin-top:12px">모의 PG 결과 (테스트용)
-        <select id="mockOutcome">
-          <option value="paid">결제 성공</option>
-          <option value="failed">결제 실패</option>
-          <option value="tamper">금액 변조 시도 (서버가 거절해야 함)</option>
-          <option value="wrongmethod">허용 외 수단(네이버페이) 시도</option>
-        </select>
-      </label>
-    </div>
+    <div id="mockSlot"></div>
     <label class="ck"><input id="ckAge" type="checkbox"> 만 19세 이상이에요</label>
     <label class="ck"><input id="ckRefund" type="checkbox"> 풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요</label>
     <button class="btn" id="payBtn" disabled>결제하기</button>
-    <p class="hint" id="modeHint"></p>
+    <p class="hint" id="payHint" aria-live="polite"></p>
+    <p class="hint" id="modeHint" hidden></p>
   </div>
 
   <div class="card" id="doneCard" hidden>
@@ -167,10 +184,19 @@ window.__PJ_QA_MOCK_CONFIG__ = {"mode":"mock","currency":"KRW","storeId":null,"c
 </script>
 <script>
 const $ = (id) => document.getElementById(id);
-const CITIES = ['서울','인천','대전','광주','대구','부산','강릉','제주','수원','춘천','청주','전주','창원','포항','울산','세종','천안','여수','목포','원주'];
 const PAY_ORDER = ['card','kakaopay','tosspay'];
+// 2026-12-22 checkout 수정 — 출생 도시 목록·검색은 pages-repo/index.html 과 같은 목록·같은 검색 규칙
+const CITY_KR = ['서울','강릉','거제','경주','고양','광주','구미','군산','남양주','대구','대전','목포','부산','부천','서산','성남','세종','속초','수원','순천','안동','안산','여수','용인','울산','원주','의정부','인천','전주','제주','진주','창원','천안','청주','춘천','충주','파주','평택','포항'];
+const CITY_OV = ['도쿄','베이징','상하이','홍콩','타이베이','하노이','호찌민','방콕','마닐라','싱가포르','자카르타','뭄바이','델리','두바이','모스크바','이스탄불','베를린','파리','마드리드','런던','라고스','요하네스버그','상파울루','멕시코시티','뉴욕','토론토','시카고','댈러스','덴버','로스앤젤레스','밴쿠버','호놀룰루','시드니','오클랜드'];
+const CITY_ALIAS = { '서울':'서울특별시','부산':'부산광역시','대구':'대구광역시','인천':'인천광역시','광주':'광주광역시','대전':'대전광역시','울산':'울산광역시','세종':'세종특별자치시' };
+const CITY_OPTS = CITY_KR.map(n => ({ v: n, dn: CITY_ALIAS[n] || n, ov: false }))
+  .concat(CITY_OV.map(n => ({ v: n, dn: CITY_ALIAS[n] || n, ov: true })));
 let CFG = null, PRODUCTS = {}, TOPICS = {};
 let doneTimer = null, lastOrder = null;
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+}
 
 function log(msg, cls) {
   $('logCard').hidden = false;
@@ -192,33 +218,173 @@ async function copyText(text) {
   return ok;
 }
 
+// ---------- 출생 도시 검색·자동완성 (메인 index.html 과 같은 규칙) ----------
+let cityOpen = false, cityHit = [], cityActive = -1;
+function cityNorm(t) { return String(t || '').replace(/\s+/g, '').toLowerCase(); }
+function cityCur() {
+  const v = $('city').value;
+  if (!v) return null;
+  for (let i = 0; i < CITY_OPTS.length; i++) if (CITY_OPTS[i].v === v) return CITY_OPTS[i];
+  return null;
+}
+function syncCityPicked() {
+  const it = cityCur();
+  $('cityField').classList.toggle('picked', !!it);
+  $('cityCk').hidden = !it;
+  $('cityHint').textContent = it
+    ? ('✓ ' + it.dn + ' 선택됨 · 이 도시 기준으로 시각을 맞춰요')
+    : '태어난 곳을 검색해서 고르면 그 동네 기준으로 시각을 맞춰요';
+}
+function renderCity(raw) {
+  const nq = cityNorm(raw);
+  let hit = CITY_OPTS.slice();
+  if (nq) {
+    const pre = [], sub = [];
+    for (let i = 0; i < CITY_OPTS.length; i++) {
+      const o = CITY_OPTS[i], a = cityNorm(o.v), b = cityNorm(o.dn);
+      const ia = a.indexOf(nq), ib = b.indexOf(nq);
+      if (ia === 0 || ib === 0) pre.push(o); else if (ia > 0 || ib > 0) sub.push(o);
+    }
+    hit = pre.concat(sub);
+  }
+  cityHit = hit;
+  cityActive = hit.length ? 0 : -1;
+  const list = $('cityList');
+  if (!hit.length) {
+    list.innerHTML = '<li class="gc-none" role="presentation">일치하는 도시가 없어요 · 다른 이름으로 찾아보세요</li>';
+    return;
+  }
+  const sel = $('city').value;
+  list.innerHTML = hit.map((o, i) => {
+    const cls = (i === cityActive ? 'on ' : '') + (o.v === sel ? 'cur' : '');
+    return '<li role="option" id="cityOpt' + i + '" data-v="' + esc(o.v) + '"' + (cls ? ' class="' + cls.trim() + '"' : '') + '><span>' + esc(o.dn) + '</span>' + (o.ov ? '<small class="gc-reg">해외</small>' : '') + '</li>';
+  }).join('');
+}
+function markCityActive() {
+  if (!cityHit.length) return;
+  const list = $('cityList');
+  for (let i = 0; i < list.children.length; i++) {
+    const li = list.children[i];
+    if (!li.dataset || li.dataset.v === undefined) continue;
+    li.classList.toggle('on', i === cityActive);
+  }
+  const el = list.children[cityActive];
+  if (el && el.scrollIntoView) { try { el.scrollIntoView({ block: 'nearest' }); } catch (e) {} }
+  $('cityQ').setAttribute('aria-activedescendant', 'cityOpt' + cityActive);
+}
+function openCity() {
+  if (cityOpen) return;
+  cityOpen = true;
+  $('cityList').hidden = false;
+  $('cityQ').setAttribute('aria-expanded', 'true');
+}
+function closeCity() {
+  if (!cityOpen) return;
+  cityOpen = false;
+  $('cityList').hidden = true;
+  $('cityQ').setAttribute('aria-expanded', 'false');
+  $('cityQ').removeAttribute('aria-activedescendant');
+}
+function showCity(raw) { renderCity(raw); openCity(); }
+function pickCity(o) {
+  if (!o) return;
+  $('city').value = o.v;
+  $('cityQ').value = o.dn;
+  syncCityPicked();
+  // focus 가 다시 목록을 여는 경우가 있어(포커스 핸들러) 포커스 뒤에 닫는다
+  try { $('cityQ').focus(); } catch (e) {}
+  closeCity();
+}
+function initCitySearch() {
+  const q = $('cityQ'), list = $('cityList');
+  q.addEventListener('input', () => {
+    const it = cityCur();
+    if (it && q.value !== it.dn) { $('city').value = ''; syncCityPicked(); }
+    if (!q.value) { closeCity(); renderCity(''); return; }
+    showCity(q.value);
+  });
+  q.addEventListener('focus', () => {
+    if (!cityOpen) showCity(cityCur() ? q.value : (q.value || ''));
+  });
+  q.addEventListener('keydown', (ev) => {
+    if (ev.isComposing) return;
+    if (ev.key === 'ArrowDown') {
+      if (!cityOpen) showCity(q.value || '');
+      else { cityActive = (cityActive + 1) % Math.max(1, cityHit.length); markCityActive(); }
+      ev.preventDefault();
+    } else if (ev.key === 'ArrowUp') {
+      if (!cityOpen) showCity(q.value || '');
+      else { cityActive = (cityActive - 1 + cityHit.length) % Math.max(1, cityHit.length); markCityActive(); }
+      ev.preventDefault();
+    } else if (ev.key === 'Enter') {
+      if (cityOpen && cityHit[cityActive]) { ev.preventDefault(); pickCity(cityHit[cityActive]); }
+    } else if (ev.key === 'Escape') {
+      closeCity();
+    }
+  });
+  list.addEventListener('click', (ev) => {
+    const li = ev.target.closest ? ev.target.closest('li[data-v]') : null;
+    if (!li) return;
+    const hit = CITY_OPTS.find(o => o.v === li.dataset.v);
+    pickCity(hit);
+  });
+  document.addEventListener('pointerdown', (ev) => {
+    if (!cityOpen) return;
+    if (ev.target === q || list.contains(ev.target)) return;
+    closeCity();
+  });
+  syncCityPicked();
+}
+
 async function boot() {
   CFG = await (await fetch('/api/config')).json();
   CFG.products.forEach(p => PRODUCTS[p.id] = p);
   CFG.topics.forEach(t => TOPICS[t.id] = t);
 
+  // 2026-12-22 checkout 수정 — 상품은 기본 선택 없음(사용자가 직접 고른다). 추천 배지만 유지.
   $('prods').innerHTML = CFG.products.map((p) => `
     <label class="prod ${p.id === 'topic_19800' ? 'hot' : ''}">
-      <input type="radio" name="prod" value="${p.id}" ${p.id === 'topic_19800' ? 'checked' : ''}>
-      <span><b>${p.name}${p.id === 'topic_19800' ? '<span class="badge">추천</span>' : ''}${p.deliverable === 'screen' ? '<span class="tag">화면 · PDF 없음</span>' : ''}</b><small>${p.description}</small></span>
+      <input type="radio" name="prod" value="${esc(p.id)}">
+      <span><b>${esc(p.name)}${p.id === 'topic_19800' ? '<span class="badge">추천</span>' : ''}${p.deliverable === 'screen' ? '<span class="tag">화면 · PDF 없음</span>' : ''}</b><small>${esc(p.description)}</small></span>
       <span class="pr">${p.price.toLocaleString('ko-KR')}원</span>
     </label>`).join('');
   $('prods').addEventListener('change', syncProduct);
 
-  $('topic').innerHTML = CFG.topics.map(t => `<option value="${t.id}">${t.label}</option>`).join('');
-  $('topic').addEventListener('change', syncStatus);
-  $('city').innerHTML = CITIES.map(c => `<option>${c}</option>`).join('');
+  // 2026-12-22 checkout 수정 — 갈래·지금 상황도 기본 선택 없이 사용자가 직접 고른다.
+  $('topic').innerHTML = '<option value="">갈래를 골라 주세요</option>' + CFG.topics.map(t => `<option value="${esc(t.id)}">${esc(t.label)}</option>`).join('');
+  $('topic').addEventListener('change', () => syncStatus());
+  $('status').addEventListener('change', syncStatusEtc);
+  initCitySearch();
+
   $('pays').innerHTML = CFG.payMethods.map(m => `
-    <label class="pay"><input type="radio" name="pay" value="${m.id}" ${m.id === 'card' ? 'checked' : ''}>${m.label}</label>`).join('');
+    <label class="pay"><input type="radio" name="pay" value="${esc(m.id)}" ${m.id === 'card' ? 'checked' : ''}>${esc(m.label)}</label>`).join('');
 
   const isMock = CFG.mode === 'mock';
-  $('mockBox').hidden = !isMock;
-  $('modeHint').textContent = isMock
-    ? 'PORTONE_MODE=mock — 내장 모의 PG로 주문→결제검증→결과물 생성→재열람까지 검증합니다. 실제 돈은 나가지 않아요.'
-    : 'PortOne V2 ' + CFG.mode + ' 모드 — 결제창에서 실제(또는 테스트) 결제를 진행합니다.';
+  // 목업 전용 UI(모의 PG 결과 칸·안내 문구)는 mock 모드에서만 만든다. 실서비스(mode != mock)에는 0건.
+  if (isMock) {
+    $('mockSlot').innerHTML = '<label class="f" style="margin-top:12px">모의 PG 결과 (테스트용)'
+      + '<select id="mockOutcome">'
+      + '<option value="paid">결제 성공</option>'
+      + '<option value="failed">결제 실패</option>'
+      + '<option value="tamper">금액 변조 시도 (서버가 거절해야 함)</option>'
+      + '<option value="wrongmethod">허용 외 수단(네이버페이) 시도</option>'
+      + '</select></label>';
+    $('modeHint').hidden = false;
+    $('modeHint').textContent = 'PORTONE_MODE=mock — 내장 모의 PG로 주문→결제검증→결과물 생성→재열람까지 검증합니다. 실제 돈은 나가지 않아요.';
+  } else if (CFG.mode === 'test') {
+    $('modeHint').hidden = false;
+    $('modeHint').textContent = 'PortOne 테스트 채널로 결제를 진행합니다. 실제 금액은 빠져나가지 않아요.';
+  } else {
+    $('modeHint').hidden = true;
+    $('modeHint').textContent = '';
+  }
 
   $('unknown').addEventListener('change', () => { $('time').disabled = $('unknown').checked; });
-  $('cal').addEventListener('change', () => { $('leapWrap').disabled = $('cal').value !== 'lunar'; });
+  $('cal').addEventListener('change', () => {
+    const lunar = $('cal').value === 'lunar';
+    $('leapWrap').disabled = !lunar;
+    $('leapRow').hidden = !lunar;
+  });
   $('payBtn').addEventListener('click', pay);
   $('ckAge').addEventListener('change', syncPayBtn);
   $('ckRefund').addEventListener('change', syncPayBtn);
@@ -235,45 +401,84 @@ async function boot() {
 }
 
 // 2026-12-22 fix58 — 만 19세·청약철회 제한 확인 2개를 모두 체크해야 결제 버튼이 열린다
+// 2026-12-22 checkout 수정 — 상품을 고르기 전에는 결제 버튼이 꺼져 있고, 고른 상품의 금액을 버튼에 표시한다.
 function syncPayBtn() {
-  const ok = $('ckAge').checked && $('ckRefund').checked;
-  $('payBtn').disabled = !ok;
+  const p = selectedProduct();
+  const checks = $('ckAge').checked && $('ckRefund').checked;
+  $('payBtn').textContent = p ? (p.price.toLocaleString('ko-KR') + '원 결제하기') : '결제하기';
+  $('payBtn').disabled = !(p && checks);
+  const hint = $('payHint');
+  if (hint) hint.textContent = !p ? '상품을 먼저 골라 주세요.' : (!checks ? '아래 두 항목을 모두 확인해 주세요.' : '');
 }
 
 function selectedProduct() {
-  return PRODUCTS[document.querySelector('input[name=prod]:checked').value];
+  const el = document.querySelector('input[name=prod]:checked');
+  return el ? (PRODUCTS[el.value] || null) : null;
 }
 
 function syncProduct() {
   const p = selectedProduct();
-  const isTopic = p.kind === 'topic';
+  const isTopic = !!(p && p.kind === 'topic');
   $('topicWrap').hidden = !isTopic;
-  const need = isTopic ? p.questions : 0;
+  if (!isTopic) {
+    $('qWrap').innerHTML = '';
+    syncPayBtn();
+    return;
+  }
+  const t = TOPICS[$('topic').value];
+  const need = p.questions;
   let html = '';
   for (let i = 1; i <= need; i++) {
-    const t = TOPICS[$('topic').value] || CFG.topics[0];
-    const ph = i === 1 ? (t.sampleQuestion || '가장 궁금한 질문') : (i === 2 ? '더 알고 싶은 것 (선택 아님 · 필수 입력)' : '하나 더');
-    html += `<label class="f">질문 ${i} <textarea class="q" maxlength="120" placeholder="${ph}"></textarea></label>`;
+    const ph = i === 1 ? ((t && t.sampleQuestion) || '가장 궁금한 질문')
+      : (i === 2 ? '두 번째로 궁금한 것 (꼭 적어 주세요)' : '세 번째로 궁금한 것 (꼭 적어 주세요)');
+    html += `<label class="f">질문 ${i} <textarea class="q" maxlength="120" placeholder="${esc(ph)}"></textarea></label>`;
   }
-  if (isTopic && need === 0) html = '<p class="hint">핵심 한 장은 질문 없이 갈래와 생년월일만으로 보여 드려요.</p>';
+  if (need === 0) html = '<p class="hint">핵심 한 장은 질문 없이 갈래와 생년월일만으로 보여 드려요.</p>';
   $('qWrap').innerHTML = html;
   syncStatus();
+  syncPayBtn();
 }
 
 function syncStatus() {
-  const t = TOPICS[$('topic').value] || CFG.topics[0];
-  $('status').innerHTML = t.statuses.map((s) => `<option>${s}</option>`).join('');
+  const p = selectedProduct();
+  if (!p || p.kind !== 'topic') return;
+  const prev = $('status').value;
+  const t = TOPICS[$('topic').value];
+  if (!t) {
+    $('status').innerHTML = '<option value="">갈래를 먼저 골라 주세요</option>';
+    $('status').disabled = true;
+  } else {
+    $('status').innerHTML = '<option value="">지금 상황을 골라 주세요</option>'
+      + t.statuses.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('')
+      + '<option value="__etc">기타(직접 적기)</option>';
+    $('status').disabled = false;
+    if (prev && [...$('status').options].some(o => o.value === prev)) $('status').value = prev;
+  }
   document.querySelectorAll('#qWrap textarea.q').forEach((el, i) => {
-    if (i === 0) el.placeholder = t.sampleQuestion;
+    if (i === 0) el.placeholder = (t && t.sampleQuestion) || '가장 궁금한 질문';
   });
+  syncStatusEtc();
+}
+
+function syncStatusEtc() {
+  $('etcWrap').hidden = $('status').value !== '__etc';
 }
 
 function buildPayload() {
   const p = selectedProduct();
   const questions = [...document.querySelectorAll('#qWrap textarea.q')].map(el => el.value.trim()).filter(Boolean);
+  const payEl = document.querySelector('input[name=pay]:checked');
+  const statusVal = $('status').value;
+  let statusLabel;
+  if (statusVal === '__etc') {
+    const etc = $('statusEtc').value.trim();
+    statusLabel = etc ? ('기타 · ' + etc) : '기타';
+  } else if (statusVal) {
+    statusLabel = statusVal;
+  }
   const payload = {
-    productId: p.id,
-    payMethod: document.querySelector('input[name=pay]:checked').value,
+    productId: p ? p.id : null,
+    payMethod: payEl ? payEl.value : 'card',
     customerName: $('name').value.trim() || undefined,
     birth: {
       calendar: $('cal').value,
@@ -284,10 +489,10 @@ function buildPayload() {
       gender: $('gender').value,
     },
   };
-  if (p.kind === 'topic') {
-    payload.topic = $('topic').value;
+  if (p && p.kind === 'topic') {
+    payload.topic = $('topic').value || undefined;
     payload.questions = questions;
-    payload.statusLabel = $('status').value;
+    payload.statusLabel = statusLabel;
   } else {
     payload.questions = [];
   }
@@ -295,10 +500,17 @@ function buildPayload() {
 }
 
 function validate(payload, p) {
+  if (!p) return '상품을 먼저 골라 주세요.';
   const b = payload.birth;
   if (!b.y || !b.m || !b.d) return '생년월일을 모두 넣어 주세요.';
   if (!b.unknownTime && !b.time) return '태어난 시각을 넣거나 "시각을 몰라요"를 체크해 주세요.';
-  if (p.kind === 'topic' && payload.questions.length !== p.questions) return `질문 ${p.questions}개를 모두 적어 주세요.`;
+  if (!b.city) return '태어난 도시를 검색해서 골라 주세요.';
+  if (p.kind === 'topic') {
+    if (!payload.topic) return '갈래를 골라 주세요.';
+    if (!$('status').value) return '지금 상황을 골라 주세요.';
+    if ($('status').value === '__etc' && !$('statusEtc').value.trim()) return '기타를 고르셨으면 상황을 직접 적어 주세요.';
+    if (payload.questions.length !== p.questions) return `질문 ${p.questions}개를 모두 적어 주세요.`;
+  }
   if (!$('ckAge').checked) return '만 19세 이상이에요를 확인해 주세요.';
   if (!$('ckRefund').checked) return '풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요를 확인해 주세요.';
   return null;

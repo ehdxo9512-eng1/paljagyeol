@@ -25,3 +25,13 @@
 ## 확인
 - `checkout-mock.html`은 `checkout.html`과 화면·스크립트가 같고, 맨 앞에 목업 `/api/config` 응답만 추가했습니다.
 - 목업 설정은 2026-12-22 `https://api.paljagyeol.com/api/config` 응답(=`PORTONE_MODE=mock`)과 바이트 단위로 같습니다.
+
+## 2026-12-22 갱신 (checkout 미통과 5건·도시 검색 통일·목업 문구 제거)
+- 상품·갈래·지금 상황 기본 선택 제거(사용자가 직접 선택), 상품 고르기 전에는 결제 버튼 꺼짐
+- 결제 버튼에 고른 금액 표시(예: `19,800원 결제하기`), 상품 미선택 시 `상품을 먼저 골라 주세요.` 안내
+- 지금 상황에 `기타(직접 적기)` 옵션 + 직접 적기 칸(`statusLabel` = `기타 · 입력값`)
+- 질문 2 안내문 `두 번째로 궁금한 것 (꼭 적어 주세요)`로 교체
+- 체크박스 줄 터치 높이 44px 이상(360/390/430 실측)
+- 출생 도시: 20곳 고르기 → 메인(pages-repo/index.html)과 같은 검색·자동완성 목록(국내 39 · 해외 34 = 73곳)
+- 목업 전용 문구(`PORTONE_MODE=mock` 안내·`모의 PG 결과` 칸)는 `mode === "mock"` 렌더에서만 만든다. 실서비스(`mode != "mock"`) 렌더에는 0건(문구·DOM 모두).
+- `checkout-mock.html`의 내장 목업 설정은 2026-12-22 갱신 `PORTONE_MODE=mock` `/api/config` 응답과 같습니다(`storeId: null`, `channels` 전부 `null`).

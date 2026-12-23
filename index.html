@@ -6264,7 +6264,6 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 })();
 </script>
 <style id="fix94web">
-.bdok{margin:8px 2px 0;font-size:14.5px;line-height:1.5;font-weight:700;color:#f4cd88;text-align:center}.bdok[hidden]{display:none}.ov-dg+.bdok{margin-bottom:14px}
 #sample .samp-grid figcaption .s1{display:none}
 @media(max-width:700px){#sample .samp-grid figcaption .s1{display:block!important;margin:0!important;font-size:11.5px!important;line-height:1.4!important;color:#e4d8cf!important;text-align:center;text-wrap:balance}}
 
@@ -6299,18 +6298,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 #lock .pvfig span>svg{display:none!important}
 }
 </style>
-<script id="fix98ok">
-/* 생일 확인 줄: 세 칸이 다 차면 읽은 날짜를 그대로 보여 드림 (주제·오늘의 운세·신년) */
-(function(){
- function one(p,sel,lunar){var g=function(i){return document.getElementById(p+i)},y=g(p==='x'?'y':'Y'),m=g(p==='x'?'m':'M'),d=g(p==='x'?'d':'D');if(!y||!m||!d)return;
-  var box=y.closest(sel);if(!box)return;var n=box.nextElementSibling;if(!n||!n.classList.contains('bdok')){n=document.createElement('p');n.className='bdok';n.setAttribute('role','status');n.hidden=true;box.parentNode.insertBefore(n,box.nextSibling)}
-  var Y=+y.value,M=+m.value,D=+d.value,lu=lunar(),t='',dt=new Date(Y,M-1,D);
-  if(y.value.length===4&&M>0&&D>0&&(lu||(dt.getMonth()===M-1&&dt.getDate()===D)))t=(lu?'음력 ':'양력 ')+Y+'년 '+M+'월 '+D+'일'+(lu?'':' '+'일월화수목금토'[dt.getDay()]+'요일')+'이 맞나요?';
-  if(n.textContent!==t)n.textContent=t;if(n.hidden!==!t)n.hidden=!t}
- function seg(id){return function(){var b=document.querySelector('#'+id+' [aria-pressed="true"]');return !!b&&b.getAttribute('data-v')==='lun'}}
- function go(){one('x','.gdg',function(){var l=document.getElementById('lun');return !!(l&&l.checked)});one('td','.ov-dg',seg('tdCal'));one('ny','.ov-dg',seg('nyCal'))}
- ['input','change','click','focusin'].forEach(function(e){document.addEventListener(e,function(){setTimeout(go,30)})});
- ['load','hashchange'].forEach(function(e){addEventListener(e,function(){setTimeout(go,600)})});
-})();
-</script>
+<style id="fix99web">
+#tdY,#tdM,#tdD,#nyY,#nyM,#nyD{text-align:center}
+</style>
 </body></html>

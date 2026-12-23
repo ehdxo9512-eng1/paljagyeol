@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05070f">
+<title>결제가 완료됐어요 · 팔자결</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--night:#05070f;--gold:#f4cd88;--gold2:#e5bf87;--ink:#f7ece4;--mute:#a89a92}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--night)}
+body{margin:0;min-height:100svh;background:
+  radial-gradient(120% 55% at 50% -8%,#1d2c52 0%,#0b1124 45%,transparent 72%),
+  radial-gradient(70% 42% at 88% 104%,#2a1a3a55 0%,transparent 70%),
+  radial-gradient(60% 36% at 6% 96%,#12304955 0%,transparent 70%),
+  var(--night);
+  color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Gothic A1","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.85;background-image:
+  radial-gradient(1.6px 1.6px at 12% 14%,#fff0c9cc 50%,transparent 51%),
+  radial-gradient(1.2px 1.2px at 28% 8%,#ffffff99 50%,transparent 51%),
+  radial-gradient(1.4px 1.4px at 44% 18%,#fff0c9aa 50%,transparent 51%),
+  radial-gradient(1px 1px at 62% 10%,#ffffff88 50%,transparent 51%),
+  radial-gradient(1.8px 1.8px at 78% 20%,#ffe6b2cc 50%,transparent 51%),
+  radial-gradient(1px 1px at 90% 8%,#ffffff88 50%,transparent 51%),
+  radial-gradient(1.2px 1.2px at 8% 46%,#ffffff77 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 95% 52%,#ffe6b299 50%,transparent 51%),
+  radial-gradient(1px 1px at 18% 72%,#ffffff77 50%,transparent 51%),
+  radial-gradient(1.4px 1.4px at 86% 76%,#fff0c9aa 50%,transparent 51%),
+  radial-gradient(1px 1px at 52% 92%,#ffffff66 50%,transparent 51%),
+  radial-gradient(1.4px 1.4px at 34% 60%,#ffe6b288 50%,transparent 51%)}
+main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:40px 18px 46px}
+.brand{display:flex;align-items:center;justify-content:center;gap:7px;margin:6px 0 18px;font:800 16px/1 Hahmlet,"Noto Serif KR",serif;letter-spacing:.14em;color:var(--gold);text-shadow:0 2px 12px #000b}
+.card{position:relative;padding:30px 20px 24px;border:1px solid #f4cd8866;border-radius:22px;background:linear-gradient(180deg,#1a2443eb 0%,#0f1730f5 100%);box-shadow:0 20px 60px #000b,inset 0 1px 0 #ffffff14;text-align:center;overflow:hidden}
+.card::before{content:"";position:absolute;left:50%;top:-70px;width:280px;height:160px;transform:translateX(-50%);background:radial-gradient(closest-side,#f4cd8838,transparent);pointer-events:none}
+.eyebrow{margin:0 0 8px;font:700 12px/1.4 Hahmlet,"Noto Serif KR",serif;letter-spacing:.12em;color:var(--gold2)}
+h1{margin:0 0 12px;font:800 30px/1.32 Hahmlet,"Noto Serif KR",serif;color:#fff;letter-spacing:-.01em;text-wrap:balance}
+h1 .sp{display:inline-block;margin-right:4px}
+.lead{margin:0;font-size:18px;line-height:1.55;font-weight:800;color:var(--gold);text-wrap:balance}
+ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;border-top:1px solid #ffffff1f}
+ul.info li{position:relative;padding:12px 0 12px 18px;border-bottom:1px solid #ffffff1f;font-size:14.5px;line-height:1.58;color:#e9ddd4}
+ul.info li::before{content:"·";position:absolute;left:4px;top:11px;color:var(--gold);font-weight:900}
+ul.info b{color:#fff;font-weight:700}
+ul.info .sub{display:block;margin-top:2px;font-size:13px;color:var(--mute)}
+a.mail{color:var(--gold);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+a.tel{color:var(--gold);font-weight:700;white-space:nowrap;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin-top:24px;border-radius:14px;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408;font-size:17px;font-weight:800;text-decoration:none;box-shadow:0 12px 26px #e9b96a30;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cta:hover{filter:brightness(1.04)}
+.cta:active{transform:translateY(1px)}
+.cta:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+footer{margin-top:26px;text-align:center}
+.flinks2{display:flex;justify-content:center;gap:4px 14px;flex-wrap:wrap;margin:0 0 12px}
+.flinks2 a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-size:13px;color:#d6c6bc;text-decoration:underline;text-underline-offset:2px}
+.bizinfo3 p{margin:0;font-size:10.5px;line-height:1.6;letter-spacing:-.01em;color:#8a7e78}
+.bizinfo3 p+p{margin-top:2px}
+.bizinfo3 .host{display:block}
+.fcopy{margin:12px 0 0;font-size:11px;color:#6f655f}
+@media (max-width:374px){h1{font-size:26px}.lead{font-size:16.5px}.card{padding:26px 14px 20px}}
+@media (min-width:600px){main{padding-top:64px}}
+</style>
+</head>
+<body>
+<main>
+<p class="brand">팔자결</p>
+<section class="card" aria-labelledby="doneTitle">
+<p class="eyebrow">결제 완료 안내</p>
+<h1 id="doneTitle"><span class="sp" aria-hidden="true">✨</span>결제가 완료됐어요!</h1>
+<p class="lead">적으신 이메일로 풀이 링크가 보내졌어요.</p>
+<ul class="info">
+<li><b>보낸 사람:</b> 팔자결 (<a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>)</li>
+<li><b>보통 1~3분 안에</b> 도착해요. <span class="sub">다시 보기 링크는 30일 동안 열려요.</span></li>
+<li>안 보이면 <b>스팸함·프로모션함</b>도 한번 확인해 주세요.</li>
+<li><b>10분 지나도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 바로 알려 주세요!</li>
+</ul>
+<a class="cta" href="https://paljagyeol.com/">첫 화면으로 가기</a>
+</section>
+<footer>
+<nav class="flinks2" aria-label="이용약관 및 정책"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a><a href="refund.html">환불 규정</a></nav>
+<div class="bizinfo3">
+<p>팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811</p>
+<p>통신판매업 신고 진행 중 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)</p>
+<p>문의 <a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a> · 전화 0508-4804-5681 <span class="host">호스팅 iwinv(스마일서브)</span></p>
+</div>
+<p class="fcopy">© <span class="yr">2026</span> 팔자결. All rights reserved.</p>
+</footer>
+</main>
+</body>
+</html>

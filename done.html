@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <meta name="theme-color" content="#05070f">
 <title>결제가 완료됐어요 · 팔자결</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -38,9 +39,10 @@ main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:40px 18px
 h1{margin:0 0 12px;font:800 30px/1.32 Hahmlet,"Noto Serif KR",serif;color:#fff;letter-spacing:-.01em;text-wrap:balance}
 h1 .sp{display:inline-block;margin-right:4px}
 .lead{margin:0;font-size:18px;line-height:1.55;font-weight:800;color:var(--gold);text-wrap:balance}
-ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;border-top:1px solid #ffffff1f}
-ul.info li{position:relative;padding:12px 0 12px 18px;border-bottom:1px solid #ffffff1f;font-size:14.5px;line-height:1.58;color:#e9ddd4}
-ul.info li::before{content:"·";position:absolute;left:4px;top:11px;color:var(--gold);font-weight:900}
+ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;display:flex;flex-direction:column;gap:12px}
+ul.info li{position:relative;padding:0 0 0 16px;font-size:14.5px;line-height:1.58;color:#e9ddd4}
+ul.info li::before{content:"·";position:absolute;left:2px;top:1px;color:var(--gold);font-weight:900}
+.refund{margin:18px 0 0;padding:12px 14px;border:1px solid #f4cd8866;border-radius:12px;background:#f4cd8814;font-size:14.5px;font-weight:700;line-height:1.5;color:var(--gold);text-wrap:balance}
 ul.info b{color:#fff;font-weight:700}
 ul.info .sub{display:block;margin-top:2px;font-size:13px;color:var(--mute)}
 a.mail{color:var(--gold);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
@@ -73,6 +75,7 @@ footer{margin-top:26px;text-align:center}
 <li>안 보이면 <b>스팸함·프로모션함</b>도 한번 확인해 주세요.</li>
 <li><b>10분 지나도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 바로 알려 주세요!</li>
 </ul>
+<p class="refund">24시간 안에 못 받으셨다면 전액 환불해 드려요.</p>
 <a class="cta" href="https://paljagyeol.com/">첫 화면으로 가기</a>
 </section>
 <footer>

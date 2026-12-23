@@ -3187,7 +3187,7 @@ const Ae=e=>"love"===e||"wealth"===e||"relation"===e||ie("guide_"+e),eeList=()=>
    </div>
    <span class="gsub2" id="xph" aria-live="polite">태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요</span>
   </div>
-  <p class="gnote"><b>적어 주신 날짜는 여덟 글자를 세우는 데만 써요.</b><span class="gnote2">이 화면 밖으로 보내거나 저장하지 않고, 입력한 값은 이 기기 안에서만 계산해요.</span></p>
+  <p class="gnote"><b>적어 주신 날짜는 여덟 글자를 세우는 데만 써요.</b><span class="gnote2">무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.</span></p>
  </div>
  <button type="button" class="main gcta" data-go>무료로 내 사주 펼치기</button>
  <p class="gfoot"><b>가입·카드 등록 없이 바로 펼쳐 보기</b></p>
@@ -4464,7 +4464,7 @@ function Ye(){while(Me<Te.length-1&&Te[Me].skip&&Te[Me].skip())Me++;const e=Te[M
   };
   if(m("xy")) group(["xy","xm","xd"],()=>{const t=m("xt");t&&!t.disabled&&t.focus()});if(m("xy"))["xy","xm","xd"].forEach(function(id){var e=m(id);if(e)e.addEventListener("input",updGoTxt)});
   if(m("xpy")) group(["xpy","xpm","xpd"],null);
-})();const a=t.querySelector("[data-go]");a&&(a.onclick=Le),m("bk").style.visibility=Me&&Me<Te.length-1?"visible":"hidden",m("dots").innerHTML=Me>0?progHtml(Me):"",scrollTo(0,0),setTimeout(updDock,60);(function(){var b=t.querySelector("[data-go]");var upd=function(){try{updGoTxt();}catch(err){}if(!b||Me<=0)return;var off=false;try{off=!!(e.need&&e.need());}catch(err){off=false;}b.disabled=off;b.classList.toggle("off",off);};t.__updGo=upd;upd();})()}function Le(){if(Date.now()-qe<520)return;const e=Te[Me],t=e.v?e.v():"";if(t){const z=window.__errZone||"";window.__errZone="";const main=m("step").querySelector(".er"),sexErr=m("xserr");let e=(z==="sex"&&sexErr)?sexErr:main;if(main&&main!==e)main.hidden=true;if(sexErr&&sexErr!==e)sexErr.hidden=true;e.hidden=!1;e.textContent=t;try{e.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(err){}return}if(window.__hashAfterQ&&Me===1){window.__hashAfterQ=false;window.__afterBirthToResult=true;Me=0;Ye();qe=Date.now();return}if(window.__afterBirthToResult&&Me===0){window.__afterBirthToResult=false;Me=2;Ye();qe=Date.now();return}for(Me=Math.min(Me+1,Te.length-1);Te[Me].skip&&Te[Me].skip();)Me++;Ye();qe=Date.now()}m("bk").onclick=()=>{if(window.__hqBack&&window.__hqBack())return;window.__hqBack=null;for(Me--;Me>0&&Te[Me].skip&&Te[Me].skip();)Me--;if(Me===0){try{Rst();}catch(e){}}Ye()};const Ee={love:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","왜 이런 얼굴인가요?","인연의 그림, 상대와 만나는 곳","어떤 사람일까","인연이 있는 곳, 방위와 동네","앞으로 열두 달, 인연의 기운","이날 약속 잡아요","앞으로 다섯 해, 인연의 흐름","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],work:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","왜 이런 자리인가요?","나에게 맞는 일","기운이 맞는 회사 방위와 동네","앞으로 열두 달, 일의 기운","지원과 면접에 좋은 날","앞으로 다섯 해, 일의 흐름","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],baby:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","아이의 별과 아이 소식","어떤 아이일까","앞으로 열두 달, 아이 기운","기운 참고로 고른 날","배우자·가족과 함께","앞으로 다섯 해, 아이 기운의 흐름","왜 이런 부모가 될까요?","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],wealth:["990원 핵심 한 장 포함","한눈에 보는 나","내 돈의 그릇과 결","돈이 들어오는 길","돈이 새는 길과 막는 법","열두 달 돈의 흐름","다섯 해 돈의 큰 흐름","일과 돈에 쫓길 때의 몸과 마음","고민 1개 답"],relation:["990원 핵심 한 장 포함","한눈에 보는 나","인연 속 나의 결","집안·일터·가까운 사이의 내 자리","잘 맞는 결과 부딪히는 결","귀인이 닿는 길","열두 달 인연의 흐름","다섯 해 인연의 큰 흐름","고민 1개 답"]};ye=function(){m("strip").style.zoom=window.innerWidth>=900?1:Math.min(480,document.documentElement.clientWidth)/390};
+})();const a=t.querySelector("[data-go]");a&&(a.onclick=Le),m("bk").style.visibility=Me&&Me<Te.length-1?"visible":"hidden",m("dots").innerHTML=Me>0?progHtml(Me):"",scrollTo(0,0),setTimeout(updDock,60);(function(){var b=t.querySelector("[data-go]");var upd=function(){try{updGoTxt();}catch(err){}if(!b||Me<=0)return;var off=false;try{off=!!(e.need&&e.need());}catch(err){off=false;}b.disabled=off;b.classList.toggle("off",off);};t.__updGo=upd;upd();})()}function Le(){if(Date.now()-qe<520)return;const e=Te[Me],t=e.v?e.v():"";if(t){const z=window.__errZone||"";window.__errZone="";const main=m("step").querySelector(".er"),sexErr=m("xserr");let e=(z==="sex"&&sexErr)?sexErr:main;if(main&&main!==e)main.hidden=true;if(sexErr&&sexErr!==e)sexErr.hidden=true;e.hidden=!1;e.textContent=t;try{e.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(err){}return}if(window.__hashAfterQ&&Me===1){window.__hashAfterQ=false;window.__afterBirthToResult=true;Me=0;Ye();qe=Date.now();return}if(window.__afterBirthToResult&&Me===0){window.__afterBirthToResult=false;Me=2;Ye();qe=Date.now();return}for(Me=Math.min(Me+1,Te.length-1);Te[Me].skip&&Te[Me].skip();)Me++;Ye();qe=Date.now()}m("bk").onclick=()=>{if(window.__hqBack&&window.__hqBack())return;window.__hqBack=null;for(Me--;Me>0&&Te[Me].skip&&Te[Me].skip();)Me--;if(Me===0){try{Rst();}catch(e){}}Ye()};window.__pj={g:function(){return G},je:function(){return je},rst:Rst,ae:ae,open:function(){Me=Te.length-1;Ye()},upd:function(){try{updGoTxt()}catch(e){}}};const Ee={love:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","왜 이런 얼굴인가요?","인연의 그림, 상대와 만나는 곳","어떤 사람일까","인연이 있는 곳, 방위와 동네","앞으로 열두 달, 인연의 기운","이날 약속 잡아요","앞으로 다섯 해, 인연의 흐름","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],work:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","왜 이런 자리인가요?","나에게 맞는 일","기운이 맞는 회사 방위와 동네","앞으로 열두 달, 일의 기운","지원과 면접에 좋은 날","앞으로 다섯 해, 일의 흐름","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],baby:["990원 핵심 한 장 포함","왜 이런 결인가요? 1·2·3","한눈에 보는 나","타고난 결, 일지와 태어난 계절","내 사주에 있는 별(신살)","만세력 명식표","아이의 별과 아이 소식","어떤 아이일까","앞으로 열두 달, 아이 기운","기운 참고로 고른 날","배우자·가족과 함께","앞으로 다섯 해, 아이 기운의 흐름","왜 이런 부모가 될까요?","앞으로 1년, 무엇을 먼저 해볼까요","고민 1개 답"],wealth:["990원 핵심 한 장 포함","한눈에 보는 나","내 돈의 그릇과 결","돈이 들어오는 길","돈이 새는 길과 막는 법","열두 달 돈의 흐름","다섯 해 돈의 큰 흐름","일과 돈에 쫓길 때의 몸과 마음","고민 1개 답"],relation:["990원 핵심 한 장 포함","한눈에 보는 나","인연 속 나의 결","집안·일터·가까운 사이의 내 자리","잘 맞는 결과 부딪히는 결","귀인이 닿는 길","열두 달 인연의 흐름","다섯 해 인연의 큰 흐름","고민 1개 답"]};ye=function(){m("strip").style.zoom=window.innerWidth>=900?1:Math.min(480,document.documentElement.clientWidth)/390};
 function progHtml(i){const ph=["입력","상황·고민","무료 풀이"];const cur=i<=0?0:i>=Te.length-1?2:1;const hd=cur===1&&!!window.__hashTopic&&!!window.__hashAfterQ;return ph.map((p,k)=>{const dn=k<cur&&!(hd&&k===0);return '<span class="pgh'+(dn?' done':k===cur?' on':'')+'">'+(dn?'✓ ':'')+p+'</span>';}).join('<i>›</i>')}
 function updDock(){try{const app=m("app"),dock=m("dock");if(!app||!dock)return;const landing=app.classList.contains("landing")&&!app.hidden&&m("result").hidden;let show=false;if(landing){const fr=m("step").getBoundingClientRect();const formIn=fr.top<innerHeight-140&&fr.bottom>140;const ae=document.activeElement;const editing=!!(ae&&/^(INPUT|SELECT|TEXTAREA)$/.test(ae.tagName)&&m("step").contains(ae));const ft=document.querySelector(".foot");const footIn=!!ft&&ft.getBoundingClientRect().top<innerHeight-30;const sp=m("sample");const spIn=!!sp&&sp.getBoundingClientRect().top<innerHeight-120;show=scrollY>260&&!formIn&&!editing&&!footIn&&!spIn;}dock.classList.toggle("on",show);dock.setAttribute("aria-hidden",show?"false":"true");}catch(e){}}
 var ST_AX=[["나다움","비견·겁재","나다움"],["표현·창작","식신·상관","표현·창작"],["돈·기회","편재·정재","돈·기회"],["일·자리","편관·정관","일·자리"],["배움·도움","편인·정인","배움·도움"]];
@@ -5056,7 +5056,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       +'<p class="ov-hint2">생년월일만 넣으면 돼요. 오늘의 운세는 태어난 시각 없이 봐요.</p>'
       +'<p class="ov-err" id="tdErr" role="alert" hidden></p>'
       +'<button type="button" class="main" id="tdGo">오늘의 결 보기 (무료)</button>'
-      +'<p class="ov-note">적어 주신 정보는 사주를 읽는 데만 써요. 이 화면 밖으로 보내거나 저장하지 않아요.</p>'
+      +'<p class="ov-note">적어 주신 정보는 사주를 읽는 데만 써요. 무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.</p>'
       +'</div><div id="tdOut"></div></div>';
     syncTdBirth();
     try{window.__bdGuardTD=bdGuard({y:"tdY",m:"tdM",d:"tdD",lunar:function(){var b=m("tdCal")&&m("tdCal").querySelector('[aria-pressed="true"]');return !!(b&&b.getAttribute("data-v")==="lun");},leap:function(){return !!(m("tdLeap")&&m("tdLeap").checked);}});}catch(e){}
@@ -5410,7 +5410,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       +'<div class="ov-gtime"><label class="ov-tlab" for="nyTi">태어난 시각 (선택)</label><input id="nyT" type="hidden" value="'+v(pt?koTime(pt):"")+'"><input id="nyTi" class="tin ov-tin" type="text" inputmode="text" autocomplete="off" maxlength="14" placeholder="예: 오후 2:30" aria-label="태어난 시각 직접 입력">'+clkHTML("nyT")+'<p class="ovhint ov-gthint">비워 두면 여섯 글자만 보여요. 시각까지 넣으면 여덟 글자로 더 세밀하게 봐요.</p><label class="ov-ck ov-gtck"><input type="checkbox" id="nyU" '+(pu?'checked':'')+'>태어난 시각을 몰라요</label></div>'
       +'<p class="ov-err" id="nyErr" role="alert" hidden></p>'
       +'<button type="button" class="main" id="nyGo">2027년 한 해 결 보기</button>'
-      +'<p class="ov-note">적어 주신 정보는 사주를 읽는 데만 써요. 이 화면 밖으로 보내거나 저장하지 않아요.</p>'
+      +'<p class="ov-note">적어 주신 정보는 사주를 읽는 데만 써요. 무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.</p>'
       +'</div><div id="nyOut"></div></div>';
     try{window.__bdGuardNY=bdGuard({y:"nyY",m:"nyM",d:"nyD",lunar:function(){var b=m("nyCal")&&m("nyCal").querySelector('[aria-pressed="true"]');return !!(b&&b.getAttribute("data-v")==="lun");},leap:function(){return !!(m("nyLeap")&&m("nyLeap").checked);}});}catch(e){}
     ovAdv(['nyY','nyM','nyD'],function(){ var tt=m('nyT'); if(tt&&!tt.disabled){ var ti=m('nyTi'); if(ti){ try{ ti.focus(); }catch(e){} } } });
@@ -5764,6 +5764,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  var $=function(i){return document.getElementById(i)},last=0,tm=0;
  function shown(e){return !!(e&&!e.hidden&&e.getClientRects().length)}
  function where(){
+  if(shown($("pjDraft")))return"draft";
   if(document.querySelector(".samp-lb"))return"lb";
   if(shown($("ov")))return"ov";
   if(shown($("result")))return"result";
@@ -5773,12 +5774,13 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  addEventListener("popstate",function(e){
   if(e.state&&e.state.pj)return;
   var w=where();
-  if(w==="lb")document.querySelector(".samp-lbx").click();
+  if(w==="draft")$("pjdX").click();
+  else if(w==="lb")document.querySelector(".samp-lbx").click();
   else if(w==="ov")$("ovBk").click();
   else if(w==="step")$("bk").click();
   else if(w==="result"){
    if(Date.now()-last<2600){last=0;$("bkmsg").classList.remove("on");$("re").click()}
-   else{last=Date.now();say("한 번 더 누르면 처음 화면으로 가요. 지금 보던 풀이는 사라져요.")}}
+   else{last=Date.now();say("한 번 더 누르면 처음 화면으로 가요. 보던 풀이는 이어서 볼 수 있어요.")}}
   setTimeout(arm,60)});
  document.addEventListener("click",function(){[80,600,1600].forEach(function(t){setTimeout(arm,t)})});
  setInterval(arm,1500);
@@ -5828,7 +5830,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
    <p class="pjd-mail">결제 뒤 래피드 영수증의 '콘텐츠 열기' 말고, 곧 따로 오는 '팔자결' 이메일의 링크를 열어 주세요.</p>
   </div>
   <div id="pjdBad" hidden>
-   <p class="pjd-err" id="pjdErr">지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도하거나, 결제창에서 직접 적어 주세요.</p>
+   <p class="pjd-err" id="pjdErr">지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>
    <button type="button" class="pjd-retry" id="pjdRetry">다시 시도</button>
   </div>
   <button type="button" class="pjd-go" id="pjdGo">래피드 결제창 열기</button>
@@ -5850,7 +5852,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  function E(i){return document.getElementById(i)}
  function setView(v){
   LOAD.hidden=v!=="load"; OK.hidden=v!=="ok"; BAD.hidden=v!=="bad";
-  RETRY.hidden=v!=="bad"; GO.hidden=v==="load";
+  RETRY.hidden=v!=="bad"; GO.hidden=v!=="ok";
   if(v==="ok")TITLE.textContent="풀이 번호가 준비됐어요";
   else if(v==="bad")TITLE.textContent="풀이 번호를 만들지 못했어요";
   else TITLE.textContent="풀이 번호를 만들고 있어요";
@@ -5927,11 +5929,11 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
      else{CP.style.color="#b9a8a0";CP.textContent="자동 복사가 안 됐어요. 위 번호를 길게 눌러 복사하거나 복사하기를 눌러 주세요.";}
     });
    }else{
-    failMsg("지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도하거나, 결제창에서 직접 적어 주세요.");
+    failMsg("지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.");
    }
   }).catch(function(){
    clearTimeout(to); ST.busy=false;
-   failMsg("지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도하거나, 결제창에서 직접 적어 주세요.");
+   failMsg("지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.");
   });
  }
  function openSheet(btn){
@@ -5942,7 +5944,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   ST.lastFocus=document.activeElement; CP.style.color="";
   M.hidden=false;
   if(!payload){
-   ERR.textContent="입력한 정보를 다시 확인할 수 없어요. 결제창에서 직접 적어 주세요.";
+   ERR.textContent="입력한 정보를 찾지 못했어요. 처음 화면에서 한 번만 다시 적어 주세요.";
    setView("bad");
   }else{
    request();
@@ -6011,7 +6013,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   openSheet(t);
  },true);
  X.onclick=close;
- GO.onclick=function(){ close(); goUrl(); };
+ GO.onclick=function(){ if(ST.code)copyText(ST.code); goUrl(); };
  RETRY.onclick=function(){ request(); };
  COPY.onclick=function(){ if(!ST.code)return; copyText(ST.code).then(function(ok){ if(ok){markCopied();} else {CP.style.color="#b9a8a0";CP.textContent="복사가 안 됐어요. 번호를 길게 눌러 직접 복사해 주세요.";} }); };
  M.addEventListener("click",function(e){ if(e.target===M)close(); });
@@ -6020,4 +6022,97 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 </script>
 
 
+<!-- 이어서 보기: 뒤로 가기·새로고침으로 처음 화면에 와도 주제별 풀이와 입력값 복원. 이 창 안에만 두고 창을 닫으면 지워짐 -->
+<style>
+#pjback{margin:0 0 14px;padding:13px 14px;border:1px solid #f4cd8873;border-radius:14px;background:#f4cd8814;text-align:left}
+#pjback p,#pjfly p{margin:0 0 9px;color:#fff;font-size:14.5px;font-weight:700;line-height:1.45;word-break:keep-all}
+#pjback div,#pjfly div{display:flex;flex-wrap:wrap;gap:8px}
+#pjback button,#pjfly button{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid #f4cd88;background:#f4cd88;color:#1a1408;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+#pjback button.x,#pjfly button.x{border-color:#ffffff40;background:transparent;color:#e9d7cb;font-weight:500}
+#pjfly{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;width:calc(100% - 28px);max-width:440px;transform:translateX(-50%);padding:13px 14px;border:1px solid #f4cd88;border-radius:16px;background:#141d38;box-shadow:0 14px 40px #000c}
+#pjfly[hidden]{display:none}
+</style>
+<script>
+(function(){
+ var KEY="pj_back_v1",$=function(i){return document.getElementById(i)},last="",busy=false,P=window.__pj;
+ if(!P)return;
+ var T={love:"연애·결혼",work:"일·이직",baby:"임신·아기",wealth:"재물·돈길",relation:"인연·귀인",ny:"2027 신년"};
+ function load(){try{return JSON.parse(sessionStorage.getItem(KEY))||{r:{}}}catch(e){return{r:{}}}}
+ function save(o){try{sessionStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+ function shown(e){return !!(e&&!e.hidden&&e.getClientRects().length)}
+ function plain(o){try{return JSON.parse(JSON.stringify(o||null))}catch(e){return null}}
+ function grab(){var v={};[].forEach.call($("f").querySelectorAll("input,select,textarea"),function(e){if(e.id)v[e.id]=/checkbox|radio/.test(e.type)?!!e.checked:e.value});return v}
+ function birth(){if(!$("xy"))return null;var on=function(q,t){var b=[].filter.call(document.querySelectorAll(q),function(b){return b.getAttribute("aria-pressed")==="true"})[0];return b?(t?b.dataset[t]:b.textContent.trim()):""};
+  return{y:$("xy").value,mo:$("xm").value,d:$("xd").value,t:$("xti").value,name:$("xn").value,cal:on("#xc button"),leap:$("xk").checked,unk:$("xu").checked,sex:on("#xs button"),lik:on("#xi button","v"),city:$("xp").value,citytxt:$("xpq").value}}
+ function tick(){
+  if(busy)return;var o=load();
+  if(shown($("result"))&&T[P.g()]&&$("sta").value!==""){
+   var s={v:grab(),je:plain(P.je()),pb:plain(window.__prevBirth),ps:plain(window.__pjState)},g=P.g(),k=g+JSON.stringify(s);
+   if(k!==last){last=k;delete o.r[g];o.r[g]=s;o.d=null;save(o)}
+   return}
+  if(shown($("nyRes"))&&shown($("ov"))){
+   var c=document.querySelector('#nyCal [aria-pressed="true"]'),y={cal:c?c.dataset.v:"sol",y:$("nyY").value,m:$("nyM").value,d:$("nyD").value,t:$("nyTi").value,u:$("nyU").checked,l:$("nyLeap").checked},h="ny"+JSON.stringify(y);
+   if(h!==last){last=h;delete o.r.ny;o.r.ny=y;save(o)}
+   return}
+  if($("app").classList.contains("landing")&&!$("app").hidden&&$("xy")&&!shown($("ov"))){
+   var b=birth();if(b.y||b.mo||b.d||b.name){var d={g:P.g(),b:b},j=JSON.stringify(d);if(j!==last){last=j;o.d=d;save(o)}}
+   card(o)}
+  else{var f=$("pjfly");if(f)f.hidden=true}
+ }
+ function box(id,ks){
+  var w=document.createElement("div"),p=document.createElement("p"),r=document.createElement("div");
+  w.id=id;p.textContent=ks.length?"보던 풀이를 이어서 볼 수 있어요":"적던 정보를 불러올까요?";
+  function add(t,f,c){var b=document.createElement("button");b.type="button";b.textContent=t;if(c)b.className=c;b.onclick=f;r.appendChild(b)}
+  if(ks.length)ks.forEach(function(k){add(T[k],function(){k==="ny"?openNy():openR(k)})});else add("불러오기",function(){fill(load().d);$("step").scrollIntoView()});
+  add("지우기",function(){try{sessionStorage.removeItem(KEY)}catch(e){}last="";window.__prevBirth=null;drop()},"x");
+  w.appendChild(p);w.appendChild(r);return w}
+ function drop(){["pjback","pjfly"].forEach(function(i){var e=$(i);if(e)e.remove()})}
+ function card(o){
+  var ks=Object.keys(o.r).filter(function(k){return T[k]}).reverse();
+  var draft=!!(o.d&&!$("xy").value&&!$("xm").value&&!$("xd").value&&!$("xn").value);
+  if(!ks.length&&!draft){drop();return}
+  var sig=ks.join()+draft,a=$("pjback"),f=$("pjfly");
+  if(!a||a.dataset.s!==sig){if(a)a.remove();a=box("pjback",ks);a.dataset.s=sig;var h=$("step").querySelector(".glass")||$("step");h.insertBefore(a,h.firstChild)}
+  if(!f||f.dataset.s!==sig){if(f)f.remove();f=box("pjfly",ks);f.dataset.s=sig;document.body.appendChild(f)}
+  pos()
+ }
+ function pos(){var f=$("pjfly"),a=$("pjback");if(f)f.hidden=!(a&&shown(a)&&a.getBoundingClientRect().top>innerHeight-60&&scrollY<260)}
+ addEventListener("scroll",pos,{passive:true});
+ function openNy(){
+  var y=load().r.ny,b=document.querySelector('[data-ovl="newyear"]');if(!y||!b)return;busy=true;b.click();
+  setTimeout(function(){try{
+   var c=document.querySelector('#nyCal [data-v="'+y.cal+'"]');if(c)c.click();
+   $("nyY").value=y.y;$("nyM").value=y.m;$("nyD").value=y.d;$("nyTi").value=y.t;$("nyLeap").checked=y.l;
+   if(y.u&&!$("nyU").checked)$("nyU").click();$("nyGo").click()}catch(e){}busy=false;var f=$("pjfly");if(f)f.hidden=true},120)
+ }
+ function openR(k){
+  var s=load().r[k];if(!s)return;busy=true;drop();
+  try{
+   P.rst();P.ae(k);
+   Object.keys(s.v).forEach(function(i){var e=$(i);if(!e)return;if(typeof s.v[i]==="boolean")e.checked=s.v[i];else e.value=s.v[i]});
+   var q=P.je();Object.keys(q).forEach(function(i){delete q[i]});Object.assign(q,s.je||{});
+   window.__prevBirth=s.pb;window.__pjState=s.ps;window.__afterBirthToResult=false;
+   P.open()
+  }catch(e){}
+  setTimeout(function(){busy=false},3200)
+ }
+ function fill(d){
+  var b=d.b,t=document.querySelector('#xtp button[data-t="'+d.g+'"]');busy=true;
+  try{if(t&&!t.disabled)t.click();
+   var hit=function(q,f){[].forEach.call(document.querySelectorAll(q),function(x){if(f(x))x.click()})};
+   hit("#xc button",function(x){return x.textContent.trim()===b.cal});
+   hit("#xs button",function(x){return x.textContent.trim()===b.sex});
+   if(b.lik)hit("#xi button",function(x){return x.dataset.v===b.lik});
+   $("xn").value=b.name;$("xy").value=b.y;$("xm").value=b.mo;$("xd").value=b.d;$("xk").checked=b.leap;
+   if(b.t){$("xti").value=b.t;$("xti").dispatchEvent(new Event("input",{bubbles:true}));$("xti").dispatchEvent(new Event("change",{bubbles:true}))}
+   if(b.unk&&!$("xu").checked)$("xu").click();
+   $("xp").value=b.city;$("xpq").value=b.citytxt;$("xp").dispatchEvent(new Event("change",{bubbles:true}));
+   P.upd()
+  }catch(e){}
+  busy=false;drop()
+ }
+ setInterval(tick,500);
+ addEventListener("pagehide",tick);document.addEventListener("visibilitychange",tick);
+})();
+</script>
 </body></html>

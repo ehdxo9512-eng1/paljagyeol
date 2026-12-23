@@ -3526,7 +3526,7 @@ v(){
 },{bg:"guide_thread",h:()=>(g=!1,oe(),`<p class="say">${m("nm").value?v(m("nm").value)+"님의 ":""}태어난 날을 펼치는 중이에요.</p><h2 class="ask">${4===J.P.length?"여덟":"여섯"} 글자가<br>이야기를 시작해요</h2><div class="pil">${J.P.map(([t,a],o)=>`<span class="han" style="animation-delay:${.25+.4*o}s">${e[t]}<br>${te(a)}</span>`).join("")}</div>`),f(){setTimeout(()=>{Me===Te.length-1&&function(){for(const e of document.querySelectorAll("#strip .pg[data-im]"))if(Ce[e.dataset.im]){let t=e.querySelector("em");t||(t=document.createElement("em"),e.append(t)),t.textContent="그림은 분위기를 담은 예시예요"}m("app").hidden=!0,m("result").hidden=!1,m("app").classList.remove("landing"),updDock();const e=m("strip");e.classList.add("cutoff");const t=e.querySelector(".key");(e.querySelector(".when")||[...e.querySelectorAll(".me")].pop().nextElementSibling).after(t),t.classList.add("veil");pageNums();let a=m("nxh");if(!a){a=document.createElement("div");a.id="nxh";a.setAttribute("aria-hidden","true");a.innerHTML='아래로 내리시면 이어져요<i style="display:block;width:8px;height:8px;margin:2px auto 0;border-right:2px solid #f4cd88;border-bottom:2px solid #f4cd88;transform:rotate(45deg)"></i>';}const cov=m("strip").querySelector(".pg.cover")||m("strip").firstElementChild;cov&&cov.appendChild(a);a.style.opacity=1;const o=()=>{a.style.opacity=0;setTimeout(()=>{try{a.remove()}catch(e){}},450);removeEventListener("scroll",l)};const l=()=>{if(scrollY>30)o()};addEventListener("scroll",l,{passive:!0});setTimeout(o,7e3);try{const e=new IntersectionObserver(t=>{t.some(e=>e.isIntersecting)&&o()});e.observe(m("lock"))}catch(e){}const i=m("nm").value.trim()?v(m("nm").value.trim())+"님":"고객님",r=ke(),fd="비교적 힘이 붙는 달 안에서 힘이 실리기 쉬운 날 5일(참고): "+lkChip(14,"일")+", "+lkChip(14,"일")+", "+lkChip(14,"일")+", "+lkChip(14,"일")+", "+lkChip(14,"일"),pd="baby"===G&&[2,3,4,5].includes(+m("sta").value),d={love:[fd,"잘 맞는 방향과 자리: "+lkChip(9,"쪽")+" 방향 · "+lkChip(34,"")+" 분위기의 곳","그분의 얼굴: 사주 기운으로 그려 본 이미지 (예시)"],work:[fd,"일이 잘 붙는 방위와 환경: "+lkChip(9,"쪽")+" · "+lkChip(34,"")+" 분위기의 곳"],baby:pd?["어떤 아이일까: 아이의 별로 본 성격, 두 아이 상상화","배우자·가족과 함께 나눌 일","나는 어떤 부모가 될까","다섯 해, 아이 기운의 흐름"]:[fd,"아이의 모습: 사주 기운으로 그려 본 이미지 2장 (예시)",r?"":"어울리는 태몽: 사주 기운으로 그려 본 이미지 (예시)"],wealth:["돈이 들어오는 길과 새는 때: "+lkChip(9,"월")+", "+lkChip(16,""),"다섯 해 돈의 큰 흐름: "+lkChip(14,"년")+" ~ "+lkChip(14,"년")],relation:["귀인이 닿는 때: "+lkChip(9,"월")+", "+lkChip(16,""),"인연·귀인, 곁에 둘 사람의 결: "+lkChip(28,"")]}[G].concat("조심할 달과 그때 미룰 일: "+lkChip(9,"월")+", "+lkChip(34,"")).filter(Boolean),bp="baby"===G?([2,3,4,5].includes(+m("sta").value)?"preg":+m("sta").value===1?"ivf":"wait"):"",g13="baby"===G&&!!m("due").value&&!r,c=xe[G].filter(function(it){if("baby"!==G)return true;var nm=it[1];if(/띠와 나의 궁합/.test(nm)||(pd&&/태몽/.test(nm)))return false;return true}).map(function(it){return ("love"===G&&"f"===m("lik").value&&it[0]==="prev_love_0")?["veil_love_neutral",it[1]]:it;});prSel=-1;m("lock").innerHTML=`<p class="say" style="margin:0 0 10px">여기서부터는 ${i}만을 위해 적어 둔 이야기예요.<span class="lk-cnt">무료 풀이 8쪽 · 이어지는 장 8쪽 · 여기서부터는 유료 안내예요</span></p><div class="lockq">${hookTxt()}${(()=>{const lq=[1,2,3].map(n=>m("q"+n).value.trim()).filter(Boolean);const fq=followQs();const sl=stlClean(je.stl),flow=!lq.length&&!sl;return(lq.length||sl||flow)?`<div class="qlist">${lq.length?`<b>적어 주신 고민</b>`:flow?`<b>이 주제의 큰 흐름에서</b>`:""}${sl?`<p>지금 상태 · ${v(sl)}</p>`:""}${lq.map((t,k)=>`<p>${v(t)}</p>`).join("")}${(()=>{const ws=(typeof mzWorryLine==="function"&&qwTxt())?mzWorryLine(G,qwTxt()):"";return ws?`<p class="qansline"><b>적어 주신 고민에 비춰</b> ${v(ws)}</p>`:"";})()}${fq.length?`<div class="fq"><b>유료에서 이어서 답할 질문</b>${fq.map((t,k)=>`<p>${k+1}. ${v(t)}</p>`).join("")}</div>`:""}<span>유료 풀이의 ‘내 질문에 따로 쓴 답’에서 이어서 드려요.</span></div>`:"";})()}</div>${(()=>{const q=[];if("love"===G&&[1,2,3,4,5].includes(+m("sta").value)){if(+m("lhow").value===D.length-1&&m("lhoe").value.trim())q.push("<b>만난 곳</b> 「"+v(m("lhoe").value.trim())+"」");if(+m("lct").value===5&&m("lcte").value.trim())q.push("<b>지금 흐름</b> 「"+v(m("lcte").value.trim())+"」")}return q.length?`<div style="margin:0 0 14px;padding:10px 14px;border:1px solid #e5bf8766;border-radius:10px;background:#ffffff08;font-size:15.5px;line-height:1.55;color:#f4cd88">${q.join("<br>")}</div>`:""})()}<ul class="lklist">${d.map(e=>`<li>${LK_SVG}${e}</li>`).join("")}</ul><p class="lk-listcap">9,900원에서 더 보기</p>${teaserHtml()}<p class="fld" style="margin:0 0 6px">9,900원·19,800원 프리미엄 리포트 예시</p><div class="no-sb pvrow">${c.map(([e,t])=>`<figure class="pvfig"><img src="${se[e]}" alt="${t} — 사주 기운으로 그려 본 이미지 예시"><span>${LK_SVG}${t}</span></figure>`).join("")}</div><h2>${{love:"이 얼굴, 궁금하지 않으신가요?",work:"나에게 맞는 자리, 열어 보시겠어요?",baby:"곧 만날 아이, 미리 그려 보시겠어요?",wealth:"내 돈의 결, 열어 보시겠어요?",relation:"인연·귀인의 결, 열어 보시겠어요?"}[G]}</h2><p class="ev">9,900원부터는 PDF로 받아 계속 볼 수 있어요</p><div class="ptocbox"><details class="ptoc"><summary><span class="ptoc-tt">결과 목차 미리보기</span><span class="ptoc-sub">누르기 전에 받을 내용을 먼저 확인하세요</span></summary><div class="ptoc3"><div><b>990원 · 맛보기</b><ol><li>${pc990List().slice(0,-1).join(" · ")}</li><li>이메일로 받은 링크에서 바로 보기</li></ol></div><div><b>9,900원 · PDF ${PCNTF().p9900}쪽</b><ol>${eeList().map(e=>`<li>${e}</li>`).join("")}<li>PDF ${PCNTF().p9900}쪽 · 내려받기</li></ol></div><div><b>19,800원 · PDF ${PCNTF().p19800}쪽</b><ol>${pc19800List().filter(e=>!/^PDF /.test(e)).map(e=>`<li>${e}</li>`).join("")}<li>PDF ${PCNTF().p19800}쪽 · 내려받기</li></ol></div></div></details></div>${pcPic()}<div class="pr" id="prcards" role="group" aria-label="상품 고르기"><button type="button" class="pc${0===prSel?" hot":""}" data-i="0" aria-pressed="${0===prSel}"><strong>990원</strong><b>${pcK().t[0]}</b><ul class="pd">${pc990List().map(e=>`<li>${e}</li>`).join("")}</ul>${PCHK}</button><button type="button" class="pc${1===prSel?" hot":""}" data-i="1" aria-pressed="${1===prSel}"><strong>9,900원</strong><b>${pcK().t[1]}</b><ul class="pcv">${pcLi(0)}</ul>${PCHK}</button><button type="button" class="pc${2===prSel?" hot":""}" data-i="2" aria-pressed="${2===prSel}"><strong>19,800원</strong><b>${pcK().t[2]} <span class="prec">추천</span></b><p class="pcwhy"><i></i> 금색 줄은 19,800원에만 있는 내용이에요</p><ul class="pcv">${pcLi(1)}</ul>${PCHK}</button></div><p class="pnote">다시 보기 링크는 30일 동안 열려요.</p><div class="paybar"><p class="picked" id="picked"><span class="picked-lb">선택한 상품</span><b id="pickedVal">아직 고르지 않았어요</b></p><button class="main" id="buy" ${prSel<0?"disabled":""}>${prSel<0?"상품을 고르면 결제할 수 있어요":prT[prSel]+"원 결제하기"}</button><p id="paynote" role="status" aria-live="polite">결제하기를 누르면 8자리 '풀이 번호'가 자동으로 복사돼요. 래피드 결제 화면의 '풀이 번호' 한 칸에 붙여넣기만 하면 돼요.</p></div><div class="nextact"><button type="button" class="gh pri" id="shareRes">결과 공유하기</button><div class="nextlinks"><button type="button" class="ghlnk" id="re">다른 주제로 보기</button><span class="sep" aria-hidden="true">·</span><button type="button" class="ghlnk" id="backRes">무료 풀이로 돌아가기</button></div></div>${lockFootHtml()}`,m("re").onclick=()=>{Rst();Me=0,Ye()},ye(),scrollTo(0,0)}()},2700)}}],je={};let qe=0;
 // 상태별 고민 칩(2/2 화면) — 뮤즈 지적 1번: 상태와 어긋나는 칩 0개
 // 키는 QST[갈래].st 의 t 값 그대로. '기타(직접 적기)'는 기본(_) 사용.
-var CHIPS_BY_ST={
+var CHIPS_BY_ST=window.__pjChips={
 love:{
  "솔로·썸":["새 인연은 언제쯤","이 사람과 이어질까","나와 맞는 사람은","고백하기 좋은 때는","연락을 먼저 해도 될까"],
  "연애 중":["이 사람과 오래 갈까","결혼은 언제가 좋을까","자주 부딪히는 이유는","서로 맞춰 가려면","관계가 깊어지는 때는"],
@@ -5952,6 +5952,12 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 @keyframes pjdUp{from{opacity:.3;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#pjDraft .pjd-sheet{animation:none}}
 #pjDraft [hidden]{display:none!important}
+#pjdAsk .pja-s{margin:-6px 0 12px;font-size:14.5px;line-height:1.55;color:#d9cbc2;word-break:keep-all}
+#pjdAsk label{display:block;margin:0 0 10px;text-align:left}#pjdAsk label b{display:block;margin:0 0 4px;font-size:13px;color:#f4cd88}
+#pjdAsk input{box-sizing:border-box;width:100%;min-height:48px;padding:0 13px;border:1px solid #f4cd8866;border-radius:12px;background:#0b1024;color:#fffaf2;font:inherit;font-size:16px}#pjdAsk input:focus{outline:2px solid #f4cd88;outline-offset:1px}#pjdAsk input::placeholder{color:#8f8791}
+#pjdAsk .pja-h{margin:14px 0 8px;font-size:13px;color:#b9a8a0}
+#pjdAsk .pja-c{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#pjdAsk .pja-c button{min-height:40px;padding:6px 13px;border:1px solid #ffffff33;border-radius:999px;background:#ffffff0f;color:#f0e4dc;font:inherit;font-size:14px;word-break:keep-all;cursor:pointer}#pjdAsk .pja-c button[aria-pressed=true]{border-color:#f4cd88;background:#f4cd88;color:#1a1408;font-weight:700}
+#pjdAsk .pja-n{min-height:20px;margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#f4cd88;word-break:keep-all;text-wrap:balance}#pjaGo:disabled{opacity:.45}
 #pjDraft .pjd-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;border-radius:50%;background:#ffffff14;color:#f0e4dc;font-size:22px;line-height:1;cursor:pointer}
 #pjDraft .pjd-x:focus-visible,#pjDraft .pjd-copy:focus-visible,#pjDraft .pjd-go:focus-visible,#pjDraft .pjd-retry:focus-visible{outline:2px solid #fff;outline-offset:2px}
 #pjDraft .pjd-eb{margin:0 0 4px;font-size:13px;letter-spacing:.08em;color:#f4cd88;font-weight:700}
@@ -5971,8 +5977,16 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 <div id="pjDraft" hidden>
  <div class="pjd-sheet" role="dialog" aria-modal="true" aria-labelledby="pjdTitle">
   <button type="button" class="pjd-x" id="pjdX" aria-label="닫기">×</button>
-  <p class="pjd-eb">팔자결 · 풀이 번호</p>
+  <p class="pjd-eb" id="pjdEb">팔자결 · 풀이 번호</p>
   <h2 class="pjd-tt" id="pjdTitle">풀이 번호가 준비됐어요</h2>
+  <div id="pjdAsk" hidden>
+   <p class="pja-s" id="pjaS"></p>
+   <div id="pjaF"></div>
+   <p class="pja-h">눌러서 고르거나 직접 적어 주세요</p>
+   <div class="pja-c" id="pjaC"></div>
+   <p class="pja-n" id="pjaN" role="status" aria-live="polite"></p>
+   <button type="button" class="pjd-go" id="pjaGo">이 고민으로 계속하기</button>
+  </div>
   <p class="pjd-load" id="pjdLoad" role="status" aria-live="polite">풀이 번호를 만드는 중…</p>
   <div id="pjdOk" hidden>
    <div class="pjd-code" id="pjdCode" aria-label="풀이 번호"></div>
@@ -6003,10 +6017,42 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
      TITLE=document.getElementById("pjdTitle"), ERR=document.getElementById("pjdErr");
  var ST={url:"",code:"",payload:null,busy:false,lastFocus:null,cpT:0};
  function E(i){return document.getElementById(i)}
+ var ASK=E("pjdAsk"),AF=E("pjaF"),AC=E("pjaC"),AN=E("pjaN");
+ /* 고민 적기: 앞에서 적은 고민은 첫 칸에 미리 넣고, 남은 칸은 여기서 고르게 한다 */
+ function askIn(){return [].slice.call(AF.querySelectorAll("input"))}
+ function askSync(){
+  var a=askIn(),v=a.map(function(x){return x.value.trim()}),n=v.filter(Boolean).length,dup=v.some(function(x,i){return x&&v.indexOf(x)<i});
+  [].forEach.call(AC.children,function(c){c.setAttribute("aria-pressed",v.indexOf(c.textContent)>=0?"true":"false")});
+  AN.textContent=dup?"같은 고민이 두 번 있어요. 하나를 바꿔 주세요.":(n<ST.need?(n?"비워 둔 "+(ST.need-n)+"칸은":"비워 두면")+" 팔자결이 고른 질문으로 답해 드려요.":"좋아요. "+(ST.need>1?"세 고민에 하나씩":"이 고민에")+" 답해 드릴게요.");
+  E("pjaGo").disabled=dup;
+ }
+ function askOpen(){
+  var P=ST.payload,T=window.__pjChips&&window.__pjChips[P.topic]||{},L=(T[P.statusLabel]||T._||[]),h="";
+  ST.need=P.productId==="topic_19800"?3:1;
+  AF.textContent="";
+  for(var i=0;i<ST.need;i++){
+   var l=document.createElement("label"),b=document.createElement("b"),x=document.createElement("input");
+   b.textContent=ST.need>1?"고민 "+(i+1):"내 고민";x.type="text";x.maxLength=120;x.autocomplete="off";x.placeholder="예: "+(L[i]||"가장 궁금한 것");
+   var q=E("q"+(i+1));x.value=q?q.value.trim():"";x.oninput=askSync;
+   l.appendChild(b);l.appendChild(x);AF.appendChild(l);
+  }
+  AC.textContent="";
+  L.forEach(function(t){
+   var c=document.createElement("button");c.type="button";c.textContent=t;
+   c.onclick=function(){
+    var a=askIn(),on=a.filter(function(x){return x.value.trim()===t})[0];
+    if(on)on.value="";
+    else{var e=a.filter(function(x){return !x.value.trim()})[0]||(ST.need===1?a[0]:null);if(!e){AN.textContent="세 칸이 다 찼어요. 바꾸려면 고른 것을 한 번 더 눌러 빼 주세요.";return}e.value=t}
+    askSync()};
+   AC.appendChild(c)});
+  E("pjaS").textContent=ST.need>1?"고민마다 한 쪽씩, 따로 답해 드려요.":"이 고민에 한 쪽을 써서 답해 드려요.";
+  setView("ask");askSync();
+ }
  function setView(v){
-  LOAD.hidden=v!=="load"; OK.hidden=v!=="ok"; BAD.hidden=v!=="bad";
-  RETRY.hidden=v!=="bad"; GO.hidden=v!=="ok";
-  if(v==="ok")TITLE.textContent="풀이 번호가 준비됐어요";
+  ASK.hidden=v!=="ask"; LOAD.hidden=v!=="load"; OK.hidden=v!=="ok"; BAD.hidden=v!=="bad";
+  RETRY.hidden=v!=="bad"; GO.hidden=v!=="ok"; E("pjdEb").textContent=v==="ask"?"팔자결 · 내 고민":"팔자결 · 풀이 번호";
+  if(v==="ask")TITLE.textContent=ST.need>1?"고민 3개를 적어 주세요":"고민 1개를 적어 주세요";
+  else if(v==="ok")TITLE.textContent="풀이 번호가 준비됐어요";
   else if(v==="bad")TITLE.textContent="풀이 번호를 만들지 못했어요";
   else TITLE.textContent="풀이 번호를 만들고 있어요";
  }
@@ -6101,6 +6147,8 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   if(!payload){
    ERR.textContent="입력한 정보를 찾지 못했어요. 처음 화면에서 한 번만 다시 적어 주세요.";
    setView("bad");
+  }else if(payload.productId==="topic_9900"||payload.productId==="topic_19800"){
+   askOpen();
   }else{
    request();
   }
@@ -6167,6 +6215,13 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
   openSheet(t);
  },true);
+ E("pjaGo").onclick=function(){
+  if(!ST.payload)return;
+  var v=askIn().map(function(x){return x.value.trim()});
+  v.forEach(function(t,i){var q=E("q"+(i+1));if(q)q.value=t});
+  ST.payload.worries=v.filter(function(t,i){return t&&v.indexOf(t)===i});
+  request();
+ };
  X.onclick=close;
  GO.onclick=function(){ if(ST.code)copyText(ST.code); goUrl(); };
  RETRY.onclick=function(){ request(); };

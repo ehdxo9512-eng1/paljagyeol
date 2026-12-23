@@ -2517,6 +2517,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 .ny-c{display:grid;grid-template-columns:52px 1fr;gap:13px;align-items:center;padding:12px 13px;border-radius:14px;background:#0b0f2399;border:1px solid #f4cd8833}.ny-t.ca .ny-c{border-color:#e58f8640}
 .ny-gl{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;font:700 27px/1 Hahmlet,serif;color:#ffe3a6;background:#f4cd8820;border:1px solid #f4cd8866}.ny-gl.g2{font-size:20px;letter-spacing:0;white-space:nowrap}.ny-t.ca .ny-gl{color:#ffc9c2;background:#e58f8620;border-color:#e58f8666}
 .ny-c em{display:block;font:600 12px/1.4 inherit;font-size:12.5px;font-style:normal;color:#cdbfae}.ny-c b,.ny-act li,.ny-one{text-wrap:balance}.ny-c b{display:block;margin:1px 0 2px;font-size:16.5px;line-height:1.4;color:#fffaf2;word-break:keep-all}.ny-t .ny-c p{font-size:13.5px;line-height:1.5;color:#dccfc2}
+@media(max-width:379px){.ny-c{grid-template-columns:42px 1fr;gap:10px;padding:11px 10px}.ny-gl{width:42px;height:42px;font-size:22px}.ny-gl.g2{font-size:16px}.ny-c b{font-size:15.5px;letter-spacing:-.3px}.ny-t .ny-c p{font-size:13px}}
 .ny-act{margin-top:22px}.ny-act ol,.ny-act ul{margin:0;padding:0;list-style:none}
 .ny-act li{position:relative;font-size:15.5px;line-height:1.5;color:#fffaf2;word-break:keep-all}.ny-act ol li>div{text-wrap:balance}
 .ny-act ol li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding-bottom:16px}.ny-act ol li:last-child{padding-bottom:0}
@@ -5527,8 +5528,8 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     var hd='<p class="ny-twohd"><span>2027년, 이 두 가지만 기억하세요</span></p>',L1='확실하게 밀고 나갈 것',L2='주의할 달과 미룰 것';
     if(!paid)return '<div class="ny-two pre">'+hd+box('go','👊',L1,v(nyLabel(b)),'이달에 무엇을 밀어붙일까요?','<p>내 사주에서 찾은 까닭 세 가지와 날짜별로 할 일을 알려 드려요.</p>')
       +box('ca','✋',L2,'몇 월일까요?','언제, 무엇을 미뤄야 할까요?','<p>왜 그달인지, 무엇을 피하고 대신 무엇을 할지 알려 드려요.</p>')+'<p class="ny-twoft">두 칸의 자세한 내용은 990원으로 열면 보여요</p></div>';
-    return '<div class="ny-two">'+hd+box('go','👊',L1,v(nyLabel(b))+' <small>'+v(nySpan(b))+'</small>',v(p[0]),nyReason(ch,b,true)+'<div class="ny-act"><p class="ny-wh">날짜별로 이렇게 하세요</p><ol>'+p[1].map(function(x,k){return '<li><i>'+(k+1)+'</i><div><b>'+nyDay(b,k)+'</b>'+v(x)+'</div></li>'}).join('')+'</ol></div>')
-      +box('ca','✋',L2,v(nyLabel(c))+' <small>'+v(nySpan(c))+'</small>',v(q[0]),nyReason(ch,c,false)+'<div class="ny-act"><p class="ny-wh">이것만은 미루세요</p><p class="ny-no">'+v(q[1])+'</p><p class="ny-wh ny-in">대신 이렇게 하세요</p><ul>'+q[2].map(function(x){return '<li>'+v(x)+'</li>'}).join('')+'</ul></div>')+'</div>';}
+    return '<div class="ny-two">'+hd+box('go','👊',L1,v(nyLabel(b).slice(0,6)+nySpan(b)),v(p[0]),nyReason(ch,b,true)+'<div class="ny-act"><p class="ny-wh">날짜별로 이렇게 하세요</p><ol>'+p[1].map(function(x,k){return '<li><i>'+(k+1)+'</i><div><b>'+nyDay(b,k)+'</b>'+v(x)+'</div></li>'}).join('')+'</ol></div>')
+      +box('ca','✋',L2,v(nyLabel(c).slice(0,6)+nySpan(c)),v(q[0]),nyReason(ch,c,false)+'<div class="ny-act"><p class="ny-wh">이것만은 미루세요</p><p class="ny-no">'+v(q[1])+'</p><p class="ny-wh ny-in">대신 이렇게 하세요</p><ul>'+q[2].map(function(x){return '<li>'+v(x)+'</li>'}).join('')+'</ul></div>')+'</div>';}
   function nyLines(ms){var n={};return ms.map(function(m){var k=n[m.ss]=(n[m.ss]===undefined?0:n[m.ss]+1);return [NYM[m.ss][k%2],(k%2?NYS[m.ss][0]+'이 한 번 더 와요. '+nyJ(NYS[m.ss][2],'을','를')+' 줄이면 더 좋아져요.':NYS[m.ss][1]+'이 들어와요.')]});}
   function nyChips(ch,m){var a=MJ_EL[m.s>>1],b=MJ_EL[MJ_BE[m.b]],c=[MJ_S[m.s]+' '+m.ss],H=[a,b].filter(function(x,i,o){return x===MJ_EL[ch.help]&&o.indexOf(x)===i}),G=[a,b].filter(function(x,i,o){return x===MJ_EL[ch.gi]&&o.indexOf(x)===i});
     if(H[0])c.push('돕는 '+H[0]+' 기운');if(G[0])c.push('넘치는 '+G[0]+' 기운');

@@ -2069,9 +2069,10 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
  .hcta{margin-top:20px}
  .hsum{margin-top:20px;gap:9px}
 }
-/* 모바일 첫 화면: 사진 폭을 글 폭과 같게(양옆 20px 동일 여백) */
+/* fix80: 모바일 첫 화면 사진 양옆 여백 제거(화면 폭에 꽉)·부제 왼쪽 정렬 */
 @media(max-width:899px){
- #app.landing #hero .hbgi{left:20px;right:20px;width:auto;border-radius:0 0 22px 22px;background-position:50% 14%}
+ #app.landing #hero .hbgi{left:0;right:0;width:auto;border-radius:0;background-position:50% 14%}
+ #app.landing #hero .hsub{text-align:left}
 }
 @media(max-width:370px){.td-mini{grid-template-columns:1fr}.dr-do{grid-template-columns:1fr}}
 /* ===== 2026-12-21 fix51: 뮤즈 8건 · 클로드 4건 피드백 반영 ===== */

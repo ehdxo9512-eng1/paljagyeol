@@ -5849,7 +5849,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
    <p class="pjd-cp" id="pjdCp" role="status" aria-live="polite"></p>
    <p class="pjd-guide">결제창에서 '풀이 번호' 1칸에 붙여넣어 주세요.</p>
    <p class="pjd-sub">입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요.</p>
-   <p class="pjd-mail">결제 뒤 래피드 영수증의 '콘텐츠 열기' 말고, 곧 따로 오는 '팔자결' 이메일의 링크를 열어 주세요.</p>
+   <p class="pjd-mail">결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. (단순변심 환불은 열람·발송 전에만 가능)</p>
   </div>
   <div id="pjdBad" hidden>
    <p class="pjd-err" id="pjdErr">지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>
@@ -5946,6 +5946,8 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
    var code=(res.ok&&res.j&&typeof res.j.code==="string")?res.j.code:"";
    if(/^[A-Z0-9]{8}$/.test(code)){
     ST.code=code; CODE.textContent=code; setView("ok");
+    /* fix92: 결제 완료 페이지(done.html) '내 결과 바로 보기' 자동 채움용 — 24시간 TTL */
+    try{localStorage.setItem("pj_last_draft",code);localStorage.setItem("pj_last_draft_at",String(Date.now()));}catch(e){}
     copyText(code).then(function(ok){
      if(ok){markCopied();}
      else{CP.style.color="#b9a8a0";CP.textContent="자동 복사가 안 됐어요. 위 번호를 길게 눌러 복사하거나 복사하기를 눌러 주세요.";}

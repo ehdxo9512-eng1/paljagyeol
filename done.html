@@ -39,6 +39,34 @@ main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:40px 18px
 h1{margin:0 0 12px;font:800 30px/1.32 Hahmlet,"Noto Serif KR",serif;color:#fff;letter-spacing:-.01em;text-wrap:balance}
 h1 .sp{display:inline-block;margin-right:4px}
 .lead{margin:0;font-size:18px;line-height:1.55;font-weight:800;color:var(--gold);text-wrap:balance}
+/* ---- 내 결과 바로 보기 (fix92) ---- */
+.lk{position:relative;margin:20px 0 0;padding:16px 14px 14px;border:1px solid #f4cd8855;border-radius:16px;background:linear-gradient(180deg,#f4cd8814 0%,#f4cd880a 100%);text-align:left}
+.lk-ey{margin:0 0 2px;font:800 16px/1.4 Hahmlet,"Noto Serif KR",serif;letter-spacing:.03em;color:var(--gold)}
+.lk-sub{margin:0 0 12px;font-size:12.5px;line-height:1.5;color:var(--mute)}
+.lk-lb{display:block;margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:.03em;color:#d6c6bc}
+.lk-in{display:block;width:100%;min-height:52px;padding:0 12px;border:1px solid #f4cd8877;border-radius:13px;background:#05070fcc;color:#fff;font:700 21px/1 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;text-align:center;-webkit-appearance:none;appearance:none}
+.lk-in::placeholder{color:#6a605b;font-weight:500;letter-spacing:.14em}
+.lk-in:focus{outline:2px solid #fff;outline-offset:1px}
+.lk-go{display:block;width:100%;min-height:52px;margin-top:8px;border:0;border-radius:13px;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408;font-size:17px;font-weight:800;letter-spacing:.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lk-go:hover{filter:brightness(1.04)}
+.lk-go:active{transform:translateY(1px)}
+.lk-go:focus-visible,.lk-open:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.lk-go[disabled]{opacity:.6;cursor:default}
+.lk-msg{display:flex;align-items:center;justify-content:center;gap:8px;min-height:22px;margin:10px 0 0;font-size:14.5px;line-height:1.5;font-weight:700;color:#efe2d8;text-align:center;text-wrap:balance}
+.lk-msg:empty{display:none}
+.lk-msg.err{color:#ffc9bd;font-weight:600}
+.lk-msg.dim{color:var(--mute);font-weight:600;font-size:13.5px}
+.lk-spin{flex:0 0 auto;width:16px;height:16px;border-radius:50%;border:2px solid #f4cd8840;border-top-color:var(--gold);animation:lksp .9s linear infinite}
+@keyframes lksp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.lk-spin{animation:none}}
+.lk-res{margin-top:12px}
+.lk-res[hidden]{display:none}
+.lk-open{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;border-radius:14px;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408;font-size:18px;font-weight:800;letter-spacing:.01em;text-decoration:none;box-shadow:0 12px 26px #e9b96a2e;-webkit-tap-highlight-color:transparent}
+.lk-open:hover{filter:brightness(1.04)}
+.lk-open:active{transform:translateY(1px)}
+.lk-mail{margin:10px 0 0;font-size:13.5px;line-height:1.5;font-weight:600;color:#e9ddd4;text-align:center;text-wrap:balance}
+.lk-mail[hidden]{display:none}
+.lk-note{margin:12px 0 0;font-size:12px;line-height:1.55;color:#a1938b;text-align:left;text-wrap:pretty}
 ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;display:flex;flex-direction:column;gap:12px}
 ul.info li{position:relative;padding:0 0 0 16px;font-size:14.5px;line-height:1.58;color:#e9ddd4}
 ul.info li::before{content:"·";position:absolute;left:2px;top:1px;color:var(--gold);font-weight:900}
@@ -58,7 +86,7 @@ footer{margin-top:26px;text-align:center}
 .bizinfo3 p+p{margin-top:2px}
 .bizinfo3 .host{display:block}
 .fcopy{margin:12px 0 0;font-size:11px;color:#6f655f}
-@media (max-width:374px){h1{font-size:26px}.lead{font-size:16.5px}.card{padding:26px 14px 20px}}
+@media (max-width:374px){h1{font-size:26px}.lead{font-size:16.5px}.card{padding:26px 14px 20px}.lk{padding:14px 12px 12px}.lk-in{font-size:19px}}
 @media (min-width:600px){main{padding-top:64px}}
 </style>
 </head>
@@ -69,6 +97,22 @@ footer{margin-top:26px;text-align:center}
 <p class="eyebrow">결제 완료 안내</p>
 <h1 id="doneTitle"><span class="sp" aria-hidden="true">✨</span>결제가 완료됐어요!</h1>
 <p class="lead">적으신 이메일로 풀이 링크가 보내졌어요.</p>
+
+<div class="lk" id="lookup" data-state="idle">
+ <p class="lk-ey" id="lkTitle">내 결과 바로 보기</p>
+ <form id="lkForm" novalidate autocomplete="off">
+  <label class="lk-lb" for="lkCode">풀이 번호 8자리</label>
+  <input class="lk-in" id="lkCode" name="code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="ABCD2345" aria-describedby="lkMsg">
+  <button class="lk-go" id="lkGo" type="submit">결과 바로 보기</button>
+ </form>
+ <p class="lk-msg" id="lkMsg" role="status" aria-live="polite"></p>
+ <div class="lk-res" id="lkRes" hidden>
+  <a class="lk-open" id="lkOpen" href="#" rel="nofollow">결과 열기</a>
+  <p class="lk-mail" id="lkMail" hidden>이메일로도 똑같이 보내 드렸어요!</p>
+ </div>
+ <p class="lk-note">발송·열람이 시작된 맞춤 디지털 콘텐츠는 단순변심 환불이 어려워요. (오류·미발송 시 전액 환불)</p>
+</div>
+
 <ul class="info">
 <li><b>보낸 사람:</b> 팔자결 (<a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>)</li>
 <li><b>보통 1~3분 안에</b> 도착해요. <span class="sub">다시 보기 링크는 30일 동안 열려요.</span></li>
@@ -88,5 +132,142 @@ footer{margin-top:26px;text-align:center}
 <p class="fcopy">© <span class="yr">2026</span> 팔자결. All rights reserved.</p>
 </footer>
 </main>
+<script>
+/* fix92: 내 결과 바로 보기 — 8자리 풀이 번호로 결제 결과(990 화면 · 9,900/19,800 PDF)를 바로 열기.
+   ?code=XXXXXXXX 또는 같은 브라우저 localStorage(pj_last_draft, 24시간) 가 있으면 자동 입력·자동 조회.
+   생성 중이면 3초마다 최대 60초까지 다시 확인한다. */
+(function(){
+ var API="https://api.paljagyeol.com/api/latpeed/lookup";
+ var BOX=document.getElementById("lookup"), FORM=document.getElementById("lkForm"), CODE=document.getElementById("lkCode"),
+     GO=document.getElementById("lkGo"), MSG=document.getElementById("lkMsg"), RES=document.getElementById("lkRes"),
+     OPEN=document.getElementById("lkOpen"), MAIL=document.getElementById("lkMail");
+ if(!BOX||!FORM||!CODE)return;
+ var ST={code:"",busy:false,timer:0,deadline:0,state:"idle",seq:0};
+ var POLL_MS=3000, POLL_MAX_MS=60000;
+
+ function setState(s){ ST.state=s; BOX.setAttribute("data-state",s); }
+ function setMsg(txt,kind,spin){
+  MSG.textContent=""; MSG.className="lk-msg"+(kind?(" "+kind):"");
+  if(spin){ var sp=document.createElement("span"); sp.className="lk-spin"; sp.setAttribute("aria-hidden","true"); MSG.appendChild(sp); }
+  if(txt) MSG.appendChild(document.createTextNode(txt));
+ }
+ function hideRes(){ RES.hidden=true; OPEN.setAttribute("href","#"); MAIL.hidden=true; }
+ function stopPoll(){ if(ST.timer){ clearTimeout(ST.timer); ST.timer=0; } }
+
+ function norm(v){
+  return String(v||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,8);
+ }
+ function readStored(){
+  try{
+   var raw=localStorage.getItem("pj_last_draft")||""; if(!raw) return "";
+   var code=raw, at=+(localStorage.getItem("pj_last_draft_at")||0);
+   if(raw.charAt(0)==="{"){ var o=JSON.parse(raw); code=o.code||""; at=+(o.at||o.exp||0); }
+   code=norm(code);
+   if(code.length!==8||!at||Date.now()-at>24*3600*1000){
+    try{ localStorage.removeItem("pj_last_draft"); localStorage.removeItem("pj_last_draft_at"); }catch(e){}
+    return "";
+   }
+   return code;
+  }catch(e){ return ""; }
+ }
+ function urlCode(){
+  try{ var q=new URLSearchParams(location.search).get("code"); return q?norm(q):""; }catch(e){ return ""; }
+ }
+ function markOpen(code){
+  try{
+   fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,
+     body:JSON.stringify({code:code,open:1})}).catch(function(){});
+  }catch(e){}
+ }
+
+ function showReady(j){
+  setState("ready");
+  var isScreen = j.deliverableType==="screen";
+  var url = j.resultUrl || j.screenUrl || j.pdfUrl || "";
+  if(!url){ setState("failed"); setMsg(j.message||"결과를 찾지 못했어요. 잠시 뒤 다시 시도해 주세요.","err"); return; }
+  OPEN.textContent = isScreen ? "결과지 바로 열기" : "PDF 바로 받기";
+  OPEN.setAttribute("href", url);
+  RES.hidden=false;
+  var masked = j.emailMasked || "";
+  if(j.emailSent){
+   MAIL.textContent = masked ? ("이메일로도 똑같이 보내 드렸어요! (" + masked + ")") : "이메일로도 똑같이 보내 드렸어요!";
+  }else if(masked){
+   MAIL.textContent = "이메일로도 보내고 있어요. (" + masked + ")";
+  }else{
+   MAIL.textContent=""; MAIL.hidden=true;
+  }
+  if(MAIL.textContent) MAIL.hidden=false;
+  setMsg(j.message||"결과가 준비됐어요.","",false);
+ }
+
+ function schedule(code){
+  stopPoll();
+  if(Date.now()>=ST.deadline){
+   setState("timeout"); setMsg("아직 만들고 있어요. 잠시 뒤 '결과 바로 보기'를 다시 눌러 주세요.","dim",false);
+   return;
+  }
+  ST.timer=setTimeout(function(){ ST.timer=0; query(code,true); }, POLL_MS);
+ }
+
+ function query(code, auto){
+  code=norm(code);
+  if(code.length!==8){ hideRes(); setState("invalid"); setMsg("번호를 다시 확인해 주세요.","err",false); return; }
+  stopPoll();
+  ST.code=code;
+  if(!auto || !ST.deadline){ ST.deadline=Date.now()+POLL_MAX_MS; }
+  var seq=++ST.seq;
+  if(!auto){ hideRes(); setState("loading"); setMsg("결과를 확인하고 있어요…","dim",true); }
+  var ctrl=null,to=0;
+  try{ ctrl=new AbortController(); }catch(e){}
+  to=setTimeout(function(){ try{ ctrl&&ctrl.abort(); }catch(e){} }, 9000);
+  fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code:code,open:0}),
+   signal:ctrl?ctrl.signal:undefined,cache:"no-store"})
+   .then(function(r){ return r.json().catch(function(){return null;}).then(function(j){ return {ok:r.ok,status:r.status,j:j}; }); })
+   .then(function(res){
+    clearTimeout(to);
+    if(seq!==ST.seq) return;
+    var j=res.j||{};
+    if(res.ok && j.ok){
+     var st=j.state;
+     if(st==="ready"){ stopPoll(); showReady(j); return; }
+     if(st==="generating"){ hideRes(); setState("generating"); setMsg(j.message||"리포트를 만들고 있어요. 보통 10~20초 걸려요.","",true); schedule(code); return; }
+     if(st==="pending"){ hideRes(); setState("pending"); setMsg(j.message||"결제 확인 중이에요. 10~30초 뒤 다시 눌러 주세요.","",true); schedule(code); return; }
+     hideRes();
+     if(st==="refunded"||st==="expired"){ setState(st); setMsg(j.message||(st==="refunded"?"환불된 주문이에요.":"보관 기간이 지난 주문이에요."),"dim",false); return; }
+     setState("failed"); setMsg(j.message||"결과를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.","err",false); return;
+    }
+    hideRes();
+    var em=(j.error&&j.error.message)||"";
+    if(res.status===429){ setState("ratelimited"); setMsg(em||"잠시 후 다시 시도해 주세요.","err",false); return; }
+    if(res.status===404||res.status===400){ setState("notfound"); setMsg(em||"번호를 다시 확인해 주세요.","err",false); return; }
+    setState("error"); setMsg(em||"잠시 뒤 다시 시도해 주세요.","err",false);
+   })
+   .catch(function(){
+    clearTimeout(to);
+    if(seq!==ST.seq) return;
+    setState("error"); setMsg("연결이 잠시 불안정해요. 잠시 뒤 다시 시도해 주세요.","err",false);
+   });
+ }
+
+ CODE.addEventListener("input", function(){
+  var v=norm(CODE.value);
+  if(v!==CODE.value) CODE.value=v;
+ });
+ FORM.addEventListener("submit", function(e){
+  e.preventDefault();
+  query(CODE.value,false);
+ });
+ OPEN.addEventListener("click", function(){
+  if(ST.code) markOpen(ST.code);
+ });
+
+ /* 진입 시: ?code= 우선, 없으면 localStorage(24시간) 자동 입력 후 자동 조회 */
+ var initial = urlCode() || readStored();
+ if(initial){
+  CODE.value=initial;
+  query(initial, true);
+ }
+})();
+</script>
 </body>
 </html>

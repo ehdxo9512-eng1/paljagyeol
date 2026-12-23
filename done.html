@@ -173,10 +173,13 @@ footer{margin-top:26px;text-align:center}
  function urlCode(){
   try{ var q=new URLSearchParams(location.search).get("code"); return q?norm(q):""; }catch(e){ return ""; }
  }
+ function clearStored(){
+  try{ localStorage.removeItem("pj_last_draft"); localStorage.removeItem("pj_last_draft_at"); }catch(e){}
+ }
  function markOpen(code){
   try{
-   fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,
-     body:JSON.stringify({code:code,open:1})}).catch(function(){});
+   return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,
+     body:JSON.stringify({code:code,open:1})}).then(function(r){ if(r&&r.ok) clearStored(); }).catch(function(){});
   }catch(e){}
  }
 
@@ -259,6 +262,7 @@ footer{margin-top:26px;text-align:center}
  });
  OPEN.addEventListener("click", function(){
   if(ST.code) markOpen(ST.code);
+  clearStored(); /* fix93: 결과를 여는 순간 기기에 저장한 풀이 번호를 지운다(가족 공용 폰 보안) */
  });
 
  /* 진입 시: ?code= 우선, 없으면 localStorage(24시간) 자동 입력 후 자동 조회 */

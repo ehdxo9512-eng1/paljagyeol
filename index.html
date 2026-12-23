@@ -5783,6 +5783,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  var $=function(i){return document.getElementById(i)},last=0,tm=0;
  function shown(e){return !!(e&&!e.hidden&&e.getClientRects().length)}
  function where(){
+  if(shown($("pjcons")))return"cons";
   if(shown($("pjDraft")))return"draft";
   if(document.querySelector(".samp-lb"))return"lb";
   if(shown($("ov")))return"ov";
@@ -5793,7 +5794,8 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  addEventListener("popstate",function(e){
   if(e.state&&e.state.pj)return;
   var w=where();
-  if(w==="draft")$("pjdX").click();
+  if(w==="cons")$("pjcNo").click();
+  else if(w==="draft")$("pjdX").click();
   else if(w==="lb")document.querySelector(".samp-lbx").click();
   else if(w==="ov")$("ovBk").click();
   else if(w==="step")$("bk").click();
@@ -6189,6 +6191,72 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   },30)});
  S.addEventListener("input",hide);
  function hide(){if($("xy"))all().forEach(function(x){x.hidden=true})}
+})();
+</script>
+<!-- fix90: 임신·아기만 결제 전에 동의 한 칸 -->
+<style>
+#pjcons{position:fixed;inset:0;z-index:9990;display:flex;align-items:center;justify-content:center;padding:16px;background:#05080fd9}
+#pjcons[hidden]{display:none}
+#pjcons>div{width:100%;max-width:400px;padding:24px 20px 20px;border:1px solid #f4cd8866;border-radius:20px;background:#121a35;color:#fff}
+#pjcons h2{margin:0 0 10px;font:700 21px/1.4 Hahmlet,serif;text-align:center}
+#pjcons p{margin:0 0 14px;font-size:14.5px;line-height:1.65;color:#e6d9d0;word-break:keep-all}
+#pjcons label{display:flex;gap:10px;align-items:flex-start;min-height:48px;padding:12px;border:1px solid #f4cd8866;border-radius:12px;background:#ffffff0a;font-size:15px;line-height:1.5;word-break:keep-all;cursor:pointer}
+#pjcons input{flex:none;width:22px;height:22px;margin:0;accent-color:#e9b96a}
+#pjcons a{color:#f4cd88}
+#pjcons button{display:block;width:100%;min-height:50px;border-radius:14px;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+#pjcOk{margin-top:14px;border:0;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408}
+#pjcOk:disabled{background:#2a3152;color:#a8a2ab;cursor:default}
+#pjcNo{margin-top:6px;border:0;background:transparent;color:#cbbbb1;font-weight:500!important}
+</style>
+<div id="pjcons" hidden role="dialog" aria-modal="true" aria-labelledby="pjcT"><div>
+<h2 id="pjcT">한 가지만 확인할게요</h2>
+<p>적어 주신 임신·출산 상황은 건강에 관한 민감한 정보예요. 풀이를 만드는 데만 쓰고, 풀이를 보내 드린 뒤 30일이 지나면 지워요. 결제하지 않으면 24시간 뒤에 지워요. 동의하지 않으셔도 무료 풀이는 그대로 볼 수 있어요.</p>
+<label><input type="checkbox" id="pjcCk"><span>(필수) 임신·출산 상황을 풀이를 만드는 데 쓰는 것에 동의해요. <a href="privacy.html" target="_blank" rel="noopener">자세히</a></span></label>
+<button type="button" id="pjcOk" disabled>동의하고 계속하기</button>
+<button type="button" id="pjcNo">그만두기</button>
+</div></div>
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)},B=$("pjcons"),C=$("pjcCk"),O=$("pjcOk"),btn=null,ok=false;
+ window.addEventListener("click",function(e){
+  var t=e.target&&e.target.closest?e.target.closest("#buy"):null;if(!t||t.disabled)return;
+  if(!(window.__pjState&&window.__pjState.topic==="baby"))return;
+  if(ok){ok=false;return}
+  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+  btn=t;C.checked=false;O.disabled=true;B.hidden=false;try{C.focus({preventScroll:true})}catch(x){}
+ },true);
+ C.onchange=function(){O.disabled=!C.checked};
+ O.onclick=function(){if(!C.checked)return;B.hidden=true;ok=true;btn&&btn.click()};
+ $("pjcNo").onclick=function(){B.hidden=true};
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")B.hidden=true});
+})();
+</script>
+<!-- fix90b: 동의 창 통과 시각을 /api/drafts 요청 본문에 sensitiveConsentAt 으로 실어 보냄 -->
+<script>
+(function(){
+ var at=0;
+ document.addEventListener("click",function(e){
+  var t=e.target&&e.target.closest?e.target.closest("#pjcOk"):null;
+  if(!t)return;
+  var ck=document.getElementById("pjcCk");
+  if(ck&&ck.checked)at=new Date().toISOString();
+ },true);
+ if(typeof window.fetch==="function"){
+  var of=window.fetch;
+  window.fetch=function(input,init){
+   try{
+    var url=typeof input==="string"?input:(input&&input.url)||"";
+    if(at&&/\/api\/drafts(?:[?#]|$)/.test(url)&&init&&typeof init.body==="string"){
+     var b=JSON.parse(init.body);
+     if(b&&b.topic==="baby"&&!b.sensitiveConsentAt){
+      b.sensitiveConsentAt=at;
+      init=Object.assign({},init,{body:JSON.stringify(b)});
+     }
+    }
+   }catch(e){}
+   return arguments.length>1?of.call(this,input,init):of.call(this,input);
+  };
+ }
 })();
 </script>
 </body></html>

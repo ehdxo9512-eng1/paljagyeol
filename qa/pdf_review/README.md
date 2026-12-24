@@ -91,3 +91,15 @@
   - 단정 완화(`~하기 쉬운 편이에요` · `마음이 가라앉은 다음 날까지`) · 날짜 통일(`2026년 12월 · 庚子월`) · 이어지는 쪽 `2/3` 표시 · 장이 바뀌는 쪽 결이 그림(원본 얼굴) · 3쪽 힘의 세기·매력 미니 카드 · 19쪽 3위 카드 · 34쪽 다섯 해 카드 · 47쪽 `대운` 빼고 비견·겁재·재성·육합·충·해·파·지장간(2단).
 - 실측(두 부 모두): `gap.py` **8.5pt 미만 0 · 붙은 줄 0** · `ctr.py`(PyMuPDF 판) **0줄** · `dup_check.py` **0건** · DOM 카드 쪽 39쪽 전부 `bottomGap 0.0px` · 넘침 0 · 겹침 0 · 깨진 그림 0 · 빈 쪽 0 · PDF 48 = DOM 48 · 목차 13줄 쪽번호 일치.
 - 검증: `work/paljagyeol/card-gen-wealth-2026-12-24/verify_gen.json` · `logs/compare_p1_p2.json` · `captures/p1/p1_sheet_1~4.png` · `captures/p2/p2_sheet_1~4.png` · `discord_final/diff_table.png`
+
+---
+
+## WEALTH.md 5유형 + REPORT6 + fin6 반영 — `wealth_19800_card_p1.pdf` · `wealth_19800_card_p2.pdf` (2026-12-24 · 검수용 · 라이브 무관)
+
+- 대상: 재물 19,800원 **가상 인물 2명(비겁 아님 조건 충족)** — p1 **윤서아 · 1992-08-14 09:20 서울 · 여성 · 비겁** / p2 **강도현 · 1988-03-22 시각 모름 부산 · 남성 · 인성** · 고민 3개: **장사를 접어야 할까요 / 돈이 왜 자꾸 샐까요 / 부업을 시작해도 될까**(보기에 없는 직접 적은 고민 포함).
+- 제작: `work/paljagyeol/card-wealth-v2-2026-12-24/work.html` — fix97 사본(work.type2-final `86eb4adc…`)에 ①클로드 `WEALTH.md`(msg 1585437672350949486) 5유형 문안 표 ②`REPORT6.md`(msg 1585441379100790905) 전수 반영 ③클로드 `fin6.zip`(msg 1585462714459750471)의 `wq.js`·`ans.js` — **`draftAnswer`·`mrpDraftAnswer` 대신 `ANS.make`** 로 답 생성. 라이브 `/opt/paljagyeol/topic_maker_v2.html`은 별도 `fin6-pdf-sync` 배포로 `4859b20a…` 갱신 완료(피클 본 작업은 사본에서만 진행).
+- WEALTH.md 반영: 5·9쪽 + 고민 답 전부 **가장 두터운 십성 5유형(비겁·식상·재성·관성·인성) 표**에서 동적 선택 · 두 십성 수가 같으면 태어난 달(월지) 십성 쪽 우선 규칙 구현 · 유형별 답·근거·1·2·3·👍·✋ 한 줄로 같은 유형에서 가져옴.
+- REPORT6 반영: ① 굵은 줄 글자 수 절단 제거(34자 이하는 통째로, 넘으면 이음말에서만 나눔 — cardize `CZ.split` 규칙) ② 유형별 표 완전 분리 ③ 3쪽↔16쪽 겉 글자 개수 일치(겉 글자 C.n 기준) · 돈의 별 한자 오기 해소 · `"子(子)"→"子(자)"` 한글 독음·조사 일치 ④ 같은 십성 두 번째 달 천간 문안 신설 ⑤ "쌓는 두 해예요/거두는 두 해예요" · "2028년과 2030·2031년" · 몸 단정 4종 교체 · 날짜 연도 표기 ⑥ 제목 줄간격 1.56 · 34쪽 그래프 확대 · 2쪽 하단 잘림 해소 · 19쪽 카드 정렬.
+- fin6 가드: `ANS.make` null 또는 `WQ.check` false → **PDF 생성 자체 차단**({ }·빈 카드 가드와 별도, 통합 시험으로 둘 다 확인).
+- 실측(두 부 모두): `gap.py` **8.5pt 미만 0 · 붙은 줄 0** · `ctr_fitz.py` **0줄** · `dup_check.py` **0건** · DOM 감사 **BAD 0**(아래 빈 자리 0.0px · 넘침 0 · 겹침 0 · 깨진 그림 0) · PDF 48 = DOM 48 · 목차 13줄 쪽번호 일치 · **cut.py 실제 잘림 0**(cut2.py 재판정 기준, 온전한 고정 문안만 남음) · 빈칸 가드·ANS 가드 시험 PASS.
+- 검증: `work/paljagyeol/card-wealth-v2-2026-12-24/verify_gen.json` · `logs/ans_guard_test.json` · `logs/guard_test.json` · `scripts/cut2.py`

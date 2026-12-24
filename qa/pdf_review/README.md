@@ -220,3 +220,18 @@
 - md5: 19800 `e52425458d6f3ae2c1ba6dcf65655da7` · 9900 `46a93fd824200f48391ef3e9c36c0b65`
 - 제약: `HOLD_HIGH_TIER_AUTOSEND=1` 유지 · `fix108` 미배포 · `index.html` `8dee6464` · `done.html` `f3fac978` · `orders` 3|11 무변경.
 - 검증 기록: `work/paljagyeol/wealth-rv15-longworry-fix-2026-12-24/server_out_rv15/check12_server_summary.json` · `matrix_out/matrix_summary.json`
+
+---
+
+## 새 ans.js·wq.js 재물 견본 3부 — `wealth_rv16_19800_p1.pdf` · `wealth_rv16_19800_p2.pdf` · `wealth_rv16_9900_p1.pdf` (2026-12-24 · 재물 rv16)
+
+- 반영: 클로드 새 `ans.js`(**`c0cc376376c50311e7f7a17a085de799`**, 81,136B) · `wq.js`(**`6b26f464b7a02653d54422a6db601a15`**, 9,498B) — Discord msg `1585608363214110782` (기존 rv15 `3318c3e1` / `47510ac1`). 5주제 공용.
+- 라이브 생성기: `/opt/paljagyeol/topic_maker_v2.html` rv16 **`bdba6a1e416dd70904f3d35607de71c0`** (백업 `.before-wealth-rv16-20261224` `6429dacb…`) + 라이브 `pdfgen.py`(rv15). 손님 발송·DB 무변경.
+- 문구 정리(클로드 `1585611989223350372` · 뮤즈 `1585613765867475066` 확정): `참고용` **0건**(2쪽 안내·맨 뒤 안내 쪽 모두) · AI 문구는 **맨 뒤 안내 쪽 한 줄** `풀이 글과 그림은 AI로 만들었어요`만 · 전문가 상담·임신 병원 안내 유지.
+- 고민 3개: `직원 월급이 부담돼요` / `친구가 돈을 안 갚아요` / `저는 왜 돈이 안 모일까요` (19,800원 2부는 고민 3개 전부, 9,900원 1부는 고민 1 `직원 월급이 부담돼요`만).
+- 가상 인물: p1 윤서아(비겁 · 1992-08-14 09:20 서울 여) · p2 강도현(인성 · 1988-03-22 시각 모름 부산 남) · 상황 `사업·가게를 해요`.
+- 실측: 19,800원 p1 **47쪽** · p2 **47쪽** · 9,900원 p1 **38쪽** (PDF=DOM) · check12_rv15 **0 × 3** · 빈 쪽 0 · 깨진 그림 0 · 가드 errors/warnings 0 · page_errors 0 · `참고용` 0 · **`월급 다음 날` 0**(옛 직장인 전용 오매칭 제거, 새 문구 `돈이 들어오는 날 자동이체 걸기`) · AI 문구 각 1건(맨 뒤 쪽).
+- 답 핵심: `직원 월급이 부담돼요` → **`함께 일할 사람`** (가장 바쁜 시간을 먼저 적고 그 시간만 맡길 사람을 정하세요 · 근로계약서 꼭 쓰기) · `친구가 돈을 안 갚아요` → **`받을 돈`** (받을 돈의 금액과 날짜를 글로 남기세요 · 법률구조공단 132) · `저는 왜 돈이 안 모일까요` → **`모으는 돈`** (비겁 `내 방식이 분명해서` / 인성 `생각을 오래 하고 말은 아껴서` — 모으기 전에 먼저 쓰기 쉬워요).
+- md5: 19800 p1 `e07e1b52a3050d16aa02b51b919093be` · 19800 p2 `bb09753aa2b6f058ca7633b418f32129` · 9900 p1 `6c2c340350e68b64556a0ef333495c7e`
+- 제약: `HOLD_HIGH_TIER_AUTOSEND=1` 유지 · `index.html`·`done.html`·`terms.html`·checkout-server 무수정 · **형준님 재물 19,800원 리포트(`7fa68f0b…`, 47쪽)는 공개 qa에 올리지 않고 `#머니마니머니`에만 첨부**.
+- 검증 기록: `work/paljagyeol/wealth-rv16-newans-2026-12-24/logs/check12_rv16.json` · `logs/domguard_rv16.json` · `logs/smoke_love_rv16.json` · `logs/deploy_rv16.json`

@@ -206,3 +206,15 @@
 - 4단계 축소(스티어링 18:27): ① 제목 두 줄 → 17px/1.35 ② '먼저' 카드 설명 제거 ③ 근거 두 장 설명 한 단계 ↓ ④ 60자 초과 고민 제목 두 줄 + '…'(답변은 전체 원문) · 가드 8~11px 경고만 / 8px 미만·넘침·겹침·ANS null 즉시 중단.
 - md5: p1 `e50d293005387e86f77359455db8e870` · p2 `5b634e16d86c07a62a1a23ed03524ef8` · p3 `74ed029c69a159c68c685d6b619e8921` · p4 `e64261775db2f8417b9b71741f543fe6` · p5 `4ad014735b6cbda0dd0a5b2f82bbcc9c` · 9900 `e6aa3795df542c4f31d0114032d2aed4`
 - 검증 기록: `work/paljagyeol/card-love-v1-2026-12-24/logs/check_all_result.json` · `logs/stress50_check12_result.json` · `verify/img/`(대표·sad 2쪽·금색 상자·가운뎃점 크롭·120자 고민 답쪽)
+
+---
+
+## 긴 고민(120자) 라이브 생성 샘플 — `wealth_live_longworry_19800.pdf` · `wealth_live_longworry_9900.pdf` (2026-12-24 · 재물 rv15)
+
+- 대상(가상 인물): idx 12 오세훈(식상) — 고민 1에 **120자** "지금 하고 있는 동네의 작은 장사를 올해 안에 접고 직장인으로 돌아가는 편이 오랫동안 함께 살아온 저 같은 사람에게 과연 정말로 맞을까요? 그리고 그동안 모은 돈은 새 가게를 열기 전까지 그대로 두는 것이 좋을까요?"
+- 생성 경로: 서버 라이브 `/opt/paljagyeol/topic_maker_v2.html` rv15 (**`04f4ac2a908da5f0347857bc4f66d73a`**, 백업 `.before-wealth-rv15-20261224` `cd6872da…`) + 라이브 `pdfgen.py`(rv15) — 가상 인물 50명 × 2상품 100부 중 1건. 손님 발송·DB 무변경.
+- 긴 고민 수정(클로드 확정 4단계): ① 두 줄 이상 제목 17px·줄간격 1.35 ② 모자라면 '먼저' 카드 작은 설명 줄 제거 ③ 근거 카드 b 13px·p 11.5px 이미 적용(조치 없음) ④ **60자 초과는 제목 앞 두 줄 + '…'**(답·근거는 120자 원문 그대로) · 2쪽 목차 줄도 같은 제목으로 맞춤 · 긴 제목 쪽만 여백 압축(.longq). **가드 문턱은 낮추지 않음**(카드 10.5 / 한마디 상자 13.5 그대로, 8~11px는 경고만·8px 미만·넘침·잘림·ANS null은 즉시 중단).
+- 실측: ``wealth_live_longworry_19800.pdf`` **47쪽**(PDF=DOM) · ``wealth_live_longworry_9900.pdf`` **38쪽**(PDF=DOM) · check12_rv15 **0**(60자 초과 제목은 앞 20자 일치로 고민 쪽 판정) · 빈 쪽 0 · 깨진 그림 0 · page_errors 0 · dup 0 · 경고 0 · 43쪽(19,800원)/36쪽(9,900원) 카드 위·아래 13.35px · 제목 2줄+`…`.
+- 서버 50명×2 = 100부: **100/100 성공**, check12 0, 넘침 0, 빈 쪽 0 · 쪽수 19,800원 **46~47쪽** / 9,900원 **38쪽** · 경고 0.
+- 제약: `HOLD_HIGH_TIER_AUTOSEND=1` 유지 · `fix108` 미배포 · `index.html` `8dee6464` · `done.html` `f3fac978` · `orders` 3|11 무변경.
+- 검증 기록: `work/paljagyeol/wealth-rv15-longworry-fix-2026-12-24/server_out_rv15/check12_server_summary.json` · `matrix_out/matrix_summary.json`

@@ -103,3 +103,15 @@
 - fin6 가드: `ANS.make` null 또는 `WQ.check` false → **PDF 생성 자체 차단**({ }·빈 카드 가드와 별도, 통합 시험으로 둘 다 확인).
 - 실측(두 부 모두): `gap.py` **8.5pt 미만 0 · 붙은 줄 0** · `ctr_fitz.py` **0줄** · `dup_check.py` **0건** · DOM 감사 **BAD 0**(아래 빈 자리 0.0px · 넘침 0 · 겹침 0 · 깨진 그림 0) · PDF 48 = DOM 48 · 목차 13줄 쪽번호 일치 · **cut.py 실제 잘림 0**(cut2.py 재판정 기준, 온전한 고정 문안만 남음) · 빈칸 가드·ANS 가드 시험 PASS.
 - 검증: `work/paljagyeol/card-wealth-v2-2026-12-24/verify_gen.json` · `logs/ans_guard_test.json` · `logs/guard_test.json` · `scripts/cut2.py`
+
+---
+
+## rv9 (REPORT7 · ans.js `8dc52938` · check9.py) 반영 — `wealth_19800_card_p1.pdf` · `wealth_19800_card_p2.pdf` (2026-12-24 · 검수용 · 라이브 무관)
+
+- 대상: 재물 19,800원 가상 인물 2명 — p1 **윤서아 · 1992-08-14 09:20 서울 · 여성 · 비겁** / p2 **강도현 · 1988-03-22 시각 모름 부산 · 남성 · 인성** · 질문 3개 동일(`장사를 접어야 할까요` / `돈이 왜 자꾸 샐까요` / `부업을 시작해도 될까`)
+- 입력: 클로드 `rv9.zip`(msg `1585492564012965948`) — `REPORT7.md` · `check9.py` · `ans.js`(`8dc5293822b7debce99559b4d392820c`) · `wq.js`(`47510ac1…` = fin8)
+- 제작: `work/paljagyeol/card-wealth-v3-2026-12-24/work.html`(backup `work.type2-final.html` `86eb4adc…` + cardgen + rv9 ans/wq) · **라이브 `topic_maker_v2.html` 무변경**(`4859b20a…`)
+- 쪽수 48 → **47쪽**: 35~37쪽을 두 쪽으로(35 = 2027·2028·2029 · 36 = 2030·2031, 해마다 카드 두 장) 압축, 37쪽 삭제 → 목차 13줄(`용어 풀이 46쪽` 포함, 맺음 그림 줄 제외)
+- REPORT7 반영: ① 43~45쪽 고민 답 두 줄 전부(`<br>`) ② 2쪽 안내문 안 잘리게 ③ 19쪽 1·2·3위 세 카드 같은 모양+이유 ④ 4쪽 `흙과 물이 가장 두텁고, 불이 가장 적어요`/`쇠가 비어 있어요` ⑤ `ANS.make`에 `n·stem·low` — 근거 1이 질문마다, `steps[0].p` 출력 ⑥ 3쪽 막대 개수 비례·`10간 물상` 제거 ⑦ p2 표지·3쪽·46쪽 시각 모름 안내 ⑧ 20·40쪽 쉬는 달 같은 목록 ⑨ 8·33쪽 그림 아래 카드 ⑩ 34쪽 그래프 세로 확대 ⑪ 41·42쪽 지지 관계 표로 교체 ⑫ 해 보기·피하기 7·11·12·14·15·18쪽 새 문구 ⑬ 9·12·13·15·16·17·20·40쪽 문안 ⑭ 12쪽 유형별(인성→비겁 문구 잔존 0) ⑮ 관계 없는 달 5문안 돌려 쓰기
+- 실측(두 부): **`check9.py` 걸림 0 · 0** · `gap.py` 붙은 줄 0 · 작은 글씨 0 · `ctr_fitz.py` 0줄 · `dup_check.py` 0건 · `cut2.py` 실제 잘림 0 · DOM 감사 BAD 0(빈 자리 0.0px · 넘침 0 · 겹침 0) · 47=47쪽 · 목차 13줄 · 빈칸·ANS 가드 PASS
+- 검증·기록: `work/paljagyeol/card-wealth-v3-2026-12-24/verify_gen.json` · `REPORT.md` · `logs/check9_p{1,2}.txt` · `logs/audit_p{1,2}.json` · `discord_final/report7_check_table.png`

@@ -71,6 +71,10 @@ ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;display:flex;f
 ul.info li{position:relative;padding:0 0 0 16px;font-size:14.5px;line-height:1.58;color:#e9ddd4}
 ul.info li::before{content:"·";position:absolute;left:2px;top:1px;color:var(--gold);font-weight:900}
 .refund{margin:18px 0 0;padding:12px 14px;border:1px solid #f4cd8866;border-radius:12px;background:#f4cd8814;font-size:14.5px;font-weight:700;line-height:1.5;color:var(--gold);text-wrap:balance}
+.hold{margin:16px 0 0;padding:14px 14px 13px;border:1px solid #f4cd8877;border-radius:14px;background:linear-gradient(180deg,#f4cd881c 0%,#f4cd880d 100%);text-align:left}
+.hold[hidden]{display:none}
+.hold-t{margin:0 0 4px;font:800 16px/1.4 Hahmlet,"Noto Serif KR",serif;color:var(--gold);letter-spacing:.01em}
+.hold-b{margin:0;font-size:14px;line-height:1.65;font-weight:600;color:#f3e6d8;text-wrap:pretty}
 ul.info b{color:#fff;font-weight:700}
 ul.info .sub{display:block;margin-top:2px;font-size:13px;color:var(--mute)}
 a.mail{color:var(--gold);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
@@ -96,14 +100,18 @@ footer{margin-top:26px;text-align:center}
 <section class="card" aria-labelledby="doneTitle">
 <p class="eyebrow">결제 완료 안내</p>
 <h1 id="doneTitle"><span class="sp" aria-hidden="true">✨</span>결제가 완료됐어요!</h1>
-<p class="lead">적으신 이메일로 풀이 링크가 보내졌어요.</p>
+<p class="lead" id="doneLead">결제해 주셔서 고맙습니다. 아래에서 풀이 번호로 결과를 확인하실 수 있어요.</p>
+<div class="hold" id="holdBox" hidden>
+ <p class="hold-t">지금 한 권씩 확인 중입니다</p>
+ <p class="hold-b">지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.</p>
+</div>
 
 <div class="lk" id="lookup" data-state="idle">
- <p class="lk-ey" id="lkTitle">내 결과 바로 보기</p>
+ <p class="lk-ey" id="lkTitle">내 결과 보기</p>
  <form id="lkForm" novalidate autocomplete="off">
   <label class="lk-lb" for="lkCode">풀이 번호 8자리</label>
   <input class="lk-in" id="lkCode" name="code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="ABCD2345" aria-describedby="lkMsg">
-  <button class="lk-go" id="lkGo" type="submit">결과 바로 보기</button>
+  <button class="lk-go" id="lkGo" type="submit">결과 확인하기</button>
  </form>
  <p class="lk-msg" id="lkMsg" role="status" aria-live="polite"></p>
  <div class="lk-res" id="lkRes" hidden>
@@ -115,7 +123,7 @@ footer{margin-top:26px;text-align:center}
 
 <ul class="info">
 <li><b>보낸 사람:</b> 팔자결 (<a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>)</li>
-<li><b>보통 1~3분 안에</b> 도착해요. <span class="sub">다시 보기 링크는 30일 동안 열려요.</span></li>
+<li><b>보통 1~3분 안에</b> 도착해요. <span class="sub">9,900원·19,800원 리포트는 한 권씩 직접 확인한 뒤 보내 드려서 조금 더 걸려요. 다시 보기 링크는 30일 동안 열려요.</span></li>
 <li>안 보이면 <b>스팸함·프로모션함</b>도 한번 확인해 주세요.</li>
 <li><b>10분 지나도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 바로 알려 주세요!</li>
 </ul>
@@ -138,10 +146,13 @@ footer{margin-top:26px;text-align:center}
    생성 중이면 3초마다 최대 60초까지 다시 확인한다. */
 (function(){
  var API="https://api.paljagyeol.com/api/latpeed/lookup";
+ var HOLD_MSG="지금 한 권씩 확인 중입니다. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.";
  var BOX=document.getElementById("lookup"), FORM=document.getElementById("lkForm"), CODE=document.getElementById("lkCode"),
      GO=document.getElementById("lkGo"), MSG=document.getElementById("lkMsg"), RES=document.getElementById("lkRes"),
-     OPEN=document.getElementById("lkOpen"), MAIL=document.getElementById("lkMail");
+     OPEN=document.getElementById("lkOpen"), MAIL=document.getElementById("lkMail"),
+     HOLD=document.getElementById("holdBox"), LEAD=document.getElementById("doneLead");
  if(!BOX||!FORM||!CODE)return;
+ function showHold(on){ if(HOLD) HOLD.hidden=!on; }
  var ST={code:"",busy:false,timer:0,deadline:0,state:"idle",seq:0};
  var POLL_MS=3000, POLL_MAX_MS=60000;
 
@@ -185,10 +196,12 @@ footer{margin-top:26px;text-align:center}
 
  function showReady(j){
   setState("ready");
+  showHold(false);
+  if(LEAD && j.emailSent) LEAD.textContent="적으신 이메일로 풀이 링크가 보내졌어요.";
   var isScreen = j.deliverableType==="screen";
   var url = j.resultUrl || j.screenUrl || j.pdfUrl || "";
   if(!url){ setState("failed"); setMsg(j.message||"결과를 찾지 못했어요. 잠시 뒤 다시 시도해 주세요.","err"); return; }
-  OPEN.textContent = isScreen ? "결과지 바로 열기" : "PDF 바로 받기";
+  OPEN.textContent = isScreen ? "결과지 열기" : "PDF 받기";
   OPEN.setAttribute("href", url);
   RES.hidden=false;
   var masked = j.emailMasked || "";
@@ -235,6 +248,7 @@ footer{margin-top:26px;text-align:center}
      if(st==="ready"){ stopPoll(); showReady(j); return; }
      if(st==="generating"){ hideRes(); setState("generating"); setMsg(j.message||"리포트를 만들고 있어요. 보통 10~20초 걸려요.","",true); schedule(code); return; }
      if(st==="pending"){ hideRes(); setState("pending"); setMsg(j.message||"결제 확인 중이에요. 10~30초 뒤 다시 눌러 주세요.","",true); schedule(code); return; }
+     if(st==="pending_review"){ hideRes(); showHold(true); setState("pending_review"); setMsg(j.message||HOLD_MSG,"",false); if(LEAD) LEAD.textContent="확인이 끝나면 이메일로 보내 드려요."; return; }
      hideRes();
      if(st==="refunded"||st==="expired"){ setState(st); setMsg(j.message||(st==="refunded"?"환불된 주문이에요.":"보관 기간이 지난 주문이에요."),"dim",false); return; }
      setState("failed"); setMsg(j.message||"결과를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.","err",false); return;

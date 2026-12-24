@@ -6023,8 +6023,8 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  function askSync(){
   var a=askIn(),v=a.map(function(x){return x.value.trim()}),n=v.filter(Boolean).length,dup=v.some(function(x,i){return x&&v.indexOf(x)<i});
   [].forEach.call(AC.children,function(c){c.setAttribute("aria-pressed",v.indexOf(c.textContent)>=0?"true":"false")});
-  AN.textContent=dup?"같은 고민이 두 번 있어요. 하나를 바꿔 주세요.":(n<ST.need?(n?"비워 둔 "+(ST.need-n)+"칸은":"비워 두면")+" 팔자결이 고른 질문으로 답해 드려요.":"좋아요. "+(ST.need>1?"세 고민에 하나씩":"이 고민에")+" 답해 드릴게요.");
-  E("pjaGo").disabled=dup;
+  AN.textContent=dup?"같은 고민이 두 번 있어요. 하나를 바꿔 주세요.":(n<ST.need?(n?"고민을 "+(ST.need-n)+"개 더 골라 주세요.":(ST.need>1?"고민 3개를 고르거나 적어 주세요.":"고민 1개를 고르거나 적어 주세요.")):"좋아요. "+(ST.need>1?"세 고민에 하나씩":"이 고민에")+" 답해 드릴게요.");
+  E("pjaGo").disabled=dup||n<ST.need;
  }
  function askOpen(){
   var P=ST.payload,T=window.__pjChips&&window.__pjChips[P.topic]||{},L=(T[P.statusLabel]||T._||[]),h="";

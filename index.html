@@ -2525,6 +2525,9 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 .ny-act ol i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-style:normal;font-weight:800;color:#1a1408;background:#f4cd88}.ny-act ol b{display:block;font-size:13px;color:#f4cd88}
 .ny-act ul{display:grid;gap:8px}.ny-act ul li{padding:11px 13px 11px 38px;border-radius:12px;background:#ffffff12}.ny-act ul li:before{content:"";position:absolute;left:16px;top:15px;width:6px;height:11px;border:solid #9fd8b4;border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
 .ny-t .ny-no{margin:0;padding:12px 14px;border-radius:12px;background:#e58f8630;border:1px solid #e58f8688;font-weight:700;font-size:16.5px;color:#fffaf2}.ny-in.ny-wh{margin-top:20px!important}
+.ny-allhd{margin-top:6px}.ny-row.full{margin:0 0 12px;padding:15px 15px 14px;border-radius:16px}.ny-row.full.top{border-color:#f4cd88;box-shadow:0 0 0 3px #f4cd8822}.ny-row.full.rest{border-color:#e58f8655}
+.ny-row.full .ny-rowh{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center;margin:0 0 9px}.ny-row.full .ny-rowh b{font-size:19px}.ny-row.full .ny-rowh .gz{grid-column:1/-1;font-size:13px}.ny-row.full .ny-rowh .ny-tag{margin:0;font-size:12px;padding:3px 10px}.ny-row.full.rest .ny-tag{color:#ffc9c2;border-color:#e58f8677;background:#e58f861c}
+.ny-row.full .ny-one{font-size:16px;margin:0 0 10px;text-wrap:balance}.ny-row.full dl{display:grid;grid-template-columns:52px 1fr;gap:9px 10px;margin:0}.ny-row.full dt{font-size:12.5px;line-height:1.7;font-weight:700;color:#f4cd88;white-space:nowrap}.ny-row.full dd{margin:0;font-size:14.5px;line-height:1.6;color:#eadfd4;word-break:keep-all}.ny-row.full dd .ln{text-wrap:pretty}.ny-row.full dd.do{color:#fff8f0;font-weight:700}
 .ny-two.pre h3{font-size:21px}.ny-twoft{margin:0;text-align:center;font-size:14px;color:#f4cd88}
 .ny-row .ny-one{font-size:15.5px;line-height:1.5;color:#fff8f0;font-weight:600;margin-bottom:4px;word-break:keep-all}.ny-row p{font-size:13.5px;line-height:1.55;word-break:keep-all}
 .ny-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.ny-chips span{padding:3px 9px;border-radius:999px;font-size:12.5px;line-height:1.45;color:#ead9c2;background:#ffffff12;border:1px solid #ffffff1f}.ny-chips span:first-child{color:#ffe3a6;border-color:#f4cd8866}
@@ -2549,6 +2552,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 #lock #prcards .pc>.pcwhy{grid-area:why;margin:5px 0 0;font-size:13px;line-height:1.5;color:#f4cd88;text-align:left}.pcwhy i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#f0cd8a;vertical-align:-1.5px;margin-right:3px}
 @media(min-width:900px){#lock #prcards .pc{align-content:start}.pcpic{max-width:680px;margin-left:auto;margin-right:auto}}
 </style>
+<style id="prspace">#lock #prcards .pc>ul>li,#lock #prcards .pc>b,#lock #prcards .pc .pcwhy{letter-spacing:0!important;word-spacing:.05em!important}</style>
 </head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -5531,6 +5535,36 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     return '<div class="ny-two">'+hd+box('go','👊',L1,v(nyLabel(b).slice(0,6)+nySpan(b)),v(p[0]),nyReason(ch,b,true)+'<div class="ny-act"><p class="ny-wh">날짜별로 이렇게 하세요</p><ol>'+p[1].map(function(x,k){return '<li><i>'+(k+1)+'</i><div><b>'+nyDay(b,k)+'</b>'+v(x)+'</div></li>'}).join('')+'</ol></div>')
       +box('ca','✋',L2,v(nyLabel(c).slice(0,6)+nySpan(c)),v(q[0]),nyReason(ch,c,false)+'<div class="ny-act"><p class="ny-wh">이것만은 미루세요</p><p class="ny-no">'+v(q[1])+'</p><p class="ny-wh ny-in">대신 이렇게 하세요</p><ul>'+q[2].map(function(x){return '<li>'+v(x)+'</li>'}).join('')+'</ul></div>')+'</div>';}
   function nyLines(ms){var n={};return ms.map(function(m){var k=n[m.ss]=(n[m.ss]===undefined?0:n[m.ss]+1);return [NYM[m.ss][k%2],(k%2?NYS[m.ss][0]+'이 한 번 더 와요. '+nyJ(NYS[m.ss][2],'을','를')+' 줄이면 더 좋아져요.':NYS[m.ss][1]+'이 들어와요.')]});}
+  /* 달마다 채우는 글: [힘이 붙거나 이어 가는 달, 같은 십성이 두 번째 올 때, 지키는 달] */
+  var NYF={
+    '비견':['내 생각이 또렷해져서 혼자 정한 일이 빨리 나아가요. 비슷한 처지의 사람을 만나면 서로 힘이 돼요.','내 자리를 다시 다지는 때예요. 남과 견주기보다 내가 세운 계획을 이어 가면 좋아요.','내 뜻이 강해져서 의견이 부딪히기 쉬워요. 맞고 틀림을 가리기보다 서로 다른 점만 확인해도 충분해요.'],
+    '겁재':['사람이 모이고 일이 커지는 때예요. 함께하면 혼자일 때보다 멀리 가지만, 몫은 미리 나눠야 편해요.','도와주는 사람과 욕심내는 사람이 같이 보여요. 오래 볼 사람에게 시간을 더 쓰세요.','사람 일로 돈과 시간이 새기 쉬워요. 부탁은 할 수 있는 만큼만 받고, 급한 제안은 하루 묵혀 두세요.'],
+    '식신':['몸과 마음에 여유가 돌고, 해 온 일이 자연스럽게 드러나요. 잘하는 것을 꾸준히 보여 주기 좋아요.','맛있는 것, 즐거운 일이 힘이 되는 때예요. 좋아하는 일을 남과 나누면 새 기회로 이어지기 쉬워요.','편한 쪽으로 기울어 할 일이 밀리기 쉬워요. 하루에 하나만 끝내도 흐름이 무너지지 않아요.'],
+    '상관':['새로운 생각이 잘 떠오르고 말에 힘이 실려요. 제안서, 소개 글, 발표처럼 나를 드러내는 일에 좋아요.','답답했던 방식을 바꾸고 싶어지는 때예요. 바꿀 것 하나만 골라 작게 시험해 보면 좋아요.','말이 앞서서 오해가 생기기 쉬워요. 중요한 이야기는 글로 먼저 정리한 뒤에 꺼내 보세요.'],
+    '편재':['만나는 사람과 오가는 돈이 함께 늘어요. 새 거래나 소개가 들어오면 조건부터 차분히 살펴보세요.','움직이는 만큼 기회가 보이는 때예요. 평소 안 가던 자리에서 뜻밖의 이야기를 듣기 쉬워요.','벌이는 일이 많아져 돈과 시간이 흩어지기 쉬워요. 새로 시작하기보다 하던 것부터 매듭지으세요.'],
+    '정재':['애쓴 만큼 차곡차곡 남는 때예요. 월급, 정산, 저축처럼 꾸준한 돈을 챙기기 좋아요.','살림을 가지런히 하면 마음도 편해져요. 약속을 잘 지키는 모습이 믿음으로 돌아와요.','돈 걱정이 커져서 꼭 쓸 것까지 미루기 쉬워요. 필요한 것과 갖고 싶은 것을 나눠 적어 보세요.'],
+    '편관':['책임이 커지는 만큼 인정도 따라와요. 미뤄 둔 어려운 일을 시작하면 의외로 빨리 풀려요.','긴장이 힘으로 바뀌는 때예요. 마감을 정해 두면 흔들리지 않고 끝까지 갈 수 있어요.','할 일이 몰려 지치기 쉬워요. 다 해내려 하지 말고 꼭 해야 할 세 가지만 남기세요.'],
+    '정관':['맡은 일을 제대로 해낸 것이 눈에 띄는 때예요. 시험, 평가, 계약처럼 격식이 있는 일에 좋아요.','약속과 순서가 나를 지켜 줘요. 서두르지 않고 절차대로 가면 믿음을 얻어요.','남의 눈을 의식해 무리하기 쉬워요. 규칙과 날짜만 잘 지켜도 충분히 잘하고 있는 거예요.'],
+    '편인':['혼자 깊이 파고들수록 답이 보이는 때예요. 공부, 자료 찾기, 글쓰기에 시간을 써 보세요.','직감이 밝아지는 때예요. 떠오른 생각은 바로 적어 두고, 다음 날 한 번 더 읽어 보세요.','생각이 꼬리를 물어 결정이 늦어지기 쉬워요. 혼자 짐작하지 말고 가까운 사람에게 물어보세요.'],
+    '정인':['도와주는 사람과 좋은 소식이 들어오기 쉬워요. 배움, 문서, 신청처럼 준비가 필요한 일에 좋아요.','마음이 놓이고 배운 것이 자리를 잡아요. 어른이나 선배의 조언이 길을 줄여 줘요.','누가 해 주기를 기다리다 때를 놓치기 쉬워요. 작은 것부터 먼저 움직이면 도움도 따라와요.']};
+  var NYD={
+    '비견':['이번 달에 끝낼 일 하나를 달력에 적기','오래 미룬 내 계획 하나 다시 펼치기','답을 하루 미루고 다시 읽어 보기'],
+    '겁재':['같이하는 일의 몫을 글로 적어 두기','고마운 사람 한 명과 밥 약속 잡기','돈 부탁에는 다음 날 답하기'],
+    '식신':['잘하는 것 하나를 사진이나 글로 남기기','좋아하는 일에 하루 30분 쓰기','아침에 가장 쉬운 일부터 끝내기'],
+    '상관':['소개 글이나 제안서 한 장 써 보기','늘 하던 방식 하나를 바꿔 보기','보내기 전에 소리 내어 한 번 읽기'],
+    '편재':['미뤄 둔 연락 세 곳에 먼저 하기','안 가 본 모임이나 동네에 한 번 가기','새 약속은 하나만 남기고 줄이기'],
+    '정재':['고정으로 나가는 돈을 모두 적어 보기','저축 날짜를 월급 다음 날로 맞추기','사고 싶은 것은 사흘 뒤에 정하기'],
+    '편관':['가장 부담스러운 일부터 30분 해 보기','마감 날짜를 주변에 알려 두기','쉬는 날을 달력에 먼저 적기'],
+    '정관':['시험이나 계약 날짜를 달력에 적기','약속 시간보다 10분 먼저 가기','거절할 말 한 줄을 미리 적어 두기'],
+    '편인':['배우고 싶던 것 하나를 30분씩 해 보기','떠오른 생각을 적는 공책 만들기','고민 하나를 믿는 사람에게 말하기'],
+    '정인':['미뤄 둔 신청서나 서류 꺼내기','조언을 구할 분께 먼저 연락하기','부탁할 일은 날짜까지 말하기']};
+  function nyBase(ch,m){
+    var e=MJ_EL[m.s>>1],k=m.gzKo.charAt(0),D=MJ_B[ch.DB!==undefined?ch.DB:0],B=MJ_B[m.b],bj=JO_HJ[B],a=MJ_S[m.s]+'('+k+')'+nyJ(k,'은','는').slice(-1)+' 내게 '+m.ss,b='달 글자 '+B+'('+nyJ(bj,'은','는').replace(/^(.)(.)$/,'$1)$2')+' 내 '+D+'('+nyJ(JO_HJ[D],'과','와').replace(/^(.)(.)$/,'$1)$2')+' ';
+    a+=(m.s>>1)===ch.help?', 마침 도움이 되는 '+e+' 기운이에요.':((m.s>>1)===ch.gi?', 이미 넉넉한 '+e+' 기운이라 넘치지 않게 써요.':', '+NYS[m.ss][0]+'이에요.');
+    return a+' '+b+(B===D?'같은 글자라 내 방식이 더 또렷해져요.':({pair:'짝을 이뤄요(육합).',trine:'삼합의 두 글자로 만나요.',clash:'마주 보고 부딪쳐요(충).',rub:'서로 다듬는 사이예요(형).'}[m.r]||'부딪히지 않아요.'));}
+  function nyFull(ch,m,nyL,seen,top){
+    var rest=m.v<=2,k=seen[m.ss]||0;seen[m.ss]=k+1;var i=rest?2:Math.min(k,1);
+    return '<div class="ny-row full'+(top?' top':'')+(rest?' rest':'')+'"><div class="ny-rowh"><b>'+v(nyLabel(m))+'</b><em class="ny-tag">'+(top?'밝게 잡히는 달':v(nyStrength(m)))+'</em><span class="gz">'+v(m.gzKo)+'월 · '+v(m.ss)+' · '+v(nySpan(m))+'</span></div><p class="ny-one">'+v(nyL[m.i][0])+'</p><dl><dt>흐름</dt><dd>'+nyBr(NYF[m.ss][i])+'</dd><dt>근거</dt><dd>'+nyBr(nyBase(ch,m))+'</dd><dt>해 볼 것</dt><dd class="do">'+v(NYD[m.ss][i])+'</dd></dl></div>';}
   function nyChips(ch,m){var a=MJ_EL[m.s>>1],b=MJ_EL[MJ_BE[m.b]],c=[MJ_S[m.s]+' '+m.ss],H=[a,b].filter(function(x,i,o){return x===MJ_EL[ch.help]&&o.indexOf(x)===i}),G=[a,b].filter(function(x,i,o){return x===MJ_EL[ch.gi]&&o.indexOf(x)===i});
     if(H[0])c.push('돕는 '+H[0]+' 기운');if(G[0])c.push('넘치는 '+G[0]+' 기운');
     c.push({pair:'내 자리와 짝(육합)',trine:'삼합의 두 글자',clash:'내 자리와 부딪침(충)',rub:'서로 다듬음(형)'}[m.r]||'부딪힘 없음');
@@ -5593,16 +5627,14 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     var bestHtml='<div class="ny-best"><span class="ny-bestlb">비교적 밝게 잡히는 달</span><div class="ny-bm"><b>'+v(nyLabel(best))+'</b><span>'+v(best.gzKo)+'월 · '+v(best.ss)+' · '+v(nyRange(best))+'</span></div><p class="ny-why"><b>근거</b> '+v(nyL[bi][1])+'</p>'+nyChips(ch,best)+'</div>';
     var rest;
     if(nyPaid){
-      var rows=arr.filter(function(_,i){return i!==bi;}).map(function(m){
-        return '<div class="ny-row"><div class="ny-rowh"><b>'+v(nyLabel(m))+'</b><span class="gz">'+v(m.gzKo)+'월 · '+v(m.ss)+'</span><em class="ny-tag">'+v(nyStrength(m))+'</em></div><p class="ny-one">'+v(nyL[m.i][0])+'</p><p>'+v(nyL[m.i][1])+'</p>'+nyChips(ch,m)+'</div>';
-      }).join('');
-      rest='<div class="ny-all"><p class="ny-allhd">2027년 열두 달 전체 · 나머지 열한 달</p>'+rows+'</div>';
+      var seen={},rows=arr.map(function(m){return nyFull(ch,m,nyL,seen,m===best)}).join('');
+      rest='<div class="ny-all"><p class="ny-allhd">2027년 열두 달 전체</p>'+rows+'</div>';
     }else{
       var lockRows=arr.filter(function(_,i){return i!==bi;}).map(function(m){
         return '<div class="ny-mo blur"><b>'+v(nyLabel(m))+'</b><span class="gz">'+v(m.gzKo)+'월 · '+v(m.ss)+'</span></div>';
       }).join('');
       rest='<div class="ny-lock"><div class="ny-locklist" aria-hidden="true">'+lockRows+'</div>'
-        +'<div class="ny-lockmsg"><span class="ny-lockic" aria-hidden="true">'+LK_SVG+'</span><b>'+v(yc.lockNote)+'</b><p>나머지 11달의 흐름과 달마다 쓸 힘을 990원에 이어서 보여 드려요.</p>'
+        +'<div class="ny-lockmsg"><span class="ny-lockic" aria-hidden="true">'+LK_SVG+'</span><b>'+v(yc.lockNote)+'</b><p>열두 달마다 흐름과 근거, 해 볼 것을 990원에 이어서 보여 드려요.</p>'
         +'<button type="button" class="main" id="nyBuy" data-url="https://www.latpeed.com/products/edFxr">990원으로 열두 달 펼쳐 보기</button>'
         +'<p class="ny-pn" id="nyPn">결제하기를 누르면 8자리 \'풀이 번호\'가 자동으로 복사돼요. 래피드 결제 화면의 \'풀이 번호\' 한 칸에 붙여넣기만 하면 돼요.</p></div></div>';
     }
@@ -5954,7 +5986,8 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 #pjDraft [hidden]{display:none!important}
 #pjdAsk .pja-s{margin:-6px 0 12px;font-size:14.5px;line-height:1.55;color:#d9cbc2;word-break:keep-all}
 #pjdAsk label{display:block;margin:0 0 10px;text-align:left}#pjdAsk label b{display:block;margin:0 0 4px;font-size:13px;color:#f4cd88}
-#pjdAsk input{box-sizing:border-box;width:100%;min-height:48px;padding:0 13px;border:1px solid #f4cd8866;border-radius:12px;background:#0b1024;color:#fffaf2;font:inherit;font-size:16px}#pjdAsk input:focus{outline:2px solid #f4cd88;outline-offset:1px}#pjdAsk input::placeholder{color:#8f8791}
+#pjdAsk textarea{box-sizing:border-box;display:block;width:100%;min-height:48px;padding:11px 13px;line-height:1.5;resize:none;overflow:hidden;word-break:keep-all;overflow-wrap:anywhere;border:1px solid #f4cd8866;border-radius:12px;background:#0b1024;color:#fffaf2;font:inherit;font-size:16px}#pjdAsk textarea:focus{outline:2px solid #f4cd88;outline-offset:1px}#pjdAsk textarea::placeholder{color:#8f8791}
+#pjdAsk .pja-w{margin:-4px 0 12px;font-size:13px;line-height:1.5;color:#a9e6c6;text-align:left;word-break:keep-all}#pjdAsk .pja-w:empty{display:none}#pjdAsk .pja-w.out{color:#ffc3bb}#pjdAsk .pja-w button{display:block;margin:7px 0 0;padding:8px 12px;border:1px solid #f4cd88;border-radius:10px;background:#f4cd8818;color:#f4cd88;font:inherit;font-size:13.5px;font-weight:700;text-align:left;cursor:pointer}
 #pjdAsk .pja-h{margin:14px 0 8px;font-size:13px;color:#b9a8a0}
 #pjdAsk .pja-c{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#pjdAsk .pja-c button{min-height:40px;padding:6px 13px;border:1px solid #ffffff33;border-radius:999px;background:#ffffff0f;color:#f0e4dc;font:inherit;font-size:14px;word-break:keep-all;cursor:pointer}#pjdAsk .pja-c button[aria-pressed=true]{border-color:#f4cd88;background:#f4cd88;color:#1a1408;font-weight:700}
 #pjdAsk .pja-n{min-height:20px;margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#f4cd88;word-break:keep-all;text-wrap:balance}#pjaGo:disabled{opacity:.45}
@@ -6003,6 +6036,61 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   <button type="button" class="pjd-go" id="pjdGo">결제하기</button>
  </div>
 </div>
+<script id="wqjs">
+/* 고민 읽기와 답 확인. 홈페이지와 PDF 생성기가 같은 파일을 쓴다.
+   WQ.read(글)          -> {type, out, say, tip, keys}
+   WQ.check(글, 답 첫 줄, 답 전체) -> {ok, why:[...]}  ok가 false면 자동으로 보내지 않는다 */
+var WQ=(function(){
+  /* 사주로 답하면 안 되는 고민. 앞에 있는 것부터 본다 */
+  var OUT=[
+    ['help',/죽고\s*싶|자살|자해|살기\s*싫|사라지고\s*싶|목숨|생을\s*마감/,'지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.',''],
+    ['life',/언제\s*죽|수명|몇\s*살까지\s*살|단명|죽을\s*(까|날|때)/,'수명은 사주로 답하지 않아요.','건강하게 지내려면 무엇을 챙길까'],
+    ['sex',/(아들|딸|성별).{0,12}(일까|인가|일지|맞|알|궁금|낳)|태아.{0,6}성별/,'아이의 성별은 사주로 알 수 없어요.','아이와 나는 어떤 결일까'],
+    ['health',/암(?=[은이을에의 ]|$)|종양|수술|진단|질병|병원|치료|복용|약을|우울증|공황|당뇨|혈압|유산(될|할|하|끼)|난임|시술.{0,6}성공|임신.{0,8}(됐|되었|인가요|맞)|아픈\s*(데|곳)|병이|병에/,'병과 치료는 의사와 상의하셔야 해요. 사주로 답하지 않아요.','마음과 생활의 리듬은 어떻게 챙길까'],
+    ['bet',/로또|복권|당첨|도박|토토|카지노|경마/,'당첨이나 내기 결과는 사주로 답하지 않아요.','돈이 모이는 때는'],
+    ['invest',/(어떤|무슨|어느)\s*(주식|종목|코인)|종목|코인.{0,10}(살|사도|오를|팔)|주식.{0,10}(살|사도|오를|팔|대박)|비트코인|(집값|아파트).{0,8}(오를|내릴)/,'무엇을 사고팔지는 답하지 않아요. 투자 결정은 전문가와 상의해 주세요.','큰 지출을 조심할 때는'],
+    ['law',/소송|고소|재판|판결|승소|형량|구속|경찰/,'법적인 결과는 사주로 답하지 않아요. 변호사나 법률상담과 상의해 주세요.','마음을 다잡고 정리하기 좋은 때는'],
+    ['lost',/잃어버린|분실|훔쳐|훔친|범인|도둑/,'잃어버린 것이나 범인은 사주로 찾을 수 없어요.','마음을 추스르기 좋은 때는'],
+    ['mind',/(바람|외도).{0,8}(피|했|하는|중|일까)|속마음|(그\s*사람|걔|그\s*애|남편|아내|여친|남친|상대).{0,10}(마음|생각).{0,8}(뭘까|무엇|어떨까|알고|궁금)|나를\s*좋아(할까|하나|하는지)/,'다른 사람의 속마음은 사주로 알 수 없어요.','이 사람과 잘 지내려면 나는 어떻게 하면 좋을까']];
+  var SAY={when:'언제가 좋은지, 날짜로 답해 드려요.',whether:'해도 좋을지와 조건, 움직일 때를 답해 드려요.',how:'무엇을 어떻게 하면 좋을지 답해 드려요.',fit:'나와 맞는 모습을 풀어 답해 드려요.',why:'왜 그런지, 사주에서 까닭을 찾아 답해 드려요.'};
+  var STOP=/^(그리고|그런데|정말|너무|진짜|요즘|지금|이번|올해|내년|언제|언제쯤|어떻게|무엇|무엇을|어떤|어디|누구|왜|제가|저는|나는|내가|나의|내|제|좀|더|잘|좋은|좋을까|좋을까요|때|때는|해도|될까|될까요|할까|할까요|있을까|있을까요|궁금해요|궁금합니다|싶어요|같이|계속|다시|먼저|하면|하는|하기|수|것|거|게|를|을)$/;
+  function keys(t){return t.replace(/[^가-힣A-Za-z0-9 ]/g,' ').split(/\s+/).filter(function(w){return w.length>=2&&!STOP.test(w)}).map(function(w){return w.length>2?w.replace(/(으로|에서|에게|까지|부터|이랑|하고|하려면|하기|해도|하면|할까요?|될까요?|은요|는요|은|는|이|가|을|를|에|의|도|와|과|로)$/,''):w}).filter(function(w,i,a){return w.length>=2&&a.indexOf(w)===i}).slice(0,6)}
+  function type(t){
+    if(/(언제|몇\s*월|며칠|어느\s*(때|달|시기)|시기[가는]?|때[는은가]?\s*(언제)?[?？.]*$|시점|좋은\s*때|무렵|타이밍)/.test(t)&&!/(때는?\s*어떻게|때\s*어떻게|(할|부딪힐|힘들|지칠|싸울|필요할)\s*때는?[?？.]*$)/.test(t))return 'when';
+    if(/(왜|이유|까닭|원인)/.test(t))return 'why';
+    if(/(맞는|어울리는|적성|어떤\s*(사람|일|직업|결|아이|방식|성격)|누구)/.test(t))return 'fit';
+    if(/(려면|어떻게|방법|무엇을|뭘|뭐부터|무엇부터|챙길|챙기면|(할|부딪힐|힘들|지칠|싸울)\s*때는?|함께할\s*일|법은)/.test(t))return 'how';
+    if(/(을까|를까|할까|될까|갈까|날까|낼까|질까|있을까|해도|할지|될지|괜찮|맞을까|나을까|될지|되나|할\s*수\s*있|남을까|좋을까)/.test(t))return 'whether';
+    return 'how';}
+  function read(t){
+    t=String(t||'').replace(/\s+/g,' ').trim();
+    var job=/(취업|이직|일하|직업|시험|근무|자격|적성|지원|합격|직장)/.test(t);
+    for(var i=0;i<OUT.length;i++)if(OUT[i][1].test(t)&&!(job&&(OUT[i][0]==='health'||OUT[i][0]==='law'||OUT[i][0]==='invest')))return {type:'out',out:OUT[i][0],say:OUT[i][2],tip:OUT[i][3],keys:keys(t)};
+    if(t.replace(/[^가-힣A-Za-z]/g,'').length<2||/^[ㄱ-ㅎㅏ-ㅣ0-9\s.!?~^]+$/.test(t))return {type:'out',out:'short',say:'무엇이 궁금한지 조금만 더 적어 주세요.',tip:'',keys:[]};
+    var k=type(t),baby=k==='when'&&/(아이|아기|임신|둘째|첫째|소식)/.test(t);return {type:k,out:'',say:baby?'임신 시기를 맞히지는 않아요. 몸과 마음이 편한 때를 날짜로 답해 드려요.':SAY[k],tip:'',keys:keys(t)};}
+  var DATE=/(20\d\d년\s*)?\d{1,2}월(\s*\d{1,2}일)?/;
+  function check(q,lead,all){
+    var r=read(q),w=[],A=String(lead||'')+' '+String(all||'');lead=String(lead||'');
+    if(r.type==='out')w.push('답하면 안 되는 고민('+r.out+')');
+    if(!A.trim())w.push('답이 비어 있음');
+    if(/[{}]|undefined|null|NaN/.test(A))w.push('빈칸이 남음');
+    if(r.type==='when'&&!DATE.test(lead))w.push('언제를 물었는데 첫 줄에 때가 없음');
+    if(r.type==='whether'&&!/(좋아요|편이|나아요|미루|기다|시작|괜찮|서두르지|해도|하세요|보세요|맞아요|어려|때예요|커요)/.test(lead))w.push('할지 말지를 물었는데 첫 줄에 방향이 없음');
+    if(r.type==='how'&&!/(세요|하기|해요|두면|돼요|좋아요)/.test(lead))w.push('방법을 물었는데 첫 줄에 할 일이 없음');
+    if(r.type==='why'&&!/(라서|이라|어서|아서|때문|까닭|기운|쉬워요|편이)/.test(A))w.push('까닭을 물었는데 까닭이 없음');
+    if(r.type==='fit'&&!/(사람|일|결|방식|아이|자리|맞아요|어울)/.test(lead))w.push('맞는 것을 물었는데 첫 줄에 없음');
+    var hit=r.keys.filter(function(k){return A.indexOf(k)>=0||(k.length>2&&A.indexOf(k.slice(0,2))>=0)});
+    if(r.keys.length&&!hit.length)w.push('고민의 낱말이 답에 하나도 없음: '+r.keys.join(', '));
+    if(!/(기운|별|일간|일지|월지|십성|[\u4e00-\u9fff])/.test(A))w.push('사주 근거가 없음');
+    return {ok:!w.length,why:w,type:r.type,hit:hit};}
+  /* 다른 주제의 고민인지. 확실할 때만 이름을 돌려준다 */
+  var TP={love:/(연애|결혼|남친|여친|남자\s*친구|여자\s*친구|썸|고백|헤어|재회|소개팅|짝사랑|신랑감|배우자감)/,work:/(이직|취업|퇴사|승진|면접|직장\s*(을|옮)|회사\s*(를|옮)|직업|자격증|연봉)/,wealth:/(돈|재물|부업|저축|지출|월급|대출|빚|투자|사업\s*자금|재테크)/,relation:/(친구\s*(와|랑|사이)|시어머니|시댁|처가|동료|상사|이웃|형제|자매|부모님|귀인)/,baby:/(임신|아기|태교|출산|둘째|태몽)/};
+  var TN={love:'연애·결혼',work:'일·이직',wealth:'재물·돈길',relation:'인연·귀인',baby:'임신·아기'};
+  function other(t,topic){var h=[],k;for(k in TP)if(TP[k].test(t))h.push(k);return h.length===1&&topic&&TP[topic]&&h[0]!==topic?TN[h[0]]:''}
+  return {read:read,check:check,other:other};
+})();
+if(typeof module!=='undefined')module.exports=WQ;
+</script>
 <script>
 /* fix84: 풀이 번호 시트 — #buy / #nyBuy(그리고 #buy 를 누르는 #paydock) 가로채서
    ① 입력값을 POST https://api.paljagyeol.com/api/drafts 로 맡기고
@@ -6019,22 +6107,30 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
  function E(i){return document.getElementById(i)}
  var ASK=E("pjdAsk"),AF=E("pjaF"),AC=E("pjaC"),AN=E("pjaN");
  /* 고민 적기: 앞에서 적은 고민은 첫 칸에 미리 넣고, 남은 칸은 여기서 고르게 한다 */
- function askIn(){return [].slice.call(AF.querySelectorAll("input"))}
+ function askIn(){return [].slice.call(AF.querySelectorAll("textarea"))}
  function askSync(){
-  var a=askIn(),v=a.map(function(x){return x.value.trim()}),n=v.filter(Boolean).length,dup=v.some(function(x,i){return x&&v.indexOf(x)<i});
+  var a=askIn();a.forEach(function(x){x.style.height="auto";x.style.height=Math.max(48,x.scrollHeight+2)+"px"});
+  var v=a.map(function(x){return x.value.trim()}),n=v.filter(Boolean).length,dup=v.some(function(x,i){return x&&v.indexOf(x)<i});
+  v.forEach(function(t,i){var q=E("q"+(i+1));if(q)q.value=t});
   [].forEach.call(AC.children,function(c){c.setAttribute("aria-pressed",v.indexOf(c.textContent)>=0?"true":"false")});
-  AN.textContent=dup?"같은 고민이 두 번 있어요. 하나를 바꿔 주세요.":(n<ST.need?(n?"고민을 "+(ST.need-n)+"개 더 골라 주세요.":(ST.need>1?"고민 3개를 고르거나 적어 주세요.":"고민 1개를 고르거나 적어 주세요.")):"좋아요. "+(ST.need>1?"세 고민에 하나씩":"이 고민에")+" 답해 드릴게요.");
-  E("pjaGo").disabled=dup||n<ST.need;
+  var stop=0;[].forEach.call(AF.querySelectorAll(".pja-w"),function(w,i){
+   var z=v[i]?WQ.read(v[i]):null;w.textContent="";w.className="pja-w"+(z&&z.type==="out"?" out":"");
+   if(!z)return;
+   var ot=z.type==="out"?"":WQ.other(v[i],ST.payload&&ST.payload.topic);
+   w.appendChild(document.createTextNode(z.say+(ot?" 다만 이 고민은 "+ot+" 리포트에서 더 자세히 다뤄요.":"")));
+   if(z.type==="out"){stop++;if(z.tip&&v.indexOf(z.tip)<0){var b=document.createElement("button");b.type="button";b.textContent="이렇게 바꾸기: "+z.tip;b.onclick=function(){a[i].value=z.tip;askSync()};w.appendChild(b)}}});
+  AN.textContent=stop?"답해 드릴 수 없는 고민이 있어요. 다른 고민으로 바꿔 주세요.":dup?"같은 고민이 두 번 있어요. 하나를 바꿔 주세요.":(n<ST.need?(n?"고민을 "+(ST.need-n)+"개 더 골라 주세요.":(ST.need>1?"고민 3개를 고르거나 적어 주세요.":"고민 1개를 고르거나 적어 주세요.")):"좋아요. "+(ST.need>1?"세 고민에 하나씩":"이 고민에")+" 답해 드릴게요.");
+  E("pjaGo").disabled=dup||stop>0||n<ST.need;
  }
  function askOpen(){
   var P=ST.payload,T=window.__pjChips&&window.__pjChips[P.topic]||{},L=(T[P.statusLabel]||T._||[]),h="";
   ST.need=P.productId==="topic_19800"?3:1;
   AF.textContent="";
   for(var i=0;i<ST.need;i++){
-   var l=document.createElement("label"),b=document.createElement("b"),x=document.createElement("input");
-   b.textContent=ST.need>1?"고민 "+(i+1):"내 고민";x.type="text";x.maxLength=120;x.autocomplete="off";x.placeholder="예: "+(L[i]||"가장 궁금한 것");
-   var q=E("q"+(i+1));x.value=q?q.value.trim():"";x.oninput=askSync;
-   l.appendChild(b);l.appendChild(x);AF.appendChild(l);
+   var l=document.createElement("label"),b=document.createElement("b"),x=document.createElement("textarea");
+   b.textContent=ST.need>1?"고민 "+(i+1):"내 고민";x.rows=1;x.maxLength=120;x.autocomplete="off";x.placeholder="예: "+(L[i]||"가장 궁금한 것");
+   var q=E("q"+(i+1));x.value=q?q.value.trim():"";x.oninput=function(){if(/\n/.test(this.value))this.value=this.value.replace(/\s*\n\s*/g," ");askSync()};
+   var w=document.createElement("div");w.className="pja-w";l.appendChild(b);l.appendChild(x);AF.appendChild(l);AF.appendChild(w);
   }
   AC.textContent="";
   L.forEach(function(t){

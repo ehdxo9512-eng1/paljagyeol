@@ -6020,6 +6020,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   <h2 class="pjd-tt" id="pjdTitle">풀이 번호가 준비됐어요</h2>
   <div id="pjdAsk" hidden>
    <p class="pja-s" id="pjaS"></p>
+   <p class="pjd-mail" id="pjaHold" style="margin-bottom:14px" hidden>지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.</p>
    <div id="pjaF"></div>
    <p class="pja-h">눌러서 고르거나 직접 적어 주세요</p>
    <div class="pja-c" id="pjaC"></div>
@@ -6033,7 +6034,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
    <p class="pjd-cp" id="pjdCp" role="status" aria-live="polite"></p>
    <p class="pjd-guide">결제창에서 '풀이 번호' 1칸에 붙여넣어 주세요.</p>
    <p class="pjd-sub">입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요.</p>
-   <p class="pjd-mail">결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. (단순변심 환불은 열람·발송 전에만 가능)</p>
+   <p class="pjd-mail" id="pjdMail">결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. (단순변심 환불은 열람·발송 전에만 가능)</p>
   </div>
   <div id="pjdBad" hidden>
    <p class="pjd-err" id="pjdErr">지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>
@@ -6254,7 +6255,9 @@ if(typeof module!=='undefined')module.exports=ANS;
   E("pjaS").textContent=ST.need>1?"고민마다 한 쪽씩, 따로 답해 드려요.":"이 고민에 한 쪽을 써서 답해 드려요.";
   setView("ask");askSync();
  }
+ var PJ_HOLD=["love","work","wealth","relation","baby"],MAIL0=E("pjdMail").textContent;
  function setView(v){
+  var P9=ST.payload||{},hold=/^topic_(9900|19800)$/.test(P9.productId||"")&&PJ_HOLD.indexOf(P9.topic)>=0;E("pjaHold").hidden=!hold;E("pjdMail").textContent=hold?E("pjaHold").textContent:MAIL0;
   ASK.hidden=v!=="ask"; LOAD.hidden=v!=="load"; OK.hidden=v!=="ok"; BAD.hidden=v!=="bad";
   RETRY.hidden=v!=="bad"; GO.hidden=v!=="ok"; E("pjdEb").textContent=v==="ask"?"팔자결 · 내 고민":"팔자결 · 풀이 번호";
   if(v==="ask")TITLE.textContent=ST.need>1?"고민 3개를 적어 주세요":"고민 1개를 적어 주세요";

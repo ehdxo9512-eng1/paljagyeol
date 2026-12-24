@@ -1,0 +1,387 @@
+# index.html 후기 칸 v2 + 만세력 출처 1줄 — 라이브 89fc26b4 기준 (라이브 미적용)
+--- a/index.html
++++ b/index.html
+@@ -2641,6 +2641,17 @@
+ <li><span class="bnum">3</span><h3>주제별 풀이</h3><p>연애·결혼, 일·이직, 재물·돈길, 인연·귀인, <span class="nw">임신·아기</span> 각 주제에 맞춰 타고난 결, 흐름, 시기와 할 일·미룰 일을 이어서 풀어요. 점수나 단정 대신 결로 말해요.</p></li>
+ </ol>
+ </section>
++<div id="rvWrap">
++<section class="sec" id="reviews" aria-labelledby="rvHeading" hidden>
++<div class="rv-head">
++<h2 class="rv-h" id="rvHeading">실제 이용자 후기</h2>
++</div>
++<p class="rv-sub">결제하신 분들이 직접 남긴 한마디예요. 운영자가 확인한 뒤 게시해요.</p>
++<div class="rv-list" id="rvList" aria-live="polite"></div>
++<button type="button" class="rv-more" id="rvMore" hidden>후기 더 보기</button>
++</section>
++<p class="kasisrc">만세력은 한국천문연구원의 절기 시각으로 계산해요.</p>
++</div>
+ <footer class="sec foot">
+ <p class="flang" hidden>한국어 · English · 日本語</p>
+ <div class="foot-brand">팔자결<span>여덟 글자로 그대의 '때'를 짚어 드려요</span></div>
+@@ -2655,6 +2666,40 @@
+ </footer>
+ </div>
+ </main>
++<div id="rvModal" class="rvm" hidden role="dialog" aria-modal="true" aria-labelledby="rvmTitle">
++<div class="rvm-in" role="document">
++<div class="rvm-hd"><b id="rvmTitle">후기 남기기</b><button type="button" class="rvm-x" id="rvmClose" aria-label="닫기">✕</button></div>
++<p class="rvm-lead">결제하신 풀이의 느낌을 한두 문장으로 남겨 주세요. 운영자가 확인한 뒤 사이트에 게시돼요. 이름·연락처·생년월일은 적지 말아 주세요.</p>
++<form id="rvForm" novalidate autocomplete="off">
++<div id="rvCodeWrap">
++<label class="rvm-lb" for="rvCode">풀이 번호 8자리 <em>(필수 · 결제 확인)</em></label>
++<input type="text" id="rvCode" maxlength="8" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="ABCD2345" aria-describedby="rvErrCode">
++<p class="rvm-err" id="rvErrCode" hidden></p>
++</div>
++<p class="rvm-mail" id="rvMailOk" hidden>결제 확인이 됐어요. 받아 보신 후기를 남겨 주세요.</p>
++<label class="rvm-lb" for="rvNick">별명 <em>(선택 · 1~12자)</em></label>
++<input type="text" id="rvNick" maxlength="12" placeholder="예: 별빛 (비워 두면 '이용자')">
++<fieldset class="rvm-rate"><legend>별점 <em class="rvm-req">(필수)</em></legend>
++<div class="rvm-stars" id="rvStars" role="group" aria-label="별점 1점부터 5점" aria-describedby="rvErrStars">
++<button type="button" class="rvm-star" data-v="1" aria-pressed="false" aria-label="1점">★</button>
++<button type="button" class="rvm-star" data-v="2" aria-pressed="false" aria-label="2점">★</button>
++<button type="button" class="rvm-star" data-v="3" aria-pressed="false" aria-label="3점">★</button>
++<button type="button" class="rvm-star" data-v="4" aria-pressed="false" aria-label="4점">★</button>
++<button type="button" class="rvm-star" data-v="5" aria-pressed="false" aria-label="5점">★</button>
++</div>
++<p class="rvm-err" id="rvErrStars" hidden></p>
++</fieldset>
++<label class="rvm-lb" for="rvText">한줄평 <span class="rvm-count" id="rvCount">0 / 300</span></label>
++<textarea id="rvText" maxlength="300" rows="4" placeholder="받아 보신 느낌을 한두 문장으로 적어 주세요. (10자 이상)" aria-describedby="rvErrText"></textarea>
++<p class="rvm-err" id="rvErrText" hidden></p>
++<label class="rvm-ck"><input type="checkbox" id="rvConsent" aria-describedby="rvErrConsent"><span>후기 내용이 팔자결 사이트에 공개 게시되는 것에 동의하며, 이름·연락처·생년월일 등 개인정보는 적지 않았어요. (필수)</span></label>
++<p class="rvm-err" id="rvErrConsent" hidden></p>
++<input type="text" id="rvSite" class="rvm-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
++<p class="rvm-msg" id="rvMsg" role="status" aria-live="polite"></p>
++<button type="submit" class="rvm-submit" id="rvSubmit">후기 남기기</button>
++</form>
++</div>
++</div>
+ <div id="ov" hidden><div class="ov-in"><header class="ov-hd"><button type="button" id="ovBk" aria-label="닫기">‹</button><div class="ov-tt"><span class="ov-brand">팔자결</span><b id="ovT"></b></div></header><div id="ovBody" class="ov-body"></div></div></div>
+ <div id="dock" aria-hidden="true"><button type="button" id="dockbtn">무료로 내 사주 펼치기</button></div>
+ <section id="result" hidden><div id="strip" class="cutoff"></div><div id="lock"></div></section>
+@@ -6894,4 +6939,324 @@
+  #lock #prcards .pc[data-i="2"] .prec{animation:none!important}
+ }
+ </style>
++<style id="rv-kasi-v2-2026-12-25">
++/* ===== 실제 이용자 후기 v2 + 만세력 출처 1줄 (2026-12-25) ===== */
++#reviews{padding-bottom:24px}
++.rv-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 6px}
++.rv-h{margin:0;font:700 24px/1.3 Hahmlet,serif;color:#fff8f0;letter-spacing:-.01em;text-align:left}
++.rv-sub{margin:0 0 16px;font-size:13.5px;line-height:1.6;color:#b9a9a1;text-align:left;max-width:640px}
++.rv-list{display:grid;grid-template-columns:1fr;gap:12px}
++@media(min-width:760px){.rv-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
++.rv-card{position:relative;border:1px solid #f4cd8833;border-radius:16px;background:linear-gradient(180deg,#131c3ae6 0%,#0d1324e6 100%);padding:16px 16px 14px;box-shadow:inset 0 1px 0 #ffffff0d}
++.rv-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:0 0 10px}
++.rv-tag{display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border:1px solid #f4cd8855;border-radius:999px;background:#f4cd8814;color:var(--gold);font-size:11.5px;font-weight:700;letter-spacing:.01em}
++.rv-stars{display:inline-flex;gap:2px;font-size:15px;line-height:1;letter-spacing:1px;color:var(--gold)}
++.rv-stars i{font-style:normal}
++.rv-stars i.off{color:#ffffff2e}
++.rv-body{margin:0;font-size:15.5px;line-height:1.65;color:#f3e6d8;word-break:keep-all;overflow-wrap:anywhere;text-align:left}
++.rv-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:10px 0 0;font-size:12.5px;color:#a99a92;text-align:left}
++.rv-who{font-weight:700;color:#d5c5bc}
++.rv-ver{display:inline-flex;align-items:center;min-height:20px;padding:0 6px;border-radius:6px;background:#f4cd881a;color:var(--gold2);font-size:10.5px;font-weight:700}
++.rv-more{display:block;margin:12px auto 0;padding:8px 16px;border:1px solid #ffffff22;border-radius:999px;background:#ffffff08;color:#e9d7cb;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
++.rv-more:focus-visible{outline:2px solid #fff;outline-offset:2px}
++/* 만세력 출처 1줄 — 푸터 바로 위 한 줄만 */
++.kasisrc{max-width:1060px;margin:0 auto;padding:0 20px 22px;text-align:center;font-size:12px;line-height:1.65;color:#9c8f88;letter-spacing:-.005em;word-break:keep-all}
++.kasisrc b{font-weight:700;color:#b9a9a1}
++@media(min-width:640px){.kasisrc{padding:0 28px 26px}}
++/* 검수용 시안 표시 — mock 미리보기 빌드에만 들어간다(라이브용 HTML에는 없음) */
++.rv-preview{margin:0 0 14px;padding:8px 12px;border:1px dashed #f4cd88aa;border-radius:10px;background:#f4cd8814;color:#ffe0a8;font-size:12px;line-height:1.5;font-weight:700;text-align:center}
++/* 후기 작성 모달 */
++.rvm{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center;background:#03050cdd;overflow-y:auto}
++.rvm[hidden]{display:none}
++.rvm-in{width:100%;max-width:520px;max-height:92svh;overflow-y:auto;border:1px solid #f4cd8866;border-radius:20px 20px 0 0;background:linear-gradient(180deg,#18223f 0%,#0c1327 100%);padding:20px 18px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px #000c}
++@media(min-width:600px){.rvm{align-items:center;padding:24px}.rvm-in{border-radius:20px}}
++.rvm-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 4px}
++.rvm-hd b{font:700 22px/1.3 Hahmlet,serif;color:#fff8f0}
++.rvm-x{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid #ffffff22;border-radius:50%;background:#ffffff0a;color:#f3e6d8;font-size:16px;cursor:pointer;font-family:inherit}
++.rvm-lead{margin:0 0 14px;font-size:13px;line-height:1.6;color:#b9a9a1;text-align:left}
++.rvm-lb{display:block;margin:12px 0 6px;font-size:13px;font-weight:700;color:#e9d7cb;text-align:left}
++.rvm-lb em{font-style:normal;font-weight:500;color:#8f827b}
++.rvm-req{font-style:normal;font-weight:600;color:#c9a06a}
++.rvm-in input[type=text],.rvm-in textarea{display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid #f4cd8844;border-radius:12px;background:#05070fcc;color:#fff;font:16px/1.5 "Pretendard Variable",Pretendard,sans-serif;-webkit-appearance:none;appearance:none;text-align:left}
++.rvm-in textarea{min-height:104px;resize:vertical}
++.rvm-in input::placeholder,.rvm-in textarea::placeholder{color:#6f655f;opacity:1}
++.rvm-in input:focus,.rvm-in textarea:focus{outline:2px solid #f4cd88;outline-offset:1px}
++.rvm-in input[type=text][aria-invalid="true"],.rvm-in textarea[aria-invalid="true"]{border-color:#ff9d8a;box-shadow:0 0 0 1px #ff9d8a55}
++.rvm-rate{border:0;padding:0;margin:12px 0 0}
++.rvm-rate legend{padding:0;font-size:13px;font-weight:700;color:#e9d7cb;text-align:left}
++/* 별점 다섯 칸을 모달 폭에 꽉 차게 같은 폭으로 나눈다(왼쪽 쏠림 없음) */
++.rvm-stars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;width:100%;margin:6px 0 0}
++.rvm-star{display:inline-flex;align-items:center;justify-content:center;width:100%;min-width:0;height:48px;margin:0;border:1px solid #f4cd8844;border-radius:12px;background:#05070f99;color:#ffffff2e;font-size:24px;line-height:1;cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}
++.rvm-star[aria-pressed="true"]{color:var(--gold);border-color:#f4cd88aa;background:#f4cd881c}
++.rvm-stars[aria-invalid="true"] .rvm-star{border-color:#ff9d8a66}
++.rvm-count{float:right;font-weight:500;font-size:12px;color:#8f827b}
++.rvm-ck{display:flex;gap:8px;align-items:flex-start;margin:14px 0 0;font-size:12.5px;line-height:1.55;color:#d5c5bc;cursor:pointer;text-align:left}
++.rvm-ck input{flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:#e9b96a}
++.rvm-ck input[aria-invalid="true"]{outline:2px solid #ff9d8a;outline-offset:1px}
++.rvm-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
++.rvm-err{margin:6px 0 0;font-size:12.5px;line-height:1.5;font-weight:700;color:#ffb4a6;text-align:left}
++.rvm-err[hidden]{display:none}
++.rvm-mail{margin:10px 0 0;padding:9px 12px;border:1px solid #9fd6b666;border-radius:10px;background:#9fd6b614;color:#cfe8d8;font-size:13px;line-height:1.5;font-weight:600;text-align:left}
++.rvm-mail[hidden]{display:none}
++.rvm-msg{min-height:20px;margin:10px 0 0;font-size:13.5px;line-height:1.5;font-weight:600;color:#ffc9bd;text-align:center}
++.rvm-msg.ok{color:#cfe8d8}
++.rvm-submit{display:block;width:100%;min-height:52px;margin:6px 0 0;border:0;border-radius:13px;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
++.rvm-submit[disabled]{opacity:.6;cursor:default}
++</style>
++<script id="rv-kasi-v2-js-2026-12-25">
++/* 실제 이용자 후기 v2 — 표시 칸 + 작성 모달 (2026-12-25)
++   · GET  {API}?limit=3&offset=…   공개(승인·비삭제) 후기만. 0건이면 섹션 숨김(안내 문구 없음).
++   · POST {API}  {orderCode | orderToken, nickname, rating, body, consent, website}
++   · 구매자만 작성(풀이 번호 필수). 임신·자녀(baby) 후기는 서버가 topicLabel 을 빼고 준다 → 라벨 미표시.
++   · 표시는 textContent 로만 한다(XSS 방지). 가짜·샘플 후기 없음. */
++(function () {
++  "use strict";
++  var SEC = document.getElementById("reviews");
++  if (!SEC) return;
++  var API = (window.PJ_REVIEWS_API || "https://api.paljagyeol.com") + "/api/reviews";
++  var LIST = document.getElementById("rvList"), MORE = document.getElementById("rvMore");
++  var MODAL = document.getElementById("rvModal"), FORM = document.getElementById("rvForm"), CLOSE = document.getElementById("rvmClose");
++  var CODEWRAP = document.getElementById("rvCodeWrap"), CODE = document.getElementById("rvCode"), NICK = document.getElementById("rvNick");
++  var MAILOK = document.getElementById("rvMailOk");
++  var STARS = document.getElementById("rvStars"), TEXT = document.getElementById("rvText"), COUNT = document.getElementById("rvCount");
++  var CONSENT = document.getElementById("rvConsent"), HP = document.getElementById("rvSite"), MSG = document.getElementById("rvMsg"), SUBMIT = document.getElementById("rvSubmit");
++  var ERR = {
++    code: document.getElementById("rvErrCode"), stars: document.getElementById("rvErrStars"),
++    text: document.getElementById("rvErrText"), consent: document.getElementById("rvErrConsent")
++  };
++  if (!LIST || !MODAL || !FORM) return;
++
++  var PAGE = 3;
++  var state = { items: [], total: 0, page: 1, rating: 0, busy: false, token: "" };
++  var lastFocus = null;
++
++  function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
++
++  function card(r) {
++    var a = el("article", "rv-card");
++    var top = el("div", "rv-top");
++    // 상품 이름만 표시(가격 없음). 임신·자녀(baby) 후기는 topicLabel 자체가 없어 라벨을 붙이지 않는다.
++    if (r.topicLabel) top.appendChild(el("span", "rv-tag", String(r.topicLabel)));
++    var rate = parseInt(r.rating, 10) || 0;
++    if (rate < 1) rate = 1; if (rate > 5) rate = 5;
++    var st = el("span", "rv-stars");
++    st.setAttribute("role", "img");
++    st.setAttribute("aria-label", "별점 5점 만점에 " + rate + "점");
++    for (var i = 1; i <= 5; i++) st.appendChild(el("i", i <= rate ? "" : "off", "★"));
++    top.appendChild(st);
++    var body = el("p", "rv-body", String(r.body || ""));
++    var meta = el("div", "rv-meta");
++    meta.appendChild(el("span", "rv-who", String(r.nickname || "이용자") + "님"));
++    if (r.verified) meta.appendChild(el("span", "rv-ver", "구매 인증"));
++    meta.appendChild(el("span", "rv-dot", "·"));
++    meta.appendChild(el("time", "rv-date", String(r.createdAt || "")));
++    a.appendChild(top); a.appendChild(body); a.appendChild(meta);
++    return a;
++  }
++
++  function render() {
++    LIST.textContent = "";
++    for (var i = 0; i < state.items.length; i++) LIST.appendChild(card(state.items[i]));
++    // 후기가 0건이면 섹션 자체를 숨긴다. 빈 상태 안내 문구는 넣지 않는다.
++    SEC.hidden = state.items.length === 0;
++    MORE.hidden = !(state.total > state.items.length);
++  }
++
++  function load(reset) {
++    if (reset) { state.page = 1; state.items = []; }
++    var url = API + "?limit=" + PAGE + "&offset=" + ((state.page - 1) * PAGE);
++    fetch(url, { cache: "no-store" })
++      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
++      .then(function (res) {
++        if (!res.ok || !res.j || res.j.ok !== true) throw new Error("bad");
++        state.total = parseInt(res.j.total, 10) || 0;
++        state.items = state.items.concat(res.j.reviews || []);
++        render();
++      })
++      .catch(function () { if (state.page === 1) { state.items = []; state.total = 0; } render(); });
++  }
++
++  if (MORE) MORE.addEventListener("click", function () { state.page += 1; load(false); });
++
++  function say(txt, ok) { if (!MSG) return; MSG.textContent = txt || ""; MSG.className = "rvm-msg" + (ok ? " ok" : ""); }
++
++  function setErr(key, txt) {
++    var e = ERR[key];
++    if (!e) return;
++    if (txt) { e.textContent = txt; e.hidden = false; } else { e.textContent = ""; e.hidden = true; }
++  }
++  function clearErrs() {
++    setErr("code", ""); setErr("stars", ""); setErr("text", ""); setErr("consent", "");
++    if (CODE) CODE.removeAttribute("aria-invalid");
++    if (STARS) STARS.removeAttribute("aria-invalid");
++    if (TEXT) TEXT.removeAttribute("aria-invalid");
++    if (CONSENT) CONSENT.removeAttribute("aria-invalid");
++  }
++
++  function setRating(v) {
++    state.rating = v;
++    if (!STARS) return;
++    var bs = STARS.querySelectorAll("button[data-v]");
++    for (var i = 0; i < bs.length; i++) bs[i].setAttribute("aria-pressed", (i + 1) <= v ? "true" : "false");
++    if (v > 0) { STARS.removeAttribute("aria-invalid"); setErr("stars", ""); }
++  }
++  if (STARS) STARS.addEventListener("click", function (e) {
++    var b = e.target.closest ? e.target.closest("button[data-v]") : null;
++    if (b) setRating(parseInt(b.getAttribute("data-v"), 10) || 0);
++  });
++
++  function openModal() {
++    if (!MODAL.hidden) return;
++    lastFocus = document.activeElement;
++    say("", false);
++    if (SUBMIT) { SUBMIT.disabled = false; SUBMIT.textContent = "후기 남기기"; }
++    if (state.token) {
++      if (CODEWRAP) CODEWRAP.hidden = true;
++      if (MAILOK) MAILOK.hidden = false;
++    }
++    MODAL.hidden = false;
++    document.documentElement.style.overflow = "hidden";
++    var f = state.token ? (NICK || TEXT) : (CODE || TEXT);
++    if (f && CODE && !CODE.value && !state.token) f = CODE;
++    try { if (f) f.focus({ preventScroll: true }); } catch (e) {}
++  }
++  function closeModal() {
++    if (MODAL.hidden) return;
++    MODAL.hidden = true;
++    document.documentElement.style.overflow = "";
++    if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
++  }
++  document.addEventListener("click", function (e) {
++    var t = e.target.closest ? e.target.closest("[data-rv-open]") : null;
++    if (t) { e.preventDefault(); openModal(); }
++  });
++  if (CLOSE) CLOSE.addEventListener("click", closeModal);
++  MODAL.addEventListener("click", function (e) { if (e.target === MODAL) closeModal(); });
++  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !MODAL.hidden) closeModal(); });
++
++  function updateCount() {
++    if (!TEXT || !COUNT) return;
++    if (TEXT.value.length > 300) TEXT.value = TEXT.value.slice(0, 300);
++    COUNT.textContent = TEXT.value.length + " / 300";
++    if (TEXT.value.replace(/\s+/g, " ").trim().length >= 10) { TEXT.removeAttribute("aria-invalid"); setErr("text", ""); }
++  }
++  if (TEXT) TEXT.addEventListener("input", updateCount);
++  if (CODE) CODE.addEventListener("input", function () {
++    var v = CODE.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
++    if (v !== CODE.value) CODE.value = v;
++    if (v) { CODE.removeAttribute("aria-invalid"); setErr("code", ""); }
++  });
++  if (CONSENT) CONSENT.addEventListener("change", function () {
++    if (CONSENT.checked) { CONSENT.removeAttribute("aria-invalid"); setErr("consent", ""); }
++  });
++
++  if (FORM) FORM.addEventListener("submit", function (e) {
++    e.preventDefault();
++    if (state.busy) return;
++    var code = CODE ? CODE.value.trim().toUpperCase() : "";
++    var bodyText = TEXT ? TEXT.value.replace(/\s+/g, " ").trim() : "";
++    var bad = [], first = null;
++
++    // 누를 때 그 자리에서 무엇이 빠졌는지 안내한다(필수: 풀이 번호 · 별점 · 한줄평 · 동의).
++    if (!state.token) {
++      if (!code) {
++        setErr("code", "풀이 번호 8자리를 넣어 주세요. 결제 완료 화면이나 리포트 메일에 있어요.");
++        if (CODE) CODE.setAttribute("aria-invalid", "true");
++        bad.push("code"); first = first || CODE;
++      } else if (code.length !== 8) {
++        setErr("code", "풀이 번호는 8자리예요. 결제 완료 화면·메일의 번호를 확인해 주세요.");
++        if (CODE) CODE.setAttribute("aria-invalid", "true");
++        bad.push("code"); first = first || CODE;
++      } else setErr("code", "");
++    }
++    if (state.rating < 1 || state.rating > 5) {
++      setErr("stars", "별점을 눌러서 1~5개 중에 골라 주세요.");
++      if (STARS) STARS.setAttribute("aria-invalid", "true");
++      bad.push("stars"); first = first || (STARS && STARS.querySelector("button[data-v]"));
++    } else setErr("stars", "");
++    if (bodyText.length < 10) {
++      setErr("text", bodyText.length ? "한줄평이 " + bodyText.length + "자예요. 10자 이상 적어 주세요." : "한줄평을 10자 이상 적어 주세요.");
++      if (TEXT) TEXT.setAttribute("aria-invalid", "true");
++      bad.push("text"); first = first || TEXT;
++    } else if (bodyText.length > 300) {
++      setErr("text", "한줄평은 300자까지 적을 수 있어요.");
++      if (TEXT) TEXT.setAttribute("aria-invalid", "true");
++      bad.push("text"); first = first || TEXT;
++    } else setErr("text", "");
++    if (!CONSENT || !CONSENT.checked) {
++      setErr("consent", "후기 공개와 개인정보를 적지 않았다는 것에 동의해 주세요.");
++      if (CONSENT) CONSENT.setAttribute("aria-invalid", "true");
++      bad.push("consent"); first = first || CONSENT;
++    } else setErr("consent", "");
++
++    if (bad.length) {
++      say("빠진 곳이 " + bad.length + "곳 있어요. 빨간 안내를 확인해 주세요.", false);
++      try { if (first && first.focus) first.focus({ preventScroll: false }); } catch (er) {}
++      return;
++    }
++
++    state.busy = true;
++    if (SUBMIT) { SUBMIT.disabled = true; SUBMIT.textContent = "보내는 중…"; }
++    say("", false);
++    var payload = {
++      orderCode: state.token ? "" : code, orderToken: state.token || "",
++      nickname: NICK ? NICK.value.trim() : "", rating: state.rating, body: bodyText,
++      consent: true, website: HP ? HP.value : ""
++    };
++    fetch(API, {
++      method: "POST",
++      headers: { "Content-Type": "application/json" },
++      body: JSON.stringify(payload)
++    })
++      .then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); })
++      .then(function (res) {
++        state.busy = false;
++        if (res.ok && res.j && res.j.ok) {
++          say(res.j.message || "후기를 받았어요. 확인 후 게시돼요.", true);
++          if (SUBMIT) { SUBMIT.disabled = true; SUBMIT.textContent = "접수 완료"; }
++          if (TEXT) TEXT.value = "";
++          if (CONSENT) CONSENT.checked = false;
++          if (CODE) CODE.value = "";
++          if (NICK) NICK.value = "";
++          setRating(0); updateCount(); clearErrs();
++          load(true);
++          return;
++        }
++        say((res.j && res.j.error && res.j.error.message) || "후기를 남기지 못했어요. 잠시 뒤 다시 시도해 주세요.");
++        if (SUBMIT) { SUBMIT.disabled = false; SUBMIT.textContent = "후기 남기기"; }
++      })
++      .catch(function () {
++        state.busy = false;
++        say("연결이 잠시 불안정해요. 잠시 뒤 다시 시도해 주세요.");
++        if (SUBMIT) { SUBMIT.disabled = false; SUBMIT.textContent = "후기 남기기"; }
++      });
++  });
++
++  function initQuery() {
++    var want = false, code = "", token = "";
++    try {
++      var q = new URLSearchParams(location.search);
++      want = q.get("review") === "1";
++      code = (q.get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
++      // 리포트 메일 링크의 결제 확인 토큰(풀이 번호가 없는 주문용) — ot=…
++      token = (q.get("ot") || "").trim();
++    } catch (e) {}
++    if (!code && !token) {
++      try {
++        var raw = localStorage.getItem("pj_last_draft") || "";
++        var c = raw.charAt(0) === "{" ? (JSON.parse(raw).code || "") : raw;
++        c = String(c).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
++        if (c.length === 8) code = c;
++      } catch (e) {}
++    }
++    if (token) state.token = token;
++    if (code && CODE && !CODE.value) CODE.value = code;
++    if (want) { openModal(); }
++  }
++
++  updateCount();
++  load(true);
++  initQuery();
++})();
++</script>
+ </body></html>

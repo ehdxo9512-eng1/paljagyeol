@@ -1,0 +1,42 @@
+# done.html '한 줄 후기 남기기' 링크 — 라이브 f3fac978 기준 (라이브 미적용)
+--- a/done.html
++++ b/done.html
+@@ -92,6 +92,12 @@
+ .fcopy{margin:12px 0 0;font-size:11px;color:#6f655f}
+ @media (max-width:374px){h1{font-size:26px}.lead{font-size:16.5px}.card{padding:26px 14px 20px}.lk{padding:14px 12px 12px}.lk-in{font-size:19px}}
+ @media (min-width:600px){main{padding-top:64px}}
++
++/* 후기 남기기 링크 (2026-12-25 v2) */
++.rvlink{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 8px;width:100%;min-height:50px;margin-top:10px;padding:8px 12px;border:1px solid #f4cd8866;border-radius:14px;background:#f4cd8812;color:var(--gold);font-size:15.5px;font-weight:800;text-decoration:none;-webkit-tap-highlight-color:transparent}
++.rvlink span{font-weight:500;font-size:12.5px;color:#c9b8ae}
++.rvlink:hover{background:#f4cd8820}
++.rvlink:focus-visible{outline:2px solid #fff;outline-offset:2px}
+ </style>
+ </head>
+ <body>
+@@ -129,6 +135,7 @@
+ </ul>
+ <p class="refund">24시간 안에 못 받으셨다면 전액 환불해 드려요.</p>
+ <a class="cta" href="https://paljagyeol.com/">첫 화면으로 가기</a>
++<a class="rvlink" id="rvLink" href="https://paljagyeol.com/?review=1#reviews">한 줄 후기 남기기<span>받아 보신 느낌을 들려주세요</span></a>
+ </section>
+ <footer>
+ <nav class="flinks2" aria-label="이용약관 및 정책"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a><a href="refund.html">환불 규정</a></nav>
+@@ -161,6 +168,8 @@
+  }
+  var ST={code:"",busy:false,timer:0,deadline:0,state:"idle",seq:0};
+  var POLL_MS=3000, POLL_MAX_MS=60000;
++ var RVL=document.getElementById("rvLink");
++ function setRevLink(c){ if(RVL&&c) RVL.setAttribute("href","https://paljagyeol.com/?review=1&code="+encodeURIComponent(c)+"#reviews"); }
+ 
+  function setState(s){ ST.state=s; BOX.setAttribute("data-state",s); }
+  function setMsg(txt,kind,spin){
+@@ -235,7 +244,7 @@
+   code=norm(code);
+   if(code.length!==8){ hideRes(); setState("invalid"); setMsg("번호를 다시 확인해 주세요.","err",false); return; }
+   stopPoll();
+-  ST.code=code;
++  ST.code=code; setRevLink(code);
+   if(!auto || !ST.deadline){ ST.deadline=Date.now()+POLL_MAX_MS; }
+   var seq=++ST.seq;
+   if(!auto){ hideRes(); setState("loading"); setMsg("결과를 확인하고 있어요…","dim",true); }

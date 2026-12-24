@@ -1,0 +1,451 @@
+# 후기 v2 백엔드 패치 — 라이브 app.py 2a044032 · db.py 262b176e · config.py 3875ab73 기준 (라이브 미적용)
+--- a/db.py
++++ b/db.py
+@@ -150,6 +150,27 @@
+     sensitive_consent_at TEXT                       -- 임신·아기 민감정보 동의 창 통과 시각(2026-12-23 fix90)
+ );
+ CREATE INDEX IF NOT EXISTS idx_draft_codes_expires ON draft_codes(expires_at);
++
++-- 실제 이용자 후기 — 2026-12-25 v2.
++-- 개인정보 원문(이름·연락처·IP)은 저장하지 않는다. 주문 연결은 해시(order_token)만 남긴다.
++-- approved=0 이면 사이트에 보이지 않는다(관리자 확인 후 1. 별점이 낮다는 이유로 빼지 않는다).
++-- deleted_at 은 소프트 삭제. order_token_hash UNIQUE → 한 주문당 후기 1개.
++CREATE TABLE IF NOT EXISTS reviews (
++    id INTEGER PRIMARY KEY AUTOINCREMENT,
++    created_at TEXT NOT NULL,
++    updated_at TEXT NOT NULL,
++    topic TEXT NOT NULL DEFAULT 'other',
++    rating INTEGER NOT NULL,
++    body TEXT NOT NULL,
++    nickname TEXT NOT NULL,
++    verified INTEGER NOT NULL DEFAULT 0,
++    order_token_hash TEXT UNIQUE,
++    approved INTEGER NOT NULL DEFAULT 0,
++    approved_at TEXT,
++    deleted_at TEXT,
++    ip_hash TEXT
++);
++CREATE INDEX IF NOT EXISTS idx_reviews_public ON reviews(approved, deleted_at, created_at);
+ """
+ 
+ 
+@@ -1007,3 +1028,106 @@
+             return True
+         finally:
+             c.close()
++
++# ---------------------------------------------------------------------------
++# reviews — 실제 이용자 후기 (2026-12-25 v2)
++# ---------------------------------------------------------------------------
++def create_review(fields: dict) -> dict:
++    now = now_iso()
++    f = {"created_at": now, "updated_at": now, "approved": 0, "verified": 0}
++    f.update(fields)
++    cols = ",".join(f.keys())
++    marks = ",".join(["?"] * len(f))
++    with _LOCK:
++        c = _conn()
++        try:
++            cur = c.execute(f"INSERT INTO reviews({cols}) VALUES({marks})", list(f.values()))
++            c.commit()
++            rid = cur.lastrowid
++        finally:
++            c.close()
++    return get_review(rid)
++
++
++def get_review(review_id: int):
++    c = _conn()
++    try:
++        return _row(c.execute("SELECT * FROM reviews WHERE id=?", (int(review_id),)).fetchone())
++    finally:
++        c.close()
++
++
++def get_review_by_order_hash(order_hash: str):
++    if not order_hash:
++        return None
++    c = _conn()
++    try:
++        return _row(c.execute(
++            "SELECT * FROM reviews WHERE order_token_hash=? AND deleted_at IS NULL", (order_hash,)
++        ).fetchone())
++    finally:
++        c.close()
++
++
++def list_public_reviews(limit: int = 20, offset: int = 0):
++    """공개(approved=1 · 삭제 안 됨) 후기만 최신순. (rows, total)"""
++    limit = max(1, min(50, int(limit)))
++    offset = max(0, int(offset))
++    c = _conn()
++    try:
++        total = c.execute(
++            "SELECT COUNT(*) AS n FROM reviews WHERE approved=1 AND deleted_at IS NULL"
++        ).fetchone()["n"]
++        rows = c.execute(
++            "SELECT * FROM reviews WHERE approved=1 AND deleted_at IS NULL "
++            "ORDER BY created_at DESC, id DESC LIMIT ? OFFSET ?",
++            (limit, offset),
++        ).fetchall()
++        return [dict(r) for r in rows], int(total)
++    finally:
++        c.close()
++
++
++def list_reviews_for_admin(status: str = "pending", limit: int = 100):
++    """검수용 목록: pending(approved=0) | published(approved=1) | all · 최신순."""
++    w = {"pending": "AND approved=0", "published": "AND approved=1"}.get(status, "")
++    c = _conn()
++    try:
++        rows = c.execute(
++            "SELECT * FROM reviews WHERE deleted_at IS NULL " + w +
++            " ORDER BY created_at DESC, id DESC LIMIT ?", (max(1, min(500, int(limit))),)
++        ).fetchall()
++        return [dict(r) for r in rows]
++    finally:
++        c.close()
++
++
++def set_review_approved(review_id: int, approved: bool = True) -> bool:
++    now = now_iso()
++    with _LOCK:
++        c = _conn()
++        try:
++            cur = c.execute(
++                "UPDATE reviews SET approved=?, approved_at=?, updated_at=? "
++                "WHERE id=? AND deleted_at IS NULL",
++                (1 if approved else 0, now if approved else None, now, int(review_id)),
++            )
++            c.commit()
++            return cur.rowcount > 0
++        finally:
++            c.close()
++
++
++def soft_delete_review(review_id: int) -> bool:
++    now = now_iso()
++    with _LOCK:
++        c = _conn()
++        try:
++            cur = c.execute(
++                "UPDATE reviews SET deleted_at=?, updated_at=? WHERE id=? AND deleted_at IS NULL",
++                (now, now, int(review_id)),
++            )
++            c.commit()
++            return cur.rowcount > 0
++        finally:
++            c.close()
+--- a/config.py
++++ b/config.py
+@@ -346,3 +346,27 @@
+     if env("EMAIL_SINK_DIR"):
+         return "sink"
+     return "none"
++
++def review_auto_approve() -> bool:
++    """후기 자동 게시 여부. 기본 false → approved=0(관리자 확인 후 게시)."""
++    return env("REVIEW_AUTO_APPROVE", "0").lower() in ("1", "true", "yes", "on")
++
++
++def review_require_order() -> bool:
++    """후기 작성은 결제한 분만(기본 true). REVIEW_REQUIRE_ORDER=0 일 때만 끈다.
++    확정 규칙: REVIEW_REQUIRE_ORDER=1 — 풀이 번호(또는 메일 링크의 결제 확인 토큰)가 있어야 작성."""
++    return env("REVIEW_REQUIRE_ORDER", "1").lower() not in ("0", "false", "no", "off")
++
++
++def review_rate_limit_per_10min() -> int:
++    """POST /api/reviews IP당 10분 한도(기본 3회)."""
++    try:
++        return max(1, int(env("REVIEW_RATE_LIMIT_PER_10MIN", "3") or "3"))
++    except ValueError:
++        return 3
++
++
++def review_banned_words() -> tuple:
++    """후기 금칙어(쉼표 구분·기본 목록). 링크·전화번호는 app.py 정규식이 따로 막는다."""
++    raw = env("REVIEW_BANNED_WORDS", "시발,씨발,병신,개새끼,꺼져,카톡주세요,텔레그램,오픈채팅")
++    return tuple(w.strip().lower() for w in raw.split(",") if w.strip())
+--- a/app.py
++++ b/app.py
+@@ -473,6 +473,49 @@
+     }
+ 
+ 
++
++
++# ---------------------------------------------------------------------------
++# 실제 이용자 후기 (2026-12-25 v2) — 표시 문구·정제 헬퍼
++# ---------------------------------------------------------------------------
++REVIEW_TOPIC_LABELS = {
++    "newyear": "2027 신년운세", "today": "오늘 하루 내 결", "love": "연애·결혼", "work": "일·이직",
++    "baby": "임신·아기", "wealth": "재물·돈길", "relation": "인연·귀인", "other": "팔자결",
++}
++# 민감정보 보호 — 임신·자녀(baby) 후기에는 공개 응답에서 주제 이름을 통째로 뺀다.
++REVIEW_HIDE_TOPIC = {"baby"}
++REVIEW_BODY_MIN = 10
++REVIEW_BODY_MAX = 300
++# 전화번호·링크·메신저 아이디는 후기에 남기지 않는다(개인정보·광고 차단).
++_REVIEW_BLOCK_RE = re.compile(
++    r"(https?://|www\.|t\.me/|@[A-Za-z0-9_]{3,}|\b0?1[0-9][-\s.]?\d{3,4}[-\s.]?\d{4}\b|"
++    r"카톡\s*주|텔레\s*그램|오픈\s*채팅)",
++    re.I,
++)
++
++
++def _clean_review_text(raw) -> str:
++    """후기 본문 정제 — 제어문자·HTML 태그 제거, 공백 정리. 저장은 평문, 표시는 textContent."""
++    s = str(raw or "")
++    s = re.sub(r"[\x00-\x1f\x7f]", " ", s)
++    s = re.sub(r"<[^>]*>", "", s)          # HTML 태그 제거(XSS 방지 — 저장 전)
++    s = s.replace("<", "").replace(">", "")
++    s = re.sub(r"\s+", " ", s).strip()
++    return s
++
++
++def _mask_nickname(name) -> str:
++    """별명 마스킹: 김준 → 김*, 김준서 → 김*서, 홍길동님 → 홍**님. 빈 값은 '이용자'."""
++    s = re.sub(r"\s+", "", str(name or ""))
++    if not s:
++        return "이용자"
++    if len(s) == 1:
++        return s + "*"
++    if len(s) == 2:
++        return s[0] + "*"
++    return s[0] + "*" * (len(s) - 2) + s[-1]
++
++
+ # ---------------------------------------------------------------------------
+ # 앱
+ # ---------------------------------------------------------------------------
+@@ -548,6 +591,145 @@
+         )
+         log.info("[drafts] issued product=%s", payload["productId"])
+         return jsonify({"code": created["code"], "expiresAt": created["expiresAt"]})
++
++    # ---------- 실제 이용자 후기 (2026-12-25 v2) ----------
++    #  GET  /api/reviews?limit=20&offset=0 — 공개(approved=1 · 삭제 안 됨)만 최신순. 가짜 후기 0.
++    #       임신·자녀(baby) 후기는 topic·topicLabel 을 빼고 내려준다(민감정보 보호). 가격 없음.
++    #  POST /api/reviews                    — 구매자만 작성(기본 REVIEW_REQUIRE_ORDER=1):
++    #       풀이 번호 8자리(orderCode) 또는 메일 링크의 결제 확인 토큰(orderToken)이 유료 주문과 맞아야 한다.
++    #       동의 필수 · 별점 1~5(낮은 별점도 막지 않음) · 10~300자 · 금칙어/링크 차단 · IP당 10분 3회 · 허니팟.
++    #       별명만: 주문 이름(customer_name)을 자동으로 가져오지 않는다.
++    #       승인: 기본 approved=0(관리자 확인 후 게시) · REVIEW_AUTO_APPROVE=1 이면 바로 게시.
++    _review_hits = {}
++    _review_lock = threading.Lock()
++
++    def _review_client_key() -> str:
++        rip = (request.headers.get("X-Real-IP") or "").strip()
++        if rip:
++            return rip
++        xff = [p.strip() for p in (request.headers.get("X-Forwarded-For") or "").split(",") if p.strip()]
++        if xff:
++            return xff[-1]
++        return request.remote_addr or "unknown"
++
++    def _review_rate_ok():
++        limit = config.review_rate_limit_per_10min()
++        now = time.time()
++        key = _review_client_key()
++        with _review_lock:
++            arr = [t for t in _review_hits.get(key, []) if now - t < 600.0]
++            if len(arr) >= limit:
++                _review_hits[key] = arr
++                wait = int(600.0 - (now - arr[0])) if arr else 1
++                return False, max(1, wait)
++            arr.append(now)
++            _review_hits[key] = arr
++            if len(_review_hits) > 5000:
++                for k in [k for k, v in _review_hits.items() if not v or now - v[-1] > 1200.0]:
++                    _review_hits.pop(k, None)
++            return True, 0
++
++    def _public_review(r: dict) -> dict:
++        created = str(r.get("created_at") or "")
++        topic = r.get("topic") or "other"
++        out = {
++            "id": r["id"],
++            "rating": int(r.get("rating") or 0),
++            "body": r.get("body") or "",
++            "nickname": r.get("nickname") or "이용자",
++            "verified": bool(r.get("verified")),
++            "createdAt": created[:10].replace("-", "."),
++        }
++        # 임신·자녀 후기는 주제 이름 라벨을 아예 붙이지 않는다(민감정보 보호).
++        if topic not in REVIEW_HIDE_TOPIC:
++            out["topic"] = topic
++            out["topicLabel"] = REVIEW_TOPIC_LABELS.get(topic, "팔자결")
++        return out
++
++    @app.get("/api/reviews")
++    def api_reviews_list():
++        try:
++            limit = int(request.args.get("limit", 20))
++            offset = int(request.args.get("offset", 0))
++        except (TypeError, ValueError):
++            return _error("INVALID_INPUT", "limit·offset은 숫자여야 합니다.", 400)
++        rows, total = db.list_public_reviews(limit=limit, offset=offset)
++        resp = jsonify({"ok": True, "total": total, "reviews": [_public_review(r) for r in rows]})
++        resp.headers["Cache-Control"] = "public, max-age=60"
++        return resp
++
++    @app.post("/api/reviews")
++    def api_review_create():
++        body = _body()
++        # 봇 허니팟 — 채워져 있으면 거절
++        if str(body.get("website") or body.get("hp") or "").strip():
++            return _error("REVIEW_REJECTED", "후기를 남길 수 없어요.", 400)
++        allowed, wait = _review_rate_ok()
++        if not allowed:
++            resp = jsonify({"error": {"code": "RATE_LIMITED", "message": "잠시 후 다시 시도해 주세요."}})
++            resp.status_code = 429
++            resp.headers["Retry-After"] = str(wait)
++            return resp
++        if body.get("consent") is not True:
++            return _error("REVIEW_CONSENT_REQUIRED", "후기 공개에 동의해 주세요.", 400)
++        try:
++            rating = int(body.get("rating"))
++        except (TypeError, ValueError):
++            rating = 0
++        if rating < 1 or rating > 5:
++            return _error("REVIEW_RATING_INVALID", "별점을 1~5개 중에 골라 주세요.", 400)
++        text = _clean_review_text(body.get("body"))
++        if len(text) < REVIEW_BODY_MIN or len(text) > REVIEW_BODY_MAX:
++            return _error("REVIEW_BODY_LENGTH", f"한줄평은 {REVIEW_BODY_MIN}~{REVIEW_BODY_MAX}자로 적어 주세요.", 400)
++        low = text.lower()
++        if _REVIEW_BLOCK_RE.search(text) or any(w in low for w in config.review_banned_words()):
++            return _error("REVIEW_BLOCKED", "연락처·링크나 쓰지 않을 말이 들어 있어요. 다시 적어 주세요.", 400)
++        # 구매자만 — 풀이 번호 8자리 또는 메일 링크의 결제 확인 토큰
++        code_raw = re.sub(r"[^A-Za-z0-9]", "", str(body.get("orderCode") or body.get("code") or "")).upper()
++        token_raw = str(body.get("orderToken") or "").strip()
++        order = None
++        if code_raw:
++            order = db.get_by_draft_code(code_raw) or db.get_by_payment_id(code_raw)
++        elif token_raw:
++            order = db.get_by_token(token_raw)
++        else:
++            if config.review_require_order():
++                return _error("REVIEW_ORDER_REQUIRED", "결제하신 풀이 번호 8자리를 넣어 주세요.", 400)
++        if (code_raw or token_raw):
++            if not order or order.get("status") != "paid":
++                return _error("REVIEW_ORDER_NOT_FOUND", "풀이 번호를 찾을 수 없어요. 결제 완료 화면이나 리포트 메일의 번호를 확인해 주세요.", 400)
++        order_hash = db.order_token_hash(order["order_token"]) if order else None
++        if order_hash and db.get_review_by_order_hash(order_hash):
++            return _error("REVIEW_ALREADY_SUBMITTED", "이미 이 주문으로 남긴 후기가 있어요.", 409)
++        # 주제(상품 이름)는 결제한 주문의 주제를 따른다 — 손님이 고르지 않는다.
++        order_topic = str((order or {}).get("topic") or "").strip().lower()
++        if order_topic in REVIEW_TOPIC_LABELS:
++            topic = order_topic
++        else:
++            topic = str(body.get("topic") or "other").strip().lower()
++            if topic not in REVIEW_TOPIC_LABELS:
++                topic = "other"
++        # 별명만 입력 — 주문 이름(customer_name)은 절대 가져오지 않는다.
++        nickname = _mask_nickname(_clean_review_text(body.get("nickname"))[:12])
++        approved = 1 if config.review_auto_approve() else 0
++        ip_hash = hashlib.sha256(("review:" + _review_client_key()).encode("utf-8")).hexdigest()[:16]
++        try:
++            row = db.create_review({
++                "topic": topic, "rating": rating, "body": text, "nickname": nickname,
++                "verified": 1 if order else 0, "order_token_hash": order_hash,
++                "approved": approved, "approved_at": db.now_iso() if approved else None,
++                "ip_hash": ip_hash,
++            })
++        except Exception:
++            logging.getLogger("reviews").exception("[reviews] create failed")
++            return _error("REVIEW_SAVE_FAILED", "후기를 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.", 500)
++        logging.getLogger("reviews").info(
++            "[reviews] created id=%s verified=%s approved=%s", row["id"], int(bool(order)), approved)
++        return jsonify({
++            "ok": True, "id": row["id"],
++            "status": "published" if approved else "pending",
++            "message": "후기가 게시됐어요." if approved else "후기를 받았어요. 확인 후 게시돼요.",
++        }), 201
+ 
+     # ---------- 주문 생성 ----------
+     @app.post("/api/orders")
+--- /dev/null
++++ b/ops/reviews_admin.py
+@@ -0,0 +1,82 @@
++#!/usr/bin/env python3
++# -*- coding: utf-8 -*-
++"""실제 이용자 후기 검수 CLI (서버에서 실행).
++
++  python3 ops/reviews_admin.py list            # 확인 대기(approved=0)
++  python3 ops/reviews_admin.py list published  # 게시 중(approved=1)
++  python3 ops/reviews_admin.py list all
++  python3 ops/reviews_admin.py approve 12      # 게시 승인
++  python3 ops/reviews_admin.py unapprove 12    # 게시 내림(다시 대기)
++  python3 ops/reviews_admin.py delete 12       # 내리기(소프트 삭제 — 화면에서 숨김)
++
++원칙: 욕설·광고·개인정보가 든 글만 거절한다. 별점이 낮다는 이유로는 빼지 않는다.
++임신·자녀(baby) 후기는 사이트에 주제 이름 라벨을 붙이지 않는다.
++
++기본 DB: $CHECKOUT_DATA_DIR/checkout.db (없으면 checkout-server/data/checkout.db)
++  --db /var/lib/paljagyeol/data/checkout.db 로 직접 지정 가능.
++개인정보 원문(이름·연락처·IP)은 reviews 테이블에 없다(해시+마스킹 별명만).
++"""
++import argparse
++import os
++import pathlib
++import sqlite3
++import sys
++
++HERE = pathlib.Path(__file__).resolve().parent
++DEFAULT_DB = pathlib.Path(os.environ.get("CHECKOUT_DATA_DIR") or str(HERE.parent / "data")).resolve() / "checkout.db"
++TOPIC_LABELS = {
++    "newyear": "2027 신년운세", "today": "오늘 하루 내 결", "love": "연애·결혼", "work": "일·이직",
++    "baby": "임신·아기(라벨 숨김)", "wealth": "재물·돈길", "relation": "인연·귀인", "other": "팔자결",
++}
++
++
++def _conn(path):
++    c = sqlite3.connect(str(path), timeout=30)
++    c.row_factory = sqlite3.Row
++    return c
++
++
++def cmd_list(conn, status):
++    where = {"pending": "AND approved=0", "published": "AND approved=1"}.get(status, "")
++    rows = conn.execute(
++        "SELECT * FROM reviews WHERE deleted_at IS NULL " + where + " ORDER BY id DESC LIMIT 200"
++    ).fetchall()
++    print(f"총 {len(rows)}건 ({status})")
++    for r in rows:
++        print(f"[{r['id']}] {TOPIC_LABELS.get(r['topic'], r['topic'])} · {'★' * int(r['rating'])}{'☆' * (5 - int(r['rating']))}"
++              f" · {r['nickname']} · {'구매인증' if r['verified'] else '번호없음'} · {str(r['created_at'])[:16]}"
++              f"{' · 승인' if r['approved'] else ' · 대기'}")
++        print(f"     {r['body']}")
++    return 0
++
++
++def cmd_set(conn, rid, action):
++    now = __import__("datetime").datetime.utcnow().isoformat(timespec="seconds")
++    if action == "approve":
++        cur = conn.execute("UPDATE reviews SET approved=1, approved_at=?, updated_at=? WHERE id=? AND deleted_at IS NULL", (now, now, rid))
++    elif action == "unapprove":
++        cur = conn.execute("UPDATE reviews SET approved=0, approved_at=NULL, updated_at=? WHERE id=? AND deleted_at IS NULL", (now, rid))
++    else:  # delete
++        cur = conn.execute("UPDATE reviews SET deleted_at=?, updated_at=? WHERE id=? AND deleted_at IS NULL", (now, now, rid))
++    conn.commit()
++    print(f"{action}: id={rid} → {'ok' if cur.rowcount else '없음'}")
++    return 0 if cur.rowcount else 1
++
++
++def main():
++    ap = argparse.ArgumentParser()
++    ap.add_argument("action", choices=["list", "approve", "unapprove", "delete"])
++    ap.add_argument("arg", nargs="?", default="pending")
++    ap.add_argument("--db", default=str(DEFAULT_DB))
++    a = ap.parse_args()
++    conn = _conn(a.db)
++    try:
++        if a.action == "list":
++            return cmd_list(conn, a.arg)
++        return cmd_set(conn, int(a.arg), a.action)
++    finally:
++        conn.close()
++
++
++if __name__ == "__main__":
++    sys.exit(main())

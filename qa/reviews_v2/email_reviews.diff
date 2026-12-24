@@ -1,0 +1,37 @@
+# 리포트 발송 메일 후기 링크 — 라이브 delivery.py f9e8906a 기준 (라이브 미적용)
+--- a/delivery.py
++++ b/delivery.py
+@@ -84,6 +84,12 @@
+     amount = int(order.get("amount") or 0)
+     contact = config.CONTACT_EMAIL
+     days = config.report_retention_days()
++    # 후기 작성 입구(2026-12-25 v2) — 결제한 분만. 풀이 번호가 있으면 번호를, 없으면 메일 토큰을 ot= 로 넘긴다.
++    draft_code = str(order.get("draft_code") or "").strip().upper()
++    if draft_code:
++        review_url = f"{base}/?review=1&code={draft_code}#reviews"
++    else:
++        review_url = f"{base}/?review=1&ot={token}#reviews"
+ 
+     if is_pdf:
+         pages = order.get("pdf_pages")
+@@ -112,6 +118,8 @@
+         f"■ 금액: {amount:,}원\n"
+         f"{body_kind}\n\n"
+         f"{link_line}\n\n"
++        f"■ 후기: 받아 보신 느낌을 한 줄 남겨 주세요. 확인 후 사이트에 게시돼요.\n"
++        f"{review_url}\n\n"
+         f"이 풀이는 참고용 이야기이며, 풀이 글은 AI로 만들었어요.\n"
+         f"건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.\n"
+         f"문의: {contact} · 팔자결\n"
+@@ -137,6 +145,11 @@
+   </div>
+   <p style="margin:0 0 18px;"><a href="{e(btn_url)}" style="{btn}">{e(btn_text)}</a></p>
+   <p style="margin:0 0 6px;font-size:13px;line-height:1.7;color:#a9b4d6;">다시 보기 링크는 오늘부터 {days}일 동안 열려 있어요.</p>
++  <div style="border:1px solid rgba(231,198,128,.35);border-radius:12px;padding:14px 16px;margin:0 0 18px;font-size:14px;line-height:1.75;color:#e2e6f4;">
++    <div style="font-weight:800;color:#f4d58a;">후기 남겨 주세요</div>
++    <p style="margin:4px 0 8px;font-size:13px;line-height:1.7;color:#c9d2ec;">받아 보신 느낌을 한 줄 남겨 주시면 확인 후 사이트에 게시해요. 별명만 적으면 돼요.</p>
++    <a href="{e(review_url)}" style="color:#f4d58a;font-weight:700;text-decoration:underline;">한 줄 후기 남기기</a>
++  </div>
+   <hr style="border:0;border-top:1px solid rgba(169,180,214,.25);margin:20px 0;">
+   <p style="margin:0;font-size:12px;line-height:1.7;color:#8d97b8;">
+     이 풀이는 참고용 이야기이며, 풀이 글은 AI로 만들었어요.<br>

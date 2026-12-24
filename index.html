@@ -2553,6 +2553,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 @media(min-width:900px){#lock #prcards .pc{align-content:start}.pcpic{max-width:680px;margin-left:auto;margin-right:auto}}
 </style>
 <style id="prspace">#lock #prcards .pc>ul>li,#lock #prcards .pc>b,#lock #prcards .pc .pcwhy{letter-spacing:0!important;word-spacing:.05em!important}</style>
+<style id="xwnote">#xwn{margin:8px 2px 0;font-size:13.5px;line-height:1.55;color:#a9e6c6;text-align:left;word-break:keep-all}#xwn:empty{display:none}#xwn.out{color:#ffc3bb}#xwn.soft{color:#f4cd88}</style>
 </head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -3441,7 +3442,12 @@ v(){
    if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}
   };
   window.__hqBack=()=>{if(hstep===2){setStep(1);return true}return false};
-  const sync=()=>{const w=xw.value.trim();je.worry=w;m("q1").value=w;if(xw2)xw2.textContent=xw.value.length;xw.classList.toggle("etc-on",!!w);upd();};
+  const xn8=document.createElement("p");xn8.id="xwn";xn8.setAttribute("role","status");xn8.setAttribute("aria-live","polite");xw.insertAdjacentElement("afterend",xn8);
+  const say8=t=>{try{if(!t){xn8.textContent="";return 0}const z=WQ.read(t);if(z.out==="short"){xn8.textContent="";return 0}
+    if(z.type==="out"){xn8.className="out";xn8.textContent=z.say+(z.out==="help"||z.out==="two"?"":" 이 고민은 빼고 풀어 드려요.");return z.out==="two"?0:1}
+    const o=WQ.other(t,G),a=o?null:ANS.subject(G,t);xn8.className=a?"":"soft";
+    xn8.textContent=o?"이 고민은 "+o+" 풀이에서 더 잘 답해 드려요.":a?"":"조금 더 또렷하게 적으면 고민에 맞춰 풀어 드려요.";return 0}catch(e){return 0}};
+  const sync=()=>{const w0=xw.value.trim(),w=say8(w0)?"":w0;je.worry=w;m("q1").value=w;if(xw2)xw2.textContent=xw.value.length;xw.classList.toggle("etc-on",!!w);upd();};
   xw.oninput=sync;
   const xe2=m("xetc");if(xe2)xe2.oninput=()=>{je.etc=xe2.value.trim();};
   xw.onkeydown=ev=>{"Enter"!==ev.key||ev.isComposing||Le()};
@@ -3493,7 +3499,7 @@ v(){
   setStep(1);
  },
  v(){
-  const T=QST[G],w=(m("xw").value||"").trim();
+  const T=QST[G],w1=(m("xw").value||"").trim();let w=w1;try{const z=WQ.read(w1);if(w1&&z.type==="out"&&z.out!=="short"&&z.out!=="two")w=""}catch(e){}
   m("q1").value=w;je.worry=w;
   if(je.s&&je.stk==="etc"){const xt2=((m("xetc")&&m("xetc").value)||"").trim();if(!xt2)return "지금 상황을 한 줄로 적어 주세요.";m("etc").value=xt2;je.etc=xt2;}
   const sel=je.s?T.st.find(z=>z.k===je.stk):null,o=sel||T.st[0];

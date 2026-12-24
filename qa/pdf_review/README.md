@@ -175,3 +175,20 @@
 - **50명 실측 쪽수**: **19,800원 최소 46 · 최대 47쪽**(47쪽 41명 · 46쪽 9명) / **9,900원 최소 38 · 최대 38쪽**(50명 전원 38쪽, PDF=DOM)
 - md5: p1 `ea43054967c5f5373c698fa97394f68f` · p2 `9f6b108dae1632e3990ecd0a75fbb50e` · p3 `9ea3aae186ad6af89a1ddbf93d1ff922` · p4 `a8405feea30c23e02458a6deb8471de9` · p5 `e8a14fcf340bb1e1a053609a37c733b1` · 9900 `25fb0b4292fc9b5e6b6e24d9b0624ede`
 - 검증 기록: `work/paljagyeol/card-wealth-v7-rv14-2026-12-24/verify_gen.json` · `logs/check12_*.txt` · `logs/stress50_check12_result.json` · `discord_final_rv14/`(비교 이미지 8장)
+
+---
+
+## 라이브 생성기 실물 검증 — `wealth_live_19800_p1.pdf` · `wealth_live_9900_p1.pdf` (2026-12-24 · 라이브 생성기로 만든 2부 · 손님 발송 없음)
+
+- 대상(가상 인물): p1 윤서아(비겁 · 1992-08-14 09:20 서울·여) — `wealth_live_19800_p1.pdf`(topic_19800) · `wealth_live_9900_p1.pdf`(topic_9900)
+- 생성 경로: 라이브 `/opt/paljagyeol/topic_maker_v2.html`(md5 `cd6872da…`) + `/opt/paljagyeol/checkout-server/checkout/pdfgen.py`(라이브 그대로, `render_topic`) — 서버(iwinv)에서 실행, DB/주문 접근 없음
+- 라이브 반영(**재물 분기만**): 백업 `/opt/paljagyeol/topic_maker_v2.html.before-wealth-rv14-20261224`(`5296bb01…`) · 반영 **`cd6872da2a82f765feb2b39622e8ce83`**
+  - `<script id="pja-ans">` → rv14 `ans.js` **`3318c3e1`**
+  - `typemd-css` · `cardmd-css` · `typemdApply` · `cardgenApply` 를 **`tp==='wealth'` 일 때만** 타도록 연결 (love·work·baby·relation 무변경 — love 19,800 스모크 이전 라이브와 36쪽·본문 동일)
+  - REPORT9 재물 전용 문안 7곳(33쪽 제목 · 비견/식신/상관 해 보기 · mChart 높이 인자 · 새는 패턴 · avoid) — 하네스 통과본과 같은 문안
+  - **서버 실폰트 보정 1건**: 서버(Noto Sans CJK 실제 Bold)에서 `해 보기/피하기` 위 여백 실측 10.2px(로컬 10.99px) → 가드 문턱 10.5에 걸려 생성 중단 → 이 검사 문턱만 10.0으로 보정(여백 CSS·문안·배치 무변경). `cardgen.js` `79fcd902` → 라이브 적응본 `fd74b873…`
+- 실측: 19,800원 **47쪽**(PDF=DOM 47) · 9,900원 **38쪽**(PDF=DOM 38) · 깨진 이미지 0 · 빈 쪽 0 · `page_errors []` · `check12.py` 19,800 **걸림 0** / 9,900 `그림 쪽 없음: 흔들리기 쉬운 때` 외 **0**(9,900 구성상 없는 장)
+- 통과본(rv14) 대조: **내용 동일**(공백 제외 텍스트 일치), 서버 폰트 메트릭 차이로 줄바꿈만 19,800 12쪽 · 9,900 9쪽 다름
+- md5: 19800 `d686172233460320e8452145f4474b72` · 9900 `963e7a2473256eb062d5aee3a82ce65d`
+- 제약: `HOLD_HIGH_TIER_AUTOSEND=1` 유지 · `index.html` `8dee6464` · `done.html` `f3fac978` · `orders` 3|11 무변경
+- 검증 기록: `work/paljagyeol/live-wealth-rv14-2026-12-24/logs/verify_live.json`

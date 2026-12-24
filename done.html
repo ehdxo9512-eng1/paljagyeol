@@ -123,9 +123,9 @@ footer{margin-top:26px;text-align:center}
 
 <ul class="info">
 <li><b>보낸 사람:</b> 팔자결 (<a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>)</li>
-<li><b>보통 1~3분 안에</b> 도착해요. <span class="sub">9,900원·19,800원 리포트는 한 권씩 직접 확인한 뒤 보내 드려서 조금 더 걸려요. 다시 보기 링크는 30일 동안 열려요.</span></li>
+<li><span id="etaNormal"><b>보통 1~3분 안에</b> 도착해요. <span class="sub">9,900원·19,800원 리포트는 한 권씩 직접 확인한 뒤 보내 드려서 조금 더 걸려요. 다시 보기 링크는 30일 동안 열려요.</span></span><span id="etaHold" hidden><b>확인이 끝나면 이메일로 보내 드려요.</b> <span class="sub">한 권씩 직접 확인한 뒤 보내 드려서 조금 더 걸려요. 다시 보기 링크는 30일 동안 열려요.</span></span></li>
 <li>안 보이면 <b>스팸함·프로모션함</b>도 한번 확인해 주세요.</li>
-<li><b>10분 지나도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 바로 알려 주세요!</li>
+<li><span id="helpNormal"><b>10분 지나도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 바로 알려 주세요!</span><span id="helpHold" hidden><b>확인이 끝나고도 안 오면</b> <a class="tel" href="tel:050848045681">0508-4804-5681</a><br><a class="mail" href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 알려 주세요.</span></li>
 </ul>
 <p class="refund">24시간 안에 못 받으셨다면 전액 환불해 드려요.</p>
 <a class="cta" href="https://paljagyeol.com/">첫 화면으로 가기</a>
@@ -150,9 +150,15 @@ footer{margin-top:26px;text-align:center}
  var BOX=document.getElementById("lookup"), FORM=document.getElementById("lkForm"), CODE=document.getElementById("lkCode"),
      GO=document.getElementById("lkGo"), MSG=document.getElementById("lkMsg"), RES=document.getElementById("lkRes"),
      OPEN=document.getElementById("lkOpen"), MAIL=document.getElementById("lkMail"),
-     HOLD=document.getElementById("holdBox"), LEAD=document.getElementById("doneLead");
+     HOLD=document.getElementById("holdBox"), LEAD=document.getElementById("doneLead"),
+     ETA_N=document.getElementById("etaNormal"), ETA_H=document.getElementById("etaHold"),
+     HELP_N=document.getElementById("helpNormal"), HELP_H=document.getElementById("helpHold");
  if(!BOX||!FORM||!CODE)return;
- function showHold(on){ if(HOLD) HOLD.hidden=!on; }
+ function showHold(on){
+  if(HOLD) HOLD.hidden=!on;
+  if(ETA_N) ETA_N.hidden=on; if(ETA_H) ETA_H.hidden=!on;
+  if(HELP_N) HELP_N.hidden=on; if(HELP_H) HELP_H.hidden=!on;
+ }
  var ST={code:"",busy:false,timer:0,deadline:0,state:"idle",seq:0};
  var POLL_MS=3000, POLL_MAX_MS=60000;
 

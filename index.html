@@ -5767,7 +5767,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
   window.addEventListener('hashchange',function(){pjApplyHash(false);});
   document.addEventListener('click',function(ev){
     var b=ev.target&&ev.target.closest?ev.target.closest('[data-ovl]'):null;
-    if(b){ev.preventDefault();var _md=b.getAttribute('data-ovl');openOv(_md);if(_md==='newyear'){try{if(location.hash!=='#newyear')history.pushState(null,'','#newyear');}catch(e){}}}
+    if(b){ev.preventDefault();var _md=b.getAttribute('data-ovl');openOv(_md);if(_md==='newyear'){try{if(location.hash!=='#newyear')history.pushState({pj:((history.state&&history.state.pj)||0)+1},'','#newyear');}catch(e){}}}
   });
 })();
 
@@ -5942,43 +5942,44 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 
 <!-- 폰 뒤로 가기: 사이트를 나가지 않고 한 단계 앞으로. 약관은 새 창으로 -->
 <style>
-#bkmsg{position:fixed;left:50%;bottom:190px;z-index:9998;width:max-content;max-width:calc(100% - 40px);transform:translate(-50%,8px);padding:12px 18px;border:1px solid #f4cd8880;border-radius:14px;background:#10182f;color:#fff;font-size:14px;line-height:1.5;text-align:center;word-break:keep-all;box-shadow:0 14px 34px #000b;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s;pointer-events:none}
-#bkmsg.on{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .2s,transform .2s}
 </style>
-<div id="bkmsg" role="status" aria-live="polite"></div>
 <script>
 (function(){
  try{history.scrollRestoration="manual"}catch(e){}
- var $=function(i){return document.getElementById(i)},last=0,tm=0;
+ var $=function(i){return document.getElementById(i)};
  function shown(e){return !!(e&&!e.hidden&&e.getClientRects().length)}
  function where(){
+  if($("pjask"))return"ask";
   if(shown($("pjcons")))return"cons";
   if(shown($("pjDraft")))return"draft";
   if(document.querySelector(".samp-lb"))return"lb";
   if(shown($("ov")))return"ov";
   if(shown($("result")))return"result";
   var a=$("app");return a&&!a.hidden&&!a.classList.contains("landing")?"step":""}
- function arm(){if(where()&&!(history.state&&history.state.pj))history.pushState({pj:1},"")}
- function say(t){var m=$("bkmsg");m.textContent=t;m.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){m.classList.remove("on")},2600)}
- addEventListener("popstate",function(e){
-  if(e.state&&e.state.pj)return;
-  var w=where();
-  if(w==="cons")$("pjcNo").click();
+ /* 깊이: 처음 화면 0, 고민·풀이 1, 그 위에 뜬 창 +1. 누르는 순간에 쌓아야 카톡 같은 앱 안 화면에서도 뒤로 가기가 먹는다 */
+ function base(){return shown($("result"))||(!$("app").hidden&&!$("app").classList.contains("landing"))?1:0}
+ function lvl(){var w=where();return base()+(/^(ask|cons|draft|lb|ov)$/.test(w)?1:0)}
+ function cur(){return (history.state&&history.state.pj)||0}
+ function arm(){try{for(var c=cur(),w=lvl();c<w;)history.pushState({pj:++c},"")}catch(e){}}
+ function shut(w){
+  if(w==="ask")$("pjask").querySelector(".x").click();
+  else if(w==="cons")$("pjcNo").click();
   else if(w==="draft")$("pjdX").click();
   else if(w==="lb")document.querySelector(".samp-lbx").click();
   else if(w==="ov")$("ovBk").click();
   else if(w==="step")$("bk").click();
-  else if(w==="result"){
-   if(Date.now()-last<2600){last=0;$("bkmsg").classList.remove("on");$("re").click()}
-   else{last=Date.now();say("한 번 더 누르면 처음 화면으로 가요. 보던 풀이는 이어서 볼 수 있어요.")}}
-  setTimeout(arm,60)});
- document.addEventListener("click",function(){[80,600,1600].forEach(function(t){setTimeout(arm,t)})});
- setInterval(arm,1500);
+  else if(w==="result")$("re").click()}
+ try{if(!history.state)history.replaceState({pj:0},"")}catch(e){}
+ addEventListener("popstate",function(e){
+  TT.forEach(clearTimeout);
+  if(!e.state){try{history.replaceState({pj:0},"")}catch(x){}return}
+  var n=e.state.pj||0,k=0;
+  if(lvl()<=n){history.back();return}
+  while(lvl()>n&&k++<5)shut(where())});
+ var TT=[];window.__pjArm=arm;document.addEventListener("click",function(e){if(e.isTrusted)arm()});addEventListener("click",function(e){if(!e.isTrusted)return;TT.forEach(clearTimeout);TT=[0,80,600,1600,3600].map(function(t){return setTimeout(arm,t)})},true);
  function out(){[].forEach.call(document.querySelectorAll('a[href$="terms.html"],a[href$="privacy.html"],a[href$="refund.html"]'),function(a){a.target="_blank";a.rel="noopener"})}
  out();document.addEventListener("click",out,true);
 })();
-</script>
-
 </script>
 <!-- fix84: 풀이 번호 — 결제 버튼에서 입력값을 서버에 24시간 임시 보관하고 8자리 번호 자동 복사 (2026-12-23) -->
 <!-- fix85: 시트 문구 3건(결제창에서 · 중복 복사줄 삭제 · 래피드 영수증 '콘텐츠 열기' 대신 '팔자결' 이메일 링크 안내) + 푸터 보관 안내 (2026-12-23) -->
@@ -6473,7 +6474,7 @@ if(typeof module!=='undefined')module.exports=ANS;
  function birth(){if(!$("xy"))return null;var on=function(q,t){var b=[].filter.call(document.querySelectorAll(q),function(b){return b.getAttribute("aria-pressed")==="true"})[0];return b?(t?b.dataset[t]:b.textContent.trim()):""};
   return{y:$("xy").value,mo:$("xm").value,d:$("xd").value,t:$("xti").value,name:$("xn").value,cal:on("#xc button"),leap:$("xk").checked,unk:$("xu").checked,sex:on("#xs button"),lik:on("#xi button","v"),city:$("xp").value,citytxt:$("xpq").value}}
  function tick(){
-  if(busy)return;var o=load();
+  if(busy)return;var o=load(),land=$("app").classList.contains("landing")&&!$("app").hidden&&!!$("xy")&&!shown($("result")),came=land&&!was;was=land;
   if(shown($("result"))&&T[P.g()]&&$("sta").value!==""){
    var s={v:grab(),je:plain(P.je()),pb:plain(window.__prevBirth),ps:plain(window.__pjState)},g=P.g(),k=g+JSON.stringify(s);
    if(k!==last){last=k;delete o.r[g];o.r[g]=s;o.d=null;save(o)}
@@ -6482,8 +6483,9 @@ if(typeof module!=='undefined')module.exports=ANS;
    var c=document.querySelector('#nyCal [aria-pressed="true"]'),y={cal:c?c.dataset.v:"sol",y:$("nyY").value,m:$("nyM").value,d:$("nyD").value,t:$("nyTi").value,u:$("nyU").checked,l:$("nyLeap").checked},h="ny"+JSON.stringify(y);
    if(h!==last){last=h;delete o.r.ny;o.r.ny=y;save(o)}
    return}
-  if($("app").classList.contains("landing")&&!$("app").hidden&&$("xy")&&!shown($("ov"))){
-   var b=birth();if(b.y||b.mo||b.d||b.name){var d={g:P.g(),b:b},j=JSON.stringify(d);if(j!==last){last=j;o.d=d;save(o)}}
+  if(came&&keep){var b0=birth();if(!b0.y&&!b0.mo&&!b0.d&&!b0.name){fill({g:P.g(),b:keep});return}}
+  if(land&&!shown($("ov"))){
+   var b=birth();if(b.y||b.mo||b.d||b.name)keep=b;if(b.y||b.mo||b.d||b.name){var d={g:P.g(),b:b},j=JSON.stringify(d);if(j!==last){last=j;o.d=d;save(o)}}
    card(o)}
   else{var f=$("pjfly");if(f)f.hidden=true}
  }
@@ -6494,8 +6496,8 @@ if(typeof module!=='undefined')module.exports=ANS;
   if(ks.length)ks.forEach(function(k){add(T[k],function(){k==="ny"?openNy():openR(k)})});else add("불러오기",function(){fill(load().d);$("step").scrollIntoView()});
   add("지우기",function(){try{sessionStorage.removeItem(KEY)}catch(e){}last="";window.__prevBirth=null;drop()},"x");
   w.appendChild(p);w.appendChild(r);return w}
- var ASK=null,asked=0,pass=false;
- function forget(){var o=load();o.d=null;save(o);last="";window.__prevBirth=null;var p=$("xprev");if(p)p.hidden=true}
+ var ASK=null,asked=0,pass=false,keep=null,was=true;
+ function forget(){keep=null;var o=load();o.d=null;save(o);last="";window.__prevBirth=null;var p=$("xprev");if(p)p.hidden=true}
  function near(){var e=$("xy"),b=e&&e.getBoundingClientRect();return b&&b.top<innerHeight*.8&&b.bottom>0}
  function ask(h,t,a,fa,b,fb,fx){
   if(ASK)ASK.remove();var w=ASK=document.createElement("div"),from=document.activeElement,mk=function(g,c,x){var e=document.createElement(g);if(c)e.className=c;if(x)e.textContent=x;return e};
@@ -6504,7 +6506,7 @@ if(typeof module!=='undefined')module.exports=ANS;
   function end(g){return function(){w.remove();ASK=null;if(from&&from.isConnected)try{from.focus({preventScroll:true})}catch(e){}if(g)g()}}
   x.onclick=end(fx);A.onclick=end(fa);B.onclick=end(fb);w.onclick=function(e){if(e.target===w)x.onclick()};
   w.onkeydown=function(e){if(e.key==="Escape"){e.stopPropagation();x.onclick()}if(e.key==="Tab"){var L=[A,B,x],n=L.indexOf(document.activeElement);e.preventDefault();L[(n+(e.shiftKey?2:1))%3].focus()}};
-  [x,H,mk("p","",t),A,B].forEach(function(e){i.appendChild(e)});w.appendChild(i);document.body.appendChild(w);A.focus({preventScroll:true})}
+  [x,H,mk("p","",t),A,B].forEach(function(e){i.appendChild(e)});w.appendChild(i);document.body.appendChild(w);if(window.__pjArm&&navigator.userActivation&&navigator.userActivation.isActive)window.__pjArm();A.focus({preventScroll:true})}
  /* 주제를 바꾸면 적은 정보가 지워지므로 먼저 묻는다 */
  document.addEventListener("click",function(e){
   var t=e.target.closest&&e.target.closest("#xtp button[data-t]");if(!t||t.disabled||pass||busy||t.dataset.t===P.g())return;
@@ -6512,7 +6514,7 @@ if(typeof module!=='undefined')module.exports=ANS;
   e.preventDefault();e.stopImmediatePropagation();var k=t.dataset.t,N=T[k];
   function go(){var q=document.querySelector('#xtp button[data-t="'+k+'"]');pass=true;try{q.click()}finally{pass=false}}
   ask("‘"+N+"’로 바꿀까요?",typed?"새로 적으면 지금 정보가 지워져요. 이름, 생년월일, 시각, 도시, 성별을 그대로 가져갈 수 있어요.":"앞에서 적으신 생년월일, 시각, 도시, 성별을 그대로 쓸 수 있어요.","적은 정보 그대로 가져가기",function(){
-   if(typed){pass=true;try{fill({g:k,b:b})}finally{pass=false}}else{go();var p=$("xprev");if(p)p.click()}asked=1},"새로 적기",function(){go();forget();asked=1})
+   if(typed){pass=true;try{fill({g:k,b:b})}finally{pass=false}}else if(keep){pass=true;try{fill({g:k,b:keep})}finally{pass=false}}else{go();var p=$("xprev");if(p)p.click()}asked=1},"새로 적기",function(){go();forget();asked=1})
  },true);
  function drop(){["pjback","pjfly"].forEach(function(i){var e=$(i);if(e)e.remove()})}
  function card(o){
@@ -6561,6 +6563,7 @@ if(typeof module!=='undefined')module.exports=ANS;
   busy=false;drop()
  }
  setInterval(tick,500);
+ document.addEventListener("click",function(){[0,60].forEach(function(t){setTimeout(tick,t)})});addEventListener("popstate",function(){setTimeout(tick,30)});
  addEventListener("pagehide",tick);document.addEventListener("visibilitychange",tick);
 })();
 </script>

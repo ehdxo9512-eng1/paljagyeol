@@ -1,0 +1,58 @@
+{
+ "id": "love_19800",
+ "ok": true,
+ "out": "love_19800.pdf",
+ "html_md5": "592b5cf6",
+ "pages": 41,
+ "dom_pages": 41,
+ "expected_pages": 41,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "deep_guard": {
+  "guard": {
+   "topic": "love",
+   "deep": 11,
+   "deepDom": 11,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 3,
+   "ansDom": 3,
+   "baseDom": 13,
+   "daysDom": 1,
+   "total": 41
+  },
+  "trim": null,
+  "over": [],
+  "over_pages": [],
+  "five_tie": 0
+ },
+ "bytes": 2664952,
+ "md5": "032516ca95bb19cfd36880315db56264",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  6,
+  8,
+  12,
+  34,
+  35
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 0,
+ "trimmed_deep_kept": null,
+ "trimmed_base_kept": null,
+ "trimmed": null,
+ "guard_over": [],
+ "five_tie": 0,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px | 38쪽 1번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 2번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 3번 카드: 위·아래 여백 10.0/10.0 <",
+  "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px | 38쪽 1번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 2번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 3번 카드: 위·아래 여백 10.0/10.0 <"
+ ],
+ "cardmd_wait_ms": 3,
+ "build_ms": 7060,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 9.6
+}

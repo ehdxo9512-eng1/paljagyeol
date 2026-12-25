@@ -1,0 +1,1169 @@
+{
+ "pdfs": {
+  "love_19800.pdf": {
+   "pages": 41,
+   "res_ok": true,
+   "expected_pages": 41,
+   "dom_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    6,
+    8,
+    12,
+    34,
+    35
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "재성"
+   ],
+   "dom_count": 5,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 24,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "kkadak_pdf": 0,
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 37,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 겁재로 들어와요"
+    },
+    {
+     "page": 38,
+     "line": "2027년 1월 5일~2월 3일에는 辛(신)이 정인으로 들어와요"
+    },
+    {
+     "page": 39,
+     "line": "2027년 6월 6일~7월 6일에는 丙(병)이 편재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "love_9900.pdf": {
+   "pages": 33,
+   "res_ok": true,
+   "expected_pages": 33,
+   "dom_pages": 33,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    6,
+    8,
+    12
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [],
+   "dom_count": 3,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 17,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "kkadak_pdf": 0,
+   "trim": {
+    "deepKept": 7,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [
+    {
+     "page": 31,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 겁재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 19
+  },
+  "relation_19800.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    14,
+    32
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 6,
+   "imgs_ok": 6,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "식상"
+   ],
+   "dom_count": 6,
+   "low_count": 3,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 22,
+   "pn_bad": 0,
+   "five_year_pages": [
+    27,
+    28,
+    29
+   ],
+   "five_year_graph_pages": [
+    27
+   ],
+   "kkadak_pdf": 0,
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 34,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    },
+    {
+     "page": 35,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 정재로 들어와요"
+    },
+    {
+     "page": 36,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    }
+   ],
+   "five_tie_line": true,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 1,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "relation_9900.pdf": {
+   "pages": 32,
+   "res_ok": true,
+   "expected_pages": 32,
+   "dom_pages": 32,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    12
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "식상"
+   ],
+   "dom_count": 4,
+   "low_count": 1,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 16,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "kkadak_pdf": 0,
+   "trim": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 9
+   },
+   "when_body_lines": [
+    {
+     "page": 30,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    }
+   ],
+   "five_tie_line": true,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 1,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 20
+  },
+  "wealth_19800.pdf": {
+   "pages": 44,
+   "res_ok": true,
+   "expected_pages": 44,
+   "dom_pages": 44,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    18,
+    37
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 8,
+   "imgs_ok": 8,
+   "bad_imgs": [],
+   "fonts": 7,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 9,
+   "low_count": 3,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 25,
+   "pn_bad": 0,
+   "five_year_pages": [
+    32,
+    33,
+    34
+   ],
+   "five_year_graph_pages": [
+    32
+   ],
+   "kkadak_pdf": 0,
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 41,
+     "line": "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 정인으로 들어와요"
+    },
+    {
+     "page": 42,
+     "line": "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 정인으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 29
+  },
+  "wealth_9900.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    16
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 7,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 7,
+   "low_count": 1,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 19,
+   "pn_bad": 0,
+   "five_year_pages": [
+    30,
+    31,
+    32
+   ],
+   "five_year_graph_pages": [
+    30
+   ],
+   "kkadak_pdf": 0,
+   "trim": {
+    "deepKept": 12,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 24
+  },
+  "work_19800.pdf": {
+   "pages": 41,
+   "res_ok": true,
+   "expected_pages": 41,
+   "dom_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    1,
+    6,
+    9,
+    16,
+    34,
+    35,
+    41
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "인성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 5,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 25,
+   "pn_bad": 0,
+   "five_year_pages": [
+    29,
+    30,
+    31
+   ],
+   "five_year_graph_pages": [
+    29
+   ],
+   "kkadak_pdf": 0,
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 37,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    },
+    {
+     "page": 38,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    },
+    {
+     "page": 39,
+     "line": "2027년 11월 8일~12월 6일에는 辛(신)이 정재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "work_9900.pdf": {
+   "pages": 31,
+   "res_ok": true,
+   "expected_pages": 31,
+   "dom_pages": 31,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    1,
+    6,
+    31
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 3,
+   "imgs_ok": 3,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "인성"
+   ],
+   "low_set": [],
+   "dom_count": 3,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 15,
+   "pn_bad": 0,
+   "five_year_pages": [
+    24,
+    25,
+    26
+   ],
+   "five_year_graph_pages": [
+    24
+   ],
+   "kkadak_pdf": 0,
+   "trim": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 8
+   },
+   "when_body_lines": [
+    {
+     "page": 29,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 20
+  }
+ },
+ "probe": {
+  "baby_p1": {
+   "pages": 40,
+   "dom": "인성",
+   "low": "비겁",
+   "mostEl": "목",
+   "lowEl": "화",
+   "pageerrors": []
+  },
+  "love": {
+   "pages": 41,
+   "dom": "관성",
+   "low": "재성",
+   "mostEl": "토",
+   "lowEl": "화",
+   "pageerrors": []
+  },
+  "relation": {
+   "pages": 38,
+   "dom": "관성",
+   "low": "식상",
+   "mostEl": "목",
+   "lowEl": "금",
+   "pageerrors": []
+  },
+  "wealth": {
+   "pages": 44,
+   "dom": "관성",
+   "low": "비겁",
+   "mostEl": "토",
+   "lowEl": "수",
+   "pageerrors": []
+  },
+  "work": {
+   "pages": 41,
+   "dom": "인성",
+   "low": "비겁",
+   "mostEl": "목",
+   "lowEl": "화",
+   "pageerrors": []
+  }
+ },
+ "when": {
+  "baby_p1": [
+   {
+    "ask": "아이 소식은 언제쯤",
+    "when": {
+     "d": "2027년 8월 8일~9월 7일",
+     "s": "戊"
+    },
+    "dom": "아기"
+   },
+   {
+    "ask": "마음 편히 준비하려면",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "그밖"
+   },
+   {
+    "ask": "아이와 나는 어떤 결일까요",
+    "when": {
+     "d": "2027년 8월 8일~9월 7일",
+     "s": "戊"
+    },
+    "dom": "아기"
+   }
+  ],
+  "love": [
+   {
+    "ask": "제 인연은 언제쯤 나타나나요?",
+    "when": {
+     "d": "2027년 3월 6일~4월 4일",
+     "s": "癸"
+    },
+    "dom": "만남"
+   },
+   {
+    "ask": "먼저 연락해도 괜찮을까요?",
+    "when": {
+     "d": "2027년 1월 5일~2월 3일",
+     "s": "辛"
+    },
+    "dom": "연락"
+   },
+   {
+    "ask": "좋아하는 사람에게 고백해도 될까요?",
+    "when": {
+     "d": "2027년 6월 6일~7월 6일",
+     "s": "丙"
+    },
+    "dom": "고백"
+   }
+  ],
+  "relation": [
+   {
+    "ask": "팀장이 저만 미워해요",
+    "when": {
+     "d": "2027년 5월 6일~6월 5일",
+     "s": "乙"
+    },
+    "dom": "직장"
+   },
+   {
+    "ask": "도와줄 사람은 언제 나타날까요",
+    "when": {
+     "d": "2027년 3월 6일~4월 4일",
+     "s": "癸"
+    },
+    "dom": "그밖"
+   },
+   {
+    "ask": "이직해서 사람 관계가 걱정돼요",
+    "when": {
+     "d": "2027년 5월 6일~6월 5일",
+     "s": "乙"
+    },
+    "dom": "이직"
+   }
+  ],
+  "wealth": [
+   {
+    "ask": "시어머니가 자꾸 연락 없이 와요",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "가족"
+   },
+   {
+    "ask": "강아지 키워도 될까요",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "그밖"
+   }
+  ],
+  "work": [
+   {
+    "ask": "계속 떨어져서 지쳤어요 어떻게 할까요",
+    "when": {
+     "d": "2027년 2월 4일~3월 5일",
+     "s": "壬"
+    },
+    "dom": "그밖"
+   },
+   {
+    "ask": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+    "when": {
+     "d": "2027년 2월 4일~3월 5일",
+     "s": "壬"
+    },
+    "dom": "합격"
+   },
+   {
+    "ask": "취업은 언제쯤 될까요",
+    "when": {
+     "d": "2027년 11월 8일~12월 6일",
+     "s": "辛"
+    },
+    "dom": "합격"
+   }
+  ]
+ },
+ "dpg": {
+  "baby_p1": {
+   "total_dpg_pages": 18,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 40
+  },
+  "love": {
+   "total_dpg_pages": 18,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 41
+  },
+  "relation": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 38
+  },
+  "wealth": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 44
+  },
+  "work": {
+   "total_dpg_pages": 18,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 41
+  }
+ },
+ "five_year_9900": {},
+ "summary": {
+  "pdf_count": 8,
+  "all_guard_pass": true,
+  "phone_danger_total": 0,
+  "luminosity_total": 0,
+  "smask_total": 16,
+  "domlow_conflicts": 0,
+  "toc_bad_total": 0,
+  "pn_bad_total": 0,
+  "page_errors_total": 0,
+  "console_errors_total": 0,
+  "dpg_month_bad_total": 0,
+  "dpg_month_pages_total": 60,
+  "dpg_old_mo_rows": 0,
+  "when_body_lines_total": 14,
+  "five_year_9900_ok": true,
+  "over_not_empty_total": 0,
+  "ans_go_default_total": 0,
+  "ans_no_default_total": 0,
+  "five_tie_pdfs": [
+   "relation_19800.pdf",
+   "relation_9900.pdf"
+  ],
+  "kkadak_pdf_total": 0,
+  "d25_days_ok": true,
+  "d25_days_pdfs": [
+   "baby_p1",
+   "love",
+   "work"
+  ],
+  "d25_cap_n": 17,
+  "d25_cap_ok": true,
+  "d25_fit_over": 0,
+  "d25_err_total": 0
+ },
+ "d25": {
+  "baby_p1": {
+   "days": {
+    "topic": "baby",
+    "found": true,
+    "opt": {
+     "from": "2026-12-25",
+     "to": "2027-01-04",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 1,
+    "ok": true,
+    "miss": []
+   },
+   "cap": [],
+   "fit": [],
+   "err": null,
+   "cap_ok": true,
+   "cap_n": 0
+  },
+  "love": {
+   "days": {
+    "topic": "love",
+    "found": true,
+    "opt": {
+     "from": "2027-03-06",
+     "to": "2027-04-04",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 2,
+    "ok": true,
+    "miss": []
+   },
+   "cap": [
+    {
+     "key": "방위",
+     "title": "방위 지도",
+     "mode": "boxes",
+     "ok": true,
+     "text": "土이 방향으로 본 이유인연의 별 흙은 가운데 기운이에요壬(임)을 가진 나에게 흙 기운이 관성이에요. 그래서 그 기운이 모이는 쪽을 골랐어요.이렇게 해 봐요밥집, 시장, 오래된 동네부터 가 봐요時이때 움직여요해 질 무렵에 흙 기운이 가장 세져요다섯 기운은 하루에도 차례로 돌아요.이렇게 해 봐요해 질 무렵 약속을 먼저 골라요卯멀면 이쪽도 좋아요집에서 동쪽 동네도 어울려요卯(묘)는 내 배우자 자리 戌(술)과 짝을 이루는 글자이고, 방향으로는 동쪽이에요.이렇게 해 봐요집에서 동쪽 한 시간 안쪽을 봐요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "흔들",
+     "title": "흔들리기 쉬운 때",
+     "mode": "boxes",
+     "ok": true,
+     "text": "辰해마다 4월 5일쯤부터 한 달두 사람 사이의 약속이 바뀌기 쉬워요辰(진)은 내 배우자 자리 戌(술)과 부딪치는 글자예요(충). 나에게는 편관이라 책임과 규칙 때문에 와요.이렇게 해 봐요크게 정할 일은 이달을 비켜 잡아요官내가 흔들리는 모양싫어도 맞춰 주다 지쳐요가장 센 기운이 관성이에요. 책임지는 힘이 센 사주예요.이렇게 해 봐요싫은 것 하나를 웃으며 말해 봐요卯해마다 3월 6일쯤부터 한 달서운했던 말이 자연스럽게 풀려요卯(묘)는 내 배우자 자리 戌(술)과 짝을 이루는 글자예요(육합).이렇게 해 봐요미뤄 둔 이야기를 이달에 꺼내요👍 꼭 해 보세요3월에 할 일 미리 적기✋ 이건 멈추세요4월에 큰일을 급히 정하기",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "쉼",
+     "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+     "mode": "boxes",
+     "ok": true,
+     "text": "子2026년 12월 25일~2027년 1월 4일걱정이 꼬리를 무는 달이에요庚(경)은 나에게 편인이에요. 子(자)는 겁재이라 받쳐 주는 힘이 옅어요.이렇게 해 봐요답장이 늦은 이유를 물어봐요辰2027년 4월 5일~5월 5일마음이 느슨해지는 달이에요甲(갑)은 나에게 식신이에요. 辰(진)이 내 배우자 자리 戌(술)과 부딪쳐요(충).이렇게 해 봐요늦더라도 약속은 지켜요晴비가 그치면1월 5일, 5월 6일에 다시 시작해요사주의 달은 1일이 아니라 절기로 나눠요. 이날 글자가 바뀌어요.이렇게 해 봐요미뤄 둔 일을 하루에 하나씩 꺼내요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": {
+      "rest": [
+       {
+        "s": "庚",
+        "b": "子",
+        "when": "2026년 12월 25일~2027년 1월 4일"
+       },
+       {
+        "s": "甲",
+        "b": "辰",
+        "when": "2027년 4월 5일~5월 5일"
+       }
+      ],
+      "next": "1월 5일, 5월 6일"
+     }
+    },
+    {
+     "key": "장면",
+     "title": "그때 조심할 장면",
+     "mode": "lines",
+     "ok": true,
+     "text": "가장 센 관성이 넘칠 때, 참다가 말없이 나가는 장면이럴 때 멈춰요괜찮다는 말이 하루에 세 번 넘을 때이럴 때도 멈춰요상대 기분에 내 하루를 맞출 때옅은 재성매듭짓는 힘이 약해요. 끝낼 때를 정해 둬요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": null
+    }
+   ],
+   "fit": [
+    {
+     "title": "방위 지도",
+     "h0": 170,
+     "h1": 170,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null,
+   "cap_ok": true,
+   "cap_n": 4
+  },
+  "relation": {
+   "days": {},
+   "cap": [
+    {
+     "key": "흔들",
+     "title": "부딪히기 쉬운 때",
+     "mode": "boxes",
+     "ok": true,
+     "text": "辰해마다 4월 5일쯤부터 한 달가까운 사람과 말이 엇갈리기 쉬워요辰(진)은 내 가까운 사람의 자리 戌(술)과 부딪치는 글자예요(충). 나에게는 비견이라 사람과 몫 때문에 와요.이렇게 해 봐요따지는 이야기는 이달을 비켜 가요官내가 흔들리는 모양어려운 부탁을 다 받아 줘요가장 센 기운이 관성이에요. 책임지는 힘이 센 사주예요.이렇게 해 봐요들어줄 부탁의 수를 정해 둬요卯해마다 3월 6일쯤부터 한 달멀어졌던 사람과 다시 이어져요卯(묘)는 내 가까운 사람의 자리 戌(술)과 짝을 이루는 글자예요(육합).이렇게 해 봐요안부를 이달에 먼저 전해요👍 꼭 해 보세요3월에 할 일 미리 적기✋ 이건 멈추세요4월에 큰일을 급히 정하기",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "쉼",
+     "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+     "mode": "boxes",
+     "ok": true,
+     "text": "丑2027년 1월 5일~2월 3일말이 앞서는 달이에요辛(신)은 나에게 상관이에요. 丑(축)이 내 가까운 사람의 자리 戌(술)과 서로 다듬어요(형).이렇게 해 봐요단체방에는 하루 뒤에 써요辰2027년 4월 5일~5월 5일책임이 몰리는 달이에요甲(갑)은 나에게 편관이에요. 辰(진)이 내 가까운 사람의 자리 戌(술)과 부딪쳐요(충).이렇게 해 봐요어려운 부탁은 반만 들어줘요晴비가 그치면2월 4일, 5월 6일에 다시 시작해요사주의 달은 1일이 아니라 절기로 나눠요. 이날 글자가 바뀌어요.이렇게 해 봐요미뤄 둔 일을 하루에 하나씩 꺼내요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": {
+      "rest": [
+       {
+        "s": "辛",
+        "b": "丑",
+        "when": "2027년 1월 5일~2월 3일"
+       },
+       {
+        "s": "甲",
+        "b": "辰",
+        "when": "2027년 4월 5일~5월 5일"
+       }
+      ],
+      "next": "2월 4일, 5월 6일"
+     }
+    }
+   ],
+   "fit": [
+    {
+     "title": "사람들 사이의 내 모습",
+     "h0": 526,
+     "h1": 526,
+     "over": false,
+     "steps": 0
+    },
+    {
+     "title": "귀인 그림",
+     "h0": 526,
+     "h1": 526,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null,
+   "cap_ok": true,
+   "cap_n": 2
+  },
+  "wealth": {
+   "days": {},
+   "cap": [
+    {
+     "key": "그릇",
+     "title": "내 돈의 그릇을 그림으로",
+     "mode": "lines",
+     "ok": true,
+     "text": "가장 센 기운은 관성이에요벌이 자리 未(미) 편관벌이는 어려운 일을 맡을 때 들어와요가장 센 관성책임 돈이 먼저 나가니, 나를 위한 몫부터 떼요돈의 별이 드는 때해마다 5월과 6월에 돈의 글자가 들어와요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": null
+    },
+    {
+     "key": "새는길",
+     "title": "돈이 새는 길과 막는 법",
+     "mode": "boxes",
+     "ok": true,
+     "text": "漏해마다 나눌 일이 드는 때11월과 12월에는 나눠 쓸 일이 많아요나눠 쓰는 글자(비겁)가 들어오는 달이에요. 들어와도 함께 나갈 돈이 따라와요.이렇게 해 봐요이 두 달에는 돈 부탁에 다음 날 답해요官나에게서 새는 모양거절하지 못한 부탁으로 새요내 사주에서 가장 센 기운이 관성이라 그쪽으로 먼저 흘러요.이렇게 해 봐요나를 위한 몫부터 떼요止해마다 모으기 좋은 때5월과 6월에 모으면 남아요돈의 별(재성)이 들어오는 달이에요. 들어온 돈이 눈에 잘 보여요.이렇게 해 봐요이 두 달에 자동 이체를 늘려요👍 꼭 해 보세요5월에 새 통장 만들기✋ 이건 멈추세요11월에 이름 빌려주기",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "살림",
+     "title": "등불 아래 한 해의 살림",
+     "mode": "lines",
+     "ok": true,
+     "text": "올해의 달을 내 사주로 나눠 봤어요힘이 붙는 달 12월, 6월, 11월받을 돈과 새 일 이야기를 이때 꺼내요쉬는 달 1월, 10월큰 결제를 비키고 있는 돈을 살펴요벌이 자리 未(미)의 짝 6월午(오)와 짝을 이루는 때라 거래가 부드러워요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": {
+      "up": [
+       "12월",
+       "6월",
+       "11월"
+      ],
+      "rest": [
+       "1월",
+       "10월"
+      ]
+     }
+    },
+    {
+     "key": "흔들",
+     "title": "흔들리기 쉬운 때",
+     "mode": "boxes",
+     "ok": true,
+     "text": "丑해마다 1월 6일쯤부터 한 달들어올 돈의 날짜가 바뀌기 쉬워요丑(축)은 내 벌이 자리 未(미)와 부딪치는 글자예요(충). 나에게는 편관이라 책임과 규칙 때문에 와요.이렇게 해 봐요큰 결제와 계약은 이달을 비켜 가요官내가 흔들리는 모양책임진다며 남의 빚까지 떠안아요가장 센 기운이 관성이에요. 책임지는 힘이 센 사주예요.이렇게 해 봐요보증과 이름 빌려주기는 끊어요午해마다 6월 6일쯤부터 한 달묶였던 돈과 거래가 풀려요午(오)는 내 벌이 자리 未(미)와 짝을 이루는 글자예요(육합).이렇게 해 봐요받을 돈 이야기를 이달에 꺼내요👍 꼭 해 보세요6월에 할 일 미리 적기✋ 이건 멈추세요1월에 큰일을 급히 정하기",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "쉼",
+     "title": "열두 달 돈의 흐름 · 쉬어 갈 달",
+     "mode": "boxes",
+     "ok": true,
+     "text": "丑2027년 1월 5일~2월 3일걱정이 꼬리를 무는 달이에요辛(신)은 나에게 편인이에요. 丑(축)이 내 벌이 자리 未(미)와 부딪쳐요(충).이렇게 해 봐요비밀 정보라는 말에 돈을 넣지 않아요戌2027년 10월 8일~11월 7일기대다 늦어지는 달이에요庚(경)은 나에게 정인이에요. 戌(술)이 내 벌이 자리 未(미)와 서로 다듬어요(형).이렇게 해 봐요도장은 다 읽고 찍어요晴비가 그치면2월 4일, 11월 8일에 다시 시작해요사주의 달은 1일이 아니라 절기로 나눠요. 이날 글자가 바뀌어요.이렇게 해 봐요미뤄 둔 일을 하루에 하나씩 꺼내요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": {
+      "rest": [
+       {
+        "s": "辛",
+        "b": "丑",
+        "when": "2027년 1월 5일~2월 3일"
+       },
+       {
+        "s": "庚",
+        "b": "戌",
+        "when": "2027년 10월 8일~11월 7일"
+       }
+      ],
+      "next": "2월 4일, 11월 8일"
+     }
+    }
+   ],
+   "fit": [
+    {
+     "title": "내 돈의 그릇을 그림으로",
+     "h0": 390,
+     "h1": 378,
+     "over": false,
+     "steps": 2
+    },
+    {
+     "title": "등불 아래 한 해의 살림",
+     "h0": 350,
+     "h1": 350,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null,
+   "cap_ok": true,
+   "cap_n": 5
+  },
+  "work": {
+   "days": {
+    "topic": "work",
+    "found": true,
+    "opt": {
+     "from": "2027-11-08",
+     "to": "2027-12-06",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 2,
+    "ok": true,
+    "miss": []
+   },
+   "cap": [
+    {
+     "key": "빛",
+     "title": "내가 빛나는 자리",
+     "mode": "lines",
+     "ok": true,
+     "text": "타고난 일터 자리는 卯(묘)예요일터 자리 卯(묘) 정인배우고 돕는 자리에서 빛나요가장 센 인성배운 것과 자격을 앞세워요일의 별 물유통, 무역, 여행, 물과 음료를 다루는 회사가 어울려요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": null
+    },
+    {
+     "key": "방위",
+     "title": "방위 지도",
+     "mode": "boxes",
+     "ok": true,
+     "text": "水이 방향으로 본 이유일의 별 물은 북쪽이에요丙(병)을 가진 나에게 물 기운이 관성이에요. 그래서 그 기운이 모이는 쪽을 골랐어요.이렇게 해 봐요이 지도 안에서 유통, 무역, 여행, 물과 음료를 다루는 회사부터 봐요時이때 움직여요밤에 물 기운이 가장 세져요다섯 기운은 하루에도 차례로 돌아요.이렇게 해 봐요지원서와 메일을 이때 써 둬요戌멀면 이쪽도 좋아요집에서 서쪽 동네도 어울려요戌(술)은 내 일터 자리 卯(묘)와 짝을 이루는 글자이고, 방향으로는 서쪽이에요.이렇게 해 봐요집에서 서쪽 한 시간 안쪽을 봐요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "면접",
+     "title": "면접과 첫인사에서 조심할 점",
+     "mode": "lines",
+     "ok": true,
+     "text": "첫인상은 丙(병)이, 분위기는 乙(을)이 만들어요丙(병) 일간들어서면 자리가 환해져요. 말이 길어지기 쉬워요달 위 乙(을) 정인배우려는 모습이 좋아 보여요. 할 줄 아는 것도 말해요옅은 비겁내 편을 드는 힘이 옅어요. 내가 한 몫을 \"제가\"로 말해요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": null
+    },
+    {
+     "key": "쉼",
+     "title": "열두 달 일의 흐름 · 쉬어 갈 달",
+     "mode": "boxes",
+     "ok": true,
+     "text": "子2026년 12월 25일~2027년 1월 4일약속이 흩어지는 달이에요庚(경)은 나에게 편재이에요. 子(자)가 내 일터 자리 卯(묘)와 서로 다듬어요(형).이렇게 해 봐요새 일은 다음 달로 넘겨요午2027년 6월 6일~7월 6일내 고집이 세지는 달이에요丙(병)은 나에게 비견이에요. 午(오)는 겁재이라 받쳐 주는 힘이 옅어요.이렇게 해 봐요회의에서 끝까지 듣고 말해요晴비가 그치면1월 5일, 7월 7일에 다시 시작해요사주의 달은 1일이 아니라 절기로 나눠요. 이날 글자가 바뀌어요.이렇게 해 봐요미뤄 둔 일을 하루에 하나씩 꺼내요",
+     "boxes": 3,
+     "lines": 0,
+     "q2": {
+      "rest": [
+       {
+        "s": "庚",
+        "b": "子",
+        "when": "2026년 12월 25일~2027년 1월 4일"
+       },
+       {
+        "s": "丙",
+        "b": "午",
+        "when": "2027년 6월 6일~7월 6일"
+       }
+      ],
+      "next": "1월 5일, 7월 7일"
+     }
+    },
+    {
+     "key": "흔들",
+     "title": "일이 흔들리기 쉬운 때",
+     "mode": "boxes",
+     "ok": true,
+     "text": "酉해마다 9월 8일쯤부터 한 달맡은 일이나 자리가 흔들리기 쉬워요酉(유)는 내 일터 자리 卯(묘)와 부딪치는 글자예요(충). 나에게는 정재이라 돈과 약속 때문에 와요.이렇게 해 봐요사표와 큰 계약은 이달을 비켜 가요印내가 흔들리는 모양준비만 늘고 제출이 늦어져요가장 센 기운이 인성이에요. 생각하는 힘이 센 사주예요.이렇게 해 봐요여덟 할이 되면 그대로 내요戌해마다 10월 8일쯤부터 한 달막혔던 일이 사람을 통해 풀려요戌(술)은 내 일터 자리 卯(묘)와 짝을 이루는 글자예요(육합).이렇게 해 봐요부탁과 제안을 이달에 꺼내요👍 꼭 해 보세요10월에 할 일 미리 적기✋ 이건 멈추세요9월에 큰일을 급히 정하기",
+     "boxes": 3,
+     "lines": 0,
+     "q2": null
+    },
+    {
+     "key": "장면",
+     "title": "그때 조심할 장면",
+     "mode": "lines",
+     "ok": true,
+     "text": "가장 센 인성이 넘칠 때, 준비만 하다 문 앞에서 돌아서는 장면이럴 때 멈춰요조금 더 알아보자며 답을 미룰 때이럴 때도 멈춰요아무에게도 묻지 않고 혼자 정할 때옅은 비겁말려 줄 내 편이 적어요. 전화할 한 사람을 정해 둬요",
+     "boxes": 0,
+     "lines": 3,
+     "q2": null
+    }
+   ],
+   "fit": [
+    {
+     "title": "방위 지도",
+     "h0": 170,
+     "h1": 152,
+     "over": false,
+     "steps": 3
+    }
+   ],
+   "err": null,
+   "cap_ok": true,
+   "cap_n": 6
+  }
+ }
+}

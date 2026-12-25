@@ -1,0 +1,915 @@
+{
+ "n": 38,
+ "CARDMD": 38,
+ "rows": [
+  {
+   "i": 1,
+   "cls": "pg cv2",
+   "dpcls": "",
+   "h2": "",
+   "h3": "",
+   "pn": "",
+   "len": 86,
+   "deep": false
+  },
+  {
+   "i": 2,
+   "cls": "pg sum2",
+   "dpcls": "",
+   "h2": "책임지는 결",
+   "h3": "",
+   "pn": "",
+   "len": 575,
+   "deep": false
+  },
+  {
+   "i": 3,
+   "cls": "pg dpwrap",
+   "dpcls": "dp b0 t",
+   "h2": "내 사람 사주 한 판",
+   "h3": "",
+   "pn": "3 / 38",
+   "len": 560,
+   "deep": true
+  },
+  {
+   "i": 4,
+   "cls": "pg dpwrap",
+   "dpcls": "dp s",
+   "h2": "사람들 속의 나",
+   "h3": "",
+   "pn": "4 / 38",
+   "len": 544,
+   "deep": true
+  },
+  {
+   "i": 5,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "사람들이 먼저 보는 내 얼굴",
+   "h3": "",
+   "pn": "5 / 38",
+   "len": 455,
+   "deep": true
+  },
+  {
+   "i": 6,
+   "cls": "pg",
+   "dpcls": "",
+   "h2": "사람들 사이의 내 모습",
+   "h3": "",
+   "pn": "",
+   "len": 151,
+   "deep": false
+  },
+  {
+   "i": 7,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "내 곁에 모이는 사람",
+   "h3": "",
+   "pn": "7 / 38",
+   "len": 469,
+   "deep": true
+  },
+  {
+   "i": 8,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "내 곁에 비어 있는 자리",
+   "h3": "",
+   "pn": "8 / 38",
+   "len": 500,
+   "deep": true
+  },
+  {
+   "i": 9,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "나를 돕는 귀인",
+   "h3": "",
+   "pn": "9 / 38",
+   "len": 533,
+   "deep": true
+  },
+  {
+   "i": 10,
+   "cls": "pg",
+   "dpcls": "",
+   "h2": "귀인 그림",
+   "h3": "",
+   "pn": "",
+   "len": 97,
+   "deep": false
+  },
+  {
+   "i": 11,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "가까운 사이의 합과 충",
+   "h3": "",
+   "pn": "11 / 38",
+   "len": 456,
+   "deep": true
+  },
+  {
+   "i": 12,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "가족과 나",
+   "h3": "",
+   "pn": "12 / 38",
+   "len": 512,
+   "deep": true
+  },
+  {
+   "i": 13,
+   "cls": "pg card topchart cardpg",
+   "dpcls": "",
+   "h2": "힘이 붙는 세 달",
+   "h3": "",
+   "pn": "",
+   "len": 408,
+   "deep": false
+  },
+  {
+   "i": 14,
+   "cls": "pg card sad cardpg",
+   "dpcls": "",
+   "h2": "열두 달 인연의 흐름 · 쉬어 갈 달",
+   "h3": "",
+   "pn": "",
+   "len": 381,
+   "deep": false
+  },
+  {
+   "i": 15,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg l",
+   "h2": "2026년 12월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "15 / 38",
+   "len": 525,
+   "deep": true
+  },
+  {
+   "i": 16,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 1월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "16 / 38",
+   "len": 461,
+   "deep": true
+  },
+  {
+   "i": 17,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 2월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "17 / 38",
+   "len": 472,
+   "deep": true
+  },
+  {
+   "i": 18,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 3월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "18 / 38",
+   "len": 445,
+   "deep": true
+  },
+  {
+   "i": 19,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 4월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "19 / 38",
+   "len": 467,
+   "deep": true
+  },
+  {
+   "i": 20,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 5월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "20 / 38",
+   "len": 497,
+   "deep": true
+  },
+  {
+   "i": 21,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 6월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "21 / 38",
+   "len": 461,
+   "deep": true
+  },
+  {
+   "i": 22,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 7월 · 한 번 더 살피는 달",
+   "h3": "",
+   "pn": "22 / 38",
+   "len": 457,
+   "deep": true
+  },
+  {
+   "i": 23,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg l",
+   "h2": "2027년 8월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "23 / 38",
+   "len": 496,
+   "deep": true
+  },
+  {
+   "i": 24,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 9월 · 이어 가되 살필 달",
+   "h3": "",
+   "pn": "24 / 38",
+   "len": 466,
+   "deep": true
+  },
+  {
+   "i": 25,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 10월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "25 / 38",
+   "len": 443,
+   "deep": true
+  },
+  {
+   "i": 26,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 11월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "26 / 38",
+   "len": 468,
+   "deep": true
+  },
+  {
+   "i": 27,
+   "cls": "pg fiveov",
+   "dpcls": "",
+   "h2": "다섯 해 인연의 흐름",
+   "h3": "",
+   "pn": "",
+   "len": 245,
+   "deep": false
+  },
+  {
+   "i": 28,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg l",
+   "h2": "다섯 해 사람의 흐름 · 2027~2029년",
+   "h3": "",
+   "pn": "28 / 38",
+   "len": 567,
+   "deep": true
+  },
+  {
+   "i": 29,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg x",
+   "h2": "다섯 해 사람의 흐름 · 2030~2031년",
+   "h3": "",
+   "pn": "29 / 38",
+   "len": 482,
+   "deep": true
+  },
+  {
+   "i": 30,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa x",
+   "h2": "지금 지나는 십 년",
+   "h3": "",
+   "pn": "30 / 38",
+   "len": 450,
+   "deep": true
+  },
+  {
+   "i": 31,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa l",
+   "h2": "2027년의 사람들",
+   "h3": "",
+   "pn": "31 / 38",
+   "len": 569,
+   "deep": true
+  },
+  {
+   "i": 32,
+   "cls": "pg card sad cardpg",
+   "dpcls": "",
+   "h2": "부딪히기 쉬운 때",
+   "h3": "",
+   "pn": "",
+   "len": 465,
+   "deep": false
+  },
+  {
+   "i": 33,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "곁에 둘 사람, 거리 둘 사람",
+   "h3": "",
+   "pn": "33 / 38",
+   "len": 567,
+   "deep": true
+  },
+  {
+   "i": 34,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg m",
+   "h2": "첫 번째 고민",
+   "h3": "",
+   "pn": "34 / 38",
+   "len": 540,
+   "deep": true
+  },
+  {
+   "i": 35,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg l",
+   "h2": "두 번째 고민",
+   "h3": "",
+   "pn": "35 / 38",
+   "len": 504,
+   "deep": true
+  },
+  {
+   "i": 36,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg l",
+   "h2": "세 번째 고민",
+   "h3": "",
+   "pn": "36 / 38",
+   "len": 531,
+   "deep": true
+  },
+  {
+   "i": 37,
+   "cls": "pg g47fill",
+   "dpcls": "",
+   "h2": "용어 풀이",
+   "h3": "",
+   "pn": "",
+   "len": 752,
+   "deep": false
+  },
+  {
+   "i": 38,
+   "cls": "pg endpg",
+   "dpcls": "",
+   "h2": "든든한 하루가 되길 바랄게요",
+   "h3": "",
+   "pn": "",
+   "len": 115,
+   "deep": false
+  }
+ ],
+ "dpg": [
+  {
+   "title": "2026년 12월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg l"
+  },
+  {
+   "title": "2027년 1월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 2월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 3월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 4월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 5월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 6월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 7월 · 한 번 더 살피는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 8월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg l"
+  },
+  {
+   "title": "2027년 9월 · 이어 가되 살필 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 10월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 11월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "다섯 해 사람의 흐름 · 2027~2029년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg l"
+  },
+  {
+   "title": "다섯 해 사람의 흐름 · 2030~2031년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg x"
+  },
+  {
+   "title": "첫 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg m"
+  },
+  {
+   "title": "두 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg l"
+  },
+  {
+   "title": "세 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg l"
+  }
+ ],
+ "d25days": null,
+ "d25cap": [
+  {
+   "key": "흔들",
+   "title": "부딪히기 쉬운 때",
+   "mode": "boxes",
+   "ok": true,
+   "text": "辰해마다 4월 5일쯤부터 한 달가까운 사람과 말이 엇갈리기 쉬워요辰(진)은 내 가까운 사람의 자리 戌(술)과 부딪치는 글자예요(충). 나에게는 비견이라 사람과 몫 때문에 와요.이렇게 해 봐요따지는 이야기는 이달을 비켜 가요官내가 흔들리는 모양어려운 부탁을 다 받아 줘요가장 센 기운이 관성이에요. 책임지는 힘이 센 사주예요.이렇게 해 봐요들어줄 부탁의 수를 정해 둬요卯해마다 3월 6일쯤부터 한 달멀어졌던 사람과 다시 이어져요卯(묘)는 내 가까운 사람의 자리 戌(술)과 짝을 이루는 글자예요(육합).이렇게 해 봐요안부를 이달에 먼저 전해요👍 꼭 해 보세요3월에 할 일 미리 적기✋ 이건 멈추세요4월에 큰일을 급히 정하기",
+   "boxes": 3,
+   "lines": 0,
+   "q2": null
+  },
+  {
+   "key": "쉼",
+   "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+   "mode": "boxes",
+   "ok": true,
+   "text": "丑2027년 1월 5일~2월 3일말이 앞서는 달이에요辛(신)은 나에게 상관이에요. 丑(축)이 내 가까운 사람의 자리 戌(술)과 서로 다듬어요(형).이렇게 해 봐요단체방에는 하루 뒤에 써요辰2027년 4월 5일~5월 5일책임이 몰리는 달이에요甲(갑)은 나에게 편관이에요. 辰(진)이 내 가까운 사람의 자리 戌(술)과 부딪쳐요(충).이렇게 해 봐요어려운 부탁은 반만 들어줘요晴비가 그치면2월 4일, 5월 6일에 다시 시작해요사주의 달은 1일이 아니라 절기로 나눠요. 이날 글자가 바뀌어요.이렇게 해 봐요미뤄 둔 일을 하루에 하나씩 꺼내요",
+   "boxes": 3,
+   "lines": 0,
+   "q2": {
+    "rest": [
+     {
+      "s": "辛",
+      "b": "丑",
+      "when": "2027년 1월 5일~2월 3일"
+     },
+     {
+      "s": "甲",
+      "b": "辰",
+      "when": "2027년 4월 5일~5월 5일"
+     }
+    ],
+    "next": "2월 4일, 5월 6일"
+   }
+  }
+ ],
+ "d25fit": [
+  {
+   "title": "사람들 사이의 내 모습",
+   "h0": 526,
+   "h1": 526,
+   "over": false,
+   "steps": 0
+  },
+  {
+   "title": "귀인 그림",
+   "h0": 526,
+   "h1": 526,
+   "over": false,
+   "steps": 0
+  }
+ ],
+ "d25err": null,
+ "d25daysN": 0,
+ "monthsL": [
+  {
+   "n": "2026년 12월",
+   "s": "庚",
+   "b": "子",
+   "m": "12월",
+   "d": "2026년 12월 25일~2027년 1월 4일",
+   "tag": "이어 가기 좋은 달",
+   "left": 1
+  },
+  {
+   "n": "2027년 1월",
+   "s": "辛",
+   "b": "丑",
+   "m": "1월",
+   "d": "2027년 1월 5일~2월 3일",
+   "tag": "잠시 지키는 달"
+  },
+  {
+   "n": "2027년 2월",
+   "s": "壬",
+   "b": "寅",
+   "m": "2월",
+   "d": "2027년 2월 4일~3월 5일",
+   "tag": "힘이 붙는 달"
+  },
+  {
+   "n": "2027년 3월",
+   "s": "癸",
+   "b": "卯",
+   "m": "3월",
+   "d": "2027년 3월 6일~4월 4일",
+   "tag": "힘이 붙는 달"
+  },
+  {
+   "n": "2027년 4월",
+   "s": "甲",
+   "b": "辰",
+   "m": "4월",
+   "d": "2027년 4월 5일~5월 5일",
+   "tag": "잠시 지키는 달"
+  },
+  {
+   "n": "2027년 5월",
+   "s": "乙",
+   "b": "巳",
+   "m": "5월",
+   "d": "2027년 5월 6일~6월 5일",
+   "tag": "힘이 붙는 달"
+  },
+  {
+   "n": "2027년 6월",
+   "s": "丙",
+   "b": "午",
+   "m": "6월",
+   "d": "2027년 6월 6일~7월 6일",
+   "tag": "이어 가기 좋은 달"
+  },
+  {
+   "n": "2027년 7월",
+   "s": "丁",
+   "b": "未",
+   "m": "7월",
+   "d": "2027년 7월 7일~8월 7일",
+   "tag": "한 번 더 살피는 달"
+  },
+  {
+   "n": "2027년 8월",
+   "s": "戊",
+   "b": "申",
+   "m": "8월",
+   "d": "2027년 8월 8일~9월 7일",
+   "tag": "이어 가기 좋은 달"
+  },
+  {
+   "n": "2027년 9월",
+   "s": "己",
+   "b": "酉",
+   "m": "9월",
+   "d": "2027년 9월 8일~10월 7일",
+   "tag": "이어 가기 좋은 달"
+  },
+  {
+   "n": "2027년 10월",
+   "s": "庚",
+   "b": "戌",
+   "m": "10월",
+   "d": "2027년 10월 8일~11월 7일",
+   "tag": "이어 가기 좋은 달"
+  },
+  {
+   "n": "2027년 11월",
+   "s": "辛",
+   "b": "亥",
+   "m": "11월",
+   "d": "2027년 11월 8일~12월 6일",
+   "tag": "이어 가기 좋은 달"
+  }
+ ],
+ "whens": [
+  {
+   "ask": "팀장이 저만 미워해요",
+   "when": {
+    "d": "2027년 5월 6일~6월 5일",
+    "s": "乙"
+   },
+   "dom": "직장"
+  },
+  {
+   "ask": "도와줄 사람은 언제 나타날까요",
+   "when": {
+    "d": "2027년 3월 6일~4월 4일",
+    "s": "癸"
+   },
+   "dom": "그밖"
+  },
+  {
+   "ask": "이직해서 사람 관계가 걱정돼요",
+   "when": {
+    "d": "2027년 5월 6일~6월 5일",
+    "s": "乙"
+   },
+   "dom": "이직"
+  }
+ ],
+ "ans": [
+  {
+   "ask": "팀장이 저만 미워해요",
+   "t": "첫 번째 고민",
+   "body": [
+    "관성이 센 사주는 일을 떠안아요. 거절하지 못해 남의 몫까지 하고, 고맙다는 말도 못 들은 채 지쳐요.",
+    "기운이 한쪽으로 기울지 않아 양쪽 말이 다 맞게 들려요. 그래서 기한을 정해 두어야 결정이 끝나요.",
+    "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요. 바르게 세우는 기운이라 약속과 절차가 잘 풀려요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "나를 뜻하는 戊(무)를 받쳐 주는 힘은 고른 편이에요.",
+    "움직이기 좋은 때는 乙(을), 정관의 달이에요."
+   ],
+   "txt": "34 / 38 첫 번째 고민 “팀장이 저만 미워해요” 시킨 일은 글로 한 번 되묻고 힘든 점은 한 가지만 말하세요 해 乙 을 亥 해 달 己 기 卯 묘 날 戊 무 戌 술 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 나를 뜻하는 戊(무)를 받쳐 주는 힘은 고른 편이에요. 움직이기 좋은 때는 乙(을), 정관의 달이에요. 관성이 센 사주는 일을 떠안아요. 거절하지 못해 남의 몫까지 하고, 고맙다는 말도 못 들은 채 지쳐요. 기운이 한쪽으로 기울지 않아 양쪽 말이 다 맞게 들려요. 그래서 기한을 정해 두어야 결정이 끝나요. 2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요. 바르게 세우는 기운이라 약속과 절차가 잘 풀려요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 힘들었던 일과 날짜를 적어 두기. 시킨 일의 순서를 글로 되묻기. 석 달 뒤에도 그대로면 자리 옮기기 알아보기. 👍 꼭 해 보세요 믿는 동료 한 명과 이야기하기 ✋ 이건 멈추세요 화난 날에 사직 이야기 꺼내기 혼자 끙끙 앓기"
+  },
+  {
+   "ask": "도와줄 사람은 언제 나타날까요",
+   "t": "두 번째 고민",
+   "body": [
+    "관성이 센 사주는 남에게 폐가 될지를 먼저 봐요. 내가 바라는 것은 맨 나중에 말해요.",
+    "가장 옅은 기운은 식상이라 속마음이 밖으로 잘 안 나와요. 주변은 내가 이만큼 고민하는 줄도 몰라요.",
+    "2027년 3월 6일~4월 4일에는 癸(계)가 정재로 들어와요. 차곡차곡 쌓는 기운이라 현실에 맞는 답이 나와요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "가장 옅은 기운은 식상이에요.",
+    "움직이기 좋은 때는 癸(계), 정재의 달이에요."
+   ],
+   "txt": "35 / 38 두 번째 고민 “도와줄 사람은 언제 나타날까요” 2027년 3월 6일~4월 4일, 도와줄 사람을 만나기 좋은 때예요 해 乙 을 亥 해 달 己 기 卯 묘 날 戊 무 戌 술 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 가장 옅은 기운은 식상이에요. 움직이기 좋은 때는 癸(계), 정재의 달이에요. 관성이 센 사주는 남에게 폐가 될지를 먼저 봐요. 내가 바라는 것은 맨 나중에 말해요. 가장 옅은 기운은 식상이라 속마음이 밖으로 잘 안 나와요. 주변은 내가 이만큼 고민하는 줄도 몰라요. 2027년 3월 6일~4월 4일에는 癸(계)가 정재로 들어와요. 차곡차곡 쌓는 기운이라 현실에 맞는 답이 나와요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 고마웠던 사람 세 명 적기. 한 명에게 안부 전하기. 새 모임 한 곳 나가 보기. 👍 꼭 해 보세요 받은 도움은 바로 고맙다고 하기 ✋ 이건 멈추세요 필요할 때만 연락하기 괜찮은 척하기"
+  },
+  {
+   "ask": "이직해서 사람 관계가 걱정돼요",
+   "t": "세 번째 고민",
+   "body": [
+    "관성이 센 사주는 버티는 힘이 길어요. 이미 떠났어야 할 곳에서도 책임 때문에 남아서, 몸이 먼저 신호를 보내요.",
+    "戊(무)는 큰 산이라, 쉽게 안 움직여요. 남들이 다 권해도 스스로 이해될 때까지 그 자리에 있어요.",
+    "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요. 바르게 세우는 기운이라 약속과 절차가 잘 풀려요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "나를 뜻하는 글자는 戊(무)예요.",
+    "움직이기 좋은 때는 乙(을), 정관의 달이에요."
+   ],
+   "txt": "36 / 38 세 번째 고민 “이직해서 사람 관계가 걱정돼요” 첫 달에는 이름을 외우고 도와줄 한 사람부터 찾으세요 해 乙 을 亥 해 달 己 기 卯 묘 날 戊 무 戌 술 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 나를 뜻하는 글자는 戊(무)예요. 움직이기 좋은 때는 乙(을), 정관의 달이에요. 관성이 센 사주는 버티는 힘이 길어요. 이미 떠났어야 할 곳에서도 책임 때문에 남아서, 몸이 먼저 신호를 보내요. 戊(무)는 큰 산이라, 쉽게 안 움직여요. 남들이 다 권해도 스스로 이해될 때까지 그 자리에 있어요. 2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요. 바르게 세우는 기운이라 약속과 절차가 잘 풀려요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 사람들 이름과 하는 일 적어 두기. 모르는 것은 바로 짧게 물어보기. 점심이나 차 한잔에 먼저 함께하기. 👍 꼭 해 보세요 도움받으면 바로 고맙다고 하기 ✋ 이건 멈추세요 옛 회사와 견주어 말하기 짐작으로 결론 내기"
+  }
+ ],
+ "ansYN": [
+  {
+   "ask": "팀장이 저만 미워해요",
+   "go": "👍 꼭 해 보세요 믿는 동료 한 명과 이야기하기",
+   "no": "✋ 이건 멈추세요 화난 날에 사직 이야기 꺼내기 혼자 끙끙 앓기",
+   "gn": true
+  },
+  {
+   "ask": "도와줄 사람은 언제 나타날까요",
+   "go": "👍 꼭 해 보세요 받은 도움은 바로 고맙다고 하기",
+   "no": "✋ 이건 멈추세요 필요할 때만 연락하기 괜찮은 척하기",
+   "gn": true
+  },
+  {
+   "ask": "이직해서 사람 관계가 걱정돼요",
+   "go": "👍 꼭 해 보세요 도움받으면 바로 고맙다고 하기",
+   "no": "✋ 이건 멈추세요 옛 회사와 견주어 말하기 짐작으로 결론 내기",
+   "gn": true
+  }
+ ],
+ "overNow": [],
+ "overPages": [],
+ "overStored": [],
+ "overErr": null,
+ "overPagesStored": [],
+ "fiveov": [
+  {
+   "tie": true,
+   "text": "다섯 해 모두 고르게 힘이 실려요",
+   "svgBars": [
+    112,
+    112,
+    112,
+    112,
+    112
+   ],
+   "pgOver": false,
+   "fvOver": false,
+   "tieBottom": 357,
+   "pgH": 693
+  }
+ ],
+ "fiveTie": 1,
+ "fiveTieErr": null,
+ "trimOver": null,
+ "dom": "관성",
+ "low": "식상",
+ "mostEl": "목",
+ "lowEl": "금",
+ "deepInfo": {
+  "topic": "relation",
+  "deep": 11,
+  "total": 38,
+  "months": 12,
+  "years": 2,
+  "answers": 3
+ },
+ "deepErr2": null,
+ "answerErr": null,
+ "fitErr": null,
+ "key": "relation",
+ "pageerrors": []
+}

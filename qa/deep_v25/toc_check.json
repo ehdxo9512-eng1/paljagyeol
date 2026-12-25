@@ -1,0 +1,1060 @@
+{
+ "love_19800.pdf": {
+  "pages": 41,
+  "rows": 24,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 29,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "사랑할 때의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "내 배우자 자리",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "내 인연의 분위기",
+    "pno": 6,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "05",
+    "title": "인연의 별",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "인연이 있는 곳",
+    "pno": 8,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "07",
+    "title": "방위 지도",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "이날 약속 잡아요",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "열두 달 사랑의 흐름",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+    "pno": 12,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "11",
+    "title": "달마다 할 일",
+    "pno": 13,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "12",
+    "title": "다섯 해 사랑의 흐름",
+    "pno": 25,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "연애에서 되풀이되는 일",
+    "pno": 28,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "모자란 기운이 만드는 빈틈",
+    "pno": 29,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "배우자 자리의 합과 충",
+    "pno": 30,
+    "status": "ok"
+   },
+   {
+    "no": "16",
+    "title": "내가 가진 매력의 별",
+    "pno": 31,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "지금 지나는 십 년",
+    "pno": 32,
+    "status": "ok"
+   },
+   {
+    "no": "18",
+    "title": "2027년의 연애",
+    "pno": 33,
+    "status": "ok"
+   },
+   {
+    "no": "19",
+    "title": "흔들리기 쉬운 때",
+    "pno": 34,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "20",
+    "title": "되는 인연과 안 되는 인연",
+    "pno": 36,
+    "status": "ok"
+   },
+   {
+    "no": "21",
+    "title": "제 인연은 언제쯤 나타나나요?",
+    "pno": 37,
+    "status": "ok"
+   },
+   {
+    "no": "22",
+    "title": "먼저 연락해도 괜찮을까요?",
+    "pno": 38,
+    "status": "ok"
+   },
+   {
+    "no": "23",
+    "title": "좋아하는 사람에게 고백해도 될까요?",
+    "pno": 39,
+    "status": "ok"
+   },
+   {
+    "no": "24",
+    "title": "용어 풀이",
+    "pno": 40,
+    "status": "ok"
+   }
+  ]
+ },
+ "love_9900.pdf": {
+  "pages": 33,
+  "rows": 17,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 23,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "사랑할 때의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "내 배우자 자리",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "내 인연의 분위기",
+    "pno": 6,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "05",
+    "title": "인연의 별",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "인연이 있는 곳",
+    "pno": 8,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "07",
+    "title": "방위 지도",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "이날 약속 잡아요",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "열두 달 사랑의 흐름",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+    "pno": 12,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "11",
+    "title": "달마다 할 일",
+    "pno": 13,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "12",
+    "title": "다섯 해 사랑의 흐름",
+    "pno": 25,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "연애에서 되풀이되는 일",
+    "pno": 28,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "2027년의 연애",
+    "pno": 29,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "되는 인연과 안 되는 인연",
+    "pno": 30,
+    "status": "ok"
+   },
+   {
+    "no": "16",
+    "title": "제 인연은 언제쯤 나타나나요?",
+    "pno": 31,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "용어 풀이",
+    "pno": 32,
+    "status": "ok"
+   }
+  ]
+ },
+ "relation_19800.pdf": {
+  "pages": 38,
+  "rows": 22,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 28,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 사람 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "사람들 속의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "사람들이 먼저 보는 내 얼굴",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "내 곁에 모이는 사람",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "내 곁에 비어 있는 자리",
+    "pno": 8,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "나를 돕는 귀인",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "가까운 사이의 합과 충",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "가족과 나",
+    "pno": 12,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "사람들 사이의 내 모습",
+    "pno": 6,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "귀인 그림",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "11",
+    "title": "힘이 붙는 세 달",
+    "pno": 13,
+    "status": "ok"
+   },
+   {
+    "no": "12",
+    "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+    "pno": 14,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "13",
+    "title": "달마다 할 일",
+    "pno": 15,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "14",
+    "title": "다섯 해 인연의 흐름",
+    "pno": 27,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "지금 지나는 십 년",
+    "pno": 30,
+    "status": "ok"
+   },
+   {
+    "no": "16",
+    "title": "2027년의 사람들",
+    "pno": 31,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "부딪히기 쉬운 때",
+    "pno": 32,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "18",
+    "title": "곁에 둘 사람, 거리 둘 사람",
+    "pno": 33,
+    "status": "ok"
+   },
+   {
+    "no": "19",
+    "title": "팀장이 저만 미워해요",
+    "pno": 34,
+    "status": "ok"
+   },
+   {
+    "no": "20",
+    "title": "도와줄 사람은 언제 나타날까요",
+    "pno": 35,
+    "status": "ok"
+   },
+   {
+    "no": "21",
+    "title": "이직해서 사람 관계가 걱정돼요",
+    "pno": 36,
+    "status": "ok"
+   },
+   {
+    "no": "22",
+    "title": "용어 풀이",
+    "pno": 37,
+    "status": "ok"
+   }
+  ]
+ },
+ "relation_9900.pdf": {
+  "pages": 32,
+  "rows": 16,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 23,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 사람 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "사람들 속의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "사람들이 먼저 보는 내 얼굴",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "내 곁에 모이는 사람",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "내 곁에 비어 있는 자리",
+    "pno": 8,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "나를 돕는 귀인",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "사람들 사이의 내 모습",
+    "pno": 6,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "귀인 그림",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "힘이 붙는 세 달",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+    "pno": 12,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "11",
+    "title": "달마다 할 일",
+    "pno": 13,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "12",
+    "title": "다섯 해 인연의 흐름",
+    "pno": 25,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "2027년의 사람들",
+    "pno": 28,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "곁에 둘 사람, 거리 둘 사람",
+    "pno": 29,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "팀장이 저만 미워해요",
+    "pno": 30,
+    "status": "ok"
+   },
+   {
+    "no": "16",
+    "title": "용어 풀이",
+    "pno": 31,
+    "status": "ok"
+   }
+  ]
+ },
+ "wealth_19800.pdf": {
+  "pages": 44,
+  "rows": 25,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 32,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "한눈에 보는 나",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "내 재물 사주 한 판",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "돈 앞에서의 나",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "돈의 별",
+    "pno": 6,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "남들이 보는 내 돈 그릇",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "돈을 감당하는 그릇",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "돈이 들어오는 길",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "돈이 새는 길과 막는 법",
+    "pno": 11,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "09",
+    "title": "돈이 새는 이유",
+    "pno": 12,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "모자란 기운이 만드는 빈틈",
+    "pno": 13,
+    "status": "ok"
+   },
+   {
+    "no": "11",
+    "title": "벌이 자리의 합과 충",
+    "pno": 14,
+    "status": "ok"
+   },
+   {
+    "no": "12",
+    "title": "집 안의 돈, 함께 쓰는 살림",
+    "pno": 15,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "나이 들수록 남는 돈",
+    "pno": 16,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "열두 달 돈의 흐름",
+    "pno": 17,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "달마다 할 일",
+    "pno": 19,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "16",
+    "title": "다섯 해 돈의 큰 흐름",
+    "pno": 32,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "지금 지나는 십 년",
+    "pno": 35,
+    "status": "ok"
+   },
+   {
+    "no": "18",
+    "title": "2027년의 돈",
+    "pno": 36,
+    "status": "ok"
+   },
+   {
+    "no": "19",
+    "title": "흔들리기 쉬운 때",
+    "pno": 37,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "20",
+    "title": "해마다 돌아오는 돈의 달",
+    "pno": 38,
+    "status": "ok"
+   },
+   {
+    "no": "21",
+    "title": "되는 돈과 안 되는 돈",
+    "pno": 39,
+    "status": "ok"
+   },
+   {
+    "no": "22",
+    "title": "로또 당첨될까요",
+    "pno": 40,
+    "status": "ok"
+   },
+   {
+    "no": "23",
+    "title": "시어머니가 자꾸 연락 없이 와요",
+    "pno": 41,
+    "status": "ok"
+   },
+   {
+    "no": "24",
+    "title": "강아지 키워도 될까요",
+    "pno": 42,
+    "status": "ok"
+   },
+   {
+    "no": "25",
+    "title": "용어 풀이",
+    "pno": 43,
+    "status": "ok"
+   }
+  ]
+ },
+ "wealth_9900.pdf": {
+  "pages": 38,
+  "rows": 19,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 27,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "한눈에 보는 나",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "내 재물 사주 한 판",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "돈 앞에서의 나",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "돈의 별",
+    "pno": 6,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "남들이 보는 내 돈 그릇",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "돈을 감당하는 그릇",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "돈이 들어오는 길",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "돈이 새는 길과 막는 법",
+    "pno": 11,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "09",
+    "title": "돈이 새는 이유",
+    "pno": 12,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "모자란 기운이 만드는 빈틈",
+    "pno": 13,
+    "status": "ok"
+   },
+   {
+    "no": "11",
+    "title": "벌이 자리의 합과 충",
+    "pno": 14,
+    "status": "ok"
+   },
+   {
+    "no": "12",
+    "title": "열두 달 돈의 흐름",
+    "pno": 15,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "달마다 할 일",
+    "pno": 17,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "14",
+    "title": "다섯 해 돈의 큰 흐름",
+    "pno": 30,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "2027년의 돈",
+    "pno": 33,
+    "status": "ok"
+   },
+   {
+    "no": "16",
+    "title": "해마다 돌아오는 돈의 달",
+    "pno": 34,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "되는 돈과 안 되는 돈",
+    "pno": 35,
+    "status": "ok"
+   },
+   {
+    "no": "18",
+    "title": "로또 당첨될까요",
+    "pno": 36,
+    "status": "ok"
+   },
+   {
+    "no": "19",
+    "title": "용어 풀이",
+    "pno": 37,
+    "status": "ok"
+   }
+  ]
+ },
+ "work_19800.pdf": {
+  "pages": 41,
+  "rows": 25,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 29,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 일 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "일할 때의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "타고난 일터 자리",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "일에서 쓰는 내 무기",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "자꾸 걸려 넘어지는 곳",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "조직과 윗사람",
+    "pno": 12,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "성과를 드러내는 힘",
+    "pno": 13,
+    "status": "ok"
+   },
+   {
+    "no": "08",
+    "title": "옮길까, 머물까",
+    "pno": 14,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "내가 빛나는 자리",
+    "pno": 6,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "10",
+    "title": "방위 지도",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "11",
+    "title": "이날 지원·면접·제안하기 좋아요",
+    "pno": 8,
+    "status": "ok"
+   },
+   {
+    "no": "12",
+    "title": "처음 만나는 자리의 나",
+    "pno": 9,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "13",
+    "title": "열두 달 일의 흐름",
+    "pno": 15,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "열두 달 일의 흐름 · 쉬어 갈 달",
+    "pno": 16,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "15",
+    "title": "달마다 할 일",
+    "pno": 17,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "16",
+    "title": "다섯 해 일의 흐름",
+    "pno": 29,
+    "status": "ok"
+   },
+   {
+    "no": "17",
+    "title": "지금 지나는 십 년",
+    "pno": 32,
+    "status": "ok"
+   },
+   {
+    "no": "18",
+    "title": "2027년의 일",
+    "pno": 33,
+    "status": "ok"
+   },
+   {
+    "no": "19",
+    "title": "일이 흔들리기 쉬운 때",
+    "pno": 34,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "20",
+    "title": "그때 조심할 장면",
+    "pno": 35,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "21",
+    "title": "맞는 일과 안 맞는 일",
+    "pno": 36,
+    "status": "ok"
+   },
+   {
+    "no": "22",
+    "title": "계속 떨어져서 지쳤어요 어떻게 할까요",
+    "pno": 37,
+    "status": "ok"
+   },
+   {
+    "no": "23",
+    "title": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+    "pno": 38,
+    "status": "ok"
+   },
+   {
+    "no": "24",
+    "title": "취업은 언제쯤 될까요",
+    "pno": 39,
+    "status": "ok"
+   },
+   {
+    "no": "25",
+    "title": "용어 풀이",
+    "pno": 40,
+    "status": "ok"
+   }
+  ]
+ },
+ "work_9900.pdf": {
+  "pages": 31,
+  "rows": 15,
+  "bad": 0,
+  "bad_rows": [],
+  "pn_checked": 24,
+  "pn_bad": [],
+  "rows_detail": [
+   {
+    "no": "01",
+    "title": "내 일 사주 한 판",
+    "pno": 3,
+    "status": "ok"
+   },
+   {
+    "no": "02",
+    "title": "일할 때의 나",
+    "pno": 4,
+    "status": "ok"
+   },
+   {
+    "no": "03",
+    "title": "타고난 일터 자리",
+    "pno": 5,
+    "status": "ok"
+   },
+   {
+    "no": "04",
+    "title": "일에서 쓰는 내 무기",
+    "pno": 9,
+    "status": "ok"
+   },
+   {
+    "no": "05",
+    "title": "자꾸 걸려 넘어지는 곳",
+    "pno": 10,
+    "status": "ok"
+   },
+   {
+    "no": "06",
+    "title": "옮길까, 머물까",
+    "pno": 11,
+    "status": "ok"
+   },
+   {
+    "no": "07",
+    "title": "내가 빛나는 자리",
+    "pno": 6,
+    "status": "image(평면화)"
+   },
+   {
+    "no": "08",
+    "title": "방위 지도",
+    "pno": 7,
+    "status": "ok"
+   },
+   {
+    "no": "09",
+    "title": "이날 지원·면접·제안하기 좋아요",
+    "pno": 8,
+    "status": "ok"
+   },
+   {
+    "no": "10",
+    "title": "달마다 할 일",
+    "pno": 12,
+    "status": "ok(달 쪽)"
+   },
+   {
+    "no": "11",
+    "title": "다섯 해 일의 흐름",
+    "pno": 24,
+    "status": "ok"
+   },
+   {
+    "no": "12",
+    "title": "2027년의 일",
+    "pno": 27,
+    "status": "ok"
+   },
+   {
+    "no": "13",
+    "title": "맞는 일과 안 맞는 일",
+    "pno": 28,
+    "status": "ok"
+   },
+   {
+    "no": "14",
+    "title": "계속 떨어져서 지쳤어요 어떻게 할까요",
+    "pno": 29,
+    "status": "ok"
+   },
+   {
+    "no": "15",
+    "title": "용어 풀이",
+    "pno": 30,
+    "status": "ok"
+   }
+  ]
+ }
+}

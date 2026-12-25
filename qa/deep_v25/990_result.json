@@ -1,0 +1,336 @@
+{
+ "love": {
+  "extract_secs": 9.0,
+  "rendered": true,
+  "pages_len": 8,
+  "css_len": 13904,
+  "hold": true,
+  "stripClass": "typemd love9",
+  "m390": {
+   "sw": 390,
+   "cw": 390,
+   "pages": 8,
+   "pn": 0,
+   "imgs": [
+    {
+     "ok": true,
+     "nw": 780,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    },
+    {
+     "ok": true,
+     "nw": 810,
+     "src": "https://api.paljagyeol.com/assets/pdf_assets/place"
+    }
+   ],
+   "imgok": 2,
+   "bad": {
+    "다음 화": 0,
+    "다음화": 0,
+    "1화": 0,
+    "2화": 0
+   },
+   "hasCTA": false,
+   "hasHold": true,
+   "holdText": "이어지는 리포트는 더 좋게 다듬는 중이에요.",
+   "lockHead": "9,900원 리포트에 더 담기는 것",
+   "locks": [
+    "그 사람의 얼굴과 분위기 그림",
+    "마주치기 쉬운 동네와 방향",
+    "다시 끌리면 안 되는 사람의 표시"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n연애 9,900원 · 약 33쪽 프리미엄 PDF",
+   "sumFS": "13.5px",
+   "sumSpFS": "14px",
+   "sumSpC": "rgb(232, 202, 130)",
+   "phnote": "그림 속 두 사람은 분위기를 보여 주는 장면이에요",
+   "calpick": "",
+   "h2": [
+    "",
+    "내 사주 한 판",
+    "내 배우자 자리",
+    "인연이 있는 곳",
+    "2027년 1월 · 이어 가되 살필 달",
+    "이날 약속 잡아요",
+    "연애에서 되풀이되는 일",
+    "그 사람의 얼굴은 아직 남아 있어요"
+   ],
+   "zoom": "1"
+  },
+  "m360": {
+   "sw": 360,
+   "cw": 360,
+   "zoom": "0.923077"
+  },
+  "pageerrors": [],
+  "shots": 8
+ },
+ "wealth": {
+  "extract_secs": 54.1,
+  "rendered": true,
+  "pages_len": 8,
+  "css_len": 20472,
+  "hold": false,
+  "stripClass": "typemd",
+  "m390": {
+   "sw": 390,
+   "cw": 390,
+   "pages": 8,
+   "pn": 0,
+   "imgs": [
+    {
+     "ok": true,
+     "nw": 390,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    },
+    {
+     "ok": true,
+     "nw": 664,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    }
+   ],
+   "imgok": 2,
+   "bad": {
+    "다음 화": 0,
+    "다음화": 0,
+    "1화": 0,
+    "2화": 0
+   },
+   "hasCTA": true,
+   "hasHold": false,
+   "holdText": "",
+   "lockHead": "9,900원 리포트에 더 담기는 것",
+   "locks": [
+    "내 돈의 그릇 그림과 담기는 크기",
+    "돈이 들어오는 길과 나에게 되는 돈",
+    "나에게 되는 돈과 안 되는 돈"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n재물 9,900원 · 약 38쪽 프리미엄 PDF",
+   "sumFS": "13.5px",
+   "sumSpFS": "14px",
+   "sumSpC": "rgb(232, 202, 130)",
+   "phnote": "",
+   "calpick": "",
+   "h2": [
+    "",
+    "내 재물 사주 한 판",
+    "돈의 별",
+    "열두 달 돈의 흐름",
+    "등불 아래 한 해의 살림",
+    "2027년 1월 · 잠시 지키는 달",
+    "돈이 새는 이유",
+    "돈을 지키는 자리는 아직 남아 있어요"
+   ],
+   "zoom": "1"
+  },
+  "m360": {
+   "sw": 360,
+   "cw": 360,
+   "zoom": "0.923077"
+  },
+  "pageerrors": [],
+  "shots": 8
+ },
+ "work": {
+  "extract_secs": 6.0,
+  "rendered": true,
+  "pages_len": 8,
+  "css_len": 14523,
+  "hold": true,
+  "stripClass": "typemd workmd",
+  "m390": {
+   "sw": 390,
+   "cw": 390,
+   "pages": 8,
+   "pn": 0,
+   "imgs": [
+    {
+     "ok": true,
+     "nw": 780,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    },
+    {
+     "ok": true,
+     "nw": 810,
+     "src": "https://api.paljagyeol.com/assets/pdf_assets/work_"
+    }
+   ],
+   "imgok": 2,
+   "bad": {
+    "다음 화": 0,
+    "다음화": 0,
+    "1화": 0,
+    "2화": 0
+   },
+   "hasCTA": false,
+   "hasHold": true,
+   "holdText": "이어지는 리포트는 더 좋게 다듬는 중이에요.",
+   "lockHead": "9,900원 리포트에 더 담기는 것",
+   "locks": [
+    "기운이 맞는 회사 방향과 동네",
+    "일에서 꺼내 쓸 내 무기",
+    "자리가 움직이는 달, 지켜야 하는 달"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n일 9,900원 · 약 31쪽 프리미엄 PDF",
+   "sumFS": "13.5px",
+   "sumSpFS": "14px",
+   "sumSpC": "rgb(232, 202, 130)",
+   "phnote": "",
+   "calpick": "",
+   "h2": [
+    "",
+    "내 일 사주 한 판",
+    "타고난 일터 자리",
+    "내가 빛나는 자리",
+    "2027년 1월 · 이어 가기 좋은 달",
+    "이날 지원·면접·제안하기 좋아요",
+    "자꾸 걸려 넘어지는 곳",
+    "내가 움직일 방향은 아직 남아 있어요"
+   ],
+   "zoom": "1"
+  },
+  "m360": {
+   "sw": 360,
+   "cw": 360,
+   "zoom": "0.923077"
+  },
+  "pageerrors": [],
+  "shots": 8
+ },
+ "relation": {
+  "extract_secs": 7.0,
+  "rendered": true,
+  "pages_len": 8,
+  "css_len": 32581,
+  "hold": false,
+  "stripClass": "typemd rel5",
+  "m390": {
+   "sw": 390,
+   "cw": 390,
+   "pages": 8,
+   "pn": 0,
+   "imgs": [
+    {
+     "ok": true,
+     "nw": 390,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    },
+    {
+     "ok": true,
+     "nw": 664,
+     "src": "https://api.paljagyeol.com/assets/pdf_assets/relat"
+    }
+   ],
+   "imgok": 2,
+   "bad": {
+    "다음 화": 0,
+    "다음화": 0,
+    "1화": 0,
+    "2화": 0
+   },
+   "hasCTA": true,
+   "hasHold": false,
+   "holdText": "",
+   "lockHead": "9,900원 리포트에 더 담기는 것",
+   "locks": [
+    "사람들 사이의 내 모습 그림",
+    "나를 돕는 귀인을 알아보는 표시",
+    "열두 달 하나하나의 사람 이야기"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n인연 9,900원 · 약 32쪽 프리미엄 PDF",
+   "sumFS": "13.5px",
+   "sumSpFS": "14px",
+   "sumSpC": "rgb(232, 202, 130)",
+   "phnote": "",
+   "calpick": "",
+   "h2": [
+    "",
+    "내 사람 사주 한 판",
+    "사람들이 먼저 보는 내 얼굴",
+    "귀인 그림",
+    "힘이 붙는 세 달",
+    "2027년 1월 · 잠시 지키는 달",
+    "곁에 둘 사람, 거리 둘 사람",
+    "곁에 남을 사람은 아직 남아 있어요"
+   ],
+   "zoom": "1"
+  },
+  "m360": {
+   "sw": 360,
+   "cw": 360,
+   "zoom": "0.923077"
+  },
+  "pageerrors": [],
+  "shots": 8
+ },
+ "baby": {
+  "extract_secs": 6.6,
+  "rendered": true,
+  "pages_len": 8,
+  "css_len": 13833,
+  "hold": true,
+  "stripClass": "typemd baby4",
+  "m390": {
+   "sw": 390,
+   "cw": 390,
+   "pages": 8,
+   "pn": 0,
+   "imgs": [
+    {
+     "ok": true,
+     "nw": 780,
+     "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD"
+    },
+    {
+     "ok": true,
+     "nw": 810,
+     "src": "https://api.paljagyeol.com/assets/pdf_assets/samsi"
+    }
+   ],
+   "imgok": 2,
+   "bad": {
+    "다음 화": 0,
+    "다음화": 0,
+    "1화": 0,
+    "2화": 0
+   },
+   "hasCTA": false,
+   "hasHold": true,
+   "holdText": "이어지는 리포트는 더 좋게 다듬는 중이에요.",
+   "lockHead": "9,900원 리포트에 더 담기는 것",
+   "locks": [
+    "상상으로 그린 아이 그림",
+    "나는 어떤 부모가 될까",
+    "두 사람의 마음이 편해지는 때"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n임신·자녀 9,900원 · 약 37쪽 프리미엄 PDF",
+   "sumFS": "13.5px",
+   "sumSpFS": "14px",
+   "sumSpC": "rgb(232, 202, 130)",
+   "phnote": "",
+   "calpick": "",
+   "h2": [
+    "",
+    "부모가 되는 내 마음",
+    "자녀의 별로 본 마음",
+    "삼신할머니의 한마디",
+    "둘이 쉬기 좋은 날",
+    "2027년 1월 · 쉬면서 사람과 이어지는 달",
+    "내가 지치는 이유",
+    "나를 채워 주는 이야기는 아직 남아 있어요"
+   ],
+   "zoom": "1"
+  },
+  "m360": {
+   "sw": 360,
+   "cw": 360,
+   "zoom": "0.923077"
+  },
+  "pageerrors": [],
+  "shots": 8
+ },
+ "err_block_test": {
+  "blocked": false,
+  "message": "TEST ERROR "
+ }
+}

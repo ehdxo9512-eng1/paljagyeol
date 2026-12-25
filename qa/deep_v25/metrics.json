@@ -1,0 +1,623 @@
+{
+ "title": "deep_v25 사본 QA — 재물·인연 4부 → 연애·일 4부 → 990원 5주제 8쪽",
+ "generated": "2026-12-25 21:20 KST",
+ "basis": {
+  "file": "v20-on-live-2026-12-25/live/topic_maker_v2.html",
+  "md5": "fd653427a02ca41ccc765f2d2975cb5a",
+  "note": "= 라이브 /opt/paljagyeol/topic_maker_v2.html (20:05)"
+ },
+ "deep_v25": {
+  "zip_md5": "3012846b44e4a75d56726ef2db566f47",
+  "zip": "deep-v25-2026-12-25/v2/deep_v25.zip",
+  "note": "20:34 KST 최종(v2) · 16파일 · days.js 3줄(일 편관·임신 정인·임신 편인) 수정본",
+  "files": 16,
+  "ending": "서버(deep_v20 html 안) ending.js 유지 + 까닭→이유"
+ },
+ "deep25_html": {
+  "file": "deep-v25-2026-12-25/build/topic_maker_v2.deep25.html",
+  "md5": "592b5cf6da45e2718013a473b9765e99",
+  "bytes": 7915687
+ },
+ "overwrite_off": {
+  "CALDAY": "spans.forEach ... textContent=days[i] 제거(주석 대체) 1곳",
+  "FIXLOVE.day": "sp.textContent=FIXLOVE.day(SIT,dow,i) 제거 1곳",
+  "pDate": "임신 아님 쪽 「둘이 쉬기 좋은 날」 페이지 전체를 DAYS.html 로 교체"
+ },
+ "verify_summary": {
+  "pdf_count": 8,
+  "all_guard_pass": true,
+  "phone_danger_total": 0,
+  "luminosity_total": 0,
+  "smask_total": 16,
+  "domlow_conflicts": 0,
+  "toc_bad_total": 0,
+  "pn_bad_total": 0,
+  "page_errors_total": 0,
+  "console_errors_total": 0,
+  "dpg_month_bad_total": 0,
+  "dpg_month_pages_total": 60,
+  "dpg_old_mo_rows": 0,
+  "when_body_lines_total": 14,
+  "five_year_9900_ok": true,
+  "over_not_empty_total": 0,
+  "ans_go_default_total": 0,
+  "ans_no_default_total": 0,
+  "five_tie_pdfs": [
+   "relation_19800.pdf",
+   "relation_9900.pdf"
+  ],
+  "kkadak_pdf_total": 0,
+  "d25_days_ok": true,
+  "d25_days_pdfs": [
+   "baby_p1",
+   "love",
+   "work"
+  ],
+  "d25_cap_n": 17,
+  "d25_cap_ok": true,
+  "d25_fit_over": 0,
+  "d25_err_total": 0
+ },
+ "books": {
+  "love_19800": {
+   "pdf": "love_19800.pdf",
+   "pages": 41,
+   "expected_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": null,
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "032516ca95bb19cfd36880315db56264",
+   "trimmed": null,
+   "phone_flattened_pages": [
+    6,
+    8,
+    12,
+    34,
+    35
+   ]
+  },
+  "love_9900": {
+   "pdf": "love_9900.pdf",
+   "pages": 33,
+   "expected_pages": 33,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": [],
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "3b0f7d376995e6d267e5e1844923b542",
+   "trimmed": {
+    "deepKept": 7,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "daysKept": null,
+    "baseKept": 11
+   },
+   "phone_flattened_pages": [
+    6,
+    8,
+    12
+   ]
+  },
+  "relation_19800": {
+   "pdf": "relation_19800.pdf",
+   "pages": 38,
+   "expected_pages": 38,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 6,
+   "imgs_ok": 6,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": null,
+   "five_tie_line": true,
+   "kkadak_pdf": 0,
+   "md5": "8a59fb4fb3618b679ff6f294684d0be0",
+   "trimmed": null,
+   "phone_flattened_pages": [
+    14,
+    32
+   ]
+  },
+  "relation_9900": {
+   "pdf": "relation_9900.pdf",
+   "pages": 32,
+   "expected_pages": 32,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": [],
+   "five_tie_line": true,
+   "kkadak_pdf": 0,
+   "md5": "ce131d9977a8cd57f97c5c0253c951bb",
+   "trimmed": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "daysKept": null,
+    "baseKept": 9
+   },
+   "phone_flattened_pages": [
+    12
+   ]
+  },
+  "wealth_19800": {
+   "pdf": "wealth_19800.pdf",
+   "pages": 44,
+   "expected_pages": 44,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 8,
+   "imgs_ok": 8,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": null,
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "719e4712ea874f15a4b9638b03df9dee",
+   "trimmed": null,
+   "phone_flattened_pages": [
+    11,
+    18,
+    37
+   ]
+  },
+  "wealth_9900": {
+   "pdf": "wealth_9900.pdf",
+   "pages": 38,
+   "expected_pages": 38,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": [],
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "142d9345cd92ec4566503fe7bc1862dc",
+   "trimmed": {
+    "deepKept": 12,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "daysKept": null,
+    "baseKept": 11
+   },
+   "phone_flattened_pages": [
+    11,
+    16
+   ]
+  },
+  "work_19800": {
+   "pdf": "work_19800.pdf",
+   "pages": 41,
+   "expected_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": null,
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "2a89c017667d363dd63e11cc96c4b35c",
+   "trimmed": null,
+   "phone_flattened_pages": [
+    1,
+    6,
+    9,
+    16,
+    34,
+    35,
+    41
+   ]
+  },
+  "work_9900": {
+   "pdf": "work_9900.pdf",
+   "pages": 31,
+   "expected_pages": 31,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "imgs": 3,
+   "imgs_ok": 3,
+   "toc_bad": 0,
+   "pn_bad": 0,
+   "over_guard": [],
+   "trim_over": [],
+   "five_tie_line": false,
+   "kkadak_pdf": 0,
+   "md5": "25952eabd5f480aadf459a34bdddfe8e",
+   "trimmed": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "daysKept": null,
+    "baseKept": 8
+   },
+   "phone_flattened_pages": [
+    1,
+    6,
+    31
+   ]
+  }
+ },
+ "d25": {
+  "baby_p1": {
+   "days": {
+    "topic": "baby",
+    "found": true,
+    "opt": {
+     "from": "2026-12-25",
+     "to": "2027-01-04",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 1,
+    "ok": true,
+    "miss": []
+   },
+   "cap_n": 0,
+   "cap_ok": true,
+   "fit": [],
+   "err": null
+  },
+  "love": {
+   "days": {
+    "topic": "love",
+    "found": true,
+    "opt": {
+     "from": "2027-03-06",
+     "to": "2027-04-04",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 2,
+    "ok": true,
+    "miss": []
+   },
+   "cap_n": 4,
+   "cap_ok": true,
+   "fit": [
+    {
+     "title": "방위 지도",
+     "h0": 170,
+     "h1": 170,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null
+  },
+  "relation": {
+   "days": {},
+   "cap_n": 2,
+   "cap_ok": true,
+   "fit": [
+    {
+     "title": "사람들 사이의 내 모습",
+     "h0": 526,
+     "h1": 526,
+     "over": false,
+     "steps": 0
+    },
+    {
+     "title": "귀인 그림",
+     "h0": 526,
+     "h1": 526,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null
+  },
+  "wealth": {
+   "days": {},
+   "cap_n": 5,
+   "cap_ok": true,
+   "fit": [
+    {
+     "title": "내 돈의 그릇을 그림으로",
+     "h0": 390,
+     "h1": 378,
+     "over": false,
+     "steps": 2
+    },
+    {
+     "title": "등불 아래 한 해의 살림",
+     "h0": 350,
+     "h1": 350,
+     "over": false,
+     "steps": 0
+    }
+   ],
+   "err": null
+  },
+  "work": {
+   "days": {
+    "topic": "work",
+    "found": true,
+    "opt": {
+     "from": "2027-11-08",
+     "to": "2027-12-06",
+     "today": "2026-12-25",
+     "st": ""
+    },
+    "n": 5,
+    "avoid": 2,
+    "ok": true,
+    "miss": []
+   },
+   "cap_n": 6,
+   "cap_ok": true,
+   "fit": [
+    {
+     "title": "방위 지도",
+     "h0": 170,
+     "h1": 152,
+     "over": false,
+     "steps": 3
+    }
+   ],
+   "err": null
+  }
+ },
+ "screen_990": {
+  "wealth": {
+   "pages": 8,
+   "pn": 0,
+   "imgok": 2,
+   "imgs": 2,
+   "hold": false,
+   "cta": true,
+   "sw390": 390,
+   "sw360": 360,
+   "cw360": 360,
+   "pageerrors": [],
+   "h2": [
+    "",
+    "내 재물 사주 한 판",
+    "돈의 별",
+    "열두 달 돈의 흐름",
+    "등불 아래 한 해의 살림",
+    "2027년 1월 · 잠시 지키는 달",
+    "돈이 새는 이유",
+    "돈을 지키는 자리는 아직 남아 있어요"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n재물 9,900원 · 약 38쪽 프리미엄 PDF"
+  },
+  "relation": {
+   "pages": 8,
+   "pn": 0,
+   "imgok": 2,
+   "imgs": 2,
+   "hold": false,
+   "cta": true,
+   "sw390": 390,
+   "sw360": 360,
+   "cw360": 360,
+   "pageerrors": [],
+   "h2": [
+    "",
+    "내 사람 사주 한 판",
+    "사람들이 먼저 보는 내 얼굴",
+    "귀인 그림",
+    "힘이 붙는 세 달",
+    "2027년 1월 · 잠시 지키는 달",
+    "곁에 둘 사람, 거리 둘 사람",
+    "곁에 남을 사람은 아직 남아 있어요"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n인연 9,900원 · 약 32쪽 프리미엄 PDF"
+  },
+  "love": {
+   "pages": 8,
+   "pn": 0,
+   "imgok": 2,
+   "imgs": 2,
+   "hold": true,
+   "cta": false,
+   "sw390": 390,
+   "sw360": 360,
+   "cw360": 360,
+   "pageerrors": [],
+   "h2": [
+    "",
+    "내 사주 한 판",
+    "내 배우자 자리",
+    "인연이 있는 곳",
+    "2027년 1월 · 이어 가되 살필 달",
+    "이날 약속 잡아요",
+    "연애에서 되풀이되는 일",
+    "그 사람의 얼굴은 아직 남아 있어요"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n연애 9,900원 · 약 33쪽 프리미엄 PDF"
+  },
+  "work": {
+   "pages": 8,
+   "pn": 0,
+   "imgok": 2,
+   "imgs": 2,
+   "hold": true,
+   "cta": false,
+   "sw390": 390,
+   "sw360": 360,
+   "cw360": 360,
+   "pageerrors": [],
+   "h2": [
+    "",
+    "내 일 사주 한 판",
+    "타고난 일터 자리",
+    "내가 빛나는 자리",
+    "2027년 1월 · 이어 가기 좋은 달",
+    "이날 지원·면접·제안하기 좋아요",
+    "자꾸 걸려 넘어지는 곳",
+    "내가 움직일 방향은 아직 남아 있어요"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n일 9,900원 · 약 31쪽 프리미엄 PDF"
+  },
+  "baby": {
+   "pages": 8,
+   "pn": 0,
+   "imgok": 2,
+   "imgs": 2,
+   "hold": true,
+   "cta": false,
+   "sw390": 390,
+   "sw360": 360,
+   "cw360": 360,
+   "pageerrors": [],
+   "h2": [
+    "",
+    "부모가 되는 내 마음",
+    "자녀의 별로 본 마음",
+    "삼신할머니의 한마디",
+    "둘이 쉬기 좋은 날",
+    "2027년 1월 · 쉬면서 사람과 이어지는 달",
+    "내가 지치는 이유",
+    "나를 채워 주는 이야기는 아직 남아 있어요"
+   ],
+   "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지\n임신·자녀 9,900원 · 약 37쪽 프리미엄 PDF"
+  }
+ },
+ "p0_163": {
+  "scanned_in_topic_maker": 113,
+  "gone_from_8_pdfs": 110,
+  "left": 3,
+  "left_items": [
+   {
+    "topic": "인연·귀인",
+    "group": "세 달을 쓰는 법",
+    "original": "힘이 붙는 달에 먼저 다가가요",
+    "pdfs": [
+     "relation_19800.pdf",
+     "relation_9900.pdf"
+    ]
+   },
+   {
+    "topic": "인연·귀인",
+    "group": "세 달을 쓰는 법",
+    "original": "세 달 가운데 한 달을 골라 중요한 말이나 약속을 잡아 보세요.",
+    "pdfs": [
+     "relation_19800.pdf",
+     "relation_9900.pdf"
+    ]
+   },
+   {
+    "topic": "인연·귀인",
+    "group": "세 달 이렇게 해 봐요",
+    "original": "세 달에 한 명씩, 도와준 동료에게 인사해요.",
+    "pdfs": [
+     "relation_19800.pdf",
+     "relation_9900.pdf"
+    ]
+   }
+  ],
+  "note": "신년 50건(2,990원)은 이번 deep_v25 사본 범위 밖(ny2990 v6/v7 트랙)"
+ },
+ "kkadak_scan": {
+  "html": "build/topic_maker_v2.deep25.html (md5 592b5cf6da45e2718013a473b9765e99)",
+  "까닭_total": 0,
+  "readable_script_blocks_with_까닭": 0,
+  "L14925_var__code_까닭": 0,
+  "이유_total": 296,
+  "16_modules_까닭": 0,
+  "990_renders_까닭": 0,
+  "8_pdfs_까닭": 0
+ },
+ "kkadak_live": {
+  "/opt/paljagyeol/topic_maker_v2.html": {
+   "까닭": 253,
+   "md5": "fd653427a02ca41ccc765f2d2975cb5a"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/pdfgen.py": {
+   "까닭": 4,
+   "md5": "713350a0b9bacea36e47bb40cfe6c42a",
+   "note": "손님 화면 2 (SCREEN_END_TXT 재물·임신) + 주석 2"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/templates/screen.html": {
+   "까닭": 0,
+   "md5": "54c794dd2357d208e87cbefd2d49faf0"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/app.py": {
+   "까닭": 0,
+   "md5": "96c275c7a4cf125148ebf5f09484b6e3"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/latpeed.py": {
+   "까닭": 0,
+   "md5": "e97e56e47a83d0cb0105332a6ea17e6d"
+  },
+  "/var/www/paljagyeol/index.html": {
+   "까닭": 0,
+   "md5": "68a0a0471db57e22372140ed377d32bb"
+  },
+  "/opt/paljagyeol/pages-repo/index.html": {
+   "까닭": 0,
+   "md5": "68a0a0471db57e22372140ed377d32bb"
+  }
+ },
+ "kkadak_latpeed_public": {
+  "gm68X (9,900원 리포트)": {
+   "까닭": 0
+  },
+  "3yJN5 (19,800원 리포트)": {
+   "까닭": 0
+  },
+  "nmmWR (핵심 한 장 990원)": {
+   "까닭": 0
+  },
+  "edFxr (2027 신년운세)": {
+   "까닭_visible": 3,
+   "note": "👊 확실하게 밀고 나갈 달 — 까닭 세 가지와 날짜별 할 일 / ✋ 주의할 달과 피할 것 — 까닭 세 가지와 대신 할 일 / 비교적 밝게 잡히는 달 하나와 그 까닭"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "checked_at": "2026-12-25 21:20 KST",
+ "deep25_build": {
+  "html": "build/topic_maker_v2.deep25.html (md5 592b5cf6da45e2718013a473b9765e99)",
+  "까닭_total": 0,
+  "readable_script_blocks_with_까닭": 0,
+  "L14925_var__code_까닭": 0,
+  "이유_total": 296,
+  "16_modules_까닭": 0,
+  "990_renders_까닭": 0,
+  "8_pdfs_까닭": 0
+ },
+ "live_server_2026-12-25_21:18": {
+  "/opt/paljagyeol/topic_maker_v2.html": {
+   "까닭": 253,
+   "md5": "fd653427a02ca41ccc765f2d2975cb5a"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/pdfgen.py": {
+   "까닭": 4,
+   "md5": "713350a0b9bacea36e47bb40cfe6c42a",
+   "note": "손님 화면 2 (SCREEN_END_TXT 재물·임신) + 주석 2"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/templates/screen.html": {
+   "까닭": 0,
+   "md5": "54c794dd2357d208e87cbefd2d49faf0"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/app.py": {
+   "까닭": 0,
+   "md5": "96c275c7a4cf125148ebf5f09484b6e3"
+  },
+  "/opt/paljagyeol/checkout-server/checkout/latpeed.py": {
+   "까닭": 0,
+   "md5": "e97e56e47a83d0cb0105332a6ea17e6d"
+  },
+  "/var/www/paljagyeol/index.html": {
+   "까닭": 0,
+   "md5": "68a0a0471db57e22372140ed377d32bb"
+  },
+  "/opt/paljagyeol/pages-repo/index.html": {
+   "까닭": 0,
+   "md5": "68a0a0471db57e22372140ed377d32bb"
+  }
+ },
+ "latpeed_public_4_products": {
+  "gm68X (9,900원 리포트)": {
+   "까닭": 0
+  },
+  "3yJN5 (19,800원 리포트)": {
+   "까닭": 0
+  },
+  "nmmWR (핵심 한 장 990원)": {
+   "까닭": 0
+  },
+  "edFxr (2027 신년운세)": {
+   "까닭_visible": 3,
+   "note": "👊 확실하게 밀고 나갈 달 — 까닭 세 가지와 날짜별 할 일 / ✋ 주의할 달과 피할 것 — 까닭 세 가지와 대신 할 일 / 비교적 밝게 잡히는 달 하나와 그 까닭"
+  }
+ },
+ "note": "v25 원본 16모듈은 까닭 0. 최종 사본 html 은 까닭→이유 조사 포함 전수 치환으로 0. 라이브는 무변경(다음 배포 시 반영 필요)."
+}

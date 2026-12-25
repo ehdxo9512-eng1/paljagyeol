@@ -5538,7 +5538,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     var b=ms[bi],c=ms[nyCareIdx(ms,bi)],p=NYP[b.ss],q=NYC[c.ss];
     function box(k,ic,lb,mo,tt,bd){return '<section class="ny-t '+k+'"><div class="ny-th"><span class="ny-ic" aria-hidden="true">'+ic+'</span><span class="ny-tl">'+lb+'</span></div><span class="ny-mb">'+mo+'</span><h3>'+tt+'</h3>'+bd+'</section>';}
     var hd='<p class="ny-twohd"><span>2027년, 이 두 가지만 기억하세요</span></p>',L1='확실하게 밀고 나갈 것',L2='주의할 달과 피할 것';
-    if(!paid)return '<div class="ny-two pre">'+hd+box('go','👊',L1,v(nyLabel(b)),'이달에 무엇을 밀어붙일까요?','<p>내 사주에서 찾은 까닭 세 가지와 날짜별로 할 일을 알려 드려요.</p>')
+    if(!paid)return '<div class="ny-two pre">'+hd+box('go','👊',L1,'몇 월일까요?','이달에 무엇을 밀어붙일까요?','<p>내 사주에서 찾은 까닭 세 가지와 날짜별로 할 일을 알려 드려요.</p>')
       +box('ca','✋',L2,'몇 월일까요?','언제, 무엇을 피해야 할까요?','<p>왜 그달인지, 무엇을 피하고 대신 무엇을 할지 알려 드려요.</p>')+'<p class="ny-twoft">두 칸의 자세한 내용은 2,990원으로 열면 보여요</p></div>';
     return '<div class="ny-two">'+hd+box('go','👊',L1,v(nyLabel(b).slice(0,6)+nySpan(b)),v(p[0]),nyReason(ch,b,true)+'<div class="ny-act"><p class="ny-wh">날짜별로 이렇게 하세요</p><ol>'+p[1].map(function(x,k){return '<li><i>'+(k+1)+'</i><div><b>'+nyDay(b,k)+'</b>'+v(x)+'</div></li>'}).join('')+'</ol></div>')
       +box('ca','✋',L2,v(nyLabel(c).slice(0,6)+nySpan(c)),v(q[0]),nyReason(ch,c,false)+'<div class="ny-act"><p class="ny-wh">이것만은 피하세요</p><p class="ny-no">'+v(q[1])+'</p><p class="ny-wh ny-in">대신 이렇게 하세요</p><ul>'+q[2].map(function(x){return '<li>'+v(x)+'</li>'}).join('')+'</ul></div>')+'</div>';}
@@ -5595,7 +5595,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     ovBody.innerHTML='<div class="ny-wrap">'
       +'<p class="ov-eb">2027 신년 결 · 2,990원</p>'
       +'<h2 class="ov-h2">2027년 정미(丁未)년,<br>그대의 한 해 결</h2>'
-      +'<p class="ov-sub">커피 한 잔 값으로 보는 2027 나의 운세 ❤️<br>생년월일을 넣으면 2027년 한 해 총평과 비교적 밝게 잡히는 달 하나를 먼저 보여 드려요.<br><br>열두 달 전체는 2,990원으로 펼쳐져요.</p>'
+      +'<p class="ov-sub">커피 한 잔 값으로 보는 2027 나의 운세 ❤️<br>생년월일을 넣으면 내 사주와 2027년 정미년의 관계를 먼저 보여 드려요.<br><br>한 해 총평과 열두 달 전체는 2,990원으로 펼쳐져요.</p>'
       +'<div class="ov-card">'
       +'<div class="ov-calrow"><span class="ov-lab" style="margin:0">태어난 날</span><div class="ov-seg" id="nyCal"><button type="button" data-v="sol" aria-pressed="'+(lun?'false':'true')+'">양력</button><button type="button" data-v="lun" aria-pressed="'+(lun?'true':'false')+'">음력</button></div></div>'
       +'<div class="ov-dg"><label>년<input class="ov-inp" id="nyY" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1995" value="'+v(py)+'"></label><label>월<input class="ov-inp" id="nyM" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="05" value="'+v(pm)+'"></label><label>일<input class="ov-inp" id="nyD" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="15" value="'+v(pd)+'"></label></div>'
@@ -5632,13 +5632,13 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
     var bi=nyBest(arr), best=arr[bi];
     var dmS=MJ_S[ch.D], dmEl=MJ_EL[ch.D>>1], nyL=nyLines(arr);
     var yc=newYear(dmS,'丁','2027년 정미(丁未)년',{label:nyLabel(best),why:nyWhy(ch,best)});
-    var bestHtml='<div class="ny-best"><span class="ny-bestlb">비교적 밝게 잡히는 달</span><div class="ny-bm"><b>'+v(nyLabel(best))+'</b><span>'+v(best.gzKo)+'월 · '+v(nyRange(best))+'</span></div><p class="ny-why"><b>근거</b> '+v(nyL[bi][1])+'</p>'+nyChips(ch,best)+'</div>';
+    var bestHtml=nyPaid?('<div class="ny-best"><span class="ny-bestlb">비교적 밝게 잡히는 달</span><div class="ny-bm"><b>'+v(nyLabel(best))+'</b><span>'+v(best.gzKo)+'월 · '+v(nyRange(best))+'</span></div><p class="ny-why"><b>근거</b> '+v(nyL[bi][1])+'</p>'+nyChips(ch,best)+'</div>'):'<div class="ny-best"><span class="ny-bestlb">비교적 밝게 잡히는 달</span><div class="ny-bm"><b>몇 월일까요?</b><span>2,990원에서 바로 공개돼요</span></div><p class="ny-why">내 사주에 가장 힘이 실리는 달과 이유를 2,990원에서 열어 드려요.</p></div>';
     var rest;
     if(nyPaid){
       var seen={},rows=arr.map(function(m){return nyFull(ch,m,nyL,seen,m===best)}).join('');
       rest='<div class="ny-all"><p class="ny-allhd">2027년 열두 달 전체</p><p class="ny-yr">사주의 새해는 1월 1일이 아니라 <b>입춘(2월 4일)</b>에 시작해요. 그래서 <b>2027년 2월부터 2028년 1월까지</b>가 정미년 열두 달이에요.</p>'+rows+'</div>';
     }else{
-      var lockRows=arr.filter(function(_,i){return i!==bi;}).map(function(m){
+      var lockRows=arr.map(function(m){
         return '<div class="ny-mo blur"><b>'+v(nyLabel(m))+'</b><span class="gz">'+v(m.gzKo)+'월</span></div>';
       }).join('');
       rest='<p class="ny-yr">사주의 새해는 1월 1일이 아니라 <b>입춘(2월 4일)</b>에 시작해요. 그래서 <b>2027년 2월부터 2028년 1월까지</b>가 정미년 열두 달이에요.</p><div class="ny-lock"><div class="ny-locklist" aria-hidden="true">'+lockRows+'</div>'
@@ -5651,7 +5651,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       +'<div class="ny-hd"><span class="ny-chip">2027 신년 결 · 2,990원</span><span class="ny-sub">정미(丁未)년 · 내 일간 '+dmS+'('+dmEl+') 기준</span></div>'
       +'<h2 class="ny-title">2027년 <span class="nw">정미(丁未)년,</span> 그대의 한 해 결</h2>'
       +'<p class="ny-for">내 일간 <b>'+dmS+'('+dmEl+')</b> × 2027년 천간 <b>丁(정화)</b> = <b>'+v(yc.sipsin)+'</b>'+(NYS[yc.sipsin]?', '+v(NYS[yc.sipsin][0]):'')+'</p>'
-      +'<div class="ny-overview"><h3>'+v(yc.head)+'<span class="ny-ovt">'+v(yc.sub)+'</span></h3><p>'+nyBr(yc.body)+'</p><p class="ny-care"><b>'+v(yc.care)+'</b></p></div>'
+      +'<div class="ny-overview"><h3>'+v(yc.head)+(nyPaid?('<span class="ny-ovt">'+v(yc.sub)+'</span></h3><p>'+nyBr(yc.body)+'</p><p class="ny-care"><b>'+v(yc.care)+'</b></p>'):('<span class="ny-ovt">'+v(yc.sub)+'</span></h3><p>2027년 흐름의 핵심과 꼭 조심할 것은 2,990원에서 이어서 보여 드려요.</p>'))+'</div>'
       +bestHtml+nyTwo(ch,arr,bi,nyPaid)+rest
       +'<p class="td-disc">'+v(yc.note)+'</p>'
       +'</div>';

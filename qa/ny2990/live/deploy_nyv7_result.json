@@ -1,0 +1,8 @@
+{
+ "backups": {
+  "/opt/paljagyeol/backups/pdfgen.py.before-nyv7-20261225": "07c2225de68afdc1b7044a3b00fc8b28",
+  "/opt/paljagyeol/backups/pages-repo_index.html.before-nyv7-20261225": "4c9c4688a36065fa95a6548c50423e6a",
+  "/opt/paljagyeol/backups/www-paljagyeol_index.html.before-nyv7-20261225": "4c9c4688a36065fa95a6548c50423e6a"
+ },
+ "md5_out": "internal_healthz=200\napi_healthz=200\nsite_http=200\n713350a0b9bacea36e47bb40cfe6c42a  /opt/paljagyeol/checkout-server/checkout/pdfgen.py\n68a0a0471db57e22372140ed377d32bb  /opt/paljagyeol/pages-repo/index.html\n68a0a0471db57e22372140ed377d32bb  /var/www/paljagyeol/index.html\ne97e56e47a83d0cb0105332a6ea17e6d  /opt/paljagyeol/checkout-server/checkout/latpeed.py\n54c794dd2357d208e87cbefd2d49faf0  /opt/paljagyeol/checkout-server/checkout/templates/screen.html\nfd653427a02ca41ccc765f2d2975cb5a  /opt/paljagyeol/topic_maker_v2.html\nHOLD_HIGH_TIER_AUTOSEND=1\nALLOW_HIGH_TIER_AUTOSEND_TOPICS=wealth,relation\n6|14\n2026-12-25 20:41:19 KST\n"
+}

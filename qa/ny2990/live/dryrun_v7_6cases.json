@@ -1,0 +1,128 @@
+{
+ "ts": "2026-12-25 20:41:25",
+ "expect": {
+  "two": 2,
+  "why": 6,
+  "steps": 0,
+  "rows": 12,
+  "flow": 24,
+  "bad": false
+ },
+ "cases": [
+  {
+   "label": "00:30",
+   "arg_time": "오전 12:30",
+   "elapsed_s": 3.1,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 30470,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  },
+  {
+   "label": "08:05",
+   "arg_time": "오전 8:05",
+   "elapsed_s": 2.95,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 30470,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  },
+  {
+   "label": "09:20",
+   "arg_time": "오전 9:20",
+   "elapsed_s": 2.95,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 30470,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  },
+  {
+   "label": "12:00",
+   "arg_time": "오후 12:00",
+   "elapsed_s": 2.94,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 29510,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  },
+  {
+   "label": "13:50",
+   "arg_time": "오후 1:50",
+   "elapsed_s": 3.02,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 30470,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  },
+  {
+   "label": "빈 시각",
+   "arg_time": null,
+   "elapsed_s": 3.11,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "pass": true,
+   "html_len": 30470,
+   "has_sangcheo": true,
+   "has_gasido": false,
+   "ny_dd": 6,
+   "has_2990": true
+  }
+ ],
+ "all_pass": true
+}

@@ -1,0 +1,50 @@
+{
+ "id": "wealth_unknown",
+ "ok": true,
+ "out": "wealth_unknown.pdf",
+ "html_md5": "a2c7b939",
+ "pages": 43,
+ "dom_pages": 43,
+ "expected_pages": 43,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "deep_guard": {
+  "guard": {
+   "topic": "wealth",
+   "deep": 14,
+   "deepDom": 14,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 3,
+   "ansDom": 3,
+   "baseDom": 12,
+   "total": 43
+  },
+  "trim": null
+ },
+ "bytes": 2680249,
+ "md5": "fb887cd219c69691d9166448f9a5e34a",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  11,
+  17,
+  36
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 0,
+ "trimmed_deep_kept": null,
+ "trimmed_base_kept": null,
+ "trimmed": null,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/",
+  "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/"
+ ],
+ "cardmd_wait_ms": 7,
+ "build_ms": 9788,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 12.0
+}

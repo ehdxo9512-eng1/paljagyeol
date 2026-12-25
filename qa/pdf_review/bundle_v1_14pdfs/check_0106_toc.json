@@ -1,0 +1,60 @@
+[
+ {
+  "file": "wealth_0106_19800.pdf",
+  "pages": 47,
+  "toc_page": 2,
+  "toc_num": 21,
+  "first_month_page": 21,
+  "toc_matches": true,
+  "page_at_toc_starts_jan": true,
+  "jan_span_ok": true,
+  "chap_months": [
+   "1월",
+   "2월",
+   "3월",
+   "4월",
+   "5월",
+   "6월",
+   "7월",
+   "8월",
+   "9월",
+   "10월",
+   "11월",
+   "12월"
+  ],
+  "chap_count": 12,
+  "has_2026_12": 0,
+  "has_오늘부터": 0,
+  "has_2027_12": 1,
+  "jan_text_head": "2027년 1월 · 辛丑월 잠시 지키는 달 · 2027년 1월 6일~2월 3일 丑 이 달의 모습 들은 돈 이야기는 직접 확인한 뒤 움직이세요 배우는 데 쓸 돈의 한도를 먼저 정해 보세요 첫째 주 안 쓰는 강의와 구독"
+ },
+ {
+  "file": "relation_0106_19800.pdf",
+  "pages": 39,
+  "toc_page": 2,
+  "toc_num": 13,
+  "first_month_page": 13,
+  "toc_matches": true,
+  "page_at_toc_starts_jan": true,
+  "jan_span_ok": true,
+  "chap_months": [
+   "1월",
+   "2월",
+   "3월",
+   "4월",
+   "5월",
+   "6월",
+   "7월",
+   "8월",
+   "9월",
+   "10월",
+   "11월",
+   "12월"
+  ],
+  "chap_count": 12,
+  "has_2026_12": 0,
+  "has_오늘부터": 0,
+  "has_2027_12": 1,
+  "jan_text_head": "2027년 1월 · 辛丑월 잠시 지키는 달 · 2027년 1월 6일~2월 3일 丑 이 달의 모습 솔직한 말이 튀기 쉬워요 의견은 둘만 있을 때 전하세요. 1월 첫째 주 할 말은 적어 두고 다음 날 다시 봐요. 景 이"
+ }
+]

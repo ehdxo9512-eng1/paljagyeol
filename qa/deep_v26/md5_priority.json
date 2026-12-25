@@ -5,10 +5,10 @@
   "topic": "wealth",
   "tier": "19800",
   "file": "윤도현_재물_19800.pdf",
-  "md5": "fbed4e66f6910d7dc1eb9461ea27c689",
+  "md5": "bc6f8e6c5ed91b962b17522063926d59",
   "pages": 44,
-  "gate": "FAIL",
-  "gate_bad": 3
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "wealth_9900_00",
@@ -16,10 +16,10 @@
   "topic": "wealth",
   "tier": "9900",
   "file": "윤도현_재물_9900.pdf",
-  "md5": "7eb05a7a5b898f8d45231b34f84f5bcf",
+  "md5": "646eafa4771338cd4d0d44a5208f12bf",
   "pages": 38,
-  "gate": "FAIL",
-  "gate_bad": 1
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "relation_19800_00",
@@ -27,10 +27,10 @@
   "topic": "relation",
   "tier": "19800",
   "file": "윤도현_인연_19800.pdf",
-  "md5": "ffa0d32a6d7259838b4bbfbd460448e1",
+  "md5": "db3537140f95efeff641787561b9c336",
   "pages": 38,
-  "gate": "FAIL",
-  "gate_bad": 4
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "relation_9900_00",
@@ -38,10 +38,10 @@
   "topic": "relation",
   "tier": "9900",
   "file": "윤도현_인연_9900.pdf",
-  "md5": "a7a9c402fb7f30d51cddf931ab91e364",
+  "md5": "2e3be376d2cd1ecefd6e6bea0407b344",
   "pages": 32,
-  "gate": "FAIL",
-  "gate_bad": 2
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "love_19800_00",
@@ -49,7 +49,7 @@
   "topic": "love",
   "tier": "19800",
   "file": "윤도현_연애_19800.pdf",
-  "md5": "2c94d5d247dc472adff8ced12718ffd5",
+  "md5": "cf70c213a039ec4ea98a15bfd8b677ad",
   "pages": 41,
   "gate": "PASS",
   "gate_bad": 0
@@ -60,7 +60,7 @@
   "topic": "love",
   "tier": "9900",
   "file": "윤도현_연애_9900.pdf",
-  "md5": "ea00e41dd8c9a57d02e80bec809b55d6",
+  "md5": "7867c48c447f2aca851aa3483bea4ce9",
   "pages": 33,
   "gate": "PASS",
   "gate_bad": 0
@@ -71,10 +71,10 @@
   "topic": "wealth",
   "tier": "19800",
   "file": "한지윤_재물_19800.pdf",
-  "md5": "4be2555fc402179edb88790dde013cb5",
+  "md5": "f8cafc6c0da41e84dde7f5d67d9a9836",
   "pages": 45,
-  "gate": "FAIL",
-  "gate_bad": 3
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "wealth_9900_30",
@@ -82,10 +82,10 @@
   "topic": "wealth",
   "tier": "9900",
   "file": "한지윤_재물_9900.pdf",
-  "md5": "91a59d0649f99f06e49625fc6dcd43d1",
+  "md5": "07ad2b3f5b9b15641806561153deccd8",
   "pages": 38,
-  "gate": "FAIL",
-  "gate_bad": 1
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "relation_19800_30",
@@ -93,10 +93,10 @@
   "topic": "relation",
   "tier": "19800",
   "file": "한지윤_인연_19800.pdf",
-  "md5": "ed233768c149eb708b30201fbdfe1215",
+  "md5": "75da0344e7af56c57a65c4956f805f23",
   "pages": 38,
-  "gate": "FAIL",
-  "gate_bad": 4
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "relation_9900_30",
@@ -104,10 +104,10 @@
   "topic": "relation",
   "tier": "9900",
   "file": "한지윤_인연_9900.pdf",
-  "md5": "954d37d72e82b91f43a249bdc1c70c36",
+  "md5": "6f1f1b37cab53e12a2e0ffe5e002a9be",
   "pages": 32,
-  "gate": "FAIL",
-  "gate_bad": 2
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "love_19800_30",
@@ -115,7 +115,7 @@
   "topic": "love",
   "tier": "19800",
   "file": "한지윤_연애_19800.pdf",
-  "md5": "08bcdc652bb5d2cd25b7a7a89edfa64d",
+  "md5": "f30d85c6852681f6ed5b4db854992103",
   "pages": 41,
   "gate": "PASS",
   "gate_bad": 0
@@ -126,7 +126,7 @@
   "topic": "love",
   "tier": "9900",
   "file": "한지윤_연애_9900.pdf",
-  "md5": "bf625e07cc09abe6bdc31cc905a4f93d",
+  "md5": "036cf82ce5c27a903ff8e237cfa953f4",
   "pages": 33,
   "gate": "PASS",
   "gate_bad": 0
@@ -137,10 +137,10 @@
   "topic": "wealth",
   "tier": "19800",
   "file": "문지호_재물_19800.pdf",
-  "md5": "6672acb7acf3e9b8e528d71cc6348dca",
+  "md5": "997c816c9f7e0e4e6581fff21fd1424a",
   "pages": 45,
-  "gate": "FAIL",
-  "gate_bad": 3
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "wealth_9900_11",
@@ -148,7 +148,7 @@
   "topic": "wealth",
   "tier": "9900",
   "file": "문지호_재물_9900.pdf",
-  "md5": "4febb08523117ecc173ab1c5db0596e4",
+  "md5": "a41ff3af28a4a781412d06451851b403",
   "pages": 38,
   "gate": "PASS",
   "gate_bad": 0
@@ -159,10 +159,10 @@
   "topic": "relation",
   "tier": "19800",
   "file": "문지호_인연_19800.pdf",
-  "md5": "38de795bf71bf071486bd1379c4fab22",
+  "md5": "7b31cffbcc242a355dfa0ea3b199b79f",
   "pages": 38,
-  "gate": "FAIL",
-  "gate_bad": 5
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "relation_9900_11",
@@ -170,10 +170,10 @@
   "topic": "relation",
   "tier": "9900",
   "file": "문지호_인연_9900.pdf",
-  "md5": "ac3660e2386d9fa435f445834997008d",
+  "md5": "8d425bb4abb64ef522745fb435713a37",
   "pages": 32,
-  "gate": "FAIL",
-  "gate_bad": 3
+  "gate": "PASS",
+  "gate_bad": 0
  },
  {
   "name": "love_19800_11",
@@ -181,7 +181,7 @@
   "topic": "love",
   "tier": "19800",
   "file": "문지호_연애_19800.pdf",
-  "md5": "7781546c80160c6d1c8576dc2fd312c2",
+  "md5": "11d15e7b8dc35508e9db7f34060f10e6",
   "pages": 41,
   "gate": "PASS",
   "gate_bad": 0
@@ -192,7 +192,7 @@
   "topic": "love",
   "tier": "9900",
   "file": "문지호_연애_9900.pdf",
-  "md5": "2ce4122ea8daf5e1e1fbcc5727418960",
+  "md5": "a797e3a2a3ed91357f6e88f8f5ccd080",
   "pages": 33,
   "gate": "PASS",
   "gate_bad": 0

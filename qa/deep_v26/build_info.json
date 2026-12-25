@@ -1,22 +1,28 @@
 {
  "basis": "/workspace/work/paljagyeol/love-days-hotfix-2026-12-26/prepared/topic_maker_v2.dayshotfix.html",
  "basis_md5": "bb4ae97d70c1bdd6e1f58d2c8bf70162",
- "out": "/workspace/work/paljagyeol/deep-v26-r2-2026-12-26/build/topic_maker_v2.v26r2.html",
- "out_md5": "05e68f24ddb6d64b7ed5a0517be8f3ae",
- "out_bytes": 7937857,
- "deep_js_md5": "b93b57473e3b075542d83c8f79015497",
- "layer_md5": "2eae180ee530575097ab240c39cdcf36",
+ "out": "/workspace/work/paljagyeol/deep-v26-r3-2026-12-26/build/topic_maker_v2.v26r3.html",
+ "out_md5": "8d0acd59adb634edbbda85f26fc78149",
+ "out_bytes": 7948810,
+ "deep_js_md5": "62f18ae7131e5ec0133ec0de0f763165",
+ "layer_md5": "d0eb51ac1a1cda261f0be3065b87e036",
  "inputs": {
-  "cap.js": "85393eec8caf1c4bb3069c1558836643",
-  "answer.js": "d2c4567781dab314ff73f1dfa22f1d6d",
+  "cap.js": "1c86106596ff1b9a743b1e5c7bd4d2f5",
+  "answer.js": "5352764ed61d961382c7d62f314a28db",
   "months.js": "6be42073fe88633c3f0304742a6e7c8f",
   "relation.js": "a9b8f2e38c67c232a172ba24feac08a9",
-  "gate.py": "6836f09d61bd4b83c0801b1708409217"
+  "wealth.js": "65fd6d647698281ce2b31e17a79f7785",
+  "work.js": "3b75f81389aa162094ff71a72a92e45b",
+  "gate.py": "672b0cf22cb905ff84c1fa7428ffdbac"
  },
  "patches": {
-  "answer_topic": "o.topic=topic 추가",
-  "work_interview_key": "keyImg:'interview' → img[src*=interview] 로 찾음 (상태별 제목 무관)",
-  "wealth_five": "D25_CAP_PLAN.wealth + {key:'다섯해', hasEl:'.bl .by'} · d25fiveQ2(p)"
+  "r2_answer_topic": "o.topic=topic 추가",
+  "r2_work_interview_key": "keyImg:'interview'",
+  "r2_wealth_five": "D25_CAP_PLAN.wealth + 다섯해 rows · d25fiveQ2(p)",
+  "r3_5_sedal": "relation '힘이 붙는 세 달' · love '열두 달 사랑의 흐름' → CAP.make('세달',topic,q,{months,st}) + .hd p=o.best",
+  "r3_6_gwiin": "relation '귀인 그림' → img 330px + .artcap 삭제 + CAP.lines(CAP.make('귀인'))",
+  "r3_7_toc": "relation 그림 쪽 group 1 (p6·p10) + 묶음 안 pno 정렬",
+  "r3_8_five": "「가장 강함」→「움직임이 큰 해」·제목 아래 글·같은 높이 3개 이상 한 줄"
  },
  "까닭": 0
 }

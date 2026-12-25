@@ -1,0 +1,1062 @@
+{
+ "pdfs": {
+  "love.pdf": {
+   "pages": 41,
+   "res_ok": true,
+   "expected_pages": 41,
+   "dom_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    6,
+    8,
+    12,
+    34,
+    35
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "재성"
+   ],
+   "dom_count": 5,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 24,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 37,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 겁재로 들어와요"
+    },
+    {
+     "page": 38,
+     "line": "2027년 1월 5일~2월 3일에는 辛(신)이 정인으로 들어와요"
+    },
+    {
+     "page": 39,
+     "line": "2027년 6월 6일~7월 6일에는 丙(병)이 편재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "love_9900.pdf": {
+   "pages": 33,
+   "res_ok": true,
+   "expected_pages": 33,
+   "dom_pages": 33,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    6,
+    8,
+    12
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [],
+   "dom_count": 3,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 17,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "trim": {
+    "deepKept": 7,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [
+    {
+     "page": 31,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 겁재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 19
+  },
+  "relation.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    14,
+    32
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 6,
+   "imgs_ok": 6,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "식상"
+   ],
+   "dom_count": 6,
+   "low_count": 3,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 22,
+   "pn_bad": 0,
+   "five_year_pages": [
+    27,
+    28,
+    29
+   ],
+   "five_year_graph_pages": [
+    27
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 34,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    },
+    {
+     "page": 35,
+     "line": "2027년 3월 6일~4월 4일에는 癸(계)가 정재로 들어와요"
+    },
+    {
+     "page": 36,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    }
+   ],
+   "five_tie_line": true,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 1,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "relation_9900.pdf": {
+   "pages": 32,
+   "res_ok": true,
+   "expected_pages": 32,
+   "dom_pages": 32,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    12
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 5,
+   "imgs_ok": 5,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "식상"
+   ],
+   "dom_count": 4,
+   "low_count": 1,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 16,
+   "pn_bad": 0,
+   "five_year_pages": [
+    25,
+    26,
+    27
+   ],
+   "five_year_graph_pages": [
+    25
+   ],
+   "trim": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 9
+   },
+   "when_body_lines": [
+    {
+     "page": 30,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 정관으로 들어와요"
+    }
+   ],
+   "five_tie_line": true,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 1,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 20
+  },
+  "wealth.pdf": {
+   "pages": 44,
+   "res_ok": true,
+   "expected_pages": 44,
+   "dom_pages": 44,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    18,
+    37
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 8,
+   "imgs_ok": 8,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 7,
+   "low_count": 3,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 25,
+   "pn_bad": 0,
+   "five_year_pages": [
+    32,
+    33,
+    34
+   ],
+   "five_year_graph_pages": [
+    32
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 41,
+     "line": "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 정인으로 들어와요"
+    },
+    {
+     "page": 42,
+     "line": "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 정인으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 29
+  },
+  "wealth_9900.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    16
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 5,
+   "low_count": 1,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 19,
+   "pn_bad": 0,
+   "five_year_pages": [
+    30,
+    31,
+    32
+   ],
+   "five_year_graph_pages": [
+    30
+   ],
+   "trim": {
+    "deepKept": 12,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 24
+  },
+  "wealth_house.pdf": {
+   "pages": 45,
+   "res_ok": true,
+   "expected_pages": 45,
+   "dom_pages": 45,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    19,
+    38
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 8,
+   "imgs_ok": 8,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "재성"
+   ],
+   "dom_count": 6,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 25,
+   "pn_bad": 0,
+   "five_year_pages": [
+    33,
+    34,
+    35
+   ],
+   "five_year_graph_pages": [
+    33
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 42,
+     "line": "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 편인으로 들어와요"
+    },
+    {
+     "page": 43,
+     "line": "2027년 5월 6일~6월 5일에는 乙(을)이 상관으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 30
+  },
+  "wealth_house_9900.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    16
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [],
+   "dom_count": 4,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 19,
+   "pn_bad": 0,
+   "five_year_pages": [
+    30,
+    31,
+    32
+   ],
+   "five_year_graph_pages": [
+    30
+   ],
+   "trim": {
+    "deepKept": 12,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 24
+  },
+  "wealth_unknown.pdf": {
+   "pages": 43,
+   "res_ok": true,
+   "expected_pages": 43,
+   "dom_pages": 43,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    17,
+    36
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 8,
+   "imgs_ok": 8,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [
+    "식상"
+   ],
+   "dom_count": 7,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 24,
+   "pn_bad": 0,
+   "five_year_pages": [
+    31,
+    32,
+    33
+   ],
+   "five_year_graph_pages": [
+    31
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 40,
+     "line": "2027년 7월 7일~8월 7일에는 丁(정)이 정인으로 들어와요"
+    },
+    {
+     "page": 41,
+     "line": "2027년 10월 8일~11월 7일에는 庚(경)이 식신으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 28
+  },
+  "wealth_unknown_9900.pdf": {
+   "pages": 38,
+   "res_ok": true,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    11,
+    16
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "관성"
+   ],
+   "low_set": [],
+   "dom_count": 5,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 19,
+   "pn_bad": 0,
+   "five_year_pages": [
+    30,
+    31,
+    32
+   ],
+   "five_year_graph_pages": [
+    30
+   ],
+   "trim": {
+    "deepKept": 12,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 11
+   },
+   "when_body_lines": [],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 24
+  },
+  "work.pdf": {
+   "pages": 41,
+   "res_ok": true,
+   "expected_pages": 41,
+   "dom_pages": 41,
+   "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    1,
+    6,
+    9,
+    16,
+    34,
+    35,
+    41
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 7,
+   "imgs_ok": 7,
+   "bad_imgs": [],
+   "fonts": 9,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "인성"
+   ],
+   "low_set": [
+    "비겁"
+   ],
+   "dom_count": 5,
+   "low_count": 2,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 25,
+   "pn_bad": 0,
+   "five_year_pages": [
+    29,
+    30,
+    31
+   ],
+   "five_year_graph_pages": [
+    29
+   ],
+   "trim": null,
+   "when_body_lines": [
+    {
+     "page": 37,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    },
+    {
+     "page": 38,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    },
+    {
+     "page": 39,
+     "line": "2027년 11월 8일~12월 6일에는 辛(신)이 정재로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": null,
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 25
+  },
+  "work_9900.pdf": {
+   "pages": 31,
+   "res_ok": true,
+   "expected_pages": 31,
+   "dom_pages": 31,
+   "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+   "phone_danger": 0,
+   "phone_danger_now": 0,
+   "phone_risk_now": {},
+   "phone_flattened_pages": [
+    1,
+    6,
+    31
+   ],
+   "phone_flatten_error": null,
+   "page_errors": [],
+   "console_errors": [],
+   "raw_luminosity": 0,
+   "raw_smask": 2,
+   "imgs": 3,
+   "imgs_ok": 3,
+   "bad_imgs": [],
+   "fonts": 8,
+   "font_not_embedded": [
+    ""
+   ],
+   "dom_set": [
+    "인성"
+   ],
+   "low_set": [],
+   "dom_count": 3,
+   "low_count": 0,
+   "domlow_conflict": false,
+   "toc_bad": 0,
+   "toc_rows": 15,
+   "pn_bad": 0,
+   "five_year_pages": [
+    24,
+    25,
+    26
+   ],
+   "five_year_graph_pages": [
+    24
+   ],
+   "trim": {
+    "deepKept": 8,
+    "monthKept": 12,
+    "yearKept": 2,
+    "ansKept": 1,
+    "baseKept": 8
+   },
+   "when_body_lines": [
+    {
+     "page": 29,
+     "line": "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요"
+    }
+   ],
+   "five_tie_line": false,
+   "guard_over": [],
+   "guard_over_pages": [],
+   "trim_over": [],
+   "five_tie_guard": 0,
+   "ans_go_default": 0,
+   "ans_no_default": 0,
+   "ans_pages": 20
+  }
+ },
+ "probe": {
+  "love": {
+   "pages": 41,
+   "dom": "관성",
+   "low": "재성",
+   "mostEl": "토",
+   "lowEl": "화",
+   "pageerrors": []
+  },
+  "relation": {
+   "pages": 38,
+   "dom": "관성",
+   "low": "식상",
+   "mostEl": "목",
+   "lowEl": "금",
+   "pageerrors": []
+  },
+  "wealth": {
+   "pages": 44,
+   "dom": "관성",
+   "low": "비겁",
+   "mostEl": "토",
+   "lowEl": "수",
+   "pageerrors": []
+  },
+  "wealth_house": {
+   "pages": 45,
+   "dom": "관성",
+   "low": "재성",
+   "mostEl": "토",
+   "lowEl": "화",
+   "pageerrors": []
+  },
+  "wealth_unknown": {
+   "pages": 43,
+   "dom": "관성",
+   "low": "식상",
+   "mostEl": "목",
+   "lowEl": "금",
+   "pageerrors": []
+  },
+  "work": {
+   "pages": 41,
+   "dom": "인성",
+   "low": "비겁",
+   "mostEl": "목",
+   "lowEl": "화",
+   "pageerrors": []
+  }
+ },
+ "when": {
+  "love": [
+   {
+    "ask": "제 인연은 언제쯤 나타나나요?",
+    "when": {
+     "d": "2027년 3월 6일~4월 4일",
+     "s": "癸"
+    },
+    "dom": "만남"
+   },
+   {
+    "ask": "먼저 연락해도 괜찮을까요?",
+    "when": {
+     "d": "2027년 1월 5일~2월 3일",
+     "s": "辛"
+    },
+    "dom": "연락"
+   },
+   {
+    "ask": "좋아하는 사람에게 고백해도 될까요?",
+    "when": {
+     "d": "2027년 6월 6일~7월 6일",
+     "s": "丙"
+    },
+    "dom": "고백"
+   }
+  ],
+  "relation": [
+   {
+    "ask": "팀장이 저만 미워해요",
+    "when": {
+     "d": "2027년 5월 6일~6월 5일",
+     "s": "乙"
+    },
+    "dom": "직장"
+   },
+   {
+    "ask": "도와줄 사람은 언제 나타날까요",
+    "when": {
+     "d": "2027년 3월 6일~4월 4일",
+     "s": "癸"
+    },
+    "dom": "그밖"
+   },
+   {
+    "ask": "이직해서 사람 관계가 걱정돼요",
+    "when": {
+     "d": "2027년 5월 6일~6월 5일",
+     "s": "乙"
+    },
+    "dom": "이직"
+   }
+  ],
+  "wealth": [
+   {
+    "ask": "시어머니가 자꾸 연락 없이 와요",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "가족"
+   },
+   {
+    "ask": "강아지 키워도 될까요",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "그밖"
+   }
+  ],
+  "wealth_house": [
+   {
+    "ask": "시어머니가 자꾸 연락 없이 와요",
+    "when": {
+     "d": "2026년 12월 25일~2027년 1월 4일",
+     "s": "庚"
+    },
+    "dom": "가족"
+   },
+   {
+    "ask": "강아지 키워도 될까요",
+    "when": {
+     "d": "2027년 5월 6일~6월 5일",
+     "s": "乙"
+    },
+    "dom": "그밖"
+   }
+  ],
+  "wealth_unknown": [
+   {
+    "ask": "시어머니가 자꾸 연락 없이 와요",
+    "when": {
+     "d": "2027년 7월 7일~8월 7일",
+     "s": "丁"
+    },
+    "dom": "가족"
+   },
+   {
+    "ask": "강아지 키워도 될까요",
+    "when": {
+     "d": "2027년 10월 8일~11월 7일",
+     "s": "庚"
+    },
+    "dom": "그밖"
+   }
+  ],
+  "work": [
+   {
+    "ask": "계속 떨어져서 지쳤어요 어떻게 할까요",
+    "when": {
+     "d": "2027년 2월 4일~3월 5일",
+     "s": "壬"
+    },
+    "dom": "그밖"
+   },
+   {
+    "ask": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+    "when": {
+     "d": "2027년 2월 4일~3월 5일",
+     "s": "壬"
+    },
+    "dom": "합격"
+   },
+   {
+    "ask": "취업은 언제쯤 될까요",
+    "when": {
+     "d": "2027년 11월 8일~12월 6일",
+     "s": "辛"
+    },
+    "dom": "합격"
+   }
+  ]
+ },
+ "dpg": {
+  "love": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 41
+  },
+  "relation": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 38
+  },
+  "wealth": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 44
+  },
+  "wealth_house": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 45
+  },
+  "wealth_unknown": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 43
+  },
+  "work": {
+   "total_dpg_pages": 17,
+   "month_pages": 12,
+   "month_bad": 0,
+   "bad_detail": [],
+   "hd_bg": "rgb(58, 49, 32)",
+   "rows_with_old_mo": 0,
+   "pages": 41
+  }
+ },
+ "five_year_9900": {},
+ "summary": {
+  "pdf_count": 12,
+  "all_guard_pass": true,
+  "phone_danger_total": 0,
+  "luminosity_total": 0,
+  "smask_total": 24,
+  "domlow_conflicts": 0,
+  "toc_bad_total": 0,
+  "pn_bad_total": 0,
+  "page_errors_total": 0,
+  "console_errors_total": 0,
+  "dpg_month_bad_total": 0,
+  "dpg_month_pages_total": 72,
+  "dpg_old_mo_rows": 0,
+  "when_body_lines_total": 18,
+  "five_year_9900_ok": true,
+  "over_not_empty_total": 0,
+  "ans_go_default_total": 0,
+  "ans_no_default_total": 0,
+  "five_tie_pdfs": [
+   "relation.pdf",
+   "relation_9900.pdf"
+  ]
+ }
+}

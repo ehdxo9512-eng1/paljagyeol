@@ -1,0 +1,805 @@
+{
+ "n": 45,
+ "CARDMD": 45,
+ "rows": [
+  {
+   "i": 1,
+   "cls": "pg cv2",
+   "dpcls": "",
+   "h2": "",
+   "h3": "",
+   "pn": "",
+   "len": 66,
+   "deep": false
+  },
+  {
+   "i": 2,
+   "cls": "pg sum2",
+   "dpcls": "",
+   "h2": "자리로 버는 결",
+   "h3": "",
+   "pn": "",
+   "len": 651,
+   "deep": false
+  },
+  {
+   "i": 3,
+   "cls": "pg g3fill",
+   "dpcls": "",
+   "h2": "한눈에 보는 나",
+   "h3": "",
+   "pn": "",
+   "len": 253,
+   "deep": false
+  },
+  {
+   "i": 4,
+   "cls": "pg dpwrap",
+   "dpcls": "dp b0",
+   "h2": "내 재물 사주 한 판",
+   "h3": "",
+   "pn": "4 / 45",
+   "len": 496,
+   "deep": true
+  },
+  {
+   "i": 5,
+   "cls": "pg dpwrap",
+   "dpcls": "dp s",
+   "h2": "돈 앞에서의 나",
+   "h3": "",
+   "pn": "5 / 45",
+   "len": 570,
+   "deep": true
+  },
+  {
+   "i": 6,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "돈의 별",
+   "h3": "",
+   "pn": "6 / 45",
+   "len": 489,
+   "deep": true
+  },
+  {
+   "i": 7,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "남들이 보는 내 돈 그릇",
+   "h3": "",
+   "pn": "7 / 45",
+   "len": 493,
+   "deep": true
+  },
+  {
+   "i": 8,
+   "cls": "pg artfill",
+   "dpcls": "",
+   "h2": "내 돈의 그릇을 그림으로",
+   "h3": "",
+   "pn": "",
+   "len": 169,
+   "deep": false
+  },
+  {
+   "i": 9,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "돈을 감당하는 그릇",
+   "h3": "",
+   "pn": "9 / 45",
+   "len": 477,
+   "deep": true
+  },
+  {
+   "i": 10,
+   "cls": "pg dpwrap",
+   "dpcls": "dp s",
+   "h2": "돈이 들어오는 길",
+   "h3": "",
+   "pn": "10 / 45",
+   "len": 560,
+   "deep": true
+  },
+  {
+   "i": 11,
+   "cls": "pg card sad",
+   "dpcls": "",
+   "h2": "돈이 새는 길과 막는 법",
+   "h3": "",
+   "pn": "",
+   "len": 421,
+   "deep": false
+  },
+  {
+   "i": 12,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "돈이 새는 까닭",
+   "h3": "",
+   "pn": "12 / 45",
+   "len": 479,
+   "deep": true
+  },
+  {
+   "i": 13,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "모자란 기운이 만드는 빈틈",
+   "h3": "",
+   "pn": "13 / 45",
+   "len": 481,
+   "deep": true
+  },
+  {
+   "i": 14,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "벌이 자리의 합과 충",
+   "h3": "",
+   "pn": "14 / 45",
+   "len": 455,
+   "deep": true
+  },
+  {
+   "i": 15,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "돈을 넣어 두는 창고",
+   "h3": "",
+   "pn": "15 / 45",
+   "len": 505,
+   "deep": true
+  },
+  {
+   "i": 16,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "집 안의 돈, 함께 쓰는 살림",
+   "h3": "",
+   "pn": "16 / 45",
+   "len": 441,
+   "deep": true
+  },
+  {
+   "i": 17,
+   "cls": "pg dpwrap",
+   "dpcls": "dp s",
+   "h2": "나이 들수록 남는 돈",
+   "h3": "",
+   "pn": "17 / 45",
+   "len": 610,
+   "deep": true
+  },
+  {
+   "i": 18,
+   "cls": "pg p19fill",
+   "dpcls": "",
+   "h2": "열두 달 돈의 흐름",
+   "h3": "",
+   "pn": "",
+   "len": 436,
+   "deep": false
+  },
+  {
+   "i": 19,
+   "cls": "pg card sad",
+   "dpcls": "",
+   "h2": "열두 달 돈의 흐름 · 쉬어 갈 달",
+   "h3": "",
+   "pn": "",
+   "len": 415,
+   "deep": false
+  },
+  {
+   "i": 20,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg l",
+   "h2": "2026년 12월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "20 / 45",
+   "len": 524,
+   "deep": true
+  },
+  {
+   "i": 21,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 1월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "21 / 45",
+   "len": 498,
+   "deep": true
+  },
+  {
+   "i": 22,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 2월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "22 / 45",
+   "len": 494,
+   "deep": true
+  },
+  {
+   "i": 23,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 3월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "23 / 45",
+   "len": 486,
+   "deep": true
+  },
+  {
+   "i": 24,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 4월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "24 / 45",
+   "len": 509,
+   "deep": true
+  },
+  {
+   "i": 25,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 5월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "25 / 45",
+   "len": 495,
+   "deep": true
+  },
+  {
+   "i": 26,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 6월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "26 / 45",
+   "len": 504,
+   "deep": true
+  },
+  {
+   "i": 27,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 7월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "27 / 45",
+   "len": 474,
+   "deep": true
+  },
+  {
+   "i": 28,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 8월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "28 / 45",
+   "len": 509,
+   "deep": true
+  },
+  {
+   "i": 29,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg l",
+   "h2": "2027년 9월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "29 / 45",
+   "len": 518,
+   "deep": true
+  },
+  {
+   "i": 30,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 10월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "30 / 45",
+   "len": 462,
+   "deep": true
+  },
+  {
+   "i": 31,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 11월 · 이어 가되 살필 달",
+   "h3": "",
+   "pn": "31 / 45",
+   "len": 471,
+   "deep": true
+  },
+  {
+   "i": 32,
+   "cls": "pg artfill",
+   "dpcls": "",
+   "h2": "등불 아래 한 해의 살림",
+   "h3": "",
+   "pn": "",
+   "len": 113,
+   "deep": false
+  },
+  {
+   "i": 33,
+   "cls": "pg p34fill",
+   "dpcls": "",
+   "h2": "다섯 해 돈의 큰 흐름",
+   "h3": "",
+   "pn": "",
+   "len": 242,
+   "deep": false
+  },
+  {
+   "i": 34,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg x",
+   "h2": "다섯 해 돈의 큰 흐름 · 2027~2029년",
+   "h3": "",
+   "pn": "34 / 45",
+   "len": 531,
+   "deep": true
+  },
+  {
+   "i": 35,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg x",
+   "h2": "다섯 해 돈의 큰 흐름 · 2030~2031년",
+   "h3": "",
+   "pn": "35 / 45",
+   "len": 499,
+   "deep": true
+  },
+  {
+   "i": 36,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa x",
+   "h2": "지금 지나는 십 년",
+   "h3": "",
+   "pn": "36 / 45",
+   "len": 467,
+   "deep": true
+  },
+  {
+   "i": 37,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa m",
+   "h2": "2027년의 돈",
+   "h3": "",
+   "pn": "37 / 45",
+   "len": 599,
+   "deep": true
+  },
+  {
+   "i": 38,
+   "cls": "pg card sad",
+   "dpcls": "",
+   "h2": "흔들리기 쉬운 때",
+   "h3": "",
+   "pn": "",
+   "len": 455,
+   "deep": false
+  },
+  {
+   "i": 39,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "해마다 돌아오는 돈의 달",
+   "h3": "",
+   "pn": "39 / 45",
+   "len": 581,
+   "deep": true
+  },
+  {
+   "i": 40,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "되는 돈과 안 되는 돈",
+   "h3": "",
+   "pn": "40 / 45",
+   "len": 540,
+   "deep": true
+  },
+  {
+   "i": 41,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg x",
+   "h2": "첫 번째 고민",
+   "h3": "",
+   "pn": "41 / 45",
+   "len": 405,
+   "deep": true
+  },
+  {
+   "i": 42,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg m",
+   "h2": "두 번째 고민",
+   "h3": "",
+   "pn": "42 / 45",
+   "len": 536,
+   "deep": true
+  },
+  {
+   "i": 43,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg l",
+   "h2": "세 번째 고민",
+   "h3": "",
+   "pn": "43 / 45",
+   "len": 499,
+   "deep": true
+  },
+  {
+   "i": 44,
+   "cls": "pg g47fill",
+   "dpcls": "",
+   "h2": "용어 풀이",
+   "h3": "",
+   "pn": "",
+   "len": 752,
+   "deep": false
+  },
+  {
+   "i": 45,
+   "cls": "pg endpg",
+   "dpcls": "",
+   "h2": "마음 편히 흐르길 바랄게요",
+   "h3": "",
+   "pn": "",
+   "len": 154,
+   "deep": false
+  }
+ ],
+ "dpg": [
+  {
+   "title": "2026년 12월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg l"
+  },
+  {
+   "title": "2027년 1월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 2월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 3월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 4월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 5월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 6월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 7월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 8월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 9월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg l"
+  },
+  {
+   "title": "2027년 10월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 11월 · 이어 가되 살필 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "다섯 해 돈의 큰 흐름 · 2027~2029년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg x"
+  },
+  {
+   "title": "다섯 해 돈의 큰 흐름 · 2030~2031년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg x"
+  },
+  {
+   "title": "첫 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg x"
+  },
+  {
+   "title": "두 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg m"
+  },
+  {
+   "title": "세 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg l"
+  }
+ ],
+ "whens": [
+  {
+   "ask": "시어머니가 자꾸 연락 없이 와요",
+   "when": {
+    "d": "2026년 12월 25일~2027년 1월 4일",
+    "s": "庚"
+   },
+   "dom": "가족"
+  },
+  {
+   "ask": "강아지 키워도 될까요",
+   "when": {
+    "d": "2027년 5월 6일~6월 5일",
+    "s": "乙"
+   },
+   "dom": "그밖"
+  }
+ ],
+ "ans": [
+  {
+   "ask": "로또 당첨될까요",
+   "t": "첫 번째 고민",
+   "body": [
+    "관성이 센 사주는 책임이 무거울 때 큰 행운을 떠올려요. 돈보다 어깨의 짐을 한 번에 내려놓고 싶은 마음이에요.",
+    "나를 받치는 힘이 세서 정하면 밀고 가요. 그래서 늦게 정하는 것보다 잘못 정한 것을 못 바꾸는 쪽이 더 큰 문제예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "나를 뜻하는 壬(임)을 받쳐 주는 힘은 센 편이에요."
+   ],
+   "txt": "41 / 45 첫 번째 고민 “로또 당첨될까요” 당첨은 맞힐 수 없어요 생활비부터 지켜 두세요 해 壬 임 申 신 달 戊 무 申 신 날 壬 임 戌 술 시 甲 갑 辰 진 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 나를 뜻하는 壬(임)을 받쳐 주는 힘은 센 편이에요. 관성이 센 사주는 책임이 무거울 때 큰 행운을 떠올려요. 돈보다 어깨의 짐을 한 번에 내려놓고 싶은 마음이에요. 나를 받치는 힘이 세서 정하면 밀고 가요. 그래서 늦게 정하는 것보다 잘못 정한 것을 못 바꾸는 쪽이 더 큰 문제예요. 이 순서로 풀면 맞아요 한 달에 쓸 한도 적기. 한도를 넘으면 그달은 멈추기. 멈추기 어려우면 1336에 전화하기. 👍 꼭 해 보세요 모을 돈 먼저 떼어 두기 ✋ 이건 멈추세요 잃은 돈 되찾으려 더 쓰기"
+  },
+  {
+   "ask": "시어머니가 자꾸 연락 없이 와요",
+   "t": "두 번째 고민",
+   "body": [
+    "관성이 센 사주는 집안의 해결사예요. 다들 나에게 전화하고, 정작 내가 힘든 것은 아무도 몰라요.",
+    "가장 옅은 기운은 재성이라 마음은 정했는데 날짜와 방법이 없어요. 언제 어디서까지 정해야 실제로 움직여요.",
+    "2026년 12월 25일~2027년 1월 4일에는 庚(경)이 편인으로 들어와요. 깊이 보는 기운이라 놓친 것이 눈에 들어와요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "가장 옅은 기운은 재성이에요.",
+    "움직이기 좋은 때는 庚(경), 편인의 달이에요."
+   ],
+   "txt": "42 / 45 두 번째 고민 “시어머니가 자꾸 연락 없이 와요” 시댁과 처가 일은 배우자와 먼저 정하고 한 목소리로 말하세요 해 壬 임 申 신 달 戊 무 申 신 날 壬 임 戌 술 시 甲 갑 辰 진 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 가장 옅은 기운은 재성이에요. 움직이기 좋은 때는 庚(경), 편인의 달이에요. 관성이 센 사주는 집안의 해결사예요. 다들 나에게 전화하고, 정작 내가 힘든 것은 아무도 몰라요. 가장 옅은 기운은 재성이라 마음은 정했는데 날짜와 방법이 없어요. 언제 어디서까지 정해야 실제로 움직여요. 2026년 12월 25일~2027년 1월 4일에는 庚(경)이 편인으로 들어와요. 깊이 보는 기운이라 놓친 것이 눈에 들어와요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 힘든 일 하나를 배우자에게 말하기. 할 수 있는 만큼을 둘이 정하기. 정한 것을 부드럽게 전하기. 👍 꼭 해 보세요 잘해 주신 일은 바로 고맙다고 하기 ✋ 이건 멈추세요 배우자를 사이에 두고 편 가르기 괜찮은 척하기"
+  },
+  {
+   "ask": "강아지 키워도 될까요",
+   "t": "세 번째 고민",
+   "body": [
+    "관성이 센 사주는 남에게 폐가 될지를 먼저 봐요. 내가 바라는 것은 맨 나중에 말해요.",
+    "壬(임)은 큰 강이라, 여러 길을 한꺼번에 떠올려요. 가능성이 많아서 하나를 고르는 일이 가장 어려워요.",
+    "2027년 5월 6일~6월 5일에는 乙(을)이 상관으로 들어와요. 드러내는 기운이라 하고 싶은 말이 잘 전해져요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 관성이에요.",
+    "나를 뜻하는 글자는 壬(임)이에요.",
+    "움직이기 좋은 때는 乙(을), 상관의 달이에요."
+   ],
+   "txt": "43 / 45 세 번째 고민 “강아지 키워도 될까요” 마음만으로 정하기보다 하루 돌볼 때를 먼저 세는 편이 좋아요 해 壬 임 申 신 달 戊 무 申 신 날 壬 임 戌 술 시 甲 갑 辰 진 사주에서 본 근거 내 사주에서 가장 센 기운은 관성이에요. 나를 뜻하는 글자는 壬(임)이에요. 움직이기 좋은 때는 乙(을), 상관의 달이에요. 관성이 센 사주는 남에게 폐가 될지를 먼저 봐요. 내가 바라는 것은 맨 나중에 말해요. 壬(임)은 큰 강이라, 여러 길을 한꺼번에 떠올려요. 가능성이 많아서 하나를 고르는 일이 가장 어려워요. 2027년 5월 6일~6월 5일에는 乙(을)이 상관으로 들어와요. 드러내는 기운이라 하고 싶은 말이 잘 전해져요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 하루 돌볼 때 정하기. 한 달 드는 돈 적기. 아플 때 갈 병원 찾기. 👍 꼭 해 보세요 하루 10분 눈 맞추고 놀기 ✋ 이건 멈추세요 기분 따라 놀아 주기 완벽해질 때까지 미루기"
+  }
+ ],
+ "ansYN": [
+  {
+   "ask": "로또 당첨될까요",
+   "go": "👍 꼭 해 보세요 모을 돈 먼저 떼어 두기",
+   "no": "✋ 이건 멈추세요 잃은 돈 되찾으려 더 쓰기",
+   "gn": true
+  },
+  {
+   "ask": "시어머니가 자꾸 연락 없이 와요",
+   "go": "👍 꼭 해 보세요 잘해 주신 일은 바로 고맙다고 하기",
+   "no": "✋ 이건 멈추세요 배우자를 사이에 두고 편 가르기 괜찮은 척하기",
+   "gn": true
+  },
+  {
+   "ask": "강아지 키워도 될까요",
+   "go": "👍 꼭 해 보세요 하루 10분 눈 맞추고 놀기",
+   "no": "✋ 이건 멈추세요 기분 따라 놀아 주기 완벽해질 때까지 미루기",
+   "gn": true
+  }
+ ],
+ "overNow": [],
+ "overPages": [],
+ "overStored": [],
+ "overErr": null,
+ "overPagesStored": [],
+ "fiveov": [],
+ "fiveTie": 0,
+ "fiveTieErr": null,
+ "trimOver": null,
+ "dom": "관성",
+ "low": "재성",
+ "mostEl": "토",
+ "lowEl": "화",
+ "deepInfo": {
+  "topic": "wealth",
+  "deep": 16,
+  "total": 45,
+  "months": 12,
+  "years": 2,
+  "answers": 3
+ },
+ "deepErr2": null,
+ "answerErr": null,
+ "fitErr": null,
+ "key": "wealth_house",
+ "pageerrors": []
+}

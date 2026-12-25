@@ -1,0 +1,775 @@
+{
+ "n": 41,
+ "CARDMD": 41,
+ "rows": [
+  {
+   "i": 1,
+   "cls": "pg cv2",
+   "dpcls": "",
+   "h2": "",
+   "h3": "",
+   "pn": "",
+   "len": 74,
+   "deep": false
+  },
+  {
+   "i": 2,
+   "cls": "pg sum2",
+   "dpcls": "",
+   "h2": "합격 기운이 모이는 때예요",
+   "h3": "",
+   "pn": "",
+   "len": 613,
+   "deep": false
+  },
+  {
+   "i": 3,
+   "cls": "pg dpwrap",
+   "dpcls": "dp b0 t",
+   "h2": "내 일 사주 한 판",
+   "h3": "",
+   "pn": "3 / 41",
+   "len": 545,
+   "deep": true
+  },
+  {
+   "i": 4,
+   "cls": "pg dpwrap",
+   "dpcls": "dp m",
+   "h2": "일할 때의 나",
+   "h3": "",
+   "pn": "4 / 41",
+   "len": 546,
+   "deep": true
+  },
+  {
+   "i": 5,
+   "cls": "pg dpwrap",
+   "dpcls": "dp",
+   "h2": "타고난 일터 자리",
+   "h3": "",
+   "pn": "5 / 41",
+   "len": 547,
+   "deep": true
+  },
+  {
+   "i": 6,
+   "cls": "pg ph",
+   "dpcls": "",
+   "h2": "내가 빛나는 자리",
+   "h3": "",
+   "pn": "",
+   "len": 174,
+   "deep": false
+  },
+  {
+   "i": 7,
+   "cls": "pg",
+   "dpcls": "",
+   "h2": "방위 지도",
+   "h3": "",
+   "pn": "",
+   "len": 357,
+   "deep": false
+  },
+  {
+   "i": 8,
+   "cls": "pg cal3",
+   "dpcls": "",
+   "h2": "이날 지원·면접·제안하기 좋아요",
+   "h3": "2027년 11월",
+   "pn": "",
+   "len": 424,
+   "deep": false
+  },
+  {
+   "i": 9,
+   "cls": "pg ph",
+   "dpcls": "",
+   "h2": "면접과 첫인사에서 조심할 점",
+   "h3": "",
+   "pn": "",
+   "len": 112,
+   "deep": false
+  },
+  {
+   "i": 10,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "일에서 쓰는 내 무기",
+   "h3": "",
+   "pn": "10 / 41",
+   "len": 450,
+   "deep": true
+  },
+  {
+   "i": 11,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "자꾸 걸려 넘어지는 곳",
+   "h3": "",
+   "pn": "11 / 41",
+   "len": 492,
+   "deep": true
+  },
+  {
+   "i": 12,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "조직과 윗사람",
+   "h3": "",
+   "pn": "12 / 41",
+   "len": 470,
+   "deep": true
+  },
+  {
+   "i": 13,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "성과를 드러내는 힘",
+   "h3": "",
+   "pn": "13 / 41",
+   "len": 503,
+   "deep": true
+  },
+  {
+   "i": 14,
+   "cls": "pg dpwrap",
+   "dpcls": "dp x",
+   "h2": "옮길까, 머물까",
+   "h3": "",
+   "pn": "14 / 41",
+   "len": 463,
+   "deep": true
+  },
+  {
+   "i": 15,
+   "cls": "pg card topchart cardpg",
+   "dpcls": "",
+   "h2": "열두 달 일의 흐름",
+   "h3": "",
+   "pn": "",
+   "len": 443,
+   "deep": false
+  },
+  {
+   "i": 16,
+   "cls": "pg card sad cardpg",
+   "dpcls": "",
+   "h2": "열두 달 일의 흐름 · 쉬어 갈 달",
+   "h3": "",
+   "pn": "",
+   "len": 392,
+   "deep": false
+  },
+  {
+   "i": 17,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2026년 12월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "17 / 41",
+   "len": 513,
+   "deep": true
+  },
+  {
+   "i": 18,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 1월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "18 / 41",
+   "len": 494,
+   "deep": true
+  },
+  {
+   "i": 19,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 2월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "19 / 41",
+   "len": 485,
+   "deep": true
+  },
+  {
+   "i": 20,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 3월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "20 / 41",
+   "len": 472,
+   "deep": true
+  },
+  {
+   "i": 21,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 4월 · 이어 가되 살필 달",
+   "h3": "",
+   "pn": "21 / 41",
+   "len": 472,
+   "deep": true
+  },
+  {
+   "i": 22,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 5월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "22 / 41",
+   "len": 495,
+   "deep": true
+  },
+  {
+   "i": 23,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 6월 · 잠시 지키는 달",
+   "h3": "",
+   "pn": "23 / 41",
+   "len": 483,
+   "deep": true
+  },
+  {
+   "i": 24,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 7월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "24 / 41",
+   "len": 478,
+   "deep": true
+  },
+  {
+   "i": 25,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 8월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "25 / 41",
+   "len": 489,
+   "deep": true
+  },
+  {
+   "i": 26,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 9월 · 한 번 더 살피는 달",
+   "h3": "",
+   "pn": "26 / 41",
+   "len": 479,
+   "deep": true
+  },
+  {
+   "i": 27,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 10월 · 이어 가기 좋은 달",
+   "h3": "",
+   "pn": "27 / 41",
+   "len": 473,
+   "deep": true
+  },
+  {
+   "i": 28,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa dpg x",
+   "h2": "2027년 11월 · 힘이 붙는 달",
+   "h3": "",
+   "pn": "28 / 41",
+   "len": 456,
+   "deep": true
+  },
+  {
+   "i": 29,
+   "cls": "pg fivechart",
+   "dpcls": "",
+   "h2": "다섯 해 일의 흐름",
+   "h3": "",
+   "pn": "",
+   "len": 319,
+   "deep": false
+  },
+  {
+   "i": 30,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg l",
+   "h2": "다섯 해 일의 흐름 · 2027~2029년",
+   "h3": "",
+   "pn": "30 / 41",
+   "len": 545,
+   "deep": true
+  },
+  {
+   "i": 31,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg x",
+   "h2": "다섯 해 일의 흐름 · 2030~2031년",
+   "h3": "",
+   "pn": "31 / 41",
+   "len": 510,
+   "deep": true
+  },
+  {
+   "i": 32,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa x",
+   "h2": "지금 지나는 십 년",
+   "h3": "",
+   "pn": "32 / 41",
+   "len": 455,
+   "deep": true
+  },
+  {
+   "i": 33,
+   "cls": "pg dpwrap",
+   "dpcls": "dp wa m",
+   "h2": "2027년의 일",
+   "h3": "",
+   "pn": "33 / 41",
+   "len": 567,
+   "deep": true
+  },
+  {
+   "i": 34,
+   "cls": "pg card sad cardpg",
+   "dpcls": "",
+   "h2": "일이 흔들리기 쉬운 때",
+   "h3": "",
+   "pn": "",
+   "len": 424,
+   "deep": false
+  },
+  {
+   "i": 35,
+   "cls": "pg ph",
+   "dpcls": "",
+   "h2": "그때 조심할 장면",
+   "h3": "",
+   "pn": "",
+   "len": 162,
+   "deep": false
+  },
+  {
+   "i": 36,
+   "cls": "pg dpwrap",
+   "dpcls": "dp l",
+   "h2": "맞는 일과 안 맞는 일",
+   "h3": "",
+   "pn": "36 / 41",
+   "len": 505,
+   "deep": true
+  },
+  {
+   "i": 37,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg m",
+   "h2": "첫 번째 고민",
+   "h3": "",
+   "pn": "37 / 41",
+   "len": 520,
+   "deep": true
+  },
+  {
+   "i": 38,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg s",
+   "h2": "두 번째 고민",
+   "h3": "",
+   "pn": "38 / 41",
+   "len": 542,
+   "deep": true
+  },
+  {
+   "i": 39,
+   "cls": "pg dpwrap",
+   "dpcls": "dp dpg m",
+   "h2": "세 번째 고민",
+   "h3": "",
+   "pn": "39 / 41",
+   "len": 536,
+   "deep": true
+  },
+  {
+   "i": 40,
+   "cls": "pg g47fill",
+   "dpcls": "",
+   "h2": "용어 풀이",
+   "h3": "",
+   "pn": "",
+   "len": 752,
+   "deep": false
+  },
+  {
+   "i": 41,
+   "cls": "pg endpg",
+   "dpcls": "",
+   "h2": "오늘도 환하게 웃길 바랄게요",
+   "h3": "",
+   "pn": "",
+   "len": 122,
+   "deep": false
+  }
+ ],
+ "dpg": [
+  {
+   "title": "2026년 12월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 1월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 2월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 3월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 4월 · 이어 가되 살필 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 5월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 6월 · 잠시 지키는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 7월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 8월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 9월 · 한 번 더 살피는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 10월 · 이어 가기 좋은 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "2027년 11월 · 힘이 붙는 달",
+   "isMonth": true,
+   "isYear": false,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp wa dpg x"
+  },
+  {
+   "title": "다섯 해 일의 흐름 · 2027~2029년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg l"
+  },
+  {
+   "title": "다섯 해 일의 흐름 · 2030~2031년",
+   "isMonth": false,
+   "isYear": true,
+   "isAns": false,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg x"
+  },
+  {
+   "title": "첫 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg m"
+  },
+  {
+   "title": "두 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg s"
+  },
+  {
+   "title": "세 번째 고민",
+   "isMonth": false,
+   "isYear": false,
+   "isAns": true,
+   "display": "flex",
+   "overH": false,
+   "overW": false,
+   "bdOverH": false,
+   "bdOverW": false,
+   "outCount": 0,
+   "hd_bg": "rgb(58, 49, 32)",
+   "cls": "dp dpg m"
+  }
+ ],
+ "whens": [
+  {
+   "ask": "계속 떨어져서 지쳤어요 어떻게 할까요",
+   "when": {
+    "d": "2027년 2월 4일~3월 5일",
+    "s": "壬"
+   },
+   "dom": "그밖"
+  },
+  {
+   "ask": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+   "when": {
+    "d": "2027년 2월 4일~3월 5일",
+    "s": "壬"
+   },
+   "dom": "합격"
+  },
+  {
+   "ask": "취업은 언제쯤 될까요",
+   "when": {
+    "d": "2027년 11월 8일~12월 6일",
+    "s": "辛"
+   },
+   "dom": "합격"
+  }
+ ],
+ "ans": [
+  {
+   "ask": "계속 떨어져서 지쳤어요 어떻게 할까요",
+   "t": "첫 번째 고민",
+   "body": [
+    "인성이 센 사주는 충분히 알아야 움직여요. 물어보고 찾아보는 동안 때가 지나가기도 해요.",
+    "나를 받치는 힘이 세서 정하면 밀고 가요. 그래서 늦게 정하는 것보다 잘못 정한 것을 못 바꾸는 쪽이 더 큰 문제예요.",
+    "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요. 밀어붙이는 기운이라 미루던 일을 끝내게 돼요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 인성이에요.",
+    "나를 뜻하는 丙(병)을 받쳐 주는 힘은 센 편이에요.",
+    "움직이기 좋은 때는 壬(임), 편관의 달이에요."
+   ],
+   "txt": "37 / 41 첫 번째 고민 “계속 떨어져서 지쳤어요 어떻게 할까요” 한꺼번에 바꾸지 말고 한 가지만 고쳐서 다시 해 보세요 해 戊 무 辰 진 달 乙 을 卯 묘 날 丙 병 子 자 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 인성이에요. 나를 뜻하는 丙(병)을 받쳐 주는 힘은 센 편이에요. 움직이기 좋은 때는 壬(임), 편관의 달이에요. 인성이 센 사주는 충분히 알아야 움직여요. 물어보고 찾아보는 동안 때가 지나가기도 해요. 나를 받치는 힘이 세서 정하면 밀고 가요. 그래서 늦게 정하는 것보다 잘못 정한 것을 못 바꾸는 쪽이 더 큰 문제예요. 2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요. 밀어붙이는 기운이라 미루던 일을 끝내게 돼요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 하루는 푹 쉬기. 아쉬웠던 점 하나만 적기. 다음 날짜를 달력에 넣기. 👍 꼭 해 보세요 본 사람에게 의견 하나 물어보기 ✋ 이건 멈추세요 모두 내 탓으로 돌리기 혼자 끙끙 앓기"
+  },
+  {
+   "ask": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+   "t": "두 번째 고민",
+   "body": [
+    "인성이 센 사주는 공부 자체를 잘해요. 깊이 파다가 시험 범위를 넘어가서, 아는 것에 비해 점수가 덜 나올 때가 있어요.",
+    "가장 옅은 기운은 비겁이라 내 편을 드는 힘이 모자라요. 상대 사정부터 봐주다 보면 내가 원하는 것이 답에서 빠져요.",
+    "2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요. 밀어붙이는 기운이라 미루던 일을 끝내게 돼요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 인성이에요.",
+    "가장 옅은 기운은 비겁이에요.",
+    "움직이기 좋은 때는 壬(임), 편관의 달이에요."
+   ],
+   "txt": "38 / 41 두 번째 고민 “면접에서 자꾸 떨어지는 이유가 뭘까요” 면접에서 긴장이 먼저 보이기 쉬워요 작게 먼저 해 보면 달라져요 해 戊 무 辰 진 달 乙 을 卯 묘 날 丙 병 子 자 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 인성이에요. 가장 옅은 기운은 비겁이에요. 움직이기 좋은 때는 壬(임), 편관의 달이에요. 인성이 센 사주는 공부 자체를 잘해요. 깊이 파다가 시험 범위를 넘어가서, 아는 것에 비해 점수가 덜 나올 때가 있어요. 가장 옅은 기운은 비겁이라 내 편을 드는 힘이 모자라요. 상대 사정부터 봐주다 보면 내가 원하는 것이 답에서 빠져요. 2027년 2월 4일~3월 5일에는 壬(임)이 편관으로 들어와요. 밀어붙이는 기운이라 미루던 일을 끝내게 돼요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 해낸 일 세 가지를 숫자로 적기. 소리 내어 1분 소개 연습하기. 궁금한 점 두 가지 준비하기. 👍 꼭 해 보세요 짧게 답하고 예를 하나 들기 ✋ 이건 멈추세요 외운 말을 그대로 읊기 자료만 더 모으기"
+  },
+  {
+   "ask": "취업은 언제쯤 될까요",
+   "t": "세 번째 고민",
+   "body": [
+    "인성이 센 사주는 공부 자체를 잘해요. 깊이 파다가 시험 범위를 넘어가서, 아는 것에 비해 점수가 덜 나올 때가 있어요.",
+    "丙(병)은 환한 해라, 고민도 겉으로 다 보여요. 하루는 할 것 같고 하루는 안 할 것 같아서 주변이 먼저 지쳐요.",
+    "2027년 11월 8일~12월 6일에는 辛(신)이 정재로 들어와요. 차곡차곡 쌓는 기운이라 현실에 맞는 답이 나와요. 이 고민을 움직이기에 어울리는 때예요."
+   ],
+   "why": [
+    "내 사주에서 가장 센 기운은 인성이에요.",
+    "나를 뜻하는 글자는 丙(병)이에요.",
+    "움직이기 좋은 때는 辛(신), 정재의 달이에요."
+   ],
+   "txt": "39 / 41 세 번째 고민 “취업은 언제쯤 될까요” 2027년 11월 8일~12월 6일 지원서를 넣기 좋은 때예요 해 戊 무 辰 진 달 乙 을 卯 묘 날 丙 병 子 자 시 모름 모름 사주에서 본 근거 내 사주에서 가장 센 기운은 인성이에요. 나를 뜻하는 글자는 丙(병)이에요. 움직이기 좋은 때는 辛(신), 정재의 달이에요. 인성이 센 사주는 공부 자체를 잘해요. 깊이 파다가 시험 범위를 넘어가서, 아는 것에 비해 점수가 덜 나올 때가 있어요. 丙(병)은 환한 해라, 고민도 겉으로 다 보여요. 하루는 할 것 같고 하루는 안 할 것 같아서 주변이 먼저 지쳐요. 2027년 11월 8일~12월 6일에는 辛(신)이 정재로 들어와요. 차곡차곡 쌓는 기운이라 현실에 맞는 답이 나와요. 이 고민을 움직이기에 어울리는 때예요. 이 순서로 풀면 맞아요 지원할 곳 다섯 군데 고르기. 이력서를 자리마다 다듬기. 넣은 날과 답 올 날 적어 두기. 👍 꼭 해 보세요 아는 사람에게 소식 부탁하기 ✋ 이건 멈추세요 한 곳의 결과만 기다리기 묻지 않고 짐작하기"
+  }
+ ],
+ "ansYN": [
+  {
+   "ask": "계속 떨어져서 지쳤어요 어떻게 할까요",
+   "go": "👍 꼭 해 보세요 본 사람에게 의견 하나 물어보기",
+   "no": "✋ 이건 멈추세요 모두 내 탓으로 돌리기 혼자 끙끙 앓기",
+   "gn": true
+  },
+  {
+   "ask": "면접에서 자꾸 떨어지는 이유가 뭘까요",
+   "go": "👍 꼭 해 보세요 짧게 답하고 예를 하나 들기",
+   "no": "✋ 이건 멈추세요 외운 말을 그대로 읊기 자료만 더 모으기",
+   "gn": true
+  },
+  {
+   "ask": "취업은 언제쯤 될까요",
+   "go": "👍 꼭 해 보세요 아는 사람에게 소식 부탁하기",
+   "no": "✋ 이건 멈추세요 한 곳의 결과만 기다리기 묻지 않고 짐작하기",
+   "gn": true
+  }
+ ],
+ "overNow": [],
+ "overPages": [],
+ "overStored": [],
+ "overErr": null,
+ "overPagesStored": [],
+ "fiveov": [],
+ "fiveTie": 0,
+ "fiveTieErr": null,
+ "trimOver": null,
+ "dom": "인성",
+ "low": "비겁",
+ "mostEl": "목",
+ "lowEl": "화",
+ "deepInfo": {
+  "topic": "work",
+  "deep": 11,
+  "total": 41,
+  "months": 12,
+  "years": 2,
+  "answers": 3
+ },
+ "deepErr2": null,
+ "answerErr": null,
+ "fitErr": null,
+ "key": "work",
+ "pageerrors": []
+}

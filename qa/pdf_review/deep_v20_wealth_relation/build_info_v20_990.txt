@@ -1,0 +1,6 @@
+basis topic_maker_v2.fix3.html md5 0d95be5d26fb2039f5e7cd501b525420
+out topic_maker_v2.v20_990.html md5 fd653427a02ca41ccc765f2d2975cb5a bytes 7868205
+deep_v20 dir (ending.js 만 deep_v18 + 재물 3번째 칸 보정)
+deep_js md5 1052b527b694520e239c3b58f216c651 len 204741
+layer md5 de30e4eb3a4353a069d18ca0bbfb235d len 33992
+patches pick=5 ansDom=1 elMax=1 elMin=1 ansGetLow=1

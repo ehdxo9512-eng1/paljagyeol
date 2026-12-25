@@ -1,0 +1,7 @@
+basis topic_maker_v2.fix3.html md5 0d95be5d26fb2039f5e7cd501b525420
+out topic_maker_v2.v20_review.html md5 0466e9125dc1705d3ef258c6609c3889 bytes 7868151
+deep_v20_zip md5 7be683ba6f31010e4ce58e4114225b52
+deep_js md5 7463cebe85ddee3fba1c0e35c7b069db len 205435
+layer md5 de30e4eb3a4353a069d18ca0bbfb235d len 33992
+deep_files core.js,traits.js,fin.js,love.js,wealth.js,relation.js,work.js,baby.js,months.js,years.js,answer.js,page.js,ending.js,t990.js
+patches pick=5 ansDom=1 elMax=1 elMin=1 ansGetLow=1

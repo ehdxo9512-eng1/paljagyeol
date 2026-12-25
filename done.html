@@ -52,6 +52,7 @@ h1 .sp{display:inline-block;margin-right:4px}
 .lk-go:active{transform:translateY(1px)}
 .lk-go:focus-visible,.lk-open:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .lk-go[disabled]{opacity:.6;cursor:default}
+.lk-go[hidden]{display:none}
 .lk-msg{display:flex;align-items:center;justify-content:center;gap:8px;min-height:22px;margin:10px 0 0;font-size:14.5px;line-height:1.5;font-weight:700;color:#efe2d8;text-align:center;text-wrap:balance}
 .lk-msg:empty{display:none}
 .lk-msg.err{color:#ffc9bd;font-weight:600}
@@ -67,6 +68,8 @@ h1 .sp{display:inline-block;margin-right:4px}
 .lk-mail{margin:10px 0 0;font-size:13.5px;line-height:1.5;font-weight:600;color:#e9ddd4;text-align:center;text-wrap:balance}
 .lk-mail[hidden]{display:none}
 .lk-note{margin:12px 0 0;font-size:12px;line-height:1.55;color:#a1938b;text-align:left;text-wrap:pretty}
+.lk-help{margin:10px 0 0;font-size:12px;line-height:1.6;color:#a1938b;text-align:left;text-wrap:pretty}
+.lk-help a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 ul.info{list-style:none;margin:22px 0 0;padding:0;text-align:left;display:flex;flex-direction:column;gap:12px}
 ul.info li{position:relative;padding:0 0 0 16px;font-size:14.5px;line-height:1.58;color:#e9ddd4}
 ul.info li::before{content:"·";position:absolute;left:2px;top:1px;color:var(--gold);font-weight:900}
@@ -118,6 +121,7 @@ footer{margin-top:26px;text-align:center}
   <a class="lk-open" id="lkOpen" href="#" rel="nofollow">결과 열기</a>
   <p class="lk-mail" id="lkMail" hidden>이메일로도 똑같이 보내 드렸어요!</p>
  </div>
+ <p class="lk-help" id="lkHelp">풀이 번호를 잊으셨나요? 결제한 이메일함에서 ‘팔자결’을 검색하면 결과 링크가 바로 나와요. 그래도 안 보이면 <a href="mailto:ehdxo9518@gmail.com">ehdxo9518@gmail.com</a>으로 알려 주세요.</p>
  <p class="lk-note">발송·열람이 시작된 맞춤 디지털 콘텐츠는 단순변심 환불이 어려워요. (오류·미발송 시 전액 환불)</p>
 </div>
 
@@ -162,7 +166,7 @@ footer{margin-top:26px;text-align:center}
  var ST={code:"",busy:false,timer:0,deadline:0,state:"idle",seq:0};
  var POLL_MS=3000, POLL_MAX_MS=60000;
 
- function setState(s){ ST.state=s; BOX.setAttribute("data-state",s); }
+ function setState(s){ ST.state=s; BOX.setAttribute("data-state",s); if(GO) GO.hidden=(s==="ready"); }
  function setMsg(txt,kind,spin){
   MSG.textContent=""; MSG.className="lk-msg"+(kind?(" "+kind):"");
   if(spin){ var sp=document.createElement("span"); sp.className="lk-spin"; sp.setAttribute("aria-hidden","true"); MSG.appendChild(sp); }
@@ -275,6 +279,10 @@ footer{margin-top:26px;text-align:center}
  CODE.addEventListener("input", function(){
   var v=norm(CODE.value);
   if(v!==CODE.value) CODE.value=v;
+  if(ST.state==="ready"){
+   stopPoll(); ST.seq++;
+   hideRes(); setState("idle"); setMsg("","",false);
+  }
  });
  FORM.addEventListener("submit", function(e){
   e.preventDefault();

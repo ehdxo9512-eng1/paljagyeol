@@ -1,0 +1,149 @@
+{
+ "id": "love_9900",
+ "ok": true,
+ "out": "love_9900_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 30,
+ "dom_pages": 30,
+ "expected_pages": 30,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "deep_guard": {
+  "guard": {
+   "topic": "love",
+   "deep": 11,
+   "deepDom": 11,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 1,
+   "ansDom": 1,
+   "baseDom": 13,
+   "total": 39
+  },
+  "trim": {
+   "pages": 30,
+   "deepKept": 7,
+   "monthKept": 12,
+   "yearKept": 0,
+   "ansKept": 1,
+   "baseKept": 10,
+   "removed": [
+    "모자란 기운이 만드는 빈틈",
+    "배우자 자리의 합과 충",
+    "내가 가진 매력의 별",
+    "지금 지나는 십 년",
+    "다섯 해 사랑의 흐름",
+    "다섯 해 사랑의 흐름 · 2027~2029년",
+    "다섯 해 사랑의 흐름 · 2030~2031년",
+    "흔들리기 쉬운 때",
+    "그때 조심할 장면"
+   ],
+   "toc": [
+    {
+     "g": 1,
+     "title": "내 사주 한 판",
+     "pno": 3
+    },
+    {
+     "g": 1,
+     "title": "사랑할 때의 나",
+     "pno": 4
+    },
+    {
+     "g": 1,
+     "title": "내 배우자 자리",
+     "pno": 5
+    },
+    {
+     "g": 2,
+     "title": "내 인연의 분위기",
+     "pno": 6
+    },
+    {
+     "g": 2,
+     "title": "인연의 별",
+     "pno": 7
+    },
+    {
+     "g": 2,
+     "title": "인연이 있는 곳",
+     "pno": 8
+    },
+    {
+     "g": 2,
+     "title": "방위 지도",
+     "pno": 9
+    },
+    {
+     "g": 2,
+     "title": "이날 약속 잡아요",
+     "pno": 10
+    },
+    {
+     "g": 3,
+     "title": "열두 달 사랑의 흐름",
+     "pno": 11
+    },
+    {
+     "g": 3,
+     "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+     "pno": 12
+    },
+    {
+     "g": 3,
+     "title": "달마다 할 일",
+     "pno": 13
+    },
+    {
+     "g": 3,
+     "title": "연애에서 되풀이되는 일",
+     "pno": 25
+    },
+    {
+     "g": 3,
+     "title": "2027년의 연애",
+     "pno": 26
+    },
+    {
+     "g": 3,
+     "title": "되는 인연과 안 되는 인연",
+     "pno": 27
+    },
+    {
+     "g": 4,
+     "title": "제 인연은 언제쯤 나타나나요?",
+     "pno": 28
+    },
+    {
+     "g": 4,
+     "title": "용어 풀이",
+     "pno": 29
+    }
+   ]
+  }
+ },
+ "bytes": 2052053,
+ "md5": "f1df7badc725d8977877b644b06c5401",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  6,
+  8,
+  12
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 9,
+ "trimmed_deep_kept": 7,
+ "trimmed_base_kept": 10,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px",
+  "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px"
+ ],
+ "cardmd_wait_ms": 4,
+ "build_ms": 6254,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 7.8
+}

@@ -1,0 +1,49 @@
+{
+ "id": "baby_p4",
+ "ok": true,
+ "out": "baby_p4_19800_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 23,
+ "dom_pages": 23,
+ "expected_pages": 23,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "deep_guard": {
+  "guard": {
+   "topic": "baby",
+   "deep": 10,
+   "deepDom": 10,
+   "months": 0,
+   "monthDom": 0,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 3,
+   "ansDom": 3,
+   "baseDom": 8,
+   "total": 23
+  },
+  "trim": null
+ },
+ "bytes": 1769944,
+ "md5": "0c14fc4ccc9ebc661ea41c3f3f7cc15b",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  7,
+  8,
+  17
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 0,
+ "trimmed_deep_kept": null,
+ "trimmed_base_kept": null,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN(8~11px 통과): 21쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 21쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 22쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 22쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 23쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px",
+  "CARDGEN_WARN(8~11px 통과): 21쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 21쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 22쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 22쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 23쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px"
+ ],
+ "cardmd_wait_ms": 1,
+ "build_ms": 6209,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 9.1
+}

@@ -1,0 +1,137 @@
+{
+ "id": "relation_9900",
+ "ok": true,
+ "out": "relation_9900_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 29,
+ "dom_pages": 29,
+ "expected_pages": 29,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "deep_guard": {
+  "guard": {
+   "topic": "relation",
+   "deep": 11,
+   "deepDom": 11,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 1,
+   "ansDom": 1,
+   "baseDom": 10,
+   "total": 36
+  },
+  "trim": {
+   "pages": 29,
+   "deepKept": 8,
+   "monthKept": 12,
+   "yearKept": 0,
+   "ansKept": 1,
+   "baseKept": 8,
+   "removed": [
+    "가까운 사이의 합과 충",
+    "가족과 나",
+    "지금 지나는 십 년",
+    "다섯 해 인연의 흐름",
+    "다섯 해 사람의 흐름 · 2027~2029년",
+    "다섯 해 사람의 흐름 · 2030~2031년",
+    "부딪히기 쉬운 때"
+   ],
+   "toc": [
+    {
+     "g": 1,
+     "title": "내 사람 사주 한 판",
+     "pno": 3
+    },
+    {
+     "g": 1,
+     "title": "사람들 속의 나",
+     "pno": 4
+    },
+    {
+     "g": 1,
+     "title": "사람들이 먼저 보는 내 얼굴",
+     "pno": 5
+    },
+    {
+     "g": 1,
+     "title": "내 곁에 모이는 사람",
+     "pno": 7
+    },
+    {
+     "g": 1,
+     "title": "내 곁에 비어 있는 자리",
+     "pno": 8
+    },
+    {
+     "g": 1,
+     "title": "나를 돕는 귀인",
+     "pno": 9
+    },
+    {
+     "g": 2,
+     "title": "사람들 사이의 내 모습",
+     "pno": 6
+    },
+    {
+     "g": 2,
+     "title": "귀인 그림",
+     "pno": 10
+    },
+    {
+     "g": 2,
+     "title": "힘이 붙는 세 달",
+     "pno": 11
+    },
+    {
+     "g": 3,
+     "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+     "pno": 12
+    },
+    {
+     "g": 3,
+     "title": "달마다 할 일",
+     "pno": 13
+    },
+    {
+     "g": 3,
+     "title": "2027년의 사람들",
+     "pno": 25
+    },
+    {
+     "g": 3,
+     "title": "곁에 둘 사람, 거리 둘 사람",
+     "pno": 26
+    },
+    {
+     "g": 4,
+     "title": "팀장이 저만 미워해요",
+     "pno": 27
+    },
+    {
+     "g": 4,
+     "title": "용어 풀이",
+     "pno": 28
+    }
+   ]
+  }
+ },
+ "bytes": 1777090,
+ "md5": "ae16fed6d7e761f1e565de3ac538652c",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  12
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 7,
+ "trimmed_deep_kept": 8,
+ "trimmed_base_kept": 8,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [],
+ "cardmd_wait_ms": 1,
+ "build_ms": 6202,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 7.0
+}

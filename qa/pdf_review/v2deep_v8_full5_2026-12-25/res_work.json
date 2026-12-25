@@ -1,0 +1,53 @@
+{
+ "id": "work",
+ "ok": true,
+ "out": "work_19800_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 41,
+ "dom_pages": 41,
+ "expected_pages": 41,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "deep_guard": {
+  "guard": {
+   "topic": "work",
+   "deep": 11,
+   "deepDom": 11,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 3,
+   "ansDom": 3,
+   "baseDom": 13,
+   "total": 41
+  },
+  "trim": null
+ },
+ "bytes": 2856832,
+ "md5": "2c02ce2027f6c524ab6a363399c389ea",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  1,
+  6,
+  9,
+  16,
+  34,
+  35,
+  41
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 0,
+ "trimmed_deep_kept": null,
+ "trimmed_base_kept": null,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN(8~11px 통과): 36쪽 1번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 2번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 3번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 4번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 5번 카드: 위·아래 여백 9.6/9.6 < 11",
+  "CARDGEN_WARN(8~11px 통과): 36쪽 1번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 2번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 3번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 4번 카드: 위·아래 여백 9.6/9.6 < 11px | 36쪽 5번 카드: 위·아래 여백 9.6/9.6 < 11"
+ ],
+ "cardmd_wait_ms": 11,
+ "build_ms": 5820,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 8.0
+}

@@ -1,0 +1,125 @@
+{
+ "id": "baby_p4_9900",
+ "ok": true,
+ "out": "baby_p4_9900_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 15,
+ "dom_pages": 15,
+ "expected_pages": 15,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "deep_guard": {
+  "guard": {
+   "topic": "baby",
+   "deep": 10,
+   "deepDom": 10,
+   "months": 0,
+   "monthDom": 0,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 1,
+   "ansDom": 1,
+   "baseDom": 8,
+   "total": 21
+  },
+  "trim": {
+   "pages": 15,
+   "deepKept": 8,
+   "monthKept": 0,
+   "yearKept": 0,
+   "ansKept": 1,
+   "baseKept": 6,
+   "removed": [
+    "지금 지나는 십 년",
+    "내가 물려줄 것, 함께 배울 것",
+    "다섯 해 우리 집의 흐름",
+    "다섯 해 우리 집의 흐름 · 2027~2029년",
+    "다섯 해 우리 집의 흐름 · 2030~2031년",
+    "마음이 흔들릴 때"
+   ],
+   "toc": [
+    {
+     "g": 1,
+     "title": "부모가 되는 내 마음",
+     "pno": 3
+    },
+    {
+     "g": 1,
+     "title": "부모로서의 나",
+     "pno": 4
+    },
+    {
+     "g": 1,
+     "title": "자녀의 별로 본 마음",
+     "pno": 5
+    },
+    {
+     "g": 1,
+     "title": "아이와 나 사이",
+     "pno": 6
+    },
+    {
+     "g": 1,
+     "title": "내가 지치는 까닭",
+     "pno": 9
+    },
+    {
+     "g": 1,
+     "title": "나를 채워 주는 것",
+     "pno": 10
+    },
+    {
+     "g": 1,
+     "title": "두 사람이 함께일 때",
+     "pno": 11
+    },
+    {
+     "g": 2,
+     "title": "삼신할머니의 한마디",
+     "pno": 7
+    },
+    {
+     "g": 2,
+     "title": "배우자와 나눌 일",
+     "pno": 8
+    },
+    {
+     "g": 3,
+     "title": "2027년의 마음 날씨",
+     "pno": 12
+    },
+    {
+     "g": 4,
+     "title": "임신 중인데 남편이 안 도와줘요",
+     "pno": 13
+    },
+    {
+     "g": 4,
+     "title": "용어 풀이",
+     "pno": 14
+    }
+   ]
+  }
+ },
+ "bytes": 1284577,
+ "md5": "4d5e5c7ee06f2da68e997776960533e5",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  7,
+  8
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 6,
+ "trimmed_deep_kept": 8,
+ "trimmed_base_kept": 6,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [
+  "CARDGEN_WARN(8~11px 통과): 21쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 21쪽 피하기: 위·아래 여백 9.0/10.7 < 11px",
+  "CARDGEN_WARN(8~11px 통과): 21쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 21쪽 피하기: 위·아래 여백 9.0/10.7 < 11px"
+ ],
+ "cardmd_wait_ms": 1,
+ "build_ms": 5504,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 6.3
+}

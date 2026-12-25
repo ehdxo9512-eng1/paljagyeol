@@ -1,0 +1,45 @@
+{
+ "id": "relation",
+ "ok": true,
+ "out": "relation_19800_full5.pdf",
+ "html_md5": "e0e9fdd2",
+ "pages": 38,
+ "dom_pages": 38,
+ "expected_pages": 38,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "deep_guard": {
+  "guard": {
+   "topic": "relation",
+   "deep": 11,
+   "deepDom": 11,
+   "months": 12,
+   "monthDom": 12,
+   "years": 2,
+   "yearDom": 2,
+   "answers": 3,
+   "ansDom": 3,
+   "baseDom": 10,
+   "total": 38
+  },
+  "trim": null
+ },
+ "bytes": 2268444,
+ "md5": "7c59b4d3849319ba3770ba8132bba77a",
+ "phone_danger": 0,
+ "phone_risk": {},
+ "phone_flattened_pages": [
+  14,
+  32
+ ],
+ "phone_flatten_error": null,
+ "trimmed_removed": 0,
+ "trimmed_deep_kept": null,
+ "trimmed_base_kept": null,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings": [],
+ "cardmd_wait_ms": 1,
+ "build_ms": 6946,
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "secs": 8.2
+}

@@ -1,0 +1,310 @@
+/* ==========================================================================
+   팔자결 · 카카오 로그인 바텀시트 + 보관함 + 하단 탭바 (마스코트: 몽실)
+   2026-12-26 사본 컴포넌트 CSS — 기존 index_v15.html 스타일은 건드리지 않는다.
+   모든 선택자는 `pj-` / `#pj*` / `#loginSheet` 로만 시작한다.
+   ========================================================================== */
+@font-face{font-family:"PjGowun";src:url("fonts/GowunBatang-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"PjGowun";src:url("fonts/GowunBatang-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"PjRound";src:url("fonts/NanumSquareRoundR.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"PjRound";src:url("fonts/NanumSquareRoundB.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"PjRound";src:url("fonts/NanumSquareRoundEB.ttf") format("truetype");font-weight:800;font-display:swap}
+
+/* ---------- 탭바가 있는 동안 본문 아래 여백(탭바가 글을 가리지 않게) ---------- */
+body.has-tabbar #app{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+body.has-tabbar #result{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+html:has(body.has-tabbar){scroll-padding-bottom:96px}
+
+/* ---------- 하단 탭바 : 홈 · 인기 · 보관함 · 마이 ---------- */
+#pjTabbar{
+  position:fixed;left:50%;bottom:0;transform:translateX(-50%);
+  width:100%;max-width:480px;z-index:60;box-sizing:border-box;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,#0c1428f2 0%,#080d1d 100%);
+  border-top:1px solid #f4cd8826;
+  box-shadow:0 -12px 30px #0008;
+  font-family:"PjRound","Noto Sans KR",sans-serif;
+}
+#pjTabbar[hidden]{display:none!important}
+#pjTabbar a{
+  position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:5px 0 4px;text-decoration:none;color:#8c8aa0;font-size:11px;font-weight:700;
+  line-height:1.2;letter-spacing:.01em;-webkit-tap-highlight-color:transparent;
+}
+#pjTabbar a svg{width:24px;height:24px;flex:none;display:block}
+#pjTabbar a[aria-current="page"]{color:#f4cd88}
+#pjTabbar a[aria-current="page"]::before{
+  content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%);
+  width:18px;height:3px;border-radius:99px;
+  background:linear-gradient(90deg,#f7d99b,#e9b96a);box-shadow:0 0 12px #f4cd8899;
+}
+/* 결제 막대(#paydock) · 오버레이(#ov) · 첫 초롱(#gate) · 랜딩 CTA(#dock)가 뜨면 탭바를 내린다 */
+body:has(#gate:not([hidden])) #pjTabbar,
+body:has(#ov.open) #pjTabbar,
+body:has(#paydock.on) #pjTabbar,
+body:has(#dock.on) #pjTabbar{display:none}
+
+/* ---------- 새 화면(보관함 · 마이 · 인기) 공통 ---------- */
+.pjview{
+  position:relative;z-index:5;box-sizing:border-box;
+  max-width:480px;min-height:100dvh;margin:0 auto;
+  padding:0 20px calc(104px + env(safe-area-inset-bottom));
+  background:
+    radial-gradient(1px 1px at 18% 9%,#f4cd88aa 50%,transparent 51%),
+    radial-gradient(1px 1px at 76% 13%,#ffffff77 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 86% 28%,#f4cd8877 50%,transparent 51%),
+    linear-gradient(180deg,#101a36 0%,#0a1124 46%,#05070f 100%);
+  color:#e6d9d0;font-family:"PjRound","Noto Sans KR",sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+.pjview[hidden]{display:none!important}
+.pjview *{box-sizing:border-box}
+.pj-head{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding-top:env(safe-area-inset-top)}
+.pj-wm{font-family:"PjGowun",serif;font-weight:700;font-size:19px;letter-spacing:.08em;color:#f4cd88}
+.pj-who{display:inline-flex;align-items:center;gap:6px;max-width:62vw;padding:6px 11px;border:1px solid #f4cd8844;border-radius:999px;
+  font-size:11.5px;color:#f4cd88;background:#f4cd880f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pj-who img{width:18px;height:18px;border-radius:50%;object-fit:cover;flex:none}
+.pj-h1{margin:12px 0 2px;font-family:"PjGowun",serif;font-weight:700;font-size:27px;line-height:1.3;color:#fff8f0;letter-spacing:-.01em}
+.pj-sub{margin:0;font-size:13px;line-height:1.55;color:#b9a8a0;word-break:keep-all}
+.pj-sec-h{margin:22px 2px 8px;font-size:13px;font-weight:700;color:#f4cd88;letter-spacing:.02em}
+.pj-muted{color:#8e8aa0}
+
+/* 로그인 유도 바 */
+.pj-loginbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 0;padding:12px 12px 12px 14px;
+  border:1px solid #f4cd8866;border-radius:16px;background:linear-gradient(180deg,#1a2443 0%,#131c38 100%);
+  box-shadow:inset 0 1px 0 #ffffff12}
+.pj-loginbar > div{min-width:0}
+.pj-loginbar strong{display:block;font-size:13.5px;font-weight:800;color:#fff8f0;letter-spacing:-.01em;line-height:1.35}
+.pj-loginbar span{display:block;margin-top:3px;font-size:11.5px;color:#b9a8a0;line-height:1.4}
+.pj-kakao{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;background:#FEE500;color:#191600;
+  font-family:"PjRound",sans-serif;font-size:15.5px;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pj-kakao svg{width:19px;height:19px;flex:none;fill:currentColor}
+.pj-kakao.sm{flex:none;height:42px;padding:0 13px;gap:6px;border-radius:12px;font-size:13.5px;white-space:nowrap}
+.pj-kakao.sm svg{width:17px;height:17px}
+.pj-kakao.block{display:flex;width:100%;height:52px}
+
+/* 보관 한 줄 안내(필수 문구) */
+.pj-keep{margin:10px 2px 14px;padding:2px 0 2px 9px;border-left:2px solid #f4cd8877;font-size:12px;line-height:1.55;color:#d9cbc2;word-break:keep-all}
+
+/* 필터 칩 */
+.pj-chips{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 12px}
+.pj-chips button{padding:7px 12px;border-radius:999px;border:1px solid #ffffff1a;font-family:inherit;font-size:12.5px;font-weight:700;
+  color:#a79c9b;background:#ffffff08;cursor:pointer;white-space:nowrap;line-height:1.2}
+.pj-chips button[aria-pressed="true"]{border-color:#f4cd88aa;color:#1a1408;background:linear-gradient(180deg,#f7d99b,#e9b96a)}
+
+/* 카드 목록 */
+.pj-seclabel{display:flex;align-items:center;justify-content:space-between;margin:2px 2px 8px;font-size:12px;color:#b9a8a0;letter-spacing:.02em}
+.pj-seclabel i{font-style:normal;color:#7d7787;font-size:11.5px}
+.pj-cards{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pj-card{display:flex;align-items:center;gap:11px;width:100%;padding:13px 12px;border:1px solid #f4cd8826;border-radius:16px;
+  background:#111a33;box-shadow:inset 0 1px 0 #ffffff0a;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.pj-card.is-off{cursor:default;opacity:.74}
+.pj-ic{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-family:"PjGowun",serif;font-weight:700;font-size:11.5px;letter-spacing:-.01em}
+.pj-ic.t1{background:#2a2440;color:#f4cd88;border:1px solid #f4cd8855}
+.pj-ic.t2{background:#1c2a4d;color:#a9c4ff;border:1px solid #a9c4ff44}
+.pj-ic.t3{background:#2b2318;color:#f7d99b;border:1px solid #f4cd8866}
+.pj-ic.t4{background:#2a1c2b;color:#ffb3bd;border:1px solid #ffb3bd44}
+.pj-ic.t5{background:#17302c;color:#9de0c0;border:1px solid #9de0c044}
+.pj-ic.t6{background:#2b2447;color:#d3c2ff;border:1px solid #d3c2ff44}
+.pj-ic.t7{background:#1a2440;color:#b9c9e8;border:1px solid #b9c9e844}
+.pj-cb{flex:1;min-width:0}
+.pj-tg{display:block;font-size:10.5px;font-weight:700;letter-spacing:.03em;color:#f4cd88}
+.pj-cb strong{display:block;margin-top:2px;font-size:14px;font-weight:800;color:#fff8f0;letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pj-cb em{display:block;margin-top:3px;font-style:normal;font-size:11.5px;color:#b9a8a0}
+.pj-go{flex:none;display:inline-flex;align-items:center;gap:2px;font-size:11.5px;font-weight:700;color:#f4cd88;white-space:nowrap}
+.pj-go svg{width:14px;height:14px}
+.pj-go.off{color:#8e8aa0}
+.pj-emptyhint{margin:14px 2px 0;text-align:center;font-size:11.5px;color:#7d7787}
+.pj-empty{padding:22px 16px;border:1px solid #ffffff14;border-radius:16px;background:#0d1428;text-align:center}
+.pj-empty p{margin:0 0 12px;font-size:13px;line-height:1.6;color:#b9a8a0;word-break:keep-all}
+.pj-nextcard{display:flex;align-items:center;gap:10px;width:100%;margin-top:14px;padding:14px;border:1px dashed #f4cd8855;border-radius:16px;
+  background:#f4cd880a;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.pj-nextcard .pj-nc{flex:1;min-width:0}
+.pj-nextcard strong{display:block;margin-top:2px;font-size:14px;font-weight:800;color:#fff8f0;letter-spacing:-.01em}
+
+/* 비회원 주문 연결(claim) 폼 */
+.pj-claim{margin-top:18px;padding:14px;border:1px solid #f4cd8833;border-radius:16px;background:#0c1226}
+.pj-claim h3{margin:0 0 4px;font-size:14px;font-weight:800;color:#fff8f0;letter-spacing:-.01em}
+.pj-claim .pj-cdesc{margin:0 0 10px;font-size:11.5px;line-height:1.55;color:#b9a8a0;word-break:keep-all}
+.pj-claim label{display:block;margin-top:9px;font-size:11.5px;color:#d9cbc2}
+.pj-claim input{display:block;width:100%;min-height:44px;margin-top:5px;padding:0 12px;border-radius:12px;border:1px solid #ffffff26;
+  background:#12183c;color:#fff8f0;font-family:inherit;font-size:14px}
+.pj-claim input::placeholder{color:#6f6a80}
+.pj-claim input:disabled{opacity:.55}
+.pj-claim .pj-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pj-claim .pj-cbtn{margin-top:11px;width:100%;min-height:44px;border:1px solid #f4cd8866;border-radius:12px;background:#1a2443;
+  color:#f4cd88;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.pj-claim .pj-cbtn:disabled{opacity:.5;cursor:default}
+.pj-claim .pj-cmsg{margin:8px 2px 0;min-height:17px;font-size:12px;line-height:1.5;color:#b9a8a0;word-break:keep-all}
+.pj-claim .pj-cmsg.ok{color:#9de0c0}
+.pj-claim .pj-cmsg.err{color:#ff9aa6}
+.pj-claim .pj-or{display:flex;align-items:center;gap:8px;margin:13px 0 2px;font-size:11px;color:#7d7787}
+.pj-claim .pj-or::before,.pj-claim .pj-or::after{content:"";flex:1;height:1px;background:#ffffff1a}
+
+/* 마이 화면 */
+.pj-mycard{margin-top:16px;padding:18px 16px;border:1px solid #f4cd8844;border-radius:18px;
+  background:linear-gradient(180deg,#1a2443 0%,#131c38 100%);box-shadow:inset 0 1px 0 #ffffff12;text-align:center}
+.pj-avatar{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;overflow:hidden;border:1.6px solid #d9b66ce0;
+  background:#0d152b;display:flex;align-items:center;justify-content:center;font-family:"PjGowun",serif;font-size:24px;color:#f4cd88;
+  box-shadow:0 0 20px #d9b66c55}
+.pj-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.pj-mycard strong{display:block;font-size:17px;font-weight:800;color:#fff8f0;letter-spacing:-.01em}
+.pj-mycard span{display:block;margin-top:4px;font-size:12px;color:#b9a8a0}
+.pj-mycard .pj-btn{margin-top:12px}
+.pj-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:12px;
+  border:1px solid #f4cd8866;background:#1a2443;color:#f4cd88;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.pj-btn.ghost{border-color:#ffffff26;background:transparent;color:#b9a8a0}
+.pj-btn.danger{border-color:#ff9aa655;background:transparent;color:#ff9aa6}
+.pj-list{margin:14px 0 0;padding:0;border:1px solid #ffffff14;border-radius:16px;background:#0d1428;overflow:hidden}
+.pj-list a,.pj-list span.pj-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 14px;
+  color:#e6d9d0;font-size:13.5px;text-decoration:none;border-top:1px solid #ffffff0f}
+.pj-list > :first-child{border-top:0}
+.pj-list a i,.pj-list .pj-row i{font-style:normal;color:#8e8aa0;font-size:12px}
+.pj-foot-note{margin:16px 2px 0;font-size:11.5px;line-height:1.6;color:#7d7787;word-break:keep-all}
+
+/* 인기 화면 */
+.pj-poptile{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:15px 14px;border:1px solid #f4cd8844;
+  border-radius:16px;background:#111a33;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.pj-poptile .pj-ic{width:46px;height:46px;font-size:12.5px}
+.pj-poptile strong{display:block;font-size:14.5px;font-weight:800;color:#fff8f0}
+.pj-poptile em{display:block;margin-top:2px;font-style:normal;font-size:11.5px;color:#b9a8a0}
+.pj-poptile .pj-go{margin-left:auto}
+.pj-poptile.hot{border-color:#f4cd88aa;background:linear-gradient(180deg,#1c2547,#141c37)}
+
+/* ---------- 카카오 로그인 바텀시트 (팔자결 서재 v4 계승 · 몽실) ---------- */
+#loginSheet{position:fixed;inset:0;z-index:120;display:flex;align-items:flex-end;justify-content:center;
+  font-family:"PjRound","Noto Sans KR",sans-serif}
+#loginSheet[hidden]{display:none!important}
+#loginSheet .pj-dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,7,18,.38) 0%,rgba(4,7,18,.78) 54%,rgba(4,7,18,.94) 100%);
+  opacity:0;transition:opacity .26s}
+#loginSheet.open .pj-dim{opacity:1}
+#loginSheet .pj-sheet{position:relative;width:100%;max-width:480px;padding:14px 24px calc(26px + env(safe-area-inset-bottom));
+  border-radius:28px 28px 0 0;text-align:center;max-height:calc(100dvh - 16px);overflow-y:auto;
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(232,194,108,.24) 0%,rgba(217,182,108,.06) 36%,rgba(13,21,43,0) 62%),
+    linear-gradient(180deg,#162346 0%,#0d152b 44%,#080d1e 100%);
+  border-top:1px solid rgba(226,192,116,.52);
+  box-shadow:0 -20px 52px rgba(0,0,0,.64),inset 0 1px 0 rgba(255,241,202,.22);
+  transform:translateY(24px);opacity:0;transition:transform .3s cubic-bezier(.22,1,.36,1),opacity .24s;
+}
+#loginSheet.open .pj-sheet{transform:none;opacity:1}
+#loginSheet .pj-handle{width:38px;height:4px;border-radius:99px;background:rgba(217,182,108,.36);margin:0 auto 10px}
+#loginSheet .pj-close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;
+  border:1px solid rgba(217,182,108,.24);background:rgba(255,255,255,.04);color:#d9ceb8;font-size:17px;line-height:1;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;font-family:inherit}
+#loginSheet .pj-mstage{position:relative;width:190px;height:142px;margin:-4px auto 6px;display:flex;align-items:flex-end;justify-content:center}
+#loginSheet .pj-halo{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:136px;height:136px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,222,148,.22) 0%,rgba(217,182,108,.08) 48%,transparent 72%)}
+#loginSheet .pj-mring{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:128px;height:128px;border-radius:50%;
+  border:1px solid rgba(217,182,108,.28)}
+#loginSheet .pj-star{position:absolute;width:4px;height:4px;border-radius:50%;background:#f7e2a8;box-shadow:0 0 8px #f7e2a8}
+#loginSheet .pj-star.s1{top:22px;left:24px;width:3px;height:3px}
+#loginSheet .pj-star.s2{top:34px;right:20px;width:4px;height:4px}
+#loginSheet .pj-star.s3{bottom:26px;left:18px;width:3px;height:3px;opacity:.72}
+#loginSheet .pj-mimg{position:relative;z-index:2;height:140px;width:auto;display:block;max-width:100%;
+  filter:drop-shadow(0 12px 18px rgba(0,0,0,.52)) drop-shadow(0 0 18px rgba(255,214,132,.18))}
+#loginSheet .pj-floor{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);width:92px;height:10px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(0,0,0,.55) 0%,transparent 72%);z-index:1}
+#loginSheet .pj-eyebrow{font-family:"PjGowun",serif;font-size:11.5px;letter-spacing:.30em;color:#d9b66c;margin-bottom:7px;padding-left:.30em}
+#loginSheet .pj-title{font-family:"PjGowun",serif;font-weight:700;font-size:22.5px;line-height:1.36;color:#faf4e6;margin:0 0 9px;letter-spacing:-.01em}
+#loginSheet .pj-desc{font-size:13px;line-height:1.66;color:rgba(232,224,205,.76);margin:0 0 15px;word-break:keep-all}
+#loginSheet .pj-div{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 13px;width:72%}
+#loginSheet .pj-div span{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(217,182,108,.42),transparent)}
+#loginSheet .pj-div i{width:5px;height:5px;transform:rotate(45deg);border:1px solid rgba(217,182,108,.82);display:block}
+#loginSheet .pj-chips3{display:flex;justify-content:center;gap:8px;margin:0 0 19px;flex-wrap:wrap}
+#loginSheet .pj-chip{font-size:11.5px;color:#ead9ad;padding:5px 11px;border-radius:99px;background:rgba(217,182,108,.09);
+  border:1px solid rgba(217,182,108,.28);white-space:nowrap}
+#loginSheet .pj-kakao{display:flex;width:100%;height:52px;border-radius:14px;font-size:15.5px;
+  box-shadow:0 8px 22px rgba(254,229,0,.16)}
+#loginSheet .pj-reassure{margin:11px 0 0;font-size:12px;line-height:1.5;color:#ead9ad;word-break:keep-all}
+#loginSheet .pj-reassure::before{content:"✓";color:#f4cd88;margin-right:5px;font-weight:700}
+#loginSheet .pj-legal{margin:9px 0 0;font-size:10.8px;line-height:1.6;color:rgba(214,206,188,.54);word-break:keep-all}
+#loginSheet .pj-legal a{color:#d9b66c;text-decoration:underline;text-underline-offset:2px}
+#loginSheet .pj-skip{display:inline-block;margin-top:11px;padding:8px 10px;border:0;background:none;font-family:inherit;
+  font-size:13px;color:rgba(232,224,205,.62);cursor:pointer}
+body.pj-sheet-open{overflow:hidden}
+
+/* ---------- 토스트 ---------- */
+#pjToast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(6px);
+  z-index:130;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:999px;border:1px solid #f4cd8866;
+  background:#162346f2;color:#fff8f0;font-family:"PjRound",sans-serif;font-size:13px;line-height:1.4;text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;word-break:keep-all}
+#pjToast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:359px){
+  .pjview{padding-left:16px;padding-right:16px}
+  #pjTabbar a{font-size:10.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  #loginSheet .pj-sheet,#loginSheet .pj-dim,#pjToast{transition:none}
+}
+
+/* ---------- 개인정보 보호 안내(마이 카드 · 짧은 시트) ---------- */
+.pj-privacy{margin-top:14px;padding:16px 14px;border:1px solid #f4cd8833;border-radius:18px;background:#0c1226}
+.pj-bh{margin:0 0 6px;font-size:14px;font-weight:800;color:#fff8f0;letter-spacing:-.01em}
+.pj-privacy ul,.pj-privlist{list-style:none;margin:0;padding:0;text-align:left}
+.pj-privacy li,.pj-privlist li{padding:9px 0;border-top:1px solid #ffffff0f}
+.pj-privacy li:first-child,.pj-privlist li:first-child{border-top:0}
+.pj-privacy li b,.pj-privlist li b{display:block;font-size:12.5px;font-weight:800;color:#f4cd88;letter-spacing:-.01em}
+.pj-privacy li span,.pj-privlist li span{display:block;margin-top:3px;font-size:12px;line-height:1.6;color:#c9bfbe;word-break:keep-all}
+.pj-privacy code{font-size:11.5px;color:#ead9ad}
+.pj-sheetlink{display:inline-block;margin-top:8px;padding:4px 6px;border:0;background:none;color:#e5bf87;font-family:inherit;font-size:12px;
+  text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+#privacySheet{position:fixed;inset:0;z-index:125;display:flex;align-items:flex-end;justify-content:center;font-family:"PjRound","Noto Sans KR",sans-serif}
+#privacySheet[hidden]{display:none!important}
+#privacySheet .pj-dim{position:absolute;inset:0;background:rgba(4,7,18,.82);opacity:0;transition:opacity .24s}
+#privacySheet.open .pj-dim{opacity:1}
+#privacySheet .pj-sheet{position:relative;width:100%;max-width:480px;padding:14px 22px calc(22px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0;
+  background:linear-gradient(180deg,#162346 0%,#0d152b 46%,#080d1e 100%);border-top:1px solid rgba(226,192,116,.52);
+  box-shadow:0 -20px 52px rgba(0,0,0,.64),inset 0 1px 0 rgba(255,241,202,.22);max-height:calc(100dvh - 16px);overflow-y:auto;
+  transform:translateY(24px);opacity:0;transition:transform .3s cubic-bezier(.22,1,.36,1),opacity .24s}
+#privacySheet.open .pj-sheet{transform:none;opacity:1}
+#privacySheet .pj-title{font-size:20px;margin-bottom:8px}
+#privacySheet .pj-btn{display:flex;width:100%;margin-top:12px}
+#privacySheet .pj-skip{display:block;width:100%;margin-top:4px;padding:10px;border:0;background:none;font-family:inherit;font-size:13px;color:rgba(232,224,205,.62);cursor:pointer}
+
+/* ---------- 출생 정보 저장(마이 카드) ---------- */
+.pj-birthcard{margin-top:14px;text-align:left;padding:16px 14px;border-color:#f4cd8844;border-radius:18px}
+.pj-bdesc{margin:0 0 4px;font-size:11.5px;line-height:1.55;color:#b9a8a0;word-break:keep-all}
+.pj-birthcard label{display:block;margin-top:10px;font-size:11.5px;color:#d9cbc2}
+.pj-birthcard input[type="text"],.pj-birthcard select{display:block;width:100%;min-height:42px;margin-top:5px;padding:0 12px;border-radius:12px;
+  border:1px solid #ffffff26;background:#12183c;color:#fff8f0;font-family:inherit;font-size:14px;box-sizing:border-box}
+.pj-birthcard input::placeholder{color:#6f6a80}
+.pj-brow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.pj-blab{font-size:11.5px;color:#d9cbc2}
+.pj-seg{display:inline-flex;border:1px solid #ffffff26;border-radius:10px;overflow:hidden}
+.pj-seg button{min-height:34px;padding:0 12px;border:0;background:#12183c;color:#a79c9b;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.pj-seg button[aria-pressed="true"]{background:#f4cd88;color:#1a1408}
+.pj-bdate{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px}
+.pj-bdate label{margin-top:0}
+.pj-bck{display:flex!important;align-items:center;gap:8px;margin-top:10px;font-size:12.5px!important;color:#ead9ad!important;line-height:1.45;cursor:pointer}
+.pj-bck input{width:18px;height:18px;accent-color:#f4cd88;flex:none;margin:0}
+.pj-bbtns{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.pj-kakao.block{display:flex;width:100%;height:48px;border-radius:14px;font-size:15px}
+.pj-birthcard .pj-cmsg{margin:8px 2px 0;min-height:17px;font-size:12px;line-height:1.5;color:#b9a8a0}
+.pj-birthcard .pj-cmsg.ok{color:#9de0c0}
+.pj-birthcard .pj-cmsg.err{color:#ff9aa6}
+
+/* ---------- 무료 풀이 폼: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크(로그인 + 미저장일 때만 JS가 삽입) ---------- */
+.pj-saveck{display:flex;align-items:center;gap:8px;margin:10px 2px 0;padding:10px 12px;border:1px solid #f4cd8855;border-radius:12px;
+  background:#f4cd880f;font-family:"PjRound","Noto Sans KR",sans-serif;font-size:12.5px;line-height:1.45;color:#ead9ad;cursor:pointer;text-align:left}
+.pj-saveck input{width:18px;height:18px;accent-color:#f4cd88;flex:none;margin:0}
+.pj-autofill-note{margin:8px 2px 0;font-size:11.5px;line-height:1.5;color:#9de0c0;text-align:left}
+
+/* ---------- 결과 하단: 보관함에 담기 ---------- */
+.pj-resultfoot{margin:22px 16px 10px;padding:16px 14px;border:1px solid #f4cd8833;border-radius:16px;background:#0f1730;
+  font-family:"PjRound","Noto Sans KR",sans-serif;text-align:center}
+.pj-resultfoot .pj-keep{margin:0 0 11px;text-align:left}
+
+/* ---------- hidden 우선(우리 CSS 의 display:flex!important 가 [hidden] 을 덮지 않게) ---------- */
+#pjMyView [hidden], #pjLibView [hidden], #pjPopularView [hidden],
+#loginSheet [hidden], #privacySheet [hidden], #pjTabbar[hidden]{display:none!important}
+/* ---------- 개인정보 보호 시트: 로그인 시트와 같은 손잡이·닫기·제목 ---------- */
+#privacySheet .pj-handle{width:38px;height:4px;border-radius:99px;background:rgba(217,182,108,.36);margin:0 auto 10px}
+#privacySheet .pj-close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;
+  border:1px solid rgba(217,182,108,.24);background:rgba(255,255,255,.04);color:#d9ceb8;font-size:17px;line-height:1;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;font-family:inherit}
+#privacySheet .pj-eyebrow{font-family:"PjGowun",serif;font-size:11.5px;letter-spacing:.30em;color:#d9b66c;margin-bottom:7px;padding-left:.30em}
+#privacySheet .pj-title{font-family:"PjGowun",serif;font-weight:700;color:#faf4e6;letter-spacing:-.01em;line-height:1.36;margin:0 0 9px}

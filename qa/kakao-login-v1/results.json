@@ -1,0 +1,731 @@
+{
+ "summary": {
+  "total": 143,
+  "passed": 143,
+  "failed": 0,
+  "failedNames": [],
+  "at": "2026-12-25T23:21:11+00:00",
+  "widths": [
+   360,
+   390,
+   430
+  ]
+ },
+ "results": [
+  {
+   "name": "A1 /api/auth/me(비로그인) 200 loggedIn=false · Cache-Control no-store",
+   "ok": true,
+   "detail": "(200, {'loggedIn': False}, 'no-store')"
+  },
+  {
+   "name": "A2 /api/library(비로그인) 401 LOGIN_REQUIRED",
+   "ok": true,
+   "detail": "401"
+  },
+  {
+   "name": "A3 /api/auth/profile/birth(비로그인) 401 LOGIN_REQUIRED",
+   "ok": true,
+   "detail": "401"
+  },
+  {
+   "name": "A4 /api/library/claim(비로그인) 401",
+   "ok": true,
+   "detail": "401"
+  },
+  {
+   "name": "B1 login 302 → 모의 동의 화면(KAKAO_MOCK=1)",
+   "ok": true,
+   "detail": "(302, '/api/auth/kakao/mock-authorize?state=eyJuIjoiL3N0YWdpbmcvaW5kZXhfdjE1X2tha2FvX3N')"
+  },
+  {
+   "name": "B2 state 쿠키: HttpOnly · SameSite=Lax · Path=/api/auth/kakao · Max-Age=600",
+   "ok": true,
+   "detail": "be0f1f0147400c08f8a809; Expires=Fri, 25 Dec 2026 23:29:55 GMT; Max-Age=600; HttpOnly; Path=/api/auth/kakao; SameSite=Lax"
+  },
+  {
+   "name": "B3 state 불일치 → 400 INVALID_STATE",
+   "ok": true,
+   "detail": "(400, {'error': {'code': 'INVALID_STATE', 'message': '로그인 요청이 만료되었거나 올바르지 않아요. 다시 시도해 주세요.'}})"
+  },
+  {
+   "name": "B4 state 만료(10분 초과) → 400 INVALID_STATE",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "B5 next=https://evil.com → 기본값(/?tab=library)으로만 302",
+   "ok": true,
+   "detail": "/?tab=library"
+  },
+  {
+   "name": "B6 next=//evil.com → 기본값으로만 302",
+   "ok": true,
+   "detail": "/?tab=library"
+  },
+  {
+   "name": "C1 동의 화면 200 · 콜백 302 → next",
+   "ok": true,
+   "detail": "(200, 302, '/staging/index_v15_kakao_staging.html?tab=library')"
+  },
+  {
+   "name": "C2 pj_session 쿠키: HttpOnly · SameSite=Lax · Path=/ · Max-Age=2592000",
+   "ok": true,
+   "detail": "_session=FrBU6Bc2KrFfZZNzXSejUM9V3R9J0s8DBhOvyXlW4Pg; Expires=Sun, 24 Jan 2027 23:19:56 GMT; Max-Age=2592000; HttpOnly; Path=/; SameSite=Lax"
+  },
+  {
+   "name": "C3 DB에는 세션 토큰 원문이 아니라 SHA-256 해시만",
+   "ok": true,
+   "detail": "ad0db82d330a0ed8…"
+  },
+  {
+   "name": "C4 users: 카카오 회원번호·닉네임·프로필 사진(선택) 저장, 이메일 NULL",
+   "ok": true,
+   "detail": "{'id': 1, 'kakao_id': '900000002', 'nickname': '둘째', 'profile_image_url': '/staging/assets/mongsil/cloud_dosa_transparent.png', 'email': None}"
+  },
+  {
+   "name": "C5 /api/auth/me 로그인 후 loggedIn=true · 닉네임 · 전화/이메일 없음",
+   "ok": true,
+   "detail": "{'loggedIn': True, 'user': {'id': 1, 'nickname': '둘째', 'profileImage': '/staging/assets/mongsil/cloud_dosa_transparent.png', 'createdAt': '2026-12-25T23:19:55+00:00'}}"
+  },
+  {
+   "name": "C6 프로필 사진 없이(선택 동의 거부)도 로그인 성공 · profileImage null",
+   "ok": true,
+   "detail": "{'loggedIn': True, 'user': {'id': 2, 'nickname': '게스트u3', 'profileImage': None, 'createdAt': '2026-12-25T23:19:56+00:00'}}"
+  },
+  {
+   "name": "D0 로그인 직후 보관함 비어 있음",
+   "ok": true,
+   "detail": "{'loggedIn': True, 'items': [], 'counts': {'all': 0, 'screen': 0, 'pdf': 0, 'free': 0}, 'retentionDays': 30}"
+  },
+  {
+   "name": "D1 풀이 번호 APKW2345 claim 성공 · 카드(제목·금액·PDF·열기 경로)",
+   "ok": true,
+   "detail": "{'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '25~36쪽', 'savedAt': '2026-12-25T23:19:56+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/report/tok-e2e-api-wealth-c79b1486', 'pdfPath': '/report/tok-e2e-api-wealth-c79b14"
+  },
+  {
+   "name": "D2 응답에 이메일·생년월일 등 개인정보 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 같은 번호 다시 claim → alreadyOwned=true (중복 카드 0)",
+   "ok": true,
+   "detail": "{'claimed': [{'code': 'APKW2345', 'method': 'code', 'alreadyOwned': True, 'item': {'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '25~36쪽', 'savedAt': '2026-12-25T23:19:56+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/"
+  },
+  {
+   "name": "D4 없는 번호 → 404 CLAIM_NOT_FOUND (오입력 거절)",
+   "ok": true,
+   "detail": "(404, {'error': {'code': 'CLAIM_NOT_FOUND', 'message': '번호를 찾을 수 없어요. 다시 확인해 주세요.'}})"
+  },
+  {
+   "name": "D5 형식 오류 번호 → 400 INVALID_CODE",
+   "ok": true,
+   "detail": "(400, {'error': {'code': 'INVALID_CODE', 'message': '번호를 다시 확인해 주세요.'}})"
+  },
+  {
+   "name": "D6 주문번호(pj-e2e-api-0005) claim 성공 · 신년 결 2,990원 화면 카드",
+   "ok": true,
+   "detail": "[{'method': 'order_no', 'alreadyOwned': False, 'item': {'id': 2, 'kind': 'order', 'title': '2027 정미년, 나의 한 해', 'topic': 'newyear', 'topicLabel': '2027 신년 결', 'productId': 'newyear_990', 'amount': 2990, 'deliverable': 'screen', 'pagesLabel': None, 'savedAt': '2026-12-25T23:19:56+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'order_no', 'openPath': '/report/tok-e2e-a"
+  },
+  {
+   "name": "D7 없는 주문번호 → 404 CLAIM_NOT_FOUND",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "name": "D8 이메일만(이름·생년월일 없음) → 400 CLAIM_VERIFY_REQUIRED (본인 확인 최소 가드)",
+   "ok": true,
+   "detail": "(400, {'error': {'code': 'CLAIM_VERIFY_REQUIRED', 'message': '이메일로 찾으려면 주문 때 적은 이름과 생년월일을 함께 확인해 주세요.'}})"
+  },
+  {
+   "name": "D9 이메일 + 틀린 생년월일 → 404 (거절)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "name": "D10 이메일 + 이름 + 생년월일 일치 → claim 성공 · 만료 풀이는 openable=false reason=expired",
+   "ok": true,
+   "detail": "{'id': 3, 'kind': 'order', 'title': '연애·결혼, 자세히 보기', 'topic': 'love', 'topicLabel': '연애·결혼', 'productId': 'topic_9900', 'amount': 9900, 'deliverable': 'pdf', 'pagesLabel': '21~26쪽', 'savedAt': '2026-12-25T23:19:56+00:00', 'lastOpenedAt': None, 'openable': False, 'reason': 'expired', 'claimMethod': 'email', 'openPath': None, 'pdfPath': None}"
+  },
+  {
+   "name": "D11 보관함 목록 3건 · counts(pdf 2, screen 1, free 0)",
+   "ok": true,
+   "detail": "{'all': 3, 'screen': 1, 'pdf': 2, 'free': 0}"
+  },
+  {
+   "name": "D12 다른 계정에 이미 연결된 번호 → 409 CLAIMED_BY_OTHER",
+   "ok": true,
+   "detail": "(409, {'error': {'code': 'CLAIMED_BY_OTHER', 'message': '이미 다른 계정에 연결된 풀이예요.'}})"
+  },
+  {
+   "name": "D13 다른 계정(u3) 보관함에는 u2 풀이 0건",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "D14 보관함에서 지우기(hide) → 목록 2건",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "D15 무료 풀이 스냅샷 저장 → deliverable=free",
+   "ok": true,
+   "detail": "{'id': 4, 'kind': 'free', 'title': '오늘 하루 내 결', 'topic': 'free', 'topicLabel': '무료 풀이', 'productId': None, 'amount': 0, 'deliverable': 'free', 'pagesLabel': None, 'savedAt': '2026-12-25T23:19:56+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'free', 'openPath': None, 'pdfPath': None}"
+  },
+  {
+   "name": "D16 Origin 위조(교차 사이트) POST → 403 FORBIDDEN_ORIGIN",
+   "ok": true,
+   "detail": "403"
+  },
+  {
+   "name": "D17 CORS: PUT 허용 + Allow-Credentials + 허용 origin",
+   "ok": true,
+   "detail": "(200, 'GET, POST, PUT, DELETE, OPTIONS', 'true')"
+  },
+  {
+   "name": "E1 조회(저장 전) profile=null",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "E2 PUT 저장 → 200 · 값 일치",
+   "ok": true,
+   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': False, 'isLeap': False, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-25T23:19:56+00:00'}"
+  },
+  {
+   "name": "E3 GET 조회 → 저장값 그대로",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "E4 PUT 수정: '오후 2:30' → 14:30 · 음력·윤달 저장",
+   "ok": true,
+   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': True, 'isLeap': True, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-25T23:19:56+00:00'}"
+  },
+  {
+   "name": "E5 없는 날짜(1992-02-31) → 400 INVALID_BIRTH_DATE",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "E6 성별 값 오류 → 400 INVALID_GENDER",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "name": "E7 다른 계정(u3)이 저장해도 u2 값은 그대로(계정 격리)",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "E8 DELETE → 즉시 삭제(profile=null)",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "F1 로그아웃 200 + 쿠키 만료(Max-Age=0)",
+   "ok": true,
+   "detail": "(200, 'Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; HttpOnly; Path=/; SameSite=Lax')"
+  },
+  {
+   "name": "F2 로그아웃 후 /api/auth/me loggedIn=false",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "F3 로그아웃 후 /api/library 401 (세션 삭제)",
+   "ok": true,
+   "detail": "401"
+  },
+  {
+   "name": "F4 만료된 세션 → me loggedIn=false · library 401 · 행 정리",
+   "ok": true,
+   "detail": "(200, 401)"
+  },
+  {
+   "name": "F5 unlink → 회원·세션·출생정보 즉시 삭제(즉시 파기)",
+   "ok": true,
+   "detail": "(200, 2, (1, 0, 0, 0))"
+  },
+  {
+   "name": "F6 unlink 후 쿠키 무효 → loggedIn=false",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "G1 cookie_secure(): 운영 기본 Secure=1 · 로컬 mock 기본 0 · 강제 가능",
+   "ok": true,
+   "detail": "(True, True, False)"
+  },
+  {
+   "name": "G2 새 테이블 users·sessions·order_owners·user_birth_profiles 존재",
+   "ok": true,
+   "detail": "['draft_codes', 'events', 'meta', 'mock_payments', 'order_owners', 'orders', 'payment_stats_log', 'sessions', 'sqlite_sequence', 'user_birth_profiles', 'users', 'webhook_events']"
+  },
+  {
+   "name": "G3 orders 테이블 컬럼에 새 컬럼 없음(파괴적 변경 0) — draft_code 등 기존 컬럼만",
+   "ok": true,
+   "detail": "62"
+  },
+  {
+   "name": "G4 서버 로그에 닉네임·이메일·세션 토큰 평문 없음 (모의 OAuth 코드만 접근 로그에 남음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pw:360 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성",
+   "ok": true,
+   "detail": "{'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}"
+  },
+  {
+   "name": "pw:360 ① 홈 탭바: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성",
+   "ok": true,
+   "detail": "{'hidden': False, 'url': '?tab=library', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidden': True, 'cur': ['보관함']}"
+  },
+  {
+   "name": "pw:360 ① 보관함(비로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
+   "ok": true,
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 650}"
+  },
+  {
+   "name": "pw:360 ② 안심 문구(권한·수집 최소) + 개인정보 보호 방식 보기 링크 표시",
+   "ok": true,
+   "detail": "닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요."
+  },
+  {
+   "name": "pw:360 ② 로그인 시트: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김",
+   "ok": true,
+   "detail": "{'url': '?tab=library', 'who': '초롱님', 'cards': ['신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'toast': '2개의 풀이를 보관함에 담았어요'}"
+  },
+  {
+   "name": "pw:360 ③ 보관함에 샘플 리포트 카드(자동 연결) — 재물 19,800 PDF · 신년 결 2,990 화면",
+   "ok": true,
+   "detail": "['신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:360 ③ 보관함(로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ④ 잘못된 풀이 번호 → '번호를 찾을 수 없어요' 거절 · 카드 수 그대로",
+   "ok": true,
+   "detail": "({'msg': '번호를 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 2}, 2)"
+  },
+  {
+   "name": "pw:360 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
+   "ok": true,
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:360 ④ claim 성공 시 체크된 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:360 ④ 보관함(claim 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ⑤ 마이: 프로필·로그아웃·연결 끊기 · '내 정보 보호 안내' 카드 4항목",
+   "ok": true,
+   "detail": "내 정보 보호 안내 최소 수집 카카오에서 닉네임·프로필 사진만 받아요. 비밀번호·전화번호·주소·친구 목록은 받지 않아요. 전송·세션 보호 팔자결은 HTTPS로만 열려요. 로그인 세션은 HttpOnly · SameSite=Lax 쿠키에 담겨 브라우저 스"
+  },
+  {
+   "name": "pw:360 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:360 ⑤ 마이: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김",
+   "ok": true,
+   "detail": "{'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}"
+  },
+  {
+   "name": "pw:360 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울'",
+   "ok": true,
+   "detail": "{'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'delVisible': True}"
+  },
+  {
+   "name": "pw:360 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원",
+   "ok": true,
+   "detail": "{'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'y': '1990', 'm': '3', 'd': '15'}"
+  },
+  {
+   "name": "pw:360 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}"
+  },
+  {
+   "name": "pw:360 ⑥ 홈(자동 채우기 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 360, 'cw': 360, 'bsw': 360}"
+  },
+  {
+   "name": "pw:360 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}"
+  },
+  {
+   "name": "pw:360 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기",
+   "ok": true,
+   "detail": "{'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}"
+  },
+  {
+   "name": "pw:360 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 ON)",
+   "ok": true,
+   "detail": "{'row': True, 'checked': True, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}"
+  },
+  {
+   "name": "pw:360 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로",
+   "ok": true,
+   "detail": "{'xy': '', 'xm': '', 'xd': '', 'saveRow': True}"
+  },
+  {
+   "name": "pw:360 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
+   "ok": true,
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-25T23:20:20+00:00'}"
+  },
+  {
+   "name": "pw:360 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
+   "ok": true,
+   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+  },
+  {
+   "name": "pw:360 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",
+   "ok": true,
+   "detail": "{'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.'}"
+  },
+  {
+   "name": "pw:360 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만)",
+   "ok": true,
+   "detail": "{'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerror': [], 'failed': []}"
+  },
+  {
+   "name": "pw:390 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성",
+   "ok": true,
+   "detail": "{'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}"
+  },
+  {
+   "name": "pw:390 ① 홈 탭바: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성",
+   "ok": true,
+   "detail": "{'hidden': False, 'url': '?tab=library', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidden': True, 'cur': ['보관함']}"
+  },
+  {
+   "name": "pw:390 ① 보관함(비로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
+   "ok": true,
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 650}"
+  },
+  {
+   "name": "pw:390 ② 안심 문구(권한·수집 최소) + 개인정보 보호 방식 보기 링크 표시",
+   "ok": true,
+   "detail": "닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요."
+  },
+  {
+   "name": "pw:390 ② 로그인 시트: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ② '개인정보 보호 방식 보기' → 보호 안내 시트 열림(4항목)",
+   "ok": true,
+   "detail": "× 팔자결 보호 안내 내 정보는 이렇게 지켜요 최소 수집 카카오에서 닉네임·프로필 사진만 받아요. 비밀번호·전화번호·주소·친구 목록은 받지 않아요. 전송·세션 보호 팔자결은 HTTPS로만 열려요. 로그인 세션은 Ht"
+  },
+  {
+   "name": "pw:390 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김",
+   "ok": true,
+   "detail": "{'url': '?tab=library', 'who': '초롱님', 'cards': ['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'toast': '2개의 풀이를 보관함에 담았어요'}"
+  },
+  {
+   "name": "pw:390 ③ 보관함에 샘플 리포트 카드(자동 연결) — 재물 19,800 PDF · 신년 결 2,990 화면",
+   "ok": true,
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:390 ③ 보관함(로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ④ 잘못된 풀이 번호 → '번호를 찾을 수 없어요' 거절 · 카드 수 그대로",
+   "ok": true,
+   "detail": "({'msg': '번호를 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 3}, 3)"
+  },
+  {
+   "name": "pw:390 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
+   "ok": true,
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:390 ④ claim 성공 시 체크된 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:390 ④ 보관함(claim 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ⑤ 마이: 프로필·로그아웃·연결 끊기 · '내 정보 보호 안내' 카드 4항목",
+   "ok": true,
+   "detail": "내 정보 보호 안내 최소 수집 카카오에서 닉네임·프로필 사진만 받아요. 비밀번호·전화번호·주소·친구 목록은 받지 않아요. 전송·세션 보호 팔자결은 HTTPS로만 열려요. 로그인 세션은 HttpOnly · SameSite=Lax 쿠키에 담겨 브라우저 스"
+  },
+  {
+   "name": "pw:390 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:390 ⑤ 마이: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김",
+   "ok": true,
+   "detail": "{'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}"
+  },
+  {
+   "name": "pw:390 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울'",
+   "ok": true,
+   "detail": "{'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'delVisible': True}"
+  },
+  {
+   "name": "pw:390 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원",
+   "ok": true,
+   "detail": "{'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'y': '1990', 'm': '3', 'd': '15'}"
+  },
+  {
+   "name": "pw:390 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}"
+  },
+  {
+   "name": "pw:390 ⑥ 홈(자동 채우기 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 390, 'cw': 390, 'bsw': 390}"
+  },
+  {
+   "name": "pw:390 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}"
+  },
+  {
+   "name": "pw:390 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기",
+   "ok": true,
+   "detail": "{'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}"
+  },
+  {
+   "name": "pw:390 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 ON)",
+   "ok": true,
+   "detail": "{'row': True, 'checked': True, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}"
+  },
+  {
+   "name": "pw:390 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로",
+   "ok": true,
+   "detail": "{'xy': '', 'xm': '', 'xd': '', 'saveRow': True}"
+  },
+  {
+   "name": "pw:390 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
+   "ok": true,
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-25T23:20:45+00:00'}"
+  },
+  {
+   "name": "pw:390 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
+   "ok": true,
+   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+  },
+  {
+   "name": "pw:390 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",
+   "ok": true,
+   "detail": "{'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.'}"
+  },
+  {
+   "name": "pw:390 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만)",
+   "ok": true,
+   "detail": "{'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerror': [], 'failed': []}"
+  },
+  {
+   "name": "pw:430 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성",
+   "ok": true,
+   "detail": "{'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}"
+  },
+  {
+   "name": "pw:430 ① 홈 탭바: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성",
+   "ok": true,
+   "detail": "{'hidden': False, 'url': '?tab=library', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidden': True, 'cur': ['보관함']}"
+  },
+  {
+   "name": "pw:430 ① 보관함(비로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
+   "ok": true,
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 632}"
+  },
+  {
+   "name": "pw:430 ② 안심 문구(권한·수집 최소) + 개인정보 보호 방식 보기 링크 표시",
+   "ok": true,
+   "detail": "닉네임·프로필 사진만 써요. 비밀번호·전화번호·결제 정보는 받지 않아요. 광고나 글 게시 권한은 없어요."
+  },
+  {
+   "name": "pw:430 ② 로그인 시트: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김",
+   "ok": true,
+   "detail": "{'url': '?tab=library', 'who': '초롱님', 'cards': ['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.', 'toast': '2개의 풀이를 보관함에 담았어요'}"
+  },
+  {
+   "name": "pw:430 ③ 보관함에 샘플 리포트 카드(자동 연결) — 재물 19,800 PDF · 신년 결 2,990 화면",
+   "ok": true,
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:430 ③ 보관함(로그인): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ④ 잘못된 풀이 번호 → '번호를 찾을 수 없어요' 거절 · 카드 수 그대로",
+   "ok": true,
+   "detail": "({'msg': '번호를 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 3}, 3)"
+  },
+  {
+   "name": "pw:430 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
+   "ok": true,
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '신년 2027 신년 결 · 2,990원 2027 정미년, 나의 한 해 화면 · 12월 26일 이어 보기', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+  },
+  {
+   "name": "pw:430 ④ claim 성공 시 체크된 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:430 ④ 보관함(claim 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ⑤ 마이: 프로필·로그아웃·연결 끊기 · '내 정보 보호 안내' 카드 4항목",
+   "ok": true,
+   "detail": "내 정보 보호 안내 최소 수집 카카오에서 닉네임·프로필 사진만 받아요. 비밀번호·전화번호·주소·친구 목록은 받지 않아요. 전송·세션 보호 팔자결은 HTTPS로만 열려요. 로그인 세션은 HttpOnly · SameSite=Lax 쿠키에 담겨 브라우저 스"
+  },
+  {
+   "name": "pw:430 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨)",
+   "ok": true,
+   "detail": "저장됨 · 1990년 3월 15일 (양력) · 시각 모름 — 모든 풀이에서 자동으로 채워요."
+  },
+  {
+   "name": "pw:430 ⑤ 마이: 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김",
+   "ok": true,
+   "detail": "{'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}"
+  },
+  {
+   "name": "pw:430 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울'",
+   "ok": true,
+   "detail": "{'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'delVisible': True}"
+  },
+  {
+   "name": "pw:430 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원",
+   "ok": true,
+   "detail": "{'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울 — 모든 풀이에서 자동으로 채워요.', 'y': '1990', 'm': '3', 'd': '15'}"
+  },
+  {
+   "name": "pw:430 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}"
+  },
+  {
+   "name": "pw:430 ⑥ 홈(자동 채우기 후): 가로 넘침 0",
+   "ok": true,
+   "detail": "{'sw': 430, 'cw': 430, 'bsw': 430}"
+  },
+  {
+   "name": "pw:430 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지)",
+   "ok": true,
+   "detail": "{'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}"
+  },
+  {
+   "name": "pw:430 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기",
+   "ok": true,
+   "detail": "{'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}"
+  },
+  {
+   "name": "pw:430 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 ON)",
+   "ok": true,
+   "detail": "{'row': True, 'checked': True, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}"
+  },
+  {
+   "name": "pw:430 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로",
+   "ok": true,
+   "detail": "{'xy': '', 'xm': '', 'xd': '', 'saveRow': True}"
+  },
+  {
+   "name": "pw:430 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
+   "ok": true,
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-25T23:21:09+00:00'}"
+  },
+  {
+   "name": "pw:430 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
+   "ok": true,
+   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+  },
+  {
+   "name": "pw:430 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",
+   "ok": true,
+   "detail": "{'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.'}"
+  },
+  {
+   "name": "pw:430 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만)",
+   "ok": true,
+   "detail": "{'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerror': [], 'failed': []}"
+  }
+ ]
+}

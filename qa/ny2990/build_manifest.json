@@ -1,0 +1,72 @@
+{
+ "base": "ny2990_v5 (클로드 20:06 · index.html f26e7aec…)",
+ "base_md5": "f26e7aeced78cdcb842a014b10e00cbd",
+ "out_md5": "5bff6e4f5f64424ce2baf600af8ad7a9",
+ "out_bytes": 1003231,
+ "replacements": [
+  {
+   "label": "까닭→이유 (까닭을→이유를)",
+   "count": 17
+  },
+  {
+   "label": "까닭→이유 (까닭이에요→이유예요)",
+   "count": 1
+  },
+  {
+   "label": "까닭→이유 (까닭이→이유가)",
+   "count": 3
+  },
+  {
+   "label": "까닭→이유 (까닭과→이유와)",
+   "count": 3
+  },
+  {
+   "label": "까닭→이유 (까닭→이유)",
+   "count": 23
+  },
+  {
+   "label": "chip css: match .ov-eb typography",
+   "count": 1
+  },
+  {
+   "label": "clkState: ap no default",
+   "count": 1
+  },
+  {
+   "label": "clkApply: ap cleared when unset",
+   "count": 1
+  },
+  {
+   "label": "clkDraw: hint when am/pm not chosen",
+   "count": 1
+  },
+  {
+   "label": "clkDraw: ap aria-pressed requires set",
+   "count": 1
+  },
+  {
+   "label": "clk click: require am/pm before hour/min/step",
+   "count": 1
+  },
+  {
+   "label": "nyAmbigT helper after normTime24",
+   "count": 1
+  },
+  {
+   "label": "clk input: ambiguous nyT text → unset (no silent 오전)",
+   "count": 1
+  },
+  {
+   "label": "clk blur: keep ambiguous nyT text as typed",
+   "count": 1
+  },
+  {
+   "label": "nyGo: block ambiguous am/pm text",
+   "count": 1
+  },
+  {
+   "label": "buildPayload ny: reject ambiguous am/pm text",
+   "count": 1
+  }
+ ]
+}

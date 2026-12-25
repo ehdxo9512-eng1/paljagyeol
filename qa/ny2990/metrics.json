@@ -1,0 +1,499 @@
+{
+ "created_at": "2026-12-25 20:18:18 KST",
+ "base_v5_md5": "f26e7aeced78cdcb842a014b10e00cbd",
+ "copy_v5_md5": "5bff6e4f5f64424ce2baf600af8ad7a9",
+ "copy_v5_bytes": 1003231,
+ "person": {
+  "name": "김지민",
+  "y": 1995,
+  "m": 3,
+  "d": 14,
+  "time": "오후 2:30",
+  "gender": "female",
+  "city": "서울"
+ },
+ "capture": {
+  "person": {
+   "name": "김지민",
+   "y": 1995,
+   "m": 3,
+   "d": 14,
+   "time": "오후 2:30",
+   "gender": "female",
+   "city": "서울"
+  },
+  "file": "copy/index.ny2990v5.html",
+  "viewport": 360,
+  "full_png": "paid_360_full.png",
+  "full_size": [
+   360,
+   20320
+  ],
+  "parts": [
+   "paid_360_part1.png",
+   "paid_360_part2.png",
+   "paid_360_part3.png",
+   "paid_360_part4.png",
+   "paid_360_part5.png"
+  ],
+  "H_used": 20320,
+  "clock_state_after_fill": {
+   "nyTi": "오후 2:30",
+   "nyT": "오후 2:30",
+   "out": "오후 2:30",
+   "ap": "am:false pm:true"
+  },
+  "free": {
+   "len": 1075,
+   "chip": "2027 신년 결 · 2,990원",
+   "best": "2027년 ●월",
+   "goldBars": 0,
+   "goldMonths": [],
+   "covers": 0,
+   "sections": 0,
+   "nxC": 0,
+   "nxS": 0,
+   "nxH": 0,
+   "rows": 0,
+   "steps": 0,
+   "why": 0,
+   "two": 2,
+   "dt": 0,
+   "ndi": 0,
+   "ndd": 0,
+   "ndg": 0,
+   "nde": 0,
+   "imgs": [],
+   "hasFrom990": true,
+   "hasReplaceState": true,
+   "kakdak": false,
+   "iyu": 2,
+   "flow": 0,
+   "rest": [],
+   "restCount": 0,
+   "bad": false,
+   "has2990": 2,
+   "plain990": 0,
+   "text0": "2027 신년 결 · 2,990원\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n\n내 일간 甲(나무) × 2027년 천간 丁(정화) = 상관, 틀을 깨고 드러내는 기운\n\n20",
+   "paid": false,
+   "nyfree": {
+    "html_len": 329,
+    "h3": "2027년, 나에게 한 줄씩",
+    "items": [
+     "돈 | 내 생각이 돈 버는 길을 열어요",
+     "일 | 틀을 바꾸는 말이 통하는 해예요",
+     "사람 | 솔직함이 매력도 되고 가시도 돼요",
+     "사랑 | 표현이 많아 사이가 뜨거워져요",
+     "마음 | 머리가 바빠 잠이 얕아지기 쉬워요"
+    ],
+    "line": "열두 달 가운데 힘이 붙는 달은 5번, 쉬어 갈 달은 6번 와요.",
+    "text_len": 157,
+    "badge": "2027 신년 결 · 2,990원",
+    "count2990": 2,
+    "count2990_lines": [
+     "2027 신년 결 · 2,990원",
+     "2,990원으로 열두 달 펼쳐 보기"
+    ],
+    "blur_h": 151.5,
+    "overview_h": 336.6,
+    "first_p_h": 47.5,
+    "first_p": "새로운 생각과 하고 싶은 말이 많아지는 흐름이에요."
+   },
+   "lockBlocks": {
+    "lock": 1,
+    "prepend": 1,
+    "nxInFree": 0
+   }
+  },
+  "paid_info": {
+   "len": 9440,
+   "chip": "2027 신년 결 · 2,990원",
+   "best": "2027년 6월",
+   "goldBars": 5,
+   "goldMonths": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "covers": 2,
+   "sections": 3,
+   "nxC": 5,
+   "nxS": 4,
+   "nxH": 9,
+   "rows": 12,
+   "steps": 3,
+   "why": 6,
+   "two": 2,
+   "dt": 24,
+   "ndi": 48,
+   "ndd": 12,
+   "ndg": 12,
+   "nde": 12,
+   "imgs": [
+    [
+     "https://paljagyeol.com/img/guide_cover.jpg",
+     810
+    ],
+    [
+     "https://paljagyeol.com/img/lantern_end.jpg",
+     810
+    ]
+   ],
+   "hasFrom990": true,
+   "hasReplaceState": true,
+   "kakdak": false,
+   "iyu": 1,
+   "flow": 24,
+   "rest": [
+    [
+     "2027년 2월",
+     "한 가지에 깊이 빠지는 달이에요"
+    ],
+    [
+     "2027년 3월",
+     "도움과 배움이 들어오는 달이에요"
+    ],
+    [
+     "2027년 10월",
+     "무거운 일로 이름이 서는 달이에요"
+    ],
+    [
+     "2027년 11월",
+     "약속과 순서가 빛나는 달이에요"
+    ],
+    [
+     "2027년 12월",
+     "조용히 답을 찾는 달이에요"
+    ],
+    [
+     "2028년 1월",
+     "배운 것이 자리 잡는 달이에요"
+    ]
+   ],
+   "restCount": 6,
+   "bad": false,
+   "has2990": 1,
+   "plain990": 0,
+   "text0": "2027 신년 결 · 2,990원\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n2027 정미년\n나의 한 해\n내 목소리를 부드럽게 내는 해\n\n내 일간 甲(나무) × 2027년",
+   "paid": true
+  },
+  "overflow_scan": {
+   "docSW": 360,
+   "bodySW": 360,
+   "iw": 360,
+   "over": [],
+   "n": 0
+  },
+  "errors": [],
+  "console_errors": []
+ },
+ "kakdak_to_iyu": {
+  "before_count": 47,
+  "after_count": 0,
+  "patterns": [
+   {
+    "label": "까닭→이유 (까닭을→이유를)",
+    "count": 17
+   },
+   {
+    "label": "까닭→이유 (까닭이에요→이유예요)",
+    "count": 1
+   },
+   {
+    "label": "까닭→이유 (까닭이→이유가)",
+    "count": 3
+   },
+   {
+    "label": "까닭→이유 (까닭과→이유와)",
+    "count": 3
+   },
+   {
+    "label": "까닭→이유 (까닭→이유)",
+    "count": 23
+   }
+  ],
+  "scope": "v5 index.html 전체(까닭 47곳 → 이유 0곳 남음)"
+ },
+ "v5_checklist": {
+  "months_nyrow": 12,
+  "dt": 24,
+  "nd_i": 48,
+  "nd_d": 12,
+  "nd_g": 12,
+  "nd_e": 12,
+  "nx_cover": 2,
+  "nx_sections": 3,
+  "nx_c": 5,
+  "nx_s": 4,
+  "svg_bg": 1,
+  "img": [
+   [
+    "https://paljagyeol.com/img/guide_cover.jpg",
+    810
+   ],
+   [
+    "https://paljagyeol.com/img/lantern_end.jpg",
+    810
+   ]
+  ],
+  "from990_in_html": true,
+  "history_replaceState_in_html": true,
+  "kakdak_in_text": false,
+  "iyu_in_text": 1
+ },
+ "ny_free": {
+  "title": "2027년, 나에게 한 줄씩",
+  "items": [
+   "돈 | 내 생각이 돈 버는 길을 열어요",
+   "일 | 틀을 바꾸는 말이 통하는 해예요",
+   "사람 | 솔직함이 매력도 되고 가시도 돼요",
+   "사랑 | 표현이 많아 사이가 뜨거워져요",
+   "마음 | 머리가 바빠 잠이 얕아지기 쉬워요"
+  ],
+  "line": "열두 달 가운데 힘이 붙는 달은 5번, 쉬어 갈 달은 6번 와요.",
+  "badge": "2027 신년 결 · 2,990원",
+  "count_2990_in_free_text": 2,
+  "count_2990_lines": [
+   "2027 신년 결 · 2,990원",
+   "2,990원으로 열두 달 펼쳐 보기"
+  ],
+  "blur_h_px": 151.5,
+  "overview_h_px": 336.6,
+  "first_p_h_px": 47.5,
+  "first_p": "새로운 생각과 하고 싶은 말이 많아지는 흐름이에요.",
+  "lock": {
+   "lock": 1,
+   "prepend": 1,
+   "nxInFree": 0
+  },
+  "rows_full_in_free": 0,
+  "covers_in_free": 0
+ },
+ "extract_guard_server_js": {
+  "base_v5__unknown_none": {
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 3,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "html_len": 28493,
+   "css_len": 17195,
+   "nx_cover": 2,
+   "nx_sections": 3,
+   "nx_c": 5,
+   "nx_s": 4,
+   "svg_bg": 1,
+   "chip": "2027 신년 결 · 2,990원",
+   "has_2990": true,
+   "plain990": false,
+   "has_rest": true,
+   "css_has_nx": true,
+   "css_has_bar": true,
+   "errors": []
+  },
+  "base_v5__pm230": {
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 3,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "html_len": 28493,
+   "css_len": 17195,
+   "nx_cover": 2,
+   "nx_sections": 3,
+   "nx_c": 5,
+   "nx_s": 4,
+   "svg_bg": 1,
+   "chip": "2027 신년 결 · 2,990원",
+   "has_2990": true,
+   "plain990": false,
+   "has_rest": true,
+   "css_has_nx": true,
+   "css_has_bar": true,
+   "errors": []
+  },
+  "ny2990v5_copy__unknown_none": {
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 3,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "html_len": 28493,
+   "css_len": 17197,
+   "nx_cover": 2,
+   "nx_sections": 3,
+   "nx_c": 5,
+   "nx_s": 4,
+   "svg_bg": 1,
+   "chip": "2027 신년 결 · 2,990원",
+   "has_2990": true,
+   "plain990": false,
+   "has_rest": true,
+   "css_has_nx": true,
+   "css_has_bar": true,
+   "errors": []
+  },
+  "ny2990v5_copy__pm230": {
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 3,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "html_len": 28493,
+   "css_len": 17197,
+   "nx_cover": 2,
+   "nx_sections": 3,
+   "nx_c": 5,
+   "nx_s": 4,
+   "svg_bg": 1,
+   "chip": "2027 신년 결 · 2,990원",
+   "has_2990": true,
+   "plain990": false,
+   "has_rest": true,
+   "css_has_nx": true,
+   "css_has_bar": true,
+   "errors": []
+  }
+ },
+ "free_teaser_regression": {
+  "base_v5": {
+   "len": 1074,
+   "md5": "7148966fd54c29f7f1b0a959862eedef",
+   "lock": {
+    "lock": 1,
+    "prepend": 1,
+    "nx": 0,
+    "blurzone": 1,
+    "rowsFull": 0,
+    "paid": false
+   },
+   "errors": [],
+   "head": "2027 신년 결 · 2,990원\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n\n내 일간 甲(나무) × 2027년 천간 丁(정화) = 상관, 틀을 깨고 드러내는 기운\n\n2027년 한 해 총평\n틀을 넘어 표현하는 해\n\n새로운 생각과 하고 싶은 말이 많아지는 흐름이에요.\n\n한 해의 흐름을 이어서 살펴보면, 힘이 실리는"
+  },
+  "v2": {
+   "len": 1074,
+   "md5": "b47ed00847e39af1034fd90a3e2978e3",
+   "lock": {
+    "lock": 1,
+    "prepend": 1,
+    "nx": 0,
+    "blurzone": 1,
+    "rowsFull": 0,
+    "paid": false
+   },
+   "errors": [],
+   "head": "2027 신년 결 · 2,990원\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n\n내 일간 甲(나무) × 2027년 천간 丁(정화) = 상관, 틀을 깨고 드러내는 기운\n\n2027년 한 해 총평\n틀을 넘어 표현하는 해\n\n새로운 생각과 하고 싶은 말이 많아지는 흐름이에요.\n\n한 해의 흐름을 이어서 살펴보면, 힘이 실리는"
+  },
+  "text_diff_lines": [
+   "-까닭 세 가지와 날짜별로 할 일",
+   "+이유 세 가지와 날짜별로 할 일"
+  ],
+  "text_diff_count": 2,
+  "same_free_text": false,
+  "v2_text_without_kakdak_change": "2027 신년 결 · 2,990원\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n\n내 일간 甲(나무) × 2027년 천간 丁(정화) = 상관, 틀을 깨고 드러내는 기운\n\n2027년 한 해 총평\n틀을 넘어 표현하는 해\n\n새로운 생각과 하고 싶은 말이 많아지는 흐름이에요.\n\n한 해의 흐름을 이어서 살펴보면, 힘이 실리는 자리와 잠시 쉬어 가는 자리가 함께 보여요. 흐름을 타는 때에는 한 걸음 더 나아가고, 지키는 때에는 서두르지 않는 편이 좋아요.\n\n2027년에 조심할 것: 서두른 결정과 무리한 일정은 하루 묵혀 두는 편이 좋아요.\n\n나머지는 이어지는 이야기에 있어요\n\n2027년, 나에게 한 줄씩\n돈\n내 생각이 돈 버는 길을 열어요\n일\n틀을 바꾸는 말이 통하는 해예요\n사람\n솔직함이 매력도 되고 가시도 돼요\n사랑\n표현이 많아 사이가 뜨거워져요\n마음\n머리가 바빠 잠이 얕아지기 쉬워요\n\n열두 달 가운데 힘이 붙는 달은 5번, 쉬어 갈 달은 6번 와요.\n\n비교적 밝게 잡히는 달\n2027년 ●월\n\n내 사주에 가장 힘이 실리는 달과 까닭\n\n2027년, 이 두 가지만 기억하세요\n\n👊\n확실하게 밀고 나갈 것\n이어지는 이야기\n까닭 세 가지와 날짜별로 할 일\n✋\n주의할 달과 피할 것\n이어지는 이야기\n피할 것과 대신 할 일\n\n사주의 새해는 1월 1일이 아니라 입춘(2월 4일)에 시작해요. 그래서 2027년 2월부터 2028년 1월까지가 정미년 열두 달이에요.\n\n2027년 2월임인월\n2027년 3월계묘월\n2027년 4월갑진월\n2027년 5월을사월\n2027년 6월병오월\n2027년 7월정미월\n2027년 8월무신월\n2027년 9월기유월\n2027년 10월경술월\n2027년 11월신해월\n2027년 12월임자월\n2028년 1월계축월\n열두 달 이야기는 아직 남아 있어요.\n\n열두 달마다 흐름과 근거, 해 볼 것까지 모두 담겨 있어요.\n\n2,990원으로 열두 달 펼쳐 보기\n\n결제하기를 누르면 8자리 '풀이 번호'가 자동으로 복사돼요. 래피드 결제 화면의 '풀이 번호' 한 칸에 붙여넣기만 하면 돼요.\n\n새해 흐름을 가볍게 읽은 이야기예요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요.",
+  "diff_only_kakdak_iyu": true
+ },
+ "private_hj": {
+  "pdf": "private/hj_ny2990_v5_19970905.pdf",
+  "info": {
+   "best": "2027년 3월",
+   "len": 9384,
+   "sw": 360,
+   "covers": 2,
+   "rows": 12,
+   "bad": false
+  },
+  "full_size": [
+   360,
+   20199
+  ],
+  "pdf_pages": 16,
+  "uploaded": false
+ },
+ "build_manifest": {
+  "base": "ny2990_v5 (클로드 20:06 · index.html f26e7aec…)",
+  "base_md5": "f26e7aeced78cdcb842a014b10e00cbd",
+  "out_md5": "5bff6e4f5f64424ce2baf600af8ad7a9",
+  "out_bytes": 1003231,
+  "replacements": [
+   {
+    "label": "까닭→이유 (까닭을→이유를)",
+    "count": 17
+   },
+   {
+    "label": "까닭→이유 (까닭이에요→이유예요)",
+    "count": 1
+   },
+   {
+    "label": "까닭→이유 (까닭이→이유가)",
+    "count": 3
+   },
+   {
+    "label": "까닭→이유 (까닭과→이유와)",
+    "count": 3
+   },
+   {
+    "label": "까닭→이유 (까닭→이유)",
+    "count": 23
+   },
+   {
+    "label": "chip css: match .ov-eb typography",
+    "count": 1
+   },
+   {
+    "label": "clkState: ap no default",
+    "count": 1
+   },
+   {
+    "label": "clkApply: ap cleared when unset",
+    "count": 1
+   },
+   {
+    "label": "clkDraw: hint when am/pm not chosen",
+    "count": 1
+   },
+   {
+    "label": "clkDraw: ap aria-pressed requires set",
+    "count": 1
+   },
+   {
+    "label": "clk click: require am/pm before hour/min/step",
+    "count": 1
+   },
+   {
+    "label": "nyAmbigT helper after normTime24",
+    "count": 1
+   },
+   {
+    "label": "clk input: ambiguous nyT text → unset (no silent 오전)",
+    "count": 1
+   },
+   {
+    "label": "clk blur: keep ambiguous nyT text as typed",
+    "count": 1
+   },
+   {
+    "label": "nyGo: block ambiguous am/pm text",
+    "count": 1
+   },
+   {
+    "label": "buildPayload ny: reject ambiguous am/pm text",
+    "count": 1
+   }
+  ]
+ }
+}

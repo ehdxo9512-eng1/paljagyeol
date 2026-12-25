@@ -1,0 +1,327 @@
+{
+ "title": "신년 오버레이 '오전' 기본 선택 · 빈 시각 계산 확인 (ny2990 v5 사본 기준)",
+ "checked_at": "2026-12-25 20:18:18 KST",
+ "base": "ny2990_v5 (클로드 20:06 · index.html f26e7aec) 사본 + QA 수정(오전 기본값·결과 칩 자간·까닭→이유)",
+ "question": "신년 오버레이에서 태어난 시각 칸을 비워 둔 채 실행했을 때 서버/클라가 '모름'으로 계산하는지, '오전'으로 잘못 계산하는지",
+ "short_answer": "빈 칸 그대로 실행 → 계산은 '모름'(unknown, 시주 없음 3주)으로 맞다. 다만 v5 원본(f26e7aec)에는 (a) 화면에 '오전'이 금색 선택된 것처럼 보였고, (b) '오전/오후'를 안 적고 '2:30'처럼 적거나 시계에서 시·분만 누르면 조용히 '오전'으로 붙는 숨은 기본값이 있었다 → ny2990v5 사본에서 수정.",
+ "test_person": {
+  "birth": "1995-03-14 양력",
+  "time": "blank / 오전 12:00 / 오후 2:30 비교",
+  "note": "가상 인물 김지민 실측 (서버 별도 확인은 1988-01-15 가상 생일 사용)"
+ },
+ "client": {
+  "env": "Chromium headless 360x900 (file:// 사본 · copy/index.base_v5.instrumented.html / copy/index.ny2990v5.instrumented.html)",
+  "base_v5_f26e7aec": {
+   "initial_clock_when_blank": {
+    "nyT": "",
+    "nyTi": "",
+    "out": "눌러서 시각을 골라 주세요",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "blank_go__chart": {
+    "unknown": true,
+    "nPillars": 3,
+    "P": "1:11,5:3,0:4",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,2,0,1]",
+    "nh": "[5,0,3,0,2]"
+   },
+   "unknown_checkbox__chart": {
+    "unknown": true,
+    "nPillars": 3,
+    "P": "1:11,5:3,0:4",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,2,0,1]",
+    "nh": "[5,0,3,0,2]"
+   },
+   "typed_오전12시__chart": {
+    "unknown": false,
+    "nPillars": 4,
+    "P": "1:11,5:3,0:4,0:0",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[4,0,2,0,2]",
+    "nh": "[6,0,3,0,3]"
+   },
+   "typed_오후2시30분__chart": {
+    "unknown": false,
+    "nPillars": 4,
+    "P": "1:11,5:3,0:4,7:7",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,3,1,1]",
+    "nh": "[6,1,4,1,2]"
+   },
+   "typed_2_30_without_ampm__state": {
+    "nyT": "오전 2:30",
+    "nyTi": "2:30",
+    "out": "오전 2:30",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "typed_2_30_without_ampm__after_go": {
+    "nyT": "오전 2:30",
+    "nyTi": "오전 2:30",
+    "out": "오전 2:30",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "typed_2_30_without_ampm__payload": {
+    "productId": "newyear_990",
+    "topic": "newyear",
+    "name": "",
+    "birth": {
+     "y": 1995,
+     "m": 3,
+     "d": 14
+    },
+    "lunar": false,
+    "leap": false,
+    "time": "02:30",
+    "unknownTime": false,
+    "city": "서울",
+    "gender": "female",
+    "babyStatus": null,
+    "worries": []
+   },
+   "click_min30_only": {
+    "nyT": "오전 12:30",
+    "nyTi": "오전 12:30",
+    "out": "오전 12:30",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "click_step_only": {
+    "nyT": "오전 12:01",
+    "nyTi": "오전 12:01",
+    "out": "오전 12:01",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "click_am_only": {
+    "nyT": "오전 12:00",
+    "nyTi": "오전 12:00",
+    "out": "오전 12:00",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "blank__payload": {
+    "productId": "newyear_990",
+    "topic": "newyear",
+    "name": "",
+    "birth": {
+     "y": 1995,
+     "m": 3,
+     "d": 14
+    },
+    "lunar": false,
+    "leap": false,
+    "time": null,
+    "unknownTime": true,
+    "city": "서울",
+    "gender": "female",
+    "babyStatus": null,
+    "worries": []
+   },
+   "errors": [],
+   "console_errors": []
+  },
+  "v5_copy_ny2990v5": {
+   "initial_clock_when_blank": {
+    "nyT": "",
+    "nyTi": "",
+    "out": "오전·오후를 먼저 골라 주세요",
+    "ap": "am:false pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "blank_go__chart": {
+    "unknown": true,
+    "nPillars": 3,
+    "P": "1:11,5:3,0:4",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,2,0,1]",
+    "nh": "[5,0,3,0,2]"
+   },
+   "unknown_checkbox__chart": {
+    "unknown": true,
+    "nPillars": 3,
+    "P": "1:11,5:3,0:4",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,2,0,1]",
+    "nh": "[5,0,3,0,2]"
+   },
+   "typed_오전12시__chart": {
+    "unknown": false,
+    "nPillars": 4,
+    "P": "1:11,5:3,0:4,0:0",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[4,0,2,0,2]",
+    "nh": "[6,0,3,0,3]"
+   },
+   "typed_오후2시30분__chart": {
+    "unknown": false,
+    "nPillars": 4,
+    "P": "1:11,5:3,0:4,7:7",
+    "D": 0,
+    "DB": 4,
+    "help": 1,
+    "gi": 4,
+    "n": "[3,0,3,1,1]",
+    "nh": "[6,1,4,1,2]"
+   },
+   "typed_2_30_without_ampm__state": {
+    "nyT": "",
+    "nyTi": "2:30",
+    "out": "오전·오후를 먼저 골라 주세요",
+    "ap": "am:false pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "typed_2_30_without_ampm__after_go": {
+    "nyT": "",
+    "nyTi": "2:30",
+    "out": "오전·오후를 먼저 골라 주세요",
+    "ap": "am:false pm:false",
+    "nyU": false,
+    "err": "오전인지 오후인지 함께 적어 주세요. (예: 오후 2:30)"
+   },
+   "typed_2_30_without_ampm__payload": null,
+   "click_min30_only": {
+    "nyT": "",
+    "nyTi": "",
+    "out": "오전·오후를 먼저 골라 주세요",
+    "ap": "am:false pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "click_step_only": {
+    "nyT": "",
+    "nyTi": "",
+    "out": "오전·오후를 먼저 골라 주세요",
+    "ap": "am:false pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "click_am_only": {
+    "nyT": "오전 12:00",
+    "nyTi": "오전 12:00",
+    "out": "오전 12:00",
+    "ap": "am:true pm:false",
+    "nyU": false,
+    "err": ""
+   },
+   "blank__payload": {
+    "productId": "newyear_990",
+    "topic": "newyear",
+    "name": "",
+    "birth": {
+     "y": 1995,
+     "m": 3,
+     "d": 14
+    },
+    "lunar": false,
+    "leap": false,
+    "time": null,
+    "unknownTime": true,
+    "city": "서울",
+    "gender": "female",
+    "babyStatus": null,
+    "worries": []
+   },
+   "errors": [],
+   "console_errors": []
+  },
+  "checks": {
+   "blank_equals_unknown_checkbox": true,
+   "blank_has_no_hour_pillar": true,
+   "blank_differs_from_오전12시": true,
+   "blank_differs_from_오후2시30분": true
+  }
+ },
+ "server": {
+  "source": "라이브 iwinv 49.247.211.241 (읽기 전용 호출 · 파일/DB 무변경)",
+  "code_md5": {
+   "latpeed.py": "e97e56e47a83d0cb0105332a6ea17e6d",
+   "pdfgen.py": "b6f803d54c3627bca8634d2f25b5e6f9"
+  },
+  "parse_draft_input_blank_payload": {
+   "result": "time null · unknownTime true (productId newyear_990, topic newyear)"
+  },
+  "_newyear_birth_arg": {
+   "unknownTime_true_time_null": {
+    "y": 1995,
+    "m": 3,
+    "d": 14,
+    "time": null,
+    "unknownTime": true,
+    "lunar": false,
+    "leap": false
+   }
+  },
+  "live__screen_newyear_1988_01_15": {
+   "note": "시주가 결과를 바꾸는 생일(1988-01-15)로 라이브 서버 _screen_newyear 를 실제 실행 — 빈 시각(unknownTime)과 오전 00:00 이 서로 다른 화면을 냄(빈 칸이 오전으로 계산되지 않음).",
+   "unknown_blank": {
+    "html_len": 10639,
+    "html_md5_10": "138caeab1b",
+    "chips_first": "癸 편재, 넓게 오가는 재물의 기운 / 내 사주에 힘을 보탬(삼합)",
+    "돕는": 0,
+    "넘치는": 0
+   },
+   "am_0000": {
+    "html_len": 10725,
+    "html_md5_10": "4ce3f34846",
+    "chips_first": "丙 정인, 나를 도와주는 기운 / 돕는 불 기운",
+    "돕는": 1,
+    "넘치는": 0
+   },
+   "pm_1430": {
+    "html_len": 10725,
+    "html_md5_10": "4ce3f34846",
+    "chips_first": "丙 정인, 나를 도와주는 기운 / 돕는 불 기운",
+    "돕는": 1,
+    "넘치는": 0
+   },
+   "same_as_am": false
+  },
+  "raw_logs": [
+   "logs/server_blank_check.txt",
+   "logs/server_screen_check.txt",
+   "logs/server_screen_check_1988.txt"
+  ]
+ },
+ "fix_in_copy_ny2990v5": [
+  "clkState 기본 ap \"am\" → \"\" (오전/오후 숨은 기본값 제거)",
+  "clkDraw: 시각을 고르기 전(st.set=false)에는 오전/오후 aria-pressed 모두 false + 안내문 '오전·오후를 먼저 골라 주세요'",
+  "시계 클릭: 오전/오후를 먼저 고르지 않으면 시·분·1분 더하기가 먹히지 않음(조용히 오전 12:00/12:01/12:30 이 되던 것 차단)",
+  "nyGo: 오전/오후 없이 적은 1~12시('2:30' 등)는 오류 안내 '오전인지 오후인지 함께 적어 주세요. (예: 오후 2:30)' 로 멈춤 (14:30 처럼 24시간 표기는 통과 · 오전/오후 붙여 적으면 통과)",
+  "buildPayload('ny'): 같은 모호한 시각이면 payload 를 만들지 않음(null)",
+  "빈 칸 그대로 실행하면 예전과 똑같이 time:null · unknownTime:true → 모름"
+ ]
+}

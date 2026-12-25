@@ -1,0 +1,195 @@
+{
+ "person": {
+  "name": "김지민",
+  "y": 1995,
+  "m": 3,
+  "d": 14,
+  "time": "오후 2:30",
+  "gender": "female",
+  "city": "서울"
+ },
+ "url": "https://paljagyeol.com/?v=nyv11live",
+ "viewport": 360,
+ "rec": {
+  "url": "https://paljagyeol.com/?v=nyv11live",
+  "http_status": 200,
+  "page_errors_after_load": [],
+  "home_docSW": 360,
+  "home_has_gasido": false,
+  "home_has_sangcheo": true
+ },
+ "free": {
+  "len": 967,
+  "chip": "2027 신년 결",
+  "rows": 0,
+  "flow": 0,
+  "dt": 0,
+  "steps": 0,
+  "why": 0,
+  "two": 2,
+  "ndi": 0,
+  "ndd": 0,
+  "covers": 0,
+  "sections": 0,
+  "nxC": 0,
+  "nxS": 0,
+  "nxH": 0,
+  "imgs": [],
+  "kakdak": false,
+  "kakdakCount": 0,
+  "gasido": false,
+  "sangcheo": true,
+  "bad": false,
+  "count2990": 1,
+  "lines2990": [
+   "2,990원으로 열두 달 펼쳐 보기"
+  ],
+  "hand_ok": true,
+  "handCount": 1,
+  "fistCount": 1,
+  "blur": [
+   104
+  ],
+  "lock": 1,
+  "twoPre": 1,
+  "nxInFree": 0,
+  "nyDD": 0,
+  "nyDL": 0,
+  "nyActOL": 0,
+  "goodDays": 0,
+  "avoidDays": 0,
+  "hasOldHowto": false,
+  "goodHead": "",
+  "good3": 1,
+  "good3beon": 0,
+  "resH": 2111,
+  "text0": "2027 신년 결\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n\n내 일간 甲(나무) × 2027년 천간 丁(정화) = 상관, 틀을 깨고 드러내는 기운\n\n2027년 한 해 총",
+  "free": {
+   "blur_h": 104,
+   "overview_h": 289.1,
+   "first_p_h": 47.5,
+   "first_p": "새로운 생각과 하고 싶은 말이 많아지는 흐름이에요.",
+   "chip": "2027 신년 결",
+   "best": "비교적 밝게 잡히는 달\n2027년 ●월\n\n내 사주에 가장 힘이 실리는 달과 이유",
+   "lockmsg": "열두 달 이야기는 아직 남아 있어요.\n\n열두 달마다 흐름과 근거, 해 볼 것까지 모두 담겨 있어요.\n\n2,990원으로 열두 달 펼쳐 보기\n\n결제하기를 누르면 8자리 '풀이 번호'가 자동으로 복사돼요. 래피드 결제 화면의 '풀이 번호' 한 칸에 붙여넣기만 하면 돼요."
+  },
+  "paid": false,
+  "png": "ny_free_live_360.png",
+  "size": [
+   360,
+   2230
+  ]
+ },
+ "paid_info": {
+  "len": 10154,
+  "chip": "2027 신년 결",
+  "rows": 12,
+  "flow": 24,
+  "dt": 24,
+  "steps": 0,
+  "why": 6,
+  "two": 2,
+  "ndi": 48,
+  "ndd": 12,
+  "covers": 2,
+  "sections": 3,
+  "nxC": 5,
+  "nxS": 4,
+  "nxH": 9,
+  "imgs": [
+   {
+    "src": "https://paljagyeol.com/img/guide_cover.jpg",
+    "nw": 810,
+    "complete": true
+   },
+   {
+    "src": "https://paljagyeol.com/img/lantern_end.jpg",
+    "nw": 810,
+    "complete": true
+   }
+  ],
+  "kakdak": false,
+  "kakdakCount": 0,
+  "gasido": false,
+  "sangcheo": true,
+  "bad": false,
+  "count2990": 0,
+  "lines2990": [],
+  "hand_ok": true,
+  "handCount": 13,
+  "fistCount": 1,
+  "blur": [],
+  "lock": 0,
+  "twoPre": 0,
+  "nxInFree": 5,
+  "nyDD": 6,
+  "nyDL": 2,
+  "nyActOL": 0,
+  "goodDays": 1,
+  "avoidDays": 0,
+  "hasOldHowto": false,
+  "goodHead": "이달의 좋은 날 3일",
+  "good3": 1,
+  "good3beon": 0,
+  "resH": 21735,
+  "text0": "2027 신년 결\n정미(丁未)년 · 내 일간 甲(나무) 기준\n2027년 정미(丁未)년, 그대의 한 해 결\n2027 정미년\n나의 한 해\n내 목소리를 부드럽게 내는 해\n\n내 일간 甲(나무) × 2027년 천간 丁(정화)",
+  "paid": true
+ },
+ "overflow_scan": {
+  "docSW": 360,
+  "bodySW": 360,
+  "iw": 360,
+  "over": [],
+  "n": 0
+ },
+ "paid_full_size": [
+  360,
+  21860
+ ],
+ "paid_parts": [
+  {
+   "name": "paid_live_360_part1.png",
+   "size": [
+    360,
+    3644
+   ]
+  },
+  {
+   "name": "paid_live_360_part2.png",
+   "size": [
+    360,
+    3644
+   ]
+  },
+  {
+   "name": "paid_live_360_part3.png",
+   "size": [
+    360,
+    3644
+   ]
+  },
+  {
+   "name": "paid_live_360_part4.png",
+   "size": [
+    360,
+    3644
+   ]
+  },
+  {
+   "name": "paid_live_360_part5.png",
+   "size": [
+    360,
+    3644
+   ]
+  },
+  {
+   "name": "paid_live_360_part6.png",
+   "size": [
+    360,
+    3640
+   ]
+  }
+ ],
+ "errors": [],
+ "console_errors": []
+}

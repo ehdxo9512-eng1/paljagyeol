@@ -1,4 +1,48 @@
-# deep_v26 r3 사본 — 우선 3명 18부 (gate.py 6판 672b0cf2)
+# deep_v26 r4 사본 — 180부 본 스윕 (gate.py 6판 672b0cf2) · 2026-12-26
+
+⚠️ 전부 **사본 검증**. 라이브 `/opt/paljagyeol/*` · `index.html` · pages-repo main · ALLOW/HOLD/PJ_HOLD **무변경** (형준님 07:00 답 전 반영 금지).
+
+## r4 사본
+- 기준: `topic_maker_v2.dayshotfix.html` md5 `bb4ae97d70c1bdd6e1f58d2c8bf70162` (= 라이브)
+- 산출: `topic_maker_v2.v26r4.html` md5 **`309cceb9eef81fb8a21c40e168be0ad3`** · 7,952,861B · 까닭 0
+- 입력: answer.js `f5547e35` · cap.js `fbfd7fb2` (r4 교체) / wealth.js `65fd6d64` · work.js `3b75f813` · months.js `6be42073` · relation.js `a9b8f2e3` (r3 그대로) · gate.py `672b0cf2`
+- r4 반영 4가지:
+  1. **answer.js `f5547e35`** — 고민 3쪽 근거 첫 줄 서로 다르게 + `오피스텔` 투자 명사 추가
+  2. **cap.js `fbfd7fb2` 교체 + 인연 다섯 해 연결** — 인연 27쪽 「다섯 해 인연의 흐름」 목록을 `CAP.make('다섯해','relation',q,{years})`, topic `relation` 확인(`capTopic` 기록) · 재물 글 혼입 가드(들어온 만큼/솜씨가 돈이…)
+  3. **인연 목차 구조 정리** — 「인연의 그림」 묶음 제목 없어짐 → 「앞으로의 흐름」 첫 줄 「힘이 붙는 세 달」(13쪽)
+  4. **13쪽 막대 위 글자 붙음 보정** — 이웃 글자와 획 테두리까지 닿으면 font-size 1px 감소(`d25barLabels`) · computed style 기준이라 CSS `12px!important` 쪽(재물)도 11px로 내려감
+- 계측(본문 무변경): `window.__GATE_GRAPH`(BAR.months/years v) · `window.__DEEP25_BARLABEL` · `window.__DEEP25_CAP` · `window.__DEEP25_CAP_TOPIC`
+
+## 180부 결과 (30명 × 재물·인연·연애 × 19,800/9,900 · gate.py 6판 672b0cf2)
+- **180/180 렌더** · PAGE.over 0 · 휴대전화 위험 0 · 쪽수 expect 일치 180/180 · page_errors 0
+- **gate: 합격 171 · 불합격 9 · 발송 멈춤 0**
+- 쪽수: 재물 19,800=43~45(44·45 25권·43 5권)/9,900=38 · 인연 19,800=38/9,900=32 · 연애 19,800=41/9,900=33
+- 옛 문구 스캔 180부: 「가장 강함」 0 · 「세 달을 쓰는 법」 0 · 「귀인은 멀리 있지 않아요」 0 · 「먼저 짧게 인사하기」 0 · 「까닭」 0
+- 인연 180부 목차: 「인연의 그림」 0권 · 「앞으로의 흐름」 첫 줄 「힘이 붙는 세 달」 60/60 · 다섯 해 새 글 60/60
+- `d25barLabels` 1px 감소 26권: 인연 6권(책임/예의 등 10.8px) · 연애 10권(10.8px) · 재물 10권(11px)
+- 그래프 「다섯 해」 모두 같은 높이 4권(relation 03 최현우 2권 · wealth 26 구예린 2권): 책 안에 이유 줄(「다섯 해 모두 고르게 힘이 실려요」/「2027년부터 2031년까지는 움직임이 비슷해요」) 있음을 확인해 `--graph` 값에 `why`를 채워 재게이트 → PASS
+
+### 불합격 9권 (사유별)
+| 사유 | 묶음 | 권수 | 이름(만나이) | 위치·문장 |
+|---|---|---:|---|---|
+| 나이에 안 맞는 말 · 며느리/사위 | relation 14·26 | 4 | 조은별(30)·구예린(29) 각 19,800·9,900 | p5 「어른들이 며느리나 사위로 탐내는 인상이에요」 |
+| 겁주기 (정규식 `망하`가 「실망하면」에 걸림 · 실제 겁주기 아님) | relation 19 | 2 | 남기훈(49) 19,800·9,900 | p4 「한 번 실망하면 설명 없이 끊어 버려서…」 |
+| 나이에 안 맞는 말 · 퇴직금 | wealth 06 | 2 | 강수빈(26) 19,800·9,900 | p10 「퇴직금, 연금, 복지까지 합치면…」 |
+| 짧은 말 되풀이 | wealth 19,800 08 | 1 | 오세훈(38) | p7·10·15 「임 입장에서 보면 식신이에요」 (3쪽) |
+
+## 파일 (r4)
+- `r4_gate_all.json` / `r4_gate_all.txt` — 180부 gate 결과 (gate.py 6판)
+- `r4_graph_values_all.json` — 180부 `--graph` 값 (열두 달·다섯 해 v + 같은 높이 why)
+- `r4_md5_all.json` — 180부 목록·판정·pdf md5·page·barlabel
+- `r4_summary_table.txt` — 180행 표 + 불합격 9권 상세
+- `r4_build_info.json` — r4 빌드 기록
+- `deep_v26_r4_rel_19800_yoon.pdf` — 대표 PDF (윤도현 인연 19,800원 r4 · 38쪽)
+- `captures/deep_v26_r4_p13_bar_19800.png` — 13쪽 막대 위 글자 (책임·예의 10.8px)
+- `captures/deep_v26_r4_p27_five_19800.png` — 27쪽 다섯 해 목록 새 글
+
+---
+
+## (이전 기록) deep_v26 r3 사본 — 우선 3명 18부 (gate.py 6판 672b0cf2)
 
 ⚠️ 전부 **사본 검증**. 라이브 `/opt/paljagyeol/*` · `index.html` · pages-repo main · ALLOW/HOLD/PJ_HOLD **무변경**.
 

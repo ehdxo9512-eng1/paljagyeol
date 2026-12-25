@@ -1,0 +1,200 @@
+[
+ {
+  "name": "wealth_19800_00",
+  "person": "윤도현",
+  "topic": "wealth",
+  "tier": "19800",
+  "file": "윤도현_재물_19800.pdf",
+  "md5": "fbed4e66f6910d7dc1eb9461ea27c689",
+  "pages": 44,
+  "gate": "FAIL",
+  "gate_bad": 3
+ },
+ {
+  "name": "wealth_9900_00",
+  "person": "윤도현",
+  "topic": "wealth",
+  "tier": "9900",
+  "file": "윤도현_재물_9900.pdf",
+  "md5": "7eb05a7a5b898f8d45231b34f84f5bcf",
+  "pages": 38,
+  "gate": "FAIL",
+  "gate_bad": 1
+ },
+ {
+  "name": "relation_19800_00",
+  "person": "윤도현",
+  "topic": "relation",
+  "tier": "19800",
+  "file": "윤도현_인연_19800.pdf",
+  "md5": "ffa0d32a6d7259838b4bbfbd460448e1",
+  "pages": 38,
+  "gate": "FAIL",
+  "gate_bad": 4
+ },
+ {
+  "name": "relation_9900_00",
+  "person": "윤도현",
+  "topic": "relation",
+  "tier": "9900",
+  "file": "윤도현_인연_9900.pdf",
+  "md5": "a7a9c402fb7f30d51cddf931ab91e364",
+  "pages": 32,
+  "gate": "FAIL",
+  "gate_bad": 2
+ },
+ {
+  "name": "love_19800_00",
+  "person": "윤도현",
+  "topic": "love",
+  "tier": "19800",
+  "file": "윤도현_연애_19800.pdf",
+  "md5": "2c94d5d247dc472adff8ced12718ffd5",
+  "pages": 41,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "love_9900_00",
+  "person": "윤도현",
+  "topic": "love",
+  "tier": "9900",
+  "file": "윤도현_연애_9900.pdf",
+  "md5": "ea00e41dd8c9a57d02e80bec809b55d6",
+  "pages": 33,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "wealth_19800_30",
+  "person": "한지윤",
+  "topic": "wealth",
+  "tier": "19800",
+  "file": "한지윤_재물_19800.pdf",
+  "md5": "4be2555fc402179edb88790dde013cb5",
+  "pages": 45,
+  "gate": "FAIL",
+  "gate_bad": 3
+ },
+ {
+  "name": "wealth_9900_30",
+  "person": "한지윤",
+  "topic": "wealth",
+  "tier": "9900",
+  "file": "한지윤_재물_9900.pdf",
+  "md5": "91a59d0649f99f06e49625fc6dcd43d1",
+  "pages": 38,
+  "gate": "FAIL",
+  "gate_bad": 1
+ },
+ {
+  "name": "relation_19800_30",
+  "person": "한지윤",
+  "topic": "relation",
+  "tier": "19800",
+  "file": "한지윤_인연_19800.pdf",
+  "md5": "ed233768c149eb708b30201fbdfe1215",
+  "pages": 38,
+  "gate": "FAIL",
+  "gate_bad": 4
+ },
+ {
+  "name": "relation_9900_30",
+  "person": "한지윤",
+  "topic": "relation",
+  "tier": "9900",
+  "file": "한지윤_인연_9900.pdf",
+  "md5": "954d37d72e82b91f43a249bdc1c70c36",
+  "pages": 32,
+  "gate": "FAIL",
+  "gate_bad": 2
+ },
+ {
+  "name": "love_19800_30",
+  "person": "한지윤",
+  "topic": "love",
+  "tier": "19800",
+  "file": "한지윤_연애_19800.pdf",
+  "md5": "08bcdc652bb5d2cd25b7a7a89edfa64d",
+  "pages": 41,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "love_9900_30",
+  "person": "한지윤",
+  "topic": "love",
+  "tier": "9900",
+  "file": "한지윤_연애_9900.pdf",
+  "md5": "bf625e07cc09abe6bdc31cc905a4f93d",
+  "pages": 33,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "wealth_19800_11",
+  "person": "문지호",
+  "topic": "wealth",
+  "tier": "19800",
+  "file": "문지호_재물_19800.pdf",
+  "md5": "6672acb7acf3e9b8e528d71cc6348dca",
+  "pages": 45,
+  "gate": "FAIL",
+  "gate_bad": 3
+ },
+ {
+  "name": "wealth_9900_11",
+  "person": "문지호",
+  "topic": "wealth",
+  "tier": "9900",
+  "file": "문지호_재물_9900.pdf",
+  "md5": "4febb08523117ecc173ab1c5db0596e4",
+  "pages": 38,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "relation_19800_11",
+  "person": "문지호",
+  "topic": "relation",
+  "tier": "19800",
+  "file": "문지호_인연_19800.pdf",
+  "md5": "38de795bf71bf071486bd1379c4fab22",
+  "pages": 38,
+  "gate": "FAIL",
+  "gate_bad": 5
+ },
+ {
+  "name": "relation_9900_11",
+  "person": "문지호",
+  "topic": "relation",
+  "tier": "9900",
+  "file": "문지호_인연_9900.pdf",
+  "md5": "ac3660e2386d9fa435f445834997008d",
+  "pages": 32,
+  "gate": "FAIL",
+  "gate_bad": 3
+ },
+ {
+  "name": "love_19800_11",
+  "person": "문지호",
+  "topic": "love",
+  "tier": "19800",
+  "file": "문지호_연애_19800.pdf",
+  "md5": "7781546c80160c6d1c8576dc2fd312c2",
+  "pages": 41,
+  "gate": "PASS",
+  "gate_bad": 0
+ },
+ {
+  "name": "love_9900_11",
+  "person": "문지호",
+  "topic": "love",
+  "tier": "9900",
+  "file": "문지호_연애_9900.pdf",
+  "md5": "2ce4122ea8daf5e1e1fbcc5727418960",
+  "pages": 33,
+  "gate": "PASS",
+  "gate_bad": 0
+ }
+]

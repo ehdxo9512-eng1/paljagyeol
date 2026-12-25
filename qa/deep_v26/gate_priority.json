@@ -1,0 +1,438 @@
+{
+ "wealth_19800_00": {
+  "name": "wealth_19800_00",
+  "person": "윤도현",
+  "topic": "wealth",
+  "tier": "19800",
+  "i": 0,
+  "exit": 1,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_19800_00.json --expect 44 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_19800_00.pdf wealth_19800_00.pdf",
+  "stdout": "불합격 wealth_19800_00.pdf 44쪽 3건 (글자를 못 읽는 그림 쪽 [11, 18, 37]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n   41쪽 같은 문장: [41, 42] 만들고가르치고알리는일이맞고값을말하기쑥스러워하는것이가장큰구멍이에\n   41쪽 같은 문장: [41, 42] 식상이센사주는솜씨가곧벌이예요\n모두 1 권, 걸린 것 3",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ],
+   [
+    41,
+    "같은 문장",
+    "[41, 42] 만들고가르치고알리는일이맞고값을말하기쑥스러워하는것이가장큰구멍이에"
+   ],
+   [
+    41,
+    "같은 문장",
+    "[41, 42] 식상이센사주는솜씨가곧벌이예요"
+   ]
+  ],
+  "n_bad": 3,
+  "verdict": "FAIL"
+ },
+ "wealth_9900_00": {
+  "name": "wealth_9900_00",
+  "person": "윤도현",
+  "topic": "wealth",
+  "tier": "9900",
+  "i": 0,
+  "exit": 1,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_9900_00.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_9900_00.pdf wealth_9900_00.pdf",
+  "stdout": "불합격 wealth_9900_00.pdf 38쪽 1건 (글자를 못 읽는 그림 쪽 [11, 16]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n모두 1 권, 걸린 것 1",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ]
+  ],
+  "n_bad": 1,
+  "verdict": "FAIL"
+ },
+ "relation_19800_00": {
+  "name": "relation_19800_00",
+  "person": "윤도현",
+  "topic": "relation",
+  "tier": "19800",
+  "i": 0,
+  "exit": 1,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_19800_00.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_19800_00.pdf relation_19800_00.pdf",
+  "stdout": "불합격 relation_19800_00.pdf 38쪽 4건 (글자를 못 읽는 그림 쪽 [14, 32]: 사람이 봐요)\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]\n   10쪽 아래 빈 곳: 15%\n   34쪽 같은 문장: [34, 36] 시작은빠른데뒷일을챙기는힘이약해요\n   34쪽 같은 문장: [34, 36] 식상이센사주는해보고싶은마음이먼저달려가요\n모두 1 권, 걸린 것 4",
+  "stderr": "",
+  "bad": [
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 시작은빠른데뒷일을챙기는힘이약해요"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 식상이센사주는해보고싶은마음이먼저달려가요"
+   ]
+  ],
+  "n_bad": 4,
+  "verdict": "FAIL"
+ },
+ "relation_9900_00": {
+  "name": "relation_9900_00",
+  "person": "윤도현",
+  "topic": "relation",
+  "tier": "9900",
+  "i": 0,
+  "exit": 1,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_9900_00.json --expect 32 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_9900_00.pdf relation_9900_00.pdf",
+  "stdout": "불합격 relation_9900_00.pdf 32쪽 2건 (글자를 못 읽는 그림 쪽 [12]: 사람이 봐요)\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]\n   10쪽 아래 빈 곳: 15%\n모두 1 권, 걸린 것 2",
+  "stderr": "",
+  "bad": [
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ]
+  ],
+  "n_bad": 2,
+  "verdict": "FAIL"
+ },
+ "love_19800_00": {
+  "name": "love_19800_00",
+  "person": "윤도현",
+  "topic": "love",
+  "tier": "19800",
+  "i": 0,
+  "exit": 0,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_19800_00.json --expect 41 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_19800_00.pdf --partner m love_19800_00.pdf",
+  "stdout": "합격 love_19800_00.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12, 34, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "love_9900_00": {
+  "name": "love_9900_00",
+  "person": "윤도현",
+  "topic": "love",
+  "tier": "9900",
+  "i": 0,
+  "exit": 0,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 47 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_9900_00.json --expect 33 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_9900_00.pdf --partner m love_9900_00.pdf",
+  "stdout": "합격 love_9900_00.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "wealth_19800_30": {
+  "name": "wealth_19800_30",
+  "person": "한지윤",
+  "topic": "wealth",
+  "tier": "19800",
+  "i": 30,
+  "exit": 1,
+  "secs": 1.1,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_19800_30.json --expect 45 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_19800_30.pdf wealth_19800_30.pdf",
+  "stdout": "불합격 wealth_19800_30.pdf 45쪽 3건 (글자를 못 읽는 그림 쪽 [11, 19, 38]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n   42쪽 같은 문장: [42, 43] 관성이센사주는자리에서돈이나와요\n   42쪽 같은 문장: [42, 43] 직함자격오래다닌곳이벌이를지켜주고모험하는돈은잠을빼앗아요\n모두 1 권, 걸린 것 3",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ],
+   [
+    42,
+    "같은 문장",
+    "[42, 43] 관성이센사주는자리에서돈이나와요"
+   ],
+   [
+    42,
+    "같은 문장",
+    "[42, 43] 직함자격오래다닌곳이벌이를지켜주고모험하는돈은잠을빼앗아요"
+   ]
+  ],
+  "n_bad": 3,
+  "verdict": "FAIL"
+ },
+ "wealth_9900_30": {
+  "name": "wealth_9900_30",
+  "person": "한지윤",
+  "topic": "wealth",
+  "tier": "9900",
+  "i": 30,
+  "exit": 1,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_9900_30.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_9900_30.pdf wealth_9900_30.pdf",
+  "stdout": "불합격 wealth_9900_30.pdf 38쪽 1건 (글자를 못 읽는 그림 쪽 [11, 16]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n모두 1 권, 걸린 것 1",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ]
+  ],
+  "n_bad": 1,
+  "verdict": "FAIL"
+ },
+ "relation_19800_30": {
+  "name": "relation_19800_30",
+  "person": "한지윤",
+  "topic": "relation",
+  "tier": "19800",
+  "i": 30,
+  "exit": 1,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_19800_30.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_19800_30.pdf relation_19800_30.pdf",
+  "stdout": "불합격 relation_19800_30.pdf 38쪽 4건 (글자를 못 읽는 그림 쪽 [14, 32]: 사람이 봐요)\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]\n   10쪽 아래 빈 곳: 15%\n   34쪽 같은 문장: [34, 36] 관성이센사주는남에게폐가될지를먼저봐요\n   34쪽 같은 문장: [34, 36] 내가바라는것은맨나중에말해요\n모두 1 권, 걸린 것 4",
+  "stderr": "",
+  "bad": [
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 관성이센사주는남에게폐가될지를먼저봐요"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 내가바라는것은맨나중에말해요"
+   ]
+  ],
+  "n_bad": 4,
+  "verdict": "FAIL"
+ },
+ "relation_9900_30": {
+  "name": "relation_9900_30",
+  "person": "한지윤",
+  "topic": "relation",
+  "tier": "9900",
+  "i": 30,
+  "exit": 1,
+  "secs": 0.8,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_9900_30.json --expect 32 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_9900_30.pdf relation_9900_30.pdf",
+  "stdout": "불합격 relation_9900_30.pdf 32쪽 2건 (글자를 못 읽는 그림 쪽 [12]: 사람이 봐요)\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]\n   10쪽 아래 빈 곳: 15%\n모두 1 권, 걸린 것 2",
+  "stderr": "",
+  "bad": [
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ]
+  ],
+  "n_bad": 2,
+  "verdict": "FAIL"
+ },
+ "love_19800_30": {
+  "name": "love_19800_30",
+  "person": "한지윤",
+  "topic": "love",
+  "tier": "19800",
+  "i": 30,
+  "exit": 0,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_19800_30.json --expect 41 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_19800_30.pdf --partner m love_19800_30.pdf",
+  "stdout": "합격 love_19800_30.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12, 34, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "love_9900_30": {
+  "name": "love_9900_30",
+  "person": "한지윤",
+  "topic": "love",
+  "tier": "9900",
+  "i": 30,
+  "exit": 0,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex f --age 34 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_9900_30.json --expect 33 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_9900_30.pdf --partner m love_9900_30.pdf",
+  "stdout": "합격 love_9900_30.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "wealth_19800_11": {
+  "name": "wealth_19800_11",
+  "person": "문지호",
+  "topic": "wealth",
+  "tier": "19800",
+  "i": 11,
+  "exit": 1,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_19800_11.json --expect 45 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_19800_11.pdf wealth_19800_11.pdf",
+  "stdout": "불합격 wealth_19800_11.pdf 45쪽 3건 (글자를 못 읽는 그림 쪽 [11, 19, 38]: 사람이 봐요)\n   15쪽 단정:  이건 멈추세요 불안해서 무조건 묶기만 하기 15 / 4\n   42쪽 같은 문장: [42, 43] 사고팔고잇는일이맞지만여러군데벌여서다조금씩만남기쉬워요\n   42쪽 같은 문장: [42, 43] 재성이센사주는돈의길을잘찾아요\n모두 1 권, 걸린 것 3",
+  "stderr": "",
+  "bad": [
+   [
+    15,
+    "단정",
+    " 이건 멈추세요 불안해서 무조건 묶기만 하기 15 / 4"
+   ],
+   [
+    42,
+    "같은 문장",
+    "[42, 43] 사고팔고잇는일이맞지만여러군데벌여서다조금씩만남기쉬워요"
+   ],
+   [
+    42,
+    "같은 문장",
+    "[42, 43] 재성이센사주는돈의길을잘찾아요"
+   ]
+  ],
+  "n_bad": 3,
+  "verdict": "FAIL"
+ },
+ "wealth_9900_11": {
+  "name": "wealth_9900_11",
+  "person": "문지호",
+  "topic": "wealth",
+  "tier": "9900",
+  "i": 11,
+  "exit": 0,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/wealth_9900_11.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/wealth_9900_11.pdf wealth_9900_11.pdf",
+  "stdout": "합격 wealth_9900_11.pdf 38쪽 0건 (글자를 못 읽는 그림 쪽 [11, 16]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "relation_19800_11": {
+  "name": "relation_19800_11",
+  "person": "문지호",
+  "topic": "relation",
+  "tier": "19800",
+  "i": 11,
+  "exit": 1,
+  "secs": 0.9,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_19800_11.json --expect 38 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_19800_11.pdf relation_19800_11.pdf",
+  "stdout": "불합격 relation_19800_11.pdf 38쪽 5건 (글자를 못 읽는 그림 쪽 [14, 32]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]\n   10쪽 아래 빈 곳: 15%\n   34쪽 같은 문장: [34, 36] 재성이센사주는얻는것과드는것을빨리셈해요\n   34쪽 같은 문장: [34, 36] 판단은정확한데마음이원하는것을뒤로미뤄요\n모두 1 권, 걸린 것 5",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ],
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 11, 12, 6, 10, 13, 14, 15, 27, 30, 31, 32, 33, 34, 35, 36, 37]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 재성이센사주는얻는것과드는것을빨리셈해요"
+   ],
+   [
+    34,
+    "같은 문장",
+    "[34, 36] 판단은정확한데마음이원하는것을뒤로미뤄요"
+   ]
+  ],
+  "n_bad": 5,
+  "verdict": "FAIL"
+ },
+ "relation_9900_11": {
+  "name": "relation_9900_11",
+  "person": "문지호",
+  "topic": "relation",
+  "tier": "9900",
+  "i": 11,
+  "exit": 1,
+  "secs": 0.8,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/relation_9900_11.json --expect 32 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/relation_9900_11.pdf relation_9900_11.pdf",
+  "stdout": "불합격 relation_9900_11.pdf 32쪽 3건 (글자를 못 읽는 그림 쪽 [12]: 사람이 봐요)\n   0쪽 그래프: 다섯 해: 차이가 거의 없는데 다르게 보여요\n   2쪽 목차 순서: [3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]\n   10쪽 아래 빈 곳: 15%\n모두 1 권, 걸린 것 3",
+  "stderr": "",
+  "bad": [
+   [
+    0,
+    "그래프",
+    "다섯 해: 차이가 거의 없는데 다르게 보여요"
+   ],
+   [
+    2,
+    "목차 순서",
+    "[3, 4, 5, 7, 8, 9, 6, 10, 11, 12, 13, 25, 28, 29, 30, 31]"
+   ],
+   [
+    10,
+    "아래 빈 곳",
+    "15%"
+   ]
+  ],
+  "n_bad": 3,
+  "verdict": "FAIL"
+ },
+ "love_19800_11": {
+  "name": "love_19800_11",
+  "person": "문지호",
+  "topic": "love",
+  "tier": "19800",
+  "i": 11,
+  "exit": 0,
+  "secs": 1.1,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 3 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_19800_11.json --expect 41 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_19800_11.pdf --partner m love_19800_11.pdf",
+  "stdout": "합격 love_19800_11.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12, 34, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ },
+ "love_9900_11": {
+  "name": "love_9900_11",
+  "person": "문지호",
+  "topic": "love",
+  "tier": "9900",
+  "i": 11,
+  "exit": 0,
+  "secs": 1.0,
+  "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/inputs/gate.py --date 2026-12-26 --sex m --age 35 --asks 1 --graph /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/graph/love_9900_11.json --expect 33 /workspace/work/paljagyeol/deep-v26-r2-2026-12-26/out/pdf/love_9900_11.pdf --partner m love_9900_11.pdf",
+  "stdout": "합격 love_9900_11.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+  "stderr": "",
+  "bad": [],
+  "n_bad": 0,
+  "verdict": "PASS"
+ }
+}

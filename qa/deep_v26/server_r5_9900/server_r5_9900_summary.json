@@ -1,0 +1,187 @@
+{
+ "at": "2026-12-26 08:40:24~08:41 KST",
+ "live": {
+  "topic_maker_v2.html": "00ef4f06f77805622b040247b944efe3",
+  "pdfgen.py": "543e8601f4bce5e7ceebfd91082e6cf8",
+  "gate.py": "64e06625781447329d5cca677628a65c"
+ },
+ "html_md5_ok": true,
+ "render": {
+  "wealth_9900_kangsubin": {
+   "person": "강수빈",
+   "topic": "wealth",
+   "pages": 38,
+   "expected_pages": 38,
+   "dom_pages": 38,
+   "over": [],
+   "trimmed_over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "banned": {
+    "연금": 0,
+    "퇴직금": 0,
+    "며느리": 0,
+    "사위": 0,
+    "까닭": 0
+   },
+   "page_errors": [],
+   "bytes": 2290281,
+   "md5": "4d29587ff07c4f60d36c37ccad7fd7b6",
+   "ms": 21253,
+   "render_checks_pass": true
+  },
+  "relation_9900_joyeunbyeol": {
+   "person": "조은별",
+   "topic": "relation",
+   "pages": 32,
+   "expected_pages": 32,
+   "dom_pages": 32,
+   "over": [],
+   "trimmed_over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "banned": {
+    "연금": 0,
+    "퇴직금": 0,
+    "며느리": 0,
+    "사위": 0,
+    "까닭": 0
+   },
+   "page_errors": [],
+   "bytes": 1884136,
+   "md5": "f9beaff9110764620f914ea529326fd0",
+   "ms": 12837,
+   "render_checks_pass": true
+  },
+  "love_9900_yundohyun": {
+   "person": "윤도현",
+   "topic": "love",
+   "pages": 33,
+   "expected_pages": 33,
+   "dom_pages": 33,
+   "over": [],
+   "trimmed_over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "smask": 2,
+   "banned": {
+    "연금": 0,
+    "퇴직금": 0,
+    "며느리": 0,
+    "사위": 0,
+    "까닭": 0
+   },
+   "page_errors": [],
+   "bytes": 2032591,
+   "md5": "64710be976c4093d9e91f6b1364a1d28",
+   "ms": 11718,
+   "render_checks_pass": true
+  }
+ },
+ "gate": {
+  "wealth_9900_kangsubin": {
+   "exit": 0,
+   "bad": [],
+   "verdict": "PASS",
+   "graph_file": "graph_wealth_9900_kangsubin.json",
+   "graph": {
+    "열두 달": {
+     "v": [
+      2.5,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3,
+      4,
+      2,
+      1,
+      3.5,
+      4
+     ]
+    },
+    "다섯 해": {
+     "v": [
+      4,
+      2,
+      1,
+      3.5,
+      4
+     ]
+    }
+   }
+  },
+  "relation_9900_joyeunbyeol": {
+   "exit": 0,
+   "bad": [],
+   "verdict": "PASS",
+   "graph_file": "graph_relation_9900_joyeunbyeol.json",
+   "graph": {
+    "열두 달": {
+     "v": [
+      4,
+      2,
+      3.5,
+      3.5,
+      2.5,
+      2.5,
+      2,
+      2,
+      3,
+      4.5,
+      1,
+      3
+     ]
+    },
+    "다섯 해": {
+     "v": [
+      2,
+      3,
+      4.5,
+      1,
+      3
+     ]
+    }
+   }
+  },
+  "love_9900_yundohyun": {
+   "exit": 0,
+   "bad": [],
+   "verdict": "PASS",
+   "graph_file": "graph_love_9900_yundohyun.json",
+   "graph": {
+    "열두 달": {
+     "v": [
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      3.5,
+      3,
+      3,
+      4,
+      3
+     ]
+    },
+    "다섯 해": {
+     "v": [
+      3.5,
+      3,
+      3,
+      4,
+      3
+     ]
+    }
+   }
+  }
+ },
+ "note_gate_graph": "라이브 pdfgen 543e8601은 gate_graph(window.__GATE_GRAPH)를 반환하지 않는다(로컬 r5 cs pdfgen 62ea4b74만 있음). gate.py --graph 입력은 로컬 deep_v26 r5 180부 스윕의 동일 인물·주제·가격 그래프 값(gate_files/graph_*.json)을 썼고, 실서버 PDF 글자는 로컬 r5 사본과 공백 정규화 후 100% 일치(38/38·32/32·33/33쪽)를 확인했다.",
+ "live_pdfgen_gate_graph_exposed": false,
+ "all_pass": true
+}

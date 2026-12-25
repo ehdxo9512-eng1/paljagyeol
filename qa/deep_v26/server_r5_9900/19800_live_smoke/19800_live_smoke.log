@@ -1,0 +1,12 @@
+/opt/paljagyeol/venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+HTML_MD5 00ef4f06f77805622b040247b944efe3 OK
+PDF smoke_wealth_kangsubin_19800 {"pass": true, "ok": true, "pages": 45, "expected_pages": 45, "over": [], "trimmed_over": null, "phone_danger": 0, "luminosity": 0, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "phrase_found_pages": [10], "issues": [], "secs": 23.7, "error": null}
+PDF smoke_wealth_yundohyun_19800 {"pass": true, "ok": true, "pages": 44, "expected_pages": 44, "over": [], "trimmed_over": null, "phone_danger": 0, "luminosity": 0, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "phrase_found_pages": null, "issues": [], "secs": 24.5, "error": null}
+PDF smoke_relation_joyeunbyeol_19800 {"pass": true, "ok": true, "pages": 38, "expected_pages": 38, "over": [], "trimmed_over": null, "phone_danger": 0, "luminosity": 0, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "phrase_found_pages": [5], "issues": [], "secs": 14.0, "error": null}
+PDF smoke_love_yundohyun_19800 {"pass": true, "ok": true, "pages": 41, "expected_pages": 41, "over": [], "trimmed_over": null, "phone_danger": 0, "luminosity": 0, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "phrase_found_pages": null, "issues": [], "secs": 14.6, "error": null}
+SCREEN990 990_wealth_kangsubin {"pass": true, "ok": true, "pages": 8, "hold": false, "has_cta": true, "has_holdline": false, "summary_pages": 38, "expected_9900_pages": 38, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "issues": [], "error": null, "secs": 20.4}
+SCREEN990 990_relation_joyeunbyeol {"pass": true, "ok": true, "pages": 8, "hold": false, "has_cta": true, "has_holdline": false, "summary_pages": 32, "expected_9900_pages": 32, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "issues": [], "error": null, "secs": 11.6}
+SCREEN990 990_love_yundohyun {"pass": true, "ok": true, "pages": 8, "hold": false, "has_cta": true, "has_holdline": false, "summary_pages": 33, "expected_9900_pages": 33, "banned": {"연금": 0, "퇴직금": 0, "며느리": 0, "사위": 0, "까닭": 0}, "issues": [], "error": null, "secs": 11.0}
+SMOKE ALL_PASS True
+V26R5 SMOKE DONE

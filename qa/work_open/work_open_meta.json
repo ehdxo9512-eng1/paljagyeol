@@ -1,0 +1,46 @@
+{
+ "live_topic_maker_v2.html": {
+  "md5": "00ef4f06f77805622b040247b944efe3",
+  "bytes": 7952831
+ },
+ "cardgenGuard_work": {
+  "source": "live /opt/paljagyeol/topic_maker_v2.html line 14925 `var __code=\"...\"` JS문자열 디코드 후 function cardgenGuard(strip){ … } 그대로",
+  "decoded_line_start": 1756,
+  "decoded_line_end": 1834,
+  "lines": 79,
+  "chars": 7474,
+  "md5": "20763a2af956572a1d3abcb0802a06e6",
+  "has_b2_line": true
+ },
+ "status_label_for": {
+  "source": "live /opt/paljagyeol/checkout-server/checkout/latpeed.py lines 1003-1026 그대로",
+  "lines": 24,
+  "chars": 818,
+  "md5": "0121ad0d4a65c3ad4ac1637d19239f7a",
+  "latpeed_py_md5": "e97e56e47a83d0cb0105332a6ea17e6d"
+ },
+ "top_level_cardgenGuard_blocks": {
+  "7767": {
+   "lines": 66,
+   "md5": "f9cd38040eaf3cc235fdb5451e2d8041"
+  },
+  "9265": {
+   "lines": 66,
+   "md5": "a7cd25cda26f0cbdc12c7f9cfac302e5"
+  },
+  "11383": {
+   "lines": 81,
+   "md5": "5290ed8c062580002df77d450dffef7b"
+  },
+  "13117": {
+   "lines": 68,
+   "md5": "c03cfd1eeee2b34606b311be7f0a8f94"
+  }
+ },
+ "secrets_scan": {
+  "urls": 0,
+  "emails": 0,
+  "key_token_assign": 0,
+  "phone_like": 0
+ }
+}

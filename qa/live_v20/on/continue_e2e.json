@@ -1,0 +1,281 @@
+{
+ "generatedAt": "2026-12-25T20:00+09:00",
+ "note": "실서버 샌드박스(임시 DB·라이브 배포 코드 그대로) — 실제 결제·실주문 DB 무변경. 가상 인물.",
+ "switch": {
+  "HOLD_HIGH_TIER_AUTOSEND": "1",
+  "ALLOW_HIGH_TIER_AUTOSEND_TOPICS": "wealth,relation",
+  "per_topic_hold": {
+   "wealth": false,
+   "relation": false,
+   "love": true,
+   "work": true,
+   "baby": true
+  }
+ },
+ "screens_990_last": {
+  "wealth": {
+   "hold": false,
+   "pages": 8,
+   "has_cta": true,
+   "has_holdline": false,
+   "sum": "\">+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지<br><span>재물 9,900원 · 약 38쪽 프리미엄 PDF</span></div></div></section>"
+  },
+  "relation": {
+   "hold": false,
+   "pages": 8,
+   "has_cta": true,
+   "has_holdline": false,
+   "sum": "\">+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지<br><span>인연 9,900원 · 약 32쪽 프리미엄 PDF</span></div></div></section>"
+  },
+  "love": {
+   "hold": true,
+   "pages": 8,
+   "has_cta": false,
+   "has_holdline": true,
+   "sum": "\">+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지<br><span>연애 9,900원 · 약 33쪽 프리미엄 PDF</span></div></div></section>"
+  },
+  "work": {
+   "hold": true,
+   "pages": 8,
+   "has_cta": false,
+   "has_holdline": true,
+   "sum": "\">+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지<br><span>일 9,900원 · 약 31쪽 프리미엄 PDF</span></div></div></section>"
+  },
+  "baby": {
+   "hold": true,
+   "pages": 7,
+   "has_cta": false,
+   "has_holdline": true,
+   "sum": "\">+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지<br><span>임신·자녀 9,900원 · 약 37쪽 프리미엄 PDF</span></div></div></section>"
+  }
+ },
+ "api_continue": {
+  "wealth_200": {
+   "status": 200,
+   "acao": "https://paljagyeol.com",
+   "body": {
+    "ok": true,
+    "topic": "wealth",
+    "name": "김서준",
+    "birth": {
+     "y": 1965,
+     "m": 7,
+     "d": 28
+    },
+    "lunar": false,
+    "leap": false,
+    "time": "15:40",
+    "unknownTime": false,
+    "city": "서울",
+    "gender": "male",
+    "statusLabel": "직장에서 월급 받아요"
+   }
+  },
+  "love_409": {
+   "status": 409,
+   "body": {
+    "error": {
+     "code": "NOT_CONTINUABLE",
+     "message": "이 주제는 아직 이어 보기를 준비하고 있어요."
+    }
+   }
+  },
+  "unknown_404": {
+   "status": 404,
+   "body": {
+    "error": {
+     "code": "ORDER_NOT_FOUND",
+     "message": "주문을 찾을 수 없습니다."
+    }
+   }
+  }
+ },
+ "e2e": {
+  "wealth": {
+   "screen": {
+    "pages": 8,
+    "sw": 390,
+    "cw": 390,
+    "holdline": false,
+    "cta": true,
+    "ctaText": "9,900원으로 이어서 보기",
+    "ctaRole": "link",
+    "h2": "돈을 지키는 자리는 아직 남아 있어요",
+    "em": "이어지는 이야기",
+    "locks": [
+     "내 돈의 그릇 그림과 담기는 크기",
+     "돈이 들어오는 길과 나에게 되는 돈",
+     "나에게 되는 돈과 안 되는 돈"
+    ],
+    "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+    "bad": {
+     "다음 화": 0,
+     "1화": 0,
+     "2화": 0
+    },
+    "over": [],
+    "pn": 0,
+    "imgs": 2
+   },
+   "clicked_cta_then_url": "https://paljagyeol.com/",
+   "resumed": {
+    "url": "https://paljagyeol.com/",
+    "resHidden": false,
+    "appHidden": true,
+    "topic": "wealth",
+    "stk": "salary",
+    "stl": "직장에서 월급 받아요",
+    "name": "김서준",
+    "pb": {
+     "y": "1965",
+     "mo": "7",
+     "d": "28",
+     "cal": "sol",
+     "leap": false,
+     "t": "15:40",
+     "unk": false,
+     "sex": "m",
+     "lik": "",
+     "city": "0",
+     "citytxt": "서울"
+    },
+    "rtHead": "乙 | 巳 | 癸 | 未 | 癸 | 未 | 庚 | 申 | 김서준님의 돈 이야기 |  | 직장에서 월급 받아요 |  | 2026년 12월 25일 발급 |  | 태어난 시각까지 넣어 여덟 글자로 봤어요 |  | 아래로 내리시면 이어져요 |  | 초롱에 불이 들어왔어요. 그대의 여덟 글자예요 |  | 팔자결 초롱 카드 | 김서준님의 여덟 글자 |  | 태어난 날 1965년",
+    "birthLine": "태어난 날 1965년 7월 28일 · 쓴 날 2026년 12월 25일",
+    "hasName": true
+   },
+   "buy_btn": {
+    "t": "9,900원 결제하기",
+    "dis": false,
+    "url": "https://www.latpeed.com/products/gm68X"
+   },
+   "sheet": {
+    "hidden": false,
+    "areas": 1
+   },
+   "draft_code_shown": "BZD6PPGK",
+   "draft_response": {
+    "status": 200,
+    "body": "{\"code\":\"BZD6PPGK\",\"expiresAt\":\"2026-12-26T11:00:01+00:00\"}\n"
+   },
+   "page_errors": [],
+   "errors_screen": []
+  },
+  "relation": {
+   "screen": {
+    "pages": 8,
+    "sw": 390,
+    "cw": 390,
+    "holdline": false,
+    "cta": true,
+    "ctaText": "9,900원으로 이어서 보기",
+    "ctaRole": "link",
+    "h2": "곁에 남을 사람은 아직 남아 있어요",
+    "em": "이어지는 이야기",
+    "locks": [
+     "사람들 사이의 내 모습 그림",
+     "나를 돕는 귀인을 알아보는 표시",
+     "열두 달 하나하나의 사람 이야기"
+    ],
+    "sum": "+ 열두 달 흐름 · 앞으로 다섯 해 · 내 고민 1개 풀이까지 인연 9,900원 · 약 32쪽 프리미엄 PDF",
+    "bad": {
+     "다음 화": 0,
+     "1화": 0,
+     "2화": 0
+    },
+    "over": [],
+    "pn": 0,
+    "imgs": 2
+   },
+   "clicked_cta_then_url": "https://paljagyeol.com/",
+   "resumed": {
+    "url": "https://paljagyeol.com/",
+    "resHidden": false,
+    "appHidden": true,
+    "topic": "relation",
+    "stk": "work",
+    "stl": "직장·동료 사이가 고민이에요",
+    "name": "이은서",
+    "pb": {
+     "y": "1995",
+     "mo": "3",
+     "d": "8",
+     "cal": "sol",
+     "leap": false,
+     "t": "",
+     "unk": true,
+     "sex": "f",
+     "lik": "",
+     "city": "4",
+     "citytxt": "대구"
+    },
+    "rtHead": "乙 | 亥 | 己 | 卯 | 戊 | 戌 | 이은서님의 인연·귀인 이야기 |  | 직장·동료 사이가 고민이에요 |  | 2026년 12월 25일 발급 |  | 태어난 시각 미입력 · 여섯 글자만으로 봤어요 |  | 아래로 내리시면 이어져요 |  | 초롱에 불이 들어왔어요. 그대의 사주예요 |  | 팔자결 초롱 카드 | 이은서님의 사주 |  | 태어난 날 1995",
+    "birthLine": "태어난 날 1995년 3월 8일 · 쓴 날 2026년 12월 25일",
+    "hasName": true
+   },
+   "buy_btn": {
+    "t": "9,900원 결제하기",
+    "dis": false,
+    "url": "https://www.latpeed.com/products/gm68X"
+   },
+   "sheet": {
+    "hidden": false,
+    "areas": 1
+   },
+   "draft_code_shown": "XJ3ASZQN",
+   "draft_response": {
+    "status": 200,
+    "body": "{\"code\":\"XJ3ASZQN\",\"expiresAt\":\"2026-12-26T11:00:15+00:00\"}\n"
+   },
+   "page_errors": [],
+   "errors_screen": []
+  }
+ },
+ "draft_payloads": [
+  {
+   "productId": "topic_9900",
+   "topic": "wealth",
+   "name": "김서준",
+   "birth": {
+    "y": 1965,
+    "m": 7,
+    "d": 28
+   },
+   "lunar": false,
+   "leap": false,
+   "time": "15:40",
+   "unknownTime": false,
+   "city": "서울",
+   "gender": "male",
+   "babyStatus": null,
+   "statusLabel": "직장에서 월급 받아요",
+   "worries": [
+    "돈이 모이는 때는"
+   ]
+  },
+  {
+   "productId": "topic_9900",
+   "topic": "relation",
+   "name": "이은서",
+   "birth": {
+    "y": 1995,
+    "m": 3,
+    "d": 8
+   },
+   "lunar": false,
+   "leap": false,
+   "time": null,
+   "unknownTime": true,
+   "city": "대구",
+   "gender": "female",
+   "babyStatus": null,
+   "statusLabel": "직장·동료 사이가 고민이에요",
+   "worries": [
+    "도와줄 사람은 언제 나타날까요"
+   ]
+  }
+ ],
+ "payload_checks_same_saju_topic": {
+  "wealth": true,
+  "relation": true
+ }
+}

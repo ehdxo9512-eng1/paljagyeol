@@ -1535,6 +1535,7 @@ select.gin{appearance:none;background-image:linear-gradient(45deg,transparent 50
 #xpcity .gcityrow{display:flex;flex-direction:column;gap:6px}
 #xpcity .gcityrow>.gin{width:100%;height:46px;box-sizing:border-box}
 #xpcity .gsub2{margin-top:4px}
+#xpcity .gcityhint{margin:0;font-size:13px;line-height:1.45;font-weight:600;color:#cdbb96;word-break:keep-all}
 
 /* ===== 2026-12-20 fix34: 도시 즉시 자동완성 드롭다운 ===== */
 #xpcity .gcity-ac{position:relative;width:100%}
@@ -3244,7 +3245,8 @@ const Ae=e=>"love"===e||"wealth"===e||"relation"===e||ie("guide_"+e),eeList=()=>
   <div class="grow" id="xpcity">
    <label class="glb" for="xpq">태어난 도시 <small class="req" aria-label="꼭 필요한 칸"></small></label>
    <div class="gcityrow" id="xpwrap">
-    <div class="gcity-ac"><input class="gin" id="xpq" type="search" autocomplete="off" placeholder="없는 도시·해외는 검색해 주세요 (예: 뉴욕)" aria-label="태어난 도시 검색" role="combobox" aria-expanded="false" aria-controls="xpl" aria-autocomplete="list" aria-haspopup="listbox"><span class="gcity-ck" id="xpck" aria-hidden="true" hidden>✓</span></div>
+    <p class="gcityhint" id="xgcityhint">위에 없는 도시나 해외는 여기서 검색해 주세요</p>
+    <div class="gcity-ac"><input class="gin" id="xpq" type="search" autocomplete="off" placeholder="예: 뉴욕, 파리" aria-label="태어난 도시 검색" role="combobox" aria-expanded="false" aria-controls="xpl" aria-autocomplete="list" aria-haspopup="listbox"><span class="gcity-ck" id="xpck" aria-hidden="true" hidden>✓</span></div>
     <select class="gin" id="xp" hidden aria-hidden="true" tabindex="-1"><option value="">도시 선택</option>${m("city").innerHTML}</select>
    </div>
    <span class="gsub2" id="xph" aria-live="polite">태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요</span>

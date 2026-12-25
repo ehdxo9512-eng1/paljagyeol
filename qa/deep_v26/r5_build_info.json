@@ -1,0 +1,86 @@
+{
+ "basis": "/workspace/work/paljagyeol/deep-v26-r4-2026-12-26/build/topic_maker_v2.v26r4.html",
+ "basis_md5": "309cceb9eef81fb8a21c40e168be0ad3",
+ "out": "/workspace/work/paljagyeol/deep-v26-r5-2026-12-26/build/topic_maker_v2.v26r5.html",
+ "out_md5": "00ef4f06f77805622b040247b944efe3",
+ "out_bytes": 7952831,
+ "deep_js_md5": "229cd83af4791d39d39ca16bf972471b",
+ "layer_md5": "b4ad22672732d28770a889624deeda7c",
+ "traits_section_md5_before": "4e73a27b4fbfbd46effd7307bf682fd9",
+ "traits_section_md5_after": "7d9d902674be12c556336be07155fc20",
+ "inputs": {
+  "traits.js": "7d9d902674be12c556336be07155fc20",
+  "gate.py": "64e06625781447329d5cca677628a65c"
+ },
+ "changed_modules": [
+  "traits.js"
+ ],
+ "changed_blocks": [
+  "deep-js"
+ ],
+ "module_md5": {
+  "core.js": "66597def417c2754aeb26f70e5699e7f",
+  "traits.js": "7d9d902674be12c556336be07155fc20",
+  "fin.js": "0c2c08bcc8f9011b586eb3ebe4ad7cb6",
+  "love.js": "5fc49f539faafc248be0a3c27af73faa",
+  "wealth.js": "65fd6d647698281ce2b31e17a79f7785",
+  "relation.js": "a9b8f2e38c67c232a172ba24feac08a9",
+  "work.js": "3b75f81389aa162094ff71a72a92e45b",
+  "baby.js": "da19e0575646a3fbb5ddcd00bec3eee1",
+  "months.js": "6be42073fe88633c3f0304742a6e7c8f",
+  "years.js": "4bf84d62fe5d0b6c4b22bd394e2d909a",
+  "answer.js": "f5547e35ae14b3f481924289c4d99902",
+  "page.js": "b79a39cb084ee59a407589f3a5519e69",
+  "ending.js": "2cd894386b6ba2a245b01d78497d1e72",
+  "t990.js": "a5d7fb310ea12c689b85248c052a8f1a",
+  "days.js": "30daca03d633003a1d972cb7bb328fa7",
+  "cap.js": "9807f0602f0bd9e5b2140f4c393e5c2f"
+ },
+ "traits_diff": [
+  "「며느리나 사위로 탐내는 인상」→「어른들이 먼저 칭찬하는 인상」",
+  "「퇴직금, 연금, 복지까지」→「수당과 복지까지」",
+  "「연금처럼 자리에 붙는 돈이」→「처럼 자리에 붙는 돈이」(책임자 수당, 자격 수당처럼)",
+  "「마음이 상하면 퇴직금도 따지지 않고」→「받을 돈도 따지지 않고」"
+ ],
+ "까닭": 0,
+ "traits_section_counts": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "html_residual_counts": {
+  "연금": 16,
+  "퇴직금": 6,
+  "며느리": 24,
+  "사위": 22
+ },
+ "html_residual_by_block": {
+  "pja-ans": {
+   "연금": 4,
+   "퇴직금": 2,
+   "며느리": 3,
+   "사위": 3
+  },
+  "pja-any": {
+   "연금": 1,
+   "며느리": 5,
+   "사위": 4
+  },
+  "work5-layer": {
+   "연금": 5,
+   "퇴직금": 2,
+   "며느리": 8,
+   "사위": 7
+  },
+  "deep-js": {
+   "사위": 1
+  }
+ },
+ "html_phrase_counts": {
+  "까닭": 0,
+  "가장 강함": 7,
+  "세 달을 쓰는 법": 5,
+  "귀인은 멀리 있지 않아요": 3
+ }
+}

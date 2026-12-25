@@ -1,0 +1,30 @@
+{
+ "relation_19800_03": {
+  "why": "다섯 해 모두 고르게 힘이 실려요",
+  "verdict": "PASS",
+  "exit": 0,
+  "n_bad": 0,
+  "bad": []
+ },
+ "relation_9900_03": {
+  "why": "다섯 해 모두 고르게 힘이 실려요",
+  "verdict": "PASS",
+  "exit": 0,
+  "n_bad": 0,
+  "bad": []
+ },
+ "wealth_19800_26": {
+  "why": "2027년부터 2031년까지는 움직임이 비슷해요",
+  "verdict": "PASS",
+  "exit": 0,
+  "n_bad": 0,
+  "bad": []
+ },
+ "wealth_9900_26": {
+  "why": "2027년부터 2031년까지는 움직임이 비슷해요",
+  "verdict": "PASS",
+  "exit": 0,
+  "n_bad": 0,
+  "bad": []
+ }
+}

@@ -1,3 +1,42 @@
+# deep_v26 r5 사본 — 최종 180부 재렌더·gate.py 64e06625 전수 검증 · 2026-12-26
+
+⚠️ 전부 **사본 검증**. 라이브 `/opt/paljagyeol/*` · `index.html` · pages-repo main · ALLOW/HOLD/PJ_HOLD · 래피드 · 광고 **무변경** (형준님 07:00 답 전 반영 금지).
+
+## r5 사본
+- 기준: r4 `topic_maker_v2.v26r4.html` md5 `309cceb9eef81fb8a21c40e168be0ad3`
+- 산출: `topic_maker_v2.v26r5.html` md5 **`00ef4f06f77805622b040247b944efe3`** · 7,952,831B · 까닭 0
+- 입력: traits.js `7d9d9026` (r5 교체) · gate.py `64e06625` (r5)
+- 교체 범위: deep-js `traits.js` 구간만 (md5 `4e73a27b` → `7d9d9026`). deep-js 16모듈 중 traits.js 만 변경, layer `b4ad2267` · answer `f5547e35` · cap `fbfd7fb2` · months `6be42073` · relation `a9b8f2e3` · wealth `65fd6d64` · work `3b75f813` · days · B1 패치 바이트 동일. 다른 script 블록 전부 바이트 동일.
+- traits.js 바뀐 문장 4곳:
+  1. 「며느리나 사위로 탐내는 인상」 → 「어른들이 먼저 칭찬하는 인상」
+  2. 「퇴직금, 연금, 복지까지」 → 「수당과 복지까지」
+  3. 「연금처럼 자리에 붙는 돈이」 → 「책임자 수당, 자격 수당처럼 자리에 붙는 돈이」
+  4. 「마음이 상하면 퇴직금도 따지지 않고」 → 「받을 돈도 따지지 않고」
+- traits.js 구간 안 `연금`·`퇴직금`·`며느리`·`사위` 0건. HTML에 남은 같은 글자는 고민 분류 정규식·질문 제목(`pja-ans`·`pja-any`·`work5-layer`)과 「심사위원」(`deep-js`)뿐 — 리포트 성격 문구 아님. 180부 PDF 글자 스캔 `며느리·사위·퇴직금·연금` 0건.
+
+## 180부 결과 (30명 × 재물·인연·연애 × 19,800/9,900 · gate.py 64e06625)
+- **180/180 렌더** · expected==pages 180/180 · PAGE.over `[]` 180/180 · 휴대전화 위험 0 180/180 · page_errors 0 · deep_err/bar_err 0
+- **gate.py 64e06625: 합격 180 · 불합격 0 · 발송 멈춤 0 (전부 exit 0)**
+- 1단계(불합격 9권 먼저): 9/9 PASS — relation 14 조은별(30)·26 구예린(29) 각 19,800·9,900 p5 「어른들이 먼저 칭찬하는 인상이에요」 · relation 19 남기훈(49) 19,800·9,900 p4 「한 번 실망하면…」 유지(오탐 제외) · wealth 06 강수빈(26) 19,800·9,900 p10 「수당과 복지까지 합치면…」 · wealth 19,800 08 오세훈(38) 근거 줄 되풀이 예외
+- 쪽수(r4와 동일): 재물 19,800=43~45(44 16권·45 9권·43 5권)/9,900=38 · 인연 19,800=38/9,900=32 · 연애 19,800=41/9,900=33
+- 옛 문구 180부 PDF 스캔: 「가장 강함」 0 · 「세 달을 쓰는 법」 0 · 「귀인은 멀리 있지 않아요」 0 · 「먼저 짧게 인사하기」 0 · 「까닭」 0 · 「며느리」 0 · 「사위」 0 · 「퇴직금」 0 · 「연금」 0
+- 인연 목차: 「인연의 그림」 0권 · 「앞으로의 흐름」 첫 줄 「힘이 붙는 세 달」 60/60 · 다섯 해 `CAP.make('다섯해','relation',q,{years})` 60/60 (rows 5·topic relation)
+- `d25barLabels` 1px 감소 26권 (연애 10 · 인연 6 · 재물 10) — r4와 동일
+- 「다섯 해」 막대 5개 모두 같은 높이 4권(relation 03 최현우 2권 · wealth 26 구예린 2권): 책 안 이유 줄(「다섯 해 모두 고르게 힘이 실려요」 p27/p25 · 「2027년부터 2031년까지는 움직임이 비슷해요」 p32/p30) PDF 글자로 확인 → `--graph` JSON `why` 채워 재게이트 → PASS (r4와 같은 하네스 보정, 책 글자 무변경)
+- r4 대비 글(text)이 바뀐 책 **12권**: relation 14·26 (4권) + wealth 01·06·19·26 (8권)
+
+## 파일 (r5)
+- `r5_gate_all.json` / `r5_gate_all.txt` — 180부 gate.py 64e06625 결과
+- `r5_graph_values_all.json` — 180부 `--graph` 값 (열두 달·다섯 해 v + 같은 높이 why 4권)
+- `r5_md5_all.json` — 180부 목록·판정·pdf md5·쪽·barlabel
+- `r5_summary_table.txt` — 180행 표 + r4 대비 바뀐 책 12권
+- `r5_summary_full.json` / `r5_summary.txt` — 180부 요약(글자 스캔 포함)
+- `r5_build_info.json` — r5 빌드 기록 · `r5_why_fill.json` — 같은 높이 4권 why 채움 기록 · `r5_text_changed_vs_r4.json`
+- `deep_v26_r5_rel_19800_14_joyeunbyeol.pdf` — 조은별 인연 19,800 (38쪽 · p5 새 문구)
+- `deep_v26_r5_wealth_19800_06_kangsubin.pdf` — 강수빈 재물 19,800 (45쪽 · p10 새 문구)
+
+---
+
 # deep_v26 r4 사본 — 180부 본 스윕 (gate.py 6판 672b0cf2) · 2026-12-26
 
 ⚠️ 전부 **사본 검증**. 라이브 `/opt/paljagyeol/*` · `index.html` · pages-repo main · ALLOW/HOLD/PJ_HOLD **무변경** (형준님 07:00 답 전 반영 금지).

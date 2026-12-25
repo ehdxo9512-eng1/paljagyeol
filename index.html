@@ -7039,4 +7039,33 @@ if(typeof module!=='undefined')module.exports=WARM;
  #lock #prcards .pc[data-i="2"] .prec{animation:none!important}
 }
 </style>
+
+<!-- form1_v3 start -->
+<!-- form1: 입력 칸 짧게 — 시계는 눌러야 펼쳐지고, 도시는 자주 고르는 곳을 한 번에 (2026-12-25) -->
+<style>
+#xtClk{display:none!important}.f1open #xtClk{display:block!important}
+.f1t{display:block;width:100%;min-height:44px;margin:8px 0 2px;border:1px solid #f4cd8855;border-radius:12px;background:#12183c;color:#f4cd88;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.f1c{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 8px}
+.f1c button{min-height:44px;border:1px solid #ffffff26;border-radius:12px;background:#12183c;color:#fff;font-size:15px;font-weight:600;font-family:inherit;cursor:pointer}
+.f1c button[aria-pressed=true]{background:#f4cd88;color:#1a1530;border-color:#f4cd88}
+</style>
+<script>
+(function(){
+ var C=[["서울","0"],["부산","5"],["인천","1"],["대구","4"],["대전","2"],["광주","3"],["수원","42"],["울산","69"]];
+ function E(i){return document.getElementById(i)}
+ function add(){
+  var k=E("xtClk");
+  if(k&&!k.parentNode.querySelector(".f1t")){var b=document.createElement("button");b.type="button";b.className="f1t";b.textContent="시계로 고르기";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","xtClk");
+   b.onclick=function(){var o=k.parentNode.classList.toggle("f1open");b.textContent=o?"시계 접기":"시계로 고르기";b.setAttribute("aria-expanded",o)};k.parentNode.insertBefore(b,k)}
+  var w=E("xpwrap"),q=E("xpq"),s=E("xp");
+  if(w&&q&&s&&!w.parentNode.querySelector(".f1c")){var d=document.createElement("div");d.className="f1c";d.setAttribute("role","group");d.setAttribute("aria-label","자주 고르는 도시");
+   C.forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c[0];b.setAttribute("data-v",c[1]);b.setAttribute("aria-pressed","false");
+    b.onclick=function(){q.value=c[0];q.dispatchEvent(new Event("input",{bubbles:true}));var n=0;(function go(){var l=document.querySelector('#xpl [role=option][data-v="'+c[1]+'"]');if(!l){if(++n<40)setTimeout(go,50);return}q.readOnly=true;l.click();q.dispatchEvent(new KeyboardEvent("keydown",{key:"Escape",bubbles:true}));q.blur();q.readOnly=false;mark()})()};d.appendChild(b)});
+   function mark(){[].forEach.call(d.children,function(b){b.setAttribute("aria-pressed",b.getAttribute("data-v")===s.value)})}
+   s.addEventListener("change",mark);q.addEventListener("blur",function(){setTimeout(mark,200)});mark();w.parentNode.insertBefore(d,w)}
+ }
+ add();new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<!-- form1_v3 end -->
 </body></html>

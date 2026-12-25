@@ -36,3 +36,22 @@
 - `topic_maker_v2.html` `592b5cf6` — `까닭` 0 · deep_v25(16모듈 + layer) 반영.
 - `pdfgen.py` `04709d78` — 라이브 `713350a0` 에서 `SCREEN_END_TXT` 재물·임신 `까닭→이유` 2줄만 변경(AM 변환·flow 24·steps 0 등 v7 수정분 유지). 남은 `까닭` 2건은 주석.
 - `paljagyeol-checkout` 재시작 active · internal healthz 200 · api healthz 200.
+
+---
+
+## 추가 — 연애(love) 9,900·19,800 실서버 검증 (2026-12-25 22:00 KST · 잠금 해제 전)
+
+> 형준님 지시(`21:55 KST` "여기서 바로 9900으로 갈 수 있게 해줘야 과금을 하지")로 **연애(love) 잠금 해제 전에**
+> 라이브 코드 그대로(`topic_maker_v2.html` **`592b5cf6da45e2718013a473b9765e99`** · `checkout/pdfgen.py` **`04709d789cad237d59766ca393022114`**)로 생성한 2부입니다.
+> 사람: **한지윤**(1992-08-14 09:20 서울 여 · 「지금은 혼자예요」 · 고민 3개 `제 인연은 언제쯤 나타나나요?` / `먼저 연락해도 괜찮을까요?` / `좋아하는 사람에게 고백해도 될까요?` — 9,900 은 첫 고민 1개) — deep_v25 사본 QA 연애 대표와 동일.
+
+| PDF | 쪽 | expected/dom | guard_over | trim_over | phone_chk 위험 | /S /Luminosity | PDF 까닭 | 그림 | bytes | md5 |
+|---|---:|---|---|---|---:|---:|---:|---|---:|---:|---|
+| **love_19800.pdf** | **41** | 41/41 | `[]` | – | **0** | 0 | 0 | 7/7 | 2,653,796 | `6c4ab0fd51bca2398e664e1663f50dfb` |
+| **love_9900.pdf** | **33** | 33/33 | `[]` | `[]` | **0** | 0 | 0 | 5/5 | 2,097,493 | `a33c18c8688275243363da80de487bc9` |
+
+- deep 카운트: 연애 19,800 deep 11 + days 1 · 달 12 · 다섯 해 2 · 답 3 · 고정 13 = 41 / 연애 9,900 deep 7(trim) + days 1 · 달 12 · 다섯 해 2 · 답 1 · 고정 11 = 33
+- `guard_mode`: 19,800 `그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답` / 9,900 `그림·그래프 + deep유지(k 기준 trim)` · `five_tie` 0 · page_errors 0 · console_errors 0 · 그림 디코드 실패 0(`imgs_ok == imgs`) · `/SMask` 2
+- `phone_flattened_pages`: 19,800 `[6, 8, 12, 34, 35]` · 9,900 `[6, 8, 12]`
+- 파일: `love_19800.pdf` · `love_9900.pdf` · `love_results.json` (같은 폴더의 원래 `results.json` 은 재물·인연 4부 그대로)
+- 해제 배포(같은 실행 22:03 KST): `ALLOW_HIGH_TIER_AUTOSEND_TOPICS=wealth,relation,love` · `SCREEN_HOLD_TOPICS={work,baby}` · `index.html` `PJ_HOLD=["work","baby"]` · `from990` 주제 게이트에 love 추가 · 웹 쪽수 연애 9,900 33쪽 / 19,800 41쪽 동기화 (`index.html` md5 `35a16a17…`, pages-repo main `33f31b6`)

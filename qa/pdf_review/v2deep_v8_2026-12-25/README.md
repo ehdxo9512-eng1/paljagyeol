@@ -1,12 +1,12 @@
-# v2 '진짜 사주 풀이' deep_v6 통합 사본 — 재물·연애 한 권 (2026-12-25 15:15~15:25 KST)
+# v2 '진짜 사주 풀이' deep_v8 통합 사본(최종본) — 재물·연애 한 권 (2026-12-25 15:15~15:33 KST)
 
-형준님 승인(14:51 KST "이대로 전 주제 v2 교체 진행 (추천)") → **클로드 최종 `deep_v6.zip`(15:05)** 기준 사본 통합.
+형준님 승인(14:51 KST "이대로 전 주제 v2 교체 진행 (추천)") → **클로드 최종 `deep_v8.zip`(15:17 · 뮤즈 통과)** 기준 사본 통합 (v6 15:05 → v7 15:11 → v8 15:17 · v6 대비 바뀐 파일 `wealth.js`·`baby.js`).
 **라이브 무변경**: `/opt/paljagyeol/topic_maker_v2.html` `0d95be5d` · `pdfgen.py` `a66df72b` · `ALLOW=wealth,relation` · `PJ_HOLD=["love","work","baby"]` 유지.
 
 ## 사본 구성
-- `topic_maker_v2.v2deep_review.html` — md5 `acdbaece6257080cfe8860b0e0c6f58b` (7,748,257B)
+- `topic_maker_v2.v2deep_review.html` — md5 `e9107212bef49c62ad230688d928d65f` (7,749,496B)
   - 기반: `fixes3-2026-12-25/topic_maker_v2.fix3.html`(`0d95be5d`) 복사 + **글씨체 ②**(고운바탕+나눔스퀘어라운드, 카드 한자 명조 유지) 그대로
-  - `deep-js` = deep_v6 `core·traits·fin·love·wealth·relation·work·baby·page` 원문 그대로 삽입 (라벨 기본값 `짚고 넘어갈 점`)
+  - `deep-js` = deep_v8 `core·traits·fin·love·wealth·relation·work·baby·page` 원문 그대로 삽입 (라벨 기본값 `짚고 넘어갈 점`)
   - `deep2-layer` = `#mk` 뒤(=`report2`·`cardgenApply` 직후) **생활 조언 카드 쪽을 deep 쪽으로 교체** → 목차 재생성 → 쪽번호 환산 → 인쇄(zoom=1)에서 `PAGE.fit()` 재적용
   - `deep-css` = `PAGE.css` 를 `.dp` 아래로 스코프(기존 카드 `.hd`·`.bd`·`.st` 등과 충돌 0)
   - `#strip > .pg.dpwrap` 래퍼로 deep 쪽을 `.pg` 로 세어 pdfgen 의 `#strip>.pg == __CARDMD_PAGES` 대기·가드 통과
@@ -16,10 +16,10 @@
 ## 렌더 결과 (render_topic → flat 평면화 → phone_chk · pdfgen a66df72b)
 | 파일 | 사주(가상) | 쪽 | deep 쪽 | phone_chk 위험 | 평면화 쪽 | md5 |
 |---|---|---:|---:|---:|---|---|
-| `out/pdf/wealth_19800_deep.pdf` | 김서준 1965-07-28 15:40 (창고 없음) | **44** | 15 | **0** | 11, 18, 37 | `08339e685066418e25e15c1fed90f3fc` |
-| `out/pdf/wealth_house_19800_deep.pdf` | 한지윤 1992-08-14 09:20 (창고 있음) | **45** | 16 | **0** | 11, 19, 38 | `ca6e08a14b06cd7866d973abd4e65517` |
-| `out/pdf/wealth_unknown_19800_deep.pdf` | 이은서 1995-03-08 시 모름 | **43** | 14 | **0** | 11, 17, 36 | `30945abdc4d09693fd47f5d82927f159` |
-| `out/pdf/love_19800_deep.pdf` | 한지윤 1992-08-14 09:20 | **41** | 11 | **0** | 6, 8, 12, 34, 35 | `59f6b75f27edaad8ab76243460d4631d` |
+| `out/pdf/wealth_19800_deep.pdf` | 김서준 1965-07-28 15:40 (창고 없음) | **44** | 15 | **0** | 11, 18, 37 | `2a59c362a80e75e1a767e2427d075538` |
+| `out/pdf/wealth_house_19800_deep.pdf` | 한지윤 1992-08-14 09:20 (창고 있음) | **45** | 16 | **0** | 11, 19, 38 | `dae65ce0159f13f5bd2d24ede5844845` |
+| `out/pdf/wealth_unknown_19800_deep.pdf` | 이은서 1995-03-08 시 모름 | **43** | 14 | **0** | 11, 17, 36 | `ea2b33a86d6c0f98e0cad684b246c435` |
+| `out/pdf/love_19800_deep.pdf` | 한지윤 1992-08-14 09:20 | **41** | 11 | **0** | 6, 8, 12, 34, 35 | `849e38097f166e195269bf43381b6f30` |
 
 - 전부 `page_errors 0` · `console_errors 0` · `dom_pages == pages` · `phone_flatten_error null`.
 - 재물 쪽수 = **47 − 18(생활 조언) + deep 쪽(14~16)** = **43~45** (클로드 15:05 "재물 43~45쪽" 일치) · 연애 = **41 − 11 + 11 = 41**.
@@ -42,4 +42,4 @@
 ## 확인 못 한 것 / 남은 일
 - **9,900원 trim**: `TRIM_9900_JS` 가 옛 장 제목 기준(재물 CH 목록) → deep 통합 후엔 재설계 필요(이번 범위 밖, 19,800만 렌더).
 - **EXPECTED_PAGES 고정 가드**: 이 사본은 사람마다 쪽수가 달라 클로드 지시대로 「그림·그래프 쪽수 + `make(q).pages.length` == 실제 쪽수」 동적 가드로 전환 필요(서버 pdfgen 미변경 · 이번 로컬 렌더는 표 가드를 끄고 대조).
-- 라벨 `쓴소리`→`짚고 넘어갈 점`: deep_v6 기본값 그대로(전 주제).
+- 라벨 `쓴소리`→`짚고 넘어갈 점`: deep_v8 기본값 그대로(전 주제).

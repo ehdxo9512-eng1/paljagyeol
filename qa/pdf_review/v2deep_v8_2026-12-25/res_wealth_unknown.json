@@ -1,25 +1,25 @@
 {
- "id": "wealth_house",
+ "id": "wealth_unknown",
  "ok": true,
- "out": "wealth_house_19800_deep.pdf",
- "html_md5": "acdbaece",
- "pages": 45,
- "dom_pages": 45,
- "bytes": 2790369,
- "md5": "ca6e08a14b06cd7866d973abd4e65517",
+ "out": "wealth_unknown_19800_deep.pdf",
+ "html_md5": "e9107212",
+ "pages": 43,
+ "dom_pages": 43,
+ "bytes": 2742756,
+ "md5": "ea2b33a86d6c0f98e0cad684b246c435",
  "phone_danger": 0,
  "phone_risk": {},
  "phone_flattened_pages": [
   11,
-  19,
-  38
+  17,
+  36
  ],
  "phone_flatten_error": null,
  "trimmed_removed": 0,
  "page_errors": [],
  "console_errors": [],
- "cardmd_wait_ms": 1,
- "build_ms": 9743,
+ "cardmd_wait_ms": 11,
+ "build_ms": 10840,
  "warnings": [
   "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
   "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
@@ -27,5 +27,5 @@
   "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px"
  ],
  "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
- "secs": 13.0
+ "secs": 13.5
 }

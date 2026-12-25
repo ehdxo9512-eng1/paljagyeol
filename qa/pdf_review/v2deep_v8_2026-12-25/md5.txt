@@ -1,0 +1,20 @@
+[v2 deep_v8 통합 사본 — md5]
+
+e9107212bef49c62ad230688d928d65f  topic_maker_v2.v2deep_review.html
+e43619b87d0c5dfde5231dc2fae9a445  scripts/deep2-layer.js
+c3aac2fd73f96c6698b72fb0b705fe5d  scripts/build_deep_html.py
+d7911c4e7c1607a2306a2077d9f0933f  scripts/render_deep.py
+849e38097f166e195269bf43381b6f30  pdf/love_19800_deep.pdf
+2a59c362a80e75e1a767e2427d075538  pdf/wealth_19800_deep.pdf
+dae65ce0159f13f5bd2d24ede5844845  pdf/wealth_house_19800_deep.pdf
+ea2b33a86d6c0f98e0cad684b246c435  pdf/wealth_unknown_19800_deep.pdf
+ee06364234fca0af2020d49862ffb754  captures/love_v8_3pages_a.png
+4755038961532a9b9204d990450cec91  captures/love_v8_3pages_b.png
+23640e3d9b20e639ab243e1a3c2357d7  captures/love_v8_toc.png
+496c2c392a8617d9820456763de0f5d3  captures/wealth_house_v8_3pages.png
+d8709c2ae0dd19ff735488519e86b9c8  captures/wealth_v8_3pages_a.png
+b0395058701c06ecc807e9b4c6d129df  captures/wealth_v8_3pages_b.png
+cefcf034b87e21003322d933040dc57a  captures/wealth_v8_toc.png
+
+[deep_v8.zip] 929d68c87f7ef6a142b658faa765e996  /workspace/work/paljagyeol/deep-v8-2026-12-25/deep_v8.zip
+[basis fix3] 0d95be5d26fb2039f5e7cd501b525420  /workspace/work/paljagyeol/bundle-v1-2026-12-25/fixes3-2026-12-25/topic_maker_v2.fix3.html

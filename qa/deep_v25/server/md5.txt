@@ -1,0 +1,13 @@
+ebe8584b2d39dccbfe8d2e6881532735  ./990_deep25_iyu_2topics.png
+8504abad7b64bb5ef3258f2d1af607b3  ./relation_19800.pdf
+b1f3eab9400fce6cde3bc0b037be5237  ./relation_9900.pdf
+51ab9a090009dbfbe41541eb641751c8  ./results.json
+cd617bfdc331f59c8f6bf48882e3d17d  ./t990/baby/08.png
+ce8ad04b10208e9ad5117e2943924a5d  ./t990/baby/full.png
+605de17ee0f2a1493a1bb08cc9be7b62  ./t990/baby/info.json
+02fe632a408600b36ea9a5138b2149e8  ./t990/wealth/08.png
+818acf31319f0a4c4d9da4c69812cd8f  ./t990/wealth/full.png
+8d2f37b91d6152955dc3601915afc9ba  ./t990/wealth/info.json
+10e316f1db42cf1b3faeb9ba23ce40d6  ./t990_results.json
+9fbe7b70032fc31d5fdabb692c821fe9  ./wealth_19800.pdf
+cce10e4577557e1c9b5700ed5c1ce8b7  ./wealth_9900.pdf

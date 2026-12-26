@@ -1,0 +1,22 @@
+{
+ "name": "love_9900_s3_02",
+ "topic": "love",
+ "state_idx": 3,
+ "person": "조은별",
+ "tier": "9900",
+ "site_label": "결혼을 앞두고 있어요",
+ "pages": 33,
+ "expected": 33,
+ "sex": "f",
+ "age": 30,
+ "asks": 1,
+ "partner": "m",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 love_9900_s3_02.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 1.0
+}

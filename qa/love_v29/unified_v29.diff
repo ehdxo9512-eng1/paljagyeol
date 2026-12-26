@@ -1,0 +1,41 @@
+--- unified_v28 (61e81d00)
++++ unified_v29 (d9c0d446)
+@@ -17249,2 +17249,5 @@
+ 
++/* ===== deep_v25/love_pair.js (v29 · 클로드 2026-12-26 14:57 · md5 87e72a52335229aa3d0a0ff49b25688f) ===== */
++<love_pair.js 본문 203줄 생략 (md5 87e72a52335229aa3d0a0ff49b25688f)>
++
+ /* ===== deep_v25/answer.js ===== */
+@@ -18101,3 +18104,3 @@
+       '내가 가진 매력의 별':3,'지금 지나는 십 년':3,'2027년의 연애':3,'흔들리기 쉬운 때':3,
+-      '되는 인연과 안 되는 인연':3,
++      '되는 인연과 안 되는 인연':3,'둘이 편할 때와 부딪칠 때':3,
+       '용어 풀이':4
+@@ -18253,2 +18256,3 @@
+     var mps=MONTHS.make(topic, q, L);
++    if(lpPairOn(topic)) mps=LOVEPAIR.fix(mps);
+     for(var j=0;j<olds.length && j<mps.length;j++){
+@@ -18278,2 +18282,3 @@
+     var yps=YEARS.make(topic, q, L);
++    if(lpPairOn(topic)) yps=LOVEPAIR.fix(yps);
+     for(var k=0;k<olds.length && k<yps.length;k++){
+@@ -18340,2 +18345,3 @@
+       if(!pg) continue;   /* 위기 질문(crisis) → 옛 쪽 그대로 둔다 */
++      if(lpPairOn(topic)) pg=LOVEPAIR.fix(pg);   /* v29: 고민 답 문장도 짝 있는 상태 글로 */
+       var html=PAGE.html(q, pg, i+1, n);
+@@ -18470,3 +18476,6 @@
+     var res=(topic==='wealth'?WEALTH:topic==='love'?LOVE:topic==='relation'?RELATION:topic==='work'?WORK:BABY).make(q);
+-    var pages=res.pages||[], byK=deepItems(q, pages);
++    var pages=res.pages||[];
++    /* v29: 짝이 있는 연애(연애 중·결혼 앞·기혼) → 상태에 맞는 글(LOVEPAIR.fix)으로 바꾼 뒤 쪽 HTML 만든다 */
++    if(lpPairOn(topic)) pages=LOVEPAIR.fix(pages);
++    var byK=deepItems(q, pages);
+ 
+@@ -18892,2 +18901,7 @@
+   }
++  /* v29(클로드 14:57 love_pair.js 87e72a52): 짝이 있는 상태 = 연애 중·결혼 앞(dating) · 기혼(married) */
++  function lpPairOn(topic){
++    if(topic!=='love' || typeof LOVEPAIR==='undefined' || !LOVEPAIR.fix) return false;
++    var s=d25sit(); return s==='dating'||s==='married';
++  }
+ 

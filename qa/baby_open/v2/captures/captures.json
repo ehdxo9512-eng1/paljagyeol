@@ -1,0 +1,29 @@
+[
+ {
+  "file": "captures/capture_1_child_imagine_p06.png",
+  "page": 6,
+  "label": "상상으로 그린 아이 1",
+  "src": "baby_19800_09",
+  "w": 704,
+  "h": 1249,
+  "md5": "d2c77c75e1a6fbd8cb53a6418f2bc3bc"
+ },
+ {
+  "file": "captures/capture_2_samsin_p08.png",
+  "page": 8,
+  "label": "삼신할머니의 한마디",
+  "src": "baby_19800_09",
+  "w": 704,
+  "h": 1249,
+  "md5": "3130dad176df9b823fdd3b884002ecf1"
+ },
+ {
+  "file": "captures/extra_child_imagine2_p07.png",
+  "page": 7,
+  "label": "상상으로 그린 아이 2",
+  "src": "baby_19800_09",
+  "w": 704,
+  "h": 1249,
+  "md5": "ff66bfb665fa4e47596103c8d9be9455"
+ }
+]

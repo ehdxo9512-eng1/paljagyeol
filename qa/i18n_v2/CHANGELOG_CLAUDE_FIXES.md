@@ -141,5 +141,9 @@
 | `scripts/qa_v2.py` · `scripts/qa_tabs_v2.py` | Playwright 검수 스크립트 |
 | `qa/proto_qa_v2.json` · `qa/proto_qa_v2_tabs.json` | 검수 결과 |
 | `preview_390_{ko,ja,en}_v2.png` · `support_390_{ko,ja,en}_v2_*.png` | 캡처 |
-| `PAYPAL_SETUP_CHECKLIST.md` | PayPal Business (KR) 1단계 오픈 준비 체크리스트 |
+| `PAYPAL_SETUP_CHECKLIST.md` | PayPal Business (KR) 1단계 오픈 준비 체크리스트 (맨 위 🚀 바로 시작 4줄) |
+| `paypal_stub/paypal_config_example.env` | 환경변수 예시 (PAYPAL_MODE·CLIENT_ID·SECRET·WEBHOOK_ID·가격 매핑 JPY/USD) |
+| `paypal_stub/paypal_routes_stub.py` | PayPal REST v2 스텁 (create → capture → webhook 서명검증) + orders 마이그레이션 SQL 초안 |
+| `paypal_stub/PAYPAL_BUTTON_INTEGRATION_SPEC.md` | 버튼 연동 스펙 (disable-funding=paylater,applepay,googlepay… · enable-funding=card) |
+| `paypal_stub/README.md` | 스텁 목록·붙이는 순서 |
 | `sources/paypal_kr_merchant_fees_2026-05-28_ko.pdf`(.txt) | PayPal 한국 판매자 수수료 원본 |

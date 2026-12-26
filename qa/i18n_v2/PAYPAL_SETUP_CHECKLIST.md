@@ -1,5 +1,16 @@
 # 💳 PayPal Business (KR) 1단계 오픈 준비 체크리스트 — 팔자결 해외 결제
 
+## 🚀 바로 시작 — 형준님이 직접 하실 4줄 (계정만 열리면 피클 스텁으로 즉시 연결)
+
+1. **`paypal.com/kr` → 비즈니스(Business) 계정 · 국가 South Korea** — 사업자등록번호 `244-05-03811` · 대표 `인형준` · 상호 `팔자결 / Paljagyeol` · 사업자등록증·신분증 업로드 → **사업자 인증** 통과
+2. **한국 은행 계좌 연결(원화 출금)** — 예금주 `인형준` 계좌 등록, 받을 통화 **JPY · USD** 켜기
+3. **"디지털 상품 소액 결제 요율" 사전 승인 신청 + "사주·운세 디지털 PDF 판매 가능?" 서면 문의** (문안 §5) — 승인 시 **5.50% + ¥7/$0.05**
+4. ⛔ **Apple Pay · Google Pay · Pay Later 등 APM 은 절대 켜지 않기** — 표준 PayPal 결제 + 비회원 카드 결제만 (§2)
+
+> 계정이 열리면 🍌 피클이 `paypal_stub/`(환경변수 예시 · PayPal REST v2 스텁 · 버튼 연동 스펙 · SQL 초안)으로 바로 붙입니다 — **라이브 무변경** (아래 §1~§7).
+
+---
+
 > 작성 2026-12-27 KST · 피클 · **문서만 (가입·카드/계좌 등록·결제·라이브 코드 변경 0건)**
 > 기준: 형준님 08:03 KST 승인 「PayPal Business 1순위로 진행」
 > 사업자: **팔자결 · 대표 인형준 · 사업자등록번호 `244-05-03811` · 일반과세자 · 통신판매업 신고번호 `제2026-용인기흥-02112호`** · 경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오) · 문의 `ehdxo9518@gmail.com` · 전화 `0508-4804-5681`
@@ -8,13 +19,11 @@
 
 ---
 
-## 0. 한 줄 요약 — 형준님이 먼저 해 주실 것 (3줄)
+## 0. 이 문서 보는 법 (🚀 바로 시작은 맨 위 4줄)
 
-1. **🙋 PayPal Business (한국·사업자) 계정 만들기** — `paypal.com` → Business Account → 국가 **South Korea** · 사업자등록번호 `244-05-03811` · 대표 인형준 · 사업자등록증 업로드 · 이메일·휴대폰 인증.
-2. **🙋 사업자 인증 + 한국 은행 계좌 연결(원화 출금)** — 사업자 서류 심사 통과 후, 예금주 `인형준` 명의의 국내 은행 계좌를 출금 계좌로 등록.
-3. **🙋 "디지털 상품 소액 결제 요율" 사전 승인 신청 + 점술 판매 가능 여부 서면 문의** — 승인되면 수수료 **5.50% + ¥7/$0.05** 로 내려감. ⛔ **Apple Pay·Google Pay 등 APM 은 절대 켜지 않기** (§2).
-
-그다음(🍌)은 결제 버튼·JA/EN 상품 문구·환불 규정 링크·웹훅 설계·테스트 스크립트를 피클이 준비해 둡니다.
+- **🙋 형준님 직접**: §1 STEP 1~2 (계정 생성 → 사업자 인증 → 은행 계좌 → 소액결제 요율 신청·서면 문의 → APM OFF) + §3.3 가격 결정(¥150/$1 제외 여부)
+- **🍌 피클 준비 (계정 열리면 즉시 연결)**: `paypal_stub/` — `paypal_config_example.env` · `paypal_routes_stub.py` · `PAYPAL_BUTTON_INTEGRATION_SPEC.md` · 본 문서 §4(웹훅·orders 설계) · §6
+- ⛔ **절대 규칙 (§2)**: 표준 PayPal 결제 + 비회원 카드만 / Apple Pay·Google Pay·Pay Later 등 APM 전부 OFF
 
 ---
 
@@ -209,10 +218,12 @@ CREATE INDEX IF NOT EXISTS idx_orders_paypal_order ON orders(paypal_order_id);
 
 | 준비물 | 상태 | 위치 |
 |---|---|---|
-| JA/EN 상품·환불·사업자 정보 문안 (결제 버튼 하단 고지) | 초안 문장은 `CHANGELOG_CLAUDE_FIXES.md` #13(特商法) · 사이트 푸터 문구 그대로 사용 | 이 폴더 |
 | 홈 JA/EN 사본 v2 (결제 버튼 넣을 자리 확인용) | ✅ `prototype/index.html` |
-| 가격 매핑·Orders API 요청 JSON·웹훅 이벤트 목록 | ✅ 본 문서 §3–§4 |
-| 웹훅 검증(v1/notifications/verify-webhook-signature) 흐름 | ✅ 본 문서 §4.3 |
+| 환경변수 예시 (MODE·CLIENT_ID·SECRET·WEBHOOK_ID·가격 매핑 JPY/USD) | ✅ `paypal_stub/paypal_config_example.env` |
+| PayPal REST v2 스텁 (create → capture → webhook 서명 검증) + orders 마이그레이션 SQL | ✅ `paypal_stub/paypal_routes_stub.py` |
+| PayPal 버튼 연동 스펙 (disable-funding=paylater,applepay,googlepay… · enable-funding=card) | ✅ `paypal_stub/PAYPAL_BUTTON_INTEGRATION_SPEC.md` |
+| 가격 매핑·Orders API 요청 JSON·웹훅 이벤트 목록 | ✅ 본 문서 §3–§4 · 스텁 코드 |
+| 웹훅 검증(v1/notifications/verify-webhook-signature) 흐름 | ✅ 본 문서 §4.3 · 스텁 `verify_webhook` |
 | PayPal 샌드박스 E2E 스크립트(주문→승인→캡처→웹훅 시뮬) | ⏳ 계정/앱 생성 후 작성 (Client ID 필요) |
 | 실제 계정 가입·인증·은행계좌·APM 설정 | 🙋 형준님 (§1) |
 

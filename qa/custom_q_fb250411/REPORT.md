@@ -117,6 +117,11 @@
 - 롤백: `sudo bash /var/backups/paljagyeol/pre-night-p0-20261226/rollback.sh` (manifest 검증→서비스 stop→tar 복원→nginx test/reload→daemon-reload→start)
 - 이 실행 시점 라이브: topic_maker **f9339de9** · pdfgen **f60982ff** · latpeed **ceb73661** · config **3aa16be5** (우리 작업 무변경). `index.html` 은 별도 야간 P0 v2 배포로 c1bfa640 (이 작업과 무관).
 
-## Discord 보고
+## Discord 보고 (#머니마니머니 1583846102665404506)
 - M1 `1586400016946430003` (세트별 요약)
 - M2 `1586400019467083872` (상처 5·경제 3·CARE 8 + `qa_titles_table.md` 첨부)
+- M3 `1586405612814860420` (300 실패·기본답 원문)
+- M4 `1586405614597181595` (기본답 ②~⑤ + gate·회귀·백업·qa 커밋 + `REPORT.md` 첨부)
+
+## qa 커밋
+- **50a06e2** — `qa/custom_q_fb250411/` (REPORT.md · qa_titles_table.md · regression5.json · gate_summary.json)

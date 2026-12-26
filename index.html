@@ -7569,4 +7569,97 @@ if(typeof module!=='undefined')module.exports=WARM;
 <div id="pjToast" role="status" aria-live="polite"></div>
 <script src="mongsil_library.js?v=20270102c" defer></script>
 <!-- PjMongsil overlay end -->
-</body></html>
+<script id="evjs">
+(function(){
+ "use strict";
+ try{
+  var STEPS=["arrive","hq","hqr","price","pay_click"];
+  var ENTRIES=["ad","search","direct","unknown"];
+  var KEY="pj_evq_20261226_";
+  /* ?qa=1 이면 이 페이지 로드에서는 아무것도 보내지 않는다 */
+  var qa=false;
+  try{ qa=(new URLSearchParams(location.search||"")).get("qa")==="1"; }catch(e){ qa=/(?:^|[?&])qa=1(?:&|$)/.test(location.search||""); }
+  if(qa) return;
+  function entry(){
+   try{
+    var p=(window.PJEntry&&typeof window.PJEntry.payload==="function")?window.PJEntry.payload():null;
+    var e=p&&p.entry_channel?String(p.entry_channel):"";
+    return ENTRIES.indexOf(e)>=0?e:"unknown";
+   }catch(e){ return "unknown"; }
+  }
+  function seen(step){ try{ return sessionStorage.getItem(KEY+step)==="1"; }catch(e){ return false; } }
+  function send(step){
+   try{
+    /* 남기는 것: 단계 이름(s)·들어온 곳 구분(e)·판(v=live1)뿐. 이름·생일·시각·고른 주제·주소·쿠키·기기번호 없음 */
+    var url="/ev?s="+step+"&e="+entry()+"&v=live1";
+    if(typeof window.fetch==="function"){
+     var p=window.fetch(url,{method:"GET",mode:"no-cors",credentials:"omit",cache:"no-store",keepalive:true});
+     if(p&&typeof p.catch==="function") p.catch(function(){});
+     return;
+    }
+    var im=new Image(); im.src=url;
+   }catch(e){}
+  }
+  function fire(step){
+   try{
+    if(STEPS.indexOf(step)<0) return;
+    if(seen(step)) return;
+    try{ sessionStorage.setItem(KEY+step,"1"); }catch(e){}
+    send(step);
+   }catch(e){}
+  }
+  try{ window.PJEV=fire; }catch(e){}
+  /* ① arrive — 도착(이 페이지 로드) */
+  fire("arrive");
+  /* ② hq — 입력 시작: 화면에 보이는 입력 칸에 처음 값을 적음 · 또는 생년월일 칸에 처음 포커스
+     생년월일 칸: 첫 화면 #xy/#xm/#xd · 신년 #nyY/#nyM/#nyD · 오늘 #tdY/#tdM/#tdD · 꿈 #drY/#drM/#drD · 그분 생일 #xpy/#xpm/#xpd */
+  var BD={xy:1,xm:1,xd:1,nyY:1,nyM:1,nyD:1,tdY:1,tdM:1,tdD:1,drY:1,drM:1,drD:1,xpy:1,xpm:1,xpd:1};
+  document.addEventListener("input",function(ev){
+   try{
+    var t=ev.target; if(!t||!t.tagName) return;
+    var tag=t.tagName.toUpperCase();
+    if(tag==="INPUT"){ var ty=String(t.type||"text").toLowerCase(); if(ty!=="text"&&ty!=="search"&&ty!=="number"&&ty!=="tel"&&ty!=="email"&&ty!=="password"&&ty!=="url") return; }
+    else if(tag!=="TEXTAREA") return;
+    if(!t.getClientRects||!t.getClientRects().length) return;
+    if(String(t.value||"").trim()==="") return;
+    fire("hq");
+   }catch(e){}
+  },true);
+  document.addEventListener("focusin",function(ev){
+   try{ var t=ev.target; if(t&&t.id&&BD[t.id]===1) fire("hq"); }catch(e){}
+  },true);
+  /* ③ hqr — 무료 결과 봄: 라이브 결과 영역이 나타남 (#result 표시 · 신년 #nyRes · 오늘 #tdRes · 꿈 #drRes) */
+  var hit=function(){
+   try{
+    var r=document.getElementById("result");
+    if(r&&!r.hidden&&r.getClientRects().length){ fire("hqr"); return; }
+    if(document.querySelector("#nyRes,#tdRes,#drRes")) fire("hqr");
+   }catch(e){}
+  };
+  hit();
+  try{ new MutationObserver(hit).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden"]}); }catch(e){}
+  /* ④ price — 가격 봄: 결제 버튼(#buy · #nyBuy)이 화면에 50% 이상 들어오면 */
+  try{
+   if(typeof IntersectionObserver==="function"){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(x){ try{ if(x.isIntersecting&&x.intersectionRatio>=0.5) fire("price"); }catch(e){} }); },{threshold:[0.5]});
+    var watch=function(){
+     try{ [].forEach.call(document.querySelectorAll("#buy,#nyBuy"),function(b){ if(b.__pjEvSeen) return; b.__pjEvSeen=1; io.observe(b); }); }catch(e){}
+    };
+    watch();
+    try{ new MutationObserver(watch).observe(document.body,{childList:true,subtree:true}); }catch(e){}
+   }
+  }catch(e){}
+  /* ⑤ pay_click — 결제 누름: #buy · #nyBuy 클릭(캡처 단계 — 페이지의 클릭 가로채기보다 먼저) */
+  window.addEventListener("click",function(ev){
+   try{
+    var t=ev.target;
+    var b=(t&&t.closest)?t.closest("#buy,#nyBuy"):null;
+    if(!b) return;
+    if(b.id==="buy"&&(b.disabled||!b.getAttribute("data-url"))) return;
+    if(!b.getAttribute("data-url")) return;
+    fire("pay_click");
+   }catch(e){}
+  },true);
+ }catch(e){}
+})();
+</script></body></html>

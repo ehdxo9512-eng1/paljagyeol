@@ -1,0 +1,1607 @@
+# -*- coding: utf-8 -*-
+"""래피드(Latpeed) 결제 완료 웹훅 파서·검증 (2026-12-23).
+
+- 비밀 토큰 검증(hmac.compare_digest) — URL ?secret=... (또는 X-Latpeed-Secret 헤더)
+- payment.forms[] 방어적 평탄화(여러 스키마 허용: question/answer, title/value, dict, "질문: 답변" 문자열)
+- 한국어 자연어 설문 응답 → 팔자결 주문 필드 정규화(생년월일·시각·도시·성별·갈래·고민·이메일)
+- 페이로드의 amount / 상품명 / 설문 '갈래' 답으로 4개 상품 구분
+- 개인정보(이름·이메일·전화번호·생년월일·답변)는 예외 메시지·로그·응답에 절대 싣지 않는다.
+
+호출: app.py 의 POST /api/latpeed/webhook
+"""
+import hashlib
+import hmac
+import json
+import re
+import secrets
+import sqlite3
+import unicodedata
+from datetime import date, datetime, timedelta, timezone
+
+from . import alerts, config, db
+
+
+class PermanentError(ValueError):
+    """고객이 고칠 수 없는 페이로드 문제(재시도해도 같음). message에는 개인정보를 넣지 않는다."""
+
+    def __init__(self, code: str, http_status: int = 422):
+        super().__init__(code)
+        self.code = code
+        self.http_status = http_status
+
+
+# ---------------------------------------------------------------------------
+# 상품 구분
+# ---------------------------------------------------------------------------
+PRODUCT_PRICE = {
+    "newyear_990": 2990, "topic_990": 990, "topic_9900": 9900, "topic_19800": 19800,
+}
+# 2026-12-25 ny2990: 2027 신년 결 990원 → 2,990원 인상.
+#   전환 전 래피드 설문으로 들어온 990원 신년 결제의 재전송·미리보기 호환용으로만 990원을 허용한다.
+#   풀이 번호(초안) 경로(_order_from_draft)는 정가만 허용한다.
+LEGACY_PRODUCT_PRICE = {"newyear_990": (990,)}
+
+
+def price_matches(product_id: str, amount: int) -> bool:
+    """상품 가격 일치 여부 — 정가 또는 전환 전(legacy) 가격."""
+    if PRODUCT_PRICE.get(product_id) == amount:
+        return True
+    return amount in LEGACY_PRODUCT_PRICE.get(product_id, ())
+
+# topic_maker_v2.html·무료 화면(pages-repo/index.html)의 CITY 목록(73곳)과 같은 순서·같은 이름
+CITY_NAMES = [
+    "서울", "인천", "대전", "광주", "대구", "부산", "강릉", "제주", "도쿄", "베이징",
+    "상하이", "홍콩", "타이베이", "하노이", "호찌민", "방콕", "마닐라", "싱가포르", "자카르타", "뭄바이",
+    "델리", "두바이", "모스크바", "이스탄불", "베를린", "파리", "마드리드", "런던", "라고스", "요하네스버그",
+    "상파울루", "멕시코시티", "뉴욕", "토론토", "시카고", "댈러스", "덴버", "로스앤젤레스", "밴쿠버", "호놀룰루",
+    "시드니", "오클랜드", "수원", "성남", "고양", "파주", "의정부", "남양주", "부천", "용인",
+    "안산", "평택", "춘천", "원주", "속초", "청주", "충주", "천안", "서산", "세종",
+    "전주", "군산", "목포", "여수", "순천", "구미", "안동", "포항", "경주", "울산",
+    "창원", "진주", "거제",
+]
+CITY_ALIASES = {
+    # 광역시·도 명칭 → 가까운 73개 도시 (2026-12-23 city73)
+    "서울특별시": "서울", "서울시": "서울", "부산광역시": "부산", "부산시": "부산",
+    "대구광역시": "대구", "대구시": "대구", "인천광역시": "인천", "인천시": "인천",
+    "광주광역시": "광주", "광주시": "광주", "대전광역시": "대전", "대전시": "대전",
+    "울산광역시": "울산", "울산시": "울산", "세종특별자치시": "세종", "세종시": "세종",
+    "제주특별자치도": "제주", "제주도": "제주", "제주시": "제주", "서귀포": "제주", "서귀포시": "제주",
+    "강원특별자치도": "춘천", "강원도": "춘천",
+    "동해": "강릉", "삼척": "강릉", "평창": "강릉", "정선": "강릉", "양양": "강릉",
+    "태백": "춘천", "영월": "춘천", "홍천": "춘천", "횡성": "춘천", "철원": "춘천",
+    "화천": "춘천", "양구": "춘천", "인제": "춘천",
+    "경기도": "서울",
+    "안양": "서울", "화성": "서울", "시흥": "서울", "김포": "서울", "하남": "서울",
+    "광명": "서울", "군포": "서울", "오산": "서울", "이천": "서울", "안성": "서울",
+    "포천": "서울", "양주": "서울", "구리": "서울", "과천": "서울", "여주": "서울",
+    "동두천": "서울", "가평": "서울", "양평": "서울", "연천": "서울", "의왕": "서울",
+    "충청북도": "청주", "충북": "청주", "제천": "청주", "음성": "청주", "진천": "청주",
+    "괴산": "청주", "증평": "청주", "옥천": "청주", "영동": "청주", "보은": "청주",
+    "충청남도": "천안", "충남": "천안", "아산": "천안", "공주": "천안", "논산": "천안",
+    "계룡": "천안", "당진": "천안", "보령": "천안", "부여": "천안", "서천": "천안",
+    "청양": "천안", "홍성": "천안", "예산": "천안", "태안": "천안", "금산": "천안",
+    "전라북도": "전주", "전북": "전주", "익산": "전주", "정읍": "전주", "남원": "전주",
+    "김제": "전주", "완주": "전주", "진안": "전주", "무주": "전주", "장수": "전주",
+    "임실": "전주", "순창": "전주", "고창": "전주", "부안": "전주",
+    "전라남도": "순천", "전남": "순천", "나주": "순천", "광양": "순천", "담양": "순천",
+    "곡성": "순천", "구례": "순천", "고흥": "순천", "보성": "순천", "화순": "순천",
+    "장흥": "순천", "강진": "순천", "영광": "순천", "장성": "순천",
+    "무안": "목포", "함평": "목포", "영암": "목포", "해남": "목포", "진도": "목포",
+    "신안": "목포", "완도": "목포",
+    "경상북도": "안동", "경북": "안동", "김천": "구미", "영주": "안동", "영천": "안동",
+    "상주": "안동", "문경": "안동", "경산": "안동", "군위": "안동", "의성": "안동",
+    "청송": "안동", "영양": "안동", "영덕": "안동", "청도": "안동", "고령": "안동",
+    "성주": "안동", "칠곡": "안동", "예천": "안동", "봉화": "안동", "울진": "안동", "울릉": "안동",
+    "경상남도": "창원", "경남": "창원", "양산": "창원", "김해": "창원", "통영": "창원",
+    "사천": "진주", "남해": "진주", "하동": "진주", "산청": "진주", "거창": "창원",
+    "함양": "창원", "합천": "창원", "창녕": "창원", "밀양": "창원", "의령": "창원", "함안": "창원",
+    # 영문 별칭 (73개 도시)
+    "seoul": "서울", "busan": "부산", "incheon": "인천", "daegu": "대구",
+    "daejeon": "대전", "gwangju": "광주", "jeju": "제주", "tokyo": "도쿄",
+    "osaka": "도쿄", "beijing": "베이징", "shanghai": "상하이", "hongkong": "홍콩",
+    "hong kong": "홍콩", "taipei": "타이베이", "hanoi": "하노이", "hochiminh": "호찌민",
+    "ho chi minh": "호찌민", "bangkok": "방콕", "manila": "마닐라", "singapore": "싱가포르",
+    "jakarta": "자카르타", "mumbai": "뭄바이", "delhi": "델리", "dubai": "두바이",
+    "moscow": "모스크바", "istanbul": "이스탄불", "berlin": "베를린", "paris": "파리",
+    "madrid": "마드리드", "london": "런던", "lagos": "라고스", "johannesburg": "요하네스버그",
+    "saopaulo": "상파울루", "sao paulo": "상파울루", "mexicocity": "멕시코시티",
+    "mexico city": "멕시코시티", "newyork": "뉴욕", "new york": "뉴욕", "toronto": "토론토",
+    "chicago": "시카고", "dallas": "댈러스", "denver": "덴버", "losangeles": "로스앤젤레스",
+    "los angeles": "로스앤젤레스", "vancouver": "밴쿠버", "honolulu": "호놀룰루",
+    "sydney": "시드니", "auckland": "오클랜드",
+    "suwon": "수원", "seongnam": "성남", "goyang": "고양", "paju": "파주",
+    "uijeongbu": "의정부", "namyangju": "남양주", "bucheon": "부천", "yongin": "용인",
+    "ansan": "안산", "pyeongtaek": "평택", "chuncheon": "춘천", "wonju": "원주",
+    "sokcho": "속초", "cheongju": "청주", "chungju": "충주", "cheonan": "천안",
+    "seosan": "서산", "sejong": "세종", "jeonju": "전주", "gunsan": "군산",
+    "mokpo": "목포", "yeosu": "여수", "suncheon": "순천", "gumi": "구미",
+    "andong": "안동", "pohang": "포항", "gyeongju": "경주", "ulsan": "울산",
+    "changwon": "창원", "jinju": "진주", "geoje": "거제",
+}
+
+# topic_maker_v2.html '많이 하는 질문'(TOP[t].q) — 19,800원이 3문항 구성을 지키도록 빈 자리를 채운다
+SUGGESTED = {
+    "love": ["제 인연은 언제쯤 나타나나요?", "지금 만나는 사람과 결혼까지 갈 수 있을까요?",
+             "이 사람과 오래 갈까요?", "먼저 연락해도 괜찮을까요?"],
+    "work": ["올해 안에 합격 소식이 있을까요?", "지금 회사를 옮겨도 될까요?",
+             "저에게 맞는 일은 뭔가요?", "연봉 이야기는 언제 꺼내면 좋을까요?"],
+    "baby": ["아이 기운이 가장 강한 때는 언제인가요?", "시험관을 준비하는데 마음이 편한 달이 있을까요?",
+             "출산 준비는 언제부터 할까요?", "아이와 나는 어떤 결일까요?"],
+    "wealth": ["모으기 좋은 때가 궁금해요", "부업을 시작해도 될까요", "돈이 자꾸 새요", "큰 지출 앞두고 고민돼요"],
+    "relation": ["도와줄 사람은 언제 나타날까요", "가족과 자꾸 부딪혀요",
+                 "동료와 잘 지내려면 어떻게 할까요?", "멀어진 친구와 다시 가까워질까요"],
+}
+
+_EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+
+# 한국 음력 1921~2025 (topic_maker_v2.html 의 LT 테이블과 같은 값 · 7자/년: 설날 오프셋 2자 · 윤달(16진) 1자 · 월별 길이 4자)
+_LUNAR_TABLE = (
+    "3801a4b275364b46016a93501ad423436b543012b6320195b222293740014972962c964701e4a3601ea52552da944015b534012b62"
+    "3332ae410192e307392d4901c953801d4a2663b4a4501b69350156d254255b430125d320192d212392b4001a952873a954701b4a"
+    "3601b552652ad544014db340125b2333257420152b308352b490169538016aa27635aa4501ab535014b624434ae4301a57320152"
+    "72132d263901d952972d55470156a36019ad265295d45014ae3301a4e2243a4d4101d253083aa94801b543701d6a27632da460195"
+    "b350149b244349b4301a4b32a364b50016a539016d428636b548012b6360195b26529374501497340164b2232d4a4001ea53082d"
+    "a949015ad38012b6275326e460192e3501c962343c954201d4a3101da52122b55390156c287355b480125d370192d255392b4401"
+    "a953301b4a223374a4001b553092ab549014ba3801a5b2752a57460152b3501a95244369542016aa3101ad52122ab540014b6286"
+    "34ae"
+)
+
+# 흔한 무료 메일 도메인 — 오타(예: gamil.com · naver.con)를 찾아 자동 발송을 막는다
+_KNOWN_MAIL_DOMAINS = (
+    "gmail.com", "naver.com", "daum.net", "hanmail.net", "nate.com", "kakao.com", "icloud.com", "me.com",
+    "mac.com", "outlook.com", "hotmail.com", "live.com", "msn.com", "yahoo.com", "mail.com", "proton.me",
+    "protonmail.com", "gmx.com", "aol.com", "lycos.co.kr", "korea.com", "dreamwiz.com", "empal.com",
+    "chol.com", "freechal.com", "hanafos.com", "orgio.net", "hanmir.com", "kornet.net", "yahoo.co.kr",
+    "hotmail.co.kr", "outlook.kr", "qq.com", "163.com", "foxmail.com",
+)
+
+
+# ---------------------------------------------------------------------------
+# 비밀 토큰
+# ---------------------------------------------------------------------------
+def verify_secret(expected: str, provided: str) -> bool:
+    """상수시간 비교(hmac.compare_digest). 둘 다 utf-8 바이트로 비교한다."""
+    if not expected or not provided:
+        return False
+    try:
+        return hmac.compare_digest(str(expected).encode("utf-8"), str(provided).encode("utf-8"))
+    except Exception:
+        return False
+
+
+# ---------------------------------------------------------------------------
+# forms 방어적 평탄화
+# ---------------------------------------------------------------------------
+_Q_KEYS = ("question", "title", "label", "prompt", "field", "name", "key", "q", "text")
+_A_KEYS = ("answer", "value", "response", "content", "reply", "selected", "result", "input", "a")
+_WRAP_KEYS = ("forms", "items", "fields", "questions", "list", "answers", "additionalInfo", "additional_info", "data")
+
+
+def _s(v) -> str:
+    """어떤 값이든 사람이 읽는 문자열로. 리스트는 쉼표로 잇는다."""
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "예" if v else "아니오"
+    if isinstance(v, (list, tuple)):
+        parts = [_s(x) for x in v]
+        return ", ".join(p for p in parts if p)
+    if isinstance(v, dict):
+        for k in _A_KEYS + ("text", "label", "name"):
+            if k in v and v[k] not in (None, ""):
+                return _s(v[k])
+        return ""
+    s = unicodedata.normalize("NFKC", str(v)).replace("\u00a0", " ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _norm_q(q: str) -> str:
+    s = _s(q)
+    s = re.sub(r"^\s*(?:[0-9]{1,2}\s*[.)\]]|[①-⑳]|[-*•])\s*", "", s)
+    return s.strip()
+
+
+def _answer_from(entry: dict):
+    """entry dict에서 답을 찾는다. 질문 키와 같은 키('text')는 답으로 쓰지 않는다."""
+    # 가장 흔한 쌍: question/answer, title/value
+    for qk in ("question", "title", "label", "prompt", "field", "name", "key", "q"):
+        for ak in _A_KEYS:
+            if qk in entry and ak in entry:
+                return entry.get(ak)
+    for ak in _A_KEYS:
+        if ak in entry:
+            return entry.get(ak)
+    if "text" in entry:
+        return entry.get("text")
+    return None
+
+
+def _question_from(entry: dict):
+    for qk in _Q_KEYS:
+        if qk in entry and entry[qk] not in (None, ""):
+            q = entry[qk]
+            if isinstance(q, dict):
+                for kk in ("title", "label", "question", "text", "name"):
+                    if q.get(kk):
+                        return q[kk]
+            else:
+                return q
+    return None
+
+
+def flatten_forms(forms) -> list:
+    """forms(배열/딕셔너리/문자열) → [(질문, 답변), ...]. 알 수 없는 모양은 조용히 건너뛴다."""
+    out = []
+
+    def add(q, a):
+        qq = _norm_q(q)
+        if qq:
+            out.append((qq, _s(a)))
+
+    def walk(node, depth=0):
+        if depth > 4 or node is None:
+            return
+        if isinstance(node, dict):
+            # 래퍼 객체({"forms": [...]} 등)
+            if _question_from(node) is None:
+                for wk in _WRAP_KEYS:
+                    if wk in node and isinstance(node[wk], (list, dict)):
+                        walk(node[wk], depth + 1)
+                        return
+            q = _question_from(node)
+            a = _answer_from(node)
+            if q is not None:
+                add(q, a)
+            elif node and all(not isinstance(v, (list, dict)) for v in node.values()):
+                # {"질문": "답"} 형태의 평면 딕셔너리
+                for k, v in node.items():
+                    add(k, v)
+            else:
+                for v in node.values():
+                    if isinstance(v, (list, dict)):
+                        walk(v, depth + 1)
+        elif isinstance(node, (list, tuple)):
+            if len(node) == 2 and not isinstance(node[0], (list, dict)) and not isinstance(node[1], (dict, list)):
+                add(node[0], node[1])
+                return
+            for item in node:
+                walk(item, depth + 1)
+        elif isinstance(node, str):
+            t = node.strip()
+            if not t:
+                return
+            # "질문: 답" — 질문 안에 '예: 2000년...' 같은 콜론이 있을 수 있어
+            # 콜론 뒤에 공백이 있는 마지막 지점(없으면 마지막 콜론)을 구분자로 본다.
+            seps = list(re.finditer(r"[:：]\s*", t))
+            if seps:
+                spaced = [x for x in seps if len(x.group(0)) > 1]
+                sep = spaced[-1] if spaced else seps[-1]
+                add(t[:sep.start()], t[sep.end():])
+
+    walk(forms)
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 설문 항목 분류
+# ---------------------------------------------------------------------------
+def classify_fields(pairs: list) -> dict:
+    f = {
+        "name": None, "birth_raw": None, "time_raw": None, "city_raw": None,
+        "gender_raw": None, "topic_raw": None, "status_raw": None,
+        "worries": [], "email_raw": None, "unknown_questions": [],
+        "_has_topic_question": False, "_has_worry_question": False,
+    }
+    for q, a in pairs:
+        qq = re.sub(r"\s+", "", q)
+        if "이메일" in qq or "메일주소" in qq or ("메일" in qq and "받" in qq):
+            if f["email_raw"] is None and a:
+                f["email_raw"] = a
+        elif "생년월일" in qq or "출생일" in qq or ("생년" in qq and "월" in qq) or "생일" in qq:
+            if f["birth_raw"] is None and a:
+                f["birth_raw"] = a
+        elif any(k in qq for k in ("태어난시각", "태어난시간", "출생시각", "출생시간", "태어난때")) or ("시각" in qq):
+            if f["time_raw"] is None and a:
+                f["time_raw"] = a
+        elif any(k in qq for k in ("출생도시", "태어난도시", "태어난곳", "출생지", "도시", "출생한곳")):
+            if f["city_raw"] is None and a:
+                f["city_raw"] = a
+        elif "성별" in qq:
+            if f["gender_raw"] is None and a:
+                f["gender_raw"] = a
+        elif any(k in qq for k in ("갈래", "주제", "분야", "카테고리")):
+            f["_has_topic_question"] = True
+            if f["topic_raw"] is None and a:
+                f["topic_raw"] = a
+        elif any(k in qq for k in ("상황", "주수", "임신주")):
+            if f["status_raw"] is None and a:
+                f["status_raw"] = a
+        elif any(k in qq for k in ("고민", "질문", "궁금")):
+            f["_has_worry_question"] = True
+            if a:
+                f["worries"].append(a)
+        elif any(k in qq for k in ("이름", "닉네임")):
+            if f["name"] is None and a:
+                f["name"] = a
+        else:
+            f["unknown_questions"].append(qq[:30])
+    # 같은 질문이 여러 번 온 경우(중복 래핑) 빈 꼬리를 정리
+    f["worries"] = [w for w in f["worries"] if w and w not in ("-",)]
+    return f
+
+
+# ---------------------------------------------------------------------------
+# 값 파싱
+# ---------------------------------------------------------------------------
+_NONLEAP_RE = re.compile(r"윤달\s*(?:아니|아님|아닌|없|해당\s*없|no|x|X)|평달")
+_LEAP_MARK_RE = re.compile(r"윤달|윤\s*(?=\d|[년월.\-/]|$)|(?:^|[\s(,])윤(?:[\s),.]|$)")
+
+
+def _calendar_flags(text: str):
+    """'양력/음력·윤달' 표기 → (calendar, leap). '윤달'·'윤8월'은 음력에만 있는 말이라 음력으로 본다."""
+    low = _s(text).lower()
+    i_sol, i_lun = low.find("양력"), low.find("음력")
+    has_leap_word = bool(re.search(r"윤달|윤\s*\d+\s*월|윤\s*\d", low))
+    if i_lun >= 0 and (i_sol < 0 or i_lun < i_sol):
+        cal = "lunar"
+    elif has_leap_word and i_sol < 0:
+        cal = "lunar"
+    else:
+        cal = "solar"
+    if cal == "lunar":
+        if _NONLEAP_RE.search(low):
+            leap = False
+        elif _LEAP_MARK_RE.search(low):
+            leap = True
+        else:
+            leap = False
+    else:
+        leap = False
+    return cal, leap
+
+
+def _lunar_year_info(y: int):
+    """1921~2025 음력 연도 정보: 윤달 월(없으면 0)과 월별 길이 비트(30일=1, 29일=0)."""
+    if y < 1921 or y > 2025:
+        return None
+    e = _LUNAR_TABLE[(y - 1921) * 7:(y - 1921) * 7 + 7]
+    if len(e) < 7:
+        return None
+    lp = int(e[2], 16)
+    bits = bin(int(e[3:], 16))[2:][1:]
+    return {"leap_month": lp, "bits": bits}
+
+
+def check_lunar_date(y: int, m: int, d: int, leap: bool) -> None:
+    """음력 날짜가 실제로 있는 날인지 검증한다(없으면 PermanentError)."""
+    info = _lunar_year_info(y)
+    if info is None:
+        raise PermanentError("BIRTH_LUNAR_OUT_OF_RANGE")
+    lp = info["leap_month"]
+    if leap and lp != m:
+        raise PermanentError("BIRTH_LUNAR_LEAP_INVALID")
+    k = m - 1 + (1 if (leap or (lp and m > lp)) else 0)
+    bits = info["bits"]
+    if k < 0 or k >= len(bits):
+        raise PermanentError("BIRTH_LUNAR_DATE_INVALID")
+    maxd = 30 if bits[k] == "1" else 29
+    if not (1 <= d <= maxd):
+        raise PermanentError("BIRTH_LUNAR_DATE_INVALID")
+
+
+def validate_birth(birth: dict, text=None) -> None:
+    """해석된 생년월일이 실제 달력에 있는 날인지 확인한다(음력·윤달). 자동 발송 전에 호출.
+
+    - 그 해에 없는 윤달(예: 1995년 윤5월) → BIRTH_LUNAR_LEAP_INVALID
+    - 그 해의 윤달과 같은 달인데 윤달/평달 표기가 없는 경우(예: '음력 1995년 8월 3일') → BIRTH_LUNAR_LEAP_AMBIGUOUS
+    - 음력은 2025년까지만 계산된다(제작기와 같은 표) → BIRTH_LUNAR_OUT_OF_RANGE
+    """
+    if not birth or birth.get("calendar") != "lunar":
+        return
+    check_lunar_date(int(birth["y"]), int(birth["m"]), int(birth["d"]), bool(birth.get("leap")))
+    if not birth.get("leap"):
+        info = _lunar_year_info(int(birth["y"]))
+        t = _s(text) if text is not None else ""
+        if info and info["leap_month"] == int(birth["m"]) and "윤" not in t and not _NONLEAP_RE.search(t):
+            raise PermanentError("BIRTH_LUNAR_LEAP_AMBIGUOUS")
+
+
+def parse_birth_text(text):
+    """'1997년 9월 5일 양력' / '음력 1990.1.15 윤달' / '1997-09-05' / '95년 5월 15일' / '950515' → birth dict."""
+    t = _s(text)
+    if not t:
+        raise PermanentError("BIRTH_MISSING")
+    cal, leap = _calendar_flags(t)
+
+    _lw = r"(?:평달\s*|윤달\s*|윤\s*)?"   # 월 앞에 붙은 윤달 표기(윤8월·평달 8월)
+    nums = None
+    for pat in (
+        r"(?<!\d)(19\d{2}|20\d{2})\s*년\s*" + _lw + r"(\d{1,2})\s*월\s*" + _lw + r"(\d{1,2})\s*일?",
+        r"(?<!\d)(19\d{2}|20\d{2})\s*[.\-/]\s*" + _lw + r"(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d)",
+        r"(?<!\d)(19\d{2}|20\d{2})\s*(\d{2})\s*(\d{2})(?!\d)",
+        r"(?<!\d)(\d{2})\s*년\s*" + _lw + r"(\d{1,2})\s*월\s*" + _lw + r"(\d{1,2})\s*일?",
+        r"(?<!\d)(\d{2})\s*[.\-/]\s*" + _lw + r"(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d)",
+        r"(?<!\d)(\d{2})(\d{2})(\d{2})(?!\d)",
+    ):
+        m = re.search(pat, t)
+        if m:
+            y, mo, d = m.group(1), m.group(2), m.group(3)
+            y = int(y)
+            if len(str(y)) == 2 or y < 100:
+                y = 1900 + y if y > 30 else 2000 + y
+            nums = (int(y), int(mo), int(d))
+            break
+    if not nums:
+        raise PermanentError("BIRTH_UNPARSEABLE")
+    y, m, d = nums
+    if not (1921 <= y <= 2026) or not (1 <= m <= 12):
+        raise PermanentError("BIRTH_OUT_OF_RANGE")
+    if cal == "solar":
+        try:
+            date(y, m, d)
+        except ValueError:
+            raise PermanentError("BIRTH_INVALID_DATE")
+    else:
+        if not (1 <= d <= 30):
+            raise PermanentError("BIRTH_INVALID_DATE")
+    return {"calendar": cal, "y": y, "m": m, "d": d, "leap": bool(leap)}
+
+
+_AMPM_WORD_RE = re.compile(r"(오전|오후|아침|점심|낮|저녁|밤|새벽|am|pm)", re.I)
+_APPROX_END_RE = re.compile(r"(쯤|즈음|무렵|가량|경|반)\s*(?:에|쯤)?\s*[.。!]?\s*$")
+_UNKNOWN_TIME_RE = re.compile(r"(모름|모른|몰라|모르겠|미상|미확인|없음|없어요|없다|기억\s*안|unknown|^[-?？.]+$)", re.I)
+
+
+def _apply_ampm(ampm: str, hh: int):
+    """(오전/오후 표기, 시) → 24시간 시. 해석이 모호하면 None."""
+    a = (ampm or "").lower()
+    if not a:
+        return hh
+    if a in ("오후", "pm"):
+        if hh == 12:
+            return 12
+        return hh + 12 if 1 <= hh <= 11 else None
+    if a in ("오전", "am"):
+        return 0 if hh == 12 else (hh if 0 <= hh <= 11 else None)
+    if a == "아침":
+        return hh if 0 <= hh <= 11 else None
+    if a == "새벽":
+        # 새벽 12시 = 자정 00:00 · 새벽 1시 = 01:00
+        return 0 if hh == 12 else (hh if 0 <= hh <= 11 else None)
+    if a == "낮":
+        if hh == 12:
+            return 12
+        return hh + 12 if 1 <= hh <= 11 else None
+    if a == "밤":
+        # 밤 12시 = 자정 00:00 · 밤 1~4시 = 새벽 01~04시 · 밤 5시는 애매 → None · 밤 6~11시 = 18~23시
+        if hh == 12:
+            return 0
+        if 1 <= hh <= 4:
+            return hh
+        if 6 <= hh <= 11:
+            return hh + 12
+        return None
+    if a == "저녁":
+        # 저녁 6~11시 = 18~23시 · 저녁 12시 = 00:00 · 저녁 1~5시는 애매 → None
+        if hh == 12:
+            return 0
+        if 6 <= hh <= 11:
+            return hh + 12
+        return None
+    if a == "점심":
+        if hh == 12:
+            return 12
+        return hh + 12 if 1 <= hh <= 3 else None
+    return None
+
+
+def parse_time_text(text):
+    """'오후 1시 50분' → ('13:50', False) · '모름' → (None, True). 해석 실패·모호도 (None, True)."""
+    t = _s(text)
+    if not t or _UNKNOWN_TIME_RE.search(t):
+        return None, True
+    m = re.search(r"(?:(오전|오후|아침|점심|저녁|밤|새벽|낮|am|pm)\s*)?(\d{1,2})\s*:\s*(\d{1,2})", t, re.I)
+    ampm = None
+    if m:
+        ampm, hh, mm = (m.group(1) or "").lower(), int(m.group(2)), int(m.group(3))
+    else:
+        m = re.search(r"(?:(오전|오후|아침|점심|저녁|밤|새벽|낮|am|pm)\s*)?(\d{1,2})\s*시(?:\s*(반|\d{1,2})\s*분?)?", t, re.I)
+        if not m:
+            return None, True
+        ampm = (m.group(1) or "").lower()
+        hh = int(m.group(2))
+        tail = m.group(3)
+        if tail == "반":
+            mm = 30
+        elif tail:
+            mm = int(tail)
+        else:
+            mm = 0
+    hh = _apply_ampm(ampm, hh)
+    if hh is None or not (0 <= hh <= 23 and 0 <= mm <= 59):
+        return None, True
+    return f"{hh:02d}:{mm:02d}", False
+
+
+def _near_hour_pillar_boundary(hhmm: str, margin: int = 15) -> bool:
+    """시주(時柱)가 바뀌는 홀수시 정각(01:00·03:00·…·23:00)에서 margin분 안쪽인가."""
+    try:
+        total = int(hhmm[:2]) * 60 + int(hhmm[3:])
+    except Exception:
+        return False
+    for b in range(1, 24, 2):
+        d = abs(total - b * 60)
+        d = min(d, 1440 - d)
+        if d <= margin:
+            return True
+    return False
+
+
+def time_ambiguity(text, time_val) -> str:
+    """해석된 시각이 시주를 확정하기에 모호한지 판정한다(모호하면 코드, 아니면 None)."""
+    if not time_val:
+        return None
+    t = _s(text)
+    if _APPROX_END_RE.search(t) and _near_hour_pillar_boundary(time_val):
+        return "TIME_APPROX_AT_BOUNDARY"
+    if not _AMPM_WORD_RE.search(t):
+        hh = int(time_val[:2])
+        raw_hour = re.search(r"(?<!\d)(\d{1,2})\s*(?:시|:)", t)
+        htok = raw_hour.group(1) if raw_hour else ""
+        if 1 <= hh <= 12 and not (len(htok) == 2 and htok.startswith("0")):
+            return "TIME_AMBIGUOUS_AMPM"
+    return None
+
+
+def _damerau1(a: str, b: str) -> bool:
+    """편집거리(인접 글자 자리바꿈 포함) 1 이하인가."""
+    if a == b:
+        return True
+    la, lb = len(a), len(b)
+    if abs(la - lb) > 1:
+        return False
+    if la == lb:
+        diff = [i for i in range(la) if a[i] != b[i]]
+        if len(diff) == 1:
+            return True
+        if len(diff) == 2 and diff[1] == diff[0] + 1 and a[diff[0]] == b[diff[1]] and a[diff[1]] == b[diff[0]]:
+            return True
+        return False
+    if la > lb:
+        a, b = b, a
+    i = j = 0
+    used = False
+    while i < len(a) and j < len(b):
+        if a[i] == b[j]:
+            i += 1
+            j += 1
+        elif used:
+            return False
+        else:
+            used = True
+            j += 1
+    return True
+
+
+def detect_email_typo(email):
+    """흔한 메일 도메인과 한 글자 차이(예: gamil.com · gmial.com · naver.con)면 그 도메인을 돌려준다."""
+    e = _s(email).lower()
+    if "@" not in e:
+        return None
+    domain = e.rsplit("@", 1)[1]
+    if not domain or domain in _KNOWN_MAIL_DOMAINS:
+        return None
+    for k in _KNOWN_MAIL_DOMAINS:
+        if _damerau1(domain, k):
+            return k
+    return None
+
+
+def parse_gender_text(text):
+    t = re.sub(r"\s+", "", _s(text)).lower()
+    if not t:
+        return None
+    if t in ("m", "male") or any(k in t for k in ("남성", "남자", "아들", "아드님")) or t == "남":
+        return "male"
+    if t in ("f", "female") or any(k in t for k in ("여성", "여자", "딸", "따님")) or t == "여":
+        return "female"
+    if "남" in t:
+        return "male"
+    if "여" in t:
+        return "female"
+    return None
+
+
+_EXACT_TOPIC = {
+    "연애": "love", "연애결혼": "love", "연애·결혼": "love", "사랑": "love", "love": "love",
+    "일": "work", "일이직": "work", "일·이직": "work", "이직": "work", "취업": "work", "work": "work",
+    "임신": "baby", "임신아기": "baby", "임신·아기": "baby", "아기": "baby", "baby": "baby",
+    "재물": "wealth", "재물돈길": "wealth", "재물·돈길": "wealth", "돈": "wealth", "wealth": "wealth",
+    "인연": "relation", "인연귀인": "relation", "인연·귀인": "relation", "귀인": "relation",
+    "관계": "relation", "사람관계": "relation", "relation": "relation",
+    "2027신년": "newyear", "2027신년운세": "newyear", "신년": "newyear", "신년운세": "newyear",
+    "2027": "newyear", "정미": "newyear", "newyear": "newyear",
+}
+_TOPIC_HINTS = [
+    ("newyear", ("2027신년", "2027", "신년", "정미")),
+    ("love", ("연애", "결혼", "사랑")),
+    ("baby", ("임신", "아기", "태몽")),
+    ("wealth", ("재물", "돈길", "돈", "금전")),
+    ("work", ("일·이직", "일이직", "이직", "취업", "직장", "직업", "work")),
+    ("relation", ("인연·귀인", "인연귀인", "귀인", "관계", "인연", "사람")),
+]
+
+
+def parse_topic_text(text):
+    raw = _s(text)
+    if not raw:
+        return None
+    compact = re.sub(r"[\s·ㆍ\-_/()]+", "", raw).lower()
+    if compact in _EXACT_TOPIC:
+        return _EXACT_TOPIC[compact]
+    # 선택지 목록이 통째로 들어온 경우 가장 먼저 나오는 갈래를 고른다
+    low = raw.lower()
+    best = None
+    for topic, hints in _TOPIC_HINTS:
+        for h in hints:
+            i = low.replace(" ", "").find(h.replace(" ", ""))
+            if i >= 0 and (best is None or i < best[0]):
+                best = (i, topic)
+    return best[1] if best else None
+
+
+def parse_city_text(text):
+    """도시 별칭 → topic_maker CITY 이름(73곳). 못 찾으면 ('서울', False).
+
+    2026-12-23 city73: 무료 화면의 73개 도시 이름을 먼저 찾는다(긴 이름부터).
+    '경남 진주'처럼 지역과 도시가 함께 오면 지역 별칭(경남→창원)보다
+    도시 이름(진주)을 먼저 택한다 — 예전 '진주→부산' 같은 오매핑을 없앴다.
+    """
+    t = _s(text)
+    if not t:
+        return "서울", False
+    compact = re.sub(r"\s+", "", t).lower()
+    names = sorted(CITY_NAMES, key=len, reverse=True)
+    for n in names:
+        if compact == n.lower() or compact.startswith(n.lower()):
+            return n, True
+    for n in names:
+        if n.lower() in compact:
+            return n, True
+    for alias in sorted(CITY_ALIASES, key=len, reverse=True):
+        if alias.lower() in compact:
+            return CITY_ALIASES[alias], True
+    return "서울", False
+
+
+def normalize_email(raw):
+    t = _s(raw)
+    if not t or "*" in t:
+        return None   # 마스킹된 payment.email 등은 쓰지 않는다
+    m = _EMAIL_RE.search(t)
+    if not m:
+        return None
+    e = m.group(0).strip(".").lower()
+    if len(e) > 254 or ".." in e:
+        return None
+    return e
+
+
+def _clean_worry(w):
+    s = _s(w)
+    if not s:
+        return ""
+    if re.fullmatch(r"(없음|없어요|없습니다|없음\.|-|—|n/?a|딱히\s*없음|딱히\s*없어요|특별히\s*없음)", s, re.I):
+        return ""
+    return s[:120]
+
+
+# ---------------------------------------------------------------------------
+# 풀이 번호(draft code) — 2026-12-23 fix84
+#   웹(paljagyeol.com)이 결제 버튼에서 POST /api/drafts 로 입력값을 맡기고 받는 8자리 번호.
+#   래피드 설문에 이 번호가 들어오면 draft_codes 에서 입력값을 찾아 즉시 주문을 만든다.
+#   이메일은 래피드 주문의 payment.email 을 쓴다(초안에 저장하지 않음).
+# ---------------------------------------------------------------------------
+DRAFT_CODE_ALPHABET = db.DRAFT_CODE_ALPHABET          # 0·O·1·I 제외 32자
+_DRAFT_CODE_RE = re.compile(r"^[" + DRAFT_CODE_ALPHABET + r"]{8}$")
+_TIME24_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+MAX_DRAFT_WORRIES = 3
+MAX_DRAFT_NAME = 20
+MAX_DRAFT_WORRY_LEN = 120
+
+# 래피드 상품 코드 → 팔자결 상품 id
+LATPEED_PRODUCT_MAP = {
+    "edfxr": "newyear_990",
+    "nmmwr": "topic_990",
+    "gm68x": "topic_9900",
+    "3yjn5": "topic_19800",
+}
+
+_DRAFT_ERROR_HINT = {
+    "DRAFT_CODE_INVALID": "풀이 번호를 찾을 수 없음(오입력·없는 번호) — 고객 확인 필요",
+    "DRAFT_CODE_EXPIRED": "풀이 번호 24시간 만료 — 고객에게 번호 다시 받기 안내 필요",
+    "DRAFT_CODE_USED": "이미 사용된 풀이 번호 — 중복 결제·번호 재사용 확인 필요",
+}
+
+
+class DraftInputError(ValueError):
+    """POST /api/drafts 입력 오류(400). message에는 개인정보를 넣지 않는다."""
+
+    def __init__(self, code: str, message: str):
+        super().__init__(message)
+        self.code = code
+        self.message = message
+        self.http_status = 400
+
+
+def resolve_draft_product_id(raw):
+    """팔자결 상품 id(newyear_990…) 또는 래피드 상품 코드(edFxr/nmmWR/gm68X/3yJN5) → 상품 id."""
+    s = _s(raw)
+    if not s:
+        return None
+    if s in config.PRODUCTS:
+        return s
+    return LATPEED_PRODUCT_MAP.get(s.lower())
+
+
+def normalize_draft_code(raw):
+    """'abcd-2345' · ' ABCD2345 ' · 'ABCD2345 입니다' → 'ABCD2345' (형식이 안 맞으면 None)."""
+    t = _s(raw).upper()
+    if not t:
+        return None
+    compact = re.sub(r"[\s\-_]", "", t)
+    if _DRAFT_CODE_RE.match(compact):
+        return compact
+    for tok in re.findall(r"[A-Z0-9]{8}", re.sub(r"[^A-Z0-9]+", " ", t)):
+        if _DRAFT_CODE_RE.match(tok):
+            return tok
+    return None
+
+
+def find_draft_code(pairs) -> dict:
+    """설문 forms[] 평탄화 결과에서 풀이 번호를 찾는다.
+
+    - 질문 이름에 '풀이 번호/풀이 코드/draft code' 가 있으면 답을 그대로 읽는다(형식 오류도 present).
+    - 질문 이름이 없어도, 8자리 코드 모양의 답이 DB에 실제로 있으면 그 번호로 인정한다.
+    - 아무것도 없으면 present=False → 기존 8문항 자유 입력 경로(하위 호환).
+    """
+    labeled = None
+    for q, a in pairs:
+        qq = re.sub(r"\s+", "", q).lower()
+        if ("풀이번호" in qq or "풀이코드" in qq or "draftcode" in qq
+                or ("번호" in qq and ("풀이" in qq or "코드" in qq))):
+            labeled = _s(a)
+            break
+    if labeled is not None:
+        return {"present": True, "value": normalize_draft_code(labeled), "labeled": True}
+    for q, a in pairs:
+        for tok in re.findall(r"[A-Za-z0-9]{8}", _s(a)):
+            up = tok.upper()
+            if _DRAFT_CODE_RE.match(up) and db.get_draft(up):
+                return {"present": True, "value": up, "labeled": False}
+    return {"present": False, "value": None, "labeled": False}
+
+
+def parse_draft_input(body: dict) -> dict:
+    """POST /api/drafts 본문 → 저장할 입력값(payload). 이미 웹에서 검증한 값을 서버에서도 다시 확인한다.
+
+    저장하는 것: 상품·갈래·이름(선택)·생년월일·음력/윤달·시각/모름·도시·성별·임신아기 상황·고민(최대 3).
+    이메일은 받지도 저장하지도 않는다(래피드 payment.email 사용).
+    """
+    if not isinstance(body, dict):
+        raise DraftInputError("INVALID_INPUT", "요청 본문이 올바르지 않습니다.")
+    product_id = resolve_draft_product_id(body.get("productId") or body.get("product_id"))
+    if not product_id or product_id not in config.PRODUCTS:
+        raise DraftInputError("UNKNOWN_PRODUCT", "없는 상품입니다.")
+    product = config.PRODUCTS[product_id]
+
+    topic_raw = _s(body.get("topic")).lower()
+    if product_id == "newyear_990":
+        topic = "newyear"
+    else:
+        topic = parse_topic_text(topic_raw) if topic_raw else None
+        if not topic:
+            raise DraftInputError("TOPIC_INVALID", "갈래(주제)를 확인해 주세요.")
+        if topic == "newyear":
+            # 2026-12-25 ny2990: 2027 신년 결은 2,990원 상품(newyear_990) 전용.
+            # 990원 핵심 한 장 등 다른 상품으로 2027 신년을 고르는 경로는 없다.
+            raise DraftInputError("TOPIC_NOT_SUPPORTED_FOR_PDF", "이 상품은 2027 신년 갈래를 고를 수 없습니다.")
+        elif topic not in config.ALLOWED_TOPICS:
+            raise DraftInputError("TOPIC_INVALID", "갈래(주제)를 확인해 주세요.")
+
+    name_raw = _s(body.get("name"))
+    if len(name_raw) > MAX_DRAFT_NAME:
+        raise DraftInputError("NAME_TOO_LONG", f"이름은 {MAX_DRAFT_NAME}자 이하여야 합니다.")
+    name = name_raw or None
+
+    b = body.get("birth")
+    if not isinstance(b, dict):
+        b = {"y": body.get("birthY", body.get("year")), "m": body.get("birthM", body.get("month")),
+             "d": body.get("birthD", body.get("day"))}
+    try:
+        y = int(b.get("y", b.get("year")))
+        mo = int(b.get("m", b.get("month")))
+        dd = int(b.get("d", b.get("day")))
+    except Exception:
+        raise DraftInputError("BIRTH_INVALID", "생년월일을 숫자로 넣어 주세요.")
+    if not (1921 <= y <= 2026) or not (1 <= mo <= 12) or not (1 <= dd <= 31):
+        raise DraftInputError("BIRTH_OUT_OF_RANGE", "생년월일을 확인해 주세요.")
+
+    lunar = bool(body.get("lunar")) or str(body.get("calendar") or "").lower() == "lunar"
+    leap = bool(body.get("leap")) if lunar else False
+    try:
+        if lunar:
+            check_lunar_date(y, mo, dd, leap)
+        else:
+            if date(y, mo, dd) > date.today():
+                raise DraftInputError("BIRTH_FUTURE", "오늘 이후 생년월일은 넣을 수 없어요.")
+    except PermanentError as e:
+        raise DraftInputError(e.code, "생년월일을 확인해 주세요.")
+    except DraftInputError:
+        raise
+    except ValueError:
+        raise DraftInputError("BIRTH_INVALID_DATE", "생년월일을 확인해 주세요.")
+
+    unknown_time = bool(body.get("unknownTime") if "unknownTime" in body else body.get("unknown_time"))
+    time_val = body.get("time")
+    time_val = str(time_val).strip() if time_val not in (None, "") else None
+    if time_val is not None and not _TIME24_RE.match(time_val):
+        raise DraftInputError("TIME_INVALID", "태어난 시각은 HH:MM 형식이어야 합니다.")
+    if unknown_time:
+        time_val = None
+    if not time_val and not unknown_time:
+        raise DraftInputError("TIME_REQUIRED", "태어난 시각을 넣거나 모른다고 표시해 주세요.")
+
+    city_raw = _s(body.get("city")) or "서울"
+    if len(city_raw) > 30:
+        raise DraftInputError("CITY_INVALID", "도시 이름이 너무 깁니다.")
+    city, _city_matched = parse_city_text(city_raw)
+
+    g = str(body.get("gender") or body.get("sex") or "").strip().lower()
+    gender = {"m": "male", "male": "male", "남": "male", "남성": "male",
+              "f": "female", "female": "female", "여": "female", "여성": "female"}.get(g)
+    if not gender:
+        if product_id == "newyear_990":
+            gender = "female"   # 신년 990은 성별을 묻지 않는다(풀이 계산에 쓰지 않음)
+        else:
+            raise DraftInputError("GENDER_INVALID", "성별을 골라 주세요.")
+
+    baby_status = _s(body.get("babyStatus") if "babyStatus" in body else body.get("baby_status")) or None
+    if baby_status and len(baby_status) > 60:
+        raise DraftInputError("BABY_STATUS_INVALID", "상황은 60자 이하여야 합니다.")
+    if topic == "baby" and not baby_status:
+        raise DraftInputError("BABY_STATUS_MISSING", "임신·아기 상황을 골라 주세요.")
+
+    # fix90 — 임신·아기만: 동의 창에서 '동의하고 계속하기'를 누른 시각(클라이언트 ISO).
+    # 없거나 형식이 이상하면 None → app.py가 접수 시각(db.now_iso())으로 기록한다.
+    consent_at = None
+    if topic == "baby":
+        craw = _s(body.get("sensitiveConsentAt") if "sensitiveConsentAt" in body else body.get("sensitive_consent_at"))
+        if craw and len(craw) <= 40:
+            try:
+                dt = datetime.fromisoformat(craw.replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                if dt <= datetime.now(timezone.utc) + timedelta(minutes=10):
+                    consent_at = craw
+            except Exception:
+                consent_at = None
+
+    wraw = body.get("worries")
+    worries = []
+    if wraw is not None:
+        if isinstance(wraw, str):
+            wraw = [wraw]
+        if not isinstance(wraw, list):
+            raise DraftInputError("WORRIES_INVALID", "고민은 목록으로 넣어 주세요.")
+        if len(wraw) > MAX_DRAFT_WORRIES:
+            raise DraftInputError("WORRIES_TOO_MANY", f"고민은 {MAX_DRAFT_WORRIES}개까지 담을 수 있습니다.")
+        for w in wraw:
+            c = _clean_worry(w)
+            if not c:
+                continue
+            c = c[:MAX_DRAFT_WORRY_LEN]
+            if c not in worries:
+                worries.append(c)
+
+    status_label_raw = _s(body.get("statusLabel") if "statusLabel" in body else body.get("status")) or None
+    return {
+        "productId": product_id,
+        "topic": topic,
+        "name": name,
+        "birth": {"y": y, "m": mo, "d": dd},
+        "lunar": lunar,
+        "leap": leap,
+        "time": time_val,
+        "unknownTime": bool(unknown_time or not time_val),
+        "city": city,
+        "gender": gender,
+        "babyStatus": baby_status if topic == "baby" else None,
+        "statusLabel": status_label_raw,
+        "worries": worries,
+        "sensitiveConsentAt": consent_at,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 페이로드 해석
+# ---------------------------------------------------------------------------
+def _payload_meta(payload: dict) -> dict:
+    """결제 객체·상품명 후보·식별자 후보를 방어적으로 추출한다."""
+    if not isinstance(payload, dict):
+        raise PermanentError("INVALID_PAYLOAD")
+    payment = payload.get("payment")
+    if not isinstance(payment, dict):
+        payment = {}
+    ptype = _s(payload.get("type") or payment.get("type") or "")
+
+    def pick(obj, *keys):
+        for k in keys:
+            if isinstance(obj, dict) and obj.get(k) not in (None, ""):
+                return obj.get(k)
+        return None
+
+    product_nodes = [payload, payment]
+    for key in ("product", "item", "order", "content"):
+        n = payload.get(key)
+        if isinstance(n, dict):
+            product_nodes.append(n)
+    pnames = []
+    for n in product_nodes:
+        for k in ("productName", "product_name", "productTitle", "product_title", "itemName", "item_name",
+                  "title", "name" if (n is not payment) else None):
+            if k and isinstance(n, dict) and n.get(k):
+                pnames.append(_s(n.get(k)))
+    # payment.name 은 결제자 이름(마스킹)일 수 있으므로 상품명 후보에서는 뺀다
+    raw_ids = []
+    for n in product_nodes:
+        for k in ("productId", "product_id", "paymentId", "payment_id", "transactionId", "transaction_id",
+                  "orderId", "order_id", "merchantUid", "merchant_uid", "id"):
+            v = n.get(k) if isinstance(n, dict) else None
+            if v not in (None, ""):
+                raw_ids.append(f"{k}={v}")
+    return {"payment": payment, "type": ptype, "product_names": pnames, "raw_ids": raw_ids}
+
+
+def extract_primary_key(payload: dict, headers: dict, raw: str) -> str:
+    """멱등성 키 원천: 결제 식별자 → 헤더 webhook-id → 본문 해시 순."""
+    meta = _payload_meta(payload)
+    for v in meta["raw_ids"]:
+        return "id:" + v
+    for hk in ("webhook-id", "x-webhook-id", "x-latpeed-delivery", "x-request-id"):
+        for k, v in (headers or {}).items():
+            if k.lower() == hk and v:
+                return "hdr:" + str(v)
+    return "body:" + hashlib.sha256((raw or "").encode("utf-8")).hexdigest()
+
+
+def resolve_product_id(amount: int, product_names: list, fields: dict, has_topic_question: bool):
+    name_txt = re.sub(r"\s+", "", " ".join(product_names or []))
+    if amount == 990:
+        if fields.get("topic_raw") and parse_topic_text(fields["topic_raw"]) == "newyear":
+            return "newyear_990"
+        if "신년" in name_txt or "2027" in name_txt:
+            return "newyear_990"
+        if "핵심" in name_txt or "한장" in name_txt:
+            return "topic_990"
+        if fields.get("topic_raw"):
+            return "topic_990"
+        if not has_topic_question:
+            # 갈래 질문이 없는 990 설문은 2027 신년 전용 상품뿐이다
+            return "newyear_990"
+        return "topic_990"
+    if amount == 2990:
+        # 2026-12-25 ny2990: 2027 신년 결 2,990원 (유일한 2,990원 상품)
+        return "newyear_990"
+    if amount == 9900:
+        return "topic_9900"
+    if amount == 19800:
+        return "topic_19800"
+    return None
+
+
+def _status_label_for(topic: str, raw):
+    """설문의 '지금 상황/주수' 답을 topic_maker 상태 라벨로 (없으면 None → 첫 상태)."""
+    if topic not in config.TOPICS or not raw:
+        return None
+    t = _s(raw)
+    if not t:
+        return None
+    statuses = config.TOPICS[topic]["statuses"]
+    for s in statuses:
+        if _s(s) == t or _s(s).replace(" ", "") == t.replace(" ", ""):
+            return s
+    if topic == "baby":
+        if re.search(r"시험관|인공수정|배아|이식", t):
+            return "시험관이나 인공수정을 준비해요"
+        if re.search(r"\d+\s*주|임신\s*중|임신\s*\d", t):
+            return "지금 임신 중이에요"
+        if re.search(r"자연|기다", t):
+            return "자연스럽게 기다리고 있어요"
+        if re.search(r"갖고\s*싶|계획", t):
+            return "언젠가 아이를 갖고 싶어요"
+    if topic == "work":
+        # 사이트 상태 라벨(index.html QST.work.st: 취업 준비·재직·이직·창작·프리랜서·학생·사업·쉬는 중·기타) → topic_maker work 상태 5종
+        # 옛 설문의 합친 칸 '학생·사업·쉬는 중'은 어느 상태인지 알 수 없어 매핑하지 않는다(None → 발송 멈춤)
+        if "학생·사업·쉬는 중" in t or "학생·사업·쉬는중" in t:
+            return None
+        if re.search(r"시험|자격|공무원", t):
+            return "시험을 준비하고 있어요"
+        if re.search(r"창작|프리랜서|사업|가게|창업|내\s*일|자영업", t):
+            return "내 일을 시작하고 싶어요"
+        if re.search(r"쉬는\s*중|쉬고|쉬었|휴직|공백|백수", t):
+            return "쉬면서 방향을 찾고 있어요"
+        if re.search(r"재직|이직|승진|연봉|협상|퇴사|사직|직장|계약직|전환", t):
+            return "이직을 생각하고 있어요"
+        if re.search(r"취업|구직|준비|학생|신입|졸업|지원", t):
+            return "취업을 준비하고 있어요"
+    for s in statuses:
+        if t and (t in s or s in t):
+            return s
+    return None
+
+
+def _questions_for(topic: str, product_id: str, worries: list) -> list:
+    """설문 고민(1~3개)을 질문 배열로. 19,800원은 3문항(쪽수 30~32쪽)을 지키도록 빈 자리를 채운다."""
+    qs = []
+    for w in worries or []:
+        c = _clean_worry(w)
+        if c and c not in qs:
+            qs.append(c)
+    sugg = SUGGESTED.get(topic) or ([config.TOPICS[topic]["sample_question"]] if topic in config.TOPICS else [])
+    if product_id == "topic_19800":
+        need = 3
+    elif product_id == "topic_9900":
+        need = 1
+    else:
+        return []
+    for s in sugg:
+        if len(qs) >= need:
+            break
+        if s not in qs:
+            qs.append(s)
+    return qs[:3]
+
+
+def _method_key(raw) -> str:
+    m = re.sub(r"[^a-z0-9_]", "", _s(raw).lower()) or "card"
+    aliases = {"card": "card", "credit": "card", "kakaopay": "kakaopay", "tosspay": "tosspay",
+               "naverpay": "naverpay", "payco": "payco", "samsungpay": "samsungpay",
+               "applepay": "applepay", "bank": "bank_transfer"}
+    return aliases.get(m, m[:20])
+
+
+def _draft_status(row) -> str:
+    """draft_codes 행 상태: ok | used | expired | invalid."""
+    if not row:
+        return "invalid"
+    if row.get("used_at"):
+        return "used"
+    now_s = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if str(row.get("expires_at") or "") <= now_s:
+        return "expired"
+    return "ok"
+
+
+def draft_status(row) -> str:
+    """공개용 별칭 — app.py 결과 조회(fix92)에서 사용."""
+    return _draft_status(row)
+
+
+def _order_from_draft(d: dict, code: str, payload: dict, headers: dict, raw: str, meta: dict, payment: dict,
+                      amount: int, ptype: str, forms_count: int = 0, consent_at: str = None) -> dict:
+    """풀이 번호에 담긴 입력값(웹에서 이미 검증) → 주문 필드. 자유 입력 재파싱 없이 그대로 쓴다.
+
+    consent_at: 임신·아기(baby) 풀이 번호에 기록된 민감정보 동의 창 통과 시각(fix90).
+    """
+    product_id = _s(d.get("productId"))
+    product = config.PRODUCTS.get(product_id)
+    if not product or PRODUCT_PRICE.get(product_id) != amount:
+        raise PermanentError("PRODUCT_OR_AMOUNT_MISMATCH")
+    warnings = []
+    topic = "newyear" if product_id == "newyear_990" else (_s(d.get("topic")).lower() or None)
+    if topic == "newyear":
+        if product_id != "newyear_990":
+            raise PermanentError("TOPIC_NOT_SUPPORTED_FOR_PDF")
+    elif topic not in config.ALLOWED_TOPICS:
+        raise PermanentError("TOPIC_UNKNOWN")
+
+    b = d.get("birth") or {}
+    try:
+        y, mo, dd = int(b.get("y")), int(b.get("m")), int(b.get("d"))
+    except Exception:
+        raise PermanentError("BIRTH_MISSING")
+    if not (1921 <= y <= 2026) or not (1 <= mo <= 12):
+        raise PermanentError("BIRTH_OUT_OF_RANGE")
+    lunar = bool(d.get("lunar"))
+    leap = bool(d.get("leap")) and lunar
+    try:
+        if lunar:
+            check_lunar_date(y, mo, dd, leap)
+        else:
+            date(y, mo, dd)
+    except PermanentError:
+        raise
+    except ValueError:
+        raise PermanentError("BIRTH_INVALID_DATE")
+
+    time_val = d.get("time") or None
+    if time_val is not None:
+        time_val = str(time_val)
+        if not _TIME24_RE.match(time_val):
+            raise PermanentError("TIME_INVALID")
+    unknown_time = bool(d.get("unknownTime")) or not time_val
+
+    city, city_matched = parse_city_text(d.get("city") or "서울")
+    if not city_matched:
+        warnings.append("CITY_FALLBACK_SEOUL")
+    gender = parse_gender_text(d.get("gender"))
+    if not gender:
+        raise PermanentError("GENDER_MISSING")
+
+    email = normalize_email(payment.get("email"))
+    if not email:
+        raise PermanentError("EMAIL_MISSING")
+    if detect_email_typo(email):
+        raise PermanentError("EMAIL_DOMAIN_TYPO")
+
+    name = _s(d.get("name"))[:MAX_DRAFT_NAME] or None
+    if not name:
+        pname = _s(payment.get("name"))
+        name = pname[:MAX_DRAFT_NAME] if pname and "*" not in pname else None
+
+    status_label = None
+    if topic == "baby":
+        bs = d.get("babyStatus")
+        if not bs:
+            raise PermanentError("BABY_STATUS_MISSING")
+        status_label = _status_label_for(topic, bs)
+        if status_label is None:
+            raise PermanentError("BABY_STATUS_UNRECOGNIZED")
+    elif topic == "work":
+        # B3 v2: work 는 상태에 따라 본문(면접·창업·쉬는 중 장면)이 달라진다.
+        #   상태가 없거나 매핑표에 없으면 '취업을 준비하고 있어요'(첫 상태)로 몰래 넘기지 않고 발송을 멈춘다.
+        _wraw = _s(d.get("statusLabel"))
+        if not _wraw:
+            raise PermanentError("WORK_STATUS_MISSING")
+        status_label = _status_label_for(topic, _wraw)
+        if status_label is None:
+            raise PermanentError("WORK_STATUS_UNRECOGNIZED")
+    elif topic in config.TOPICS and d.get("statusLabel"):
+        status_label = _status_label_for(topic, d.get("statusLabel"))
+
+    questions = _questions_for(topic, product_id, d.get("worries") or [])
+
+    primary = extract_primary_key(payload, headers, raw)
+    h = hashlib.sha256(primary.encode("utf-8")).hexdigest()[:32]
+    idem_key = "latpeed:" + h
+    payment_id = "lt-" + h[:16]
+
+    birth_out = {
+        "calendar": "lunar" if lunar else "solar", "y": y, "m": mo, "d": dd,
+        "time": time_val, "unknownTime": bool(unknown_time or not time_val),
+        "leap": leap, "city": city, "gender": gender,
+    }
+    method_key = _method_key(payment.get("method"))
+    canonical = {
+        "source": "latpeed-draft", "productId": product_id, "amount": amount, "method": method_key,
+        "topic": topic, "birth": birth_out, "name": name, "statusLabel": status_label,
+        "questions": questions, "primary": primary,
+    }
+    payload_hash = hashlib.sha256(json.dumps(canonical, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+    return {
+        "order_token": secrets.token_urlsafe(24),
+        "payment_id": payment_id,
+        "idempotency_key": idem_key,
+        "payload_hash": payload_hash,
+        "product_id": product_id,
+        "product_name": product["name"],
+        "amount": int(product["price"]),
+        "currency": "KRW",
+        "status": "paid",
+        "requested_pay_method": method_key,
+        "paid_method": method_key,
+        "topic": topic,
+        "customer_name": name,
+        "birth_json": json.dumps(birth_out, ensure_ascii=False),
+        "status_label": status_label,
+        "sensitive_consent_at": (consent_at if topic == "baby" else None),
+        "draft_code": code,                     # fix92: 결과 바로 보기 조회용 8자리 번호
+        "questions_json": json.dumps(questions, ensure_ascii=False),
+        "answers_json": None,
+        "deliverable_type": product["deliverable"],
+        "pdf_status": "queued" if product["deliverable"] == "pdf" else "none",
+        "screen_status": "queued" if product["deliverable"] == "screen" else "none",
+        "entry_channel": "direct",
+        "utm_source": "latpeed",
+        "utm_campaign": product_id,
+        "referrer_host": None,
+        "email_to": email,
+        "email_status": "queued",
+        "_warnings": warnings,
+        "_forms_count": forms_count,
+        "_type": ptype,
+        "_unknown_questions": [],
+        "_draft_code": code,
+    }
+
+
+def _normalize_draft(payload: dict, headers: dict, raw: str, meta: dict, payment: dict, draft_info: dict,
+                     amount: int, ptype: str, forms_count: int) -> dict:
+    """설문에 풀이 번호가 들어온 경우: 번호 상태를 확인하고(소비는 주문 생성 트랜잭션에서) 입력값으로 주문을 구성한다."""
+    code = draft_info.get("value")
+    if not code:
+        raise PermanentError("DRAFT_CODE_INVALID")
+    row = db.get_draft(code)
+    st = _draft_status(row)
+    if st == "used":
+        raise PermanentError("DRAFT_CODE_USED")
+    if st == "expired":
+        raise PermanentError("DRAFT_CODE_EXPIRED")
+    if st != "ok":
+        raise PermanentError("DRAFT_CODE_INVALID")
+    try:
+        d = json.loads(row.get("payload_json") or "{}")
+    except Exception:
+        raise PermanentError("DRAFT_CODE_INVALID")
+    if not isinstance(d, dict) or not d.get("productId"):
+        raise PermanentError("DRAFT_CODE_INVALID")
+    return _order_from_draft(d, code, payload, headers, raw, meta, payment, amount, ptype, forms_count,
+                             consent_at=row.get("sensitive_consent_at"))
+
+
+def inspect_payload(payload: dict) -> dict:
+    """dry_run 용: 저장 없이 해석 결과의 '존재 여부'만 돌려준다(개인정보 값 없음)."""
+    meta = _payload_meta(payload)
+    payment = meta["payment"]
+    status = _s(payment.get("status") or payload.get("status"))
+    if status != "SUCCESS":
+        return {"ignored": "status"}
+    try:
+        amount = int(payment.get("amount"))
+    except Exception:
+        raise PermanentError("AMOUNT_MISSING")
+    pairs = flatten_forms(payment.get("forms") or payload.get("forms") or [])
+    draft_info = find_draft_code(pairs)
+    if draft_info.get("present"):
+        # dry_run: 번호를 소비하지 않고 상태만 알려 준다(개인정보 값 없음).
+        code = draft_info.get("value")
+        row = db.get_draft(code) if code else None
+        st = _draft_status(row)
+        out = {"draftCode": True, "draftStatus": st, "amount": amount, "formsCount": len(pairs)}
+        if st == "ok":
+            try:
+                d = json.loads(row.get("payload_json") or "{}")
+                out["productId"] = d.get("productId")
+                out["topic"] = d.get("topic")
+                out["amountMatches"] = PRODUCT_PRICE.get(_s(d.get("productId"))) == amount
+            except Exception:
+                out["draftStatus"] = "invalid"
+        return out
+    fields = classify_fields(pairs)
+    product_id = resolve_product_id(amount, meta["product_names"], fields, fields["_has_topic_question"])
+    if not product_id or not price_matches(product_id, amount):
+        raise PermanentError("PRODUCT_OR_AMOUNT_MISMATCH")
+    topic_raw = fields.get("topic_raw")
+    topic = parse_topic_text(topic_raw) if topic_raw else ("newyear" if product_id == "newyear_990" else None)
+    warnings = []
+    birth_ok = False
+    try:
+        _b = parse_birth_text(fields.get("birth_raw"))
+        validate_birth(_b, fields.get("birth_raw"))
+        birth_ok = True
+    except PermanentError as e:
+        warnings.append(e.code)
+    if fields.get("time_raw"):
+        _t, unk = parse_time_text(fields["time_raw"])
+        if _t:
+            _amb = time_ambiguity(fields["time_raw"], _t)
+            if _amb:
+                warnings.append(_amb)
+    else:
+        unk = True
+    if product_id in ("topic_9900", "topic_19800") and topic == "newyear":
+        warnings.append("TOPIC_NOT_SUPPORTED_FOR_PDF")
+    _em = normalize_email(fields.get("email_raw") or payment.get("email"))
+    if not _em:
+        warnings.append("EMAIL_MISSING")
+    elif detect_email_typo(_em):
+        warnings.append("EMAIL_DOMAIN_TYPO")
+    if not parse_gender_text(fields.get("gender_raw")):
+        warnings.append("GENDER_MISSING")
+    if topic == "baby":
+        if not fields.get("status_raw"):
+            warnings.append("BABY_STATUS_MISSING")
+        elif _status_label_for("baby", fields.get("status_raw")) is None:
+            warnings.append("BABY_STATUS_UNRECOGNIZED")
+    if topic == "work":
+        if not fields.get("status_raw"):
+            warnings.append("WORK_STATUS_MISSING")
+        elif _status_label_for("work", fields.get("status_raw")) is None:
+            warnings.append("WORK_STATUS_UNRECOGNIZED")
+    return {
+        "productId": product_id,
+        "amount": amount,
+        "method": _method_key(payment.get("method")),
+        "formsCount": len(pairs),
+        "topic": topic,
+        "parsed": {
+            "name": bool(fields.get("name")), "birth": birth_ok, "time": bool(fields.get("time_raw")),
+            "timeUnknown": unk, "city": bool(fields.get("city_raw")), "gender": bool(fields.get("gender_raw")),
+            "topic": bool(topic), "status": bool(fields.get("status_raw")),
+            "worries": len(fields.get("worries") or []), "email": bool(normalize_email(fields.get("email_raw") or payment.get("email"))),
+        },
+        "warnings": warnings,
+        "unknownQuestionLabels": fields.get("unknown_questions") or [],
+    }
+
+
+def normalize(payload: dict, headers: dict, raw: str) -> dict:
+    """웹훅 페이로드 → 주문 필드 dict. 개인정보 값은 반환값에만 있고 로그에는 쓰지 않는다."""
+    meta = _payload_meta(payload)
+    payment = meta["payment"]
+    ptype = meta["type"]
+    if ptype and ptype not in ("NORMAL_PAYMENT", "PAYMENT_COMPLETED", "PRODUCT_PAYMENT", "상품 결제 완료"):
+        raise PermanentError("UNSUPPORTED_TYPE")
+    status = _s(payment.get("status") or payload.get("status")).upper()
+    if status != "SUCCESS":
+        raise PermanentError("NOT_SUCCESS", http_status=200)  # 200 + ignored로 응답
+
+    try:
+        amount = int(payment.get("amount"))
+    except Exception:
+        raise PermanentError("AMOUNT_MISSING")
+
+    forms = payment.get("forms")
+    if forms in (None, ""):
+        forms = payload.get("forms") or []
+    pairs = flatten_forms(forms)
+    # 2026-12-23 fix84 — 설문에 풀이 번호(8자리)가 들어왔으면 저장된 입력값으로 주문을 만든다.
+    draft_info = find_draft_code(pairs)
+    if draft_info.get("present"):
+        return _normalize_draft(payload, headers, raw, meta, payment, draft_info, amount, ptype, len(pairs))
+    fields = classify_fields(pairs)
+
+    product_id = resolve_product_id(amount, meta["product_names"], fields, fields["_has_topic_question"])
+    if not product_id or product_id not in PRODUCT_PRICE:
+        raise PermanentError("PRODUCT_OR_AMOUNT_MISMATCH")
+    if not price_matches(product_id, amount):
+        raise PermanentError("PRODUCT_OR_AMOUNT_MISMATCH")
+    product = config.PRODUCTS[product_id]
+
+    warnings = []
+    topic_raw = fields.get("topic_raw")
+    if product_id == "newyear_990":
+        topic = "newyear"
+    else:
+        topic = parse_topic_text(topic_raw) if topic_raw else None
+        if not topic:
+            raise PermanentError("TOPIC_MISSING")
+        if topic == "newyear":
+            # 9,900·19,800원 설문 선택지에 '2027 신년'이 있으나 해당 갈래의 전체 리포트 제작기는 없다
+            if product_id in ("topic_9900", "topic_19800"):
+                raise PermanentError("TOPIC_NOT_SUPPORTED_FOR_PDF")
+            product_id, product, topic = "newyear_990", config.PRODUCTS["newyear_990"], "newyear"
+        if topic not in config.ALLOWED_TOPICS:
+            raise PermanentError("TOPIC_UNKNOWN")
+
+    birth = parse_birth_text(fields.get("birth_raw"))
+    validate_birth(birth, fields.get("birth_raw"))
+    time_val, unknown_time = parse_time_text(fields.get("time_raw"))
+    if fields.get("time_raw") and time_val is None and not _UNKNOWN_TIME_RE.search(_s(fields["time_raw"])):
+        warnings.append("TIME_UNPARSEABLE_AS_UNKNOWN")
+    if time_val:
+        _amb = time_ambiguity(fields.get("time_raw"), time_val)
+        if _amb:
+            # 시주를 확정할 수 없는 애매한 시각(예: '새벽 1시쯤' = 시주 경계, '2시 반' = 오전/오후 없음) → 자동 발송 보류
+            raise PermanentError(_amb)
+    if not fields.get("time_raw"):
+        warnings.append("TIME_MISSING_AS_UNKNOWN")
+    city, city_matched = parse_city_text(fields.get("city_raw"))
+    if not city_matched:
+        warnings.append("CITY_FALLBACK_SEOUL")
+    gender = parse_gender_text(fields.get("gender_raw"))
+    if not gender:
+        raise PermanentError("GENDER_MISSING")
+    email = normalize_email(fields.get("email_raw")) or normalize_email(payment.get("email"))
+    if not email:
+        raise PermanentError("EMAIL_MISSING")
+    if detect_email_typo(email):
+        # 흔한 메일 도메인 오타(예: gamil.com)로는 손님에게 도달하지 못한다 → 자동 발송 보류
+        raise PermanentError("EMAIL_DOMAIN_TYPO")
+
+    name = _s(fields.get("name"))[:20] or None
+    if not name:
+        pname = _s(payment.get("name"))
+        name = pname[:20] if pname and "*" not in pname else None
+
+    status_label = None
+    if topic == "baby":
+        if not fields.get("status_raw"):
+            # 임신·아기 갈래는 상황(기다림/시술 준비/임신 중/계획)에 따라 본문이 크게 달라진다.
+            # 상황이 없으면 기본값(기다림)으로 자동 발송하지 않고 사람이 확인할 때까지 보류한다.
+            raise PermanentError("BABY_STATUS_MISSING")
+        status_label = _status_label_for(topic, fields.get("status_raw"))
+        if status_label is None:
+            raise PermanentError("BABY_STATUS_UNRECOGNIZED")
+    elif topic == "work":
+        # B3 v2: work 상태가 없거나 매핑표에 없으면 첫 상태(취업 준비)로 보내지 않고 발송을 멈춘다.
+        if not fields.get("status_raw"):
+            raise PermanentError("WORK_STATUS_MISSING")
+        status_label = _status_label_for(topic, fields.get("status_raw"))
+        if status_label is None:
+            raise PermanentError("WORK_STATUS_UNRECOGNIZED")
+    elif topic in config.TOPICS and fields.get("status_raw"):
+        status_label = _status_label_for(topic, fields.get("status_raw"))
+
+    questions = _questions_for(topic, product_id, fields.get("worries") or [])
+
+    primary = extract_primary_key(payload, headers, raw)
+    h = hashlib.sha256(primary.encode("utf-8")).hexdigest()[:32]
+    idem_key = "latpeed:" + h
+    payment_id = "lt-" + h[:16]
+
+    birth_out = {
+        "calendar": birth["calendar"], "y": birth["y"], "m": birth["m"], "d": birth["d"],
+        "time": time_val, "unknownTime": bool(unknown_time or not time_val),
+        "leap": birth["leap"], "city": city, "gender": gender,
+    }
+    method_key = _method_key(payment.get("method"))
+    canonical = {
+        "source": "latpeed", "productId": product_id, "amount": amount, "method": method_key,
+        "topic": topic, "birth": birth_out, "name": name, "statusLabel": status_label,
+        "questions": questions, "primary": primary,
+    }
+    payload_hash = hashlib.sha256(json.dumps(canonical, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+    return {
+        "order_token": secrets.token_urlsafe(24),
+        "payment_id": payment_id,
+        "idempotency_key": idem_key,
+        "payload_hash": payload_hash,
+        "product_id": product_id,
+        "product_name": product["name"],
+        "amount": int(product["price"]),
+        "currency": "KRW",
+        "status": "paid",
+        "requested_pay_method": method_key,
+        "paid_method": method_key,
+        "topic": topic,
+        "customer_name": name,
+        "birth_json": json.dumps(birth_out, ensure_ascii=False),
+        "status_label": status_label,
+        "questions_json": json.dumps(questions, ensure_ascii=False),
+        "answers_json": None,
+        "deliverable_type": product["deliverable"],
+        "pdf_status": "queued" if product["deliverable"] == "pdf" else "none",
+        "screen_status": "queued" if product["deliverable"] == "screen" else "none",
+        "entry_channel": "direct",
+        "utm_source": "latpeed",
+        "utm_campaign": product_id,
+        "referrer_host": None,
+        "email_to": email,
+        "email_status": "queued",
+        "_warnings": warnings,
+        "_forms_count": len(pairs),
+        "_type": ptype,
+        "_unknown_questions": fields.get("unknown_questions") or [],
+    }
+
+
+# ---------------------------------------------------------------------------
+# 주문 생성(멱등)
+# ---------------------------------------------------------------------------
+def _enqueue_if_needed(order: dict, appmod):
+    """결과물이 아직 준비 전이면 큐에 넣는다(중복 수신·재기동 대비 멱등)."""
+    if order["status"] != "paid":
+        return
+    token = order["order_token"]
+    deliverable = order.get("deliverable_type") or "pdf"
+    if deliverable == "screen":
+        if (order.get("screen_status") or "none") == "none":
+            db.enqueue_screen(token, only_if_status="none")
+    else:
+        if order["pdf_status"] == "none":
+            db.enqueue_pdf(token, only_if_status="none")
+    worker = getattr(appmod, "WORKER", None)
+    if worker:
+        worker.enqueue(token)
+
+
+def create_order_from_payload(payload: dict, headers: dict, raw: str) -> dict:
+    """정규화 → 주문 저장 → 워커 큐 등록. 반환: {"created": bool, "order": row, "warnings": ...}
+
+    풀이 번호 경로(2026-12-23 fix84): 번호는 1회용이다. 같은 결제의 재전송(멱등)은 번호를 다시 소비하지 않고
+    처음에 먼저 중복으로 처리한다. 새 결제이면 번호 소비(used_at)와 주문 생성이 한 트랜잭션으로 묶인다.
+    """
+    from . import app as appmod  # WORKER 등록(순환 import 피하려 함수 안에서)
+
+    # 1) 이미 처리한 결제(같은 결제 식별자)의 재전송 → 풀이 번호를 다시 소비하지 않고 중복 응답
+    primary = extract_primary_key(payload, headers, raw)
+    h = hashlib.sha256(primary.encode("utf-8")).hexdigest()[:32]
+    early = db.get_by_idempotency("latpeed:" + h)
+    if early:
+        db.add_event(early["order_token"], "latpeed_webhook_duplicate", {"productId": early["product_id"]})
+        _enqueue_if_needed(early, appmod)
+        return {"created": False, "order": early, "warnings": []}
+
+    norm = normalize(payload, headers, raw)
+    warnings = norm.pop("_warnings")
+    forms_count = norm.pop("_forms_count")
+    ptype = norm.pop("_type")
+    unknown_q = norm.pop("_unknown_questions")
+    draft_code = norm.pop("_draft_code", None)
+    email = norm["email_to"]
+    now = db.now_iso()
+    fields = dict(norm, created_at=now, updated_at=now, paid_at=now)
+
+    if draft_code:
+        # 번호 소비 + 주문 INSERT 를 한 트랜잭션으로. 경합에서 상태가 바뀌었으면 사유별 422.
+        status, order = db.create_order_from_draft(draft_code, fields)
+        if status != "ok":
+            raise PermanentError("DRAFT_CODE_" + status.upper())   # INVALID / USED / EXPIRED
+        created = True
+    else:
+        existing = db.get_by_idempotency(fields["idempotency_key"])
+        created = False
+        if existing:
+            order = existing
+        else:
+            try:
+                order = db.create_order(fields)
+                created = True
+            except sqlite3.IntegrityError:
+                order = db.get_by_idempotency(fields["idempotency_key"]) or db.get_by_payment_id(fields["payment_id"])
+                if not order:
+                    raise
+
+    token = order["order_token"]
+    if created:
+        try:
+            db.record_webhook("latpeed:" + fields["idempotency_key"].split(":", 1)[1], ptype or "NORMAL_PAYMENT",
+                              fields["payment_id"], "processed")
+        except Exception:
+            pass
+        db.add_event(token, "latpeed_webhook_received", {
+            "type": ptype, "amount": fields["amount"], "productId": fields["product_id"],
+            "payMethod": fields["requested_pay_method"], "formsCount": forms_count,
+            "warnings": warnings, "emailProvided": bool(email),
+            "unknownQuestionCount": len(unknown_q), "draftCode": bool(draft_code),
+        })
+        db.add_event(token, "latpeed_order_created", {
+            "productId": fields["product_id"], "amount": fields["amount"],
+            "deliverableType": fields["deliverable_type"], "topic": fields["topic"],
+            "questionCount": len(json.loads(fields["questions_json"])),
+            "warnings": warnings,
+        })
+        db.record_payment_stat(token, "paid")
+    else:
+        db.add_event(token, "latpeed_webhook_duplicate", {"productId": order["product_id"]})
+
+    _enqueue_if_needed(order, appmod)
+    return {"created": created, "order": order, "warnings": warnings}
+
+
+def notify_unprocessable(payload: dict, headers: dict, raw: str, code: str, http_status: int = 422) -> None:
+    """처리 불가 페이로드를 운영자 알림(로그)으로 남긴다 — 개인정보 없이 해시·금액만."""
+    try:
+        meta = _payload_meta(payload)
+        payment = meta["payment"]
+        primary = extract_primary_key(payload, headers, raw)
+        ph = hashlib.sha256(primary.encode("utf-8")).hexdigest()[:12]
+        try:
+            amount = int(payment.get("amount"))
+        except Exception:
+            amount = None
+        extra = {"code": code, "httpStatus": http_status, "amount": amount,
+                 "paymentHash": ph, "types": [p_type for p_type in [meta["type"]]]}
+        hint = _DRAFT_ERROR_HINT.get(code)
+        if hint:
+            msg = f"풀이 번호 보류: {code} — {hint}"
+            extra["draftCode"] = True
+        else:
+            msg = f"래피드 웹훅 처리 불가: {code}"
+        alerts.notify_operator("latpeed_webhook_unprocessable", None, msg, extra)
+    except Exception:
+        pass

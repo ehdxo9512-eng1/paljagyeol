@@ -1,0 +1,66 @@
+{
+ "books": 60,
+ "counts": {
+  "까닭": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "참고용": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "연금퇴직금며느리사위": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "성별짐작": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "겁주기": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "단정합격": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "씀바가지": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  },
+  "AI": {
+   "books": 0,
+   "hits": 0,
+   "examples": []
+  }
+ },
+ "myun_rule": {
+  "non_seek_no_myun_question_books_with_면접": 0,
+  "examples": [],
+  "myun_question_books": 24,
+  "seek_no_myun_question_books_with_면접": [
+   "work_19800_09",
+   "work_19800_11",
+   "work_19800_16",
+   "work_19800_24"
+  ]
+ },
+ "cap": {
+  "books_with_all_6_caption_keys": 60,
+  "missing": []
+ },
+ "over": 0,
+ "phone_danger": 0,
+ "luminosity": 0,
+ "page_errors": 0,
+ "console_errors": 0,
+ "expected_pages_match": 60
+}

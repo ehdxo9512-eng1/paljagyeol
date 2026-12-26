@@ -1,0 +1,94 @@
+[
+ {
+  "name": "wealth_19800_00",
+  "topic": "wealth",
+  "tier": "19800",
+  "state": null,
+  "sex": "m",
+  "age": 47,
+  "asks": 3,
+  "pages": 44,
+  "expected": 44,
+  "over": [],
+  "phone_danger": 0,
+  "page_errors": [],
+  "console_errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "gate_graph_keys": [
+   "다섯 해",
+   "열두 달"
+  ],
+  "toc_txt": "목차 재주로 버는 결 일간 丙 ‘한낮의 태양’ · 가장 두터운 표현하고 만드는 기운 돈의 그릇과 들어오는 길, 열두 달의 때를 봤어요. 들어오는 만큼 쓰기도 시원해요. 새는 길만 막으면 돼요. 타고난 나 01 한눈에 보는 나 3쪽 02 내 재물 사주 한 판 4쪽 03 돈 앞에서의 나 5쪽 04 돈의 별 6쪽 05 남들이 보는 내 돈 그릇 7쪽 06 돈을 감당하는 그릇 9쪽 돈의 그림 07 돈이 들어오는 길 10쪽 08 돈이 새는 길과 막는 법 11쪽 09 돈이 새는 이유 12쪽 10 모자란 기운이 만드는 빈틈 13쪽 11 벌이 자리"
+ },
+ {
+  "name": "love_19800_00",
+  "topic": "love",
+  "tier": "19800",
+  "state": null,
+  "sex": "m",
+  "age": 47,
+  "asks": 3,
+  "pages": 41,
+  "expected": 41,
+  "over": [],
+  "phone_danger": 0,
+  "page_errors": [],
+  "console_errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "gate_graph_keys": [
+   "다섯 해",
+   "열두 달"
+  ],
+  "toc_txt": "목차 인연에 힘이 실리는 때예요 2027년 10월 8일~11월 7일 일간 丙 ‘한낮의 태양’에 인연의 별 쇠로 겹쳐 마음이 머무는 때와 사람을 봤어요. 좋으면 숨기지 못하고 크고 따뜻하게 표현해요. 타고난 나 01 내 사주 한 판 3쪽 02 사랑할 때의 나 4쪽 03 내 배우자 자리 5쪽 사랑의 그림 04 내 인연의 분위기 6쪽 05 인연의 별 7쪽 06 인연이 있는 곳 8쪽 07 방위 지도 9쪽 08 이날 약속 잡아요 10쪽 앞으로의 흐름 09 열두 달 사랑의 흐름 11쪽 10 열두 달 사랑의 흐름 · 쉬어 갈 달 12쪽 11 달"
+ },
+ {
+  "name": "relation_9900_00",
+  "topic": "relation",
+  "tier": "9900",
+  "state": null,
+  "sex": "m",
+  "age": 47,
+  "asks": 1,
+  "pages": 32,
+  "expected": 32,
+  "over": [],
+  "phone_danger": 0,
+  "page_errors": [],
+  "console_errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "gate_graph_keys": [
+   "다섯 해",
+   "열두 달"
+  ],
+  "toc_txt": "목차 챙기고 표현하는 결 일간 丙 ‘한낮의 태양’ · 가장 두터운 표현하고 만드는 기운 일간 丙 ‘한낮의 태양’에 사람의 별 쇠로 겹쳐 사람들 속의 나와 귀인 오는 길을 봤어요. 모두에게 고르게 빛을 나눠 주는 편이라 따르는 사람이 많아요. 타고난 나 01 내 사람 사주 한 판 3쪽 02 사람들 속의 나 4쪽 03 사람들이 먼저 보는 내 얼굴 5쪽 04 사람들 사이의 내 모습 6쪽 05 내 곁에 모이는 사람 7쪽 06 내 곁에 비어 있는 자리 8쪽 07 나를 돕는 귀인 9쪽 08 귀인 그림 10쪽 앞으로의 흐름 09 힘이 붙는 세 "
+ },
+ {
+  "name": "baby_19800_00",
+  "topic": "baby",
+  "tier": "19800",
+  "state": "wait",
+  "sex": "m",
+  "age": 47,
+  "asks": 3,
+  "pages": 41,
+  "expected": 41,
+  "over": [],
+  "phone_danger": 0,
+  "page_errors": [],
+  "console_errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "gate_graph_keys": [
+   "다섯 해",
+   "열두 달"
+  ],
+  "toc_txt": "목차 둘의 마음을 먼저 돌보는 이야기 일간 丙 ‘한낮의 태양’에 아이의 별 물로 겹쳐 부모가 되는 마음을 봤어요. 밝은 기운이 집 안을 데워서 기다리는 시간도 덜 무거워요. 타고난 나 01 부모가 되는 내 마음 3쪽 02 부모로서의 나 4쪽 03 자녀의 별로 본 마음 5쪽 04 아이와 나 사이 6쪽 아이의 그림 05 상상으로 그린 아이 1 7쪽 06 상상으로 그린 아이 2 8쪽 07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌 일 11쪽 10 둘이 쉬기 좋은 날 12쪽 더 깊이 보는 나 11 내가 지치"
+ }
+]

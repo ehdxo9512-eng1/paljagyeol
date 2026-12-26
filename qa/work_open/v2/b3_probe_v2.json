@@ -1,0 +1,122 @@
+{
+ "mapping": {
+  "취업 준비": "취업을 준비하고 있어요",
+  "재직·이직": "이직을 생각하고 있어요",
+  "창작·프리랜서": "내 일을 시작하고 싶어요",
+  "학생": "취업을 준비하고 있어요",
+  "사업": "내 일을 시작하고 싶어요",
+  "쉬는 중": "쉬면서 방향을 찾고 있어요",
+  "기타(직접 적기)": null,
+  "기타": null,
+  "기타 · 계약직 정규직 전환": "이직을 생각하고 있어요",
+  "기타 · 시험 준비 중": "시험을 준비하고 있어요",
+  "기타 · 이직 준비": "이직을 생각하고 있어요",
+  "기타 · 쉬는 중": "쉬면서 방향을 찾고 있어요",
+  "기타 · 휴직 후 복귀": "쉬면서 방향을 찾고 있어요",
+  "기타 · 창업 준비": "내 일을 시작하고 싶어요",
+  "처음 준비": "취업을 준비하고 있어요",
+  "이직 고민": "이직을 생각하고 있어요",
+  "승진·연봉 협상": "이직을 생각하고 있어요",
+  "학생·사업·쉬는 중": null,
+  "이상한라벨": null,
+  "": null,
+  "   ": null,
+  "취업을 준비하고 있어요": "취업을 준비하고 있어요",
+  "이직을 생각하고 있어요": "이직을 생각하고 있어요",
+  "시험을 준비하고 있어요": "시험을 준비하고 있어요",
+  "내 일을 시작하고 싶어요": "내 일을 시작하고 싶어요",
+  "쉬면서 방향을 찾고 있어요": "쉬면서 방향을 찾고 있어요"
+ },
+ "draft_path": {
+  "취업 준비": {
+   "ok": true,
+   "status_label": "취업을 준비하고 있어요"
+  },
+  "재직·이직": {
+   "ok": true,
+   "status_label": "이직을 생각하고 있어요"
+  },
+  "창작·프리랜서": {
+   "ok": true,
+   "status_label": "내 일을 시작하고 싶어요"
+  },
+  "학생": {
+   "ok": true,
+   "status_label": "취업을 준비하고 있어요"
+  },
+  "사업": {
+   "ok": true,
+   "status_label": "내 일을 시작하고 싶어요"
+  },
+  "쉬는 중": {
+   "ok": true,
+   "status_label": "쉬면서 방향을 찾고 있어요"
+  },
+  "기타(직접 적기)": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "기타 · 시험 준비 중": {
+   "ok": true,
+   "status_label": "시험을 준비하고 있어요"
+  },
+  "학생·사업·쉬는 중": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "기타": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "(없음)": {
+   "ok": false,
+   "error": "WORK_STATUS_MISSING"
+  }
+ },
+ "webhook_path": {
+  "취업 준비": {
+   "ok": true,
+   "status_label": "취업을 준비하고 있어요"
+  },
+  "재직·이직": {
+   "ok": true,
+   "status_label": "이직을 생각하고 있어요"
+  },
+  "창작·프리랜서": {
+   "ok": true,
+   "status_label": "내 일을 시작하고 싶어요"
+  },
+  "학생": {
+   "ok": true,
+   "status_label": "취업을 준비하고 있어요"
+  },
+  "사업": {
+   "ok": true,
+   "status_label": "내 일을 시작하고 싶어요"
+  },
+  "쉬는 중": {
+   "ok": true,
+   "status_label": "쉬면서 방향을 찾고 있어요"
+  },
+  "기타(직접 적기)": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "기타 · 시험 준비 중": {
+   "ok": true,
+   "status_label": "시험을 준비하고 있어요"
+  },
+  "학생·사업·쉬는 중": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "이상한라벨": {
+   "ok": false,
+   "error": "WORK_STATUS_UNRECOGNIZED"
+  },
+  "(없음)": {
+   "ok": false,
+   "error": "WORK_STATUS_MISSING"
+  }
+ }
+}

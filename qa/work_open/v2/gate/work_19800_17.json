@@ -1,0 +1,21 @@
+{
+ "name": "work_19800_17",
+ "person": "유태양",
+ "site_label": "쉬는 중",
+ "canon": "쉬면서 방향을 찾고 있어요",
+ "qkey": "base",
+ "myun": false,
+ "tier": "19800",
+ "pages": 41,
+ "sex": "m",
+ "age": 58,
+ "asks": 3,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 work_19800_17.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [1, 6, 9, 16, 34, 35, 41]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.9
+}

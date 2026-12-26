@@ -1,0 +1,302 @@
+{
+ "work_19800_00": {
+  "md5": "8595cc6f94c44574d76e584e61a490a3",
+  "bytes": 2821124,
+  "pages": 41
+ },
+ "work_19800_01": {
+  "md5": "4d3fcbdf4a80e2d0d14d38f1d0bf0697",
+  "bytes": 2834619,
+  "pages": 41
+ },
+ "work_19800_02": {
+  "md5": "9ffb33d597ca0c350e12e486e28cabc3",
+  "bytes": 2823365,
+  "pages": 41
+ },
+ "work_19800_03": {
+  "md5": "7934a2a32d0d7ca4dc77f3dad66468ca",
+  "bytes": 2785148,
+  "pages": 41
+ },
+ "work_19800_04": {
+  "md5": "4ba5f20fecd25c86a7f5a8515d76ce66",
+  "bytes": 2794555,
+  "pages": 41
+ },
+ "work_19800_05": {
+  "md5": "a7fe3c5e636417ba6e39d44d9ed708db",
+  "bytes": 2793242,
+  "pages": 41
+ },
+ "work_19800_06": {
+  "md5": "c1722386885af444d71b6081d1b1866f",
+  "bytes": 2808443,
+  "pages": 41
+ },
+ "work_19800_07": {
+  "md5": "a07762c9cac4ad8b78da59d73a9b928b",
+  "bytes": 2812923,
+  "pages": 41
+ },
+ "work_19800_08": {
+  "md5": "062f1f8f997d03b734d5b41352d24c76",
+  "bytes": 2792912,
+  "pages": 41
+ },
+ "work_19800_09": {
+  "md5": "73b4e0d261806fc664c24be82948525a",
+  "bytes": 2803988,
+  "pages": 41
+ },
+ "work_19800_10": {
+  "md5": "d9b8bcf4fabb8bc181debf7ed88f1f11",
+  "bytes": 2836826,
+  "pages": 41
+ },
+ "work_19800_11": {
+  "md5": "304dc4e940c76e703aae4015bfbb28a6",
+  "bytes": 2795054,
+  "pages": 41
+ },
+ "work_19800_12": {
+  "md5": "bc9d88fd50c6da490b7cc5720277f416",
+  "bytes": 2798721,
+  "pages": 41
+ },
+ "work_19800_13": {
+  "md5": "23602c3da59a2e3e92572a989e231fb1",
+  "bytes": 2786853,
+  "pages": 41
+ },
+ "work_19800_14": {
+  "md5": "070fafd99184d796f2295c2381c790b5",
+  "bytes": 2801484,
+  "pages": 41
+ },
+ "work_19800_15": {
+  "md5": "a2dc4516b22dd8532c86c7b63c5bbb91",
+  "bytes": 2791939,
+  "pages": 41
+ },
+ "work_19800_16": {
+  "md5": "5e976ad622e290bddfd52c620cf87866",
+  "bytes": 2779374,
+  "pages": 41
+ },
+ "work_19800_17": {
+  "md5": "d21747ff97d665a59b8d2712bde70633",
+  "bytes": 2808835,
+  "pages": 41
+ },
+ "work_19800_18": {
+  "md5": "c35e76e9be48d7e5e96a99e675cc616f",
+  "bytes": 2781569,
+  "pages": 41
+ },
+ "work_19800_19": {
+  "md5": "96dfdffbbc5475a61dbdcc5cd8efa9c2",
+  "bytes": 2803858,
+  "pages": 41
+ },
+ "work_19800_20": {
+  "md5": "260f5382c928f319b7a5c86df60247a6",
+  "bytes": 2798089,
+  "pages": 41
+ },
+ "work_19800_21": {
+  "md5": "9579875256516317cb796d81c73dfd08",
+  "bytes": 2784215,
+  "pages": 41
+ },
+ "work_19800_22": {
+  "md5": "fd48cb9f9f7b3ecbbcab18999d14594e",
+  "bytes": 2791765,
+  "pages": 41
+ },
+ "work_19800_23": {
+  "md5": "8d8ed26c00c0ac7f63014b4a79e5bd08",
+  "bytes": 2798352,
+  "pages": 41
+ },
+ "work_19800_24": {
+  "md5": "7c7c306275e562ad72f89f1876a777e1",
+  "bytes": 2788117,
+  "pages": 41
+ },
+ "work_19800_25": {
+  "md5": "5deb94680bf86b1973439ff55514bd94",
+  "bytes": 2800613,
+  "pages": 41
+ },
+ "work_19800_26": {
+  "md5": "58ab2e74e1c39456e1656c7bc499fa8e",
+  "bytes": 2817451,
+  "pages": 41
+ },
+ "work_19800_27": {
+  "md5": "b5ef0fbcb38bc57dce6833df70905646",
+  "bytes": 2790935,
+  "pages": 41
+ },
+ "work_19800_28": {
+  "md5": "3ceef5ecdac089cfab9504a04bff4486",
+  "bytes": 2794732,
+  "pages": 41
+ },
+ "work_19800_29": {
+  "md5": "46e6f82f283824786a332c47e22df8cb",
+  "bytes": 2822897,
+  "pages": 41
+ },
+ "work_9900_00": {
+  "md5": "888bf816c9fd3eb114f0c75af8e2a43f",
+  "bytes": 1750305,
+  "pages": 31
+ },
+ "work_9900_01": {
+  "md5": "82601e8f3f179ab895ec30c42747bfc9",
+  "bytes": 1753494,
+  "pages": 31
+ },
+ "work_9900_02": {
+  "md5": "e365c94a8c567345aba159c7d34887db",
+  "bytes": 1744385,
+  "pages": 31
+ },
+ "work_9900_03": {
+  "md5": "c14ad1790329a67553e0308b655e2001",
+  "bytes": 1710812,
+  "pages": 31
+ },
+ "work_9900_04": {
+  "md5": "8a1ff11c7de61b5bf5ed53618f0000cf",
+  "bytes": 1717160,
+  "pages": 31
+ },
+ "work_9900_05": {
+  "md5": "a7d99440f4e7b4a61f178c9bb3d37d6b",
+  "bytes": 1720437,
+  "pages": 31
+ },
+ "work_9900_06": {
+  "md5": "d2517b6888f32934ffc6da8b36fd37dd",
+  "bytes": 1744163,
+  "pages": 31
+ },
+ "work_9900_07": {
+  "md5": "f40efadc9ba0f5c4fd0c4ddd9e0d23c4",
+  "bytes": 1734776,
+  "pages": 31
+ },
+ "work_9900_08": {
+  "md5": "e909e81ba25d05b576810f4da40bd510",
+  "bytes": 1734007,
+  "pages": 31
+ },
+ "work_9900_09": {
+  "md5": "5f5071944d10924f41fb366742d989f4",
+  "bytes": 1728912,
+  "pages": 31
+ },
+ "work_9900_10": {
+  "md5": "8001f3de797c25153a53e63a1e56056f",
+  "bytes": 1761899,
+  "pages": 31
+ },
+ "work_9900_11": {
+  "md5": "eb62b9a75fd8d7038420a7cf69e4bc5e",
+  "bytes": 1724830,
+  "pages": 31
+ },
+ "work_9900_12": {
+  "md5": "9f6acecaad6e25b22be3b4ed0a42edda",
+  "bytes": 1716058,
+  "pages": 31
+ },
+ "work_9900_13": {
+  "md5": "1fdc20d1d507e95fff89ad623876f5b4",
+  "bytes": 1716523,
+  "pages": 31
+ },
+ "work_9900_14": {
+  "md5": "1bc2eb2d346045c8129744fa128a7d0e",
+  "bytes": 1736541,
+  "pages": 31
+ },
+ "work_9900_15": {
+  "md5": "9822ee761c13f43855bb36aac807389f",
+  "bytes": 1716528,
+  "pages": 31
+ },
+ "work_9900_16": {
+  "md5": "a2f57c188edd1e7daa9a1fe2694bacb7",
+  "bytes": 1714743,
+  "pages": 31
+ },
+ "work_9900_17": {
+  "md5": "4406dadf3e97ac58eef358a9073667a4",
+  "bytes": 1742126,
+  "pages": 31
+ },
+ "work_9900_18": {
+  "md5": "bafc866a3c2b25baec0aa027ca6beb44",
+  "bytes": 1724026,
+  "pages": 31
+ },
+ "work_9900_19": {
+  "md5": "7d33129daa0a43cda840b3a59f5a3d17",
+  "bytes": 1738832,
+  "pages": 31
+ },
+ "work_9900_20": {
+  "md5": "e92982c59cdb1590750b86e49dae2032",
+  "bytes": 1721478,
+  "pages": 31
+ },
+ "work_9900_21": {
+  "md5": "92428b6e130cbf62c0afb7ca095e8e03",
+  "bytes": 1720049,
+  "pages": 31
+ },
+ "work_9900_22": {
+  "md5": "4c354e2c255f790e990c3fb716b9d8f8",
+  "bytes": 1715969,
+  "pages": 31
+ },
+ "work_9900_23": {
+  "md5": "06c7e849cbdd24eeefd4fa63403565cc",
+  "bytes": 1740480,
+  "pages": 31
+ },
+ "work_9900_24": {
+  "md5": "4c9e890bce756a2bcccfa96bfca0ef34",
+  "bytes": 1716345,
+  "pages": 31
+ },
+ "work_9900_25": {
+  "md5": "b47887c8faf6c5ac584f8f9ff1217062",
+  "bytes": 1741450,
+  "pages": 31
+ },
+ "work_9900_26": {
+  "md5": "ad083956e1a95d4564b5423375d96668",
+  "bytes": 1739154,
+  "pages": 31
+ },
+ "work_9900_27": {
+  "md5": "487c7029acc3422c90a7fe674803d956",
+  "bytes": 1729731,
+  "pages": 31
+ },
+ "work_9900_28": {
+  "md5": "0aab499f2940078cef5fa5208b679db9",
+  "bytes": 1725106,
+  "pages": 31
+ },
+ "work_9900_29": {
+  "md5": "339cdebfd22aa76a83af344c9316f0eb",
+  "bytes": 1744290,
+  "pages": 31
+ }
+}

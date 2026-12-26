@@ -1,0 +1,23 @@
+{
+ "gate": {
+  "file": "gate_v7_c30238c9.py",
+  "md5": "c30238c9f92dbebc3749751c285e33dc"
+ },
+ "books": 7,
+ "verdict": {
+  "PASS": 7
+ },
+ "rule_counts_books": {},
+ "total_bad_rows": 0,
+ "pass_list": [
+  "work_19800_00",
+  "work_19800_11",
+  "work_19800_13",
+  "work_19800_16",
+  "work_19800_18",
+  "work_19800_23",
+  "work_19800_24"
+ ],
+ "fail_list": [],
+ "fails": {}
+}

@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""서버 /tmp/smv2 에 패치 v2 패키지·검증 스크립트 업로드 → 실행 → 산출물 내려받기 (라이브 무변경)."""
-import os, pathlib, sys
+"""서버 /tmp/smv3 에 패치 v3 패키지·검증 스크립트 업로드 → 실행 → 산출물 내려받기 (라이브 무변경)."""
+import os, pathlib
 import paramiko
 
-W = pathlib.Path('/workspace/work/paljagyeol/status-map-v2-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/status-map-v3-2026-12-26')
 HOST = '49.247.211.241'; USER = 'root'; KEY = os.path.expanduser('~/.ssh/paljagyeol_iwinv')
-R = '/tmp/smv2'
+R = '/tmp/smv3'
 
 
 def main():
@@ -18,29 +18,28 @@ def main():
             sftp.mkdir(path)
         except IOError:
             pass
-    for d in (R, R + '/pkg', R + '/pkg/checkout_v2', R + '/out', R + '/out/pdf'):
+    for d in (R, R + '/pkg', R + '/pkg/checkout_v3', R + '/out', R + '/out/pdf'):
         mk(d)
     files = {
-        R + '/pkg/checkout_v2/__init__.py': W / 'tests/pkg_v2/checkout/__init__.py',
-        R + '/pkg/checkout_v2/latpeed.py': W / 'patched/latpeed.py',
-        R + '/pkg/checkout_v2/config.py': W / 'inputs/live_config.py',
-        R + '/pkg/checkout_v2/db.py': W / 'inputs/live_db.py',
-        R + '/pkg/checkout_v2/alerts.py': W / 'inputs/live_alerts.py',
-        R + '/srv_status_map_v2.py': W / 'scripts/srv_status_map_v2.py',
+        R + '/pkg/checkout_v3/__init__.py': W / 'tests/pkg_v3/checkout/__init__.py',
+        R + '/pkg/checkout_v3/latpeed.py': W / 'patched/latpeed.py',
+        R + '/pkg/checkout_v3/config.py': W / 'inputs/live_config.py',
+        R + '/pkg/checkout_v3/db.py': W / 'inputs/live_db.py',
+        R + '/pkg/checkout_v3/alerts.py': W / 'inputs/live_alerts.py',
+        R + '/srv_status_map_v3.py': W / 'scripts/srv_status_map_v3.py',
     }
     for remote, local in files.items():
         sftp.put(str(local), remote)
     sftp.close()
 
-    si, so, se = c.exec_command(f'cd {R} && /opt/paljagyeol/venv/bin/python -u {R}/srv_status_map_v2.py; echo "[exit $?]"', timeout=900)
+    si, so, se = c.exec_command(f'cd {R} && /opt/paljagyeol/venv/bin/python -u {R}/srv_status_map_v3.py; echo "[exit $?]"', timeout=1200)
     out = so.read().decode('utf-8', 'replace')
     err = se.read().decode('utf-8', 'replace')
-    (W / 'logs/server_v2_run.log').write_text(out + ('\n[stderr]\n' + err if err else ''), encoding='utf-8')
-    print(out[-6000:])
+    (W / 'logs/server_v3_run.log').write_text(out + ('\n[stderr]\n' + err if err else ''), encoding='utf-8')
+    print(out[-8000:])
     if err.strip():
         print('[stderr]', err[:2000])
 
-    # download outputs
     sftp = c.open_sftp()
     qa = W / 'qa'
     qa.mkdir(exist_ok=True)

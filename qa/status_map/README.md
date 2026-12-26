@@ -1,40 +1,43 @@
-# `qa/status_map/` — status_map v2 사본 (기타 미인식 보류 · 충돌 우선순위) · 2026-12-26
+# `qa/status_map/` — status_map v3 사본 (유산·출산 보류 · 배란 · 약속 · 헤어질까/이혼할까) · 2026-12-26
 
 > **라이브 무변경.** 검수·합격 + 형준님 승인 후에만 반영합니다.
-> 이전 v1 배포 승인 근거: **형준님 2026-12-26 20:17 KST `[#28644]` "다 고쳐 다!!!!"** (20:41 KST 3파일 배포 완료 — `latpeed.py ceb73661…` · `config.py 3aa16be5…` · `db.py b3d9b802…`)
+> 이력: v1 라이브 배포(20:41 · `latpeed.py ceb73661`) → v2 사본(qa 커밋 `930f5bf` · `latpeed.py da9dff98`) → **v3 사본(이 커밋 · `latpeed.py 129b9999`)**
+> v2 시절 문서(v2 4부 PDF 로그 등)는 qa 커밋 `930f5bf` 의 `qa/status_map/` 에 그대로 남아 있다.
 
-## 1. 클로드·뮤즈 지적 2건 → v2 사본
+## 1. 클로드 `1586359053330677831` 지적 5건 → v3 사본
 
-| # | 지적 | v2 처리 |
+| # | 지적 | v3 처리 |
 |---|---|---|
-| 1 | 「기타」에서 아는 말을 못 찾으면 기본 첫 상태로 보내던 것 → **발송 보류 + 즉시 알림** | `_status_label_for()` 가 키워드를 못 찾으면 **`None`**. `_order_from_draft()`·`normalize()` 가 love·wealth·relation 에서도 None 이면 `PermanentError(<TOPIC>_STATUS_UNRECOGNIZED)` → 웹훅 **422** → `notify_unprocessable()` → `alerts.notify_operator()` (로그 WARNING + `OPERATOR_ALERT_WEBHOOK` **디스코드 운영알림**). 주문 생성 전에 멈춰 DB 주문 0건. 알림에 고객 문장·개인정보 없음(`상태 확인 필요(발송 보류): <코드> — …`, `extra.statusHold=true`). |
-| 2 | 키워드 충돌 우선순위 **이별 > 결혼 앞 > 기혼 > 연애 중** | love `기타` 규칙을 이 순서로 재배열(그 뒤 썸). `기타 · 남편과 헤어졌어요` → **헤어진 사람이 생각나요** (v1 은 기혼이에요). 결혼 앞 규칙은 `결혼 생활·결혼한` 을 먹지 않도록 한정, 기혼 규칙에 `결혼한/했`·`아이 아빠/엄마` 추가, 이별에 `이혼` 추가. |
-
-부수 정리: baby `첫째|둘째|터울` → 자연스럽게 기다리고 있어요 추가(「첫째가 있고 둘째 생각 중」) · wealth `휴직` → 직장에서 월급 받아요(사이트 라벨 `휴직 중이에요` 와 같은 상태) · `_STATUS_ETC_DEFAULT` 삭제.
+| 1 | 임신: 「임신했다가 유산했어요」「임신 중단」「아이를 보냈어요」 → 「지금 임신 중이에요」 책이 나감. `유산\|계류\|사산\|중단\|잃\|보냈` 은 맨 앞에서 보류와 알림 | `_STATUS_HOLD_RULES["baby"]` 맨 앞 · `_status_label_for()` 맨 앞에서 **None** → `BABY_STATUS_HOLD_LOSS` → 웹훅 **422** → `notify_unprocessable()` → 운영자 알림(`extra.statusHold=true`). 알림 힌트 「임신 중으로 바꿔 보내지 말 것」. 주문 0건·개인정보 0 |
+| 2 | 임신: 「출산했어요」「출산한 지 두 달」 → 임신 중이 아님. 보류 | `출산했\|출산한 지\|애 낳았` → 맨 앞에서 **None** → `BABY_STATUS_HOLD_BIRTH` (같은 알림 경로) |
+| 3 | 임신: `배란` → 시험관이 아니라 「자연스럽게 기다리고 있어요」 | 시험관 규칙에서 `배란` 제거 · 자연 기다림 규칙에 `배란` 추가 (`배란 유도 주사` 는 `주사` 로 시험관 유지) |
+| 4 | 연애: `약속` 한 낱말 제거 (「약속을 자꾸 어겨요」가 결혼 앞으로 감) | 결혼 앞 규칙에서 `약속` 제거 · `결혼 …약속` 만 남김 → 「약속을 자꾸 어겨요」는 **None(발송 보류 · LOVE_STATUS_UNRECOGNIZED)** |
+| 5 | 연애: 「헤어질까 고민」 → 연애 중, 「이혼할까 고민」 → 기혼 (아직 안 헤어진 분) | love 규칙 맨 앞 0-a~0-d 신설: 이별 표지(전 남친·재회·헤어졌·이혼했…) → 이별 · `이혼할까\|이혼할지` → 기혼 · 배우자+`헤어질까` → 기혼 · `헤어질까\|헤어질지` → 연애 중 |
 
 ## 2. 파일 목록
 
 | 경로 | 내용 |
 |---|---|
-| `status_mapping_table_28.md` | 사이트 QST **28라벨 전수표** (v1 → v2 · `#sta` 실옵션 대조 · 기타 키워드 규칙 · 미인식 보류 코드/알림) |
-| `six_sentences_test.md` | 클로드 시험 **6문장** 결과 표 + 5주제 매트릭스 + 충돌 우선순위 실측 |
-| `pdf_4books_check.md` | 가상 인물 **PDF 4부**(기혼 · 이별 · 구직 중 · 내 일을 해요) 표지·4번째 목차 확인 로그 |
-| `diff/latpeed.py.diff` | **v1 → v2** 바뀐 줄 (실제 이번 변경) |
-| `diff/latpeed.py.from_original.diff` | 원본(84761890) → v2 전체 (v1+v2) |
-| `diff/config.py.diff` · `diff/db.py.diff` | 원본 → v1/v2 (config `기혼이에요` 6종 복원 · db `status_note` 컬럼). **v2 에서 추가 변경 0** |
+| `status_mapping_table_28.md` | 사이트 QST **28라벨 전수표** + 기타 키워드 규칙 v3 + 보류 코드 + v2→v3 변경 요약 |
+| `six_sentences_test.md` | **v3 신규 9문장 + 기존 6문장** 실서버 실측 표 · v1/v2/v3 대조 · 오탐 방지 변형 |
+| `pdf_check_v3.md` | 가상 인물 **PDF 3부**(연애 중 · 기혼 · 자연 기다림) 표지·4번째 목차 확인 로그 |
+| `diff/latpeed.py.v2_to_v3.diff` | **v2 → v3** 바뀐 줄 (이번 변경) |
+| `diff/latpeed.py.diff` | 라이브 v1(20:41) → v3 |
+| `diff/latpeed.py.from_original.diff` | 원본(84761890) → v3 |
+| `diff/config.py.diff` · `diff/db.py.diff` | 원본 → v1 그대로 (**v3 추가 변경 0**) |
 | `patched/latpeed.py` · `patched/config.py` · `patched/db.py` | 반영 대기 사본 3파일 (md5 아래) |
-| `pdf/status_map_v2_{married_kimdaon,breakup_iharam,jobseeking_parkseoyul,mywork_choihangyeol}_19800.pdf` | 실제 PDF 4부 (라이브 생성기 `f9339de9` 렌더) |
-| `captures/status_map_v2_<key>_p01_cover.png` · `_p02_toc.png` · `_p06_p06.png` | 4부 × 표지/목차/6쪽 캡처 |
-| `txt/status_map_v2_<key>.txt` | 4부 페이지별 텍스트 추출 |
-| `logs/local_tests.log` · `logs/test_results_v2.json` | 로컬 단위 전수 **141/141 통과 · 0 실패** |
-| `logs/server_v2_run.log` · `logs/smv2_results.json` | 실서버 읽기 전용 검증 + PDF 4부 결과 원본 |
-| `scripts/` | `build_patch.py` · `run_tests.py` · `srv_status_map_v2.py` · `run_server_check.py` · `build_docs.py` |
+| `pdf/status_map_v3_{dating_윤서아,married_김다온,baby_natural_한지우}_19800.pdf` | 실제 PDF 3부 (라이브 생성기 `f9339de9` 렌더) |
+| `captures/status_map_v3_<key>_p01_cover.png` · `_p02_toc.png` · `_p06_p06.png` | 3부 × 표지/목차/6쪽 캡처 |
+| `txt/status_map_v3_<key>.txt` | 3부 페이지별 텍스트 추출 |
+| `logs/local_tests.log` · `logs/test_results_v3.json` | 로컬 단위 전수 **228/228 통과 · 0 실패** |
+| `logs/server_v3_run.log` · `logs/smv3_results.json` | 실서버 읽기 전용 검증 + PDF 3부 결과 원본 |
+| `scripts/` | `fetch_live.py` · `build_patch.py` · `run_tests.py` · `srv_status_map_v3.py` · `run_server_check.py` · `build_captures.py` · `build_docs.py` |
 
 ## 3. md5 · 기준 상태
 
-| 파일 | 라이브 현재 | 사본 v2 | 비고 |
+| 파일 | 라이브 현재 | 사본 v3 | 비고 |
 |---|---|---|---|
-| `latpeed.py` | `ceb73661efc11b405d47d2da74a03f71` (20:41 v1) | `da9dff98fc24ad5267b74eaa9338184e` | **사본만** — 라이브 무변경 |
+| `latpeed.py` | `ceb73661efc11b405d47d2da74a03f71` (20:41 v1) | `129b9999f6d557530f92feb6c896933c` | **사본만** — 라이브 무변경 |
 | `config.py` | `3aa16be5f5572fe116b4fea742b31550` | 같은 값 (변경 0) | v1 반영분 그대로 |
 | `db.py` | `b3d9b8020f55f9be84c1907a31e73a25` | 같은 값 (변경 0) | v1 반영분 그대로 |
 | `topic_maker_v2.html` | `f9339de9e709ef672f918da33443e1b7` | — | 렌더에 사용만 |
@@ -42,30 +45,37 @@
 | `pdfgen.py` | `f60982ffffb21ead30ad1899cec07e07` | — | 렌더에 사용만 |
 | `app.py` | `39418ff98272871d1be7f9305e7d488a` | — | 무변경 |
 
-## 4. 실측 요약 (전부 실서버 `/opt/paljagyeol/venv` · 패치 v2 모듈)
+## 4. 실측 요약 (전부 실서버 `/opt/paljagyeol/venv` · 패치 v3 모듈)
 
-- **28라벨 전수**: 라이브 `index.html` QST 라벨 28개(비기타 23 + 기타 5) 전부 → `#sta` 실옵션(`#sta 옵션 == config statuses` 5/5 주제)에 들어감. 불일치 **0**. 기타(문장 없음) 5개는 `None`(보류).
-- **시험 6문장**:
+- **28라벨 전수**: 비기타 23/23 `#sta` 실옵션 일치(`#sta` 옵션 == config statuses 5/5 주제) · 기타 5 = None(보류). v2 와 같음.
+- **시험 15문장(기존 6 + 신규 9)** 전부 기대대로:
 
-| 문장 | 주제 | 사이트가 보내는 값 | v2 결과 | 판정 | v1(라이브) 결과 |
-|---|---|---|---|---|---|
-| 「남편과 헤어졌어요」 | love | `기타 · 남편과 헤어졌어요` | 헤어진 사람이 생각나요 | 발송 | 기혼이에요 ❌ |
-| 「곧 결혼해요」 | love | `기타 · 곧 결혼해요` | 결혼을 앞두고 있어요 | 발송 | 결혼을 앞두고 있어요 |
-| 「썸 타는 중」 | love | `기타 · 썸 타는 중` | 썸이 있어요 | 발송 | 썸이 있어요 |
-| 「첫째가 있고 둘째 생각 중」 | baby | `첫째가 있고 둘째 생각 중` | 자연스럽게 기다리고 있어요 | 발송 | 자연스럽게 기다리고 있어요 |
-| 「육아휴직 중」 | work | `기타 · 육아휴직 중` | 쉬면서 방향을 찾고 있어요 | 발송 | 쉬면서 방향을 찾고 있어요 |
-| 「그냥 궁금해서요」 | love | `기타 · 그냥 궁금해서요` | **None → `LOVE_STATUS_UNRECOGNIZED`** | **발송 보류(422) + 운영자 알림** | 지금은 혼자예요 ❌ |
+| 문장 | 주제 | v3 결과 | 판정 |
+|---|---|---|---|
+| 「임신했다가 유산했어요」 | baby | **None** | 발송 보류(PermanentError 422) · `BABY_STATUS_HOLD_LOSS` |
+| 「임신 중단」 | baby | **None** | 발송 보류(PermanentError 422) · `BABY_STATUS_HOLD_LOSS` |
+| 「아이를 보냈어요」 | baby | **None** | 발송 보류(PermanentError 422) · `BABY_STATUS_HOLD_LOSS` |
+| 「출산했어요」 | baby | **None** | 발송 보류(PermanentError 422) · `BABY_STATUS_HOLD_BIRTH` |
+| 「출산한 지 두 달」 | baby | **None** | 발송 보류(PermanentError 422) · `BABY_STATUS_HOLD_BIRTH` |
+| 「배란일」 | baby | 자연스럽게 기다리고 있어요 | 발송 대기(주문 생성) |
+| 「약속을 자꾸 어겨요」 | love | **None** | 발송 보류(PermanentError 422) · `LOVE_STATUS_UNRECOGNIZED` |
+| 「헤어질까 고민이에요」 | love | 연애 중이에요 | 발송 대기(주문 생성) |
+| 「이혼할까 고민이에요」 | love | 기혼이에요 | 발송 대기(주문 생성) |
+| 「남편과 헤어졌어요」 | love | 헤어진 사람이 생각나요 | 발송 대기(주문 생성) |
+| 「곧 결혼해요」 | love | 결혼을 앞두고 있어요 | 발송 대기(주문 생성) |
+| 「썸 타는 중」 | love | 썸이 있어요 | 발송 대기(주문 생성) |
+| 「첫째가 있고 둘째 생각 중」 | baby | 자연스럽게 기다리고 있어요 | 발송 대기(주문 생성) |
+| 「육아휴직 중」 | work | 쉬면서 방향을 찾고 있어요 | 발송 대기(주문 생성) |
+| 「그냥 궁금해서요」 | love | **None** | 발송 보류(PermanentError 422) · `LOVE_STATUS_UNRECOGNIZED` |
 
-- **PDF 4부** (19,800원 · 41~44쪽 · over 0 · phone_danger 0 · /Luminosity 0 · page_errors 0):
-  - **기혼** 김다온 → `기혼이에요`(#sta 5): 표지 「**부부 이야기**」·「두 사람의 때와 마음을」 · 4번째 목차 「**우리 둘의 분위기**」(6쪽, 6쪽 그림 제목 일치)
-  - **이별** 이하람 → `헤어진 사람이 생각나요`(#sta 4): 표지 「**사랑 이야기**」·「인연의 때와 사람을」 · 4번째 목차 「**내게 편한 사람의 분위기**」(6쪽) · 6번째 목차 「**마음을 쉬게 할 곳**」(8쪽, breakup 전용)
-  - **구직 중** 박서율 → `학생·취업 준비 중이에요`(#sta 3): 표지 「**재물 이야기**」 · 4번째 목차 「**돈의 별**」(6쪽) · 44쪽
-  - **내 일을 해요** 최한결 → `사업·가게를 해요`(#sta 1): 표지 「**재물 이야기**」 · 4번째 목차 「**돈의 별**」(6쪽) · 43쪽
-  - ⚠️ 재물 두 부는 표지·4번째 목차가 **상태별로 갈리지 않음** — 라이브 `topic_maker_v2.html` wealth 갈래는 `#sta` 값을 본문에 읽지 않음(실측: `$('sta')` 사용은 love·work·baby·relation 4갈래에만 있음). 상태 라벨은 #sta 3번/1번에 정확히 선택됐고, wealth 는 선택 상태가 결과물에 영향을 주지 않는 구조(즉 다른 상태의 책이 나갈 위험 없음). love 기혼·이별은 실제로 책이 상태에 맞게 갈림.
+- **PDF 3부** (19,800원 · 41쪽 · over 0 · phone_danger 0 · /Luminosity 0 · page_errors 0):
+  - **연애 중** 윤서아 → `연애 중이에요`(#sta 2): 표지 「**연애 이야기**」 · 04 「**내게 편한 사람의 분위기**」(6쪽) · 06 「둘이 가 보면 좋은 곳」
+  - **기혼** 김다온 → `기혼이에요`(#sta 5): 표지 「**부부 이야기**」 · 04 「**우리 둘의 분위기**」(6쪽)
+  - **자연 기다림** 한지우 → `자연스럽게 기다리고 있어요`(#sta 0): 표지 「**아이 이야기**」 · 04 「**아이와 나 사이**」(6쪽)
 
 ## 5. 반영 순서 (합격 + 형준님 승인 후)
 
-1. `/opt/paljagyeol/checkout-server/checkout/latpeed.py` 한 파일만 교체 (config·db 변경 0) — 백업 후 `ceb73661… → da9dff98…`
+1. `/opt/paljagyeol/checkout-server/checkout/latpeed.py` 한 파일만 교체 (config·db 변경 0) — 백업 후 `ceb73661… → 129b9999…`
 2. `python3 -m py_compile` → `systemctl restart paljagyeol-checkout` → healthz·기동 로그·md5 확인
-3. 실서버 6문장·미인식 보류(422)·운영자 알림 실측
+3. 실서버 15문장·보류(422)·운영자 알림 실측
 4. 롤백: 백업 `latpeed.py` 복원 + restart

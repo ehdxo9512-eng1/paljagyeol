@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""status_map v2 사본 단위 전수 시험 (라이브 무변경 · 파일만 읽음).
+"""status_map v3 사본 단위 전수 시험 (라이브 무변경 · 파일만 읽음).
 
-- tests/pkg_v2/checkout: patched/latpeed.py + inputs/live_config.py·live_db.py·live_alerts.py
-- tests/pkg_v1/checkout: inputs/live_latpeed.py (현재 라이브 v1) — 6문장 v1/v2 대조용
-- 28개 사이트 QST 라벨 전수, #sta(TOP[topic].st) == config statuses,
-  기타 미인식 → None, 충돌 우선순위(이별 > 결혼 앞 > 기혼 > 연애 중), 시험 6문장,
-  _order_from_draft / normalize 보류(PermanentError) 동작, 알림 문구.
+- tests/pkg_v3/checkout : patched/latpeed.py (v3) + inputs/live_config.py·live_db.py·live_alerts.py
+- tests/pkg_v2/checkout : ../status-map-v2-2026-12-26/patched/latpeed.py (v2 사본) — v2/v3 대조
+- tests/pkg_v1/checkout : inputs/live_latpeed.py (현재 라이브 v1 20:41) — v1/v3 대조
+검사: 28개 사이트 QST 라벨 전수 · #sta == config · v2 6문장 유지 · v3 9문장 ·
+      보류(유산·출산) 규칙과 오탐 방지 · love 우선순위 유지 · _order_from_draft 보류 코드 · 알림 문구.
 """
 import json
 import pathlib
@@ -14,7 +14,8 @@ import shutil
 import sys
 import traceback
 
-W = pathlib.Path('/workspace/work/paljagyeol/status-map-v2-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/status-map-v3-2026-12-26')
+V2W = pathlib.Path('/workspace/work/paljagyeol/status-map-v2-2026-12-26')
 IN = W / 'inputs'
 
 
@@ -47,8 +48,6 @@ def parse_qst(html):
     s = html[i:i + 6000]
     out = []
     for topic in ('love', 'work', 'baby', 'wealth', 'relation'):
-        seg = s[s.index(topic + ':{'):]
-        seg = seg[:seg.index('st:[')]
         st = s[s.index(topic + ':{'):]
         st = st[st.index('st:['):st.index(']}', st.index('st:['))]
         labels = re.findall(r't:"([^"]+)"', st)
@@ -75,10 +74,15 @@ def main():
     qst = parse_qst(qst_html)
     top = parse_top_st(top_html)
 
-    pkg_v2 = build_pkg('pkg_v2', W / 'patched/latpeed.py')
-    pkg_v1 = build_pkg('pkg_v1', IN / 'live_latpeed.py')
+    build_pkg('pkg_v3', W / 'patched/latpeed.py')
+    build_pkg('pkg_v2', V2W / 'patched/latpeed.py')
+    build_pkg('pkg_v1', IN / 'live_latpeed.py')
 
-    lp2, cfg = load(pkg_v2, 'v2')
+    lp3, cfg = load(W / 'tests/pkg_v3', 'v3')
+    lp2, _ = load(W / 'tests/pkg_v2', 'v2')
+    lp1, _ = load(W / 'tests/pkg_v1', 'v1')
+    lp3, cfg = load(W / 'tests/pkg_v3', 'v3')   # reload v3 (모듈 이름 충돌 방지)
+
     checks = []
     fails = []
 
@@ -93,13 +97,13 @@ def main():
     for t in ('love', 'work', 'baby', 'wealth', 'relation'):
         ck(f'#sta옵션==config[{t}]', top[t], cfg.TOPICS[t]['statuses'])
 
-    # 1) 28개 QST 라벨 전수 → 전부 그 주제 #sta 옵션
+    # 1) 28개 QST 라벨 전수 (v3 에서도 동일)
     EXPECTED_28 = {
         ('love', '솔로·썸'): '지금은 혼자예요',
         ('love', '연애 중'): '연애 중이에요',
         ('love', '이별·재회'): '헤어진 사람이 생각나요',
         ('love', '기혼'): '기혼이에요',
-        ('love', '기타(직접 적기)'): None,  # 문장 없음 → 보류
+        ('love', '기타(직접 적기)'): None,
         ('work', '취업 준비'): '취업을 준비하고 있어요',
         ('work', '재직·이직'): '이직을 생각하고 있어요',
         ('work', '창작·프리랜서'): '내 일을 시작하고 싶어요',
@@ -131,109 +135,167 @@ def main():
     for t, l in all_labels:
         if l == '기타(직접 적기)':
             continue
-        got = lp2._status_label_for(t, l)
+        got = lp3._status_label_for(t, l)
         want = EXPECTED_28[(t, l)]
         ck(f'28:{t}:{l}', got, want)
         ck(f'28:{t}:{l}:in#sta', got in top[t], True)
         table28.append({'topic': t, 'site': l, 'mapped': got, 'in_sta': got in top[t]})
 
-    # 2) 시험 6문장 (클로드) — 주제별 + 사이트가 실제 보내는 값 모양
+    # 2) v2 시험 6문장 — v3 에서도 그대로
     six = [
-        ('남편과 헤어졌어요', 'love', '기타 · 남편과 헤어졌어요', '헤어진 사람이 생각나요'),
-        ('곧 결혼해요', 'love', '기타 · 곧 결혼해요', '결혼을 앞두고 있어요'),
-        ('썸 타는 중', 'love', '기타 · 썸 타는 중', '썸이 있어요'),
-        ('첫째가 있고 둘째 생각 중', 'baby', '첫째가 있고 둘째 생각 중', '자연스럽게 기다리고 있어요'),
-        ('육아휴직 중', 'work', '기타 · 육아휴직 중', '쉬면서 방향을 찾고 있어요'),
-        ('그냥 궁금해서요', 'love', '기타 · 그냥 궁금해서요', None),
+        ('남편과 헤어졌어요', 'love', '기타 · 남편과 헤어졌어요', '헤어진 사람이 생각나요', None),
+        ('곧 결혼해요', 'love', '기타 · 곧 결혼해요', '결혼을 앞두고 있어요', None),
+        ('썸 타는 중', 'love', '기타 · 썸 타는 중', '썸이 있어요', None),
+        ('첫째가 있고 둘째 생각 중', 'baby', '첫째가 있고 둘째 생각 중', '자연스럽게 기다리고 있어요', None),
+        ('육아휴직 중', 'work', '기타 · 육아휴직 중', '쉬면서 방향을 찾고 있어요', None),
+        ('그냥 궁금해서요', 'love', '기타 · 그냥 궁금해서요', None, None),
     ]
-    lp1, _ = load(pkg_v1, 'v1')
     six_rows = []
-    for sent, topic, wire, want in six:
-        got2 = lp2._status_label_for(topic, wire)
-        got1 = lp1._status_label_for(topic, wire)
-        ck(f'6문장:{sent}:{topic}', got2, want)
-        note2 = lp2._status_note_for(topic, wire)
-        ck(f'6문장note:{sent}', note2, sent)
+    for sent, topic, wire, want, want_code in six:
+        ck(f'6문장:{sent}:{topic}', lp3._status_label_for(topic, wire), want)
+        ck(f'6문장code:{sent}', lp3._status_hold_code(topic, wire), want_code)
         six_rows.append({
             'sentence': sent, 'topic': topic, 'wire_value': wire,
-            'v2_status_label': got2, 'v2_result': ('발송' if got2 else '발송 보류(None)'),
-            'v1_status_label': got1, 'v1_result': ('발송' if got1 else '발송 보류(None)'),
-            'note_saved': note2,
+            'v3': lp3._status_label_for(topic, wire), 'v3_code': lp3._status_hold_code(topic, wire),
+            'v2': lp2._status_label_for(topic, wire), 'v1': lp1._status_label_for(topic, wire),
+            'note_saved': lp3._status_note_for(topic, wire),
         })
-    # 6문장을 5주제 모두에 넣었을 때 행렬 (참고)
-    matrix = {}
-    for sent, _, wire, _ in six:
-        row = {}
-        for t in ('love', 'work', 'baby', 'wealth', 'relation'):
-            w = sent if t == 'baby' else '기타 · ' + sent
-            row[t] = lp2._status_label_for(t, w)
-        matrix[sent] = row
 
-    # 3) 충돌 우선순위 (이별 > 결혼 앞 > 기혼 > 연애 중)
-    pri = [
+    # 3) v3 신규 9문장 (클로드 1586359053330677831)
+    nine = [
+        ('임신했다가 유산했어요', 'baby', '임신했다가 유산했어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('임신 중단', 'baby', '임신 중단', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('아이를 보냈어요', 'baby', '아이를 보냈어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('출산했어요', 'baby', '출산했어요', None, 'BABY_STATUS_HOLD_BIRTH'),
+        ('출산한 지 두 달', 'baby', '출산한 지 두 달', None, 'BABY_STATUS_HOLD_BIRTH'),
+        ('배란일', 'baby', '배란일', '자연스럽게 기다리고 있어요', None),
+        ('약속을 자꾸 어겨요', 'love', '기타 · 약속을 자꾸 어겨요', None, None),
+        ('헤어질까 고민이에요', 'love', '기타 · 헤어질까 고민이에요', '연애 중이에요', None),
+        ('이혼할까 고민이에요', 'love', '기타 · 이혼할까 고민이에요', '기혼이에요', None),
+    ]
+    nine_rows = []
+    for sent, topic, wire, want, want_code in nine:
+        got = lp3._status_label_for(topic, wire)
+        code = lp3._status_hold_code(topic, wire)
+        ck(f'9문장:{sent}', got, want)
+        ck(f'9문장code:{sent}', code, want_code)
+        nine_rows.append({
+            'sentence': sent, 'topic': topic, 'wire_value': wire,
+            'v3': got, 'v3_code': code, 'v3_outcome': ('발송' if got else ('발송 보류 · ' + (code or ''))),
+            'v2': lp2._status_label_for(topic, wire),
+            'v2_code': (lp2._status_hold_code(topic, wire) if hasattr(lp2, '_status_hold_code') else None),
+            'v1': lp1._status_label_for(topic, wire),
+            'note_saved': lp3._status_note_for(topic, wire),
+        })
+
+    # 4) 보류 규칙 — 변형과 오탐 방지
+    hold_cases = [
+        ('baby', '유산했어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('baby', '계류유산 진단받았어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('baby', '작년에 사산했어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('baby', '임신 12주인데 중단해야 할까요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('baby', '아기를 잃었어요', None, 'BABY_STATUS_HOLD_LOSS'),
+        ('baby', '출산했어', None, 'BABY_STATUS_HOLD_BIRTH'),
+        ('baby', '출산한지 6개월 됐어요', None, 'BABY_STATUS_HOLD_BIRTH'),
+        ('baby', '애 낳았어요', None, 'BABY_STATUS_HOLD_BIRTH'),
+        # 오탐 방지 — 임신 중 문장은 그대로 임신 중
+        ('baby', '임신 초기인데 회사에 언제 말하는 게 좋을까요', '지금 임신 중이에요', None),
+        ('baby', '임신 8주인데 회사에 언제 알려야 할까요', '지금 임신 중이에요', None),
+        ('baby', '막달인데 출산 전에 꼭 마음 준비할 점이 있을까요', '지금 임신 중이에요', None),
+        ('baby', '출산 예정일과 좋은 날이 궁금해요', '지금 임신 중이에요', None),
+        ('baby', '병원에서 출산 날짜를 고르래요', '지금 임신 중이에요', None),
+        ('baby', '시험관 2차 실패하고 지쳤는데 몇 달 쉬고 다시 해야 할까요', '시험관이나 인공수정을 준비해요', None),
+        ('baby', '배란 유도 주사 맞고 있어요', '시험관이나 인공수정을 준비해요', None),
+        ('baby', '배란 테스트기 해요', '자연스럽게 기다리고 있어요', None),
+        ('baby', '생리 불순인데 배란이 되는 걸까요', '자연스럽게 기다리고 있어요', None),
+        ('baby', '첫째랑 나이 터울 4살 이상 벌어져도 괜찮을까요', '자연스럽게 기다리고 있어요', None),
+        ('baby', '둘째 계획 중인데 시기 언제가 좋을까요', '자연스럽게 기다리고 있어요', None),
+    ]
+    for topic, raw, want, want_code in hold_cases:
+        ck(f'보류/유지:{raw[:22]}', lp3._status_label_for(topic, raw), want)
+        ck(f'보류코드:{raw[:22]}', lp3._status_hold_code(topic, raw), want_code)
+
+    # 5) love v3 우선순위 — 헤어질까·이혼할까 · 약속 제거
+    love_cases = [
+        ('기타 · 헤어질까 고민이에요', '연애 중이에요'),
+        ('기타 · 헤어질지 고민돼요', '연애 중이에요'),
+        ('기타 · 여자친구랑 헤어질까 고민이에요', '연애 중이에요'),
+        ('기타 · 연애 3년 됐는데 헤어질까 고민이에요', '연애 중이에요'),
+        ('기타 · 이혼할까 고민이에요', '기혼이에요'),
+        ('기타 · 이혼할지 고민중이에요', '기혼이에요'),
+        ('기타 · 남편과 헤어질까 고민이에요', '기혼이에요'),
+        ('기타 · 남편이랑 이혼할까 고민이에요', '기혼이에요'),
+        ('기타 · 아내와 이혼할지 정해야 해요', '기혼이에요'),
+        ('기타 · 결혼한 지 3년인데 헤어질까 고민이에요', '기혼이에요'),
+        # 약속 — 낱말 하나는 제거, 결혼 약속만 결혼 앞
+        ('기타 · 약속을 자꾸 어겨요', None),
+        ('기타 · 약속 시간에 자꾸 늦어요', None),
+        ('기타 · 약속이 너무 많아요', None),
+        ('기타 · 결혼 약속을 했어요', '결혼을 앞두고 있어요'),
+        ('기타 · 결혼을 약속했어요', '결혼을 앞두고 있어요'),
+        ('기타 · 약속한 결혼 날짜가 다가와요', '결혼을 앞두고 있어요'),
+        # 기존 이별/기혼/연애/썸 유지
         ('기타 · 남편과 헤어졌어요', '헤어진 사람이 생각나요'),
-        ('기타 · 남편이랑 헤어지고 싶어요', '헤어진 사람이 생각나요'),
-        ('기타 · 아내와 이혼 고민 중이에요', '헤어진 사람이 생각나요'),
-        ('기타 · 남편이랑 결혼한 지 3년 됐어요', '기혼이에요'),
-        ('기타 · 결혼 생활이 힘들어요', '기혼이에요'),
+        ('기타 · 이혼했어요', '헤어진 사람이 생각나요'),
+        ('기타 · 헤어졌어요', '헤어진 사람이 생각나요'),
         ('기타 · 곧 결혼해요', '결혼을 앞두고 있어요'),
-        ('기타 · 결혼 준비 중이에요', '결혼을 앞두고 있어요'),
-        ('기타 · 연애 중인데 곧 결혼해요', '결혼을 앞두고 있어요'),
-        ('기타 · 연애 중인데 결혼 얘기가 나와요', '연애 중이에요'),
+        ('기타 · 남편이랑 결혼한 지 3년 됐어요', '기혼이에요'),
         ('기타 · 연애한 지 2년 됐어요', '연애 중이에요'),
-        ('기타 · 3년 만났는데 상대가 결혼 얘기를 자꾸 피해요', '연애 중이에요'),
-        ('기타 · 남편이랑 요즘 한마디도 안 하고 사는데 언제쯤 풀릴까요', '기혼이에요'),
-        ('기타 · 전 남친이 새벽에 연락 왔는데 다시 만나도 또 헤어질까요', '헤어진 사람이 생각나요'),
-        ('기타 · 소개팅남이 카톡은 빠른데 만나자는 말을 안 해요 마음 있는 걸까요', '썸이 있어요'),
-        ('기타 · 짝사랑 고백해도 될까요', '썸이 있어요'),
+        ('기타 · 썸 타는 중', '썸이 있어요'),
     ]
-    for raw, want in pri:
-        ck('우선순위:' + raw[5:], lp2._status_label_for('love', raw), want)
+    for raw, want in love_cases:
+        ck('love:' + raw[5:], lp3._status_label_for('love', raw), want)
 
-    # 4) 기타 미인식 → None (전 주제)
-    none_cases = [
-        ('love', '기타 · 그냥 궁금해서요'), ('love', '기타'), ('love', '기타(직접 적기)'),
-        ('work', '기타 · 그냥 궁금해서요'), ('work', '기타'),
-        ('baby', '그냥 궁금해서요'), ('baby', '기타'), ('baby', '기타 · 그냥 궁금해서요'),
-        ('wealth', '기타 · 전세 만기인데 집주인이 보증금 안 돌려줘서 너무 불안해요'),
-        ('wealth', '기타 · 작년에 코인으로 3천 날렸는데 올해 다시 들어가도 될까요'),
-        ('relation', '기타 · 나를 진짜 응원해 주는 귀인은 어떤 나이대·성격일까요'),
-        ('relation', '기타'),
-    ]
-    for t, raw in none_cases:
-        ck(f'미인식None:{t}:{raw[:24]}', lp2._status_label_for(t, raw), None)
-    # 매핑표에 없는(기타 아닌) 라벨도 None
-    ck('미지라벨None', lp2._status_label_for('love', '존재하지않는라벨'), None)
-    ck('옛합친칸None', lp2._status_label_for('work', '학생·사업·쉬는 중'), None)
-
-    # 5) 기타 인식 규칙 전수(20문장 감사 + 변형)
-    etc_cases = [
-        ('love', '기타 · 결혼 날짜를 잡았어요', '결혼을 앞두고 있어요'),
+    # 6) v2 우선순위·기타 인식·미인식 목록이 v3 에서도 그대로
+    keep = [
+        ('love', '기타 · 남편이랑 헤어지고 싶어요', '헤어진 사람이 생각나요'),
+        ('love', '기타 · 아내와 이혼 고민 중이에요', '헤어진 사람이 생각나요'),
+        ('love', '기타 · 결혼 생활이 힘들어요', '기혼이에요'),
+        ('love', '기타 · 결혼 준비 중이에요', '결혼을 앞두고 있어요'),
+        ('love', '기타 · 연애 중인데 곧 결혼해요', '결혼을 앞두고 있어요'),
+        ('love', '기타 · 연애 중인데 결혼 얘기가 나와요', '연애 중이에요'),
+        ('love', '기타 · 3년 만났는데 상대가 결혼 얘기를 자꾸 피해요', '연애 중이에요'),
+        ('love', '기타 · 남편이랑 요즘 한마디도 안 하고 사는데 언제쯤 풀릴까요', '기혼이에요'),
+        ('love', '기타 · 전 남친이 새벽에 연락 왔는데 다시 만나도 또 헤어질까요', '헤어진 사람이 생각나요'),
+        ('love', '기타 · 소개팅남이 카톡은 빠른데 만나자는 말을 안 해요 마음 있는 걸까요', '썸이 있어요'),
+        ('love', '기타 · 짝사랑 고백해도 될까요', '썸이 있어요'),
         ('work', '기타 · 연봉은 좋은데 야근이 너무 많아서 건강이 걱정돼요 퇴사할까요', '이직을 생각하고 있어요'),
         ('work', '기타 · 30대 중반에 완전히 다른 직무로 바꿔도 늦지 않을까요', '이직을 생각하고 있어요'),
         ('work', '기타 · 프리랜서 독립하면 첫 6개월 버틸 수 있을까요', '내 일을 시작하고 싶어요'),
         ('work', '기타 · 공무원 시험 2년째 떨어졌는데 한 번 더 도전할까요', '시험을 준비하고 있어요'),
-        ('baby', '시험관 2차 실패하고 지쳤는데 몇 달 쉬고 다시 해야 할까요', '시험관이나 인공수정을 준비해요'),
-        ('baby', '첫째랑 나이 터울 4살 이상 벌어져도 괜찮을까요', '자연스럽게 기다리고 있어요'),
-        ('baby', '임신 초기인데 회사에 언제 말하는 게 좋을까요', '지금 임신 중이에요'),
-        ('baby', '막달인데 출산 전에 꼭 마음 준비할 점이 있을까요', '지금 임신 중이에요'),
-        ('baby', '임신 8주인데 회사에 언제 알려야 할까요', '지금 임신 중이에요'),
         ('wealth', '기타 · 부모님이랑 같이 카페 차릴까 고민 중인데 동업해도 괜찮을까요', '사업·가게를 해요'),
         ('wealth', '기타 · 부업으로 스마트스토어랑 블로그 중 뭐가 저한테 맞을까요', '프리랜서·부업 중이에요'),
         ('wealth', '기타 · 월급 받으면서 부업도 하고 있어요', '프리랜서·부업 중이에요'),
         ('relation', '기타 · 10년 된 절친이랑 돈 문제로 틀어졌는데 먼저 연락해야 할까요', '친구 사이가 고민이에요'),
         ('relation', '기타 · 회사 팀장님이 저만 유독 찍는 것 같은데 어떻게 버틸까요', '직장·동료 사이가 고민이에요'),
         ('relation', '기타 · 시댁/처가랑 명절마다 너무 스트레스 받는데 거리 둬도 될까요', '가족 사이가 고민이에요'),
+        ('love', '기타 · 그냥 궁금해서요', None), ('love', '기타', None), ('love', '기타(직접 적기)', None),
+        ('work', '기타 · 그냥 궁금해서요', None), ('work', '기타', None),
+        ('baby', '그냥 궁금해서요', None), ('baby', '기타', None), ('baby', '기타 · 그냥 궁금해서요', None),
+        ('wealth', '기타 · 전세 만기인데 집주인이 보증금 안 돌려줘서 너무 불안해요', None),
+        ('relation', '기타', None),
+        ('love', '존재하지않는라벨', None), ('work', '학생·사업·쉬는 중', None),
     ]
-    for t, raw, want in etc_cases:
-        ck(f'기타:{t}:{raw[5:25]}', lp2._status_label_for(t, raw), want)
+    for topic, raw, want in keep:
+        ck(f'유지:{topic}:{raw[:20]}', lp3._status_label_for(topic, raw), want)
 
-    # 6) _order_from_draft — 미인식은 PermanentError(발송 보류), 인식은 주문 생성 필드
+    # 7) _order_from_draft — 보류 코드·발송 상태
     base_birth = {'y': 1995, 'm': 8, 'd': 30}
     base_top = {'lunar': False, 'leap': False, 'time': '09:00', 'unknownTime': False,
                 'city': '서울', 'gender': 'female'}
     pay = {'email': 'qa@example.com', 'name': '검증', 'method': 'card'}
     draft_cases = [
+        # v3 신규
+        ('baby', '임신했다가 유산했어요', 19800, 'BABY_STATUS_HOLD_LOSS', None),
+        ('baby', '임신 중단', 19800, 'BABY_STATUS_HOLD_LOSS', None),
+        ('baby', '아이를 보냈어요', 9900, 'BABY_STATUS_HOLD_LOSS', None),
+        ('baby', '출산했어요', 19800, 'BABY_STATUS_HOLD_BIRTH', None),
+        ('baby', '출산한 지 두 달', 19800, 'BABY_STATUS_HOLD_BIRTH', None),
+        ('baby', '배란일', 19800, '자연스럽게 기다리고 있어요', '배란일'),
+        ('love', '기타 · 약속을 자꾸 어겨요', 19800, 'LOVE_STATUS_UNRECOGNIZED', None),
+        ('love', '기타 · 헤어질까 고민이에요', 19800, '연애 중이에요', '헤어질까 고민이에요'),
+        ('love', '기타 · 이혼할까 고민이에요', 19800, '기혼이에요', '이혼할까 고민이에요'),
+        # v2 유지
         ('love', '기타 · 남편과 헤어졌어요', 19800, '헤어진 사람이 생각나요', '남편과 헤어졌어요'),
         ('love', '기타 · 곧 결혼해요', 19800, '결혼을 앞두고 있어요', '곧 결혼해요'),
         ('love', '기타 · 썸 타는 중', 19800, '썸이 있어요', '썸 타는 중'),
@@ -257,49 +319,42 @@ def main():
         else:
             d['statusLabel'] = raw
         try:
-            o = lp2._order_from_draft(d, 'TESTCODE', {'id': 'evt-test'}, {}, '{}', {}, pay, amount, 'webhook')
-            got = o['status_label']
-            ck(f'주문:{topic}:{raw[:18]}', got, want)
+            o = lp3._order_from_draft(d, 'TESTCODE', {'id': 'evt-test'}, {}, '{}', {}, pay, amount, 'webhook')
+            ck(f'주문:{topic}:{raw[:18]}', o['status_label'], want)
             ck(f'주문note:{topic}:{raw[:18]}', o.get('status_note'), want_note)
-            draft_rows.append({'topic': topic, 'input': raw, 'outcome': '발송 대기',
-                               'status_label': got, 'status_note': o.get('status_note')})
-        except lp2.PermanentError as e:
+            draft_rows.append({'topic': topic, 'input': raw, 'outcome': '발송 대기(주문 생성)',
+                               'status_label': got_or(o['status_label']), 'status_note': o.get('status_note')})
+        except lp3.PermanentError as e:
             ck(f'보류:{topic}:{raw[:18]}', e.code, want)
+            ck(f'보류Http:{topic}:{raw[:18]}', e.http_status, 422)
             draft_rows.append({'topic': topic, 'input': raw, 'outcome': '발송 보류(PermanentError 422)',
                                'status_label': None, 'status_note': None, 'code': e.code})
 
-    # baby 주문 경로
-    d = {'productId': 'topic_19800', 'topic': 'baby', 'birth': base_birth, 'name': '검증', 'worries': [],
-         'babyStatus': '첫째가 있고 둘째 생각 중', **base_top}
-    o = lp2._order_from_draft(d, 'TESTCODE', {'id': 'evt-b'}, {}, '{}', {}, pay, 19800, 'webhook')
-    ck('baby주문:첫째둘째', o['status_label'], '자연스럽게 기다리고 있어요')
-    ck('baby주문note:첫째둘째', o['status_note'], '첫째가 있고 둘째 생각 중')
-    d['babyStatus'] = '그냥 궁금해서요'
-    try:
-        lp2._order_from_draft(d, 'TESTCODE', {'id': 'evt-b2'}, {}, '{}', {}, pay, 19800, 'webhook')
-        ck('baby보류:그냥궁금', False, True)
-    except lp2.PermanentError as e:
-        ck('baby보류:그냥궁금', e.code, 'BABY_STATUS_UNRECOGNIZED')
-
-    # 7) 알림 문구 — 상태 보류 코드가 들어가고 개인정보(문장) 없음
+    # 8) 알림 문구 — 사유 코드가 들어가고 개인정보(문장) 없음
     alerts = []
-    orig_notify = lp2.alerts.notify_operator
+    orig_notify = lp3.alerts.notify_operator
 
     def fake_notify(kind, order=None, message='', extra=None):
         alerts.append({'kind': kind, 'message': message, 'extra': extra})
         return {'ok': True}
-    lp2.alerts.notify_operator = fake_notify
+    lp3.alerts.notify_operator = fake_notify
     try:
-        lp2.notify_unprocessable({'id': 'evt-x', 'payment': {'amount': 19800, 'status': 'SUCCESS', 'method': 'card'}},
+        lp3.notify_unprocessable({'id': 'evt-x', 'payment': {'amount': 19800, 'status': 'SUCCESS', 'method': 'card'}},
+                                 {}, '{}', 'BABY_STATUS_HOLD_LOSS', 422)
+        lp3.notify_unprocessable({'id': 'evt-y', 'payment': {'amount': 19800, 'status': 'SUCCESS', 'method': 'card'}},
+                                 {}, '{}', 'BABY_STATUS_HOLD_BIRTH', 422)
+        lp3.notify_unprocessable({'id': 'evt-z', 'payment': {'amount': 19800, 'status': 'SUCCESS', 'method': 'card'}},
                                  {}, '{}', 'LOVE_STATUS_UNRECOGNIZED', 422)
     finally:
-        lp2.alerts.notify_operator = orig_notify
-    ck('알림1건', len(alerts), 1)
-    ck('알림문구에코드', 'LOVE_STATUS_UNRECOGNIZED' in alerts[0]['message'], True)
-    ck('알림문구에발송보류', '발송 보류' in alerts[0]['message'], True)
-    ck('알림extra.statusHold', alerts[0]['extra'].get('statusHold'), True)
-    ck('알림extra.draftCode없음', alerts[0]['extra'].get('draftCode'), None)
-    ck('알림에문장없음', '그냥 궁금' not in alerts[0]['message'], True)
+        lp3.alerts.notify_operator = orig_notify
+    ck('알림3건', len(alerts), 3)
+    ck('알림LOSS문구', ('BABY_STATUS_HOLD_LOSS' in alerts[0]['message'] and '발송 보류' in alerts[0]['message']
+                      and '유산' in alerts[0]['message']), True)
+    ck('알림LOSS추가', alerts[0]['extra'].get('statusHold'), True)
+    ck('알림BIRTH문구', ('BABY_STATUS_HOLD_BIRTH' in alerts[1]['message'] and '출산' in alerts[1]['message']), True)
+    ck('알림BIRTH추가', alerts[1]['extra'].get('statusHold'), True)
+    ck('알림UNREC추가', alerts[2]['extra'].get('statusHold'), True)
+    ck('알림에문장없음', all('유산했어요' not in a['message'] for a in alerts), True)
 
     res = {
         'total_checks': len(checks),
@@ -307,21 +362,27 @@ def main():
         'fails': fails[:30],
         'table28': table28,
         'six_sentences': six_rows,
-        'six_matrix_all_topics': matrix,
+        'nine_sentences': nine_rows,
         'draft_rows': draft_rows,
+        'alerts': alerts,
     }
-    (W / 'out/test_results_v2.json').write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
+    (W / 'out/test_results_v3.json').write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
     print('TOTAL', len(checks), 'FAIL', len(fails))
-    for f in fails[:20]:
+    for f in fails[:30]:
         print(' FAIL', f)
-    print('--- 6문장')
+    print('--- v2 6문장 (v3 결과)')
     for r in six_rows:
-        print(' ', r['sentence'], '|', r['topic'], '|', r['wire_value'], '→ v2:', r['v2_status_label'] or 'None(보류)',
-              '| v1:', r['v1_status_label'] or 'None(보류)')
-    print('--- matrix')
-    for k, v in matrix.items():
-        print(' ', k, '→', json.dumps(v, ensure_ascii=False))
+        print(' ', r['sentence'], '|', r['topic'], '→ v3:', r['v3'] or ('None(보류)' + (' ' + r['v3_code'] if r['v3_code'] else '')),
+              '| v2:', r['v2'] or 'None(보류)', '| v1:', r['v1'] or 'None(보류)')
+    print('--- v3 신규 9문장')
+    for r in nine_rows:
+        print(' ', r['sentence'], '|', r['topic'], '→ v3:', r['v3'] or ('None(보류) ' + (r['v3_code'] or '')),
+              '| v2:', r['v2'] or 'None(보류)', '| v1:', r['v1'] or 'None(보류)')
     return 0 if not fails else 1
+
+
+def got_or(v):
+    return v
 
 
 if __name__ == '__main__':

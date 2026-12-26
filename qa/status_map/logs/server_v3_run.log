@@ -1,0 +1,28 @@
+HTML f9339de9e709ef672f918da33443e1b7 INDEX 737d672d443228020aad9b1f5feb32ce V3 129b9999f6d557530f92feb6c896933c
+QST_LABELS 28 {'love': 5, 'work': 7, 'baby': 4, 'wealth': 7, 'relation': 5}
+STA_OPTIONS_EQ_CONFIG True
+LABELS28_OK True []
+SENT 남편과 헤어졌어요 | love | 기타 · 남편과 헤어졌어요 → 헤어진 사람이 생각나요 | 발송 대기(주문 생성) 
+SENT 곧 결혼해요 | love | 기타 · 곧 결혼해요 → 결혼을 앞두고 있어요 | 발송 대기(주문 생성) 
+SENT 썸 타는 중 | love | 기타 · 썸 타는 중 → 썸이 있어요 | 발송 대기(주문 생성) 
+SENT 첫째가 있고 둘째 생각 중 | baby | 첫째가 있고 둘째 생각 중 → 자연스럽게 기다리고 있어요 | 발송 대기(주문 생성) 
+SENT 육아휴직 중 | work | 기타 · 육아휴직 중 → 쉬면서 방향을 찾고 있어요 | 발송 대기(주문 생성) 
+SENT 그냥 궁금해서요 | love | 기타 · 그냥 궁금해서요 → None | 발송 보류(PermanentError 422) LOVE_STATUS_UNRECOGNIZED
+SENT 임신했다가 유산했어요 | baby | 임신했다가 유산했어요 → None | 발송 보류(PermanentError 422) BABY_STATUS_HOLD_LOSS
+SENT 임신 중단 | baby | 임신 중단 → None | 발송 보류(PermanentError 422) BABY_STATUS_HOLD_LOSS
+SENT 아이를 보냈어요 | baby | 아이를 보냈어요 → None | 발송 보류(PermanentError 422) BABY_STATUS_HOLD_LOSS
+SENT 출산했어요 | baby | 출산했어요 → None | 발송 보류(PermanentError 422) BABY_STATUS_HOLD_BIRTH
+SENT 출산한 지 두 달 | baby | 출산한 지 두 달 → None | 발송 보류(PermanentError 422) BABY_STATUS_HOLD_BIRTH
+SENT 배란일 | baby | 배란일 → 자연스럽게 기다리고 있어요 | 발송 대기(주문 생성) 
+SENT 약속을 자꾸 어겨요 | love | 기타 · 약속을 자꾸 어겨요 → None | 발송 보류(PermanentError 422) LOVE_STATUS_UNRECOGNIZED
+SENT 헤어질까 고민이에요 | love | 기타 · 헤어질까 고민이에요 → 연애 중이에요 | 발송 대기(주문 생성) 
+SENT 이혼할까 고민이에요 | love | 기타 · 이혼할까 고민이에요 → 기혼이에요 | 발송 대기(주문 생성) 
+BOOK dating {"ok": true, "status_label": "연애 중이에요", "sta_index": 2, "pages": 41, "cover_name": "연애 이야기", "toc04": "내게 편한 사람의 분위기", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "2c23dc26541e4e4751d39ecdc5be2606", "secs": 14.0, "error": null}
+BOOK married {"ok": true, "status_label": "기혼이에요", "sta_index": 5, "pages": 41, "cover_name": "부부 이야기", "toc04": "우리 둘의 분위기", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "6a1b473c2c281fa027e4082a88a6fc90", "secs": 13.4, "error": null}
+BOOK baby_natural {"ok": true, "status_label": "자연스럽게 기다리고 있어요", "sta_index": 0, "pages": 41, "cover_name": "아이 이야기", "toc04": "아이와 나 사이", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "45b82bfdd22c4819f984fa174b13a63b", "secs": 14.7, "error": null}
+DONE
+[exit 0]
+
+[stderr]
+/opt/paljagyeol/venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(

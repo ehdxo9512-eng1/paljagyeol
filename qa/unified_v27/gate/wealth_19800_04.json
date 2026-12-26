@@ -1,0 +1,22 @@
+{
+ "name": "wealth_19800_04",
+ "topic": "wealth",
+ "person": "탁지윤",
+ "tier": "19800",
+ "site_label": "직장에서 월급 받아요",
+ "canon": "직장에서 월급 받아요",
+ "state": null,
+ "pages": 44,
+ "expected": 44,
+ "sex": "f",
+ "age": 31,
+ "asks": 3,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 wealth_19800_04.pdf 44쪽 0건 (글자를 못 읽는 그림 쪽 [11, 18, 37]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 1.0
+}

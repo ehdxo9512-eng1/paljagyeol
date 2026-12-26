@@ -1,0 +1,75 @@
+{
+ "name": "baby_9900_05",
+ "topic": "baby",
+ "i": 5,
+ "person": "박서연",
+ "tier": "9900",
+ "qs": [
+  "임신 중인데 남편이 안 도와줘요"
+ ],
+ "site_label": "지금 임신 중이에요",
+ "canon": "지금 임신 중이에요",
+ "qkey": null,
+ "student": false,
+ "state": "early",
+ "week": 12,
+ "sex": "f",
+ "age": 29,
+ "asks": 1,
+ "pdf": "/workspace/work/paljagyeol/unified-v27-2026-12-26/out/pdf/baby_9900_05.pdf",
+ "ok": true,
+ "pages": 15,
+ "expected": 15,
+ "dom_pages": 15,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 10,
+  "deepDom": 10,
+  "months": 0,
+  "monthDom": 0,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 1,
+  "ansDom": 1,
+  "baseDom": 8,
+  "daysDom": 0,
+  "total": 21
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 1,
+  "ties": 0
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": [],
+ "phone_danger": 0,
+ "phone_flattened_pages": 2,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 1325988,
+ "luminosity": 0,
+ "smask": 2,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 10.3
+}

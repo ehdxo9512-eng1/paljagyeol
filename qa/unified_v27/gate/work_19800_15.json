@@ -1,0 +1,22 @@
+{
+ "name": "work_19800_15",
+ "topic": "work",
+ "person": "권도훈",
+ "tier": "19800",
+ "site_label": "학생",
+ "canon": "취업을 준비하고 있어요",
+ "state": null,
+ "pages": 41,
+ "expected": 41,
+ "sex": "m",
+ "age": 43,
+ "asks": 3,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 work_19800_15.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [1, 6, 9, 16, 34, 35, 41]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 1.0
+}

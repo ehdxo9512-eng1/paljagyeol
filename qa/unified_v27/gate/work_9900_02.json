@@ -1,0 +1,22 @@
+{
+ "name": "work_9900_02",
+ "topic": "work",
+ "person": "김민수",
+ "tier": "9900",
+ "site_label": "창작·프리랜서",
+ "canon": "내 일을 시작하고 싶어요",
+ "state": null,
+ "pages": 31,
+ "expected": 31,
+ "sex": "m",
+ "age": 41,
+ "asks": 1,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 work_9900_02.pdf 31쪽 0건 (글자를 못 읽는 그림 쪽 [1, 6, 31]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7
+}

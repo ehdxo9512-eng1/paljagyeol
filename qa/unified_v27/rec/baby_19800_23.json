@@ -1,0 +1,77 @@
+{
+ "name": "baby_19800_23",
+ "topic": "baby",
+ "i": 23,
+ "person": "홍시우",
+ "tier": "19800",
+ "qs": [
+  "두 사람이 함께할 일은",
+  "기다리는 동안 챙길 것은",
+  "아이와 나는 어떤 결일까요"
+ ],
+ "site_label": "시험관이나 인공수정을 준비해요",
+ "canon": "시험관이나 인공수정을 준비해요",
+ "qkey": null,
+ "student": false,
+ "state": "care",
+ "week": null,
+ "sex": "m",
+ "age": 37,
+ "asks": 3,
+ "pdf": "/workspace/work/paljagyeol/unified-v27-2026-12-26/out/pdf/baby_19800_23.pdf",
+ "ok": true,
+ "pages": 41,
+ "expected": 41,
+ "dom_pages": 41,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 10,
+  "deepDom": 10,
+  "months": 12,
+  "monthDom": 12,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 3,
+  "ansDom": 3,
+  "baseDom": 14,
+  "daysDom": 1,
+  "total": 41
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 1,
+  "ties": 0
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": null,
+ "phone_danger": 0,
+ "phone_flattened_pages": 7,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 3274039,
+ "luminosity": 0,
+ "smask": 2,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 9.6
+}

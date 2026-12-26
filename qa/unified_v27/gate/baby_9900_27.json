@@ -1,0 +1,22 @@
+{
+ "name": "baby_9900_27",
+ "topic": "baby",
+ "person": "방성민",
+ "tier": "9900",
+ "site_label": "시험관이나 인공수정을 준비해요",
+ "canon": "시험관이나 인공수정을 준비해요",
+ "state": "care",
+ "pages": 33,
+ "expected": 33,
+ "sex": "m",
+ "age": 52,
+ "asks": 1,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_9900_27.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10, 11, 17]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.8
+}

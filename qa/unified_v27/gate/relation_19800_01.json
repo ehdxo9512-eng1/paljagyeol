@@ -1,0 +1,22 @@
+{
+ "name": "relation_19800_01",
+ "topic": "relation",
+ "person": "한예린",
+ "tier": "19800",
+ "site_label": "직장·동료 사이가 고민이에요",
+ "canon": "직장·동료 사이가 고민이에요",
+ "state": null,
+ "pages": 38,
+ "expected": 38,
+ "sex": "f",
+ "age": 31,
+ "asks": 3,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 relation_19800_01.pdf 38쪽 0건 (글자를 못 읽는 그림 쪽 [14, 32]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.8
+}

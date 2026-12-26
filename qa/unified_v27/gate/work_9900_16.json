@@ -1,0 +1,22 @@
+{
+ "name": "work_9900_16",
+ "topic": "work",
+ "person": "신하늘",
+ "tier": "9900",
+ "site_label": "취업 준비",
+ "canon": "취업을 준비하고 있어요",
+ "state": null,
+ "pages": 31,
+ "expected": 31,
+ "sex": "f",
+ "age": 26,
+ "asks": 1,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 work_9900_16.pdf 31쪽 0건 (글자를 못 읽는 그림 쪽 [1, 6, 31]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7
+}

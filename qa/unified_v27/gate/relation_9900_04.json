@@ -1,0 +1,22 @@
+{
+ "name": "relation_9900_04",
+ "topic": "relation",
+ "person": "탁지윤",
+ "tier": "9900",
+ "site_label": "가족 사이가 고민이에요",
+ "canon": "가족 사이가 고민이에요",
+ "state": null,
+ "pages": 32,
+ "expected": 32,
+ "sex": "f",
+ "age": 31,
+ "asks": 1,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 relation_9900_04.pdf 32쪽 0건 (글자를 못 읽는 그림 쪽 [12]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7
+}

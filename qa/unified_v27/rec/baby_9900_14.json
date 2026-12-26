@@ -1,0 +1,75 @@
+{
+ "name": "baby_9900_14",
+ "topic": "baby",
+ "i": 14,
+ "person": "조은별",
+ "tier": "9900",
+ "qs": [
+  "아이 소식은 언제쯤"
+ ],
+ "site_label": "자연스럽게 기다리고 있어요",
+ "canon": "자연스럽게 기다리고 있어요",
+ "qkey": null,
+ "student": false,
+ "state": "wait",
+ "week": null,
+ "sex": "f",
+ "age": 30,
+ "asks": 1,
+ "pdf": "/workspace/work/paljagyeol/unified-v27-2026-12-26/out/pdf/baby_9900_14.pdf",
+ "ok": true,
+ "pages": 32,
+ "expected": 32,
+ "dom_pages": 32,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 9,
+  "deepDom": 9,
+  "months": 12,
+  "monthDom": 12,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 1,
+  "ansDom": 1,
+  "baseDom": 14,
+  "daysDom": 1,
+  "total": 38
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 1,
+  "ties": 0
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": [],
+ "phone_danger": 0,
+ "phone_flattened_pages": 6,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 2771205,
+ "luminosity": 0,
+ "smask": 2,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 10.3
+}

@@ -1,0 +1,22 @@
+{
+ "name": "baby_19800_13",
+ "topic": "baby",
+ "person": "임재현",
+ "tier": "19800",
+ "site_label": "지금 임신 중이에요",
+ "canon": "지금 임신 중이에요",
+ "state": "mid",
+ "pages": 25,
+ "expected": 25,
+ "sex": "m",
+ "age": 54,
+ "asks": 3,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_19800_13.pdf 25쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10, 19]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7
+}

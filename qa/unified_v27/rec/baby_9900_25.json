@@ -1,0 +1,75 @@
+{
+ "name": "baby_9900_25",
+ "topic": "baby",
+ "i": 25,
+ "person": "양재민",
+ "tier": "9900",
+ "qs": [
+  "시술을 기다리며 챙길 것은"
+ ],
+ "site_label": "시험관이나 인공수정을 준비해요",
+ "canon": "시험관이나 인공수정을 준비해요",
+ "qkey": null,
+ "student": false,
+ "state": "care",
+ "week": null,
+ "sex": "m",
+ "age": 46,
+ "asks": 1,
+ "pdf": "/workspace/work/paljagyeol/unified-v27-2026-12-26/out/pdf/baby_9900_25.pdf",
+ "ok": true,
+ "pages": 33,
+ "expected": 33,
+ "dom_pages": 33,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 10,
+  "deepDom": 10,
+  "months": 12,
+  "monthDom": 12,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 1,
+  "ansDom": 1,
+  "baseDom": 14,
+  "daysDom": 1,
+  "total": 39
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 1,
+  "ties": 1
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": [],
+ "phone_danger": 0,
+ "phone_flattened_pages": 6,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 2800064,
+ "luminosity": 0,
+ "smask": 2,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 10.6
+}

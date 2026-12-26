@@ -1,0 +1,22 @@
+{
+ "name": "baby_9900_29",
+ "topic": "baby",
+ "person": "표승우",
+ "tier": "9900",
+ "site_label": "자연스럽게 기다리고 있어요",
+ "canon": "자연스럽게 기다리고 있어요",
+ "state": "wait",
+ "pages": 32,
+ "expected": 32,
+ "sex": "m",
+ "age": 39,
+ "asks": 1,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_9900_29.pdf 32쪽 0건 (글자를 못 읽는 그림 쪽 [6, 7, 8, 9, 10, 16]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7
+}

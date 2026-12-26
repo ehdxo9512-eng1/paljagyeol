@@ -1,0 +1,77 @@
+{
+ "name": "baby_19800_06",
+ "topic": "baby",
+ "i": 6,
+ "person": "강수빈",
+ "tier": "19800",
+ "qs": [
+  "남은 기간 마음 편히 지내려면",
+  "몸과 마음 챙길 때는",
+  "두 사람이 함께할 일은"
+ ],
+ "site_label": "지금 임신 중이에요",
+ "canon": "지금 임신 중이에요",
+ "qkey": null,
+ "student": false,
+ "state": "early",
+ "week": 5,
+ "sex": "f",
+ "age": 26,
+ "asks": 3,
+ "pdf": "/workspace/work/paljagyeol/unified-v27-2026-12-26/out/pdf/baby_19800_06.pdf",
+ "ok": true,
+ "pages": 23,
+ "expected": 23,
+ "dom_pages": 23,
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 10,
+  "deepDom": 10,
+  "months": 0,
+  "monthDom": 0,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 3,
+  "ansDom": 3,
+  "baseDom": 8,
+  "daysDom": 0,
+  "total": 23
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 0,
+  "ties": 1
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": null,
+ "phone_danger": 0,
+ "phone_flattened_pages": 3,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 1816283,
+ "luminosity": 0,
+ "smask": 2,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 8.1
+}

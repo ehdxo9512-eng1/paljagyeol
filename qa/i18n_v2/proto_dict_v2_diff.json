@@ -1,0 +1,799 @@
+[
+ {
+  "t": 6,
+  "field": "en",
+  "ko": "때가",
+  "before": "moment",
+  "after": "timing",
+  "reason": "뮤즈 00:51 — H1 \"your moment is written\" → timing 용어 통일"
+ },
+ {
+  "t": 46,
+  "field": "ja",
+  "ko": "인연·귀인",
+  "before": "ご縁・恩人",
+  "after": "ご縁・貴人",
+  "reason": "클로드 00:26 — t46 일본어 恩人 → 四柱推命 용어 貴人 (t158도)"
+ },
+ {
+  "t": 47,
+  "field": "en",
+  "ko": "가까워질 사람,",
+  "before": "Near you, ",
+  "after": "Keep close,",
+  "reason": "클로드 00:26 — t48 \"or far away\" 뜻 오역 → 주제 카드 한 줄 폭(390: 192px·nowrap)에 맞게 \"Keep close, / or keep away\" (클로드 원안 \"Who to keep close, / who to keep at a distance\"는 284px로 넘침)"
+ },
+ {
+  "t": 48,
+  "field": "en",
+  "ko": "거리 둘 사람",
+  "before": "or far away",
+  "after": "or keep away",
+  "reason": "클로드 00:26 — t48 뜻 오역 수정 (카드 폭 제한으로 짧게: Keep close, or keep away = 162px ≤ 192px)"
+ },
+ {
+  "t": 93,
+  "field": "ja",
+  "ko": "태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요",
+  "before": "生まれた場所を選ぶと、その土地の時刻に合わせます",
+  "after": "生まれた場所を選ぶと、その土地の時刻（当時の夏時間を含む）に合わせます",
+  "reason": "클로드 00:53 — 출생 도시·그때의 서머타임 안내"
+ },
+ {
+  "t": 93,
+  "field": "en",
+  "ko": "태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요",
+  "before": "Pick your birthplace and we'll adjust the time to that place",
+  "after": "Pick your birthplace and we'll adjust the time to that place, including the daylight saving in effect then",
+  "reason": "클로드 00:53 — 출생 도시·그때의 서머타임 안내"
+ },
+ {
+  "t": 101,
+  "field": "ja",
+  "ko": "2쪽 · 초롱 카드",
+  "before": "2頁・灯籠カード",
+  "after": "2ページ・灯籠カード",
+  "reason": "클로드 00:26 — 頁/ページ 혼용 → ページ 통일"
+ },
+ {
+  "t": 103,
+  "field": "ja",
+  "ko": "여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)",
+  "before": "八文字の五行配置・五つの気のバランス（蔵干まで数えた五行16個）・そばに置くとよい気（参考）",
+  "after": "八文字の五行配置・五つの気のバランス（蔵干まで数えた五行16個）・そばに置くとよい気",
+  "reason": "클로드 00:26 — t103 KO 원문 「(참고)」 잔여 → JA 번역에서 제거 (KO 원문은 라이브 무변경·별도 수정 제안)"
+ },
+ {
+  "t": 103,
+  "field": "en",
+  "ko": "여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)",
+  "before": "Five-element layout of the eight characters · balance of the five energies (16, counting hidden stems) · helpful energies to keep close (reference)",
+  "after": "Five-element layout of the eight characters · balance of the five energies (16, counting hidden stems) · helpful energies to keep close",
+  "reason": "클로드 00:26 — t103 KO 원문 「(참고)」 잔여 → EN 번역에서 제거"
+ },
+ {
+  "t": 106,
+  "field": "ja",
+  "ko": "3쪽 · 타고난 나는",
+  "before": "3頁・生まれ持った私",
+  "after": "3ページ・生まれ持ったわたし",
+  "reason": "클로드 00:26 — 頁→ページ·私→わたし 통일"
+ },
+ {
+  "t": 114,
+  "field": "ja",
+  "ko": "팔자결이 때를 읽는 세 걸음",
+  "before": "Paljagyeolが「時」を読む三つのステップ",
+  "after": "Paljagyeolが「時（時期・タイミング）」を読む三つのステップ",
+  "reason": "뮤즈 00:51 — JA 「時」는 시각으로 읽힘 → 본문에 時期·タイミング 병기"
+ },
+ {
+  "t": 122,
+  "field": "ja",
+  "ko": "연애·결혼, 일·이직, 재물·돈길, 인연·귀인,",
+  "before": "恋愛・結婚、仕事・転職、財運・お金の道、ご縁・恩人、",
+  "after": "恋愛・結婚、仕事・転職、財運・お金の道、ご縁・貴人、",
+  "reason": "클로드 00:26 — 恩人→貴人 (t122)"
+ },
+ {
+  "t": 123,
+  "field": "ja",
+  "ko": "각 주제에 맞춰 타고난 결, 흐름, 시기와 할 일·미룰 일을 이어서 풀어요. 점수나 단정 대신 결로 말해요.",
+  "before": "、テーマごとに生まれ持った質・流れ・時期・やるべきこと／見送ることを続けて読み解きます。点数や断定ではなく、質で語ります。",
+  "after": "。テーマごとに生まれ持った質・流れ・時期・やるべきこと／見送ることを続けて読み解きます。点数や断定ではなく、質で語ります。",
+  "reason": "클로드 00:26 — t122와 t123을 이으면 일본어 쉼표가 두 번 (、テーマ) → 문장 시작을 。로"
+ },
+ {
+  "t": 123,
+  "field": "en",
+  "ko": "각 주제에 맞춰 타고난 결, 흐름, 시기와 할 일·미룰 일을 이어서 풀어요. 점수나 단정 대신 결로 말해요.",
+  "before": "in texture rather than scores or absolutes.",
+  "after": "in plain words, not scores or verdicts.",
+  "reason": "클로드 00:26 — t123 EN \"in texture\" 뜻 통하지 않음 → \"in plain words, not scores or verdicts\""
+ },
+ {
+  "t": 131,
+  "field": "en",
+  "ko": "결제하신 풀이 번호가 있으면 후기를 남길 수 있어요.",
+  "before": "If you have an order number for a reading, you can leave a review.",
+  "after": "If you have your reading number, you can leave a review.",
+  "reason": "클로드 00:26 — t131 EN order number → reading number"
+ },
+ {
+  "t": 133,
+  "field": "ja",
+  "ko": "여덟 글자로 그대의 '때'를 짚어 드려요",
+  "before": "八つの文字で、あなたの「時」を読み解きます",
+  "after": "八つの文字で、あなたの「時（時期・タイミング）」を読み解きます",
+  "reason": "뮤즈 00:51 — JA 「時」 병기 권장 (본문)"
+ },
+ {
+  "t": 133,
+  "field": "en",
+  "ko": "여덟 글자로 그대의 '때'를 짚어 드려요",
+  "before": "Eight characters, and the timing of your life",
+  "after": "Your timing, read in eight characters.",
+  "reason": "뮤즈 00:51 — EN 문장 조각 느낌 → \"Your timing, read in eight characters.\""
+ },
+ {
+  "t": 158,
+  "field": "ja",
+  "ko": "사람 사이의 내 결, 귀인이 오는 길",
+  "before": "人との間にある自分の質、恩人が来る道",
+  "after": "人との間にある自分の質、貴人が来る道",
+  "reason": "클로드 00:26 — t158 恩人→貴人"
+ },
+ {
+  "t": 187,
+  "field": "ja",
+  "ko": "내 출생 정보 (자동 입력용)",
+  "before": "生まれた情報（自動入力用）",
+  "after": "出生情報（自動入力用）",
+  "reason": "클로드 00:26 — 生まれた情報/出生情報 혼용 → 出生情報 통일 (t191과 맞춤)"
+ },
+ {
+  "t": 164,
+  "field": "ja",
+  "ko": "로그인하면 어디서든 이어져요",
+  "before": "ログインすれば、どこでも続きが見られます",
+  "after": "ログインなしで、メールでお届けします",
+  "reason": "클로드 00:26 — t165~t186 카카오 로그인 대신 메일 안내 (해외 첫 판)"
+ },
+ {
+  "t": 164,
+  "field": "en",
+  "ko": "로그인하면 어디서든 이어져요",
+  "before": "Sign in and pick up where you left off, anywhere",
+  "after": "No sign-in — your reading arrives by email",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 165,
+  "field": "ja",
+  "ko": "카카오로 시작하면 내 풀이가 따라와요",
+  "before": "Kakaoで始めると、あなたの鑑定がついてきます",
+  "after": "ご入力のメールアドレスに、鑑定をお届けします",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 165,
+  "field": "en",
+  "ko": "카카오로 시작하면 내 풀이가 따라와요",
+  "before": "Start with Kakao and your readings follow you",
+  "after": "We send your reading to the email you enter",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 166,
+  "field": "ja",
+  "ko": "카카오로 시작하기",
+  "before": "Kakaoで始める",
+  "after": "メールで受け取る",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 166,
+  "field": "en",
+  "ko": "카카오로 시작하기",
+  "before": "Start with Kakao",
+  "after": "Get it by email",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 167,
+  "field": "ja",
+  "ko": "풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.",
+  "before": "鑑定は30日間開けます。Kakaoでログインすると、別の端末からも見られます。",
+  "after": "鑑定は30日間開けます。メールに届いたリンクから、いつでも開けます。",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 167,
+  "field": "en",
+  "ko": "풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.",
+  "before": "Readings stay open for 30 days. Sign in with Kakao to view them on other devices.",
+  "after": "Readings stay open for 30 days — open them anytime from the link in your email.",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 179,
+  "field": "ja",
+  "ko": "카카오로 로그인한 뒤 예전 주문을 연결할 수 있어요.",
+  "before": "Kakaoでログインしたあと、以前の注文を結びつけられます。",
+  "after": "以前のご注文は、ご注文時のメールアドレスでお探しいただけます。",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 179,
+  "field": "en",
+  "ko": "카카오로 로그인한 뒤 예전 주문을 연결할 수 있어요.",
+  "before": "Sign in with Kakao to link an earlier order.",
+  "after": "Find an earlier order with the email address you used at checkout.",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 181,
+  "field": "ja",
+  "ko": "아직 로그인 전이에요",
+  "before": "まだログインしていません",
+  "after": "ログインは不要です",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 181,
+  "field": "en",
+  "ko": "아직 로그인 전이에요",
+  "before": "You're not signed in yet",
+  "after": "No sign-in needed",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 182,
+  "field": "ja",
+  "ko": "카카오로 로그인하면 무료 풀이부터 PDF까지 한곳에 모여요.",
+  "before": "Kakaoでログインすると、無料鑑定からPDFまでひとつにまとまります。",
+  "after": "ご購入の鑑定は、ご入力のメールアドレス宛にお届けします。",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 182,
+  "field": "en",
+  "ko": "카카오로 로그인하면 무료 풀이부터 PDF까지 한곳에 모여요.",
+  "before": "Sign in with Kakao to keep free readings and PDFs in one place.",
+  "after": "Your readings — free or PDF — arrive at the email address you enter.",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 186,
+  "field": "ja",
+  "ko": "카카오로 로그인됨 · 내 풀이가 기기와 상관없이 이어져요",
+  "before": "Kakaoでログイン中・鑑定が端末をまたいで続きます",
+  "after": "メールでお届けします・鑑定は端末をまたいで開けます",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": 186,
+  "field": "en",
+  "ko": "카카오로 로그인됨 · 내 풀이가 기기와 상관없이 이어져요",
+  "before": "Signed in with Kakao · your readings follow you across devices",
+  "after": "Delivered by email · open your readings on any device",
+  "reason": "클로드 00:26 — 카카오 대신 메일 안내"
+ },
+ {
+  "t": "NEW",
+  "field": "ja/en",
+  "ko": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+  "before": null,
+  "after": [
+   "今、とてもつらい思いをされているのですね。鑑定より先に、話を聞いてくれる人が必要なように見えます。日本では いのちの電話 0120-783-556／#いのちSOS 0120-061-338、緊急時は 110（警察）・119（救急）へ。",
+   "It sounds like you're carrying a lot right now. Before any reading, it seems you need someone to talk to. In the U.S., call or text 988 (Suicide & Crisis Lifeline); in Japan, 0120-783-556 (Inochi no Denwa) or 0120-061-338 (#InochiSOS). In an emergency, call 911 (U.S.) or 110/119 (Japan)."
+  ],
+  "reason": "클로드 00:53 — 나라별 상담 번호 (한국 번호 109·112·1366·1350 → 현지 번호)"
+ },
+ {
+  "t": "NEW",
+  "field": "ja/en",
+  "ko": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 직장 안의 일은 고용노동부 1350에서 이야기를 들어 줘요.",
+  "before": null,
+  "after": [
+   "ひとりで抱え込まないでください。緊急時は 110（警察）・119（救急）。家庭や恋人のことは DV相談ナビ #8008、職場のことは 労働条件相談ほっとライン 0120-811-610 に相談できます。",
+   "You don't have to carry this alone. In an emergency call 911 (U.S.) or 110 (Japan). For domestic or relationship violence: 1-800-799-7233 (U.S. National DV Hotline) or #8008 (Japan). For workplace issues: 1-800-321-6742 (OSHA, U.S.) or 0120-811-610 (Japan)."
+  ],
+  "reason": "클로드 00:53 — 나라별 상담 번호 (한국 번호 109·112·1366·1350 → 현지 번호)"
+ },
+ {
+  "t": "NEW",
+  "field": "ja/en",
+  "ko": "마음이 많이 아프셨겠어요. 이 일은 사주로 풀지 않을게요. 곁에 계신 분이나 상담 선생님과 천천히 이야기를 나눠 보세요.",
+  "before": null,
+  "after": [
+   "心がとても痛まれたでしょう。このことは四柱で読み解きません。そばにいる方や、専門の相談員とゆっくりお話ししてみてください。",
+   "I'm so sorry — this is a lot to carry. We won't read this through your chart. Please talk it over slowly with someone close to you or a counselor."
+  ],
+  "reason": "클로드 00:53 — 나라별 상담 번호 (한국 번호 109·112·1366·1350 → 현지 번호)"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "로그인 전",
+  "before": null,
+  "after": [
+   "ログイン前",
+   "Not signed in"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "예전에 비로그인으로 본 풀이가 있나요?",
+  "before": null,
+  "after": [
+   "以前、ログインなしで見た鑑定はありますか？",
+   "Viewed a reading before without signing in?"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "풀이 번호(8자리)나 주문번호로 찾거나, 주문 때 적은 이메일·이름·생년월일로 찾아 지금 계정에 담을 수 있어요. 다른 사람의 풀이를 담지 못하도록 번호로 연결할 때도 결제할 때 적은 이메일을 꼭 확인해요.",
+  "before": null,
+  "after": [
+   "鑑定番号（8桁）やご注文番号で探すか、ご注文時のメールアドレス・お名前・生年月日で探して、いまの保管庫にまとめられます。他の方の鑑定を紛れ込ませないため、番号で紐づけるときもご注文時のメールアドレスを確認します。",
+   "Find it with the reading number (8 characters) or order number, or with the email, name and birth date from your order, and keep it in your library. To make sure nobody else’s reading is added, we also check the checkout email when you link by number."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "결제할 때 적은 이메일 (번호로 연결할 때도 필요해요)",
+  "before": null,
+  "after": [
+   "ご注文時のメールアドレス（番号で紐づけるときも必要です）",
+   "Email used at checkout (needed when linking by number too)"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "풀이 번호 또는 주문번호",
+  "before": null,
+  "after": [
+   "鑑定番号またはご注文番号",
+   "Reading number or order number"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "번호로 연결하기",
+  "before": null,
+  "after": [
+   "番号で紐づける",
+   "Link by number"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "또는 이메일·이름·생년월일로 찾기",
+  "before": null,
+  "after": [
+   "またはメールアドレス・お名前・生年月日で探す",
+   "Or find it by email, name and birth date"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "주문 때 적은 이름",
+  "before": null,
+  "after": [
+   "ご注文時の名義",
+   "Name used at checkout"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "이메일로 연결하기",
+  "before": null,
+  "after": [
+   "メールアドレスで紐づける",
+   "Link by email"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "내 계정에 저장해 두고 다음엔 자동 입력하기",
+  "before": null,
+  "after": [
+   "アカウントに保存して、次回から自動入力する",
+   "Save to my account and fill in automatically next time"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "카카오에서 받는 정보",
+  "before": null,
+  "after": [
+   "メールでお預かりする情報",
+   "What we keep from your email"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요.",
+  "before": null,
+  "after": [
+   "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報・ご住所・連絡先リストは受け取りません。",
+   "We keep only the email address you enter — no profile photo, password, phone number, payment details, address or contacts."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "마이에 직접 저장하는 정보",
+  "before": null,
+  "after": [
+   "この端末に保存する情報",
+   "Saved on this device"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입력용으로 저장해요. 마이에서 언제든 바로 지울 수 있고, 맨 아래 ‘카카오 연동 해제’를 누르면 즉시 삭제돼요.",
+  "before": null,
+  "after": [
+   "「保存する」を押したときだけ、お名前（任意）・生年月日・生まれた時刻（任意）・性別・出生都市を自動入力用に保存します。マイからいつでもすぐに消せます。",
+   "Only when you press Save do we store your name (optional), birth date, birth time (optional), gender and birth city for autofill. You can delete it anytime in My."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "안전하게 지켜요",
+  "before": null,
+  "after": [
+   "安全に守ります",
+   "Kept safe"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "팔자결은 암호화된 주소(https)로만 열려요. 로그인 상태를 기억하는 작은 표는 다른 프로그램이 읽지 못하게 막아 두고, 서버에는 원래 값을 되돌릴 수 없게 바꾼 형태로만 저장해요. 비회원 풀이는 30일이 지나면 만료돼요.",
+  "before": null,
+  "after": [
+   "Paljagyeolは暗号化された通信（https）でのみ開けます。ログイン状態を覚える小さな印は他のプログラムが読めないようにし、サーバーには元の値に戻せない形でのみ保存します。ログインなしで見た鑑定は30日で期限が切れます。",
+   "Paljagyeol opens only over an encrypted connection (https). The small token that remembers your session is blocked from other programs, and the server stores it only in a form that cannot be turned back. Readings viewed without signing in expire after 30 days."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "풀이에만 써요",
+  "before": null,
+  "after": [
+   "鑑定のためだけに使います",
+   "Used only for your reading"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "광고 발송이나 글 게시 권한은 없어요. 사주 풀이 생성과 보관함 재열람에만 써요. 결제는 래피드, 메일은 구글을 거쳐요.",
+  "before": null,
+  "after": [
+   "広告の送信や投稿の権限はありません。四柱鑑定の作成と保管庫での再表示にだけ使います。決済はPayPal、メールはGoogleを経由します。",
+   "No permission to send ads or post. We use it only to create your reading and to reopen it in your library. Payments go through PayPal, email through Google."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "문의 메일",
+  "before": null,
+  "after": [
+   "お問い合わせメール",
+   "Contact email"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "문의 전화",
+  "before": null,
+  "after": [
+   "お問い合わせ電話",
+   "Contact phone"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "로그인은 선택이에요. 로그인하지 않아도 무료 풀이와 990·2,990·9,900·19,800원 결제는 지금처럼 이용할 수 있어요. 로그인하면 보관함에 모아 두고 다른 기기에서도 이어 볼 수 있어요. 카카오로 받는 정보는 회원번호와 닉네임뿐이에요.",
+  "before": null,
+  "after": [
+   "ログインは不要です。無料の鑑定もお支払いも、これまでどおりご利用いただけます。ご購入の鑑定は、ご入力のメールアドレス宛にお届けします。",
+   "No sign-in needed. Free readings and paid readings work just as before. Your purchased readings arrive at the email address you enter."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "카카오에서 받는 건 회원번호·닉네임뿐이에요.",
+  "before": null,
+  "after": [
+   "お預かりするのはメールアドレスだけです。",
+   "We only keep the email address you enter."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+  "before": null,
+  "after": [
+   "プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+   "No profile photo, password, phone number or payment details."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요.",
+  "before": null,
+  "after": [
+   "出生情報は、マイで「保存する」を選んだときだけ保存します。",
+   "Birth details are saved only when you choose Save in My."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "광고나 글 게시 권한은 없어요.",
+  "before": null,
+  "after": [
+   "広告配信や投稿の権限はありません。",
+   "No permission to send ads or post."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "시작하면",
+  "before": null,
+  "after": [
+   "始めると",
+   "By starting, you agree to our"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "과",
+  "before": null,
+  "after": [
+   "と",
+   " and"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "에 동의하게 돼요. 만 14세 이상만 이용할 수 있어요.",
+  "before": null,
+  "after": [
+   "に同意したものとみなされます。14歳以上の方のみご利用いただけます。",
+   ". You must be 14 or older to use Paljagyeol."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "개인정보처리방침",
+  "before": null,
+  "after": [
+   "プライバシーポリシー",
+   "Privacy Policy"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "팔자결 보호 안내",
+  "before": null,
+  "after": [
+   "Paljagyeol 保護のご案内",
+   "Paljagyeol privacy notes"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+  "before": null,
+  "after": [
+   "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+   "We keep only the email address you enter — no profile photo, password, phone number or payment details."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시. 마이에서 저장을 고른 경우에만 자동 입력용으로 저장하고, 언제든 바로 지우거나 카카오 연동 해제 때 즉시 삭제돼요.",
+  "before": null,
+  "after": [
+   "お名前（任意）・生年月日・生まれた時刻（任意）・性別・出生都市。「保存する」を選んだときだけ自動入力用に保存し、いつでもすぐ消せます。",
+   "Name (optional), birth date, birth time (optional), gender, birth city. Saved for autofill only when you choose Save, and you can delete it anytime."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "암호화된 주소로만 오가고, 로그인 상태는 다른 프로그램이 읽지 못하게 막아 두며, 서버에는 되돌릴 수 없게 바뀐 형태로만 저장해요.",
+  "before": null,
+  "after": [
+   "暗号化された通信でのみやり取りし、ログイン状態は他のプログラムが読めないようにし、サーバーには元に戻せない形でのみ保存します。",
+   "Sent only over an encrypted connection, the session token is blocked from other programs, and the server stores it only in a form that cannot be turned back."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "닫기",
+  "before": null,
+  "after": [
+   "閉じる",
+   "Close"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "카카오 연동을 해제할까요?",
+  "before": null,
+  "after": [
+   "連携を解除しますか？",
+   "Disconnect your account?"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요.",
+  "before": null,
+  "after": [
+   "連携を解除するとPaljagyeolアカウントはすぐに削除され、元に戻せません。",
+   "Disconnecting deletes your Paljagyeol account right away and cannot be undone."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "지금 바로 삭제돼요",
+  "before": null,
+  "after": [
+   "すぐに削除されます",
+   "Deleted right away"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함)",
+  "before": null,
+  "after": [
+   "会員番号・ニックネーム、保存した出生情報、保管庫の鑑定一覧（無料鑑定を含む）",
+   "Account number and nickname, saved birth details, your library list (including free readings)"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "그대로 남아 있어요",
+  "before": null,
+  "after": [
+   "そのまま残ります",
+   "Kept as is"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "결제한 주문 기록과 PDF는 전자상거래법에 따라 5년간 보관돼요. 풀이 번호나 결제 이메일로 계속 열어 볼 수 있어요.",
+  "before": null,
+  "after": [
+   "決済済みのご注文記録とPDFは、電子商取引法に基づき5年間保管されます。鑑定番号や決済メールで引き続き開けます。",
+   "Paid order records and PDFs are kept for five years under e-commerce law. You can keep opening them with your reading number or checkout email."
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "취소",
+  "before": null,
+  "after": [
+   "キャンセル",
+   "Cancel"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW2",
+  "field": "ja/en",
+  "ko": "연동 해제하기",
+  "before": null,
+  "after": [
+   "連携を解除する",
+   "Disconnect"
+  ],
+  "reason": "v1 사전에 없던 보관함·마이·로그인 시트·해제 모달 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW_ATTR",
+  "field": "ja/en",
+  "ko": "예: ABCD2345 또는 주문번호",
+  "before": null,
+  "after": [
+   "例：ABCD2345 またはご注文番号",
+   "e.g. ABCD2345 or order number"
+  ],
+  "reason": "보관함 연결 폼 placeholder 한국어 잔여 → JA/EN 번역 추가"
+ },
+ {
+  "t": "NEW_ATTR",
+  "field": "ja/en",
+  "ko": "홍길동",
+  "before": null,
+  "after": [
+   "例：山田太郎",
+   "e.g. Jane Doe"
+  ],
+  "reason": "보관함 연결 폼 placeholder 한국어 잔여 → JA/EN 번역 추가"
+ }
+]

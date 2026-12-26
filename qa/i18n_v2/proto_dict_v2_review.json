@@ -1,0 +1,2146 @@
+{
+ "meta": {
+  "source": "work/paljagyeol/i18n-v2-2026-12-27/proto_dict_v2.py",
+  "base_index_md5": "a03f802ea66ab59f02abb7bdccf7c2d3",
+  "prototype_index_md5": "f74e1fd3717a25538b2c4e4e739b8a88",
+  "generated": "2026-12-27",
+  "counts": {
+   "text": 255,
+   "cities": 65,
+   "attrs": 45,
+   "total_entries": 365
+  },
+  "note": "t번호 = T 0-based (클로드 00:26 메시지의 t번호와 동일). v1(proto_dict_275.json) 대비 35행 수정 + 47건 신규. 변경 전/후·사유는 proto_dict_v2_diff.json."
+ },
+ "text": [
+  {
+   "t": 0,
+   "ko": "무료로 보기",
+   "ja": "無料で見る",
+   "en": "Try it free"
+  },
+  {
+   "t": 1,
+   "ko": "한국천문연구원 절기 자료로 계산한 만세력",
+   "ja": "韓国天文研究院（KASI）の節気データで計算した万年暦",
+   "en": "A Four Pillars (BaZi) chart built on KASI solar-term data"
+  },
+  {
+   "t": 2,
+   "ko": "그대가 태어난 날의",
+   "ja": "生まれた日の",
+   "en": "The eight characters"
+  },
+  {
+   "t": 3,
+   "ko": "여덟 글자,",
+   "ja": "八つの文字、",
+   "en": "of your birth,"
+  },
+  {
+   "t": 4,
+   "ko": "그 안에",
+   "ja": "その中に",
+   "en": "and in them"
+  },
+  {
+   "t": 5,
+   "ko": "그대의",
+   "ja": "あなたの",
+   "en": "your"
+  },
+  {
+   "t": 6,
+   "ko": "때가",
+   "ja": "「時」が",
+   "en": "timing"
+  },
+  {
+   "t": 7,
+   "ko": "적혀 있어요",
+   "ja": "記されています",
+   "en": "is written."
+  },
+  {
+   "t": 8,
+   "ko": "내 사주와 타고난 결,",
+   "ja": "あなたの四柱と生まれ持った質、",
+   "en": "See your Four Pillars and your innate nature,"
+  },
+  {
+   "t": 9,
+   "ko": "흐름의 첫머리를 무료로 먼저 보여 드려요.",
+   "ja": "運の流れのはじまりを、無料で先にお見せします。",
+   "en": "and the first stretch of your fortune — free."
+  },
+  {
+   "t": 10,
+   "ko": "무료",
+   "ja": "無料",
+   "en": "Free"
+  },
+  {
+   "t": 11,
+   "ko": "유료",
+   "ja": "有料",
+   "en": "Paid"
+  },
+  {
+   "t": 12,
+   "ko": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "ja": "正統な命式表・日干の解説・生まれ持った質・これからの流れのプレビュー",
+   "en": "Full natal chart · Day Master reading · innate nature · a preview ahead"
+  },
+  {
+   "t": 13,
+   "ko": "달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+   "ja": "月ごとの流れと力が宿りやすい日・対処法・質問への答え",
+   "en": "Month-by-month flow · favourable days · how to respond · answers to your questions"
+  },
+  {
+   "t": 14,
+   "ko": "무료로 내 사주 펼치기",
+   "ja": "無料で自分の四柱を開く",
+   "en": "Open my chart for free"
+  },
+  {
+   "t": 15,
+   "ko": "무료로 내 여덟 글자 펼치기",
+   "ja": "無料で八文字を開く",
+   "en": "Open my eight characters for free"
+  },
+  {
+   "t": 16,
+   "ko": "무료로 내 여섯 글자 펼치기",
+   "ja": "無料で六文字を開く",
+   "en": "Open my six characters for free"
+  },
+  {
+   "t": 17,
+   "ko": "내 여덟 글자 펼치기",
+   "ja": "八文字を開く",
+   "en": "Open my eight characters"
+  },
+  {
+   "t": 18,
+   "ko": "내 여섯 글자 펼치기",
+   "ja": "六文字を開く",
+   "en": "Open my six characters"
+  },
+  {
+   "t": 19,
+   "ko": "일치하는 도시가 없어요 · 다른 이름으로 찾아보세요",
+   "ja": "一致する都市がありません・別の名前でお試しください",
+   "en": "No matching city — try another spelling"
+  },
+  {
+   "t": 20,
+   "ko": "해외",
+   "ja": "海外",
+   "en": "Abroad"
+  },
+  {
+   "t": 21,
+   "ko": "한국천문연구원 24절기 입기 시각과 평균태양시로 절입을 계산해요",
+   "ja": "韓国天文研究院の二十四節気の節入り時刻と平均太陽時で、節入りを計算します",
+   "en": "Solar-term boundaries follow KASI's 24 solar terms and mean solar time for your birthplace"
+  },
+  {
+   "t": 22,
+   "ko": "내 여덟 글자 표를 처음부터 끝까지 무료로 보여 드려요",
+   "ja": "八つの文字の命式表を、最初から最後まで無料でお見せします",
+   "en": "Your full eight-character chart, from start to finish, free"
+  },
+  {
+   "t": 23,
+   "ko": "오늘 바로 보는 결",
+   "ja": "今日すぐ見る運勢",
+   "en": "What today holds"
+  },
+  {
+   "t": 24,
+   "ko": "오늘 하루 가볍게",
+   "ja": "今日一日を気軽に",
+   "en": "A light look at today"
+  },
+  {
+   "t": 25,
+   "ko": "오늘의 운세",
+   "ja": "今日の運勢",
+   "en": "Today"
+  },
+  {
+   "t": 26,
+   "ko": "오늘 하루 내 결",
+   "ja": "今日のわたしの運",
+   "en": "My reading for today"
+  },
+  {
+   "t": 27,
+   "ko": "생년월일만 넣으면 오늘의 결을 봐요",
+   "ja": "生年月日を入れるだけ。今日の運勢が見られます",
+   "en": "Just your birth date — and today's reading is ready"
+  },
+  {
+   "t": 28,
+   "ko": "신년운세",
+   "ja": "新年運勢",
+   "en": "New Year"
+  },
+  {
+   "t": 29,
+   "ko": "2,990원",
+   "ja": "¥450",
+   "en": "$2.99"
+  },
+  {
+   "t": 30,
+   "ko": "신년 결",
+   "ja": "新年の運勢",
+   "en": "New Year"
+  },
+  {
+   "t": 31,
+   "ko": "커피 한 잔 값으로 보는 2027 나의 운세 ❤️",
+   "ja": "コーヒー一杯分で見る、2027年のわたしの運勢 ❤️",
+   "en": "Your 2027 fortune for the price of a cup of coffee ❤️"
+  },
+  {
+   "t": 32,
+   "ko": "알고 싶은 갈래",
+   "ja": "知りたいテーマ",
+   "en": "Choose your theme"
+  },
+  {
+   "t": 33,
+   "ko": "어떤 이야기가 궁금하세요?",
+   "ja": "どんなことが気になりますか？",
+   "en": "What would you like to know?"
+  },
+  {
+   "t": 34,
+   "ko": "연애·결혼",
+   "ja": "恋愛・結婚",
+   "en": "Love & Marriage"
+  },
+  {
+   "t": 35,
+   "ko": "언제, 어떤 사람을",
+   "ja": "いつ、どんな人に",
+   "en": "When and who "
+  },
+  {
+   "t": 36,
+   "ko": "만날까?",
+   "ja": "出会う？",
+   "en": "you'll meet?"
+  },
+  {
+   "t": 37,
+   "ko": "일·이직",
+   "ja": "仕事・転職",
+   "en": "Work & Career"
+  },
+  {
+   "t": 38,
+   "ko": "언제, 어디로",
+   "ja": "いつ、どこへ",
+   "en": "When and where "
+  },
+  {
+   "t": 39,
+   "ko": "옮기면 좋을까?",
+   "ja": "移るのがいい？",
+   "en": "to move?"
+  },
+  {
+   "t": 40,
+   "ko": "임신·아기",
+   "ja": "妊娠・子ども",
+   "en": "Pregnancy & Baby"
+  },
+  {
+   "t": 41,
+   "ko": "언제, 어떤 아이로",
+   "ja": "いつ、どんな子が",
+   "en": "When will a child "
+  },
+  {
+   "t": 42,
+   "ko": "올까?",
+   "ja": "来る？",
+   "en": "come?"
+  },
+  {
+   "t": 43,
+   "ko": "재물·돈길",
+   "ja": "財運・お金の道",
+   "en": "Wealth & Money"
+  },
+  {
+   "t": 44,
+   "ko": "돈은 어디로",
+   "ja": "お金はどこから",
+   "en": "Where will money "
+  },
+  {
+   "t": 45,
+   "ko": "들어올까?",
+   "ja": "入ってくる？",
+   "en": "come from?"
+  },
+  {
+   "t": 46,
+   "ko": "인연·귀인",
+   "ja": "ご縁・貴人",
+   "en": "Bonds & Guides"
+  },
+  {
+   "t": 47,
+   "ko": "가까워질 사람,",
+   "ja": "近づく人、",
+   "en": "Keep close,"
+  },
+  {
+   "t": 48,
+   "ko": "거리 둘 사람",
+   "ja": "距離を置く人",
+   "en": "or keep away"
+  },
+  {
+   "t": 49,
+   "ko": "태어난 날과 시",
+   "ja": "生まれた日と時刻",
+   "en": "Birth date & time"
+  },
+  {
+   "t": 50,
+   "ko": "표시만 적으면 돼요",
+   "ja": "の項目だけ入力すればOK",
+   "en": "fields are all you need"
+  },
+  {
+   "t": 51,
+   "ko": "표시는 꼭 필요한 칸이에요. 나머지는 비워 두셔도 돼요.",
+   "ja": "●は必須の項目です。それ以外は空欄のままで大丈夫です。",
+   "en": "Fields marked ● are required. Leave the rest blank."
+  },
+  {
+   "t": 52,
+   "ko": "이름",
+   "ja": "お名前",
+   "en": "Name"
+  },
+  {
+   "t": 53,
+   "ko": "풀이에서 부를 호칭이에요 · 선택",
+   "ja": "鑑定で呼ぶための呼び名です・任意",
+   "en": "What we'll call you in your reading · optional"
+  },
+  {
+   "t": 54,
+   "ko": "생년월일",
+   "ja": "生年月日",
+   "en": "Date of birth"
+  },
+  {
+   "t": 55,
+   "ko": "양력",
+   "ja": "新暦",
+   "en": "Solar"
+  },
+  {
+   "t": 56,
+   "ko": "음력",
+   "ja": "旧暦",
+   "en": "Lunar"
+  },
+  {
+   "t": 57,
+   "ko": "년",
+   "ja": "年",
+   "en": "Year"
+  },
+  {
+   "t": 58,
+   "ko": "월",
+   "ja": "月",
+   "en": "Month"
+  },
+  {
+   "t": 59,
+   "ko": "일",
+   "ja": "日",
+   "en": "Day"
+  },
+  {
+   "t": 60,
+   "ko": "윤달에 태어났어요",
+   "ja": "閏月生まれです",
+   "en": "Born in a leap month"
+  },
+  {
+   "t": 61,
+   "ko": "음력이 윤달이면 '윤달에 태어났어요'도 체크해 주세요",
+   "ja": "旧暦で閏月生まれの場合は「閏月生まれです」もチェックしてください",
+   "en": "If your lunar birthday falls in a leap month, tick “Born in a leap month”"
+  },
+  {
+   "t": 62,
+   "ko": "이전 정보로 채우기",
+   "ja": "前回の情報を入力",
+   "en": "Fill with previous details"
+  },
+  {
+   "t": 63,
+   "ko": "태어난 시각",
+   "ja": "生まれた時刻",
+   "en": "Time of birth"
+  },
+  {
+   "t": 64,
+   "ko": "선택",
+   "ja": "任意",
+   "en": "optional"
+  },
+  {
+   "t": 65,
+   "ko": "시계로 고르기",
+   "ja": "時計で選ぶ",
+   "en": "Pick on a clock"
+  },
+  {
+   "t": 66,
+   "ko": "오전",
+   "ja": "午前",
+   "en": "AM"
+  },
+  {
+   "t": 67,
+   "ko": "오후",
+   "ja": "午後",
+   "en": "PM"
+  },
+  {
+   "t": 68,
+   "ko": "오전·오후를 먼저 골라 주세요",
+   "ja": "先に午前・午後を選んでください",
+   "en": "Pick AM or PM first"
+  },
+  {
+   "t": 69,
+   "ko": "시",
+   "ja": "時",
+   "en": "hr"
+  },
+  {
+   "t": 70,
+   "ko": "분",
+   "ja": "分",
+   "en": "min"
+  },
+  {
+   "t": 71,
+   "ko": "1분 빼기",
+   "ja": "1分戻す",
+   "en": "−1 min"
+  },
+  {
+   "t": 72,
+   "ko": "1분 더하기",
+   "ja": "1分進める",
+   "en": "+1 min"
+  },
+  {
+   "t": 73,
+   "ko": "비워 두면 여섯 글자만 보여요. 시각까지 넣으면 여덟 글자로 더 세밀하게 봐요.",
+   "ja": "空欄のままなら六つの文字だけを表示します。時刻まで入れると八つの文字で、より細やかに読みます。",
+   "en": "Leave it blank and we'll show six characters. Add the time for all eight, in finer detail."
+  },
+  {
+   "t": 74,
+   "ko": "태어난 시각을 몰라요",
+   "ja": "生まれた時刻はわからない",
+   "en": "I don't know my birth time"
+  },
+  {
+   "t": 75,
+   "ko": "태어난 시각을 입력하지 않으면 해·달·날 여섯 글자만 보여요. 시각으로 정해지는 두 글자는 빠져요.",
+   "ja": "生まれた時刻を入力しない場合、年・月・日の六つの文字だけを表示します。時刻で決まる二つの文字は含まれません。",
+   "en": "Without a time, you'll see the six characters for year, month and day; the two that depend on the hour are left out."
+  },
+  {
+   "t": 76,
+   "ko": "성별",
+   "ja": "性別",
+   "en": "Gender"
+  },
+  {
+   "t": 77,
+   "ko": "여성",
+   "ja": "女性",
+   "en": "Female"
+  },
+  {
+   "t": 78,
+   "ko": "남성",
+   "ja": "男性",
+   "en": "Male"
+  },
+  {
+   "t": 79,
+   "ko": "대운과 기운을 읽는 기준이에요",
+   "ja": "大運と運気を読む基準になります",
+   "en": "Sets how we read your ten-year cycles and energy"
+  },
+  {
+   "t": 80,
+   "ko": "그려 볼 인연",
+   "ja": "描くお相手",
+   "en": "The person we'll picture"
+  },
+  {
+   "t": 81,
+   "ko": "인연의 별을 읽는 기준이에요",
+   "ja": "ご縁の星を読む基準になります",
+   "en": "Used to read the star of your connections"
+  },
+  {
+   "t": 82,
+   "ko": "태어난 도시",
+   "ja": "生まれた都市",
+   "en": "City of birth"
+  },
+  {
+   "t": 83,
+   "ko": "서울",
+   "ja": "ソウル",
+   "en": "Seoul"
+  },
+  {
+   "t": 84,
+   "ko": "부산",
+   "ja": "釜山",
+   "en": "Busan"
+  },
+  {
+   "t": 85,
+   "ko": "인천",
+   "ja": "仁川",
+   "en": "Incheon"
+  },
+  {
+   "t": 86,
+   "ko": "대구",
+   "ja": "大邱",
+   "en": "Daegu"
+  },
+  {
+   "t": 87,
+   "ko": "대전",
+   "ja": "大田",
+   "en": "Daejeon"
+  },
+  {
+   "t": 88,
+   "ko": "광주",
+   "ja": "光州",
+   "en": "Gwangju"
+  },
+  {
+   "t": 89,
+   "ko": "수원",
+   "ja": "水原",
+   "en": "Suwon"
+  },
+  {
+   "t": 90,
+   "ko": "울산",
+   "ja": "蔚山",
+   "en": "Ulsan"
+  },
+  {
+   "t": 91,
+   "ko": "위에 없는 도시나 해외는 여기서 검색해 주세요",
+   "ja": "上の一覧にない都市や海外の場合は、こちらで検索してください",
+   "en": "Not listed? Search any city in the world here"
+  },
+  {
+   "t": 92,
+   "ko": "도시 선택",
+   "ja": "都市を選択",
+   "en": "Select a city"
+  },
+  {
+   "t": 93,
+   "ko": "태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요",
+   "ja": "生まれた場所を選ぶと、その土地の時刻（当時の夏時間を含む）に合わせます",
+   "en": "Pick your birthplace and we'll adjust the time to that place, including the daylight saving in effect then"
+  },
+  {
+   "t": 94,
+   "ko": "적어 주신 날짜는 여덟 글자를 세우는 데만 써요.",
+   "ja": "ご入力の日付は、八つの文字を立てるためだけに使います。",
+   "en": "Your date is used only to set your eight characters."
+  },
+  {
+   "t": 95,
+   "ko": "무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.",
+   "ja": "無料の鑑定はこの端末の中だけで計算し、画面を閉じると消えます。",
+   "en": "The free reading is calculated on this device only and clears when you close the window."
+  },
+  {
+   "t": 96,
+   "ko": "가입·카드 등록 없이 바로 펼쳐 보기",
+   "ja": "登録もカード登録も不要、すぐに開けます",
+   "en": "No sign-up, no card — open it right away"
+  },
+  {
+   "t": 97,
+   "ko": "샘플 미리보기",
+   "ja": "サンプルプレビュー",
+   "en": "Sample preview"
+  },
+  {
+   "t": 98,
+   "ko": "이런 결과를 받아요",
+   "ja": "こんな結果が届きます",
+   "en": "What you'll receive"
+  },
+  {
+   "t": 99,
+   "ko": "무료 결과 화면 두 장과 프리미엄 리포트 그림 한 장이에요.",
+   "ja": "無料の結果画面が2枚、プレミアムレポートの挿絵が1枚です。",
+   "en": "Two free result pages and one illustration from the premium report."
+  },
+  {
+   "t": 100,
+   "ko": "누르면 크게 볼 수 있어요.",
+   "ja": "タップすると大きく見られます。",
+   "en": "Tap to enlarge."
+  },
+  {
+   "t": 101,
+   "ko": "2쪽 · 초롱 카드",
+   "ja": "2ページ・灯籠カード",
+   "en": "Page 2 · Lantern"
+  },
+  {
+   "t": 102,
+   "ko": "여덟 글자와 다섯 기운",
+   "ja": "八文字と五つの気",
+   "en": "8 characters · 5 energies"
+  },
+  {
+   "t": 103,
+   "ko": "여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)",
+   "ja": "八文字の五行配置・五つの気のバランス（蔵干まで数えた五行16個）・そばに置くとよい気",
+   "en": "Five-element layout of the eight characters · balance of the five energies (16, counting hidden stems) · helpful energies to keep close"
+  },
+  {
+   "t": 104,
+   "ko": "무료 미리보기에 수록",
+   "ja": "無料プレビューに収録",
+   "en": "Included in the free preview"
+  },
+  {
+   "t": 105,
+   "ko": "눌러서 크게 보기",
+   "ja": "タップして拡大",
+   "en": "Tap to enlarge"
+  },
+  {
+   "t": 106,
+   "ko": "3쪽 · 타고난 나는",
+   "ja": "3ページ・生まれ持ったわたし",
+   "en": "Page 3 · Innate you"
+  },
+  {
+   "t": 107,
+   "ko": "타고난 성격과 강점",
+   "ja": "生まれ持った強み",
+   "en": "Innate strengths"
+  },
+  {
+   "t": 108,
+   "ko": "일간 물상 그림과 타고난 결 · 남에게 보이는 성격과 강점 · 잘 맞는 일의 힌트",
+   "ja": "日干の象意画と生まれ持った質・人から見える性格と強み・向いている仕事のヒント",
+   "en": "Your Day Master image and innate nature · how others see you · hints for work that fits"
+  },
+  {
+   "t": 109,
+   "ko": "유료 · 궁금한 얼굴",
+   "ja": "有料・気になる顔",
+   "en": "Paid · The face"
+  },
+  {
+   "t": 110,
+   "ko": "인연과 아이 상상화",
+   "ja": "ご縁と子どもの絵",
+   "en": "Your person & child"
+  },
+  {
+   "t": 111,
+   "ko": "연애 풀이의 인연 그림 · 임신·아기 풀이의 아이 그림 · 사주 기운으로 그린 상상화",
+   "ja": "恋愛鑑定のご縁の絵・妊娠・子どもの鑑定の子どもの絵・四柱の気から描いた想像画",
+   "en": "The person from your love reading · the child from your pregnancy reading · illustrations drawn from your chart"
+  },
+  {
+   "t": 112,
+   "ko": "9,900원·19,800원 프리미엄 리포트에 수록",
+   "ja": "¥1,500・¥2,900のプレミアムレポートに収録",
+   "en": "Included in the $9.99 and $19.99 premium reports"
+  },
+  {
+   "t": 113,
+   "ko": "근거를 공개해요",
+   "ja": "根拠を公開しています",
+   "en": "We show our method"
+  },
+  {
+   "t": 114,
+   "ko": "팔자결이 때를 읽는 세 걸음",
+   "ja": "Paljagyeolが「時（時期・タイミング）」を読む三つのステップ",
+   "en": "Three steps to how Paljagyeol reads your timing"
+  },
+  {
+   "t": 115,
+   "ko": "만세력 계산",
+   "ja": "万年暦の計算",
+   "en": "Solar-term calendar"
+  },
+  {
+   "t": 116,
+   "ko": "사주의 한 달은 1일이 아니라 절기에 바뀌어요. 한국천문연구원(KASI) 절기 시각으로 달을 나누고, 태어난 도시에 맞춰 시각을 바로잡아요.",
+   "ja": "四柱の「ひと月」は1日ではなく、節気で切り替わります。韓国天文研究院（KASI）の節気時刻で月を分け、生まれた都市に合わせて時刻を補正します。",
+   "en": "In Four Pillars a month changes at a solar term, not on the 1st. We divide months by KASI's solar-term times and correct the clock to your birthplace."
+  },
+  {
+   "t": 117,
+   "ko": "예시 1995. 5. 15. 14:30 서울",
+   "ja": "例：1995.5.15 14:30 ソウル",
+   "en": "Example: 15 May 1995, 14:30, Seoul"
+  },
+  {
+   "t": 118,
+   "ko": "지장간까지 센 오행 나무 4 · 불 5 · 흙 4 · 쇠 2 · 물 1 (합 16개)",
+   "ja": "蔵干まで数えた五行 木4・火5・土4・金2・水1（計16）",
+   "en": "Five elements incl. hidden stems — Wood 4 · Fire 5 · Earth 4 · Metal 2 · Water 1 (16 total)"
+  },
+  {
+   "t": 119,
+   "ko": "정통 명식표",
+   "ja": "正統な命式表",
+   "en": "Full natal chart"
+  },
+  {
+   "t": 120,
+   "ko": "태어난 해·달·날·시의 네 기둥을 표 한 장으로 펼쳐요. 표에 나온 어려운 말은 아래에 뜻을 적어 두었어요.",
+   "ja": "生まれた年・月・日・時の四柱を、一枚の表にします。表に出てくる難しい言葉は、下に意味を添えています。",
+   "en": "Year, month, day and hour — four pillars on one chart. Every technical term is explained underneath."
+  },
+  {
+   "t": 121,
+   "ko": "주제별 풀이",
+   "ja": "テーマ別の鑑定",
+   "en": "Readings by theme"
+  },
+  {
+   "t": 122,
+   "ko": "연애·결혼, 일·이직, 재물·돈길, 인연·귀인,",
+   "ja": "恋愛・結婚、仕事・転職、財運・お金の道、ご縁・貴人、",
+   "en": "Love & marriage, work & career, wealth, connections,"
+  },
+  {
+   "t": 123,
+   "ko": "각 주제에 맞춰 타고난 결, 흐름, 시기와 할 일·미룰 일을 이어서 풀어요. 점수나 단정 대신 결로 말해요.",
+   "ja": "。テーマごとに生まれ持った質・流れ・時期・やるべきこと／見送ることを続けて読み解きます。点数や断定ではなく、質で語ります。",
+   "en": " — for each theme we read your innate nature, flow, timing, what to do and what to let wait, in plain words, not scores or verdicts."
+  },
+  {
+   "t": 124,
+   "ko": "후기",
+   "ja": "口コミ",
+   "en": "Reviews"
+  },
+  {
+   "t": 125,
+   "ko": "평균 별점",
+   "ja": "平均評価",
+   "en": "Average rating"
+  },
+  {
+   "t": 126,
+   "ko": "(0개)",
+   "ja": "(0件)",
+   "en": "(0)"
+  },
+  {
+   "t": 127,
+   "ko": "개",
+   "ja": "件",
+   "en": ""
+  },
+  {
+   "t": 128,
+   "ko": "실제 구매하신 분들의 후기예요.",
+   "ja": "実際にご購入いただいた方の口コミです。",
+   "en": "Reviews from real customers."
+  },
+  {
+   "t": 129,
+   "ko": "후기 작성하기",
+   "ja": "口コミを書く",
+   "en": "Write a review"
+  },
+  {
+   "t": 130,
+   "ko": "첫 번째 후기를 남겨 주세요",
+   "ja": "最初の口コミをお待ちしています",
+   "en": "Be the first to leave a review"
+  },
+  {
+   "t": 131,
+   "ko": "결제하신 풀이 번호가 있으면 후기를 남길 수 있어요.",
+   "ja": "ご購入いただいた鑑定番号があれば、口コミを書けます。",
+   "en": "If you have your reading number, you can leave a review."
+  },
+  {
+   "t": 132,
+   "ko": "확인 후 사이트에 게시돼요.",
+   "ja": "確認のうえ、サイトに掲載されます。",
+   "en": "It will be posted after review."
+  },
+  {
+   "t": 133,
+   "ko": "여덟 글자로 그대의 '때'를 짚어 드려요",
+   "ja": "八つの文字で、あなたの「時（時期・タイミング）」を読み解きます",
+   "en": "Your timing, read in eight characters."
+  },
+  {
+   "t": 134,
+   "ko": "건강·법·돈에 관한 결정은",
+   "ja": "健康・法律・お金に関する決断は",
+   "en": "For decisions about health, law or money,"
+  },
+  {
+   "t": 135,
+   "ko": "꼭 전문가와 상의해 주세요.",
+   "ja": "必ず専門家にご相談ください。",
+   "en": "please consult a qualified professional."
+  },
+  {
+   "t": 136,
+   "ko": "임신·태몽 풀이는 의학적 진단이나",
+   "ja": "妊娠・胎夢の鑑定は医学的診断や",
+   "en": "Pregnancy and dream readings are not medical diagnoses"
+  },
+  {
+   "t": 137,
+   "ko": "성별 확인이 아니며",
+   "ja": "性別の確認ではなく",
+   "en": "or sex determination,"
+  },
+  {
+   "t": 138,
+   "ko": "병원 검사·진료를 대신하지 않아요.",
+   "ja": "病院の検査・診療の代わりになりません。",
+   "en": "and do not replace hospital tests or care."
+  },
+  {
+   "t": 139,
+   "ko": "문의",
+   "ja": "お問い合わせ",
+   "en": "Contact"
+  },
+  {
+   "t": 140,
+   "ko": "· 전화",
+   "ja": "・電話",
+   "en": "· Phone"
+  },
+  {
+   "t": 141,
+   "ko": "호스팅 iwinv(스마일서브)",
+   "ja": "ホスティング iwinv（スマイルサーブ）",
+   "en": "Hosting: iwinv (SmileServ)"
+  },
+  {
+   "t": 142,
+   "ko": "이용약관",
+   "ja": "利用規約",
+   "en": "Terms of Service"
+  },
+  {
+   "t": 143,
+   "ko": "개인정보 처리방침",
+   "ja": "プライバシーポリシー",
+   "en": "Privacy Policy"
+  },
+  {
+   "t": 144,
+   "ko": "환불 규정",
+   "ja": "返金ポリシー",
+   "en": "Refund Policy"
+  },
+  {
+   "t": 145,
+   "ko": "홈",
+   "ja": "ホーム",
+   "en": "Home"
+  },
+  {
+   "t": 146,
+   "ko": "인기",
+   "ja": "人気",
+   "en": "Popular"
+  },
+  {
+   "t": 147,
+   "ko": "보관함",
+   "ja": "保管庫",
+   "en": "Library"
+  },
+  {
+   "t": 148,
+   "ko": "마이",
+   "ja": "マイ",
+   "en": "My"
+  },
+  {
+   "t": 149,
+   "ko": "지금 가장 많이 찾는 풀이예요",
+   "ja": "いま一番読まれている鑑定です",
+   "en": "The readings people choose most right now"
+  },
+  {
+   "t": 150,
+   "ko": "✨ 2027 대표 풀이",
+   "ja": "✨ 2027年 代表鑑定",
+   "en": "✨ 2027 flagship reading"
+  },
+  {
+   "t": 151,
+   "ko": "신년",
+   "ja": "新年",
+   "en": "New Year"
+  },
+  {
+   "t": 152,
+   "ko": "2027 신년 결 · 2,990원",
+   "ja": "2027 新年の運勢・¥450",
+   "en": "2027 New Year reading · $2.99"
+  },
+  {
+   "t": 153,
+   "ko": "커피 한 잔 값으로 보는 2027 나의 운세 · 열두 달 흐름",
+   "ja": "コーヒー一杯分で見る2027年の運勢・十二か月の流れ",
+   "en": "Your 2027 fortune for a cup of coffee · the flow of all twelve months"
+  },
+  {
+   "t": 154,
+   "ko": "보러 가기 ›",
+   "ja": "見に行く ›",
+   "en": "View ›"
+  },
+  {
+   "t": 155,
+   "ko": "인연이 오는 달, 마음이 열리는 때",
+   "ja": "ご縁が来る月、心が開くとき",
+   "en": "The month a connection arrives, when the heart opens"
+  },
+  {
+   "t": 156,
+   "ko": "승진·이직·직무 이동, 직장 옮기기 좋은 달",
+   "ja": "昇進・転職・異動、職場を移るのにいい月",
+   "en": "Promotion, a new job or role — good months to move"
+  },
+  {
+   "t": 157,
+   "ko": "돈이 머무는 자리, 모으기 좋은 때",
+   "ja": "お金がとどまる場所、貯めるのにいいとき",
+   "en": "Where money settles, and when to save"
+  },
+  {
+   "t": 158,
+   "ko": "사람 사이의 내 결, 귀인이 오는 길",
+   "ja": "人との間にある自分の質、貴人が来る道",
+   "en": "Your nature among people, and the path a benefactor takes"
+  },
+  {
+   "t": 159,
+   "ko": "아이 기운이 가장 강한 때",
+   "ja": "子どもの気が最も強いとき",
+   "en": "When a child's energy is strongest"
+  },
+  {
+   "t": 160,
+   "ko": "무료로 먼저",
+   "ja": "まず無料で",
+   "en": "Free first"
+  },
+  {
+   "t": 161,
+   "ko": "내 여덟 글자 · 타고난 결",
+   "ja": "八つの文字・生まれ持った質",
+   "en": "Your eight characters · innate nature"
+  },
+  {
+   "t": 162,
+   "ko": "보러 가기",
+   "ja": "見に行く",
+   "en": "View"
+  },
+  {
+   "t": 163,
+   "ko": "내가 본 풀이를 한곳에 모아 뒀어요",
+   "ja": "見た鑑定をひとつにまとめています",
+   "en": "Everything you've viewed, in one place"
+  },
+  {
+   "t": 164,
+   "ko": "로그인하면 어디서든 이어져요",
+   "ja": "ログインなしで、メールでお届けします",
+   "en": "No sign-in — your reading arrives by email"
+  },
+  {
+   "t": 165,
+   "ko": "카카오로 시작하면 내 풀이가 따라와요",
+   "ja": "ご入力のメールアドレスに、鑑定をお届けします",
+   "en": "We send your reading to the email you enter"
+  },
+  {
+   "t": 166,
+   "ko": "카카오로 시작하기",
+   "ja": "メールで受け取る",
+   "en": "Get it by email"
+  },
+  {
+   "t": 167,
+   "ko": "풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.",
+   "ja": "鑑定は30日間開けます。メールに届いたリンクから、いつでも開けます。",
+   "en": "Readings stay open for 30 days — open them anytime from the link in your email."
+  },
+  {
+   "t": 168,
+   "ko": "이 기기에서 본 풀이만 보여요.",
+   "ja": "この端末で見た鑑定だけを表示しています。",
+   "en": "Showing only the readings opened on this device."
+  },
+  {
+   "t": 169,
+   "ko": "전체 0",
+   "ja": "すべて 0",
+   "en": "All 0"
+  },
+  {
+   "t": 170,
+   "ko": "화면 0",
+   "ja": "画面 0",
+   "en": "Screen 0"
+  },
+  {
+   "t": 171,
+   "ko": "PDF 0",
+   "ja": "PDF 0",
+   "en": "PDF 0"
+  },
+  {
+   "t": 172,
+   "ko": "무료 0",
+   "ja": "無料 0",
+   "en": "Free 0"
+  },
+  {
+   "t": 173,
+   "ko": "최근 본 풀이",
+   "ja": "最近見た鑑定",
+   "en": "Recently viewed"
+  },
+  {
+   "t": 174,
+   "ko": "이 기기에 저장됨",
+   "ja": "この端末に保存",
+   "en": "Saved on this device"
+  },
+  {
+   "t": 175,
+   "ko": "아직 이 기기에 담긴 풀이가 없어요. 무료 풀이를 보면 여기에 모여요.",
+   "ja": "この端末にはまだ鑑定がありません。無料鑑定を見ると、ここに集まります。",
+   "en": "Nothing saved on this device yet. Free readings you open will appear here."
+  },
+  {
+   "t": 176,
+   "ko": "무료로 내 사주 보기",
+   "ja": "無料で自分の四柱を見る",
+   "en": "See my chart for free"
+  },
+  {
+   "t": 177,
+   "ko": "30일이 지난 풀이는 보관 기간이 끝나 안 보여요",
+   "ja": "30日を過ぎた鑑定は保管期間が終わり、表示されません",
+   "en": "Readings disappear after 30 days"
+  },
+  {
+   "t": 178,
+   "ko": "다음에 볼 풀이 · 무료",
+   "ja": "次に見る鑑定・無料",
+   "en": "Up next · Free"
+  },
+  {
+   "t": 179,
+   "ko": "카카오로 로그인한 뒤 예전 주문을 연결할 수 있어요.",
+   "ja": "以前のご注文は、ご注文時のメールアドレスでお探しいただけます。",
+   "en": "Find an earlier order with the email address you used at checkout."
+  },
+  {
+   "t": 180,
+   "ko": "내 계정과 이용 안내를 확인해요",
+   "ja": "アカウントと利用案内を確認します",
+   "en": "Your account and how to use Paljagyeol"
+  },
+  {
+   "t": 181,
+   "ko": "아직 로그인 전이에요",
+   "ja": "ログインは不要です",
+   "en": "No sign-in needed"
+  },
+  {
+   "t": 182,
+   "ko": "카카오로 로그인하면 무료 풀이부터 PDF까지 한곳에 모여요.",
+   "ja": "ご購入の鑑定は、ご入力のメールアドレス宛にお届けします。",
+   "en": "Your readings — free or PDF — arrive at the email address you enter."
+  },
+  {
+   "t": 183,
+   "ko": "이 기기에서 본 풀이만 모여요",
+   "ja": "この端末で見た鑑定だけが集まります",
+   "en": "Only readings opened on this device are shown"
+  },
+  {
+   "t": 184,
+   "ko": "로그인 없이도 무료 풀이와 결제는 지금처럼 이용할 수 있어요.",
+   "ja": "ログインしなくても、無料鑑定とお支払いはこれまでどおりご利用いただけます。",
+   "en": "You can still use free readings and pay without signing in."
+  },
+  {
+   "t": 185,
+   "ko": "내 닉네임",
+   "ja": "ニックネーム",
+   "en": "Your nickname"
+  },
+  {
+   "t": 186,
+   "ko": "카카오로 로그인됨 · 내 풀이가 기기와 상관없이 이어져요",
+   "ja": "メールでお届けします・鑑定は端末をまたいで開けます",
+   "en": "Delivered by email · open your readings on any device"
+  },
+  {
+   "t": 187,
+   "ko": "내 출생 정보 (자동 입력용)",
+   "ja": "出生情報（自動入力用）",
+   "en": "Birth details (for autofill)"
+  },
+  {
+   "t": 188,
+   "ko": "한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.",
+   "ja": "一度保存すると、財運・ご縁・恋愛・仕事・妊娠・新年の鑑定で、生年月日・時刻・性別・地域を自動で入力します。",
+   "en": "Save once and we'll fill in your birth date, time, gender and city for wealth, connections, love, work, pregnancy and New Year readings."
+  },
+  {
+   "t": 189,
+   "ko": "태어난 시각 (선택)",
+   "ja": "生まれた時刻（任意）",
+   "en": "Time of birth (optional)"
+  },
+  {
+   "t": 190,
+   "ko": "저장하기",
+   "ja": "保存する",
+   "en": "Save"
+  },
+  {
+   "t": 191,
+   "ko": "저장한 출생 정보 지우기",
+   "ja": "保存した出生情報を消す",
+   "en": "Delete saved birth details"
+  },
+  {
+   "t": 192,
+   "ko": "내 정보 보호 안내",
+   "ja": "個人情報の保護について",
+   "en": "How we protect your information"
+  },
+  {
+   "t": 193,
+   "ko": "보기",
+   "ja": "見る",
+   "en": "View"
+  },
+  {
+   "t": 194,
+   "ko": "로그아웃",
+   "ja": "ログアウト",
+   "en": "Sign out"
+  },
+  {
+   "t": 195,
+   "ko": "카카오 연동 해제",
+   "ja": "Kakao連携を解除",
+   "en": "Disconnect Kakao"
+  },
+  {
+   "t": 196,
+   "ko": "팔자결 서재",
+   "ja": "Paljagyeol 書架",
+   "en": "Your Paljagyeol shelf"
+  },
+  {
+   "t": 197,
+   "ko": "내 결의 기록을 이어 가요",
+   "ja": "あなたの記録を、そのまま続きへ",
+   "en": "Pick up your readings where you left off"
+  },
+  {
+   "t": 198,
+   "ko": "무료 풀이부터 2027 신년·프리미엄 PDF까지",
+   "ja": "無料鑑定から2027年新年・プレミアムPDFまで",
+   "en": "From free readings to the 2027 New Year and premium PDFs"
+  },
+  {
+   "t": 199,
+   "ko": "한곳에 모아 볼 수 있어요.",
+   "ja": "ひとつにまとめて見られます。",
+   "en": "all kept in one place."
+  },
+  {
+   "t": 200,
+   "ko": "내 풀이 모아 보기",
+   "ja": "自分の鑑定をまとめて見る",
+   "en": "See all my readings"
+  },
+  {
+   "t": 201,
+   "ko": "기기 간 이어 보기",
+   "ja": "端末をまたいで続きを見る",
+   "en": "Continue across devices"
+  },
+  {
+   "t": 202,
+   "ko": "PDF 재열람",
+   "ja": "PDFを再表示",
+   "en": "Reopen PDFs"
+  },
+  {
+   "t": 203,
+   "ko": "개인정보 보호 방식 보기",
+   "ja": "個人情報の保護方法を見る",
+   "en": "How we protect your data"
+  },
+  {
+   "t": 204,
+   "ko": "지금은 괜찮아요",
+   "ja": "今は大丈夫です",
+   "en": "Not now"
+  },
+  {
+   "t": 205,
+   "ko": "개인정보 처리방침",
+   "ja": "プライバシーポリシー",
+   "en": "Privacy Policy"
+  },
+  {
+   "t": 206,
+   "ko": "로그인하지 않아도 지금 화면과 비로그인 결제는 그대로 쓸 수 있어요.",
+   "ja": "ログインしなくても、この画面とログインなしのお支払いはそのまま使えます。",
+   "en": "You can keep using this screen and pay without signing in."
+  },
+  {
+   "t": 207,
+   "ko": "내 정보는 이렇게 지켜요",
+   "ja": "あなたの情報はこう守ります",
+   "en": "How we protect your information"
+  },
+  {
+   "t": 208,
+   "ko": "마이에서 더 보기",
+   "ja": "マイで詳しく見る",
+   "en": "See more in My"
+  },
+  {
+   "t": 209,
+   "ko": "개인정보 처리방침 보기",
+   "ja": "プライバシーポリシーを見る",
+   "en": "Read the Privacy Policy"
+  },
+  {
+   "t": 210,
+   "ko": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+   "ja": "今、とてもつらい思いをされているのですね。鑑定より先に、話を聞いてくれる人が必要なように見えます。日本では いのちの電話 0120-783-556／#いのちSOS 0120-061-338、緊急時は 110（警察）・119（救急）へ。",
+   "en": "It sounds like you're carrying a lot right now. Before any reading, it seems you need someone to talk to. In the U.S., call or text 988 (Suicide & Crisis Lifeline); in Japan, 0120-783-556 (Inochi no Denwa) or 0120-061-338 (#InochiSOS). In an emergency, call 911 (U.S.) or 110/119 (Japan)."
+  },
+  {
+   "t": 211,
+   "ko": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 직장 안의 일은 고용노동부 1350에서 이야기를 들어 줘요.",
+   "ja": "ひとりで抱え込まないでください。緊急時は 110（警察）・119（救急）。家庭や恋人のことは DV相談ナビ #8008、職場のことは 労働条件相談ほっとライン 0120-811-610 に相談できます。",
+   "en": "You don't have to carry this alone. In an emergency call 911 (U.S.) or 110 (Japan). For domestic or relationship violence: 1-800-799-7233 (U.S. National DV Hotline) or #8008 (Japan). For workplace issues: 1-800-321-6742 (OSHA, U.S.) or 0120-811-610 (Japan)."
+  },
+  {
+   "t": 212,
+   "ko": "마음이 많이 아프셨겠어요. 이 일은 사주로 풀지 않을게요. 곁에 계신 분이나 상담 선생님과 천천히 이야기를 나눠 보세요.",
+   "ja": "心がとても痛まれたでしょう。このことは四柱で読み解きません。そばにいる方や、専門の相談員とゆっくりお話ししてみてください。",
+   "en": "I'm so sorry — this is a lot to carry. We won't read this through your chart. Please talk it over slowly with someone close to you or a counselor."
+  },
+  {
+   "t": 213,
+   "ko": "로그인 전",
+   "ja": "ログイン前",
+   "en": "Not signed in"
+  },
+  {
+   "t": 214,
+   "ko": "예전에 비로그인으로 본 풀이가 있나요?",
+   "ja": "以前、ログインなしで見た鑑定はありますか？",
+   "en": "Viewed a reading before without signing in?"
+  },
+  {
+   "t": 215,
+   "ko": "풀이 번호(8자리)나 주문번호로 찾거나, 주문 때 적은 이메일·이름·생년월일로 찾아 지금 계정에 담을 수 있어요. 다른 사람의 풀이를 담지 못하도록 번호로 연결할 때도 결제할 때 적은 이메일을 꼭 확인해요.",
+   "ja": "鑑定番号（8桁）やご注文番号で探すか、ご注文時のメールアドレス・お名前・生年月日で探して、いまの保管庫にまとめられます。他の方の鑑定を紛れ込ませないため、番号で紐づけるときもご注文時のメールアドレスを確認します。",
+   "en": "Find it with the reading number (8 characters) or order number, or with the email, name and birth date from your order, and keep it in your library. To make sure nobody else’s reading is added, we also check the checkout email when you link by number."
+  },
+  {
+   "t": 216,
+   "ko": "결제할 때 적은 이메일 (번호로 연결할 때도 필요해요)",
+   "ja": "ご注文時のメールアドレス（番号で紐づけるときも必要です）",
+   "en": "Email used at checkout (needed when linking by number too)"
+  },
+  {
+   "t": 217,
+   "ko": "풀이 번호 또는 주문번호",
+   "ja": "鑑定番号またはご注文番号",
+   "en": "Reading number or order number"
+  },
+  {
+   "t": 218,
+   "ko": "번호로 연결하기",
+   "ja": "番号で紐づける",
+   "en": "Link by number"
+  },
+  {
+   "t": 219,
+   "ko": "또는 이메일·이름·생년월일로 찾기",
+   "ja": "またはメールアドレス・お名前・生年月日で探す",
+   "en": "Or find it by email, name and birth date"
+  },
+  {
+   "t": 220,
+   "ko": "주문 때 적은 이름",
+   "ja": "ご注文時の名義",
+   "en": "Name used at checkout"
+  },
+  {
+   "t": 221,
+   "ko": "이메일로 연결하기",
+   "ja": "メールアドレスで紐づける",
+   "en": "Link by email"
+  },
+  {
+   "t": 222,
+   "ko": "내 계정에 저장해 두고 다음엔 자동 입력하기",
+   "ja": "アカウントに保存して、次回から自動入力する",
+   "en": "Save to my account and fill in automatically next time"
+  },
+  {
+   "t": 223,
+   "ko": "카카오에서 받는 정보",
+   "ja": "メールでお預かりする情報",
+   "en": "What we keep from your email"
+  },
+  {
+   "t": 224,
+   "ko": "회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요.",
+   "ja": "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報・ご住所・連絡先リストは受け取りません。",
+   "en": "We keep only the email address you enter — no profile photo, password, phone number, payment details, address or contacts."
+  },
+  {
+   "t": 225,
+   "ko": "마이에 직접 저장하는 정보",
+   "ja": "この端末に保存する情報",
+   "en": "Saved on this device"
+  },
+  {
+   "t": 226,
+   "ko": "마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입력용으로 저장해요. 마이에서 언제든 바로 지울 수 있고, 맨 아래 ‘카카오 연동 해제’를 누르면 즉시 삭제돼요.",
+   "ja": "「保存する」を押したときだけ、お名前（任意）・生年月日・生まれた時刻（任意）・性別・出生都市を自動入力用に保存します。マイからいつでもすぐに消せます。",
+   "en": "Only when you press Save do we store your name (optional), birth date, birth time (optional), gender and birth city for autofill. You can delete it anytime in My."
+  },
+  {
+   "t": 227,
+   "ko": "안전하게 지켜요",
+   "ja": "安全に守ります",
+   "en": "Kept safe"
+  },
+  {
+   "t": 228,
+   "ko": "팔자결은 암호화된 주소(https)로만 열려요. 로그인 상태를 기억하는 작은 표는 다른 프로그램이 읽지 못하게 막아 두고, 서버에는 원래 값을 되돌릴 수 없게 바꾼 형태로만 저장해요. 비회원 풀이는 30일이 지나면 만료돼요.",
+   "ja": "Paljagyeolは暗号化された通信（https）でのみ開けます。ログイン状態を覚える小さな印は他のプログラムが読めないようにし、サーバーには元の値に戻せない形でのみ保存します。ログインなしで見た鑑定は30日で期限が切れます。",
+   "en": "Paljagyeol opens only over an encrypted connection (https). The small token that remembers your session is blocked from other programs, and the server stores it only in a form that cannot be turned back. Readings viewed without signing in expire after 30 days."
+  },
+  {
+   "t": 229,
+   "ko": "풀이에만 써요",
+   "ja": "鑑定のためだけに使います",
+   "en": "Used only for your reading"
+  },
+  {
+   "t": 230,
+   "ko": "광고 발송이나 글 게시 권한은 없어요. 사주 풀이 생성과 보관함 재열람에만 써요. 결제는 래피드, 메일은 구글을 거쳐요.",
+   "ja": "広告の送信や投稿の権限はありません。四柱鑑定の作成と保管庫での再表示にだけ使います。決済はPayPal、メールはGoogleを経由します。",
+   "en": "No permission to send ads or post. We use it only to create your reading and to reopen it in your library. Payments go through PayPal, email through Google."
+  },
+  {
+   "t": 231,
+   "ko": "문의 메일",
+   "ja": "お問い合わせメール",
+   "en": "Contact email"
+  },
+  {
+   "t": 232,
+   "ko": "문의 전화",
+   "ja": "お問い合わせ電話",
+   "en": "Contact phone"
+  },
+  {
+   "t": 233,
+   "ko": "로그인은 선택이에요. 로그인하지 않아도 무료 풀이와 990·2,990·9,900·19,800원 결제는 지금처럼 이용할 수 있어요. 로그인하면 보관함에 모아 두고 다른 기기에서도 이어 볼 수 있어요. 카카오로 받는 정보는 회원번호와 닉네임뿐이에요.",
+   "ja": "ログインは不要です。無料の鑑定もお支払いも、これまでどおりご利用いただけます。ご購入の鑑定は、ご入力のメールアドレス宛にお届けします。",
+   "en": "No sign-in needed. Free readings and paid readings work just as before. Your purchased readings arrive at the email address you enter."
+  },
+  {
+   "t": 234,
+   "ko": "카카오에서 받는 건 회원번호·닉네임뿐이에요.",
+   "ja": "お預かりするのはメールアドレスだけです。",
+   "en": "We only keep the email address you enter."
+  },
+  {
+   "t": 235,
+   "ko": "프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+   "ja": "プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+   "en": "No profile photo, password, phone number or payment details."
+  },
+  {
+   "t": 236,
+   "ko": "출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요.",
+   "ja": "出生情報は、マイで「保存する」を選んだときだけ保存します。",
+   "en": "Birth details are saved only when you choose Save in My."
+  },
+  {
+   "t": 237,
+   "ko": "광고나 글 게시 권한은 없어요.",
+   "ja": "広告配信や投稿の権限はありません。",
+   "en": "No permission to send ads or post."
+  },
+  {
+   "t": 238,
+   "ko": "시작하면",
+   "ja": "始めると",
+   "en": "By starting, you agree to our"
+  },
+  {
+   "t": 239,
+   "ko": "과",
+   "ja": "と",
+   "en": " and"
+  },
+  {
+   "t": 240,
+   "ko": "에 동의하게 돼요. 만 14세 이상만 이용할 수 있어요.",
+   "ja": "に同意したものとみなされます。14歳以上の方のみご利用いただけます。",
+   "en": ". You must be 14 or older to use Paljagyeol."
+  },
+  {
+   "t": 241,
+   "ko": "개인정보처리방침",
+   "ja": "プライバシーポリシー",
+   "en": "Privacy Policy"
+  },
+  {
+   "t": 242,
+   "ko": "팔자결 보호 안내",
+   "ja": "Paljagyeol 保護のご案内",
+   "en": "Paljagyeol privacy notes"
+  },
+  {
+   "t": 243,
+   "ko": "회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+   "ja": "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+   "en": "We keep only the email address you enter — no profile photo, password, phone number or payment details."
+  },
+  {
+   "t": 244,
+   "ko": "이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시. 마이에서 저장을 고른 경우에만 자동 입력용으로 저장하고, 언제든 바로 지우거나 카카오 연동 해제 때 즉시 삭제돼요.",
+   "ja": "お名前（任意）・生年月日・生まれた時刻（任意）・性別・出生都市。「保存する」を選んだときだけ自動入力用に保存し、いつでもすぐ消せます。",
+   "en": "Name (optional), birth date, birth time (optional), gender, birth city. Saved for autofill only when you choose Save, and you can delete it anytime."
+  },
+  {
+   "t": 245,
+   "ko": "암호화된 주소로만 오가고, 로그인 상태는 다른 프로그램이 읽지 못하게 막아 두며, 서버에는 되돌릴 수 없게 바뀐 형태로만 저장해요.",
+   "ja": "暗号化された通信でのみやり取りし、ログイン状態は他のプログラムが読めないようにし、サーバーには元に戻せない形でのみ保存します。",
+   "en": "Sent only over an encrypted connection, the session token is blocked from other programs, and the server stores it only in a form that cannot be turned back."
+  },
+  {
+   "t": 246,
+   "ko": "닫기",
+   "ja": "閉じる",
+   "en": "Close"
+  },
+  {
+   "t": 247,
+   "ko": "카카오 연동을 해제할까요?",
+   "ja": "連携を解除しますか？",
+   "en": "Disconnect your account?"
+  },
+  {
+   "t": 248,
+   "ko": "연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요.",
+   "ja": "連携を解除するとPaljagyeolアカウントはすぐに削除され、元に戻せません。",
+   "en": "Disconnecting deletes your Paljagyeol account right away and cannot be undone."
+  },
+  {
+   "t": 249,
+   "ko": "지금 바로 삭제돼요",
+   "ja": "すぐに削除されます",
+   "en": "Deleted right away"
+  },
+  {
+   "t": 250,
+   "ko": "회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함)",
+   "ja": "会員番号・ニックネーム、保存した出生情報、保管庫の鑑定一覧（無料鑑定を含む）",
+   "en": "Account number and nickname, saved birth details, your library list (including free readings)"
+  },
+  {
+   "t": 251,
+   "ko": "그대로 남아 있어요",
+   "ja": "そのまま残ります",
+   "en": "Kept as is"
+  },
+  {
+   "t": 252,
+   "ko": "결제한 주문 기록과 PDF는 전자상거래법에 따라 5년간 보관돼요. 풀이 번호나 결제 이메일로 계속 열어 볼 수 있어요.",
+   "ja": "決済済みのご注文記録とPDFは、電子商取引法に基づき5年間保管されます。鑑定番号や決済メールで引き続き開けます。",
+   "en": "Paid order records and PDFs are kept for five years under e-commerce law. You can keep opening them with your reading number or checkout email."
+  },
+  {
+   "t": 253,
+   "ko": "취소",
+   "ja": "キャンセル",
+   "en": "Cancel"
+  },
+  {
+   "t": 254,
+   "ko": "연동 해제하기",
+   "ja": "連携を解除する",
+   "en": "Disconnect"
+  }
+ ],
+ "cities": [
+  {
+   "ko": "강릉",
+   "ja": "江陵",
+   "en": "Gangneung"
+  },
+  {
+   "ko": "거제",
+   "ja": "巨済",
+   "en": "Geoje"
+  },
+  {
+   "ko": "경주",
+   "ja": "慶州",
+   "en": "Gyeongju"
+  },
+  {
+   "ko": "고양",
+   "ja": "高陽",
+   "en": "Goyang"
+  },
+  {
+   "ko": "구미",
+   "ja": "亀尾",
+   "en": "Gumi"
+  },
+  {
+   "ko": "군산",
+   "ja": "群山",
+   "en": "Gunsan"
+  },
+  {
+   "ko": "남양주",
+   "ja": "南楊州",
+   "en": "Namyangju"
+  },
+  {
+   "ko": "목포",
+   "ja": "木浦",
+   "en": "Mokpo"
+  },
+  {
+   "ko": "부천",
+   "ja": "富川",
+   "en": "Bucheon"
+  },
+  {
+   "ko": "서산",
+   "ja": "瑞山",
+   "en": "Seosan"
+  },
+  {
+   "ko": "성남",
+   "ja": "城南",
+   "en": "Seongnam"
+  },
+  {
+   "ko": "세종",
+   "ja": "世宗",
+   "en": "Sejong"
+  },
+  {
+   "ko": "속초",
+   "ja": "束草",
+   "en": "Sokcho"
+  },
+  {
+   "ko": "순천",
+   "ja": "順天",
+   "en": "Suncheon"
+  },
+  {
+   "ko": "안동",
+   "ja": "安東",
+   "en": "Andong"
+  },
+  {
+   "ko": "안산",
+   "ja": "安山",
+   "en": "Ansan"
+  },
+  {
+   "ko": "여수",
+   "ja": "麗水",
+   "en": "Yeosu"
+  },
+  {
+   "ko": "용인",
+   "ja": "龍仁",
+   "en": "Yongin"
+  },
+  {
+   "ko": "원주",
+   "ja": "原州",
+   "en": "Wonju"
+  },
+  {
+   "ko": "의정부",
+   "ja": "議政府",
+   "en": "Uijeongbu"
+  },
+  {
+   "ko": "전주",
+   "ja": "全州",
+   "en": "Jeonju"
+  },
+  {
+   "ko": "제주",
+   "ja": "済州",
+   "en": "Jeju"
+  },
+  {
+   "ko": "진주",
+   "ja": "晋州",
+   "en": "Jinju"
+  },
+  {
+   "ko": "창원",
+   "ja": "昌原",
+   "en": "Changwon"
+  },
+  {
+   "ko": "천안",
+   "ja": "天安",
+   "en": "Cheonan"
+  },
+  {
+   "ko": "청주",
+   "ja": "清州",
+   "en": "Cheongju"
+  },
+  {
+   "ko": "춘천",
+   "ja": "春川",
+   "en": "Chuncheon"
+  },
+  {
+   "ko": "충주",
+   "ja": "忠州",
+   "en": "Chungju"
+  },
+  {
+   "ko": "파주",
+   "ja": "坡州",
+   "en": "Paju"
+  },
+  {
+   "ko": "평택",
+   "ja": "平沢",
+   "en": "Pyeongtaek"
+  },
+  {
+   "ko": "포항",
+   "ja": "浦項",
+   "en": "Pohang"
+  },
+  {
+   "ko": "도쿄",
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  {
+   "ko": "베이징",
+   "ja": "北京",
+   "en": "Beijing"
+  },
+  {
+   "ko": "상하이",
+   "ja": "上海",
+   "en": "Shanghai"
+  },
+  {
+   "ko": "홍콩",
+   "ja": "香港",
+   "en": "Hong Kong"
+  },
+  {
+   "ko": "타이베이",
+   "ja": "台北",
+   "en": "Taipei"
+  },
+  {
+   "ko": "하노이",
+   "ja": "ハノイ",
+   "en": "Hanoi"
+  },
+  {
+   "ko": "호찌민",
+   "ja": "ホーチミン",
+   "en": "Ho Chi Minh City"
+  },
+  {
+   "ko": "방콕",
+   "ja": "バンコク",
+   "en": "Bangkok"
+  },
+  {
+   "ko": "마닐라",
+   "ja": "マニラ",
+   "en": "Manila"
+  },
+  {
+   "ko": "싱가포르",
+   "ja": "シンガポール",
+   "en": "Singapore"
+  },
+  {
+   "ko": "자카르타",
+   "ja": "ジャカルタ",
+   "en": "Jakarta"
+  },
+  {
+   "ko": "뭄바이",
+   "ja": "ムンバイ",
+   "en": "Mumbai"
+  },
+  {
+   "ko": "델리",
+   "ja": "デリー",
+   "en": "Delhi"
+  },
+  {
+   "ko": "두바이",
+   "ja": "ドバイ",
+   "en": "Dubai"
+  },
+  {
+   "ko": "모스크바",
+   "ja": "モスクワ",
+   "en": "Moscow"
+  },
+  {
+   "ko": "이스탄불",
+   "ja": "イスタンブール",
+   "en": "Istanbul"
+  },
+  {
+   "ko": "베를린",
+   "ja": "ベルリン",
+   "en": "Berlin"
+  },
+  {
+   "ko": "파리",
+   "ja": "パリ",
+   "en": "Paris"
+  },
+  {
+   "ko": "마드리드",
+   "ja": "マドリード",
+   "en": "Madrid"
+  },
+  {
+   "ko": "런던",
+   "ja": "ロンドン",
+   "en": "London"
+  },
+  {
+   "ko": "라고스",
+   "ja": "ラゴス",
+   "en": "Lagos"
+  },
+  {
+   "ko": "요하네스버그",
+   "ja": "ヨハネスブルグ",
+   "en": "Johannesburg"
+  },
+  {
+   "ko": "상파울루",
+   "ja": "サンパウロ",
+   "en": "São Paulo"
+  },
+  {
+   "ko": "멕시코시티",
+   "ja": "メキシコシティ",
+   "en": "Mexico City"
+  },
+  {
+   "ko": "뉴욕",
+   "ja": "ニューヨーク",
+   "en": "New York"
+  },
+  {
+   "ko": "토론토",
+   "ja": "トロント",
+   "en": "Toronto"
+  },
+  {
+   "ko": "시카고",
+   "ja": "シカゴ",
+   "en": "Chicago"
+  },
+  {
+   "ko": "댈러스",
+   "ja": "ダラス",
+   "en": "Dallas"
+  },
+  {
+   "ko": "덴버",
+   "ja": "デンバー",
+   "en": "Denver"
+  },
+  {
+   "ko": "로스앤젤레스",
+   "ja": "ロサンゼルス",
+   "en": "Los Angeles"
+  },
+  {
+   "ko": "밴쿠버",
+   "ja": "バンクーバー",
+   "en": "Vancouver"
+  },
+  {
+   "ko": "호놀룰루",
+   "ja": "ホノルル",
+   "en": "Honolulu"
+  },
+  {
+   "ko": "시드니",
+   "ja": "シドニー",
+   "en": "Sydney"
+  },
+  {
+   "ko": "오클랜드",
+   "ja": "オークランド",
+   "en": "Auckland"
+  }
+ ],
+ "attrs": [
+  {
+   "a": 0,
+   "ko": "초롱을 밝히고 있어요",
+   "ja": "灯籠に火を灯しています",
+   "en": "Lighting the lanterns"
+  },
+  {
+   "a": 1,
+   "ko": "뒤로",
+   "ja": "戻る",
+   "en": "Back"
+  },
+  {
+   "a": 2,
+   "ko": "팔자결 소개",
+   "ja": "Paljagyeolのご案内",
+   "en": "About Paljagyeol"
+  },
+  {
+   "a": 3,
+   "ko": "오늘의 운세 무료로 보기",
+   "ja": "今日の運勢を無料で見る",
+   "en": "See today's fortune free"
+  },
+  {
+   "a": 4,
+   "ko": "2027 신년 결 · 2,990원",
+   "ja": "2027 新年の運勢・¥450",
+   "en": "2027 New Year reading · $2.99"
+  },
+  {
+   "a": 5,
+   "ko": "이름이나 별칭을 적어 주세요",
+   "ja": "お名前やニックネームを入力",
+   "en": "Your name or nickname"
+  },
+  {
+   "a": 6,
+   "ko": "꼭 필요한 칸",
+   "ja": "必須項目",
+   "en": "Required field"
+  },
+  {
+   "a": 7,
+   "ko": "예: 오후 2:30",
+   "ja": "例：午後2:30",
+   "en": "e.g. 2:30 PM"
+  },
+  {
+   "a": 8,
+   "ko": "태어난 시각 직접 입력",
+   "ja": "生まれた時刻を直接入力",
+   "en": "Enter your birth time"
+  },
+  {
+   "a": 9,
+   "ko": "태어난 시각 고르기",
+   "ja": "生まれた時刻を選ぶ",
+   "en": "Choose your birth time"
+  },
+  {
+   "a": 10,
+   "ko": "오전 오후",
+   "ja": "午前・午後",
+   "en": "AM / PM"
+  },
+  {
+   "a": 11,
+   "ko": "시 고르기",
+   "ja": "時を選ぶ",
+   "en": "Choose the hour"
+  },
+  {
+   "a": 12,
+   "ko": "분 고르기",
+   "ja": "分を選ぶ",
+   "en": "Choose the minute"
+  },
+  {
+   "a": 13,
+   "ko": "자주 고르는 도시",
+   "ja": "よく選ぶ都市",
+   "en": "Common cities"
+  },
+  {
+   "a": 14,
+   "ko": "예: 뉴욕, 파리",
+   "ja": "例：東京、ニューヨーク",
+   "en": "e.g. Tokyo, New York"
+  },
+  {
+   "a": 15,
+   "ko": "태어난 도시 검색",
+   "ja": "生まれた都市を検索",
+   "en": "Search your city of birth"
+  },
+  {
+   "a": 16,
+   "ko": "2쪽 초롱 카드 예시 크게 보기",
+   "ja": "2ページ 灯籠カードの例を拡大",
+   "en": "Enlarge the page 2 lantern card example"
+  },
+  {
+   "a": 17,
+   "ko": "2쪽 초롱 카드 예시",
+   "ja": "2ページ 灯籠カードの例",
+   "en": "Page 2 lantern card example"
+  },
+  {
+   "a": 18,
+   "ko": "3쪽 타고난 나는 일간 물상 예시 크게 보기",
+   "ja": "3ページ 生まれ持ったわたし 日干の象意の例を拡大",
+   "en": "Enlarge the page 3 Day Master example"
+  },
+  {
+   "a": 19,
+   "ko": "3쪽 타고난 나는 일간 물상 예시",
+   "ja": "3ページ 生まれ持ったわたし 日干の象意の例",
+   "en": "Page 3 Day Master example"
+  },
+  {
+   "a": 20,
+   "ko": "유료 풀이의 인연과 아이 그림 예시 크게 보기",
+   "ja": "有料鑑定のご縁と子どもの絵の例を拡大",
+   "en": "Enlarge the premium portrait example"
+  },
+  {
+   "a": 21,
+   "ko": "유료 풀이의 인연과 아이 그림 예시",
+   "ja": "有料鑑定のご縁と子どもの絵の例",
+   "en": "Premium portrait example"
+  },
+  {
+   "a": 22,
+   "ko": "후기 페이지",
+   "ja": "口コミのページ",
+   "en": "Review pages"
+  },
+  {
+   "a": 23,
+   "ko": "이전 페이지",
+   "ja": "前のページ",
+   "en": "Previous page"
+  },
+  {
+   "a": 24,
+   "ko": "다음 페이지",
+   "ja": "次のページ",
+   "en": "Next page"
+  },
+  {
+   "a": 25,
+   "ko": "이용약관 및 정책",
+   "ja": "利用規約とポリシー",
+   "en": "Terms and policies"
+  },
+  {
+   "a": 26,
+   "ko": "하단 탭",
+   "ja": "下部タブ",
+   "en": "Bottom navigation"
+  },
+  {
+   "a": 27,
+   "ko": "팔자결 홈으로 이동",
+   "ja": "Paljagyeolホームへ",
+   "en": "Go to Paljagyeol home"
+  },
+  {
+   "a": 28,
+   "ko": "인기",
+   "ja": "人気",
+   "en": "Popular"
+  },
+  {
+   "a": 29,
+   "ko": "보관함",
+   "ja": "保管庫",
+   "en": "Library"
+  },
+  {
+   "a": 30,
+   "ko": "마이",
+   "ja": "マイ",
+   "en": "My"
+  },
+  {
+   "a": 31,
+   "ko": "보관함 필터",
+   "ja": "保管庫のフィルター",
+   "en": "Library filters"
+  },
+  {
+   "a": 32,
+   "ko": "양력 음력",
+   "ja": "新暦・旧暦",
+   "en": "Solar / Lunar"
+  },
+  {
+   "a": 33,
+   "ko": "성별",
+   "ja": "性別",
+   "en": "Gender"
+  },
+  {
+   "a": 34,
+   "ko": "별점",
+   "ja": "評価",
+   "en": "Rating"
+  },
+  {
+   "a": 35,
+   "ko": "1점",
+   "ja": "1点",
+   "en": "1 star"
+  },
+  {
+   "a": 36,
+   "ko": "2점",
+   "ja": "2点",
+   "en": "2 stars"
+  },
+  {
+   "a": 37,
+   "ko": "3점",
+   "ja": "3点",
+   "en": "3 stars"
+  },
+  {
+   "a": 38,
+   "ko": "4점",
+   "ja": "4点",
+   "en": "4 stars"
+  },
+  {
+   "a": 39,
+   "ko": "5점",
+   "ja": "5点",
+   "en": "5 stars"
+  },
+  {
+   "a": 40,
+   "ko": "닫기",
+   "ja": "閉じる",
+   "en": "Close"
+  },
+  {
+   "a": 41,
+   "ko": "한낮의 태양 일러스트",
+   "ja": "真昼の太陽のイラスト",
+   "en": "Midday sun illustration"
+  },
+  {
+   "a": 42,
+   "ko": "여덟 글자 오행 배치",
+   "ja": "八文字の五行配置",
+   "en": "Five-element layout of the eight characters"
+  },
+  {
+   "a": 43,
+   "ko": "예: ABCD2345 또는 주문번호",
+   "ja": "例：ABCD2345 またはご注文番号",
+   "en": "e.g. ABCD2345 or order number"
+  },
+  {
+   "a": 44,
+   "ko": "홍길동",
+   "ja": "例：山田太郎",
+   "en": "e.g. Jane Doe"
+  }
+ ]
+}

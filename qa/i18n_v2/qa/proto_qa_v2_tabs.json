@@ -1,0 +1,56 @@
+{
+ "ja": {
+  "popular": {
+   "ko_left": [],
+   "baby_tile_display": "none"
+  },
+  "library": {
+   "ko_left": []
+  },
+  "my": {
+   "ko_left": [],
+   "key_texts": [
+    "メールでお預かりする情報",
+    "この端末に保存する情報",
+    "安全に守ります",
+    "お問い合わせメール",
+    "ログインは不要です"
+   ]
+  },
+  "login_sheet": {
+   "ko_left": [],
+   "text": "× | Paljagyeol 書架 | あなたの記録を、そのまま続きへ | 無料鑑定から2027年新年・プレミアムPDFまで | ひとつにまとめて見られます。 | 自分の鑑定をまとめて見る | 端末をまたいで続きを見る | PDFを再表示 | メールで受け取る | お預かりするのはメールアドレスだけです。 | プロフィール写真・パスワード・電話番号・決済情報は受け取りません。 | 出生情報は、マイで「保存する」を選んだときだけ保存します。 | 広告配信や投稿の権限はありません。 | 個人情報の保護方法を見る | 始めると 利用規約と プライバシーポリシーに同意したものとみなされます。14歳以上の方のみご利用いただけます。 | ログインしなくても、この画面とログインなしのお支払いはそのまま使えます。 | 今は大丈夫です"
+  },
+  "library_key": [
+   "メールで受け取る",
+   "メールアドレスで紐づける"
+  ],
+  "errs": []
+ },
+ "en": {
+  "popular": {
+   "ko_left": [],
+   "baby_tile_display": "none"
+  },
+  "library": {
+   "ko_left": []
+  },
+  "my": {
+   "ko_left": [],
+   "key_texts": [
+    "No sign-in",
+    "What we keep from your email",
+    "Contact email"
+   ]
+  },
+  "login_sheet": {
+   "ko_left": [],
+   "text": "× | Your Paljagyeol shelf | Pick up your readings where you left off | From free readings to the 2027 New Year and premium PDFs | all kept in one place. | See all my readings | Continue across devices | Reopen PDFs | Get it by email | We only keep the email address you enter. | No profile photo, password, phone number or payment details. | Birth details are saved only when you choose Save in My. | No permission to send ads or post. | How we protect your data | By starting, you agree to our Terms of Service and Privacy Policy. You must be 14 or older to use Paljagyeol. | You can keep using this screen and pay without signing in. | Not now"
+  },
+  "library_key": [
+   "Get it by email",
+   "Link by email"
+  ],
+  "errs": []
+ }
+}

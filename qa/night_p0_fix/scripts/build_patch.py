@@ -20,7 +20,7 @@ import pathlib
 import shutil
 import sys
 
-W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-v2-2026-12-26')
 IN = W / 'inputs'
 OUT = W / 'patched'
 OUT.mkdir(parents=True, exist_ok=True)
@@ -260,17 +260,18 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
 #pjstat .st-err{min-height:18px;margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#ffc9bb;word-break:keep-all}
 #pjstat .st-go{display:block;width:100%;min-height:50px;margin-top:12px;border:0;border-radius:14px;font:inherit;font-size:16px;font-weight:700;cursor:pointer;background:linear-gradient(180deg,#f7d99b,#e9b96a);color:#1a1408}
 #pjstat .st-go:disabled{background:#2a3152;color:#a8a2ab;cursor:default}
+#pjstat .st-go[hidden]{display:none}
 #pjstat .st-x{margin-top:8px;width:100%;min-height:44px;border:0;background:transparent;color:#cbbbb1;font:inherit;font-size:15px;cursor:pointer}
 #pjstat .st-opt:focus-visible,#pjstat .st-go:focus-visible,#pjstat .st-x:focus-visible{outline:2px solid #fff;outline-offset:2px}
 </style>
 <div id="pjstat" hidden role="dialog" aria-modal="true" aria-labelledby="pjsT">
  <div>
-  <h2 id="pjsT">지금 상황에 가까운 것을 하나만 골라 주세요</h2>
+  <h2 id="pjsT">지금 상황에 가까운 것을<br>하나만 골라 주세요</h2>
   <p class="st-sub" id="pjsSub">고르면 바로 이어서 진행할게요.</p>
   <div class="st-opts" id="pjsOpts" role="group" aria-label="지금 상황 선택"></div>
   <div class="st-etc" id="pjsEtc" hidden><input id="pjsEtcIn" maxlength="60" autocomplete="off" aria-label="지금 상황 직접 적기" placeholder="한 줄로 적어 주세요"></div>
   <p class="st-err" id="pjsErr" role="status" aria-live="polite"></p>
-  <button type="button" class="st-go" id="pjsGo" disabled>이대로 계속하기</button>
+  <button type="button" class="st-go" id="pjsGo" disabled hidden>이대로 계속하기</button>
   <button type="button" class="st-x" id="pjsClose">닫기</button>
  </div>
 </div>
@@ -284,7 +285,7 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
  var cb=null,curTopic="",curOpts=[],pickKey="";
  /* QST(상황 칩)는 index.html 안쪽 스코프라 여기에 같은 목록(QST[topic].st 사본)을 둔다 */
  var PJ_ST_OPTS={
-  love:[{k:"solo",t:"솔로·썸",i:0},{k:"date",t:"연애 중",i:2},{k:"back",t:"이별·재회",i:3},{k:"married",t:"기혼",i:7},{k:"etc",t:"기타(직접 적기)",i:6}],
+  love:[{k:"solo",t:"솔로·썸",i:0},{k:"date",t:"연애 중",i:2},{k:"back",t:"이별·재회",i:3},{k:"wed",t:"결혼 앞",i:4},{k:"married",t:"기혼",i:7},{k:"etc",t:"기타(직접 적기)",i:6}],
   work:[{k:"prep",t:"취업 준비",i:0},{k:"move",t:"재직·이직",i:1},{k:"free",t:"창작·프리랜서",i:5},{k:"student",t:"학생",i:8},{k:"biz",t:"사업",i:8},{k:"rest",t:"쉬는 중",i:8},{k:"etc",t:"기타(직접 적기)",i:7}],
   baby:[{k:"wait",t:"자연 기다림",i:0},{k:"ivf",t:"시험관·시술",i:1},{k:"preg",t:"임신 중",i:3},{k:"etc",t:"기타(직접 적기)",i:9}],
   wealth:[{k:"salary",t:"직장에서 월급 받아요",i:0},{k:"side",t:"월급에 부업도 해요",i:2},{k:"biz",t:"내 일을 해요(사업·프리랜서)",i:1},{k:"asset",t:"연금·임대·투자로 들어와요",i:4},{k:"leave",t:"휴직 중이에요",i:3},{k:"rest",t:"지금은 쉬고 있어요·구직 중이에요",i:4},{k:"etc",t:"기타(직접 적기)",i:4}],
@@ -353,6 +354,19 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
   }
   return false;
  }
+ /* 2026-12-26 night v2 (클로드 22:52) — 유산/출산으로 마음 아픈 분께는 '알아듣지 못했어요' 대신 이 경우만 전용 위로 안내 */
+ var HOLD_MSG={
+  LOSS:"힘든 일을 겪으셨군요. 지금은 풀이보다 쉬는 시간이 먼저일 수 있어요. 그래도 보고 싶으시면 가장 가까운 것을 골라 주세요.",
+  BIRTH:"아기를 만나셨군요. 지금 책은 임신을 준비하거나 임신 중인 분께 맞춘 글이에요."
+ };
+ function stHold(topic,note){
+  if(topic!=="baby") return "";
+  var t=String(note==null?"":note);
+  if(/유산|계류|사산|중단|잃|보냈/.test(t)) return "LOSS";
+  if(/출산했|출산한\s*지|애\s*낳았/.test(t)) return "BIRTH";
+  return "";
+ }
+ function holdMsg(topic,note){var h=stHold(topic,note);return h?HOLD_MSG[h]:"";}
  function needsPick(){
   var S=window.__pjState||{},topic=S.topic||"";
   if(!topic||!PJ_ST_OPTS[topic]) return false;
@@ -394,7 +408,7 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
     }
     pickKey="etc";
     [].forEach.call(OPTS.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
-    ETC.hidden=false; GO.disabled=!ETCI.value.trim(); try{ETCI.focus({preventScroll:true})}catch(e){}
+    ETC.hidden=false; GO.hidden=false; GO.disabled=!ETCI.value.trim(); var hv=holdMsg(curTopic,ETCI.value); if(hv) ERR.textContent=hv; try{ETCI.focus({preventScroll:true})}catch(e){}
    };
    OPTS.appendChild(b);
   });
@@ -402,9 +416,10 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
  function open(callback){
   var S=window.__pjState||{},topic=S.topic||"";
   if(!topic||!PJ_ST_OPTS[topic]) return false;
-  cb=callback||null; pickKey=""; ERR.textContent=""; ETC.hidden=true; GO.disabled=true;
+  cb=callback||null; pickKey=""; ERR.textContent=""; ETC.hidden=true; GO.disabled=true; GO.hidden=true;
   ETCI.value=String(S.etc||"").trim();
   render(topic); EL.hidden=false;
+  var ht=ETCI.value||(S.stk==="etc"?stEtcText(S.stl||""):""); var hv=holdMsg(topic,ht); if(hv) ERR.textContent=hv;
   var first=OPTS.querySelector("button");
   if(first){try{first.focus({preventScroll:true})}catch(e){}}
   return true;
@@ -413,11 +428,11 @@ STATUS_PICK_BLOCK = r'''<!-- 2026-12-26 night P0/P1: 결제 전 상태 확인 �
   if(pickKey!=="etc") return;
   var v=ETCI.value.trim();
   if(!v){ ERR.textContent="지금 상황을 한 줄로 적어 주세요."; return; }
-  if(!stKnown(curTopic,v)){ ERR.textContent="이 문장은 지금 상황으로 알아듣지 못했어요. 위에서 가까운 것을 하나 골라 주세요."; return; }
+  if(!stKnown(curTopic,v)){ var hv=holdMsg(curTopic,v); ERR.textContent=hv||"이 문장은 지금 상황으로 알아듣지 못했어요. 위에서 가까운 것을 하나 골라 주세요."; return; }
   var o=curOpts.filter(function(x){return x.k==="etc"})[0]||{k:"etc",t:"기타(직접 적기)",i:4};
   applyPick(o,v); cont();
  };
- ETCI.oninput=function(){ if(pickKey==="etc"){ GO.disabled=!ETCI.value.trim(); ERR.textContent=""; } };
+ ETCI.oninput=function(){ if(pickKey==="etc"){ GO.disabled=!ETCI.value.trim(); var hv=holdMsg(curTopic,ETCI.value); ERR.textContent=hv||""; } };
  X.onclick=function(){ EL.hidden=true; cb=null; };
  EL.addEventListener("keydown",function(e){ if(e.key==="Escape"){ EL.hidden=true; cb=null; } });
  window.__pjStatusPick=open;
@@ -441,13 +456,15 @@ PBACK_CSS_NEW = '#pjback{margin:0 0 14px;padding:13px 14px;border:1px solid #f4c
 
 def build_index():
     s = (IN / 'live_index.html').read_text(encoding='utf-8')
-    assert md5(s.encode('utf-8')) == '737d672d443228020aad9b1f5feb32ce', 'live index md5 mismatch'
+    assert md5(s.encode('utf-8')) == 'c1bfa640253beadd9ee6ef7092dad840', 'live index md5 mismatch'
 
-    # (1) WQ.OUT help — '없어지고 싶어요' 변형 추가
+    # (1) WQ.OUT help — 클로드 22:52 `crisis_regex.txt` 그대로 교체 (사이트 = answer.js 와 같은 식)
+    crisis = (IN / 'crisis_regex.txt').read_text(encoding='utf-8').strip()
+    assert crisis.startswith('/') and crisis.endswith('/') and '\n' not in crisis, 'crisis_regex.txt 형식'
     s = rep(s,
         "['help',/죽고\\s*싶|자살|자해|살기\\s*싫|사라지고\\s*싶|목숨|생을\\s*마감/,",
-        "['help',/죽고\\s*싶|자살|자해|살기\\s*싫|사라지고\\s*싶|없어지고\\s*싶|없어져\\s*버|없어졌으면|살\\s*이유가\\s*없|죽어버리|살고\\s*싶지\\s*않|그만\\s*살고|끝내고\\s*싶|눈을\\s*안\\s*뜨|눈\\s*안\\s*떠졌으면|안\\s*깨어났으면|깨어나지\\s*않았으면|목숨|생을\\s*마감/,",
-        tag='WQ help regex')
+        "['help'," + crisis + ",",
+        tag='WQ help regex -> crisis_regex.txt')
 
     # (2) #pjback CSS
     s = rep(s, PBACK_CSS_OLD, PBACK_CSS_NEW, tag='pjback css')

@@ -18,7 +18,7 @@ from http.server import ThreadingHTTPServer
 
 os.environ.setdefault('LD_LIBRARY_PATH', '/workspace/.localroot/usr/lib/x86_64-linux-gnu')
 
-W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-v2-2026-12-26')
 os.environ['PJ_QA_PKG'] = str(W / 'tests/pkg_v4')
 spec = importlib.util.spec_from_file_location('qa_server', str(W / 'scripts/qa_server.py'))
 qa = importlib.util.module_from_spec(spec)
@@ -90,7 +90,7 @@ STATE_JS = r"""() => {
     savedKeys: store&&store.r?Object.keys(store.r):null,
     savedSc: store&&store.r?Object.fromEntries(Object.keys(store.r).map(k=>[k,store.r[k].sc])):null,
     toast: (q('#pjToast')||{}).textContent||'',
-    statDialog: (()=>{const d=q('#pjstat'); return d?{shown:!d.hidden, title:(q('#pjsT')||{}).textContent||'', opts:[...d.querySelectorAll('.st-opt')].map(b=>b.textContent.trim()), err:(q('#pjsErr')||{}).textContent||''}:null})(),
+    statDialog: (()=>{const d=q('#pjstat'); return d?{shown:!d.hidden, title:((q('#pjsT')||{}).innerText||'').replace(/\s+/g,' ').trim(), titleHtml:(q('#pjsT')||{}).innerHTML||'', opts:[...d.querySelectorAll('.st-opt')].map(b=>b.textContent.trim()), err:(q('#pjsErr')||{}).textContent||'', goVisible:!!(q('#pjsGo')&&q('#pjsGo').getClientRects().length>0), goHidden:!!(q('#pjsGo')||{}).hidden, etcVisible:!!(q('#pjsEtc')&&q('#pjsEtc').getClientRects().length>0)}:null})(),
     consShown: (()=>{const c=q('#pjcons'); return c?!c.hidden:null})(),
     draftShown: (()=>{const d=q('#pjDraft'); return d?!d.hidden:null})(),
     draftCode: (q('#pjdCode')||{}).textContent||'', draftOk: (()=>{const d=q('#pjdOk'); return d?!d.hidden:false})(),
@@ -610,7 +610,7 @@ def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else 'all'
     results = {'cases': [], 'p1': [], 'crisis': None}
     with sync_playwright() as p:
-        b = p.chromium.launch(args=['--disable-features=BackForwardCache'])
+        b = p.chromium.launch(args=['--disable-features=BackForwardCache'] + os.environ.get('PJ_CHROME_ARGS', '').split())
         if arg == 'all' or arg.isdigit():
             for (w, h) in VIEWPORTS:
                 if arg.isdigit() and int(arg) != w:

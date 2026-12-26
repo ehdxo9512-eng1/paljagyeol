@@ -1,0 +1,5 @@
+v2-① baby 유산 → #pjstat 전용 위로 안내 PASS  15.1
+v2-② baby 출산 → #pjstat 출산 전용 안내 PASS  12.4
+v2-③ love 상황 창 — 결혼 앞 · 제목 줄바꿈 · 기타일 때만 계속 버튼 PASS  13.1
+v2-④ crisis_regex 21/21 · 오탐 5문장 109 아님 · 경제 위기 통과 PASS  14.2
+V2_ALL_PASS True

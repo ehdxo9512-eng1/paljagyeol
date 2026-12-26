@@ -10,7 +10,7 @@ import pathlib
 import shutil
 import sys
 
-W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-v2-2026-12-26')
 DATA = '/tmp/pj_night_appdata'
 shutil.rmtree(DATA, ignore_errors=True)
 os.environ['CHECKOUT_DATA_DIR'] = DATA
@@ -58,6 +58,7 @@ CASES = [
     ('baby 임신 중', body('baby', babyStatus='임신 중', statusLabel='임신 중'), 200, None),
     ('love 기타 인식', body('love', statusLabel='기타 · 헤어질까 고민이에요'), 200, None),
     ('love 상태 미선택(안 골라도 돼요)', body('love', statusLabel=None), 200, None),
+    ('love 상태 결혼 앞(v2 신규 칩)', body('love', statusLabel='결혼 앞'), 200, None),
     ('work 기타 인식', body('work', statusLabel='기타 · 육아휴직 중'), 200, None),
     ('wealth 상태 미선택(안 골라도 돼요)', body('wealth', statusLabel=None), 200, None),
     ('relation 기타 인식', body('relation', statusLabel='기타 · 가족이랑 자꾸 부딪혀요'), 200, None),

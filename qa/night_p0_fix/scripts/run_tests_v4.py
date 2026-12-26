@@ -14,7 +14,7 @@ import shutil
 import sys
 import traceback
 
-W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-v2-2026-12-26')
 V3W = pathlib.Path('/workspace/work/paljagyeol/status-map-v3-2026-12-26')
 V2W = pathlib.Path('/workspace/work/paljagyeol/status-map-v2-2026-12-26')
 IN = W / 'inputs'

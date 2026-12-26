@@ -1,9 +1,9 @@
 {
- "total": 19,
- "passed": 19,
+ "total": 20,
+ "passed": 20,
  "failed": 0,
  "rejected_422": 10,
- "accepted_200": 9,
+ "accepted_200": 10,
  "drafts_before": 0,
  "rows": [
   {
@@ -142,7 +142,7 @@
    "ok": true
   },
   {
-   "case": "work 기타 인식",
+   "case": "love 상태 결혼 앞(v2 신규 칩)",
    "status": 200,
    "code": null,
    "message": null,
@@ -151,7 +151,7 @@
    "ok": true
   },
   {
-   "case": "wealth 상태 미선택(안 골라도 돼요)",
+   "case": "work 기타 인식",
    "status": 200,
    "code": null,
    "message": null,
@@ -160,7 +160,7 @@
    "ok": true
   },
   {
-   "case": "relation 기타 인식",
+   "case": "wealth 상태 미선택(안 골라도 돼요)",
    "status": 200,
    "code": null,
    "message": null,
@@ -169,12 +169,21 @@
    "ok": true
   },
   {
-   "case": "newyear",
+   "case": "relation 기타 인식",
    "status": 200,
    "code": null,
    "message": null,
    "drafts_before": 8,
    "drafts_after": 9,
+   "ok": true
+  },
+  {
+   "case": "newyear",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 9,
+   "drafts_after": 10,
    "ok": true
   }
  ],

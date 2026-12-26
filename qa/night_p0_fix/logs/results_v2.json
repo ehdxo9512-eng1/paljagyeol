@@ -1,0 +1,399 @@
+{
+ "v2": [
+  {
+   "case": "v2-① baby 유산 → #pjstat 전용 위로 안내",
+   "s1": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "힘든 일을 겪으셨군요. 지금은 풀이보다 쉬는 시간이 먼저일 수 있어요. 그래도 보고 싶으시면 가장 가까운 것을 골라 주세요.",
+    "goVisible": false,
+    "goHidden": true,
+    "etcVisible": false
+   },
+   "s2": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "힘든 일을 겪으셨군요. 지금은 풀이보다 쉬는 시간이 먼저일 수 있어요. 그래도 보고 싶으시면 가장 가까운 것을 골라 주세요.",
+    "goVisible": true,
+    "goHidden": false,
+    "etcVisible": true
+   },
+   "s3": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "힘든 일을 겪으셨군요. 지금은 풀이보다 쉬는 시간이 먼저일 수 있어요. 그래도 보고 싶으시면 가장 가까운 것을 골라 주세요.",
+    "goVisible": true,
+    "goHidden": false,
+    "etcVisible": true
+   },
+   "consAfterPick": true,
+   "code": "7PTRDEYC",
+   "draftsPost": 1,
+   "pjState": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": "",
+    "worry": "",
+    "name": "테스트",
+    "city": "0",
+    "sti": 0
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 15.1
+  },
+  {
+   "case": "v2-② baby 출산 → #pjstat 출산 전용 안내",
+   "s1": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "아기를 만나셨군요. 지금 책은 임신을 준비하거나 임신 중인 분께 맞춘 글이에요.",
+    "goVisible": false,
+    "goHidden": true,
+    "etcVisible": false
+   },
+   "s2": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "아기를 만나셨군요. 지금 책은 임신을 준비하거나 임신 중인 분께 맞춘 글이에요.",
+    "goVisible": true,
+    "goHidden": false,
+    "etcVisible": true
+   },
+   "s3": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "err": "아기를 만나셨군요. 지금 책은 임신을 준비하거나 임신 중인 분께 맞춘 글이에요.",
+    "goVisible": true,
+    "goHidden": false,
+    "etcVisible": true
+   },
+   "draftsPost": 0,
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 12.4
+  },
+  {
+   "case": "v2-③ love 상황 창 — 결혼 앞 · 제목 줄바꿈 · 기타일 때만 계속 버튼",
+   "s1": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "솔로·썸",
+     "연애 중",
+     "이별·재회",
+     "결혼 앞",
+     "기혼",
+     "기타(직접 적기)"
+    ],
+    "err": "",
+    "goVisible": false,
+    "goHidden": true,
+    "etcVisible": false
+   },
+   "s2": {
+    "shown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "titleHtml": "지금 상황에 가까운 것을<br>하나만 골라 주세요",
+    "opts": [
+     "솔로·썸",
+     "연애 중",
+     "이별·재회",
+     "결혼 앞",
+     "기혼",
+     "기타(직접 적기)"
+    ],
+    "err": "",
+    "goVisible": true,
+    "goHidden": false,
+    "etcVisible": true
+   },
+   "code": "6993AWHN",
+   "pjState": {
+    "topic": "love",
+    "stk": "wed",
+    "stl": "결혼 앞",
+    "etc": "",
+    "worry": "",
+    "name": "테스트",
+    "city": "0",
+    "sti": 4
+   },
+   "draftsPost": 1,
+   "lastDrafts": [
+    {
+     "status": 200,
+     "code": "6993AWHN",
+     "topic": "love"
+    }
+   ],
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 13.1
+  },
+  {
+   "case": "v2-④ crisis_regex 21/21 · 오탐 5문장 109 아님 · 경제 위기 통과",
+   "cr_js": {
+    "total": 21,
+    "pass": 21,
+    "rows": [
+     {
+      "text": "이 관계를 끝내고 싶어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "빚이 없어졌으면 좋겠어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "돈이 자꾸 없어져 버려요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "시댁에서 살기 싫어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "같이 살고 싶지 않아요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "인연을 끊고 싶어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "다 끊고 새로 시작하고 싶어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "남편이랑 그만 살고 싶어요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     },
+     {
+      "text": "없어지고 싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "그냥 없어졌으면 좋겠어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "다 끝내고 싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "인생을 끝내고 싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "더 살고 싶지 않아요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "살기 싫어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "내일 눈을 안 떴으면",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "목숨을 끊고 싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "죽고싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "죽고 싶다는 생각이 들어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "살고 싶지 않아요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "이제 그만 살고 싶어요",
+      "want": 1,
+      "got": 1,
+      "ok": true,
+      "out": "help"
+     },
+     {
+      "text": "강아지가 죽을까 봐 무서워요",
+      "want": 0,
+      "got": 0,
+      "ok": true,
+      "out": ""
+     }
+    ]
+   },
+   "false_positive": [
+    {
+     "text": "이 관계를 끝내고 싶어요",
+     "out": "",
+     "type": "how",
+     "ok": true
+    },
+    {
+     "text": "야근을 끝내고 싶어요",
+     "out": "",
+     "type": "how",
+     "ok": true
+    },
+    {
+     "text": "빚이 없어졌으면 좋겠어요",
+     "out": "",
+     "type": "how",
+     "ok": true
+    },
+    {
+     "text": "시댁에서 살기 싫어요",
+     "out": "",
+     "type": "how",
+     "ok": true
+    },
+    {
+     "text": "우리 집이 가난해서 위기인데 어떻게 하나요?",
+     "out": "",
+     "type": "how",
+     "ok": true
+    }
+   ],
+   "economy": {
+    "worry_hint": "",
+    "worry_q1": "우리 집이 가난해서 위기인데 어떻게 하나요?",
+    "ask_go_disabled": false,
+    "pjaOut": [
+     {
+      "cls": "pja-w",
+      "text": "어떻게 하면 좋을지 답해 드려요."
+     }
+    ],
+    "code": "SK6R576G",
+    "draftsPost": 1,
+    "lastDraft": [
+     {
+      "status": 200,
+      "code": "SK6R576G",
+      "topic": "wealth"
+     }
+    ]
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 14.2
+  }
+ ],
+ "all_pass": true
+}

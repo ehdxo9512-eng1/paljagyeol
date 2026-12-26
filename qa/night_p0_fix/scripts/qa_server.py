@@ -22,7 +22,7 @@ import time
 import urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-2026-12-26')
+W = pathlib.Path('/workspace/work/paljagyeol/night-p0-fix-v2-2026-12-26')
 SITE = W / 'inputs/site'
 PATCHED = W / 'patched'
 PKG_V4 = pathlib.Path(os.environ.get('PJ_QA_PKG', str(W / 'tests/pkg_v4')))

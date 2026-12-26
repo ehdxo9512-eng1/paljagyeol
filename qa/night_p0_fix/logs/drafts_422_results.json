@@ -1,0 +1,182 @@
+{
+ "total": 19,
+ "passed": 19,
+ "failed": 0,
+ "rejected_422": 10,
+ "accepted_200": 9,
+ "drafts_before": 0,
+ "rows": [
+  {
+   "case": "baby 상태 미선택",
+   "status": 422,
+   "code": "BABY_STATUS_MISSING",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "baby 출산 무서워서 미뤄요",
+   "status": 422,
+   "code": "BABY_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "baby 임신이 안 돼요",
+   "status": 422,
+   "code": "BABY_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "baby 유산",
+   "status": 422,
+   "code": "BABY_STATUS_HOLD_LOSS",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "baby 출산",
+   "status": 422,
+   "code": "BABY_STATUS_HOLD_BIRTH",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "love 기타 미인식",
+   "status": 422,
+   "code": "LOVE_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "work 상태 미선택",
+   "status": 422,
+   "code": "WORK_STATUS_MISSING",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "work 기타 미인식",
+   "status": 422,
+   "code": "WORK_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "wealth 기타 미인식",
+   "status": 422,
+   "code": "WEALTH_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "relation 기타 미인식",
+   "status": 422,
+   "code": "RELATION_STATUS_UNRECOGNIZED",
+   "message": "지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요.",
+   "drafts_before": 0,
+   "drafts_after": 0,
+   "ok": true
+  },
+  {
+   "case": "baby 임신 준비 3주째예요",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 0,
+   "drafts_after": 1,
+   "ok": true
+  },
+  {
+   "case": "baby 자연 기다림",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 1,
+   "drafts_after": 2,
+   "ok": true
+  },
+  {
+   "case": "baby 임신 중",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 2,
+   "drafts_after": 3,
+   "ok": true
+  },
+  {
+   "case": "love 기타 인식",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 3,
+   "drafts_after": 4,
+   "ok": true
+  },
+  {
+   "case": "love 상태 미선택(안 골라도 돼요)",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 4,
+   "drafts_after": 5,
+   "ok": true
+  },
+  {
+   "case": "work 기타 인식",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 5,
+   "drafts_after": 6,
+   "ok": true
+  },
+  {
+   "case": "wealth 상태 미선택(안 골라도 돼요)",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 6,
+   "drafts_after": 7,
+   "ok": true
+  },
+  {
+   "case": "relation 기타 인식",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 7,
+   "drafts_after": 8,
+   "ok": true
+  },
+  {
+   "case": "newyear",
+   "status": 200,
+   "code": null,
+   "message": null,
+   "drafts_before": 8,
+   "drafts_after": 9,
+   "ok": true
+  }
+ ],
+ "fails": []
+}

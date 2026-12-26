@@ -1,0 +1,41 @@
+=== 라이브 무변경 확인 (작업 종료 시점) ===
+$ date '+%F %T %Z'
+2026-12-26 22:48:39 KST
+$ md5sum /var/www/paljagyeol/index.html /var/www/paljagyeol/mongsil_library.js /var/www/paljagyeol/reviews_section.js /var/www/paljagyeol/mongsil_library.css /var/www/paljagyeol/privacy.html /var/www/paljagyeol/terms.html /var/www/paljagyeol/refund.html /var/www/paljagyeol/done.html
+737d672d443228020aad9b1f5feb32ce  /var/www/paljagyeol/index.html
+9047f30fa413b55fcc741341658e576f  /var/www/paljagyeol/mongsil_library.js
+a1256d99469d8a4a9db191614bd1d804  /var/www/paljagyeol/reviews_section.js
+862265d65c2483551558b4dd3df4de22  /var/www/paljagyeol/mongsil_library.css
+df0ccbc42b931fd8b3636056cab4dc75  /var/www/paljagyeol/privacy.html
+a86cccbb963ea138f912062e2dce1b4f  /var/www/paljagyeol/terms.html
+5f0f7d4505448c41ac5f59ac9dc3957b  /var/www/paljagyeol/refund.html
+458afbb4b54582fea01460652f2dcde9  /var/www/paljagyeol/done.html
+$ md5sum /opt/paljagyeol/checkout-server/checkout/latpeed.py /opt/paljagyeol/checkout-server/checkout/app.py /opt/paljagyeol/checkout-server/checkout/config.py /opt/paljagyeol/checkout-server/checkout/db.py /opt/paljagyeol/checkout-server/checkout/reviews_api.py
+ceb73661efc11b405d47d2da74a03f71  /opt/paljagyeol/checkout-server/checkout/latpeed.py
+39418ff98272871d1be7f9305e7d488a  /opt/paljagyeol/checkout-server/checkout/app.py
+3aa16be5f5572fe116b4fea742b31550  /opt/paljagyeol/checkout-server/checkout/config.py
+b3d9b8020f55f9be84c1907a31e73a25  /opt/paljagyeol/checkout-server/checkout/db.py
+ba3203e19d59728051620e5c25ce091e  /opt/paljagyeol/checkout-server/checkout/reviews_api.py
+$ systemctl is-active paljagyeol-checkout
+active
+$ sqlite3 /var/lib/paljagyeol/data/checkout.db "select 'orders',count(*) from orders union all select 'draft_codes',count(*) from draft_codes union all select 'reviews',count(*) from reviews union all select 'events',count(*) from events union all select 'users',count(*) from users;"
+orders|8
+draft_codes|7
+reviews|3
+events|53
+users|2
+$ curl -s -m 10 https://api.paljagyeol.com/healthz
+{"ok":true,"mode":"mock"}
+$ ls -la /tmp | grep -i 'pj_\|smv' || true
+drwxr-xr-x   4 root       root          4096 Dec 26 21:16 smv2
+drwxr-xr-x   4 root       root          4096 Dec 26 21:47 smv3
+
+=== 기준(작업 전 22:10 KST) ===
+737d672d443228020aad9b1f5feb32ce  /var/www/paljagyeol/index.html
+9047f30fa413b55fcc741341658e576f  /var/www/paljagyeol/mongsil_library.js
+a1256d99469d8a4a9db191614bd1d804  /var/www/paljagyeol/reviews_section.js
+ceb73661efc11b405d47d2da74a03f71  /opt/paljagyeol/checkout-server/checkout/latpeed.py
+39418ff98272871d1be7f9305e7d488a  /opt/paljagyeol/checkout-server/checkout/app.py
+systemctl is-active paljagyeol-checkout -> active
+
+참고: draft_codes 9(21:44 az-audit 정리 직후) → 7. 최근 생성 행은 2026-12-26 05:23 UTC(14:23 KST) 이전 — 본 작업(22:10 KST~) 이전 데이터. 12-25 13:35~13:39 UTC 생성분 2건이 12-26 22:35~22:39 KST 만료(TTL 24h)되어 maintenance 정리. 본 작업은 라이브 DB에 쓰기 0.

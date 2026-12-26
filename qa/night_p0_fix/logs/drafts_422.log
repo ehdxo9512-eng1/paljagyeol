@@ -1,0 +1,20 @@
+TOTAL 19 PASS 19 FAIL 0
+OK   baby 상태 미선택 → 422 BABY_STATUS_MISSING 지금 상황에 가까운 것을 하나만 골라 주세요. drafts 0→0
+OK   baby 출산 무서워서 미뤄요 → 422 BABY_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   baby 임신이 안 돼요 → 422 BABY_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   baby 유산 → 422 BABY_STATUS_HOLD_LOSS 지금 상황에 가까운 것을 하나만 골라 주세요. drafts 0→0
+OK   baby 출산 → 422 BABY_STATUS_HOLD_BIRTH 지금 상황에 가까운 것을 하나만 골라 주세요. drafts 0→0
+OK   love 기타 미인식 → 422 LOVE_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   work 상태 미선택 → 422 WORK_STATUS_MISSING 지금 상황에 가까운 것을 하나만 골라 주세요. drafts 0→0
+OK   work 기타 미인식 → 422 WORK_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   wealth 기타 미인식 → 422 WEALTH_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   relation 기타 미인식 → 422 RELATION_STATUS_UNRECOGNIZED 지금 상황에 가까운 것을 하나만 골라 주세요. 직접 적어 주신 상황은 알아듣지 못했어요. drafts 0→0
+OK   baby 임신 준비 3주째예요 → 200   drafts 0→1
+OK   baby 자연 기다림 → 200   drafts 1→2
+OK   baby 임신 중 → 200   drafts 2→3
+OK   love 기타 인식 → 200   drafts 3→4
+OK   love 상태 미선택(안 골라도 돼요) → 200   drafts 4→5
+OK   work 기타 인식 → 200   drafts 5→6
+OK   wealth 상태 미선택(안 골라도 돼요) → 200   drafts 6→7
+OK   relation 기타 인식 → 200   drafts 7→8
+OK   newyear → 200   drafts 8→9

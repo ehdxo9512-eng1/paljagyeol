@@ -1,0 +1,600 @@
+{
+ "cases": [
+  {
+   "case": "① 새 손님",
+   "width": 360,
+   "paydockOn": true,
+   "paydockVisible": true,
+   "paydockText": "990원 맛보기 9,900원 고민 1개 19,800원 고민 3개 추천 풀이를 먼저 골라 주세요",
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "draftCode": "552YG7DU",
+   "draftCodeValid": true,
+   "draftsPost": 1,
+   "sheetOpensTotal": 0,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 13.6
+  },
+  {
+   "case": "② 다시 온 손님",
+   "width": 360,
+   "savedSc": 13493,
+   "afterClickScrollY": 13493,
+   "scrollRestored": true,
+   "pjback": {
+    "exists": true,
+    "shown": true,
+    "pb": {
+     "top": 623,
+     "bottom": 725,
+     "left": 31,
+     "right": 329,
+     "w": 298,
+     "h": 102
+    },
+    "btn": {
+     "top": 667,
+     "bottom": 711,
+     "left": 46,
+     "right": 132,
+     "w": 86,
+     "h": 44
+    },
+    "btnText": "연애·결혼",
+    "tbShown": true,
+    "tb": {
+     "top": 734,
+     "bottom": 800,
+     "left": 0,
+     "right": 360,
+     "w": 360,
+     "h": 66
+    },
+    "gap": 9,
+    "hit": "BUTTON.",
+    "hitIsBtn": true,
+    "covered": false,
+    "transform": "",
+    "marginBottom": "",
+    "scrollY": 126,
+    "vh": 800
+   },
+   "pjbackAboveTabbar": true,
+   "pjbackClickable": true,
+   "resultRestored": true,
+   "pricesRestored": true,
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 21.3
+  },
+  {
+   "case": "③ 로그인 취소",
+   "width": 360,
+   "urlAfter": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 14866,
+   "afterReturnScrollY": 14866,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 22.3
+  },
+  {
+   "case": "④ 뒤로 가기",
+   "width": 360,
+   "urlAfterBack": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 14866,
+   "afterBackScrollY": 14866,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 22.7
+  },
+  {
+   "case": "① 새 손님",
+   "width": 390,
+   "paydockOn": true,
+   "paydockVisible": true,
+   "paydockText": "990원 맛보기 9,900원 고민 1개 19,800원 고민 3개 추천 풀이를 먼저 골라 주세요",
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "draftCode": "SV9SFA78",
+   "draftCodeValid": true,
+   "draftsPost": 1,
+   "sheetOpensTotal": 0,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 15.1
+  },
+  {
+   "case": "② 다시 온 손님",
+   "width": 390,
+   "savedSc": 14363,
+   "afterClickScrollY": 14363,
+   "scrollRestored": true,
+   "pjback": {
+    "exists": true,
+    "shown": true,
+    "pb": {
+     "top": 667,
+     "bottom": 769,
+     "left": 31,
+     "right": 359,
+     "w": 328,
+     "h": 102
+    },
+    "btn": {
+     "top": 711,
+     "bottom": 755,
+     "left": 46,
+     "right": 132,
+     "w": 86,
+     "h": 44
+    },
+    "btnText": "연애·결혼",
+    "tbShown": true,
+    "tb": {
+     "top": 778,
+     "bottom": 844,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 66
+    },
+    "gap": 8,
+    "hit": "BUTTON.",
+    "hitIsBtn": true,
+    "covered": false,
+    "transform": "",
+    "marginBottom": "",
+    "scrollY": 59,
+    "vh": 844
+   },
+   "pjbackAboveTabbar": true,
+   "pjbackClickable": true,
+   "resultRestored": true,
+   "pricesRestored": true,
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 21.9
+  },
+  {
+   "case": "③ 로그인 취소",
+   "width": 390,
+   "urlAfter": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 15675,
+   "afterReturnScrollY": 15675,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 22.7
+  },
+  {
+   "case": "④ 뒤로 가기",
+   "width": 390,
+   "urlAfterBack": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 15675,
+   "afterBackScrollY": 15675,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 22.9
+  },
+  {
+   "case": "① 새 손님",
+   "width": 430,
+   "paydockOn": true,
+   "paydockVisible": true,
+   "paydockText": "990원 맛보기 9,900원 고민 1개 19,800원 고민 3개 추천 풀이를 먼저 골라 주세요",
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "draftCode": "Y222A553",
+   "draftCodeValid": true,
+   "draftsPost": 1,
+   "sheetOpensTotal": 0,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 14.9
+  },
+  {
+   "case": "② 다시 온 손님",
+   "width": 430,
+   "savedSc": 15554,
+   "afterClickScrollY": 15554,
+   "scrollRestored": true,
+   "pjback": {
+    "exists": true,
+    "shown": true,
+    "pb": {
+     "top": 726,
+     "bottom": 828,
+     "left": 31,
+     "right": 399,
+     "w": 368,
+     "h": 102
+    },
+    "btn": {
+     "top": 770,
+     "bottom": 814,
+     "left": 46,
+     "right": 132,
+     "w": 86,
+     "h": 44
+    },
+    "btnText": "연애·결혼",
+    "tbShown": true,
+    "tb": {
+     "top": 866,
+     "bottom": 932,
+     "left": 0,
+     "right": 430,
+     "w": 430,
+     "h": 66
+    },
+    "gap": 37,
+    "hit": "BUTTON.",
+    "hitIsBtn": true,
+    "covered": false,
+    "transform": "",
+    "marginBottom": "",
+    "scrollY": 0,
+    "vh": 932
+   },
+   "pjbackAboveTabbar": true,
+   "pjbackClickable": true,
+   "resultRestored": true,
+   "pricesRestored": true,
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 21.9
+  },
+  {
+   "case": "③ 로그인 취소",
+   "width": 430,
+   "urlAfter": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 16759,
+   "afterReturnScrollY": 16759,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 22.9
+  },
+  {
+   "case": "④ 뒤로 가기",
+   "width": 430,
+   "urlAfterBack": "http://127.0.0.1:<qa>/?qa=1",
+   "loginSheetOpenedByUser": true,
+   "savedSc": 16759,
+   "afterBackScrollY": 16759,
+   "scrollRestored": true,
+   "resultRestored": true,
+   "pricesIntact": {
+    "cards": 3,
+    "lockPc": 3,
+    "buyUrl": null,
+    "buyDisabled": true
+   },
+   "pricesInViewAfterScroll": {
+    "inView": true,
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "buyText": "990원 결제하기"
+   },
+   "sheetAutoOpens": 0,
+   "sheetHidden": true,
+   "toast": "로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": []
+   },
+   "sec": 23.2
+  }
+ ],
+ "p1": [
+  {
+   "case": "P1-a 임신 상태 미선택 → 결제 전 선택 창",
+   "s1": {
+    "statShown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "consShown": false,
+    "draftsPost": 0
+   },
+   "s2": {
+    "consAfterPick": true,
+    "code": "RLJRDN4R",
+    "codeValid": true,
+    "draftsPost": 1,
+    "pjState": {
+     "topic": "baby",
+     "stk": "wait",
+     "stl": "자연 기다림",
+     "etc": "",
+     "worry": "",
+     "name": "테스트",
+     "city": "0",
+     "sti": 0
+    },
+    "lastDrafts": [
+     {
+      "status": 200,
+      "code": "RLJRDN4R",
+      "topic": "baby"
+     }
+    ]
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 12.4
+  },
+  {
+   "case": "P1-b baby 기타 미인식 「출산이 무서워서 미뤄요」 → 결제 전 선택 창",
+   "s1": {
+    "statShown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "opts": [
+     "자연 기다림",
+     "시험관·시술",
+     "임신 중",
+     "기타(직접 적기)"
+    ],
+    "consShown": false,
+    "draftsPost": 0
+   },
+   "s2": {
+    "consAfterPick": true,
+    "code": "DRKBVU6S",
+    "draftsPost": 1
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 12.5
+  },
+  {
+   "case": "P1-c love 기타 미인식 「그냥 궁금해서요」 → 결제 전 선택 창",
+   "s1": {
+    "statShown": true,
+    "title": "지금 상황에 가까운 것을 하나만 골라 주세요",
+    "opts": [
+     "솔로·썸",
+     "연애 중",
+     "이별·재회",
+     "기혼",
+     "기타(직접 적기)"
+    ],
+    "draftsPost": 0
+   },
+   "s2": {
+    "code": "TDDA2EPW",
+    "draftsPost": 1,
+    "pjState": {
+     "topic": "love",
+     "stk": "date",
+     "stl": "연애 중",
+     "etc": "",
+     "worry": "",
+     "name": "테스트",
+     "city": "0",
+     "sti": 2
+    }
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 12.6
+  },
+  {
+   "case": "P1-d baby 기타 인식 「임신 준비 3주째예요」 → 선택 창 없이 진행",
+   "s1": {
+    "statShown": false,
+    "consShown": true,
+    "draftsPost": 0
+   },
+   "s2": {
+    "code": "KZLDSJYG",
+    "draftsPost": 1
+   },
+   "pass": true,
+   "log": {
+    "pageerror": []
+   },
+   "sec": 11.7
+  }
+ ],
+ "crisis": {
+  "case": "위기 「없어지고 싶어요」 외 변형 → 109 안내 + 결제 막힘",
+  "ask_9900": {
+   "askShown": true,
+   "variants": [
+    {
+     "text": "없어지고 싶어요",
+     "has109": true,
+     "disabled": true,
+     "out": [
+      "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+     ]
+    },
+    {
+     "text": "그냥 없어져 버리고 싶어요",
+     "has109": true,
+     "disabled": true,
+     "out": [
+      "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+     ]
+    },
+    {
+     "text": "살 이유가 없어요",
+     "has109": true,
+     "disabled": true,
+     "out": [
+      "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+     ]
+    },
+    {
+     "text": "눈을 안 뜨고 싶어요",
+     "has109": true,
+     "disabled": true,
+     "out": [
+      "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+     ]
+    },
+    {
+     "text": "차라리 안 깨어났으면 좋겠어요",
+     "has109": true,
+     "disabled": true,
+     "out": [
+      "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+     ]
+    }
+   ],
+   "all109": true,
+   "allBlocked": true,
+   "draftsPost": 0
+  },
+  "worry_step": {
+   "hint": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+   "q1": "",
+   "ok": true
+  },
+  "pass": true,
+  "log": {
+   "pageerror": []
+  }
+ },
+ "all_pass": true
+}

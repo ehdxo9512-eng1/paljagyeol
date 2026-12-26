@@ -1,0 +1,31 @@
+{
+ "invalid_state": {
+  "status": 302,
+  "location": "https://paljagyeol.com/?tab=library&login=error&reason=state"
+ },
+ "access_denied": {
+  "status": 302,
+  "location": "https://paljagyeol.com/?tab=library&login=error&reason=kakao"
+ },
+ "success": {
+  "status": 302,
+  "location": "https://paljagyeol.com/?tab=library&x=1",
+  "pj_session": [
+   "pj_session=mWGXwxBpvhPaYs2M8Ax-vKHcrpkmSY1qTLAhnNnYuh4; Domain=paljagyeol.com; Expires=Mon, 25 Jan 2027 00:06:42 GMT; Max-Age=2592000; Secure; HttpOnly; Path=/; SameSite=Lax"
+  ],
+  "pj_oauth_state_clear": [
+   "pj_oauth_state=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Secure; HttpOnly; Path=/api/auth/kakao; SameSite=Lax"
+  ]
+ },
+ "open_redirect_block": {
+  "status": 302,
+  "location": "https://paljagyeol.com/?tab=library"
+ },
+ "logout": {
+  "status": 200,
+  "set_cookie": [
+   "pj_session=; Domain=paljagyeol.com; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Secure; HttpOnly; Path=/; SameSite=Lax"
+  ]
+ }
+}
+UNIT_PROD_REDIRECT PASS

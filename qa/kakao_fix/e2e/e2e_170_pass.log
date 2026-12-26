@@ -1,0 +1,198 @@
+staging server: http://127.0.0.1:42801 (KAKAO_MOCK=1 · 모의 OAuth · 로컬 전용)
+
+== A. 인증 없음 · 로그인 비활성 상태 ==
+  PASS A1 /api/auth/me(비로그인) 200 loggedIn=false · Cache-Control no-store — (200, {'loggedIn': False}, 'no-store')
+  PASS A2 /api/library(비로그인) 401 LOGIN_REQUIRED — 401
+  PASS A3 /api/auth/profile/birth(비로그인) 401 LOGIN_REQUIRED — 401
+  PASS A4 /api/library/claim(비로그인) 401 — 401
+
+== B. OAuth state · next 검증 ==
+  PASS B1 login 302 → 모의 동의 화면(KAKAO_MOCK=1) — (302, '/api/auth/kakao/mock-authorize?state=eyJuIjoiL3N0YWdpbmcvaW5kZXhfdjE1X2tha2FvX3N')
+  PASS B2 state 쿠키: HttpOnly · SameSite=Lax · Path=/api/auth/kakao · Max-Age=600 — 66b132cccdbd047e9be2d0; Expires=Sat, 26 Dec 2026 00:34:44 GMT; Max-Age=600; HttpOnly; Path=/api/auth/kakao; SameSite=Lax
+  PASS B3 state 불일치 → 400 INVALID_STATE — (400, {'error': {'code': 'INVALID_STATE', 'message': '로그인 요청이 만료되었거나 올바르지 않아요. 다시 시도해 주세요.'}})
+  PASS B4 state 만료(10분 초과) → 400 INVALID_STATE — 400
+  PASS B5 next=https://evil.com → 기본값(/?tab=library)으로만 302 — /?tab=library
+  PASS B6 next=//evil.com → 기본값으로만 302 — /?tab=library
+  PASS B7 비-mock 인가 URL: kauth.kakao.com · scope=profile_nickname 고정 · client_id·redirect_uri·state — https://kauth.kakao.com/oauth/authorize?response_type=code&client_id=dummy-rest-key&redirect_uri=https%3A%2F%2Fapi.paljagyeol.com%2Fapi%2Fau
+
+== C. 모의 카카오 로그인 → 세션 쿠키 · DB 해시 저장 ==
+  PASS C1 동의 화면 200 · 콜백 302 → next — (200, 302, '/staging/index_v15_kakao_staging.html?tab=library')
+  PASS C2 pj_session 쿠키: HttpOnly · SameSite=Lax · Path=/ · Max-Age=2592000 — _session=XvKMkCb8EiDD_nLPamP8IsbqwIfEMnf3dUygwsuvpTg; Expires=Mon, 25 Jan 2027 00:24:44 GMT; Max-Age=2592000; HttpOnly; Path=/; SameSite=Lax
+  PASS C3 DB에는 세션 토큰 원문이 아니라 SHA-256 해시만 — e4801a63a0ce84ab…
+  PASS C4 users: 카카오 회원번호·닉네임만 저장 · 프로필 사진·이메일 NULL [#25791] — {'id': 1, 'kakao_id': '900000002', 'nickname': '둘째', 'profile_image_url': None, 'email': None}
+  PASS C5 /api/auth/me 로그인 후 loggedIn=true · 닉네임 · 전화/이메일 없음 — {'loggedIn': True, 'user': {'id': 1, 'nickname': '둘째', 'profileImage': None, 'createdAt': '2026-12-26T00:24:44+00:00'}}
+  PASS C6 mock 로그인(withimg 코드여도)도 프로필 사진 미수집 · profileImage null — {'loggedIn': True, 'user': {'id': 2, 'nickname': '게스트u3', 'profileImage': None, 'createdAt': '2026-12-26T00:24:44+00:00'}}
+
+== D. 보관함 조회 · claim (풀이 번호 / 주문번호 / 이메일) ==
+  PASS D0 로그인 직후 보관함 비어 있음 — {'loggedIn': True, 'items': [], 'counts': {'all': 0, 'screen': 0, 'pdf': 0, 'free': 0}, 'retentionDays': 30}
+  PASS D0-a 번호만 claim(이메일 없음) → 400 CLAIM_VERIFY_REQUIRED — (400, {'error': {'code': 'CLAIM_VERIFY_REQUIRED', 'message': '결제할 때 적은 이메일을 함께 넣어 주세요. 본인 확인을 위해 필요해요.'}})
+  PASS D0-b 번호 + 다른 이메일 → 404 CLAIM_NOT_FOUND (번호 존재 노출 없음 · 탈취 차단) — (404, {'error': {'code': 'CLAIM_NOT_FOUND', 'message': '번호와 결제할 때 적은 이메일이 일치하는 주문을 찾을 수 없어요. 다시 확인해 주세요.'}})
+  PASS D1 풀이 번호 APKW2345 + 결제 이메일 일치 → claim 성공 · 카드(제목·금액·PDF·열기 경로) — {'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '25~36쪽', 'savedAt': '202
+  PASS D2 응답에 이메일·생년월일 등 개인정보 없음
+  PASS D3 같은 번호 다시 claim(이메일 대소문자 무시) → alreadyOwned=true (중복 카드 0) — {'claimed': [{'code': 'APKW2345', 'method': 'code', 'alreadyOwned': True, 'item': {'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_1980
+  PASS D4 없는 번호 → 404 CLAIM_NOT_FOUND (오입력 거절) — (404, {'error': {'code': 'CLAIM_NOT_FOUND', 'message': '번호와 결제할 때 적은 이메일이 일치하는 주문을 찾을 수 없어요. 다시 확인해 주세요.'}})
+  PASS D5 형식 오류 번호 → 400 INVALID_CODE — (400, {'error': {'code': 'INVALID_CODE', 'message': '번호를 다시 확인해 주세요.'}})
+  PASS D6-a 주문번호만 claim(이메일 없음) → 400 CLAIM_VERIFY_REQUIRED — (400, {'error': {'code': 'CLAIM_VERIFY_REQUIRED', 'message': '결제할 때 적은 이메일을 함께 넣어 주세요. 본인 확인을 위해 필요해요.'}})
+  PASS D6-b 주문번호 + 다른 이메일 → 404 CLAIM_NOT_FOUND — 404
+  PASS D6 주문번호(pj-e2e-api-0005) + 결제 이메일 일치 → claim 성공 · 신년 결 2,990원 화면 카드 — [{'method': 'order_no', 'alreadyOwned': False, 'item': {'id': 2, 'kind': 'order', 'title': '2027 정미년, 나의 한 해', 'topic': 'newyear', 'topicLabel': '2027 신년 결', 'productId': 'newyear_990', 'amount': 2990
+  PASS D7 없는 주문번호 → 404 CLAIM_NOT_FOUND — 404
+  PASS D8 이메일만(이름·생년월일 없음) → 400 CLAIM_VERIFY_REQUIRED (본인 확인 최소 가드) — (400, {'error': {'code': 'CLAIM_VERIFY_REQUIRED', 'message': '이메일로 찾으려면 주문 때 적은 이름과 생년월일을 함께 확인해 주세요.'}})
+  PASS D9 이메일 + 틀린 생년월일 → 404 (거절) — 404
+  PASS D10 이메일 + 이름 + 생년월일 일치 → claim 성공 · 만료 풀이는 openable=false reason=expired — {'id': 3, 'kind': 'order', 'title': '연애·결혼, 자세히 보기', 'topic': 'love', 'topicLabel': '연애·결혼', 'productId': 'topic_9900', 'amount': 9900, 'deliverable': 'pdf', 'pagesLabel': '21~26쪽', 'savedAt': '2026-1
+  PASS D11 보관함 목록 3건 · counts(pdf 2, screen 1, free 0) — {'all': 3, 'screen': 1, 'pdf': 2, 'free': 0}
+  PASS D12 다른 계정에 이미 연결된 번호 → 409 CLAIMED_BY_OTHER — (409, {'error': {'code': 'CLAIMED_BY_OTHER', 'message': '이미 다른 계정에 연결된 풀이예요.'}})
+  PASS D13 다른 계정(u3) 보관함에는 u2 풀이 0건 — 200
+  PASS D14 보관함에서 지우기(hide) → 목록 2건 — 200
+  PASS D15 무료 풀이 스냅샷 저장 → deliverable=free — {'id': 4, 'kind': 'free', 'title': '오늘 하루 내 결', 'topic': 'free', 'topicLabel': '무료 풀이', 'productId': None, 'amount': 0, 'deliverable': 'free', 'pagesLabel': None, 'savedAt': '2026-12-26T00:24:44+00:00
+  PASS D16 Origin 위조(교차 사이트) POST → 403 FORBIDDEN_ORIGIN — 403
+  PASS D17 CORS: PUT 허용 + Allow-Credentials + 허용 origin — (200, 'GET, POST, PUT, DELETE, OPTIONS', 'true')
+
+== E. 출생 정보 계정 저장 (/api/auth/profile/birth) ==
+  PASS E1 조회(저장 전) profile=null — 200
+  PASS E2 PUT 저장 → 200 · 값 일치 — {'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': False, 'isLeap': False, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:24:44+00:
+  PASS E3 GET 조회 → 저장값 그대로 — 200
+  PASS E4 PUT 수정: '오후 2:30' → 14:30 · 음력·윤달 저장 — {'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': True, 'isLeap': True, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:24:44+00:00
+  PASS E5 없는 날짜(1992-02-31) → 400 INVALID_BIRTH_DATE — 400
+  PASS E6 성별 값 오류 → 400 INVALID_GENDER — 400
+  PASS E7 다른 계정(u3)이 저장해도 u2 값은 그대로(계정 격리) — 200
+  PASS E8 DELETE → 즉시 삭제(profile=null) — 200
+
+== F. 로그아웃 · 세션 만료 · 카카오 연결 끊기(unlink) ==
+  PASS F1 로그아웃 200 + 쿠키 만료(Max-Age=0) — (200, 'Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; HttpOnly; Path=/; SameSite=Lax')
+  PASS F2 로그아웃 후 /api/auth/me loggedIn=false — 200
+  PASS F3 로그아웃 후 /api/library 401 (세션 삭제) — 401
+  PASS F4 만료된 세션 → me loggedIn=false · library 401 · 행 정리 — (200, 401)
+  PASS F5 unlink → 회원·세션·출생정보 즉시 삭제(즉시 파기) — (200, 2, (1, 0, 0, 0))
+  PASS F6 unlink 후 쿠키 무효 → loggedIn=false — 200
+
+== G. 쿠키 Secure(운영 기본) · 스키마 무변경 확인 ==
+  PASS G1 cookie_secure(): 운영 기본 Secure=1 · 로컬 mock 기본 0 · 강제 가능 — (True, True, False)
+  PASS G2 새 테이블 users·sessions·order_owners·user_birth_profiles 존재 — ['draft_codes', 'events', 'meta', 'mock_payments', 'order_owners', 'orders', 'payment_stats_log', 'sessions', 'sqlite_sequence', 'user_birth_profiles', 'users', 'webhook_events']
+  PASS G3 orders 테이블 컬럼에 새 컬럼 없음(파괴적 변경 0) — draft_code 등 기존 컬럼만 — 62
+  PASS G4 서버 로그에 닉네임·이메일·세션 토큰 평문 없음 (모의 OAuth 코드만 접근 로그에 남음)
+
+== H. 개인정보 처리방침 사본(privacy.html) — 카카오 로그인 절 추가 ==
+  PASS H1 처리방침: 카카오에서 받는 정보(회원번호·닉네임) / 마이에 직접 저장하는 정보(이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시) 구분 — 200
+  PASS H2 처리방침: 「쿠키를 쓰지 않고」 삭제 → 로그인 쿠키 최대 30일 · 광고 추적 쿠키 없음 · 적용일 2026년 12월 26일 · 무료 풀이 뒤 한 줄
+
+== H. Playwright 360·390·430 ==
+
+--- width 360 ---
+  PASS pw:360 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성 — {'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}
+  PASS pw:360 ① 홈 탭바: 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성 — {'hidden': False, 'url': '?tab=library', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidde
+  PASS pw:360 ① 보관함(비로그인): 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목 — {'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure'
+  PASS pw:360 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시 — 카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.
+  PASS pw:360 ② 로그인 시트: 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김 · 30일 문구 — {'url': '?tab=library', 'who': '초롱님', 'cards': [], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'claimCode': 'WEAL2345', 'claimMsg': '예전에 이 기기에서 
+  PASS pw:360 ③ 번호만으로 자동 연결하지 않음(결제 이메일 확인 필수) — 번호 미리 채움 + 이메일 안내 — ('WEAL2345', '예전에 이 기기에서 본 풀이가 있어요. 결제할 때 적은 이메일을 넣고 [번호로 연결하기]를 눌러 주세요.', [])
+  PASS pw:360 ③ 보관함(로그인): 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ④ 번호만으로 연결 시도(이메일 없음) → '결제할 때 적은 이메일을 함께 넣어 주세요' 거절 — 결제할 때 적은 이메일을 함께 넣어 주세요.
+  PASS pw:360 ④ 번호는 맞아도 다른 이메일 → '일치하는 주문을 찾을 수 없어요' 거절 · 카드 수 그대로 — ({'msg': '번호와 결제할 때 적은 이메일이 일치하는 주문을 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 0}, 0)
+  PASS pw:360 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거 — ('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])
+  PASS pw:360 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)
+  PASS pw:360 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함 — ['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']
+  PASS pw:360 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:360 ④ 보관함(claim 후): 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ⑤ 마이: 프로필 카드 버튼 0개 · 아바타는 몽실 · '내 정보 보호 안내' 카드 4항목(회원번호·닉네임만) — 내 정보 보호 안내 카카오에서 받는 정보 회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요. 마이에 직접 저장하는 정보 마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입
+  PASS pw:360 ⑤ 마이 맨 아래 계정 관리: 작은 '로그아웃'·'카카오 연동 해제' 분리 배치(보호 안내·목록·하단 안내 아래) — 로그아웃 카카오 연동 해제
+  PASS pw:360 ⑤ '카카오 연동 해제' → 삭제 범위 안내 확인 모달(즉시 삭제 / 주문·PDF 5년 보관) · 취소·연동 해제하기 — ! 카카오 연동을 해제할까요? 연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요. 지금 바로 삭제돼요 회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함) 그대로 남아 있어요 결제한 주문 기록과 PDF는 전자상거래법
+  PASS pw:360 ⑤ 연동 해제 모달 '취소' → 닫힘 · 로그인 유지 — {'hidden': True, 'stillLogged': True}
+  PASS pw:360 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨) · 성별 미선택 표시 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:360 ⑤ 마이: 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김 — {'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}
+  PASS pw:360 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울' — {'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'delVisible': True}
+  PASS pw:360 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원 · 성별 '여성' 선택 표시 — {'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'sexSel': '여성', 'y': '1990', 'm': '3', 'd': '15'}
+  PASS pw:360 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}
+  PASS pw:360 ⑥ 홈(자동 채우기 후): 가로 넘침 0 — {'sw': 360, 'cw': 360, 'bsw': 360}
+  PASS pw:360 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}
+  PASS pw:360 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기 — {'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}
+  PASS pw:360 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 꺼짐) — {'row': True, 'checked': False, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}
+  PASS pw:360 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로 — {'xy': '', 'xm': '', 'xd': '', 'saveRow': True}
+  PASS pw:360 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00) — {'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:25:12+00:
+  PASS pw:360 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401 — ({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})
+  PASS pw:360 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀 — {'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.'}
+  PASS pw:360 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만) — {'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerr
+
+--- width 390 ---
+  PASS pw:390 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성 — {'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}
+  PASS pw:390 ① 홈 탭바: 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성 — {'hidden': False, 'url': '?tab=library', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidde
+  PASS pw:390 ① 보관함(비로그인): 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목 — {'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure'
+  PASS pw:390 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시 — 카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.
+  PASS pw:390 ② 로그인 시트: 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ② '개인정보 보호 방식 보기' → 보호 안내 시트(3항목 · 쉬운 말 · 처리방침 링크) — × 팔자결 보호 안내 내 정보는 이렇게 지켜요 카카오에서 받는 정보 회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 마이에 직접 저장하는 정보 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시. 마이에서 저장을 고른 경우에만 자동 입력용으로 저
+  PASS pw:390 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김 · 30일 문구 — {'url': '?tab=library', 'who': '초롱님', 'cards': [], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'claimCode': 'WEAL2345', 'claimMsg': '예전에 이 기기에서 
+  PASS pw:390 ③ 번호만으로 자동 연결하지 않음(결제 이메일 확인 필수) — 번호 미리 채움 + 이메일 안내 — ('WEAL2345', '예전에 이 기기에서 본 풀이가 있어요. 결제할 때 적은 이메일을 넣고 [번호로 연결하기]를 눌러 주세요.', [])
+  PASS pw:390 ③ 보관함(로그인): 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ④ 번호만으로 연결 시도(이메일 없음) → '결제할 때 적은 이메일을 함께 넣어 주세요' 거절 — 결제할 때 적은 이메일을 함께 넣어 주세요.
+  PASS pw:390 ④ 번호는 맞아도 다른 이메일 → '일치하는 주문을 찾을 수 없어요' 거절 · 카드 수 그대로 — ({'msg': '번호와 결제할 때 적은 이메일이 일치하는 주문을 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 0}, 0)
+  PASS pw:390 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거 — ('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])
+  PASS pw:390 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)
+  PASS pw:390 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함 — ['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']
+  PASS pw:390 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:390 ④ 보관함(claim 후): 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ⑤ 마이: 프로필 카드 버튼 0개 · 아바타는 몽실 · '내 정보 보호 안내' 카드 4항목(회원번호·닉네임만) — 내 정보 보호 안내 카카오에서 받는 정보 회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요. 마이에 직접 저장하는 정보 마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입
+  PASS pw:390 ⑤ 마이 맨 아래 계정 관리: 작은 '로그아웃'·'카카오 연동 해제' 분리 배치(보호 안내·목록·하단 안내 아래) — 로그아웃 카카오 연동 해제
+  PASS pw:390 ⑤ '카카오 연동 해제' → 삭제 범위 안내 확인 모달(즉시 삭제 / 주문·PDF 5년 보관) · 취소·연동 해제하기 — ! 카카오 연동을 해제할까요? 연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요. 지금 바로 삭제돼요 회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함) 그대로 남아 있어요 결제한 주문 기록과 PDF는 전자상거래법
+  PASS pw:390 ⑤ 연동 해제 모달 '취소' → 닫힘 · 로그인 유지 — {'hidden': True, 'stillLogged': True}
+  PASS pw:390 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨) · 성별 미선택 표시 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:390 ⑤ 마이: 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김 — {'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}
+  PASS pw:390 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울' — {'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'delVisible': True}
+  PASS pw:390 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원 · 성별 '여성' 선택 표시 — {'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'sexSel': '여성', 'y': '1990', 'm': '3', 'd': '15'}
+  PASS pw:390 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}
+  PASS pw:390 ⑥ 홈(자동 채우기 후): 가로 넘침 0 — {'sw': 390, 'cw': 390, 'bsw': 390}
+  PASS pw:390 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}
+  PASS pw:390 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기 — {'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}
+  PASS pw:390 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 꺼짐) — {'row': True, 'checked': False, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}
+  PASS pw:390 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로 — {'xy': '', 'xm': '', 'xd': '', 'saveRow': True}
+  PASS pw:390 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00) — {'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:25:42+00:
+  PASS pw:390 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401 — ({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})
+  PASS pw:390 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀 — {'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.'}
+  PASS pw:390 ⑧ 연동 해제 모달 '연동 해제하기' → 계정 삭제 · 비로그인 마이 · me loggedIn=false — {'me': {'loggedIn': False}, 'guestVisible': True, 'userHidden': True, 'footHidden': True, 'modalHidden': True, 'who': '로그인 전'}
+  PASS pw:390 ⑧ 연동 해제 후 DB users 즉시 삭제(u1) — [{'n': 0}]
+  PASS pw:390 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만) — {'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerr
+
+--- width 430 ---
+  PASS pw:430 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성 — {'h': 66, 'bottom': 844, 'vh': 844, 'tabs': ['홈', '인기', '보관함', '마이'], 'cur': ['홈'], 'visible': True}
+  PASS pw:430 ① 홈 탭바: 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ① 보관함(비로그인): 안내 문구 · 이 기기 목록 2장 · 로그인 유도 바 · 탭 활성 — {'hidden': False, 'url': '?tab=library', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'guestTag': '이 기기에 저장됨', 'cards': ['재물·돈길, 깊이 보기', '2027 정미년, 나의 한 해'], 'loginbar': True, 'appHidde
+  PASS pw:430 ① 보관함(비로그인): 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목 — {'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure'
+  PASS pw:430 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시 — 카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.
+  PASS pw:430 ② 로그인 시트: 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ③ 모의 카카오 로그인 → 보관함 탭 복귀 · 닉네임 표시 · 로그인 유도 바 숨김 · 30일 문구 — {'url': '?tab=library', 'who': '초롱님', 'cards': [], 'loginbarHidden': True, 'tag': '내 보관함', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.', 'claimCode': 'WEAL2345', 'claimMsg': '예전에 이 기기에서 
+  PASS pw:430 ③ 번호만으로 자동 연결하지 않음(결제 이메일 확인 필수) — 번호 미리 채움 + 이메일 안내 — ('WEAL2345', '예전에 이 기기에서 본 풀이가 있어요. 결제할 때 적은 이메일을 넣고 [번호로 연결하기]를 눌러 주세요.', [])
+  PASS pw:430 ③ 보관함(로그인): 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ④ 번호만으로 연결 시도(이메일 없음) → '결제할 때 적은 이메일을 함께 넣어 주세요' 거절 — 결제할 때 적은 이메일을 함께 넣어 주세요.
+  PASS pw:430 ④ 번호는 맞아도 다른 이메일 → '일치하는 주문을 찾을 수 없어요' 거절 · 카드 수 그대로 — ({'msg': '번호와 결제할 때 적은 이메일이 일치하는 주문을 찾을 수 없어요. 다시 확인해 주세요.', 'cls': 'pj-cmsg err', 'n': 0}, 0)
+  PASS pw:430 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거 — ('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])
+  PASS pw:430 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)
+  PASS pw:430 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함 — ['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']
+  PASS pw:430 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:430 ④ 보관함(claim 후): 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ⑤ 마이: 프로필 카드 버튼 0개 · 아바타는 몽실 · '내 정보 보호 안내' 카드 4항목(회원번호·닉네임만) — 내 정보 보호 안내 카카오에서 받는 정보 회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요. 마이에 직접 저장하는 정보 마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입
+  PASS pw:430 ⑤ 마이 맨 아래 계정 관리: 작은 '로그아웃'·'카카오 연동 해제' 분리 배치(보호 안내·목록·하단 안내 아래) — 로그아웃 카카오 연동 해제
+  PASS pw:430 ⑤ '카카오 연동 해제' → 삭제 범위 안내 확인 모달(즉시 삭제 / 주문·PDF 5년 보관) · 취소·연동 해제하기 — ! 카카오 연동을 해제할까요? 연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요. 지금 바로 삭제돼요 회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함) 그대로 남아 있어요 결제한 주문 기록과 PDF는 전자상거래법
+  PASS pw:430 ⑤ 연동 해제 모달 '취소' → 닫힘 · 로그인 유지 — {'hidden': True, 'stillLogged': True}
+  PASS pw:430 ⑤ '내 출생 정보 (자동 입력용)' 카드 표시(앞서 claim 으로 저장됨) · 성별 미선택 표시 — 저장됨 · 1990년 3월 15일 (양력) · 시각 모름 · 성별 미선택. 모든 풀이에서 자동으로 채워요. 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.
+  PASS pw:430 ⑤ 마이: 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ⑤ 출생 정보 '지우기' → 즉시 삭제 메시지 · 입력칸 비움 · 지우기 버튼 숨김 — {'msg': '저장한 출생 정보를 지웠어요.', 'delHidden': True, 'status': '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.', 'y': ''}
+  PASS pw:430 ⑤ 출생 정보 저장 → '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울' — {'msg': '저장했어요. 모든 풀이에서 자동으로 채워 드려요.', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'delVisible': True}
+  PASS pw:430 ⑥ 새로고침 후에도 마이: 저장값 그대로 · 출생 정보 카드 복원 · 성별 '여성' 선택 표시 — {'tab': 'my', 'status': '저장됨 · 1990년 3월 15일 (양력) · 오후 2:30 · 여성 · 서울. 모든 풀이에서 자동으로 채워요.', 'sexSel': '여성', 'y': '1990', 'm': '3', 'd': '15'}
+  PASS pw:430 ⑥ 홈 진입 → 무료 풀이 폼 자동 채우기(생년월일·시각·성별·도시·이름) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'sex': '여성', 'cal': '양력', 'xpq': '서울', 'xpText': '서울', 'xti': '오후 2:30', 'saveRow': False, 'appHidden': False, 'resultHidden': True}
+  PASS pw:430 ⑥ 홈(자동 채우기 후): 가로 넘침 0 — {'sw': 430, 'cw': 430, 'bsw': 430}
+  PASS pw:430 ⑥ 주제(연애) 바꿔 폼이 비워져도 다시 자동 채우기(이름·성별까지) — {'xy': '1990', 'xm': '3', 'xd': '15', 'xn': '홍길동', 'xpq': '서울', 'sex': '여성'}
+  PASS pw:430 ⑥ 신년 결 오버레이도 저장된 생년월일·시각 자동 채우기 — {'nyY': '1990', 'nyM': '3', 'nyD': '15', 'nyTi': '오후 2:30'}
+  PASS pw:430 ⑥ 출생 정보 삭제 후 홈: '내 계정에 저장해 두고 다음엔 자동 입력하기' 체크박스(기본 꺼짐) — {'row': True, 'checked': False, 'text': '내 계정에 저장해 두고 다음엔 자동 입력하기'}
+  PASS pw:430 ⑥ 삭제 후 새로고침 → 자동 채우기 안 함(빈 폼) · 저장 체크박스는 그대로 — {'xy': '', 'xm': '', 'xd': '', 'saveRow': True}
+  PASS pw:430 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00) — {'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:26:15+00:
+  PASS pw:430 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401 — ({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})
+  PASS pw:430 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀 — {'loginbar': True, 'tag': '이 기기에 저장됨', 'keep': '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.'}
+  PASS pw:430 콘솔 JS 에러 0 · pageerror 0 · 실패 요청 0 (의도된 4xx 리소스 로그만) — {'js': [], 'resource': ['Failed to load resource: the server responded with a status of 404 (NOT FOUND)', 'Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)'], 'pageerr
+
+==== SUMMARY: 170/170 PASS · FAIL 0 ====
+results: /workspace/work/paljagyeol/kakao-login-2026-12-26-staging/e2e/results.json

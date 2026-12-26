@@ -1,0 +1,283 @@
+<!-- ==========================================================================
+     팔자결 · 몽실(구름 도사 꼬마) 카카오 로그인 + 보관함 + 하단 탭바 — 사본 오버레이
+     2026-12-26 · index_v15.html 사본(index_v15_kakao_staging.html)에만 들어간다.
+     ========================================================================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="pj-ic-home" viewBox="0 0 24 24"><path d="M3.5 11.2L12 4l8.5 7.2V19a1.3 1.3 0 0 1-1.3 1.3h-4.4v-5.6H9.2v5.6H4.8A1.3 1.3 0 0 1 3.5 19z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="pj-ic-hot" viewBox="0 0 24 24"><path d="M12 3.4c1.1 2.9 4.3 4.6 4.3 8.3a4.3 4.3 0 0 1-8.6 0c0-1.4.6-2.4 1.4-3.3.4 1.2 1 1.7 1.6 2 .1-2.5.3-4.7 1.3-7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 20.4a2.3 2.3 0 0 1-2.3-2.3c0-1.2.8-1.9 1.4-2.6.5.8 1.3 1 1.7 1.6.8.2 1.5.7 1.5 1.4a2 2 0 0 1-2.3 1.9z" fill="currentColor" opacity=".55"/></symbol>
+    <symbol id="pj-ic-lib" viewBox="0 0 24 24"><rect x="4" y="8.6" width="16" height="11.4" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M3 4.6h18v4H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M10 13h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="pj-ic-my" viewBox="0 0 24 24"><circle cx="12" cy="8.2" r="3.7" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M4.6 20.4c1.3-3.6 4.1-5.2 7.4-5.2s6.1 1.6 7.4 5.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="pj-ic-chev" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="pj-ic-kakao" viewBox="0 0 24 24"><path d="M12 3.3c-5.1 0-9.2 3.2-9.2 7.2 0 2.5 1.6 4.6 4.1 6l-1 3.7 4.2-2.6c.6.1 1.2.2 1.9.2 5.1 0 9.2-3.2 9.2-7.3S17.1 3.3 12 3.3z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- ---------- 하단 탭바 : 홈 · 인기 · 보관함 · 마이 ---------- -->
+<nav id="pjTabbar" aria-label="하단 탭">
+  <a href="?tab=home" data-pjtab="home" aria-current="page"><svg aria-hidden="true"><use href="#pj-ic-home"/></svg>홈</a>
+  <a href="?tab=popular" data-pjtab="popular"><svg aria-hidden="true"><use href="#pj-ic-hot"/></svg>인기</a>
+  <a href="?tab=library" data-pjtab="library"><svg aria-hidden="true"><use href="#pj-ic-lib"/></svg>보관함</a>
+  <a href="?tab=my" data-pjtab="my"><svg aria-hidden="true"><use href="#pj-ic-my"/></svg>마이</a>
+</nav>
+
+<!-- ---------- 인기 화면 (기존 #picks·#sample·신년 결 재사용) ---------- -->
+<section id="pjPopularView" class="pjview" hidden aria-label="인기">
+  <header class="pj-head">
+    <span class="pj-wm">팔자결</span>
+    <span class="pj-who" id="pjPopWho">로그인 전</span>
+  </header>
+  <h1 class="pj-h1">인기</h1>
+  <p class="pj-sub">지금 가장 많이 찾는 풀이예요</p>
+
+  <button type="button" class="pj-poptile hot" data-ovl="newyear">
+    <span class="pj-ic t1">신년</span>
+    <span class="pj-cb"><strong>2027 신년 결 · 2,990원</strong><em>2027 정미년, 나의 한 해 · 열두 달 흐름</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-poptile" data-pjtopic="love">
+    <span class="pj-ic t4">연애</span>
+    <span class="pj-cb"><strong>연애·결혼</strong><em>인연이 오는 달, 마음이 열리는 때</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-poptile" data-pjtopic="work">
+    <span class="pj-ic t2">일</span>
+    <span class="pj-cb"><strong>일·이직</strong><em>일이 풀리는 달, 옮겨도 될 때</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-poptile" data-pjtopic="wealth">
+    <span class="pj-ic t3">재물</span>
+    <span class="pj-cb"><strong>재물·돈길</strong><em>돈이 머무는 자리, 모으기 좋은 때</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-poptile" data-pjtopic="relation">
+    <span class="pj-ic t5">인연</span>
+    <span class="pj-cb"><strong>인연·귀인</strong><em>사람 사이의 내 결, 귀인이 오는 길</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-poptile" data-pjtopic="baby">
+    <span class="pj-ic t6">아기</span>
+    <span class="pj-cb"><strong>임신·아기</strong><em>아이 기운이 가장 강한 때</em></span>
+    <span class="pj-go">보기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+  <button type="button" class="pj-nextcard" id="pjPopFree">
+    <span class="pj-nc"><span class="pj-tg">무료로 먼저</span><strong>내 여덟 글자 · 타고난 결</strong></span>
+    <span class="pj-go">보러 가기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+</section>
+
+<!-- ---------- 보관함 화면 ---------- -->
+<section id="pjLibView" class="pjview" hidden aria-label="보관함">
+  <header class="pj-head">
+    <span class="pj-wm">팔자결</span>
+    <span class="pj-who" id="pjLibWho">로그인 전</span>
+  </header>
+  <h1 class="pj-h1">보관함</h1>
+  <p class="pj-sub">내가 본 풀이를 한곳에 모아 뒀어요</p>
+
+  <div class="pj-loginbar" id="pjLibLoginBar">
+    <div>
+      <strong>로그인하면 어디서든 이어져요</strong>
+      <span>카카오로 시작하면 내 풀이가 따라와요</span>
+    </div>
+    <button type="button" class="pj-kakao sm" id="pjLibLoginBtn"><svg aria-hidden="true"><use href="#pj-ic-kakao"/></svg>카카오로 시작하기</button>
+  </div>
+  <p class="pj-keep" id="pjKeepNote">풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.</p>
+
+  <div class="pj-chips" id="pjLibChips" role="group" aria-label="보관함 필터">
+    <button type="button" data-pjfilter="all" aria-pressed="true">전체 0</button>
+    <button type="button" data-pjfilter="screen" aria-pressed="false">화면 0</button>
+    <button type="button" data-pjfilter="pdf" aria-pressed="false">PDF 0</button>
+    <button type="button" data-pjfilter="free" aria-pressed="false">무료 0</button>
+  </div>
+  <div class="pj-seclabel"><span id="pjLibSecLabel">최근 본 풀이</span><i id="pjLibStoreTag">이 기기에 저장됨</i></div>
+  <ul class="pj-cards" id="pjLibCards"></ul>
+  <p class="pj-emptyhint" id="pjLibHint">30일이 지난 풀이는 보관 기간이 끝나 안 보여요</p>
+
+  <button type="button" class="pj-nextcard" id="pjLibNext">
+    <span class="pj-nc"><span class="pj-tg">다음에 볼 풀이 · 무료</span><strong>오늘 하루 내 결</strong></span>
+    <span class="pj-go">보러 가기 <svg aria-hidden="true"><use href="#pj-ic-chev"/></svg></span>
+  </button>
+
+  <form class="pj-claim" id="pjClaimForm" novalidate>
+    <h3>예전에 비로그인으로 본 풀이가 있나요?</h3>
+    <p class="pj-cdesc">풀이 번호(8자리)나 주문번호로 찾거나, 주문 때 적은 이메일·이름·생년월일로 찾아 지금 계정에 담을 수 있어요. 다른 사람의 풀이를 담지 못하도록 번호로 연결할 때도 결제할 때 적은 이메일을 꼭 확인해요.</p>
+    <label for="pjClaimEmail">결제할 때 적은 이메일 (번호로 연결할 때도 필요해요)
+      <input id="pjClaimEmail" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="order@example.com">
+    </label>
+    <label for="pjClaimCode">풀이 번호 또는 주문번호
+      <input id="pjClaimCode" type="text" inputmode="text" autocomplete="off" maxlength="80" placeholder="예: ABCD2345 또는 주문번호">
+    </label>
+    <button type="submit" class="pj-cbtn" id="pjClaimCodeBtn" data-pjclaim="code">번호로 연결하기</button>
+    <div class="pj-or"><span>또는 이메일·이름·생년월일로 찾기</span></div>
+    <label for="pjClaimName">주문 때 적은 이름
+      <input id="pjClaimName" type="text" autocomplete="name" maxlength="20" placeholder="홍길동">
+    </label>
+    <label for="pjClaimBirth">생년월일
+      <input id="pjClaimBirth" type="text" inputmode="numeric" autocomplete="bday" maxlength="10" placeholder="1990-03-15">
+    </label>
+    <label class="pj-bck" id="pjClaimSaveRow" hidden><input type="checkbox" id="pjClaimSaveBirth">내 계정에 저장해 두고 다음엔 자동 입력하기</label>
+    <button type="submit" class="pj-cbtn" id="pjClaimEmailBtn" data-pjclaim="email">이메일로 연결하기</button>
+    <p class="pj-cmsg" id="pjClaimMsg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<!-- ---------- 마이 화면 ---------- -->
+<section id="pjMyView" class="pjview" hidden aria-label="마이">
+  <header class="pj-head">
+    <span class="pj-wm">팔자결</span>
+    <span class="pj-who" id="pjMyWho">로그인 전</span>
+  </header>
+  <h1 class="pj-h1">마이</h1>
+  <p class="pj-sub">내 계정과 이용 안내를 확인해요</p>
+
+  <div class="pj-mycard" id="pjMyGuest">
+    <div class="pj-avatar" aria-hidden="true"><img src="assets/mongsil/cloud_dosa_transparent.png" alt=""></div>
+    <strong>아직 로그인 전이에요</strong>
+    <span>카카오로 로그인하면 무료 풀이부터 PDF까지 한곳에 모여요.</span>
+    <p class="pj-keep" style="text-align:left">풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.</p>
+    <button type="button" class="pj-kakao block" id="pjMyLoginBtn"><svg aria-hidden="true"><use href="#pj-ic-kakao"/></svg>카카오로 시작하기</button>
+  </div>
+
+  <div class="pj-mycard" id="pjMyUser" hidden>
+    <div class="pj-avatar" id="pjMyAvatar"><img src="assets/mongsil/cloud_dosa_transparent.png" alt="몽실"></div>
+    <strong id="pjMyNick">내 닉네임</strong>
+    <span>카카오로 로그인됨 · 내 풀이가 기기와 상관없이 이어져요</span>
+  </div>
+
+  <!-- 내 출생 정보 (자동 입력용) — 로그인한 사람에게만 보인다 -->
+  <div class="pj-mycard pj-birthcard" id="pjBirthCard" hidden>
+    <h3 class="pj-bh">내 출생 정보 (자동 입력용)</h3>
+    <p class="pj-bdesc" id="pjBirthStatus">한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.</p>
+    <form id="pjBirthForm" novalidate>
+      <label for="pjBirthName">이름 (선택)<input id="pjBirthName" type="text" maxlength="20" autocomplete="off" placeholder="풀이에서 부를 호칭"></label>
+      <div class="pj-brow">
+        <span class="pj-blab">생년월일</span>
+        <div class="pj-seg" id="pjBirthCal" role="group" aria-label="양력 음력">
+          <button type="button" data-cal="solar" aria-pressed="true">양력</button>
+          <button type="button" data-cal="lunar" aria-pressed="false">음력</button>
+        </div>
+      </div>
+      <div class="pj-bdate">
+        <label>년<input id="pjBirthY" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1990"></label>
+        <label>월<input id="pjBirthM" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="03"></label>
+        <label>일<input id="pjBirthD" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="15"></label>
+      </div>
+      <label class="pj-bck" id="pjBirthLeapRow" hidden><input type="checkbox" id="pjBirthLeap">윤달에 태어났어요</label>
+      <label for="pjBirthTime">태어난 시각 (선택)<input id="pjBirthTime" type="text" maxlength="14" autocomplete="off" placeholder="예: 오후 2:30"></label>
+      <label class="pj-bck"><input type="checkbox" id="pjBirthUnknown">태어난 시각을 몰라요</label>
+      <div class="pj-brow">
+        <span class="pj-blab">성별</span>
+        <div class="pj-seg two" id="pjBirthGender" role="group" aria-label="성별">
+          <button type="button" data-sex="female" aria-pressed="false">여성</button>
+          <button type="button" data-sex="male" aria-pressed="false">남성</button>
+        </div>
+      </div>
+      <label for="pjBirthCity">태어난 도시<select id="pjBirthCity"></select></label>
+      <div class="pj-bbtns">
+        <button type="submit" class="pj-kakao block" id="pjBirthSaveBtn">저장하기</button>
+        <button type="button" class="pj-btn ghost" id="pjBirthDelBtn" hidden>저장한 출생 정보 지우기</button>
+      </div>
+      <p class="pj-cmsg" id="pjBirthMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <!-- 내 정보 보호 안내 -->
+  <div class="pj-privacy" id="pjPrivacyCard">
+    <h3 class="pj-bh">내 정보 보호 안내</h3>
+    <ul>
+      <li><b>카카오에서 받는 정보</b><span>회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요.</span></li>
+      <li><b>마이에 직접 저장하는 정보</b><span>마이에서 ‘저장하기’를 직접 누른 경우에만 이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시를 자동 입력용으로 저장해요. 마이에서 언제든 바로 지울 수 있고, 맨 아래 ‘카카오 연동 해제’를 누르면 즉시 삭제돼요.</span></li>
+      <li><b>안전하게 지켜요</b><span>팔자결은 암호화된 주소(https)로만 열려요. 로그인 상태를 기억하는 작은 표는 다른 프로그램이 읽지 못하게 막아 두고, 서버에는 원래 값을 되돌릴 수 없게 바꾼 형태로만 저장해요. 비회원 풀이는 30일이 지나면 만료돼요.</span></li>
+      <li><b>목적 외 사용·제3자 제공 없음</b><span>광고 발송이나 글 게시 권한은 없어요. 사주 풀이 생성과 보관함 재열람 외에는 쓰지 않아요.</span></li>
+    </ul>
+  </div>
+
+  <div class="pj-list">
+    <a href="terms.html">이용약관 <i>보기</i></a>
+    <a href="privacy.html">개인정보 처리방침 <i>보기</i></a>
+    <a href="refund.html">환불 규정 <i>보기</i></a>
+    <a href="mailto:ehdxo9518@gmail.com">문의 메일 <i>ehdxo9518@gmail.com</i></a>
+    <span class="pj-row">문의 전화 <i>0508-4804-5681</i></span>
+  </div>
+  <p class="pj-foot-note">로그인은 선택이에요. 로그인하지 않아도 무료 풀이와 990·2,990·9,900·19,800원 결제는 지금처럼 이용할 수 있어요. 로그인하면 보관함에 모아 두고 다른 기기에서도 이어 볼 수 있어요. 카카오로 받는 정보는 회원번호와 닉네임뿐이에요.</p>
+
+  <!-- 계정 정리 — 화면 맨 아래 · 작고 흐리게 (스크롤하다 잘못 눌리지 않게 프로필 카드에서 떼어 냈다) -->
+  <div class="pj-accountfoot" id="pjAccountFoot" hidden>
+    <button type="button" class="pj-logoutlink" id="pjLogoutBtn">로그아웃</button>
+    <span class="pj-accdiv" aria-hidden="true"></span>
+    <button type="button" class="pj-unlinklink" id="pjUnlinkBtn">카카오 연동 해제</button>
+  </div>
+</section>
+
+<!-- ---------- 카카오 로그인 바텀시트 (팔자결 서재 v4 · 몽실) ---------- -->
+<div id="loginSheet" hidden role="dialog" aria-modal="true" aria-labelledby="pjSheetTitle">
+  <div class="pj-dim" id="pjSheetDim"></div>
+  <div class="pj-sheet" role="document">
+    <div class="pj-handle" aria-hidden="true"></div>
+    <button type="button" class="pj-close" id="pjSheetClose" aria-label="닫기">×</button>
+    <div class="pj-mstage" id="pjSheetMascot" role="img" aria-label="구름 도사 꼬마 몽실">
+      <div class="pj-halo" aria-hidden="true"></div>
+      <div class="pj-mring" aria-hidden="true"></div>
+      <div class="pj-star s1" aria-hidden="true"></div>
+      <div class="pj-star s2" aria-hidden="true"></div>
+      <div class="pj-star s3" aria-hidden="true"></div>
+      <div class="pj-floor" aria-hidden="true"></div>
+      <img class="pj-mimg" id="pjSheetMascotImg" src="assets/mongsil/cloud_dosa_transparent.png" alt="몽실" width="190" height="140" loading="eager" decoding="async">
+    </div>
+    <div class="pj-eyebrow">팔자결 서재</div>
+    <h2 class="pj-title" id="pjSheetTitle">내 결의 기록을 이어 가요</h2>
+    <p class="pj-desc">무료 풀이부터 2027 신년·프리미엄 PDF까지<br>한곳에 모아 언제든 다시 펼쳐 볼 수 있어요.</p>
+    <div class="pj-div" aria-hidden="true"><span></span><i></i><span></span></div>
+    <div class="pj-chips3">
+      <span class="pj-chip">자동 보관</span>
+      <span class="pj-chip">기기 간 이어 보기</span>
+      <span class="pj-chip">PDF 재열람</span>
+    </div>
+    <button type="button" class="pj-kakao block" id="pjSheetKakao"><svg aria-hidden="true"><use href="#pj-ic-kakao"/></svg>카카오로 시작하기</button>
+    <p class="pj-reassure" id="pjSheetReassure">카카오에서 받는 건 회원번호·닉네임뿐이에요.<br>프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.<br>출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요.<br>광고나 글 게시 권한은 없어요.</p>
+    <button type="button" class="pj-sheetlink" id="pjSheetPrivacyBtn">개인정보 보호 방식 보기</button>
+    <p class="pj-legal">시작하면 <a href="terms.html">이용약관</a>과 <a href="privacy.html">개인정보처리방침</a>에 동의하게 돼요. 만 14세 이상만 이용할 수 있어요.<br>로그인하지 않아도 지금 화면과 비로그인 결제는 그대로 쓸 수 있어요.</p>
+    <button type="button" class="pj-skip" id="pjSheetSkip">지금은 괜찮아요</button>
+  </div>
+</div>
+
+<!-- ---------- 개인정보 보호 방식 짧은 시트 ---------->
+<div id="privacySheet" hidden role="dialog" aria-modal="true" aria-labelledby="pjPrivacyTitle">
+  <div class="pj-dim" id="pjPrivacyDim"></div>
+  <div class="pj-sheet pj-psheet" role="document">
+    <div class="pj-handle" aria-hidden="true"></div>
+    <button type="button" class="pj-close" id="pjPrivacyClose" aria-label="닫기">×</button>
+    <div class="pj-eyebrow">팔자결 보호 안내</div>
+    <h2 class="pj-title" id="pjPrivacyTitle">내 정보는 이렇게 지켜요</h2>
+    <ul class="pj-privlist">
+      <li><b>카카오에서 받는 정보</b><span>회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.</span></li>
+      <li><b>마이에 직접 저장하는 정보</b><span>이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시. 마이에서 저장을 고른 경우에만 자동 입력용으로 저장하고, 언제든 바로 지우거나 카카오 연동 해제 때 즉시 삭제돼요.</span></li>
+      <li><b>안전하게 지켜요</b><span>암호화된 주소로만 오가고, 로그인 상태는 다른 프로그램이 읽지 못하게 막아 두며, 서버에는 되돌릴 수 없게 바꾼 형태로만 저장해요.</span></li>
+    </ul>
+    <button type="button" class="pj-btn" id="pjPrivacyGoMy">마이에서 더 보기</button>
+    <a class="pj-btn ghost" id="pjPrivacyDoc" href="privacy.html">개인정보 처리방침 보기</a>
+    <button type="button" class="pj-skip" id="pjPrivacyOk">닫기</button>
+  </div>
+</div>
+
+<!-- ---------- 카카오 연동 해제 확인 모달 — 실수 방지: 삭제 범위 안내 후 실행 ---------- -->
+<div id="pjUnlinkModal" hidden role="dialog" aria-modal="true" aria-labelledby="pjUnlinkTitle" aria-describedby="pjUnlinkDesc">
+  <div class="pj-dim" id="pjUnlinkDim"></div>
+  <div class="pj-umodal" role="document">
+    <div class="pj-ubadge" aria-hidden="true">!</div>
+    <h2 class="pj-utitle" id="pjUnlinkTitle">카카오 연동을 해제할까요?</h2>
+    <p class="pj-udesc" id="pjUnlinkDesc">연동을 해제하면 팔자결 계정이 바로 삭제되고, 되돌릴 수 없어요.</p>
+    <ul class="pj-ulist">
+      <li><b>지금 바로 삭제돼요</b><span>회원번호·닉네임, 저장한 출생 정보, 보관함의 풀이 목록(무료 풀이 포함)</span></li>
+      <li><b>그대로 남아 있어요</b><span>결제한 주문 기록과 PDF는 전자상거래법에 따라 5년간 보관돼요. 풀이 번호나 결제 이메일로 계속 열어 볼 수 있어요.</span></li>
+    </ul>
+    <div class="pj-ubtns">
+      <button type="button" class="pj-btn ghost" id="pjUnlinkCancel">취소</button>
+      <button type="button" class="pj-btn danger solid" id="pjUnlinkConfirm">연동 해제하기</button>
+    </div>
+  </div>
+</div>
+
+<div id="pjToast" role="status" aria-live="polite"></div>
+<script src="mongsil_library.js" defer></script>

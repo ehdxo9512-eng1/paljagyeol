@@ -1,0 +1,17 @@
+{
+ "name": "baby_9900_24",
+ "person": "백나은",
+ "state": "care",
+ "tier": "9900",
+ "week": null,
+ "pages": 33,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_9900_24.pdf 33쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10, 11, 17]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7,
+ "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/baby-open-2026-12-26/gate_v7_c30238c9.py --date 2026-12-26 --sex f --age 29 --asks 1 --state care --graph /workspace/work/paljagyeol/baby-open-2026-12-26/out_v3/graph/baby_9900_24.json baby_9900_24.pdf"
+}

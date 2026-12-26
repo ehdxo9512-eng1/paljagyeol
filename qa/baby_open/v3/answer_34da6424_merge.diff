@@ -1,0 +1,14 @@
+--- a/deep_v25/answer.js (697c1a0f)
++++ b/deep_v25/answer.js (34da6424 + 뮤즈1 때 문장 1줄)
+@@ -73,2 +73,3 @@
+   else{var bg=D.god(d,D.main(b));why.push('태어난 날 아래 '+T1(b)+(jong(b)?'은':'는')+' 나에게 '+bg+(jong(bg)?'이에요':'예요'));body.push('배우자 자리의 '+T1(b)+(jong(b)?'은':'는')+' '+DB[D.GRP[bg]])}
++  if(k==='쉼')lead={비겁:'도움을 자꾸 거절하는 날이 쉬어야 할 때예요',식상:'웃음이 줄어드는 날이 쉬어야 할 때예요',재성:'자꾸 셈하게 되는 날이 쉬어야 할 때예요',관성:'미안하다는 말이 늘면 쉬어야 할 때예요',인성:'찾아 읽는 글이 늘면 쉬어야 할 때예요'}[g];
+   var w=o.when;if(w&&w.d&&w.s&&MEM.d&&k==='쉼'){lead=w.d+', 쉬어 가기 좋은 때예요';why.push(MEM.c?'달은 앞의 두 답과 같아요':'쉬는 때도 앞의 답에서 고른 달과 같아요');body.push(MEM.c?'하루를 통째로 비우기 어려우면 반나절씩 두 번으로 나눠도 괜찮아요.':'그 달에는 약속을 줄이고 쉬는 날을 먼저 넣어 두세요.');MEM.c=1}
+@@ -76,5 +77,5 @@
+    if(k==='쉼'){lead=w.d+', 쉬어 가기 좋은 때예요';body.push(T1(w.s)+(jong(w.s)?'은':'는')+' '+MO[gp]+'.')}
+-   else{body.length=1;body.push('마음이 놓이는 때는 '+w.d+'이에요. '+MO[gp]+'.')};MEM.d=w.d}
++   else{body.length=1;body.push((/시험관|시술|이식/.test(String(o.ask))?'시술의 때가 아니라 마음이 놓이는 때예요. ':'아이 소식의 때가 아니라 마음이 놓이는 때예요. ')+w.d+'에는 '+MO[gp]+'.')};MEM.d=w.d}
+   if(k==='잃은뒤'||k==='무서움')body.push((k==='잃은뒤'?'다시 시작할 때와 몸에 관한 일은 의료진과 정해 주세요. ':'아픈 정도와 날짜, 몸에 관한 일은 의료진에게 물어 주세요. ')+'힘든 마음이 두 주 넘게 이어지면 의료진이나 상담사에게 꼭 이야기해 주세요.');
+-  else body.push(MED[k==='때'?0:v]);
++  else body.push(k==='출산'&&/언제/.test(String(o.ask))?'언제부터인지는 의료진에게 먼저 묻고, 들은 날부터 아래 차례대로 하나씩 해요. 날짜와 몸에 관한 일은 병원 말이 먼저예요.':MED[k==='때'?0:v]);
+   var hi=[];if(v===2)hi.push('21');q.p.forEach(function(p,i){if(!p)return;if(D.GRP[D.god(d,p[0])]===g&&i!==2)hi.push(i+'0');if(D.GRP[D.god(d,D.main(p[1]))]===g)hi.push(i+'1')});

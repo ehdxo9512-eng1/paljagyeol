@@ -1,0 +1,17 @@
+{
+ "name": "baby_19800_17",
+ "person": "유태양",
+ "state": "mid",
+ "tier": "19800",
+ "week": 32,
+ "pages": 25,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_19800_17.pdf 25쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10, 19]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.7,
+ "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/baby-open-2026-12-26/gate_v7_c30238c9.py --date 2026-12-26 --sex m --age 58 --asks 3 --state mid --graph /workspace/work/paljagyeol/baby-open-2026-12-26/out_v3/graph/baby_19800_17.json baby_19800_17.pdf"
+}

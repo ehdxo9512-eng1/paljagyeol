@@ -1,0 +1,726 @@
+{
+ "html": {
+  "md5": "e55e79996285cf6c3e8c9fe9d75b9ab2",
+  "bytes": 7984672,
+  "answer_section_md5": "949b286e056ca49e04b4280e2c10bbda",
+  "answer_section_equals_34da6424_plus_1line": true,
+  "BABYQ_defined": 1,
+  "BABYQ_routing": 1,
+  "baby1_call_site": 1,
+  "old_answer_section_md5_gone": true,
+  "v3_jsieonaen_0": 0,
+  "v3_samsin_line": 1,
+  "v3_samsin_mood": 1,
+  "v3_img1_array": 1,
+  "v3_img2_array": 1,
+  "v3_dream_array": 1,
+  "v3_old_phrase_gone": 0,
+  "v3_old_title_first2_gone": 0,
+  "v3_family_early": 1,
+  "v3_family_late": 1,
+  "v3_ttae_fix": 1,
+  "pdf_text_jsieonaen": 0,
+  "pdf_text_samsin_new": 0
+ },
+ "word_counts_60": {
+  "new_year_sub": 30,
+  "new_year_note": 30,
+  "new_toc": 60,
+  "old_year_sub": 0,
+  "old_year_note": 0,
+  "old_toc": 0,
+  "cal_note_books": [
+   "baby_19800_09",
+   "baby_19800_10",
+   "baby_19800_14",
+   "baby_19800_19",
+   "baby_19800_20",
+   "baby_19800_21",
+   "baby_19800_22",
+   "baby_19800_23",
+   "baby_19800_25",
+   "baby_19800_26",
+   "baby_19800_29",
+   "baby_9900_09",
+   "baby_9900_10",
+   "baby_9900_14",
+   "baby_9900_19",
+   "baby_9900_20",
+   "baby_9900_21",
+   "baby_9900_22",
+   "baby_9900_23",
+   "baby_9900_25",
+   "baby_9900_26",
+   "baby_9900_29"
+  ],
+  "cal_note_mismatch": [],
+  "cal_page_books": [
+   "baby_19800_09",
+   "baby_19800_10",
+   "baby_19800_14",
+   "baby_19800_19",
+   "baby_19800_20",
+   "baby_19800_21",
+   "baby_19800_22",
+   "baby_19800_23",
+   "baby_19800_24",
+   "baby_19800_25",
+   "baby_19800_26",
+   "baby_19800_27",
+   "baby_19800_28",
+   "baby_19800_29",
+   "baby_9900_09",
+   "baby_9900_10",
+   "baby_9900_14",
+   "baby_9900_19",
+   "baby_9900_20",
+   "baby_9900_21",
+   "baby_9900_22",
+   "baby_9900_23",
+   "baby_9900_24",
+   "baby_9900_25",
+   "baby_9900_26",
+   "baby_9900_27",
+   "baby_9900_28",
+   "baby_9900_29"
+  ]
+ },
+ "books": {
+  "baby_19800_00": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_01": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_02": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_03": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_04": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_05": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_06": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_07": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_08": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_09": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [
+    12
+   ],
+   "note": "12월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_10": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_11": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_12": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_13": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_14": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_15": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_16": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_17": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_18": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_19800_19": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_20": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_21": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_22": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_23": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [
+    2
+   ],
+   "note": "2월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_24": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_19800_25": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 2월",
+   "other_months": [
+    3
+   ],
+   "note": "3월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_26": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_19800_27": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_19800_28": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_19800_29": {
+   "new_year_sub": 1,
+   "new_year_note": 1,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_00": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_01": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_02": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_03": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_04": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_05": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_06": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_07": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_08": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_09": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [
+    12
+   ],
+   "note": "12월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_10": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_11": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_12": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_13": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_14": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_15": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_16": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_17": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_18": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0
+  },
+  "baby_9900_19": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_20": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_21": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_22": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2026년 12월",
+   "other_months": [
+    1
+   ],
+   "note": "1월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_23": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [
+    2
+   ],
+   "note": "2월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_24": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_9900_25": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 2월",
+   "other_months": [
+    3
+   ],
+   "note": "3월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_26": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  },
+  "baby_9900_27": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_9900_28": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 1월",
+   "other_months": [],
+   "note": null,
+   "note_ok": true
+  },
+  "baby_9900_29": {
+   "new_year_sub": 0,
+   "new_year_note": 0,
+   "new_toc": 1,
+   "old_year_sub": 0,
+   "old_year_note": 0,
+   "old_toc": 0,
+   "cal_month": "2027년 3월",
+   "other_months": [
+    4
+   ],
+   "note": "4월 날짜는 아래에 따로 적었어요",
+   "note_ok": true
+  }
+ }
+}

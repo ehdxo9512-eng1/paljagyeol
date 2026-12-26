@@ -1,0 +1,17 @@
+{
+ "name": "baby_9900_11",
+ "person": "문지호",
+ "state": "mid",
+ "tier": "9900",
+ "week": 16,
+ "pages": 17,
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 baby_9900_11.pdf 17쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.4,
+ "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/baby-open-2026-12-26/gate_v7_c30238c9.py --date 2026-12-26 --sex m --age 35 --asks 1 --state mid --graph /workspace/work/paljagyeol/baby-open-2026-12-26/out_v3/graph/baby_9900_11.json baby_9900_11.pdf"
+}

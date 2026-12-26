@@ -1,0 +1,3266 @@
+[
+ {
+  "name": "baby_19800_00",
+  "person": "윤도현",
+  "state": "early",
+  "tier": "19800",
+  "week": 6,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_01",
+  "person": "정도윤",
+  "state": "early",
+  "tier": "19800",
+  "week": 8,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_02",
+  "person": "김민수",
+  "state": "early",
+  "tier": "19800",
+  "week": 9,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_03",
+  "person": "최현우",
+  "state": "early",
+  "tier": "19800",
+  "week": 10,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_04",
+  "person": "이지은",
+  "state": "early",
+  "tier": "19800",
+  "week": 11,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_05",
+  "person": "박서연",
+  "state": "early",
+  "tier": "19800",
+  "week": 12,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_06",
+  "person": "강수빈",
+  "state": "early",
+  "tier": "19800",
+  "week": 5,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_07",
+  "person": "한예린",
+  "state": "early",
+  "tier": "19800",
+  "week": 7,
+  "pages": 23,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   23
+  ],
+  "answer_pages": [
+   19,
+   20,
+   21
+  ],
+  "answer_pages_with_med": [
+   19,
+   20,
+   21
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 23,
+   "pages": 23
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_08",
+  "person": "오세훈",
+  "state": "mid",
+  "tier": "19800",
+  "week": 14,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_09",
+  "person": "장미영",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 40,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   40
+  ],
+  "answer_pages": [
+   36,
+   37,
+   38
+  ],
+  "answer_pages_with_med": [
+   36,
+   37,
+   38
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 40,
+   "pages": 40
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_10",
+  "person": "서준혁",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 40,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   40
+  ],
+  "answer_pages": [
+   36,
+   37,
+   38
+  ],
+  "answer_pages_with_med": [
+   36,
+   37,
+   38
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 40,
+   "pages": 40
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_11",
+  "person": "문지호",
+  "state": "mid",
+  "tier": "19800",
+  "week": 16,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_12",
+  "person": "배수아",
+  "state": "mid",
+  "tier": "19800",
+  "week": 20,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_13",
+  "person": "임재현",
+  "state": "mid",
+  "tier": "19800",
+  "week": 24,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_14",
+  "person": "조은별",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 40,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   40
+  ],
+  "answer_pages": [
+   36,
+   37,
+   38
+  ],
+  "answer_pages_with_med": [
+   36,
+   37,
+   38
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 40,
+   "pages": 40
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_15",
+  "person": "권도훈",
+  "state": "mid",
+  "tier": "19800",
+  "week": 28,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_16",
+  "person": "신하늘",
+  "state": "mid",
+  "tier": "19800",
+  "week": 30,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_17",
+  "person": "유태양",
+  "state": "mid",
+  "tier": "19800",
+  "week": 32,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_18",
+  "person": "하윤서",
+  "state": "mid",
+  "tier": "19800",
+  "week": 36,
+  "pages": 25,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   25
+  ],
+  "answer_pages": [
+   21,
+   22,
+   23
+  ],
+  "answer_pages_with_med": [
+   21,
+   22,
+   23
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 25,
+   "pages": 25
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_19",
+  "person": "남기훈",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_20",
+  "person": "송채원",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_21",
+  "person": "노준영",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_22",
+  "person": "진세라",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 40,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   40
+  ],
+  "answer_pages": [
+   36,
+   37,
+   38
+  ],
+  "answer_pages_with_med": [
+   36,
+   37,
+   38
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 40,
+   "pages": 40
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_23",
+  "person": "홍시우",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_24",
+  "person": "백나은",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_25",
+  "person": "양재민",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_26",
+  "person": "구예린",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_27",
+  "person": "방성민",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_28",
+  "person": "탁지윤",
+  "state": "care",
+  "tier": "19800",
+  "week": null,
+  "pages": 41,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   41
+  ],
+  "answer_pages": [
+   37,
+   38,
+   39
+  ],
+  "answer_pages_with_med": [
+   37,
+   38,
+   39
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 41,
+   "pages": 41
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_19800_29",
+  "person": "표승우",
+  "state": "wait",
+  "tier": "19800",
+  "week": null,
+  "pages": 40,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   40
+  ],
+  "answer_pages": [
+   36,
+   37,
+   38
+  ],
+  "answer_pages_with_med": [
+   36,
+   37,
+   38
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": null,
+   "expected": 40,
+   "pages": 40
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_00",
+  "person": "윤도현",
+  "state": "early",
+  "tier": "9900",
+  "week": 6,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_01",
+  "person": "정도윤",
+  "state": "early",
+  "tier": "9900",
+  "week": 8,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_02",
+  "person": "김민수",
+  "state": "early",
+  "tier": "9900",
+  "week": 9,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_03",
+  "person": "최현우",
+  "state": "early",
+  "tier": "9900",
+  "week": 10,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_04",
+  "person": "이지은",
+  "state": "early",
+  "tier": "9900",
+  "week": 11,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_05",
+  "person": "박서연",
+  "state": "early",
+  "tier": "9900",
+  "week": 12,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_06",
+  "person": "강수빈",
+  "state": "early",
+  "tier": "9900",
+  "week": 5,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_07",
+  "person": "한예린",
+  "state": "early",
+  "tier": "9900",
+  "week": 7,
+  "pages": 15,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": {
+   "dream_pages": [],
+   "dream_hits": [],
+   "stray_gender": []
+  },
+  "med_global_pages": [
+   2,
+   15
+  ],
+  "answer_pages": [
+   13
+  ],
+  "answer_pages_with_med": [
+   13
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 15,
+   "pages": 15
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_08",
+  "person": "오세훈",
+  "state": "mid",
+  "tier": "9900",
+  "week": 14,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_09",
+  "person": "장미영",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 32,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   32
+  ],
+  "answer_pages": [
+   30
+  ],
+  "answer_pages_with_med": [
+   30
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 32,
+   "pages": 32
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_10",
+  "person": "서준혁",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 32,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   32
+  ],
+  "answer_pages": [
+   30
+  ],
+  "answer_pages_with_med": [
+   30
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 32,
+   "pages": 32
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_11",
+  "person": "문지호",
+  "state": "mid",
+  "tier": "9900",
+  "week": 16,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_12",
+  "person": "배수아",
+  "state": "mid",
+  "tier": "9900",
+  "week": 20,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_13",
+  "person": "임재현",
+  "state": "mid",
+  "tier": "9900",
+  "week": 24,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_14",
+  "person": "조은별",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 32,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   32
+  ],
+  "answer_pages": [
+   30
+  ],
+  "answer_pages_with_med": [
+   30
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 32,
+   "pages": 32
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_15",
+  "person": "권도훈",
+  "state": "mid",
+  "tier": "9900",
+  "week": 28,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_16",
+  "person": "신하늘",
+  "state": "mid",
+  "tier": "9900",
+  "week": 30,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_17",
+  "person": "유태양",
+  "state": "mid",
+  "tier": "9900",
+  "week": 32,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_18",
+  "person": "하윤서",
+  "state": "mid",
+  "tier": "9900",
+  "week": 36,
+  "pages": 17,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   17
+  ],
+  "answer_pages": [
+   15
+  ],
+  "answer_pages_with_med": [
+   15
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 17,
+   "pages": 17
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_19",
+  "person": "남기훈",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_20",
+  "person": "송채원",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_21",
+  "person": "노준영",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_22",
+  "person": "진세라",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 32,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   32
+  ],
+  "answer_pages": [
+   30
+  ],
+  "answer_pages_with_med": [
+   30
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 32,
+   "pages": 32
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_23",
+  "person": "홍시우",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_24",
+  "person": "백나은",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_25",
+  "person": "양재민",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_26",
+  "person": "구예린",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_27",
+  "person": "방성민",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_28",
+  "person": "탁지윤",
+  "state": "care",
+  "tier": "9900",
+  "week": null,
+  "pages": 33,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "07 삼신할머니의 한마디 9쪽 08 어울리는 꿈 그림 10쪽 09 배우자와 나눌"
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   33
+  ],
+  "answer_pages": [
+   31
+  ],
+  "answer_pages_with_med": [
+   31
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 33,
+   "pages": 33
+  },
+  "ok": true
+ },
+ {
+  "name": "baby_9900_29",
+  "person": "표승우",
+  "state": "wait",
+  "tier": "9900",
+  "week": null,
+  "pages": 32,
+  "gender_guess_hits": [],
+  "gender_stray": [],
+  "gender_disclaimer_n": 1,
+  "dream_pages": [],
+  "dream_hits": [
+   {
+    "page": 2,
+    "ctx": "06 삼신할머니의 한마디 8쪽 07 어울리는 꿈 그림 9쪽 08 배우자와 나눌 "
+   }
+  ],
+  "early_bad": null,
+  "med_global_pages": [
+   2,
+   32
+  ],
+  "answer_pages": [
+   30
+  ],
+  "answer_pages_with_med": [
+   30
+  ],
+  "med_missing_pages": [],
+  "banned_txt": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "banned_raw": {
+   "연금": 0,
+   "퇴직금": 0,
+   "며느리": 0,
+   "사위": 0,
+   "까닭": 0
+  },
+  "rec5": {
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "over_pages": [],
+   "trimmed_over": [],
+   "expected": 32,
+   "pages": 32
+  },
+  "ok": true
+ }
+]

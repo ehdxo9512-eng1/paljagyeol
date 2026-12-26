@@ -1,6 +1,7 @@
 # `qa/night_p0_fix/` — 야간 통합 P0/P1 수정 사본 + 위기 109 (2026-12-26 22:06~23:00 KST)
 
 > **라이브 무변경.** 형준님 승인 + 클로드·뮤즈 합격 판정 뒤에만 반영합니다.
+> Discord `#머니마니머니` 보고 message id **`1586380471246389291`** (2026-12-26 22:49:37 KST).
 > 기준: 라이브 `index.html 737d672d…` · `mongsil_library.js 9047f30f…` · `latpeed.py(라이브 v1) ceb73661…` · `qa/status_map v3 129b9999…` · `app.py 39418ff9…`
 
 ## 1. 무엇을 고쳤나 (요약)
@@ -79,7 +80,7 @@
 |---|---|
 | `patched/index.html` · `patched/mongsil_library.js` · `patched/latpeed.py` | 반영 대기 사본 3파일 (app.py 변경 0) |
 | `diff/index.html.live_to_patched.diff` · `diff/mongsil_library.js.live_to_patched.diff` · `diff/latpeed.py.v3_to_v4.diff` · `diff/latpeed.py.live_v1_to_v4.diff` | 바뀐 줄 diff |
-| `captures/` | 4경우 × 3폭 + 코드·가격·복원 캡처, P1 선택 창, 위기 109 (32장) |
+| `captures/` | 4경우 × 3폭 + 코드·가격·복원 캡처, P1 선택 창, 위기 109 (31장) |
 | `logs/` | `local_tests_v4.log` · `test_results_v4.json` · `drafts_422.log` · `drafts_422_results.json` · `e2e_{360,390,430,extra}.log` · `results.json` · `live_unchanged.txt` |
 | `scripts/` | `build_patch.py`(사본 생성) · `qa_server.py`(로컬 QA 서버) · `run_tests_v4.py`(단위 310) · `test_drafts_422.py`(Flask 422) · `run_e2e.py`(Playwright) |
 

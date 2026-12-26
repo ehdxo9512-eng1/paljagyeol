@@ -20,7 +20,7 @@
     ? window.PJ_API_BASE.replace(/\/+$/, '')
     : (PROD_HOST ? 'https://api.paljagyeol.com' : location.origin);
   var SIZE = parseInt(sec.getAttribute('data-size') || '3', 10) || 3;
-  var TOPIC_FALLBACK = { newyear: '2027 신년', love: '연애', wealth: '재물', relation: '인연', work: '일·이직', today: '오늘 하루 내 결', other: '팔자결' };
+  var TOPIC_FALLBACK = { newyear: '2027 신년', love: '연애·결혼', wealth: '재물·돈길', relation: '인연', work: '일·이직', today: '오늘 하루 내 결', other: '팔자결' };
   var AVG_MIN_COUNT = 5;   // 평균 별점은 공개 후기가 5개 이상일 때만 표시(20:06 검수)
   var AVI = '✦';         // 단색 별 아이콘 아바타(띠 아바타 제거)
 

@@ -135,12 +135,12 @@
       return state.me;
     }).catch(function () { state.me = null; return null; });
   }
-  /* -------- 로그인 켜짐/꺼짐(KAKAO_LOGIN_ENABLED) — 꺼지면 카카오 버튼·로그인 전 배지·번호 연결 칸·평생 보관 문구를 숨긴다 -------- */
+  /* -------- 로그인 켜짐/꺼짐(KAKAO_LOGIN_ENABLED) — 꺼지면 카카오 버튼·로그인 전 배지·번호 연결 칸·로그인 문구를 숨긴다 -------- */
   function loginOff() { return state.loginEnabled === false; }
   function resultFootKeepText() {
     return loginOff()
       ? '이 기기에서 본 풀이는 보관함에서 다시 볼 수 있어요.'
-      : '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.';
+      : '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.';
   }
   function applyLoginMode() {
     var off = loginOff();
@@ -461,6 +461,7 @@
     if (reason === 'already_claimed') return '이미 다른 계정에 연결된 풀이예요.';
     if (reason === 'not_paid') return '아직 결제가 끝나지 않은 번호예요.';
     if (reason === 'invalid') return '번호를 다시 확인해 주세요.';
+    if (reason === 'email_mismatch') return '번호와 결제할 때 적은 이메일이 일치하지 않아요.';
     return '연결하지 못했어요. 다시 확인해 주세요.';
   }
   function afterClaimSuccess(n, how) {
@@ -472,14 +473,20 @@
     if (state.claimBusy) return;
     if (!state.me) { openSheet('claim'); setClaimMsg('카카오로 로그인한 뒤 연결할 수 있어요.', 'err'); return; }
     var v = ($('pjClaimCode') && $('pjClaimCode').value || '').trim();
+    var em = ($('pjClaimEmail') && $('pjClaimEmail').value || '').trim();
+    if (!em) { setClaimMsg('결제할 때 적은 이메일을 함께 넣어 주세요.', 'err'); return; }
     if (!v) { setClaimMsg('풀이 번호나 주문번호를 넣어 주세요.', 'err'); return; }
     var compact = v.replace(/[\s-]/g, '');
-    var body = /^[A-Za-z0-9]{8}$/.test(compact) ? { code: v } : { orderNo: v };
+    // [#25895] 번호·주문번호만으로는 남의 풀이를 담지 못하게 결제 이메일을 함께 보낸다
+    var body = /^[A-Za-z0-9]{8}$/.test(compact) ? { code: v, email: em } : { orderNo: v, email: em };
     state.claimBusy = true;
     setClaimMsg('연결하는 중이에요…', '');
     fetchJSON('/api/library/claim', { method: 'POST', body: body }).then(function (res) {
       state.claimBusy = false;
       if (res.ok && res.body && res.body.claimed && res.body.claimed.length) {
+        var doneCodes = res.body.claimed.map(function (c) { return String(c.code || (body.code || '')).toUpperCase(); });
+        var left = readGuest().filter(function (x) { return doneCodes.indexOf(String(x.code || '').toUpperCase()) < 0; });
+        writeGuest(left);
         if ($('pjClaimCode')) $('pjClaimCode').value = '';
         afterClaimSuccess(res.body.claimed.length, '번호로');
         return;
@@ -557,7 +564,7 @@
       var ymd = p.birthDate.split('-');
       var s = (+ymd[0]) + '년 ' + (+ymd[1]) + '월 ' + (+ymd[2]) + '일 (' + (p.isLunar ? ('음력' + (p.isLeap ? ' 윤달' : '')) : '양력') + ')';
       if (p.timeUnknown || !p.birthTime) s += ' · 시각 모름'; else s += ' · ' + koTime(p.birthTime);
-      if (p.gender) s += ' · ' + (p.gender === 'male' ? '남성' : '여성');
+      s += p.gender ? (' · ' + (p.gender === 'male' ? '남성' : '여성')) : ' · 성별 미선택';
       if (p.birthCity) s += ' · ' + p.birthCity;
       return s;
     } catch (e) { return ''; }
@@ -570,7 +577,7 @@
     var p = state.birth;
     var status = $('pjBirthStatus');
     if (status) status.textContent = p
-      ? ('저장됨 · ' + birthSummary(p) + ' — 모든 풀이에서 자동으로 채워요.')
+      ? ('저장됨 · ' + birthSummary(p) + '. 모든 풀이에서 자동으로 채워요.' + (p.gender ? '' : ' 성별을 고르고 저장하면 다음부터 성별도 자동으로 채워요.'))
       : '한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.';
     var del = $('pjBirthDelBtn'); if (del) del.hidden = !p;
     var nameI = $('pjBirthName'), yI = $('pjBirthY'), mI = $('pjBirthM'), dI = $('pjBirthD');
@@ -873,7 +880,7 @@
     var label = el('label', 'pj-saveck');
     label.id = 'pjSaveProfileRow';
     var ck = document.createElement('input');
-    ck.type = 'checkbox'; ck.id = 'pjSaveProfileCk'; ck.checked = true;   // 기본 ON
+    ck.type = 'checkbox'; ck.id = 'pjSaveProfileCk'; ck.checked = false;  // [#25895] 기본 꺼짐 — 손님이 직접 고를 때만 저장
     label.appendChild(ck);
     label.appendChild(document.createTextNode('내 계정에 저장해 두고 다음엔 자동 입력하기'));
     cta.parentNode.insertBefore(label, cta);
@@ -936,27 +943,28 @@
       }
       var code = ensureGuestDraftCode();
       if (!code) { toast('담을 풀이 번호를 찾지 못했어요. 이 기기에서 본 풀이가 있으면 보관함에서 연결해 주세요.'); return; }
-      fetchJSON('/api/library/claim', { method: 'POST', body: { code: code } }).then(function (r) {
-        if (r.ok && r.body && r.body.claimed && r.body.claimed.length) { toast('보관함에 담았어요'); loadLibrary().then(renderLibrary); return; }
-        if (r.body && r.body.skipped && r.body.skipped.length) { toast(skipText(r.body.skipped[0].reason)); return; }
-        toast(errMsg(r, '보관함에 담지 못했어요.'));
-      }).catch(function () { toast('보관함에 담지 못했어요.'); });
+      // [#25895] 번호만으로 담지 않는다 — 보관함에서 결제할 때 적은 이메일을 확인한 뒤 담는다
+      if ($('pjClaimCode')) $('pjClaimCode').value = code;
+      setTab('library');
+      setClaimMsg('결제할 때 적은 이메일을 넣고 [번호로 연결하기]를 눌러 주세요.', '');
+      var emI = $('pjClaimEmail'); if (emI) { try { emI.focus(); } catch (e) { } }
     });
   }
 
-  /* ---------- 로그인 직후: 비회원 풀이 번호 자동 연결 + 토스트 ---------- */
+  /* ---------- 로그인 직후: 비회원 풀이 번호를 자동으로 담지 않는다(결제 이메일 확인 필수 · #25895) ----------
+     이 기기에서 보던 풀이 번호를 claim 칸에 미리 채워 두기만 하고, 결제 이메일과 함께 연결하게 안내한다. */
   function autoClaimGuest() {
     if (!state.me) return Promise.resolve();
     var g = readGuest();
     var codes = g.map(function (x) { return String(x.code || '').toUpperCase(); }).filter(function (c) { return /^[A-Z0-9]{8}$/.test(c); });
     if (!codes.length) return Promise.resolve();
-    return fetchJSON('/api/library/claim', { method: 'POST', body: { codes: codes.slice(0, 20) } }).then(function (res) {
-      if (!res.ok || !res.body) return;
-      var claimed = (res.body.claimed || []).map(function (c) { return String(c.code || '').toUpperCase(); });
-      var left = g.filter(function (x) { return claimed.indexOf(String(x.code || '').toUpperCase()) < 0; });
-      writeGuest(left);
-      if (claimed.length) toast(claimed.length + '개의 풀이를 보관함에 담았어요');
-    }).catch(function () { });
+    var ci = $('pjClaimCode'); if (ci && !ci.value) ci.value = codes[0];
+    var msg = $('pjClaimMsg');
+    if (msg && (!msg.textContent || msg.textContent.indexOf('카카오로 로그인한 뒤') >= 0)) {
+      msg.textContent = '예전에 이 기기에서 본 풀이가 있어요. 결제할 때 적은 이메일을 넣고 [번호로 연결하기]를 눌러 주세요.';
+      msg.className = 'pj-cmsg';
+    }
+    return Promise.resolve();
   }
   function handleLoginPending() {
     try {

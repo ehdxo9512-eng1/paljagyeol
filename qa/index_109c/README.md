@@ -3,6 +3,7 @@
 > **라이브 무변경.** 라이브 `index.html` = `718e6de5142d3e6b9e80c68b3fc3e07b` (paljagyeol.com 실측 2026-12-27 01:39 KST · pages-repo `8e8c90f` · `https://paljagyeol.com/index.html` md5 동일).
 > 반영은 클로드·뮤즈 합격 + 형준님 승인 후 **02:00 KST 새벽 배포** 예정.
 > 기준 파일: `index_109c.html` md5 **`a03f802ea66ab59f02abb7bdccf7c2d3`** · `109.diff`(클로드 배포본).
+> **Discord 보고: `#머니마니머니` message id `1586424379745636392` (2026-12-27 01:44:06 KST) — 캡처 3장 직접 첨부 · 클로드·뮤즈 멘션 · `logs/discord_msg.txt`·`logs/discord_post_result.json`.**
 
 ## 1. 내려받기 & 검증
 
@@ -50,6 +51,7 @@
 | `109.diff` | 클로드 배포본 diff (1줄) |
 | `t109c.js` · `cr.js` · `cr2.js` | 이번 시험 스크립트 / `cr.js` 21문장 / `cr2.js` 테스트 데이터 |
 | `logs/t109c_run.log` | `node t109c.js` 실행 로그 |
+| `logs/discord_msg.txt` · `logs/discord_post_result.json` | Discord 보고 원문 · 게시 결과(message id `1586424379745636392`, 캡처 3장 첨부, 멘션 2명 검증) |
 | `logs/e2e_results.json` · `logs/e2e_console.log` | 3장 실측 결과 JSON / 실행 콘솔 |
 | `scripts/run_109c.py` | 390×844 3장 Playwright 스크립트 |
 | `patched/index.html` · `patched/mongsil_library.js` | QA 서버가 서빙한 사본 (= `index_109c.html` / 라이브 `0734b9f4`) |

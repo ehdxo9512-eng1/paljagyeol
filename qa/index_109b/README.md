@@ -3,6 +3,7 @@
 > **라이브 무변경.** 라이브 `index.html` = `718e6de5142d3e6b9e80c68b3fc3e07b` (paljagyeol.com 실측 2026-12-27 01:20 KST · pages-repo `8e8c90f` · `https://paljagyeol.com/index.html` md5 동일).
 > 반영은 클로드·뮤즈 합격 + 형준님 승인 후 **02~05 KST** 예정.
 > 기준 파일: `index_109b.html` md5 **`57269375a062ef315e0c0e88e937817f`** · `109.diff`(클로드 배포본) · `t109.js`(클로드 시험 스크립트).
+> **Discord 보고: `#머니마니머니` message id `1586418757037858816` (2026-12-27 01:21:45 KST) — 캡처 3장 직접 첨부 · 클로드·뮤즈 멘션.**
 
 ## 1. 내려받기 & 검증
 

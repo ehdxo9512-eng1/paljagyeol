@@ -670,15 +670,20 @@ def kakao_callback():
 
 @bp.get("/api/auth/me")
 def auth_me():
-    """현재 로그인 상태. 캐시 금지. 로그인 안 했으면 200 {loggedIn:false}."""
+    """현재 로그인 상태. 캐시 금지. 로그인 안 했으면 200 {loggedIn:false, enabled:bool}.
+
+    enabled = KAKAO_LOGIN_ENABLED(카카오 로그인이 켜져 있는지). 꺼져 있으면(enabled:false)
+    프론트가 카카오 버튼·「로그인 전」 배지·번호 연결 칸·평생 보관 문구를 숨긴다.
+    다시 켤 때는 env KAKAO_LOGIN_ENABLED=1 만 바꾸면 코드 수정 없이 되돌아온다.
+    """
     if not is_enabled():
-        resp = jsonify({"loggedIn": False})
+        resp = jsonify({"loggedIn": False, "enabled": False})
         return _no_store(resp)
     u = current_user()
     if not u:
-        resp = jsonify({"loggedIn": False})
+        resp = jsonify({"loggedIn": False, "enabled": True})
         return _no_store(resp)
-    resp = jsonify({"loggedIn": True, "user": {
+    resp = jsonify({"loggedIn": True, "enabled": True, "user": {
         "id": u["id"], "nickname": u["nickname"], "profileImage": u["profileImage"],
         "createdAt": u["createdAt"],
     }})

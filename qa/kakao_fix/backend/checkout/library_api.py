@@ -126,8 +126,27 @@ def _topic_label(topic) -> str:
     return t["label"] if t else (str(topic) if topic else "풀이")
 
 
-def _pages_label(product_id):
-    p = config.PRODUCTS.get(product_id or "")
+# 실제 쪽수 (2026-12-25 deep_v25 실측 · index.html PCNT/PCNTF와 같은 값) — 보관함 카드의 「PDF n쪽」 표시용
+PAGES_BY_TOPIC = {
+    "topic_9900": {"love": "33쪽", "work": "31쪽", "wealth": "38쪽", "relation": "32쪽", "baby": "32쪽"},
+    "topic_19800": {"love": "41쪽", "work": "41쪽", "wealth": "43~45쪽", "relation": "38쪽", "baby": "40쪽"},
+}
+BABY_PREG_PAGES = {"topic_9900": "15~17쪽", "topic_19800": "23~25쪽"}
+
+
+def _baby_preg(order) -> bool:
+    st = str((order or {}).get("status_label") or "").strip()
+    return ("임신 중" in st) or (st == "2")
+
+
+def _pages_label(product_id, topic=None, order=None):
+    pid = product_id or ""
+    if topic == "baby" and order is not None and _baby_preg(order) and pid in BABY_PREG_PAGES:
+        return BABY_PREG_PAGES[pid]
+    by_topic = PAGES_BY_TOPIC.get(pid)
+    if by_topic and topic in by_topic:
+        return by_topic[topic]
+    p = config.PRODUCTS.get(pid)
     return p.get("pages_label") if p else None
 
 
@@ -189,7 +208,7 @@ def _item_from_owner(row, order=None) -> dict:
         "productId": row["product_id"],
         "amount": row["amount"] if row["amount"] is not None else 0,
         "deliverable": row["deliverable_type"] or ("free" if row["kind"] == "free" else "pdf"),
-        "pagesLabel": _pages_label(row["product_id"]),
+        "pagesLabel": _pages_label(row["product_id"], row["topic"], order),
         "savedAt": row["saved_at"],
         "lastOpenedAt": row["last_opened_at"],
         "openable": bool(openable),

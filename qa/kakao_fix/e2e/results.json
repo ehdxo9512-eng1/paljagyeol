@@ -1,10 +1,10 @@
 {
  "summary": {
-  "total": 170,
-  "passed": 170,
+  "total": 176,
+  "passed": 176,
   "failed": 0,
   "failedNames": [],
-  "at": "2026-12-26T00:26:17+00:00",
+  "at": "2026-12-26T00:49:10+00:00",
   "widths": [
    360,
    390,
@@ -13,9 +13,9 @@
  },
  "results": [
   {
-   "name": "A1 /api/auth/me(비로그인) 200 loggedIn=false · Cache-Control no-store",
+   "name": "A1 /api/auth/me(비로그인) 200 loggedIn=false · enabled=true · Cache-Control no-store",
    "ok": true,
-   "detail": "(200, {'loggedIn': False}, 'no-store')"
+   "detail": "(200, {'loggedIn': False, 'enabled': True}, 'no-store')"
   },
   {
    "name": "A2 /api/library(비로그인) 401 LOGIN_REQUIRED",
@@ -40,7 +40,7 @@
   {
    "name": "B2 state 쿠키: HttpOnly · SameSite=Lax · Path=/api/auth/kakao · Max-Age=600",
    "ok": true,
-   "detail": "66b132cccdbd047e9be2d0; Expires=Sat, 26 Dec 2026 00:34:44 GMT; Max-Age=600; HttpOnly; Path=/api/auth/kakao; SameSite=Lax"
+   "detail": "0b7bd90e70af12f2637c81; Expires=Sat, 26 Dec 2026 00:57:38 GMT; Max-Age=600; HttpOnly; Path=/api/auth/kakao; SameSite=Lax"
   },
   {
    "name": "B3 state 불일치 → 400 INVALID_STATE",
@@ -75,12 +75,12 @@
   {
    "name": "C2 pj_session 쿠키: HttpOnly · SameSite=Lax · Path=/ · Max-Age=2592000",
    "ok": true,
-   "detail": "_session=XvKMkCb8EiDD_nLPamP8IsbqwIfEMnf3dUygwsuvpTg; Expires=Mon, 25 Jan 2027 00:24:44 GMT; Max-Age=2592000; HttpOnly; Path=/; SameSite=Lax"
+   "detail": "_session=uUm_thNS1y4nWZkA48jLh9r3JCdEbJPHpQObkzBdtm4; Expires=Mon, 25 Jan 2027 00:47:38 GMT; Max-Age=2592000; HttpOnly; Path=/; SameSite=Lax"
   },
   {
    "name": "C3 DB에는 세션 토큰 원문이 아니라 SHA-256 해시만",
    "ok": true,
-   "detail": "e4801a63a0ce84ab…"
+   "detail": "710b7f1ac9ed1a5f…"
   },
   {
    "name": "C4 users: 카카오 회원번호·닉네임만 저장 · 프로필 사진·이메일 NULL [#25791]",
@@ -90,12 +90,12 @@
   {
    "name": "C5 /api/auth/me 로그인 후 loggedIn=true · 닉네임 · 전화/이메일 없음",
    "ok": true,
-   "detail": "{'loggedIn': True, 'user': {'id': 1, 'nickname': '둘째', 'profileImage': None, 'createdAt': '2026-12-26T00:24:44+00:00'}}"
+   "detail": "{'loggedIn': True, 'enabled': True, 'user': {'id': 1, 'nickname': '둘째', 'profileImage': None, 'createdAt': '2026-12-26T00:47:38+00:00'}}"
   },
   {
    "name": "C6 mock 로그인(withimg 코드여도)도 프로필 사진 미수집 · profileImage null",
    "ok": true,
-   "detail": "{'loggedIn': True, 'user': {'id': 2, 'nickname': '게스트u3', 'profileImage': None, 'createdAt': '2026-12-26T00:24:44+00:00'}}"
+   "detail": "{'loggedIn': True, 'enabled': True, 'user': {'id': 2, 'nickname': '게스트u3', 'profileImage': None, 'createdAt': '2026-12-26T00:47:38+00:00'}}"
   },
   {
    "name": "D0 로그인 직후 보관함 비어 있음",
@@ -115,7 +115,7 @@
   {
    "name": "D1 풀이 번호 APKW2345 + 결제 이메일 일치 → claim 성공 · 카드(제목·금액·PDF·열기 경로)",
    "ok": true,
-   "detail": "{'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '25~36쪽', 'savedAt': '2026-12-26T00:24:44+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/report/tok-e2e-api-wealth-938a2120', 'pdfPath': '/report/tok-e2e-api-wealth-938a21"
+   "detail": "{'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '43~45쪽', 'savedAt': '2026-12-26T00:47:39+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/report/tok-e2e-api-wealth-e1562ac1', 'pdfPath': '/report/tok-e2e-api-wealth-e1562a"
   },
   {
    "name": "D2 응답에 이메일·생년월일 등 개인정보 없음",
@@ -125,7 +125,7 @@
   {
    "name": "D3 같은 번호 다시 claim(이메일 대소문자 무시) → alreadyOwned=true (중복 카드 0)",
    "ok": true,
-   "detail": "{'claimed': [{'code': 'APKW2345', 'method': 'code', 'alreadyOwned': True, 'item': {'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '25~36쪽', 'savedAt': '2026-12-26T00:24:44+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/"
+   "detail": "{'claimed': [{'code': 'APKW2345', 'method': 'code', 'alreadyOwned': True, 'item': {'id': 1, 'kind': 'order', 'title': '재물·돈길, 깊이 보기', 'topic': 'wealth', 'topicLabel': '재물·돈길', 'productId': 'topic_19800', 'amount': 19800, 'deliverable': 'pdf', 'pagesLabel': '43~45쪽', 'savedAt': '2026-12-26T00:47:39+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'code', 'openPath': '/"
   },
   {
    "name": "D4 없는 번호 → 404 CLAIM_NOT_FOUND (오입력 거절)",
@@ -150,7 +150,7 @@
   {
    "name": "D6 주문번호(pj-e2e-api-0005) + 결제 이메일 일치 → claim 성공 · 신년 결 2,990원 화면 카드",
    "ok": true,
-   "detail": "[{'method': 'order_no', 'alreadyOwned': False, 'item': {'id': 2, 'kind': 'order', 'title': '2027 정미년, 나의 한 해', 'topic': 'newyear', 'topicLabel': '2027 신년 결', 'productId': 'newyear_990', 'amount': 2990, 'deliverable': 'screen', 'pagesLabel': None, 'savedAt': '2026-12-26T00:24:44+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'order_no', 'openPath': '/report/tok-e2e-a"
+   "detail": "[{'method': 'order_no', 'alreadyOwned': False, 'item': {'id': 2, 'kind': 'order', 'title': '2027 정미년, 나의 한 해', 'topic': 'newyear', 'topicLabel': '2027 신년 결', 'productId': 'newyear_990', 'amount': 2990, 'deliverable': 'screen', 'pagesLabel': None, 'savedAt': '2026-12-26T00:47:39+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'order_no', 'openPath': '/report/tok-e2e-a"
   },
   {
    "name": "D7 없는 주문번호 → 404 CLAIM_NOT_FOUND",
@@ -170,7 +170,7 @@
   {
    "name": "D10 이메일 + 이름 + 생년월일 일치 → claim 성공 · 만료 풀이는 openable=false reason=expired",
    "ok": true,
-   "detail": "{'id': 3, 'kind': 'order', 'title': '연애·결혼, 자세히 보기', 'topic': 'love', 'topicLabel': '연애·결혼', 'productId': 'topic_9900', 'amount': 9900, 'deliverable': 'pdf', 'pagesLabel': '21~26쪽', 'savedAt': '2026-12-26T00:24:44+00:00', 'lastOpenedAt': None, 'openable': False, 'reason': 'expired', 'claimMethod': 'email', 'openPath': None, 'pdfPath': None}"
+   "detail": "{'id': 3, 'kind': 'order', 'title': '연애·결혼, 자세히 보기', 'topic': 'love', 'topicLabel': '연애·결혼', 'productId': 'topic_9900', 'amount': 9900, 'deliverable': 'pdf', 'pagesLabel': '33쪽', 'savedAt': '2026-12-26T00:47:39+00:00', 'lastOpenedAt': None, 'openable': False, 'reason': 'expired', 'claimMethod': 'email', 'openPath': None, 'pdfPath': None}"
   },
   {
    "name": "D11 보관함 목록 3건 · counts(pdf 2, screen 1, free 0)",
@@ -195,7 +195,7 @@
   {
    "name": "D15 무료 풀이 스냅샷 저장 → deliverable=free",
    "ok": true,
-   "detail": "{'id': 4, 'kind': 'free', 'title': '오늘 하루 내 결', 'topic': 'free', 'topicLabel': '무료 풀이', 'productId': None, 'amount': 0, 'deliverable': 'free', 'pagesLabel': None, 'savedAt': '2026-12-26T00:24:44+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'free', 'openPath': None, 'pdfPath': None}"
+   "detail": "{'id': 4, 'kind': 'free', 'title': '오늘 하루 내 결', 'topic': 'free', 'topicLabel': '무료 풀이', 'productId': None, 'amount': 0, 'deliverable': 'free', 'pagesLabel': None, 'savedAt': '2026-12-26T00:47:39+00:00', 'lastOpenedAt': None, 'openable': True, 'reason': None, 'claimMethod': 'free', 'openPath': None, 'pdfPath': None}"
   },
   {
    "name": "D16 Origin 위조(교차 사이트) POST → 403 FORBIDDEN_ORIGIN",
@@ -215,7 +215,7 @@
   {
    "name": "E2 PUT 저장 → 200 · 값 일치",
    "ok": true,
-   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': False, 'isLeap': False, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:24:44+00:00'}"
+   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': False, 'isLeap': False, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:47:39+00:00'}"
   },
   {
    "name": "E3 GET 조회 → 저장값 그대로",
@@ -225,7 +225,7 @@
   {
    "name": "E4 PUT 수정: '오후 2:30' → 14:30 · 음력·윤달 저장",
    "ok": true,
-   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': True, 'isLeap': True, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:24:44+00:00'}"
+   "detail": "{'birthName': '둘째', 'birthDate': '1992-11-03', 'isLunar': True, 'isLeap': True, 'birthTime': '14:30', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:47:39+00:00'}"
   },
   {
    "name": "E5 없는 날짜(1992-02-31) → 400 INVALID_BIRTH_DATE",
@@ -303,9 +303,9 @@
    "detail": "200"
   },
   {
-   "name": "H2 처리방침: 「쿠키를 쓰지 않고」 삭제 → 로그인 쿠키 최대 30일 · 광고 추적 쿠키 없음 · 적용일 2026년 12월 26일 · 무료 풀이 뒤 한 줄",
+   "name": "H2 처리방침 v2: 2027-01-02 적용 사전 고지(맨 위 1줄) · 쿠키는 지금 글+바뀔 글 병기 · 적용일 2027년 1월 2일 · 무료 풀이 뒤 한 줄",
    "ok": true,
-   "detail": ""
+   "detail": "7"
   },
   {
    "name": "pw:360 ① 하단 탭바 4칸(홈·인기·보관함·마이) 보이고 홈 활성",
@@ -330,7 +330,12 @@
   {
    "name": "pw:360 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
    "ok": true,
-   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 668}"
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'desc': '무료 풀이부터 2027 신년·프리미엄 PDF까"
+  },
+  {
+   "name": "pw:360 ② 시트 문구 v2: 「한곳에 모아 볼 수 있어요」 · 「내 풀이 모아 보기」 (「언제든 다시 펼쳐」·「자동 보관」 0)",
+   "ok": true,
+   "detail": "('무료 풀이부터 2027 신년·프리미엄 PDF까지 한곳에 모아 볼 수 있어요.', ['내 풀이 모아 보기', '기기 간 이어 보기', 'PDF 재열람'])"
   },
   {
    "name": "pw:360 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시",
@@ -370,7 +375,12 @@
   {
    "name": "pw:360 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거",
    "ok": true,
-   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+  },
+  {
+   "name": "pw:360 ④ 보관함 카드 쪽수 실제값: 재물 19,800원 PDF 43~45쪽 (25~36쪽 0)",
+   "ok": true,
+   "detail": "['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:360 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)",
@@ -380,7 +390,7 @@
   {
    "name": "pw:360 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
    "ok": true,
-   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 33쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:360 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음",
@@ -470,12 +480,12 @@
   {
    "name": "pw:360 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
    "ok": true,
-   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:25:12+00:00'}"
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:48:06+00:00'}"
   },
   {
    "name": "pw:360 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
    "ok": true,
-   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+   "detail": "({'me': {'loggedIn': False, 'enabled': True}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
   },
   {
    "name": "pw:360 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",
@@ -510,7 +520,12 @@
   {
    "name": "pw:390 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
    "ok": true,
-   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 668}"
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'desc': '무료 풀이부터 2027 신년·프리미엄 PDF까"
+  },
+  {
+   "name": "pw:390 ② 시트 문구 v2: 「한곳에 모아 볼 수 있어요」 · 「내 풀이 모아 보기」 (「언제든 다시 펼쳐」·「자동 보관」 0)",
+   "ok": true,
+   "detail": "('무료 풀이부터 2027 신년·프리미엄 PDF까지 한곳에 모아 볼 수 있어요.', ['내 풀이 모아 보기', '기기 간 이어 보기', 'PDF 재열람'])"
   },
   {
    "name": "pw:390 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시",
@@ -555,7 +570,12 @@
   {
    "name": "pw:390 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거",
    "ok": true,
-   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+  },
+  {
+   "name": "pw:390 ④ 보관함 카드 쪽수 실제값: 재물 19,800원 PDF 43~45쪽 (25~36쪽 0)",
+   "ok": true,
+   "detail": "['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:390 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)",
@@ -565,7 +585,7 @@
   {
    "name": "pw:390 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
    "ok": true,
-   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 33쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:390 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음",
@@ -655,12 +675,12 @@
   {
    "name": "pw:390 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
    "ok": true,
-   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:25:42+00:00'}"
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:48:36+00:00'}"
   },
   {
    "name": "pw:390 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
    "ok": true,
-   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+   "detail": "({'me': {'loggedIn': False, 'enabled': True}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
   },
   {
    "name": "pw:390 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",
@@ -670,7 +690,7 @@
   {
    "name": "pw:390 ⑧ 연동 해제 모달 '연동 해제하기' → 계정 삭제 · 비로그인 마이 · me loggedIn=false",
    "ok": true,
-   "detail": "{'me': {'loggedIn': False}, 'guestVisible': True, 'userHidden': True, 'footHidden': True, 'modalHidden': True, 'who': '로그인 전'}"
+   "detail": "{'me': {'loggedIn': False, 'enabled': True}, 'guestVisible': True, 'userHidden': True, 'footHidden': True, 'modalHidden': True, 'who': '로그인 전'}"
   },
   {
    "name": "pw:390 ⑧ 연동 해제 후 DB users 즉시 삭제(u1)",
@@ -705,7 +725,12 @@
   {
    "name": "pw:430 ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
    "ok": true,
-   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'h': 668}"
+   "detail": "{'hidden': False, 'open': True, 'visible': True, 'img': {'src': 'assets/mongsil/cloud_dosa_transparent.png', 'alt': '몽실', 'nw': 716, 'nh': 757, 'complete': True}, 'title': '내 결의 기록을 이어 가요', 'reassure': '카카오에서 받는 건 회원번호·닉네임뿐이에요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요. 출생 정보는 마이에서 직접 저장을 고른 경우에만 저장해요. 광고나 글 게시 권한은 없어요.', 'privacyBtn': '개인정보 보호 방식 보기', 'kakao': '카카오로 시작하기', 'desc': '무료 풀이부터 2027 신년·프리미엄 PDF까"
+  },
+  {
+   "name": "pw:430 ② 시트 문구 v2: 「한곳에 모아 볼 수 있어요」 · 「내 풀이 모아 보기」 (「언제든 다시 펼쳐」·「자동 보관」 0)",
+   "ok": true,
+   "detail": "('무료 풀이부터 2027 신년·프리미엄 PDF까지 한곳에 모아 볼 수 있어요.', ['내 풀이 모아 보기', '기기 간 이어 보기', 'PDF 재열람'])"
   },
   {
    "name": "pw:430 ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시",
@@ -745,7 +770,12 @@
   {
    "name": "pw:430 ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거",
    "ok": true,
-   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+   "detail": "('1개의 풀이를 보관함에 담았어요.', ['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기'], ['NEWY6789'])"
+  },
+  {
+   "name": "pw:430 ④ 보관함 카드 쪽수 실제값: 재물 19,800원 PDF 43~45쪽 (25~36쪽 0)",
+   "ok": true,
+   "detail": "['재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:430 ④ '계정에 저장' 체크박스 기본은 꺼짐(false)",
@@ -755,7 +785,7 @@
   {
    "name": "pw:430 ④ 이메일+이름+생년월일 claim 성공 → 만료 풀이 카드('기간 만료' 표시) 포함",
    "ok": true,
-   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 21~26쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 25~36쪽 · 12월 26일 다시 열기']"
+   "detail": "['연애 연애·결혼 · 9,900원 연애·결혼, 자세히 보기 PDF 33쪽 · 12월 26일 · 보관 기간이 지난 풀이 기간 만료', '재물 재물·돈길 · 19,800원 재물·돈길, 깊이 보기 PDF 43~45쪽 · 12월 26일 다시 열기']"
   },
   {
    "name": "pw:430 ④ 직접 체크한 '계정에 저장' → 출생 정보 자동 저장(이름·생년월일) · 성별 미선택 표시 · 긴 줄표 없음",
@@ -845,12 +875,12 @@
   {
    "name": "pw:430 ⑥ 첫 무료 풀이 제출 → 체크박스로 계정에 출생 정보 저장됨(1985-05-20 · 남성 · 부산 · 10:00)",
    "ok": true,
-   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:26:15+00:00'}"
+   "detail": "{'birthName': '검수', 'birthDate': '1985-05-20', 'isLunar': False, 'isLeap': False, 'birthTime': '10:00', 'timeUnknown': False, 'gender': 'male', 'birthCity': '부산', 'updatedAt': '2026-12-26T00:49:07+00:00'}"
   },
   {
    "name": "pw:430 ⑦ 로그아웃 → 마이 비로그인 화면 · /api/auth/me loggedIn=false · /api/library 401",
    "ok": true,
-   "detail": "({'me': {'loggedIn': False}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
+   "detail": "({'me': {'loggedIn': False, 'enabled': True}, 'libStatus': 401}, {'who': '로그인 전', 'guestVisible': True, 'userHidden': True, 'birthHidden': True})"
   },
   {
    "name": "pw:430 ⑦ 로그아웃 후 보관함 → 비로그인 안내 복귀",

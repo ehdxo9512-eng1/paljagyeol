@@ -65,3 +65,41 @@
 - ④로 **번호만 알면 담기던 자동 연결이 없어짐** — 손님이 보관함에서 결제 이메일을 한 번 입력해야 예전 풀이가 담김(자동 연결 카드 0). 의도된 동작.
 - 주문에 결제 이메일이 없는 옛 무료·예외 주문은 번호로 담을 수 없음(운영 paid 주문 8/8 `email_to` 있음 — 확인).
 - `mongsil_library.js` / CSS / 오버레이는 라이브 `ad1d8b00` 기준 사본과 동일 출발점. `frontend/index_v15_kakao_staging.html`은 `mongsil_overlay.html`을 `deep-v26-staging-2026-12-26/index_v15.html`(`37d05207…`)에 넣어 빌드한 결과 = 라이브 index + 이번 오버레이 수정.
+
+
+---
+
+# v2 (2026-12-26 09:50 KST) — 클로드 지적 ②③ 반영 · 라이브 미반영
+
+> v1(`d38e485`) 위에 쌓은 v2. **라이브는 그대로**(`main 8981910` · 로그인 OFF `KAKAO_LOGIN_ENABLED=0` · `/api/auth/me` `{"loggedIn":false,"enabled":false}`).
+> 라이브의 404 버튼 숨김 패치(`main 8981910`)와 같은 `enabled` 숨김 코드도 이 사본에 함께 들어 있다(재오픈 때 한 번에 올릴 수 있게).
+
+## v2 변경
+
+| # | 항목 | 파일 | 변경 |
+|---|---|---|---|
+| ② | 처리방침 적용일이 오늘이면 안 됨(7일 전 고지) | `privacy.html` (`c978f798…` → **`0c27dfae…`**) | 맨 위에 「**2027년 1월 2일부터 카카오 로그인(선택)이 생겨요. 달라지는 내용은 아래에 표시했어요.**」 1줄(박스). 표시 두 곳(「카카오 로그인 (선택)」·「쿠키」 배지)을 「**2027년 1월 2일부터**」로. 무료 풀이·마이 직접 저장·이용자 권리 문장에 「2027년 1월 2일부터」 명시. **쿠키는 지금 글(지금(2027년 1월 1일까지): 쿠키를 쓰지 않고… )과 바뀔 글(2027년 1월 2일부터: 카카오로 로그인할 때만… 최대 30일…)을 병기**. 적용일 「2027년 1월 2일 개정 (2026년 12월 26일 미리 알림)」. |
+| ③-1 | 화면 글 | `frontend/index_v15_kakao_staging.html` · `frontend/mongsil_overlay.html` | 「한곳에 모아 언제든 다시 펼쳐 볼 수 있어요」 → **「한곳에 모아 볼 수 있어요」** |
+| ③-2 | 화면 글 | 위 2파일 | 로그인 시트 칩 「자동 보관」 → **「내 풀이 모아 보기」** |
+| ③-3 | 보관함 쪽수 | `backend/checkout/library_api.py` (`f844e9aa…` → **`ba5fe64d…`**) | `_pages_label`이 상품이 아니라 **주제별 실제 쪽수**(index.html `PCNT/PCNTF`와 같은 값): 9,900원 재물 38·인연 32·연애 33·일 31·임신 32(임신 중 15~17)쪽 / 19,800원 재물 **43~45**·인연 38·연애 41·일 41·임신 40(임신 중 23~25)쪽. 임신 중은 `orders.status_label`(‘임신 중’·‘2’)로 구분 |
+| ③-4 | 화면 글 | 위 2파일 | 「목적 외 사용·제3자 제공 없음」 → **「풀이에만 써요」**, 본문 「…보관함 재열람에만 써요. **결제는 래피드, 메일은 구글을 거쳐요.**」 |
+| + | 로그인 OFF 숨김(라이브 패치와 동일) | `frontend/mongsil_library.js` (`80572553…` → **`4144fd07…`**) · `frontend/index_v15_kakao_staging.html` (`b3e305e9…` → **`ff3e33a2…`**) · `backend/checkout/kakao_auth.py` (`7237f4bb…` → **`fa57531a…`**, `/api/auth/me`에 `enabled`) | `/api/auth/me` `enabled:false`면 카카오 버튼·「로그인 전」 배지·번호 연결 칸·로그인 문구 숨김 → 「이 기기에서 본 풀이만 보여요/모여요」. `KAKAO_LOGIN_ENABLED=1`이면 자동 복원. 캐시 갱신 `?v=20270102a` |
+
+## v2 파일 md5
+
+| 파일 | v1 | v2 |
+|---|---|---|
+| `privacy.html` | `c978f798a33c5d9363adacd99b05d600` | **`0c27dfae8c6e5a9dc8430e2e184a3d3a`** |
+| `frontend/index_v15_kakao_staging.html` | `b3e305e962cdb67b1cdfddd7ad301d6d` | **`ff3e33a2f3875e1ab78db629294787dd`** |
+| `frontend/mongsil_library.js` | `8057255316ddc633c753cc441edcc254` | **`4144fd07f268b42988722dee4a80d9f7`** |
+| `frontend/mongsil_library.css` | `fdc0f31a635941825b34b74e480add54` | `fdc0f31a635941825b34b74e480add54` (변경 없음) |
+| `frontend/mongsil_overlay.html` | `270f02077bd645bd9bc5fba89b5cec68` | **`d3dbaab352a7ad4c6eea5ba0fb29c64f`** |
+| `backend/checkout/kakao_auth.py` | `7237f4bbe066105635b5d9c830aa2118` | **`fa57531aabe7f28a9914a7124c71bff8`** |
+| `backend/checkout/library_api.py` | `f844e9aa653c8da81b7bc8d2a424cd9e` | **`ba5fe64de5bddcce46afe01728e29d27`** |
+
+## v2 검증 (로컬 `KAKAO_MOCK=1` · 라이브 무변경)
+
+- **E2E 176/176 PASS · FAIL 0** (`e2e/results.json` · `e2e/e2e_176_pass.log`) — 360·390·430.
+  신규/변경 검사: A1 `/api/auth/me` `enabled:true` · H2 2027-01-02 사전 고지(맨 위 1줄·쿠키 지금/바뀔 글 병기·적용일) · ② 시트 「한곳에 모아 볼 수 있어요」·「내 풀이 모아 보기」 · ④ 카드 「PDF 43~45쪽」(25~36쪽 0) · ⑤ 마이 「풀이에만 써요」·「결제는 래피드, 메일은 구글을 거쳐요」.
+- **로그인 OFF(`KAKAO_MOCK=0`·`KAKAO_LOGIN_ENABLED=0`) 10/10 PASS** — `/api/auth/me` `{"loggedIn":false,"enabled":false}` · 보관함/마이/인기/홈에서 카카오 0 · 「로그인 전」 0 · 평생 보관 0 · 로컬 안내 표시 · 콘솔 오류 0.
+- 캡처 390: `captures/390_*.png` 교체(v2).

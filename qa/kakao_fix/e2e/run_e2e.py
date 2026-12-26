@@ -290,8 +290,8 @@ def api_tests(base):
     print("\n== A. 인증 없음 · 로그인 비활성 상태 ==")
     st, h, raw = http(base + "/api/auth/me")
     j = jload(raw)
-    check("A1 /api/auth/me(비로그인) 200 loggedIn=false · Cache-Control no-store",
-          st == 200 and j == {"loggedIn": False} and "no-store" in (h.get("Cache-Control") or ""), (st, j, h.get("Cache-Control")))
+    check("A1 /api/auth/me(비로그인) 200 loggedIn=false · enabled=true · Cache-Control no-store",
+          st == 200 and j == {"loggedIn": False, "enabled": True} and "no-store" in (h.get("Cache-Control") or ""), (st, j, h.get("Cache-Control")))
     st, h, raw = http(base + "/api/library")
     check("A2 /api/library(비로그인) 401 LOGIN_REQUIRED", st == 401 and (jload(raw) or {}).get("error", {}).get("code") == "LOGIN_REQUIRED", st)
     st, h, raw = http(base + "/api/auth/profile/birth")
@@ -576,9 +576,14 @@ def api_tests(base):
           and "마이에서 직접 저장하는 정보(자동 입력용)" in pv
           and "이름(선택), 생년월일, 태어난 시각(선택), 성별, 출생 도시" in pv
           and "언제든 바로 지울 수 있어요" in pv and "카카오 연동을 해제하면 즉시 삭제돼요" in pv, st)
-    check("H2 처리방침: 「쿠키를 쓰지 않고」 삭제 → 로그인 쿠키 최대 30일 · 광고 추적 쿠키 없음 · 적용일 2026년 12월 26일 · 무료 풀이 뒤 한 줄",
-          "쿠키를 쓰지 않고" not in pv and "로그인 상태를 지키는 쿠키를 써요(최대 30일)" in pv and "광고 추적 쿠키는 쓰지 않아요" in pv
-          and "2026년 12월 26일 개정" in pv and "고른 정보만 서버에 저장해요" in pv and "풀이 PDF는 로그인해도 제공 후 30일까지만 열 수 있어요" in pv, "")
+    check("H2 처리방침 v2: 2027-01-02 적용 사전 고지(맨 위 1줄) · 쿠키는 지금 글+바뀔 글 병기 · 적용일 2027년 1월 2일 · 무료 풀이 뒤 한 줄",
+          "2027년 1월 2일부터 카카오 로그인(선택)이 생겨요. 달라지는 내용은 아래에 표시했어요." in pv
+          and "지금(2027년 1월 1일까지):" in pv and "쿠키를 쓰지 않고 광고 추적 도구도 넣지 않았습니다" in pv
+          and "2027년 1월 2일부터:" in pv and "카카오로 로그인할 때만 로그인 상태를 지키는 쿠키를 써요(최대 30일)" in pv
+          and "광고 추적 쿠키는 쓰지 않아요" in pv and "적용일: 2027년 1월 2일 개정" in pv
+          and "2027년 1월 2일부터는 로그인한 분이" in pv and "고른 정보만 서버에 저장해요" in pv
+          and "풀이 PDF는 로그인해도 제공 후 30일까지만 열 수 있어요" in pv
+          and pv.count("2027년 1월 2일부터") >= 5, pv.count("2027년 1월 2일부터"))
     return {"cookies_u2": cookies_u2}
 
 
@@ -587,7 +592,7 @@ def api_tests(base):
 # ---------------------------------------------------------------------------
 GUEST_LIBRARY = [
     {"code": "WEAL2345", "kind": "order", "title": "재물·돈길, 깊이 보기", "topic": "wealth",
-     "productId": "topic_19800", "amount": 19800, "deliverable": "pdf", "pagesLabel": "25~36쪽",
+     "productId": "topic_19800", "amount": 19800, "deliverable": "pdf", "pagesLabel": "43~45쪽",
      "at": "2026-12-26T01:30:00+09:00"},
     {"code": "NEWY6789", "kind": "order", "title": "2027 정미년, 나의 한 해", "topic": "newyear",
      "productId": "newyear_990", "amount": 2990, "deliverable": "screen",
@@ -675,11 +680,16 @@ def pw_flow(pw, base, width):
                     reassure:document.getElementById('pjSheetReassure').innerText.replace(/\\s+/g,' ').trim(),
                     privacyBtn:document.getElementById('pjSheetPrivacyBtn').innerText.trim(),
                     kakao:document.getElementById('pjSheetKakao').innerText.trim(),
+                    desc:document.querySelector('#loginSheet .pj-desc').innerText.replace(/\\s+/g,' ').trim(),
+                    chips:[...document.querySelectorAll('#loginSheet .pj-chip')].map(e=>e.innerText.trim()),
                     h:Math.round(r.height)}}""")
         check(wtag + " ② 몽실 로그인 시트: 열림 · 마스코트 이미지(몽실) 로딩 · 제목",
               sheet["hidden"] is False and sheet["open"] and sheet["visible"] and sheet["img"] and sheet["img"]["nw"] > 0
               and sheet["img"]["src"].endswith("cloud_dosa_transparent.png") and sheet["img"]["alt"] == "몽실"
               and "카카오로 시작하기" in sheet["kakao"], sheet)
+        check(wtag + " ② 시트 문구 v2: 「한곳에 모아 볼 수 있어요」 · 「내 풀이 모아 보기」 (「언제든 다시 펼쳐」·「자동 보관」 0)",
+              "한곳에 모아 볼 수 있어요" in sheet["desc"] and "언제든 다시" not in sheet["desc"]
+              and "내 풀이 모아 보기" in sheet["chips"] and "자동 보관" not in sheet["chips"], (sheet["desc"], sheet["chips"]))
         check(wtag + " ② 안심 문구(카카오에서 받는 정보 / 직접 저장 안내) + 개인정보 보호 방식 보기 링크 표시",
               REASSURE in sheet["reassure"] and REASSURE2 in sheet["reassure"] and REASSURE3 in sheet["reassure"]
               and "개인정보 보호 방식 보기" == sheet["privacyBtn"], sheet["reassure"])
@@ -763,6 +773,8 @@ def pw_flow(pw, base, width):
             guest: (()=>{try{return JSON.parse(localStorage.getItem('pj_guest_library')||'[]').map(x=>x.code)}catch(e){return []}})()})""")
         check(wtag + " ④ 풀이 번호 + 결제 이메일 일치 → claim 성공 · 카드 1장 · 비회원 목록에서 WEAL2345 제거",
               "담았어요" in okc["msg"] and len(okc["cards"]) >= 1 and "WEAL2345" not in okc["guest"], (okc["msg"], okc["cards"], okc["guest"]))
+        check(wtag + " ④ 보관함 카드 쪽수 실제값: 재물 19,800원 PDF 43~45쪽 (25~36쪽 0)",
+              any("43~45쪽" in c for c in okc["cards"]) and not any("25~36쪽" in c for c in okc["cards"]), okc["cards"])
         check(wtag + " ④ '계정에 저장' 체크박스 기본은 꺼짐(false)",
               okc["saveCk"] is False, okc["saveCk"])
         page.wait_for_timeout(2500)
@@ -810,7 +822,8 @@ def pw_flow(pw, base, width):
               my["userVisible"] and "초롱" in my["nick"] and my["userBtns"] == 0
               and (my["avatarSrc"] or "").endswith("cloud_dosa_transparent.png")
               and my["privacyHidden"] is False
-              and all(k in my["privacyText"] for k in ("카카오에서 받는 정보", "마이에 직접 저장하는 정보", "안전하게 지켜요", "목적 외 사용·제3자 제공 없음"))
+              and all(k in my["privacyText"] for k in ("카카오에서 받는 정보", "마이에 직접 저장하는 정보", "안전하게 지켜요", "풀이에만 써요", "결제는 래피드, 메일은 구글을 거쳐요"))
+              and "목적 외 사용·제3자 제공 없음" not in my["privacyText"]
               and all(t not in my["privacyText"] for t in ("HttpOnly", "SameSite", "SHA-256"))
               and "회원번호와 닉네임만 받아요" in my["privacyText"]
               and "이름(선택)·생년월일·태어난 시각(선택)·성별·출생 도시" in my["privacyText"]

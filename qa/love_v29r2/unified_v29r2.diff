@@ -1,0 +1,69 @@
+--- unified_v28 (61e81d00)
++++ unified_v29r2 (f9339de9)
+@@ -17249,4 +17249,7 @@
+ 
+-/* ===== deep_v25/answer.js ===== */
+-<answer.js v30(구) 본문 357줄 생략 (md5 08db4e8c65c31d1874735c4dbbeeb18e)>
++/* ===== deep_v25/love_pair.js (v29r2 · 클로드 2026-12-26 15:50 · md5 bf6afa36a94a6020e2e66f9d125fba1e) ===== */
++<love_pair.js v2 본문 250줄 생략 (md5 bf6afa36a94a6020e2e66f9d125fba1e)>
++
++/* ===== deep_v25/answer.js (v29r2 · 클로드 2026-12-26 15:50 · md5 782f0a73379785e8b4c119e1c6127609) ===== */
++<answer.js v2 본문 363줄 생략 (md5 782f0a73379785e8b4c119e1c6127609)>
+ 
+@@ -17746,3 +17749,4 @@
+       '내가 가진 매력의 별':3,'지금 지나는 십 년':3,'2027년의 연애':3,'흔들리기 쉬운 때':3,
+-      '되는 인연과 안 되는 인연':3,
++      '되는 인연과 안 되는 인연':3,'둘이 편할 때와 부딪칠 때':3,'둘 사이에 되풀이되는 일':3,
++      '2027년의 우리 둘':3,
+       '용어 풀이':4
+@@ -17898,2 +17902,3 @@
+     var mps=MONTHS.make(topic, q, L);
++    if(lpPairOn(topic)) mps=LOVEPAIR.fix(mps);
+     for(var j=0;j<olds.length && j<mps.length;j++){
+@@ -17923,2 +17928,3 @@
+     var yps=YEARS.make(topic, q, L);
++    if(lpPairOn(topic)) yps=LOVEPAIR.fix(yps);
+     for(var k=0;k<olds.length && k<yps.length;k++){
+@@ -17985,2 +17991,3 @@
+       if(!pg) continue;   /* 위기 질문(crisis) → 옛 쪽 그대로 둔다 */
++      if(lpPairOn(topic)) pg=LOVEPAIR.fix(pg);   /* v29: 고민 답 문장도 짝 있는 상태 글로 */
+       var html=PAGE.html(q, pg, i+1, n);
+@@ -18115,3 +18122,6 @@
+     var res=(topic==='wealth'?WEALTH:topic==='love'?LOVE:topic==='relation'?RELATION:topic==='work'?WORK:BABY).make(q);
+-    var pages=res.pages||[], byK=deepItems(q, pages);
++    var pages=res.pages||[];
++    /* v29: 짝이 있는 연애(연애 중·결혼 앞·기혼) → 상태에 맞는 글(LOVEPAIR.fix)으로 바꾼 뒤 쪽 HTML 만든다 */
++    if(lpPairOn(topic)) pages=LOVEPAIR.fix(pages);
++    var byK=deepItems(q, pages);
+ 
+@@ -18161,2 +18171,4 @@
+     try{ deep25Apply(strip, topic, q); }catch(e){ window.__DEEP25_ERR=String(e&&e.stack||e); throw e; }
++    /* v29r2: 표지 작은 글·목차·10쪽 달력(DAYS)·11~12쪽·25쪽 다섯 해 그림·34~35쪽(CAP) 등 남은 쪽 글자도 LOVEPAIR.str */
++    try{ if(lpPairOn(topic)) lpFixStrip(strip); }catch(e){ window.__LOVEPAIR_BASE_ERR=String(e&&e.stack||e); }
+     try{ markFiveTie(strip); }catch(e){ window.__FIVE_TIE_ERR=String(e&&e.stack||e); }
+@@ -18537,2 +18549,25 @@
+   }
++  /* v29r2(클로드 15:50 love_pair.js v2): 짝이 있는 상태 = 연애 중·결혼 앞(dating) · 기혼(married) */
++  function lpPairOn(topic){
++    if(topic!=='love' || typeof LOVEPAIR==='undefined' || !LOVEPAIR.fix) return false;
++    var s=d25sit(); return s==='dating'||s==='married';
++  }
++  /* v29r2: 남은 쪽(표지 작은 글·목차·10쪽 달력·11~12쪽·25쪽 다섯 해 그림·34~35쪽·기존 그림/그래프 쪽)의
++     텍스트 노드에도 LOVEPAIR.str 적용. 쪽 구조·쪽 수는 그대로, 글자만 바꾼다. */
++  function lpFixStrip(strip){
++    if(!strip || typeof LOVEPAIR==='undefined' || typeof LOVEPAIR.str!=='function') return 0;
++    var pgs=pgList(strip), ch=0;
++    for(var i=0;i<pgs.length;i++){
++      var w=document.createTreeWalker(pgs[i], NodeFilter.SHOW_TEXT, null, false), n, list=[];
++      while((n=w.nextNode())) list.push(n);
++      for(var j=0;j<list.length;j++){
++        var v=list[j].nodeValue; if(!v) continue;
++        var nv=LOVEPAIR.str(v);
++        if(nv===v){ var m=v.match(/^(\s*)([\s\S]*?)(\s*)$/); if(m && m[2]){ var c=LOVEPAIR.str(m[2]); if(c!==m[2]) nv=m[1]+c+m[3]; } }
++        if(nv!==v){ list[j].nodeValue=nv; ch++; }
++      }
++    }
++    window.__LOVEPAIR_BASE_FIX=ch;
++    return ch;
++  }
+ 

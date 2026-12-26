@@ -1,0 +1,22 @@
+{
+ "name": "love_19800_s3_01",
+ "topic": "love",
+ "state_idx": 3,
+ "person": "한예린",
+ "tier": "19800",
+ "site_label": "결혼을 앞두고 있어요",
+ "pages": 41,
+ "expected": 41,
+ "sex": "f",
+ "age": 31,
+ "asks": 3,
+ "partner": "m",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 love_19800_s3_01.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12, 34, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 1.0
+}

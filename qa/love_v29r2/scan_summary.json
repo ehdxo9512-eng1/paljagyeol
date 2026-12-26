@@ -1,0 +1,2189 @@
+{
+ "main_books": 30,
+ "reg_books": 3,
+ "L_size": 297,
+ "per_book": {
+  "love_19800_s2_00": {
+   "name": "love_19800_s2_00",
+   "state": "연애 중이에요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2619621
+  },
+  "love_19800_s2_01": {
+   "name": "love_19800_s2_01",
+   "state": "연애 중이에요",
+   "person": "한예린",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2651266
+  },
+  "love_19800_s2_02": {
+   "name": "love_19800_s2_02",
+   "state": "연애 중이에요",
+   "person": "조은별",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2587435
+  },
+  "love_19800_s2_03": {
+   "name": "love_19800_s2_03",
+   "state": "연애 중이에요",
+   "person": "노준영",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2677152
+  },
+  "love_19800_s2_04": {
+   "name": "love_19800_s2_04",
+   "state": "연애 중이에요",
+   "person": "탁지윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2615132
+  },
+  "love_19800_s3_00": {
+   "name": "love_19800_s3_00",
+   "state": "결혼을 앞두고 있어요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2619770
+  },
+  "love_19800_s3_01": {
+   "name": "love_19800_s3_01",
+   "state": "결혼을 앞두고 있어요",
+   "person": "한예린",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2651397
+  },
+  "love_19800_s3_02": {
+   "name": "love_19800_s3_02",
+   "state": "결혼을 앞두고 있어요",
+   "person": "조은별",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2586877
+  },
+  "love_19800_s3_03": {
+   "name": "love_19800_s3_03",
+   "state": "결혼을 앞두고 있어요",
+   "person": "노준영",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2676628
+  },
+  "love_19800_s3_04": {
+   "name": "love_19800_s3_04",
+   "state": "결혼을 앞두고 있어요",
+   "person": "탁지윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2615152
+  },
+  "love_19800_s5_00": {
+   "name": "love_19800_s5_00",
+   "state": "기혼이에요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2621862
+  },
+  "love_19800_s5_01": {
+   "name": "love_19800_s5_01",
+   "state": "기혼이에요",
+   "person": "한예린",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2652978
+  },
+  "love_19800_s5_02": {
+   "name": "love_19800_s5_02",
+   "state": "기혼이에요",
+   "person": "조은별",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2589722
+  },
+  "love_19800_s5_03": {
+   "name": "love_19800_s5_03",
+   "state": "기혼이에요",
+   "person": "노준영",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2679186
+  },
+  "love_19800_s5_04": {
+   "name": "love_19800_s5_04",
+   "state": "기혼이에요",
+   "person": "탁지윤",
+   "tier": "19800",
+   "pages": 41,
+   "expected": 41,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "18",
+      "2027년의 우리 둘",
+      33,
+      ""
+     ],
+     "body": 33,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "20",
+      "둘이 편할 때와 부딪칠 때",
+      36,
+      ""
+     ],
+     "body": 36,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 3,
+    "ansDom": 3,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 41
+   },
+   "bytes": 2617765
+  },
+  "love_9900_s2_00": {
+   "name": "love_9900_s2_00",
+   "state": "연애 중이에요",
+   "person": "정도윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2063270
+  },
+  "love_9900_s2_01": {
+   "name": "love_9900_s2_01",
+   "state": "연애 중이에요",
+   "person": "한예린",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2102596
+  },
+  "love_9900_s2_02": {
+   "name": "love_9900_s2_02",
+   "state": "연애 중이에요",
+   "person": "조은별",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2027193
+  },
+  "love_9900_s2_03": {
+   "name": "love_9900_s2_03",
+   "state": "연애 중이에요",
+   "person": "노준영",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2134369
+  },
+  "love_9900_s2_04": {
+   "name": "love_9900_s2_04",
+   "state": "연애 중이에요",
+   "person": "탁지윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2070021
+  },
+  "love_9900_s3_00": {
+   "name": "love_9900_s3_00",
+   "state": "결혼을 앞두고 있어요",
+   "person": "정도윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2062819
+  },
+  "love_9900_s3_01": {
+   "name": "love_9900_s3_01",
+   "state": "결혼을 앞두고 있어요",
+   "person": "한예린",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2102136
+  },
+  "love_9900_s3_02": {
+   "name": "love_9900_s3_02",
+   "state": "결혼을 앞두고 있어요",
+   "person": "조은별",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2026424
+  },
+  "love_9900_s3_03": {
+   "name": "love_9900_s3_03",
+   "state": "결혼을 앞두고 있어요",
+   "person": "노준영",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2133588
+  },
+  "love_9900_s3_04": {
+   "name": "love_9900_s3_04",
+   "state": "결혼을 앞두고 있어요",
+   "person": "탁지윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2069501
+  },
+  "love_9900_s5_00": {
+   "name": "love_9900_s5_00",
+   "state": "기혼이에요",
+   "person": "정도윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2065078
+  },
+  "love_9900_s5_01": {
+   "name": "love_9900_s5_01",
+   "state": "기혼이에요",
+   "person": "한예린",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2103310
+  },
+  "love_9900_s5_02": {
+   "name": "love_9900_s5_02",
+   "state": "기혼이에요",
+   "person": "조은별",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2029047
+  },
+  "love_9900_s5_03": {
+   "name": "love_9900_s5_03",
+   "state": "기혼이에요",
+   "person": "노준영",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2135627
+  },
+  "love_9900_s5_04": {
+   "name": "love_9900_s5_04",
+   "state": "기혼이에요",
+   "person": "탁지윤",
+   "tier": "9900",
+   "pages": 33,
+   "expected": 33,
+   "ok": true,
+   "over": [],
+   "phone_danger": 0,
+   "luminosity": 0,
+   "old_hits": 0,
+   "old_hit_sample": [],
+   "mannam_bar_lines": 0,
+   "yeonin_count": 0,
+   "titles": {
+    "둘 사이에 되풀이되는 일": {
+     "toc": [
+      "13",
+      "둘 사이에 되풀이되는 일",
+      28,
+      ""
+     ],
+     "body": 28,
+     "ok": true
+    },
+    "2027년의 우리 둘": {
+     "toc": [
+      "14",
+      "2027년의 우리 둘",
+      29,
+      ""
+     ],
+     "body": 29,
+     "ok": true
+    },
+    "둘이 편할 때와 부딪칠 때": {
+     "toc": [
+      "15",
+      "둘이 편할 때와 부딪칠 때",
+      30,
+      ""
+     ],
+     "body": 30,
+     "ok": true
+    }
+   },
+   "old_titles": {
+    "연애에서 되풀이되는 일": false,
+    "2027년의 연애": false,
+    "되는 인연과 안 되는 인연": false
+   },
+   "toc_ok": true,
+   "claude_old_hits": 0,
+   "guard": {
+    "topic": "love",
+    "deep": 11,
+    "deepDom": 11,
+    "months": 12,
+    "monthDom": 12,
+    "years": 2,
+    "yearDom": 2,
+    "answers": 1,
+    "ansDom": 1,
+    "baseDom": 13,
+    "daysDom": 1,
+    "total": 39
+   },
+   "bytes": 2071880
+  }
+ },
+ "agg": {
+  "old_hits_main": 0,
+  "old_pages_main": 0,
+  "title_ok": 30,
+  "toc_ok": 30,
+  "pages_ok": 30,
+  "over_ok": 30,
+  "phone_ok": 30,
+  "lum_ok": 30,
+  "reg_same_text": 3,
+  "reg_old_title": 3,
+  "mannam_bar_main": 0,
+  "yeonin_main": 0,
+  "claude_old_hits": 0
+ },
+ "claude_5": {
+  "25쪽 기대도": {
+   "old": 0,
+   "new": 12,
+   "old_pages": [],
+   "n": 30
+  },
+  "25쪽 속 깊은": {
+   "old": 0,
+   "new": 12,
+   "old_pages": [],
+   "n": 30
+  },
+  "10쪽 짧게 만나고": {
+   "old": 0,
+   "new": 18,
+   "old_pages": [],
+   "n": 30
+  },
+  "37쪽 소개와 도움": {
+   "old": 0,
+   "new": 8,
+   "old_pages": [],
+   "n": 30
+  },
+  "39쪽 끝을 정해 둬요": {
+   "old": 0,
+   "new": 3,
+   "old_pages": [],
+   "n": 30
+  }
+ },
+ "reg": {
+  "love_19800_s0_00": {
+   "state": "지금은 혼자예요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "same_as_v28": true,
+   "old_title_present": true,
+   "new_title_present": false,
+   "old_hit_count": 117,
+   "p0_exists": true
+  },
+  "love_19800_s1_00": {
+   "state": "썸이 있어요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "same_as_v28": true,
+   "old_title_present": true,
+   "new_title_present": false,
+   "old_hit_count": 117,
+   "p0_exists": true
+  },
+  "love_19800_s4_00": {
+   "state": "헤어진 사람이 생각나요",
+   "person": "정도윤",
+   "tier": "19800",
+   "pages": 41,
+   "same_as_v28": true,
+   "old_title_present": true,
+   "new_title_present": false,
+   "old_hit_count": 117,
+   "p0_exists": true
+  }
+ }
+}

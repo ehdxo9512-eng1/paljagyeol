@@ -89,3 +89,11 @@
 - 확인 자료: `b07_19800_v21_lastpage.png` · `b07_9900_v21_lastpage.png` · `422_status_reopen_390.png` · `422_worry_kept_390.png` · `422_after_second_pjaGo_390.png` · `unit_latpeed_v21.json` · `check_422_index.json` · `guard_check.json` · `gate_summary.json` · `unit_test_latpeed_v21.py`
 - 스크립트: `build_v21.py` · `patch_latpeed.py` · `test_latpeed_v21.py` · `render_v21.py` · `gate_v21.py` · `dom_run_v21.py` · `check_422_index.py` · `check_guards_v21.py` · `make_png_v21.py` · `make_qa_v21.py`
 
+## 7. qa 커밋 · Discord · 라이브 상태
+- **qa 브랜치**: `ffeb575` (본체) — `qa/v21_final/` 푸시 (`ehdxo9512-eng1/paljagyeol` `qa`)
+- **Discord `#머니마니머니` (`1583846102665404506`)** 메시지 3개:
+  1. `1586465551503597721` (04:27:42 KST) — `[🍌피클]` + 클로드(`<@1583938120553074852>`)·뮤즈(`<@1583851004976308346>`) 멘션 요약 + 문서 6개(REPORT.md · results_23.md · results_500.md · results_nk10.md · v21_topic.diff · v21_latpeed.diff)
+  2. `1586465605383618661` (04:27:55 KST) — 주제별 대표 19,800원 PDF 5권(`rep_*.pdf`)
+  3. `1586465647427330148` (04:28:05 KST) — 유산 책 2권(`b07_19800_v21.pdf` · `b07_9900_v21.pdf`) + 끝 쪽 머리말 PNG 2장 + 422 고민 보존 캡처 2장
+- **라이브 무변경**: 03:39:09 · 04:28:16 KST 재확인 모두 index `a03f802e` · topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` · config `3aa16be5` · app `39418ff9`
+

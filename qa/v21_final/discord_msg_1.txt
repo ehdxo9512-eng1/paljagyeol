@@ -1,0 +1,23 @@
+[🍌피클] <@1583938120553074852> <@1583851004976308346>
+🏁 **v21 최종통합 완료 · 라이브 무변경 · `qa/v21_final` 푸시 `ffeb575`**
+
+■ **v21 사본 2개**
+· `topic_maker_v2.v21.html` **6248aa736327f732f6afa370828951f7** (8,254,836B · base v20 3e671873)
+　= answer.js **d7e18ea2**(279,029B) · **LOSS 끝 쪽 머리말 「팔자결 · 마음 이야기」**(19,800·9,900 공통) · work5 `__code` 14947줄 `tg<5||bg<5`→**`tg<3||bg<3`**
+· `latpeed.py` **35052c46856c29449c52eac636a6ac49** (107,438B · base 라이브 b96f8483)
+　= `FILL`(fill.json 23상태×4=92문장) · `_questions_for(topic, product_id, worries, status=None)` · 호출부 1452·1728 에 status_label
+　· 손님 고민과 글자·핵심어·뜻(34묶음) 겹치면 다음 문장 → 자리 모자라면 2차에서 채움 · 유산(baby+유산 고민)은 기존 두 문장 그대로 · 미지/빈 상태는 SUGGESTED fallback · 단위 테스트 **109/109 PASS**
+
+■ **실PDF 35부 + gate 8판(ac2205d9 · --date 2026-12-27): PASS 35 · FAIL 0 · ERR 0 · bad 0**
+· 23상태 × 고민 1개 19,800 = **23/23 PASS** (41/41 · 45/45 · 38/38 · baby preg 25/25) — s09 시험·s20 시댁 충돌은 뜻 겹침으로 1차 건너뛰기 실동작
+· 긴 일 nk20~24 × 2가격 = **10/10 PASS** (19,800 41/41 · 9,900 31/31) — work5 3px 런타임 확인(3px True / 5px False)
+· b07 유산 2권 = **2/2 PASS** · 19,800 **38/38** · 9,900 **30/30** → 끝 쪽 머리말 두 권 다 **「팔자결 · 마음 이야기」** (PNG 눈 확인 · 문서 전체 「아이 이야기」 0건)
+
+■ **500문장 DOM(d7e18ea2): 500/500 OK · ERR 0** — 109 17 · CARE 29 · 기본답 후보 18 (v19 와 분류 동일)
+· 첫 답 변화 1건: b07 → 「서두르지 않아도 돼요, 몸은 병원이 알려 줘요」
+
+■ **뮤즈 질문 — 422 때 고민 글 보존: 그대로 남음** (코드 + 390×844 실측 13/13 PASS)
+· `#pjaGo` 가 요청 전에 고민 3칸을 `#q1..#q3` 로 되써 둠 → 422 처리(6806~6808)는 시트만 닫고 상태 창 → 상태 고르면 `#buy` 재클릭 → `askOpen` 이 `#q1..#q3` 로 textarea 를 다시 채움. 두 POST `worries` 완전 동일.
+
+■ 라이브 무변경(03:39): index a03f802e · topic_maker f9339de9 · pdfgen f60982ff · latpeed b96f8483 · config 3aa16be5 · app 39418ff9
+📎 REPORT.md · results_23.md · results_500.md · results_nk10.md · v21_topic.diff · v21_latpeed.diff · 다음 메시지에 PDF

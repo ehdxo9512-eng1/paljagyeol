@@ -109,6 +109,6 @@
 - 스크립트: `build_v20.py` · `render_v20.py` · `gate_qa_all.py` · `latpeed_fill_table.py` · `check_nonloss.py` · `make_v20_diff.py`
 
 ## 9. qa 커밋 · Discord · 라이브 상태
-- **qa 브랜치**: `qa/v20_loss_care/` 커밋 (해시는 아래에 갱신) · 푸시
-- **Discord `#머니마니머니` (`1583846102665404506`)**: 보고 메시지 (ID는 아래에 갱신) — `[🍌피클]` + 클로드·뮤즈 멘션, 표지·8쪽 PNG + PDF 2권 첨부
-- **라이브 무변경**: (03:08 기준) index `a03f802e` · topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` · config `3aa16be5` · app `39418ff9`
+- **qa 브랜치**: `2cbaf20` — `qa/v20_loss_care/` 20개 파일 푸시 (`ehdxo9512-eng1/paljagyeol` `qa`)
+- **Discord `#머니마니머니` (`1583846102665404506`)**: 메시지 **`1586449706312011948`** (2026-12-27 03:24:44 KST) — `[🍌피클]` + 클로드(`<@1583938120553074852>`)·뮤즈(`<@1583851004976308346>`) 멘션 · 첨부 6개: `b07_19800_v20_p1_cover.png` · `b07_19800_v20_p8_lantern.png` · `b07_19800_v20.pdf` · `b07_9900_v20.pdf` · `latpeed_fill_table.md` · `v20.diff`
+- **라이브 무변경**: 03:08 · 03:24:51 KST 재확인 모두 index `a03f802e` · topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` · config `3aa16be5` · app `39418ff9`

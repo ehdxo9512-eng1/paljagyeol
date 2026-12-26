@@ -1,0 +1,18 @@
+{
+ "verdict": {
+  "PASS": 35
+ },
+ "kinds": {},
+ "total_bad": 0,
+ "by_set": {
+  "nk": {
+   "PASS": 10
+  },
+  "b07": {
+   "PASS": 2
+  },
+  "23": {
+   "PASS": 23
+  }
+ }
+}

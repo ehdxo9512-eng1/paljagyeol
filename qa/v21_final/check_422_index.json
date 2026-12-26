@@ -1,0 +1,225 @@
+{
+ "index_md5": "a03f802ea66ab59f02abb7bdccf7c2d3",
+ "worries": [
+  "임신 준비 중인데 뭐부터 해야 할까요",
+  "기다리는 게 너무 힘들어요",
+  "아이 기운이 가장 강한 때는 언제인가요?"
+ ],
+ "steps": [
+  {
+   "step": "after_result",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "",
+    ""
+   ],
+   "pjstatShown": false,
+   "pjstatHidden": true,
+   "pjstatOpts": [],
+   "draftShown": false,
+   "draftAsk": false,
+   "draftOk": false,
+   "draftCode": "",
+   "askText": [],
+   "pjaGoDisabled": false,
+   "consShown": false,
+   "draftCalls": 0,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  },
+  {
+   "step": "ask_open",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "",
+    ""
+   ],
+   "pjstatShown": false,
+   "pjstatHidden": true,
+   "pjstatOpts": [],
+   "draftShown": true,
+   "draftAsk": true,
+   "draftOk": false,
+   "draftCode": "",
+   "askText": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "",
+    ""
+   ],
+   "pjaGoDisabled": true,
+   "consShown": false,
+   "draftCalls": 0,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  },
+  {
+   "step": "before_pjaGo",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjstatShown": false,
+   "pjstatHidden": true,
+   "pjstatOpts": [],
+   "draftShown": true,
+   "draftAsk": true,
+   "draftOk": false,
+   "draftCode": "",
+   "askText": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjaGoDisabled": false,
+   "consShown": false,
+   "draftCalls": 0,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  },
+  {
+   "step": "after_422_reopen",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjstatShown": true,
+   "pjstatHidden": false,
+   "pjstatOpts": [
+    "wait:자연 기다림",
+    "ivf:시험관·시술",
+    "preg:임신 중",
+    "etc:기타(직접 적기)"
+   ],
+   "draftShown": false,
+   "draftAsk": false,
+   "draftOk": false,
+   "draftCode": "",
+   "askText": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjaGoDisabled": false,
+   "consShown": false,
+   "draftCalls": 1,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  },
+  {
+   "step": "after_status_pick_reopen",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjstatShown": false,
+   "pjstatHidden": true,
+   "pjstatOpts": [
+    "wait:자연 기다림",
+    "ivf:시험관·시술",
+    "preg:임신 중",
+    "etc:기타(직접 적기)"
+   ],
+   "draftShown": true,
+   "draftAsk": true,
+   "draftOk": false,
+   "draftCode": "",
+   "askText": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjaGoDisabled": false,
+   "consShown": false,
+   "draftCalls": 1,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  },
+  {
+   "step": "after_second_pjaGo",
+   "q": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjstatShown": false,
+   "pjstatHidden": true,
+   "pjstatOpts": [
+    "wait:자연 기다림",
+    "ivf:시험관·시술",
+    "preg:임신 중",
+    "etc:기타(직접 적기)"
+   ],
+   "draftShown": true,
+   "draftAsk": false,
+   "draftOk": true,
+   "draftCode": "TQ7K2M9P",
+   "askText": [
+    "임신 준비 중인데 뭐부터 해야 할까요",
+    "기다리는 게 너무 힘들어요",
+    "아이 기운이 가장 강한 때는 언제인가요?"
+   ],
+   "pjaGoDisabled": false,
+   "consShown": false,
+   "draftCalls": 2,
+   "state": {
+    "topic": "baby",
+    "stk": "wait",
+    "stl": "자연 기다림",
+    "etc": ""
+   }
+  }
+ ],
+ "ask_textarea_count": 3,
+ "pageerrors": [],
+ "console_errors": [
+  "Fetch API cannot load file:///ev?s=arrive&e=direct&v=live1. URL scheme \"file\" is not supported.",
+  "Fetch API cannot load file:///ev?s=hq&e=direct&v=live1. URL scheme \"file\" is not supported.",
+  "Fetch API cannot load file:///ev?s=hqr&e=direct&v=live1. URL scheme \"file\" is not supported.",
+  "Fetch API cannot load file:///ev?s=price&e=direct&v=live1. URL scheme \"file\" is not supported.",
+  "Fetch API cannot load file:///ev?s=pay_click&e=direct&v=live1. URL scheme \"file\" is not supported."
+ ],
+ "draft_bodies": [
+  "{\"productId\":\"topic_19800\",\"topic\":\"baby\",\"name\":\"테스트\",\"birth\":{\"y\":1995,\"m\":5,\"d\":15},\"lunar\":false,\"leap\":false,\"time\":null,\"unknownTime\":true,\"city\":\"서울\",\"gender\":\"male\",\"babyStatus\":\"자연 기다림\",\"statusLabel\":\"자연 기다림\",\"worries\":[\"임신 준비 중인데 뭐부터 해야 할까요\",\"기다리는 게 너무 힘들어요\",\"아이 기운이 가장 강한 때는 언제인가요?\"],\"sensitiveConsentAt\":\"2026-12-26T19:20:39.658Z\"}",
+  "{\"productId\":\"topic_19800\",\"topic\":\"baby\",\"name\":\"테스트\",\"birth\":{\"y\":1995,\"m\":5,\"d\":15},\"lunar\":false,\"leap\":false,\"time\":null,\"unknownTime\":true,\"city\":\"서울\",\"gender\":\"male\",\"babyStatus\":\"자연 기다림\",\"statusLabel\":\"자연 기다림\",\"worries\":[\"임신 준비 중인데 뭐부터 해야 할까요\",\"기다리는 게 너무 힘들어요\",\"아이 기운이 가장 강한 때는 언제인가요?\"],\"sensitiveConsentAt\":\"2026-12-26T19:20:43.341Z\"}"
+ ],
+ "checks": {
+  "ask_open_shows_sheet": true,
+  "ask_q1_prefilled": true,
+  "pjaGo_enabled_before": true,
+  "q_writeback_on_pjaGo": true,
+  "422_reopens_status_pick": true,
+  "422_closes_draft_sheet": true,
+  "q_kept_during_status_pick": true,
+  "after_pick_ask_sheet_reopens": true,
+  "ask_texts_kept_after_status_pick": true,
+  "q_kept_after_status_pick": true,
+  "status_applied": true,
+  "second_post_gives_code": true,
+  "draft_calls_2": true
+ },
+ "pass": true,
+ "at": "2026-12-27 04:20:45 KST"
+}

@@ -1,0 +1,13 @@
+{
+ "work_guard": true,
+ "work_3px": true,
+ "work_5px": false,
+ "baby_guard": true,
+ "baby_4_5px": true,
+ "work_guard_head": "function cardgenGuard(strip){\n const errs=[]; const warns=[]; const cl4=s=>String(s||'').replace(/[\\s.,·\"'“”‘’?!()~]/g,''); const dice4=(a,b)=>{ if(a.length<2||",
+ "pageerrors": [],
+ "answer_d7": true,
+ "console_errors": [],
+ "src_love_3px": 2,
+ "src_tg5_left": 0
+}

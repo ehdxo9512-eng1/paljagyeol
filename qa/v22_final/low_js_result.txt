@@ -1,0 +1,15 @@
+=== node low.js — answer.js d7d0dd20e8d8d2ee1bb019a519d386ef (v22) ===
+작업 폴더: out/lowjs/ (topic_maker_v2.v22.html 에서 deep_v25/core.js + answer.js 블록 추출 · answer.js md5 d7d0dd20e8d8d2ee1bb019a519d386ef · fill.json 4eaede64)
+명령: node low.js  (low.js md5 6b0dec90bb1764a9a36ef3489ceb553e · 클로드 첨부 그대로 · 무작위 사주 6,000 × 5주제 × 3문항 = 답 90,000)
+
+[실행 출력]
+04:39:31
+답 90000 센·옅음 어긋남 0 오타 0 []
+exit=0
+04:39:34
+
+[판정] 답 90000 · 센·옅음 어긋남 0 · 오타 0 → PASS
+
+[대조 — 같은 low.js 를 v21 answer.js d7e18ea2 로 돌린 결과]
+답 90000 센·옅음 어긋남 61 오타 1305
+→ v21: 센·옅음 어긋남 61 · 오타 1305 → v22 d7d0dd20: 어긋남 0 · 오타 0 (수정 확인)

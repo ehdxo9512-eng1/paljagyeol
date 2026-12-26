@@ -1,0 +1,13 @@
+{
+ "name": "s23_baby_19800_wait_v22",
+ "jobset": "23",
+ "iid": "s12",
+ "topic": "baby",
+ "tier": "19800",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "verdict": "PASS",
+ "stdout": "합격 s23_baby_19800_wait_v22.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [7, 8, 9, 10, 11, 17, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": ""
+}

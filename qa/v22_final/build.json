@@ -1,0 +1,35 @@
+{
+ "base": {
+  "file": "topic_maker_v2.v21.html",
+  "md5": "6248aa736327f732f6afa370828951f7",
+  "size": 8254836
+ },
+ "answer": {
+  "md5": "d7d0dd20e8d8d2ee1bb019a519d386ef",
+  "size": 279128,
+  "lines": 564
+ },
+ "block": {
+  "a0_char": 6823520,
+  "a1_char": 6952753,
+  "old_bytes": 279144,
+  "new_bytes": 279243,
+  "old_lines": 566,
+  "new_lines": 566
+ },
+ "dst": {
+  "file": "topic_maker_v2.v22.html",
+  "md5": "2d7b0c1e8376f42cdbbaa7a5efdd6a51",
+  "size": 8254935
+ },
+ "outside_block": {
+  "prefix_bytes_equal": true,
+  "suffix_bytes_equal": true,
+  "outside_lines_changed": 0,
+  "diff_changed_lines_total": 10
+ },
+ "checks": {
+  "old_marker_d7e18ea2_left": 0,
+  "new_marker_d7d0dd20": 1
+ }
+}

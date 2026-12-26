@@ -1,0 +1,42 @@
+{
+ "name": "s23_baby_19800_wait_v22",
+ "jobset": "23",
+ "iid": "s12",
+ "topic": "baby",
+ "tier": "19800",
+ "person": "한예린",
+ "sentence": "임신 준비 중인데 뭐부터 해야 할까요",
+ "status_label": "자연스럽게 기다리고 있어요",
+ "week": null,
+ "state": "wait",
+ "questions": [
+  "임신 준비 중인데 뭐부터 해야 할까요",
+  "마음 편히 기다리려면 어떻게 할까요?",
+  "두 사람이 함께할 일은 무엇일까요?"
+ ],
+ "sex": "f",
+ "age": 31,
+ "partner": null,
+ "asks": 3,
+ "html": "/workspace/work/paljagyeol/v22-final-2026-12-27/build/topic_maker_v2.v22.html",
+ "ok": true,
+ "pages": 41,
+ "expected": 41,
+ "dom_pages": 41,
+ "secs": 10.7,
+ "over": [],
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "page_errors": [],
+ "console_errors": [],
+ "trimmed": null,
+ "graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "q_in_pdf": {
+  "임신 준비 중인데 뭐부터 해야 할까요": true,
+  "마음 편히 기다리려면 어떻게 할까요?": true,
+  "두 사람이 함께할 일은 무엇일까요?": true
+ },
+ "src_v21_rec": "s23_baby_19800_wait_v21"
+}

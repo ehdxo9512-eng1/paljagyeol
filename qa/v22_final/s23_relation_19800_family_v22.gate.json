@@ -1,0 +1,13 @@
+{
+ "name": "s23_relation_19800_family_v22",
+ "jobset": "23",
+ "iid": "s20",
+ "topic": "relation",
+ "tier": "19800",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "verdict": "PASS",
+ "stdout": "합격 s23_relation_19800_family_v22.pdf 38쪽 0건 (글자를 못 읽는 그림 쪽 [14, 32]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": ""
+}

@@ -1,0 +1,60 @@
+=== v21_vs_v22.diff — topic_maker_v2.v21.html (6248aa736327f732f6afa370828951f7) → topic_maker_v2.v22.html (2d7b0c1e8376f42cdbbaa7a5efdd6a51) · 8,254,935B ===
+
+[증명] answer.js 블록 밖 0바이트 변경
+- 블록 앞 prefix 7,843,773B: v21 == v22 (바이트 동일) · sha256 b2ce0ecde76c5529c05313c7d4928150e9009f899f28b665d3c0bf8f32da906c
+- 블록 뒤 suffix 131,919B: v21 == v22 (바이트 동일) · sha256 fe93cfe3c94334e2ad6d236a93170cbc35f3370f4964deb02e36da42a6e021e2
+- 파일 전체 라인 diff: 변경 10줄 — 전부 answer.js 블록 안 (블록 밖 0줄)
+- 블록: v21 566줄 279,144B (헤더 md5 d7e18ea2) → v22 566줄 279,243B (헤더 md5 d7d0dd20) — 블록 통째 교체
+- 블록 본문 = inputs/answer.js 바이트 그대로 (md5 d7d0dd20e8d8d2ee1bb019a519d386ef) · 헤더 줄만 v22 표기
+
+[1] answer.js 블록 diff (n=0 · 줄당 340자까지)
+--- answer.js block v21 (d7e18ea2)
+
++++ answer.js block v22 (d7d0dd20)
+
+@@ -1 +1 @@
+
+-/* ===== deep_v25/answer.js (클로드 2026-12-27 03:28 KST v21 · md5 d7e18ea277ae8489762e8306f0c742db) ===== */
++/* ===== deep_v25/answer.js (클로드 2026-12-27 04:34 KST v22 · md5 d7d0dd20e8d8d2ee1bb019a519d386ef) ===== */
+@@ -98 +98 @@
+
+-  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=L[same]||r.dom,x=T[k][g],lead=SX.test(o.ask)?'성별은 사주로 알 수 없어요':x[0],
++  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=(L=L.filter(function(x,i){return i===0||x!==r.low}))[same]||r.dom,x=T[k][g],lead=SX.test(o.ask)?'성별은 사주로 알 수 없어요':x[0],
+@@ -128 +128 @@
+
+- 해고:Q(`분한 마음보다 받을 것부터 챙겨요|지는 것이 싫어서 바로 따지거나 아무 말 없이 짐을 싸요. 며칠 뒤에야 물어볼 것이 떠올라요.|나가게 된 이유과 날짜를 글로 받아 둬요. 받을 돈과 서류를 적어 하나씩 확인해요.|같은 일을 겪은 사람에게 전화하기|홧김에 그 자리에서 이름 적기
++ 해고:Q(`분한 마음보다 받을 것부터 챙겨요|지는 것이 싫어서 바로 따지거나 아무 말 없이 짐을 싸요. 며칠 뒤에야 물어볼 것이 떠올라요.|나가게 된 이유와 날짜를 글로 받아 둬요. 받을 돈과 서류를 적어 하나씩 확인해요.|같은 일을 겪은 사람에게 전화하기|홧김에 그 자리에서 이름 적기
+@@ -233 +233 @@
+
+-  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=L[same]||r.dom,x=T[k][g],lead=x[0],seen=r.G[g]>0?'겉에 드러난':r.hid[g]?'땅 글자 속에 숨은':'옅게 있는';
++  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=(L=L.filter(function(x,i){return i===0||x!==r.low}))[same]||r.dom,x=T[k][g],lead=x[0],seen=r.G[g]>0?'겉에 드러난':r.hid[g]?'땅 글자 속에 숨은':'옅게 있는';
+@@ -401 +401 @@
+
+- 식상이 센 사주는 분위기를 살리느라 힘을 많이 써요. 사람을 만나고 온 날 혼자 있으면 갑자기 지치는 이유가에요.
++ 식상이 센 사주는 분위기를 살리느라 힘을 많이 써요. 사람을 만나고 온 날 혼자 있으면 갑자기 지치는 이유예요.
+
+[2] answer.js 자체 diff (d7e18ea2 → d7d0dd20 · 4줄 변경)
+--- d7e18ea2
+
++++ d7d0dd20
+
+@@ -97 +97 @@
+
+-  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=L[same]||r.dom,x=T[k][g],lead=SX.test(o.ask)?'성별은 사주로 알 수 없어요':x[0],
++  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=(L=L.filter(function(x,i){return i===0||x!==r.low}))[same]||r.dom,x=T[k][g],lead=SX.test(o.ask)?'성별은 사주로 알 수 없어요':x[0],
+@@ -127 +127 @@
+
+- 해고:Q(`분한 마음보다 받을 것부터 챙겨요|지는 것이 싫어서 바로 따지거나 아무 말 없이 짐을 싸요. 며칠 뒤에야 물어볼 것이 떠올라요.|나가게 된 이유과 날짜를 글로 받아 둬요. 받을 돈과 서류를 적어 하나씩 확인해요.|같은 일을 겪은 사람에게 전화하기|홧김에 그 자리에서 이름 적기
++ 해고:Q(`분한 마음보다 받을 것부터 챙겨요|지는 것이 싫어서 바로 따지거나 아무 말 없이 짐을 싸요. 며칠 뒤에야 물어볼 것이 떠올라요.|나가게 된 이유와 날짜를 글로 받아 둬요. 받을 돈과 서류를 적어 하나씩 확인해요.|같은 일을 겪은 사람에게 전화하기|홧김에 그 자리에서 이름 적기
+@@ -232 +232 @@
+
+-  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=L[same]||r.dom,x=T[k][g],lead=x[0],seen=r.G[g]>0?'겉에 드러난':r.hid[g]?'땅 글자 속에 숨은':'옅게 있는';
++  var L=h.uniq([r.dom].concat(r.list.map(function(l){return D.GRP[l.g]}),GR.filter(function(x){return r.hid[x]}),GR)),g=(L=L.filter(function(x,i){return i===0||x!==r.low}))[same]||r.dom,x=T[k][g],lead=x[0],seen=r.G[g]>0?'겉에 드러난':r.hid[g]?'땅 글자 속에 숨은':'옅게 있는';
+@@ -400 +400 @@
+
+- 식상이 센 사주는 분위기를 살리느라 힘을 많이 써요. 사람을 만나고 온 날 혼자 있으면 갑자기 지치는 이유가에요.
++ 식상이 센 사주는 분위기를 살리느라 힘을 많이 써요. 사람을 만나고 온 날 혼자 있으면 갑자기 지치는 이유예요.
+
+[3] 변경 요지
+- answer.js 안에서 옅은 기운(low)을 센 기운 후보 목록에서 뺀다: `g=L[same]||r.dom` → `g=(L=L.filter(function(x,i){return i===0||x!==r.low}))[same]||r.dom`
+- 그 밖의 3줄: 「이유가에요」류 조사 오타 수정(조사 결합)

@@ -1,0 +1,42 @@
+{
+ "name": "s23_relation_19800_family_v22",
+ "jobset": "23",
+ "iid": "s20",
+ "topic": "relation",
+ "tier": "19800",
+ "person": "한예린",
+ "sentence": "시댁이랑 충돌이 심해요",
+ "status_label": "가족 사이가 고민이에요",
+ "week": null,
+ "state": "wait",
+ "questions": [
+  "시댁이랑 충돌이 심해요",
+  "도와줄 사람은 언제 나타날까요",
+  "가족에게 서운한 마음은 어떻게 말할까요?"
+ ],
+ "sex": "f",
+ "age": 31,
+ "partner": null,
+ "asks": 3,
+ "html": "/workspace/work/paljagyeol/v22-final-2026-12-27/build/topic_maker_v2.v22.html",
+ "ok": true,
+ "pages": 38,
+ "expected": 38,
+ "dom_pages": 38,
+ "secs": 10.5,
+ "over": [],
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "page_errors": [],
+ "console_errors": [],
+ "trimmed": null,
+ "graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "q_in_pdf": {
+  "시댁이랑 충돌이 심해요": true,
+  "도와줄 사람은 언제 나타날까요": true,
+  "가족에게 서운한 마음은 어떻게 말할까요?": true
+ },
+ "src_v21_rec": "s23_relation_19800_family_v21"
+}

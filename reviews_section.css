@@ -1,0 +1,210 @@
+/* ==========================================================================
+   팔자결 실제 후기 — reviews_section.css (v1.1 · 2026-12-26 · 20:06 클로드·뮤즈 검수 반영)
+   - 기존 index.html 의 밤하늘 네이비(#070a14·#0d1324)와 금빛(#f4cd88·#e5bf87) 위에
+     yongyong.ai 리뷰 UI 를 팔자결 톤(#f0cf7a / #d8b464)으로 다시 그렸습니다.
+   - 모든 선택자는 .rv-* / #rv* 로만 시작합니다. 기존 스타일을 덮지 않습니다.
+   - 글꼴: 제목 Hahmlet(사이트 .sec-h 와 동일) → 없으면 PjGowun, 본문 Pretendard → PjRound.
+   ========================================================================== */
+
+.rv-sec{
+  --rv-gold:#f0cf7a;        /* 밝은 금빛 — 별점·숫자 */
+  --rv-gold2:#d8b464;       /* 깊은 금빛 — 테두리·배지 */
+  --rv-gold3:#f4cd88;       /* 사이트 --gold 와 같은 금빛 */
+  --rv-ink:#f7ece4;
+  --rv-sub:#c9b8ae;
+  --rv-mut:#9a8c86;
+  --rv-line:#e5bf8733;
+  position:relative;
+  font-family:"Pretendard Variable",Pretendard,"PjRound","Gothic A1","Noto Sans KR",sans-serif;
+  color:var(--rv-ink);
+  text-align:center;
+}
+.rv-sec [hidden],#rvSheet [hidden]{display:none!important}
+.rv-sec *,#rvSheet *{box-sizing:border-box}
+
+/* ---------- 제목 ---------- */
+.rv-h{
+  margin:0 0 2px;text-align:center;
+  font:700 24px/1.3 "Hahmlet","PjGowun","Noto Serif KR",serif;
+  color:#fff8f0;text-wrap:balance;
+}
+
+/* ---------- 상단 요약 : (5개 이상) ★ 4.7 평균 별점 (12개) · (1~4개) 후기 N개 · 실제 구매하신 분들의 후기예요. ---------- */
+.rv-top{margin:0}
+.rv-sum{display:inline-flex;align-items:baseline;gap:5px;margin:4px 0 0;padding:0;line-height:1.15}
+.rv-sum-only{font-size:13px;font-weight:700;color:var(--rv-sub)}
+.rv-sum-only b{color:var(--rv-gold);font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
+.rv-sum-star{font-size:17px;line-height:1;color:var(--rv-gold)}
+.rv-sum-avg{
+  font:800 26px/1.1 "PjRound","Pretendard Variable",Pretendard,sans-serif;
+  color:var(--rv-gold);letter-spacing:-.01em;font-variant-numeric:tabular-nums;
+}
+.rv-sum-label{font-size:12px;font-weight:700;color:var(--rv-sub)}
+.rv-sum-count{font-size:12.5px;color:var(--rv-mut);font-variant-numeric:tabular-nums}
+.rv-lead{margin:6px 0 0;font-size:13px;line-height:1.5;color:var(--rv-sub);text-wrap:balance}
+
+/* ---------- 작성하기 버튼 (0건 화면 · 1건 이상 상·하단 공통) ---------- */
+.rv-actions{margin:12px 0 0;text-align:center}
+.rv-actions-top{margin:12px 0 0}
+.rv-actions-bot{margin:12px 0 2px}
+
+/* ---------- 페이지네이션 < 1 / N > (pages > 1 일 때만 표시 — JS가 hidden 해제) ---------- */
+.rv-pager{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px 0 12px}
+.rv-pgbtn{
+  width:34px;height:34px;padding:0;border-radius:50%;
+  border:1px solid #e5bf8759;background:#0f1730;color:var(--rv-gold);
+  font-size:19px;line-height:1;display:grid;place-items:center;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:opacity .15s,border-color .15s;
+}
+.rv-pgbtn:disabled{opacity:.28;cursor:default}
+.rv-pgno{min-width:52px;font-size:13px;letter-spacing:.02em;color:var(--rv-sub);font-variant-numeric:tabular-nums}
+
+/* ---------- 후기 카드 ---------- */
+.rv-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:left}
+.rv-card{
+  border:1px solid var(--rv-line);border-radius:16px;
+  background:linear-gradient(180deg,#111a33 0%,#0b1224 100%);
+  padding:14px 15px 15px;box-shadow:inset 0 1px 0 #ffffff0f;
+}
+.rv-head{display:flex;align-items:flex-start;gap:11px}
+/* 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타 제거, 깔끔한 금빛 별로 통일 */
+.rv-ava{
+  width:44px;height:44px;flex:none;border-radius:50%;overflow:hidden;
+  display:grid;place-items:center;font-size:18px;line-height:1;color:var(--rv-gold);
+  background:radial-gradient(circle at 50% 32%,#1d2c52 0%,#0a1122 74%);
+  border:1px solid #e5bf8780;box-shadow:0 0 0 3px #e5bf8712,inset 0 1px 0 #ffffff1f;
+}
+.rv-who{flex:1;min-width:0}
+.rv-name{margin:1px 0 0;font-size:15px;font-weight:800;line-height:1.3;color:#fff8f0;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rv-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.rv-chip{
+  display:inline-flex;align-items:center;font-size:11px;font-weight:700;line-height:1.3;
+  padding:3px 8px;border-radius:999px;white-space:nowrap;
+}
+.rv-chip.topic{color:var(--rv-gold3);border:1px solid #e5bf8744;background:#e5bf8710}
+.rv-rate{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;padding-top:1px}
+.rv-score{display:inline-flex;align-items:center;gap:3px;font-size:13.5px;font-weight:800;color:var(--rv-gold);font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif;letter-spacing:.01em}
+.rv-score .rv-st{font-style:normal;font-size:13px;line-height:1}
+.rv-date{font-size:11.5px;color:var(--rv-mut);letter-spacing:.01em;font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif}
+.rv-text{
+  margin:11px 0 0;font-size:14px;line-height:1.66;color:#efe2d9;
+  word-break:keep-all;overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
+}
+
+/* ---------- 0건 : 첫 번째 후기를 남겨 주세요 (20:06 검수 — 컴팩트, 콘텐츠 높이만큼만) ---------- */
+.rv-empty{
+  margin:10px 0 0;padding:14px 14px 15px;text-align:center;
+  border:1px dashed #d8b46473;border-radius:16px;
+  background:radial-gradient(120% 110% at 50% 0%,#141d3a 0%,#0b1224 72%);
+}
+.rv-empty-ic{display:block;font-size:14px;line-height:1;color:var(--rv-gold)}
+.rv-empty-t{margin:5px 0 0;font:700 16px/1.35 "Hahmlet","PjGowun","Noto Serif KR",serif;color:#fff8f0}
+.rv-empty-s{margin:4px 0 0;font-size:12px;line-height:1.5;color:var(--rv-sub)}
+.rv-write{
+  margin-top:10px;min-height:44px;padding:0 20px;
+  border:1px solid #f0cf7ab3;border-radius:12px;
+  background:linear-gradient(180deg,#1e2a4e 0%,#131c38 100%);
+  color:var(--rv-gold);font-size:14px;font-weight:700;cursor:pointer;
+  box-shadow:inset 0 1px 0 #ffffff1a; -webkit-tap-highlight-color:transparent;
+}
+.rv-write:active{background:#0f1730}
+.rv-write-sm{min-height:42px;margin-top:0;padding:0 18px;font-size:13.5px;border-radius:12px}
+
+/* ==========================================================================
+   후기 작성 바텀시트 (#rvSheet) — index.html 의 #loginSheet 패턴과 같은 모양
+   ========================================================================== */
+body.rv-lock{overflow:hidden}
+body:has(#rvSheet:not([hidden])) #pjTabbar{display:none}
+
+#rvSheet{
+  position:fixed;inset:0;z-index:80;color-scheme:dark;
+  font-family:"Pretendard Variable",Pretendard,"PjRound","Gothic A1","Noto Sans KR",sans-serif;
+  color:var(--rv-ink, #f7ece4);
+  --rv-gold:#f0cf7a;--rv-gold2:#d8b464;--rv-line:#e5bf8733;
+}
+.rv-dim{position:absolute;inset:0;background:#02040bd9;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.rv-panel{
+  position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:480px;
+  max-height:94dvh;overflow-y:auto;
+  padding:12px 20px calc(22px + env(safe-area-inset-bottom));
+  border:1px solid #e5bf8740;border-bottom:0;border-radius:22px 22px 0 0;
+  background:linear-gradient(180deg,#131c38 0%,#0a1124 100%);
+  box-shadow:0 -18px 46px #000a;
+}
+.rv-handle{width:38px;height:4px;border-radius:99px;background:#ffffff33;margin:0 auto 10px}
+.rv-x{
+  position:absolute;top:12px;right:14px;width:36px;height:36px;padding:0;border-radius:50%;
+  border:1px solid #ffffff26;background:#0c1428;color:#e6d9d0;font-size:20px;line-height:1;cursor:pointer;
+}
+.rv-eyebrow{margin:6px 0 0;text-align:center;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--rv-gold3,#f4cd88)}
+.rv-sh{margin:5px 0 0;text-align:center;font:700 21px/1.3 "Hahmlet","PjGowun","Noto Serif KR",serif;color:#fff8f0}
+.rv-ss{margin:7px 0 16px;text-align:center;font-size:12.5px;line-height:1.55;color:var(--rv-sub,#c9b8ae)}
+
+.rv-f{margin:0 0 13px;text-align:left;border:0;padding:0;min-width:0}
+.rv-lb{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px;padding:0;font-size:13px;font-weight:700;color:#e8dcd3}
+.rv-opt{font-size:11px;font-weight:400;color:var(--rv-mut,#9a8c86)}
+.rv-len{font-size:11.5px;font-weight:400;color:var(--rv-mut,#9a8c86);font-variant-numeric:tabular-nums}
+.rv-in{
+  display:block;width:100%;min-height:48px;padding:11px 13px;
+  border:1px solid #ffffff2b;border-radius:12px;background:#070a1480;color:#fff8f0;font-size:15.5px;line-height:1.4;
+}
+.rv-in::placeholder{color:#ffffff55}
+.rv-in:focus,.rv-in:focus-visible{outline:none;border-color:var(--rv-gold);box-shadow:inset 0 0 0 1px var(--rv-gold)}
+.rv-ta{min-height:104px;resize:vertical}
+.rv-in[aria-invalid="true"]{border-color:#ff8c9b;box-shadow:inset 0 0 0 1px #ff8c9b}
+.rv-hint{margin:5px 0 0;font-size:11.5px;line-height:1.45;color:var(--rv-mut,#9a8c86)}
+
+/* 별점 — 5칸 같은 폭 */
+.rv-stars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.rv-star{
+  min-height:50px;padding:0;border:1px solid #ffffff26;border-radius:12px;background:#0c1428;
+  color:#ffffff2e;font-size:24px;line-height:1;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.rv-star.on{color:var(--rv-gold);border-color:#f0cf7a66;background:#f0cf7a12}
+.rv-star[aria-checked="true"]{border-color:var(--rv-gold);box-shadow:inset 0 0 0 1px var(--rv-gold)}
+
+.rv-consent{display:flex;align-items:center;gap:9px;min-height:44px;margin:2px 0 0;padding:6px 0;font-size:13px;line-height:1.5;color:#e6d9d0;text-align:left;cursor:pointer}
+.rv-consent input{
+  -webkit-appearance:none;appearance:none;position:relative;width:22px;height:22px;flex:none;margin:0;
+  border:1px solid #e5bf8799;border-radius:6px;background:#0c1428;cursor:pointer;
+}
+.rv-consent input:checked{background:var(--rv-gold,#f0cf7a);border-color:var(--rv-gold,#f0cf7a)}
+.rv-consent input:checked::after{
+  content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;
+  border:solid #1c1402;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);
+}
+.rv-consent input:focus-visible{outline:2px solid var(--rv-gold,#f0cf7a);outline-offset:2px}
+.rv-consent input[aria-invalid="true"]{border-color:#ff8c9b}
+
+.rv-err{margin:5px 0 0;text-align:left;font-size:12px;line-height:1.45;color:#ff9aa6}
+.rv-err-form{margin:2px 0 0;text-align:center}
+.rv-consent+.rv-err{margin-top:5px}
+
+.rv-submit{
+  display:block;width:100%;min-height:52px;margin-top:16px;padding:0 16px;border-radius:14px;cursor:pointer;
+  border:1px solid #f0cf7ab3;color:#1c1402;font-size:16px;font-weight:800;
+  background:linear-gradient(180deg,#f7dd95 0%,#dfb968 100%);
+  box-shadow:0 8px 20px #0008,inset 0 1px 0 #ffffff80;
+  -webkit-tap-highlight-color:transparent;
+}
+.rv-submit:disabled{opacity:.6;cursor:default}
+/* 조건 미충족(비활성 톤) — 눌러도 막지 않고 어느 칸이 빠졌는지 인라인 오류를 보여 준다 */
+.rv-submit.is-off{opacity:.42;filter:saturate(.3);box-shadow:none;border-color:#f0cf7a4d}
+.rv-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* 접수 완료 */
+.rv-done{padding:16px 0 4px;text-align:center}
+.rv-done-ic{
+  width:52px;height:52px;margin:0 auto;border-radius:50%;display:grid;place-items:center;
+  border:1px solid #f0cf7a99;background:#f0cf7a14;color:var(--rv-gold,#f0cf7a);font-size:24px;line-height:1;
+}
+.rv-done-t{margin:14px 0 0;font-size:15.5px;line-height:1.5;color:#fff8f0;font-weight:700}
+
+@media (min-width:640px){
+  .rv-h{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv-sec *,#rvSheet *{transition:none!important;animation:none!important}
+}

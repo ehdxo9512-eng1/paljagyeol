@@ -2588,7 +2588,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 </style>
 <style id="prspace">#lock #prcards .pc>ul>li,#lock #prcards .pc>b,#lock #prcards .pc .pcwhy{letter-spacing:0!important;word-spacing:.05em!important}</style>
 <style id="xwnote">#xwn{margin:8px 2px 0;font-size:13.5px;line-height:1.55;color:#a9e6c6;text-align:left;word-break:keep-all}#xwn:empty{display:none}#xwn.out{color:#ffc3bb}#xwn.soft{color:#f4cd88}</style>
-<style>/* fix116 */.hmed{margin:10px auto 14px;font-size:13.5px;line-height:1.6;color:#e6d9d0;text-align:center;word-break:keep-all}#sample .samp-grid figure .samp-ex,#sample .samp-grid figure figcaption .samp-ex{display:none!important}</style><link rel="stylesheet" href="mongsil_library.css?v=20270102b"></head><body>
+<style>/* fix116 */.hmed{margin:10px auto 14px;font-size:13.5px;line-height:1.6;color:#e6d9d0;text-align:center;word-break:keep-all}#sample .samp-grid figure .samp-ex,#sample .samp-grid figure figcaption .samp-ex{display:none!important}</style><link rel="stylesheet" href="mongsil_library.css?v=20270102b"><link rel="stylesheet" href="reviews_section.css?v=20261226a"></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
 <div class="gate-bg-on" aria-hidden="true"></div>
@@ -2674,6 +2674,58 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 <li><span class="bnum">3</span><h3>주제별 풀이</h3><p>연애·결혼, 일·이직, 재물·돈길, 인연·귀인, <span class="nw">임신·아기</span> 각 주제에 맞춰 타고난 결, 흐름, 시기와 할 일·미룰 일을 이어서 풀어요. 점수나 단정 대신 결로 말해요.</p></li>
 </ol>
 </section>
+<!-- ==========================================================================
+  팔자결 실제 후기 — reviews_section.html (v1.1 · 2026-12-26 · 20:06 클로드·뮤즈 검수 반영)
+  삽입 위치: index.html 의 id="basis" 섹션 바로 뒤, foot 푸터 앞.
+             (시트 #rvSheet 는 body 끝 직전)
+  함께 넣는 파일: reviews_section.css · reviews_section.js
+  원칙: 가짜 후기 0 · 실제 구매자만 · 0건이면 "첫 번째 후기를 남겨 주세요"
+  20:06 검수: 일주 배지·띠 아바타 제거 · 평균 별점은 5개 이상일 때만 · 0건 화면 컴팩트 ·
+              제목 1줄("후기" + "실제 구매하신 분들의 후기예요.") · 작성하기 버튼 상·하단 ·
+              페이지 버튼은 2쪽 이상일 때만 · placeholder "예: 홍길동"
+  ========================================================================== -->
+
+<!-- ─────────── 실제 구매 후기 섹션 ─────────── -->
+<section class="sec rv-sec" id="reviews" aria-labelledby="rvTitle" hidden>
+  <h2 class="rv-h" id="rvTitle">후기</h2>
+
+  <div class="rv-top">
+    <p class="rv-sum" id="rvSummary" hidden>
+      <span class="rv-sum-star" aria-hidden="true">★</span>
+      <b class="rv-sum-avg" id="rvAvg">0.0</b>
+      <span class="rv-sum-label">평균 별점</span>
+      <span class="rv-sum-count" id="rvCount">(0개)</span>
+    </p>
+    <p class="rv-sum rv-sum-only" id="rvSumOnly" hidden>후기 <b id="rvSumOnlyN">0</b>개</p>
+    <p class="rv-lead">실제 구매하신 분들의 후기예요.</p>
+  </div>
+
+  <!-- 후기 1건 이상 -->
+  <div class="rv-has" id="rvHas" hidden>
+    <div class="rv-actions rv-actions-top">
+      <button type="button" class="rv-write rv-write-sm" id="rvWriteBtnTop">후기 작성하기</button>
+    </div>
+    <nav class="rv-pager" id="rvPager" aria-label="후기 페이지" hidden>
+      <button type="button" class="rv-pgbtn" id="rvPrev" aria-label="이전 페이지">‹</button>
+      <span class="rv-pgno" id="rvPgno" aria-live="polite">1 / 1</span>
+      <button type="button" class="rv-pgbtn" id="rvNext" aria-label="다음 페이지">›</button>
+    </nav>
+    <ol class="rv-list" id="rvList"></ol>
+    <div class="rv-actions rv-actions-bot">
+      <button type="button" class="rv-write rv-write-sm" id="rvWriteBtnBottom">후기 작성하기</button>
+    </div>
+  </div>
+
+  <!-- 0건 -->
+  <div class="rv-empty" id="rvEmpty" hidden>
+    <span class="rv-empty-ic" aria-hidden="true">✦</span>
+    <p class="rv-empty-t">첫 번째 후기를 남겨 주세요</p>
+    <p class="rv-empty-s">결제하신 풀이 번호가 있으면 후기를 남길 수 있어요.<br>확인 후 사이트에 게시돼요.</p>
+    <button type="button" class="rv-write" id="rvWriteBtn">후기 작성하기</button>
+  </div>
+</section>
+
+
 <footer class="sec foot">
 <p class="flang" hidden>한국어 · English · 日本語</p>
 <div class="foot-brand">팔자결<span>여덟 글자로 그대의 '때'를 짚어 드려요</span></div>
@@ -7568,6 +7620,7 @@ if(typeof module!=='undefined')module.exports=WARM;
 
 <div id="pjToast" role="status" aria-live="polite"></div>
 <script src="mongsil_library.js?v=20270102c" defer></script>
+<script src="reviews_section.js?v=20261226a" defer></script>
 <!-- PjMongsil overlay end -->
 <script id="evjs">
 (function(){
@@ -7662,4 +7715,73 @@ if(typeof module!=='undefined')module.exports=WARM;
   },true);
  }catch(e){}
 })();
-</script></body></html>
+</script>
+<!-- ─────────── 후기 작성 바텀시트 ─────────── -->
+<div id="rvSheet" hidden role="dialog" aria-modal="true" aria-labelledby="rvSheetTitle">
+  <div class="rv-dim" id="rvDim"></div>
+  <div class="rv-panel" role="document">
+    <div class="rv-handle" aria-hidden="true"></div>
+    <button type="button" class="rv-x" id="rvClose" aria-label="닫기">×</button>
+
+    <form id="rvForm" novalidate>
+      <p class="rv-eyebrow">실제 구매 후기</p>
+      <h3 class="rv-sh" id="rvSheetTitle">후기 남기기</h3>
+      <p class="rv-ss">결제하신 풀이 한 건에 후기 한 개를 남길 수 있어요.<br>확인 후 사이트에 게시돼요.</p>
+
+      <div class="rv-f">
+        <label class="rv-lb" for="rvCode"><span>풀이 번호 (8자리)</span></label>
+        <input class="rv-in" id="rvCode" name="orderCode" type="text" inputmode="latin" autocomplete="off"
+               autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="예: ABCD2345"
+               aria-describedby="rvErrCode">
+        <p class="rv-err" id="rvErrCode" hidden></p>
+      </div>
+
+      <div class="rv-f">
+        <label class="rv-lb" for="rvNick"><span>표시할 이름</span><span class="rv-opt">선택</span></label>
+        <input class="rv-in" id="rvNick" name="nickname" type="text" maxlength="10" autocomplete="off"
+               placeholder="예: 홍길동">
+        <p class="rv-hint">가운데 글자를 가려서 보여요. (홍길동 → 홍*동 님) · 비우면 익명 님으로 보여요.</p>
+      </div>
+
+      <fieldset class="rv-f">
+        <legend class="rv-lb"><span>별점</span></legend>
+        <div class="rv-stars" id="rvStars" role="radiogroup" aria-label="별점" aria-describedby="rvErrRating">
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="1" aria-label="1점">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="2" aria-label="2점">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="3" aria-label="3점">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="4" aria-label="4점">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="5" aria-label="5점">★</button>
+        </div>
+        <p class="rv-err" id="rvErrRating" hidden></p>
+      </fieldset>
+
+      <div class="rv-f">
+        <label class="rv-lb" for="rvText"><span>후기</span><span class="rv-len" id="rvLen">0 / 300</span></label>
+        <textarea class="rv-in rv-ta" id="rvText" name="body" rows="4" maxlength="300"
+                  placeholder="받아 보신 느낌을 10자 이상 편하게 적어 주세요"
+                  aria-describedby="rvErrBody"></textarea>
+        <p class="rv-err" id="rvErrBody" hidden></p>
+      </div>
+
+      <label class="rv-consent" for="rvConsent">
+        <input type="checkbox" id="rvConsent">
+        <span>이 후기를 팔자결 사이트에 공개하는 데 동의해요.</span>
+      </label>
+      <p class="rv-err" id="rvErrConsent" hidden></p>
+
+      <p class="rv-err rv-err-form" id="rvErrForm" role="alert" hidden></p>
+      <button type="submit" class="rv-submit is-off" id="rvSubmit" data-ready="0">후기 등록하기</button>
+
+      <!-- 봇 허니팟(사람에게는 보이지 않음) -->
+      <input class="rv-hp" type="text" id="rvHp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </form>
+
+    <div class="rv-done" id="rvDone" hidden>
+      <div class="rv-done-ic" aria-hidden="true">✓</div>
+      <p class="rv-done-t" id="rvDoneT" role="status">후기를 받았어요. 확인 후 게시돼요.</p>
+      <button type="button" class="rv-submit" id="rvDoneClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+</body></html>

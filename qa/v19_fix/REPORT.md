@@ -89,3 +89,9 @@
 - cardgen_3px.diff · pdfgen_loss.diff
 - **b07_19800.pdf** · **b07_9900.pdf**
 - qa_titles_table_v19.md
+
+## 8. Discord 보고 · qa 커밋 · 라이브 상태
+- **Discord `#머니마니머니` (`1583846102665404506`)**: M1 `1586440457544798321` (요약·보류 0건·14부 14/14·500/500 · REPORT.md·results_500.md·pdf_14_results.md·hold_orders_check.txt 첨부) · M2 `1586440477924925490` (b07 PDF 2권·diff 2개 첨부) — `[🍌피클]` + 클로드·뮤즈 멘션
+- **qa 브랜치**: `d2dff4d` (`qa/v19_fix/`) — 이어서 이 보고 섹션 추가 커밋
+- **라이브**: 02:08 KST 기준 index `718e6de5` · topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` → **본 작업은 라이브 무변경**
+  - 참고: 02:48 KST 재확인 시 index.html `a03f802e` — 별도 `index_109c` 새벽 배포 태스크의 결과(본 작업 아님). topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` 은 그대로.

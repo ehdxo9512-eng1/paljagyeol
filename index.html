@@ -2588,7 +2588,7 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 </style>
 <style id="prspace">#lock #prcards .pc>ul>li,#lock #prcards .pc>b,#lock #prcards .pc .pcwhy{letter-spacing:0!important;word-spacing:.05em!important}</style>
 <style id="xwnote">#xwn{margin:8px 2px 0;font-size:13.5px;line-height:1.55;color:#a9e6c6;text-align:left;word-break:keep-all}#xwn:empty{display:none}#xwn.out{color:#ffc3bb}#xwn.soft{color:#f4cd88}</style>
-<style>/* fix116 */.hmed{margin:10px auto 14px;font-size:13.5px;line-height:1.6;color:#e6d9d0;text-align:center;word-break:keep-all}#sample .samp-grid figure .samp-ex,#sample .samp-grid figure figcaption .samp-ex{display:none!important}</style><link rel="stylesheet" href="mongsil_library.css"></head><body>
+<style>/* fix116 */.hmed{margin:10px auto 14px;font-size:13.5px;line-height:1.6;color:#e6d9d0;text-align:center;word-break:keep-all}#sample .samp-grid figure .samp-ex,#sample .samp-grid figure figcaption .samp-ex{display:none!important}</style><link rel="stylesheet" href="mongsil_library.css?v=20261226b"></head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
 <div class="gate-bg-on" aria-hidden="true"></div>
@@ -7360,6 +7360,7 @@ if(typeof module!=='undefined')module.exports=WARM;
     <button type="button" class="pj-kakao sm" id="pjLibLoginBtn"><svg aria-hidden="true"><use href="#pj-ic-kakao"/></svg>카카오 시작</button>
   </div>
   <p class="pj-keep" id="pjKeepNote">비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.</p>
+  <p class="pj-keep" id="pjLocalNote" hidden>이 기기에서 본 풀이만 보여요.</p>
 
   <div class="pj-chips" id="pjLibChips" role="group" aria-label="보관함 필터">
     <button type="button" data-pjfilter="all" aria-pressed="true">전체 0</button>
@@ -7408,7 +7409,7 @@ if(typeof module!=='undefined')module.exports=WARM;
     <span class="pj-who" id="pjMyWho">로그인 전</span>
   </header>
   <h1 class="pj-h1">마이</h1>
-  <p class="pj-sub">내 계정과 이용 안내를 확인해요</p>
+  <p class="pj-sub" id="pjMySub">내 계정과 이용 안내를 확인해요</p>
 
   <div class="pj-mycard" id="pjMyGuest">
     <div class="pj-avatar" aria-hidden="true"><img src="assets/mongsil/cloud_dosa_transparent.png" alt=""></div>
@@ -7416,6 +7417,12 @@ if(typeof module!=='undefined')module.exports=WARM;
     <span>카카오로 로그인하면 무료 풀이부터 PDF까지 한곳에 모여요.</span>
     <p class="pj-keep" style="text-align:left">비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.</p>
     <button type="button" class="pj-kakao block" id="pjMyLoginBtn"><svg aria-hidden="true"><use href="#pj-ic-kakao"/></svg>카카오로 로그인</button>
+  </div>
+
+  <div class="pj-mycard" id="pjMyLocal" hidden>
+    <div class="pj-avatar" aria-hidden="true"><img src="assets/mongsil/cloud_dosa_transparent.png" alt=""></div>
+    <strong>이 기기에서 본 풀이만 모여요</strong>
+    <span>로그인 없이도 무료 풀이와 결제는 지금처럼 이용할 수 있어요.</span>
   </div>
 
   <div class="pj-mycard" id="pjMyUser" hidden>
@@ -7479,7 +7486,7 @@ if(typeof module!=='undefined')module.exports=WARM;
     <a href="mailto:ehdxo9518@gmail.com">문의 메일 <i>ehdxo9518@gmail.com</i></a>
     <span class="pj-row">문의 전화 <i>0508-4804-5681</i></span>
   </div>
-  <p class="pj-foot-note">로그인은 선택이에요. 로그인하지 않아도 무료 풀이와 990·2,990·9,900·19,800원 결제는 지금처럼 이용할 수 있어요. 로그인하면 보관함에 모아 두고 다른 기기에서도 이어 볼 수 있어요. 카카오로 받는 정보는 회원번호와 닉네임뿐이에요.</p>
+  <p class="pj-foot-note" id="pjFootNote">로그인은 선택이에요. 로그인하지 않아도 무료 풀이와 990·2,990·9,900·19,800원 결제는 지금처럼 이용할 수 있어요. 로그인하면 보관함에 모아 두고 다른 기기에서도 이어 볼 수 있어요. 카카오로 받는 정보는 회원번호와 닉네임뿐이에요.</p>
 
   <!-- 계정 정리 — 화면 맨 아래 · 작고 흐리게 (스크롤하다 잘못 눌리지 않게 프로필 카드에서 떼어 냈다) -->
   <div class="pj-accountfoot" id="pjAccountFoot" hidden>
@@ -7559,6 +7566,6 @@ if(typeof module!=='undefined')module.exports=WARM;
 </div>
 
 <div id="pjToast" role="status" aria-live="polite"></div>
-<script src="mongsil_library.js" defer></script>
+<script src="mongsil_library.js?v=20261226b" defer></script>
 <!-- PjMongsil overlay end -->
 </body></html>

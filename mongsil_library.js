@@ -24,6 +24,7 @@
 
   var state = {
     me: null,
+    loginEnabled: true,   // /api/auth/me enabled (KAKAO_LOGIN_ENABLED) — false면 로그인 UI를 숨긴다
     birth: null,      // /api/auth/profile/birth profile (없으면 null)
     tab: 'home',
     items: null,      // 로그인 상태 보관함 항목
@@ -126,9 +127,39 @@
   /* ------------------------------ 로그인 상태 ------------------------------ */
   function refreshMe() {
     return fetchJSON('/api/auth/me').then(function (res) {
-      state.me = (res.ok && res.body && res.body.loggedIn) ? res.body.user : null;
+      var b = (res.ok && res.body && typeof res.body === 'object') ? res.body : null;
+      // 서버 enabled:false(KAKAO_LOGIN_ENABLED=0)면 로그인 UI를 모두 숨긴다. 값이 없으면(구버전) 기존처럼 보인다.
+      state.loginEnabled = !(b && b.enabled === false);
+      state.me = (b && b.loggedIn) ? b.user : null;
+      applyLoginMode();
       return state.me;
     }).catch(function () { state.me = null; return null; });
+  }
+  /* -------- 로그인 켜짐/꺼짐(KAKAO_LOGIN_ENABLED) — 꺼지면 카카오 버튼·로그인 전 배지·번호 연결 칸·평생 보관 문구를 숨긴다 -------- */
+  function loginOff() { return state.loginEnabled === false; }
+  function resultFootKeepText() {
+    return loginOff()
+      ? '이 기기에서 본 풀이는 보관함에서 다시 볼 수 있어요.'
+      : '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.';
+  }
+  function applyLoginMode() {
+    var off = loginOff();
+    document.body.classList.toggle('pj-login-off', off);
+    ['pjPopWho', 'pjLibWho', 'pjMyWho'].forEach(function (id) { var w = $(id); if (w) w.hidden = off; });
+    var keep = $('pjKeepNote'); if (keep) keep.hidden = off;
+    var localNote = $('pjLocalNote'); if (localNote) localNote.hidden = !off;
+    var guest = $('pjMyGuest'); if (guest) guest.hidden = off || !!state.me;
+    var localCard = $('pjMyLocal'); if (localCard) localCard.hidden = !off;
+    var priv = $('pjPrivacyCard'); if (priv) priv.hidden = off;
+    var footNote = $('pjFootNote'); if (footNote) footNote.hidden = off;
+    var claimForm = $('pjClaimForm'); if (claimForm) claimForm.hidden = off;
+    var bar = $('pjLibLoginBar'); if (bar) bar.hidden = off || !!state.me;
+    var keepText = $('pjResultKeep'); if (keepText) keepText.textContent = resultFootKeepText();
+    var mySub = $('pjMySub'); if (mySub) mySub.textContent = off ? '이용 안내를 확인해요' : '내 계정과 이용 안내를 확인해요';
+    if (off) {
+      if ($('loginSheet') && !$('loginSheet').hidden) closeSheet(false);
+      if ($('privacySheet') && !$('privacySheet').hidden) closePrivacySheet();
+    }
   }
   function refreshBirth() {
     if (!state.me) { state.birth = null; return Promise.resolve(null); }
@@ -239,6 +270,7 @@
 
   /* ------------------------------ 카카오 로그인 바텀시트(몽실) ------------------------------ */
   function openSheet(reason) {
+    if (loginOff()) return;   // KAKAO_LOGIN_ENABLED=0 — 로그인 시트를 열지 않는다
     var s = $('loginSheet');
     if (!s) return;
     state.lastFocus = document.activeElement;
@@ -274,6 +306,7 @@
 
   /* ------------------------------ 개인정보 보호 방식 시트 ------------------------------ */
   function openPrivacySheet() {
+    if (loginOff()) return;
     var s = $('privacySheet');
     if (!s) return;
     s.hidden = false;
@@ -371,7 +404,7 @@
   }
   function renderLibrary() {
     var logged = !!state.me;
-    var bar = $('pjLibLoginBar'); if (bar) bar.hidden = logged;
+    var bar = $('pjLibLoginBar'); if (bar) bar.hidden = logged || loginOff();
     var sec = $('pjLibSecLabel'); if (sec) sec.textContent = logged ? '내 풀이' : '최근 본 풀이';
     var tag = $('pjLibStoreTag'); if (tag) tag.textContent = logged ? '내 보관함' : '이 기기에 저장됨';
 
@@ -413,7 +446,8 @@
     var claimBtn = $('pjClaimCodeBtn'); if (claimBtn) claimBtn.disabled = !logged;
     var claimBtn2 = $('pjClaimEmailBtn'); if (claimBtn2) claimBtn2.disabled = !logged;
     var msg = $('pjClaimMsg');
-    if (msg && !logged && !msg.textContent) msg.textContent = '카카오로 로그인한 뒤 예전 주문을 연결할 수 있어요.';
+    if (msg && !logged && !msg.textContent && !loginOff()) msg.textContent = '카카오로 로그인한 뒤 예전 주문을 연결할 수 있어요.';
+    var claimForm = $('pjClaimForm'); if (claimForm) claimForm.hidden = loginOff();
   }
   function setClaimMsg(text, cls) {
     var m = $('pjClaimMsg');
@@ -568,7 +602,8 @@
   function renderMy() {
     var logged = !!state.me;
     var g = $('pjMyGuest'), u = $('pjMyUser');
-    if (g) g.hidden = logged;
+    if (g) g.hidden = logged || loginOff();
+    var lc = $('pjMyLocal'); if (lc) lc.hidden = !loginOff();
     if (u) u.hidden = !logged;
     var af = $('pjAccountFoot'); if (af) af.hidden = !logged;   // 로그아웃·회원 탈퇴는 마이 맨 아래(로그인 상태에서만)
     if (logged) {
@@ -878,10 +913,15 @@
   /* ---------- 결과 하단: 보관함에 담기 ---------- */
   function ensureResultFoot() {
     var res = $('result');
-    if (!res || $('pjResultFoot')) return;
+    if (!res) return;
+    if ($('pjResultFoot')) {
+      var rk = $('pjResultKeep'); if (rk) rk.textContent = resultFootKeepText();
+      return;
+    }
     var foot = el('div', 'pj-resultfoot');
     foot.id = 'pjResultFoot';
-    foot.appendChild(el('p', 'pj-keep', '비회원은 30일 보관, 카카오로 로그인하면 기기를 바꿔도 평생 보관돼요.'));
+    var keep = el('p', 'pj-keep', resultFootKeepText()); keep.id = 'pjResultKeep';
+    foot.appendChild(keep);
     var btn = el('button', 'pj-kakao block', '보관함에 담기');
     btn.type = 'button'; btn.id = 'pjSaveBtn';
     btn.appendChild(svgUse('pj-ic-lib'));
@@ -890,6 +930,7 @@
     btn.addEventListener('click', function () {
       if (!state.me) {
         ensureGuestDraftCode();
+        if (loginOff()) { toast('보관함에 담았어요'); return; }
         openSheet('save');
         return;
       }

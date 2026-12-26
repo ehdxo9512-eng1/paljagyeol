@@ -6671,7 +6671,7 @@ if(typeof module!=='undefined')module.exports=WARM;
   E("pjaS").textContent=ST.need>1?"고민마다 한 쪽씩, 따로 답해 드려요.":"이 고민에 한 쪽을 써서 답해 드려요.";
   setView("ask");askSync();
  }
- var PJ_HOLD=["work","baby"],MAIL0=E("pjdMail").textContent;
+ var PJ_HOLD=["work"],MAIL0=E("pjdMail").textContent;
  function setView(v){
   var P9=ST.payload||{},hold=/^topic_(9900|19800)$/.test(P9.productId||"")&&PJ_HOLD.indexOf(P9.topic)>=0;E("pjaHold").hidden=!hold;E("pjdMail").textContent=hold?E("pjaHold").textContent:MAIL0;
   ASK.hidden=v!=="ask"; LOAD.hidden=v!=="load"; OK.hidden=v!=="ok"; BAD.hidden=v!=="bad";
@@ -6990,7 +6990,7 @@ if(typeof module!=='undefined')module.exports=WARM;
   var API="https://api.paljagyeol.com/api/orders/"+encodeURIComponent(tk)+"/continue";
   fetch(API,{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
    if(!d||!d.ok)return;
-   var k=String(d.topic||""); if(k!=="wealth"&&k!=="relation"&&k!=="love")return;
+   var k=String(d.topic||""); if(k!=="wealth"&&k!=="relation"&&k!=="love"&&k!=="baby")return;
    busy=true;
    try{
     P.rst(); P.ae(k);

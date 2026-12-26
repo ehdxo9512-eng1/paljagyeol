@@ -441,8 +441,35 @@ def get_session_user(raw_token: str | None) -> dict | None:
         c.close()
 
 
+def session_cookie_values() -> list:
+    """요청에 실린 pj_session 쿠키 값 전부(순서 유지 · 빈 값·중복 제거).
+
+    2026-12-26 핫픽스 — 같은 이름(pj_session) 쿠키가 두 개면(호스트 전용 api.paljagyeol.com
+    옛 쿠키 + Domain=.paljagyeol.com 새 쿠키) 브라우저는 둘 다 보낸다(오래된 것 먼저).
+    request.cookies.get() 은 첫 값만 읽으므로 무효한 옛 세션을 보고 로그아웃으로 판정했다.
+    """
+    try:
+        vals = list(request.cookies.getlist(SESSION_COOKIE))
+    except Exception:
+        vals = []
+    if not vals:
+        v = request.cookies.get(SESSION_COOKIE)
+        if v:
+            vals = [v]
+    out = []
+    for v in vals:
+        if v and v not in out:
+            out.append(v)
+    return out
+
+
 def current_user() -> dict | None:
-    return get_session_user(request.cookies.get(SESSION_COOKIE))
+    """쿠키에 pj_session 이 여러 개면 살아 있는 세션을 찾을 때까지 차례로 확인한다."""
+    for raw in session_cookie_values():
+        u = get_session_user(raw)
+        if u:
+            return u
+    return None
 
 
 def delete_session(raw_token: str | None) -> None:
@@ -498,6 +525,18 @@ def clear_session_cookie(resp):
     d = cookie_domain()
     if d:
         kw["domain"] = d
+    resp.delete_cookie(SESSION_COOKIE, **kw)
+    return resp
+
+
+def clear_legacy_host_cookie(resp):
+    """호스트 전용(api.paljagyeol.com) pj_session 쿠키도 함께 지운다(2026-12-26 핫픽스).
+
+    Domain=.paljagyeol.com 을 쓰기 전(09:00 로그인)에 저장된 호스트 전용 쿠키는 같은 이름의
+    다른 쿠키로 남아 브라우저가 함께 보낸다. Domain 속성 없이 지우면 이 응답의 호스트
+    (api.paljagyeol.com) 전용 쿠키만 지우고 Domain 쿠키는 그대로 둔다.
+    """
+    kw = {"path": SESSION_COOKIE_PATH, "httponly": True, "samesite": "Lax", "secure": cookie_secure()}
     resp.delete_cookie(SESSION_COOKIE, **kw)
     return resp
 
@@ -663,6 +702,8 @@ def kakao_callback():
     create_session(user["id"], token_hash)
     resp = redirect(back, code=302)
     set_session_cookie(resp, raw_token)
+    # 2026-12-26 핫픽스 — 예전에 남은 호스트 전용(api) pj_session 쿠키를 함께 지워 중복을 없앤다.
+    clear_legacy_host_cookie(resp)
     clear_state_cookie(resp)
     log.info("[kakao] login ok user_id=%s", user["id"])   # 닉네임·사진·kid 로그 금지
     return _no_store(resp)
@@ -697,9 +738,11 @@ def auth_logout():
         return _login_disabled()
     if not csrf_origin_ok():
         return _error("FORBIDDEN_ORIGIN", "허용되지 않은 요청이에요.", 403)
-    delete_session(request.cookies.get(SESSION_COOKIE))
+    for _raw in session_cookie_values():
+        delete_session(_raw)
     resp = jsonify({"ok": True})
     clear_session_cookie(resp)
+    clear_legacy_host_cookie(resp)
     return _no_store(resp)
 
 
@@ -740,6 +783,7 @@ def auth_unlink():
         c.close()
     resp = jsonify({"ok": True, "unlinked": True})
     clear_session_cookie(resp)
+    clear_legacy_host_cookie(resp)
     log.info("[kakao] unlink ok user_id=%s", u["id"])
     return _no_store(resp)
 

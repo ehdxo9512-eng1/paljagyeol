@@ -103,3 +103,12 @@
   신규/변경 검사: A1 `/api/auth/me` `enabled:true` · H2 2027-01-02 사전 고지(맨 위 1줄·쿠키 지금/바뀔 글 병기·적용일) · ② 시트 「한곳에 모아 볼 수 있어요」·「내 풀이 모아 보기」 · ④ 카드 「PDF 43~45쪽」(25~36쪽 0) · ⑤ 마이 「풀이에만 써요」·「결제는 래피드, 메일은 구글을 거쳐요」.
 - **로그인 OFF(`KAKAO_MOCK=0`·`KAKAO_LOGIN_ENABLED=0`) 10/10 PASS** — `/api/auth/me` `{"loggedIn":false,"enabled":false}` · 보관함/마이/인기/홈에서 카카오 0 · 「로그인 전」 0 · 평생 보관 0 · 로컬 안내 표시 · 콘솔 오류 0.
 - 캡처 390: `captures/390_*.png` 교체(v2).
+
+## v3 (2026-12-26 10:27 라이브 핫픽스) — pj_session 중복 쿠키 내성
+
+- **원인**: 09:00 로그인 때(핫픽스 전 코드) 브라우저에 남은 **호스트 전용(api.paljagyeol.com) `pj_session`** 쿠키와, 09:07 이후 `KAKAO_COOKIE_DOMAIN=.paljagyeol.com`으로 새로 저장된 **Domain 쿠키**가 같은 이름으로 공존 → 브라우저가 둘 다 전송(오래된 호스트 전용이 먼저) → `request.cookies.get()`이 첫 값(무효 세션)만 읽어 `/api/auth/me`가 `loggedIn:false`를 반환 → 콜백 성공(`login ok user_id=2`) 뒤에도 페이지가 로그아웃 상태로 돌아감.
+- **수정** (`backend/checkout/kakao_auth.py` `fa57531a…` → **`35a96003f47d403a8c71b72fde766db9`**):
+  - `session_cookie_values()` 추가 — `request.cookies.getlist('pj_session')`의 모든 값을 보고, `current_user()`가 유효한 세션을 찾을 때까지 차례로 확인.
+  - `clear_legacy_host_cookie()` 추가 — 로그인 콜백 응답에서 호스트 전용(api) 레거시 `pj_session`도 함께 만료(Max-Age=0, Domain 없음). 로그아웃·카카오 연결 해제 응답도 Domain·호스트 전용 둘 다 만료.
+  - `auth_logout`은 요청에 실린 모든 `pj_session` 값의 세션을 삭제.
+- **검증**: 서버 임시 DB 사본 HTTP 회귀 **15/15 PASS**(중복 쿠키 옛것 먼저 → `loggedIn:true`, 콜백 Set-Cookie에 Domain 설정 + 호스트 전용 삭제 동봉, 로그아웃 후 양쪽 쿠키 삭제). 라이브 실브라우저 **7/7 PASS**(중복 쿠키 상태 `/?tab=my` → 형준님 로그인 표시, 로그아웃 후 브라우저 pj_session 0개). 실패 재현 before/after: `logs/cookie_race_proof.json`(before) vs `logs/cookie_race_proof_after_fix.json`(after).

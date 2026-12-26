@@ -1,0 +1,22 @@
+{
+ "name": "love_19800_s5_03",
+ "topic": "love",
+ "state_idx": 5,
+ "person": "노준영",
+ "tier": "19800",
+ "site_label": "기혼이에요",
+ "pages": 41,
+ "expected": 41,
+ "sex": "m",
+ "age": 40,
+ "asks": 3,
+ "partner": "f",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "kinds": [],
+ "verdict": "PASS",
+ "stdout": "합격 love_19800_s5_03.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [6, 8, 12, 34, 35]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": "",
+ "secs": 0.9
+}

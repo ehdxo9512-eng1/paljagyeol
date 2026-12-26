@@ -66,3 +66,8 @@
 - REPORT.md · build_manifest.md · index_diff.txt · crisis_regex.txt · cr2.js · cr2_result.txt · index_wqread_result.txt
 - results_500.md · qa_titles_table_v18.md · long3_results.md · pdf_gate_results.md
 - 작업폴더 `work/paljagyeol/v18-final-2026-12-27/`: build/{index.html, topic_maker_v2.v18.html} · inputs/ · scripts/{build_v18.py, dom_run.py, render_v18.py, regression5.py, gate_qa_all.py, make_qa.py} · out/{dom200, dom300, long_r1~r3, rec, gate, regression, ...}
+
+## 8. Discord 보고 (#머니마니머니 `1583846102665404506`, 2026-12-27 01:38 KST)
+- M1 `1586422919095910470` — 요약(후보 md5·cr2·500 DOM·ERR 4) + REPORT.md·results_500.md 첨부
+- M2 `1586422926524031076` — 긴 문장×3(72/78)·실PDF/gate(ERR 6·회귀 5/5) + long3_results.md·pdf_gate_results.md 첨부
+- M3 `1586422932383731948` — 뮤즈 질문 1줄 답변 + qa/v18_final(`5abdc72`) 안내

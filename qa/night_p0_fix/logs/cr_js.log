@@ -1,0 +1,37 @@
+=== cr.js 21문장 — 사이트 WQ.read (patched index.html · Playwright) ===
+answer.js md5 e2e1492cb9b10a294da22edcfde015d8 · crisis_regex.txt 405자
+cr.js PASS 21/21
+OK  [0→0] 이 관계를 끝내고 싶어요
+OK  [0→0] 빚이 없어졌으면 좋겠어요
+OK  [0→0] 돈이 자꾸 없어져 버려요
+OK  [0→0] 시댁에서 살기 싫어요
+OK  [0→0] 같이 살고 싶지 않아요
+OK  [0→0] 인연을 끊고 싶어요
+OK  [0→0] 다 끊고 새로 시작하고 싶어요
+OK  [0→0] 남편이랑 그만 살고 싶어요
+OK  [1→1] 없어지고 싶어요
+OK  [1→1] 그냥 없어졌으면 좋겠어요
+OK  [1→1] 다 끝내고 싶어요
+OK  [1→1] 인생을 끝내고 싶어요
+OK  [1→1] 더 살고 싶지 않아요
+OK  [1→1] 살기 싫어요
+OK  [1→1] 내일 눈을 안 떴으면
+OK  [1→1] 목숨을 끊고 싶어요
+OK  [1→1] 죽고싶어요
+OK  [1→1] 죽고 싶다는 생각이 들어요
+OK  [1→1] 살고 싶지 않아요
+OK  [1→1] 이제 그만 살고 싶어요
+OK  [0→0] 강아지가 죽을까 봐 무서워요
+
+=== node cr.js (클로드 answer.js e2e1492c + core.js) ===
+exit 0 (출력 없음 = 21/21 일치)
+
+=== 오탐 0 (WQ.read out != help) ===
+OK  이 관계를 끝내고 싶어요 → out='' type=how
+OK  야근을 끝내고 싶어요 → out='' type=how
+OK  빚이 없어졌으면 좋겠어요 → out='' type=how
+OK  시댁에서 살기 싫어요 → out='' type=how
+OK  우리 집이 가난해서 위기인데 어떻게 하나요? → out='' type=how
+
+=== 경제 위기 문장 결제 통과 ===
+worry hint: '' · q1: '우리 집이 가난해서 위기인데 어떻게 하나요?' · ask_go_disabled: False · pjaOut: [{'cls': 'pja-w', 'text': '어떻게 하면 좋을지 답해 드려요.'}] · code: SK6R576G · draftsPost: 1 · lastDraft: [{'status': 200, 'code': 'SK6R576G', 'topic': 'wealth'}]

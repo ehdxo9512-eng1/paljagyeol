@@ -6739,7 +6739,7 @@ if(typeof module!=='undefined')module.exports=WARM;
   var ctrl=null,to=0;
   try{ ctrl=new AbortController(); }catch(e){}
   to=setTimeout(function(){try{ctrl&&ctrl.abort()}catch(e){}},9000);
-  var opt={method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(ST.payload)};
+  var opt={method:"POST",credentials:"include",headers:{"Content-Type":"application/json"},body:JSON.stringify(ST.payload)};
   if(ctrl)opt.signal=ctrl.signal;
   fetch(API,opt).then(function(r){
    return r.json().catch(function(){return null}).then(function(j){return {ok:r.ok,j:j}});
@@ -7567,6 +7567,6 @@ if(typeof module!=='undefined')module.exports=WARM;
 </div>
 
 <div id="pjToast" role="status" aria-live="polite"></div>
-<script src="mongsil_library.js?v=20270102b" defer></script>
+<script src="mongsil_library.js?v=20270102c" defer></script>
 <!-- PjMongsil overlay end -->
 </body></html>

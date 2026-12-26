@@ -987,8 +987,135 @@
     } catch (e) { }
   }
 
+  /* ------------------------------ [#26382][#26394] 마이 출생 정보 폼: 자동 넘김 · 시각 자동 변환 ------------------------------
+     홈 무료 풀이 폼(index.html)과 같은 동작 —
+       · 년(4자리) → 월, 월(2자리) → 일, 일(2자리 · 첫 자리가 4~9면 바로) → 태어난 시각
+       · 빈 칸(또는 맨 앞)에서 Backspace → 직전 칸(일→월→년)으로 복귀
+       · 태어난 시각 1350 → 오후 1:50 (index.html 의 normTime24·koTime 을 그대로 재사용, 없으면 같은 규칙 사본) */
+  function birthTime24(raw) {
+    try { if (typeof window.normTime24 === 'function') { var r = window.normTime24(raw); return r == null ? '' : String(r); } } catch (e) { }
+    var t = String(raw || '').trim();
+    if (!t) return '';
+    var ap = '';
+    var am = t.match(/^(오전|오후|am|pm)\s*/i);
+    if (am) { ap = am[1]; t = t.slice(am[0].length).trim(); }
+    t = t.replace(/[時]/g, ':').replace(/시\s*/g, ':').replace(/분/g, '').replace(/[^0-9:]/g, '');
+    if (!t) return '';
+    var a = t.split(':').filter(function (x, i) { return i < 2; });
+    if (a.length === 1) {
+      if (t.length === 3) a = [t.slice(0, 1), t.slice(1)];
+      else if (t.length === 4) a = [t.slice(0, 2), t.slice(2)];
+      else if (t.length <= 2) a = [t, '0'];
+      else return '';
+    }
+    var h = +a[0], mi = (a[1] === '' || a[1] === undefined) ? 0 : +a[1];
+    if (ap) { if (/오후|pm/i.test(ap)) { if (h < 12) h += 12; } else { if (h === 12) h = 0; } }
+    if (!(h >= 0 && h <= 23 && mi >= 0 && mi <= 59)) return '';
+    return (h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi;
+  }
+  function birthTimeKo(raw) {
+    var t24 = birthTime24(raw);
+    if (!t24) return '';
+    try { if (typeof window.koTime === 'function') { var k = window.koTime(t24); if (k) return String(k); } } catch (e) { }
+    return koTime(t24);
+  }
+  function bindBirthTimeAuto() {
+    var tI = $('pjBirthTime');
+    if (!tI || tI.dataset.pjTauto) return;
+    tI.dataset.pjTauto = '1';
+    function conv() {
+      if (tI.disabled) return;
+      var raw = String(tI.value || '').trim();
+      if (!raw) return;
+      var ko = birthTimeKo(raw);
+      if (ko) tI.value = ko;
+    }
+    tI.addEventListener('input', function () {
+      var raw = String(tI.value || '').trim();
+      if (/^\d{4}$/.test(raw)) conv();        // 4자리(1350 · 0930 · 0000 · 1200) → 바로 오후 1:50 …
+      // 3자리(930)는 타이핑 중에는 바꾸지 않는다(4자리 1350 을 치는 도중 135 → 오전 1:35 로 바뀌는 것 방지) — blur 때 변환
+    });
+    tI.addEventListener('blur', conv);         // 3자리 · 그 밖의 입력도 칸을 나가면 홈 폼 표기로
+  }
+  function bindBirthAutoAdvance() {
+    var yI = $('pjBirthY'), mI = $('pjBirthM'), dI = $('pjBirthD'), tI = $('pjBirthTime');
+    if (!yI || !mI || !dI) return;
+    function focusNext(el) {
+      if (!el || el.disabled) return;          // '태어난 시각을 몰라요' 체크 시 시각 칸은 건너뜀
+      try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) { } }
+      try { var n = el.value.length; el.setSelectionRange(n, n); } catch (e) { }
+    }
+    function bind(el, len, next, ready, prev) {
+      if (!el || el.dataset.pjAdv) return;
+      el.dataset.pjAdv = '1';
+      el.dataset.prev = el.value || '';
+      el.addEventListener('input', function (ev) {
+        var raw = el.value, v = String(raw || '').replace(/[^0-9]/g, '').slice(0, len);
+        if (v !== raw) el.value = v;
+        var before = el.dataset.prev || '';
+        var del = ev.inputType ? String(ev.inputType).indexOf('delete') === 0 : v.length < before.length;
+        el.dataset.prev = v;
+        if (!del && v && (v.length === len || (v.length === 1 && ready && ready(v[0])))) next();
+      });
+      el.addEventListener('keydown', function (ev) {
+        if (ev.isComposing) return;
+        if (ev.key === 'Backspace' && prev && (el.value === '' || (el.selectionStart === 0 && el.selectionEnd === 0))) {
+          ev.preventDefault();
+          prev.focus();
+          var t = prev.value.length; try { prev.setSelectionRange(t, t); } catch (e) { }
+        }
+      });
+      el.addEventListener('paste', function (ev) {
+        var cb = ev.clipboardData || window.clipboardData;
+        var txt = cb && cb.getData ? String(cb.getData('text') || '').trim() : '';
+        if (!txt) return;
+        var nums = txt.replace(/[^0-9]/g, ''), y = '', mo = '', d = '';
+        if (nums.length === 8) { y = nums.slice(0, 4); mo = nums.slice(4, 6); d = nums.slice(6, 8); }
+        else if (nums.length === 6) { y = (+nums.slice(0, 2) > 29 ? '19' : '20') + nums.slice(0, 2); mo = nums.slice(2, 4); d = nums.slice(4, 6); }
+        else { var mm = txt.match(/^(\d{1,4})\D+(\d{1,2})\D+(\d{1,2})$/); if (mm) { y = mm[1]; mo = pad2(+mm[2]); d = pad2(+mm[3]); } }
+        if (y && mo && d) {
+          ev.preventDefault();
+          yI.value = y; yI.dataset.prev = y; mI.value = mo; mI.dataset.prev = mo; dI.value = d; dI.dataset.prev = d;
+          focusNext(tI || $('pjBirthSaveBtn'));
+        }
+      });
+    }
+    bind(yI, 4, function () { focusNext(mI); }, null, null);
+    bind(mI, 2, function () { focusNext(dI); }, null, yI);
+    bind(dI, 2, function () { focusNext(tI || $('pjBirthSaveBtn')); }, function (c) { return c >= '4'; }, mI);
+  }
+
+  /* ------------------------------ [#26413] 상단 '팔자결' 로고 → 홈 탭 + 맨 위 ------------------------------
+     인기·보관함·마이 화면 헤더의 .pj-wm(브랜드 로고): 클릭/Enter/Space → 열려 있는 시트류를 닫고 홈으로. */
+  function bindBrandHome() {
+    var wms = document.querySelectorAll('.pj-head .pj-wm');
+    for (var i = 0; i < wms.length; i++) {
+      (function (w) {
+        if (!w || w.dataset.pjHome) return;
+        w.dataset.pjHome = '1';
+        w.setAttribute('role', 'button');
+        w.setAttribute('tabindex', '0');
+        w.setAttribute('aria-label', '팔자결 홈으로 이동');
+        w.style.cursor = 'pointer';
+        function go() {
+          try { closeSheet(false); } catch (e) { }
+          try { closePrivacySheet(); } catch (e) { }
+          try { var m = $('pjUnlinkModal'); if (m && !m.hidden) closeUnlinkModal(); } catch (e) { }
+          try { var d = $('pjDraft'); if (d && !d.hidden) d.hidden = true; } catch (e) { }
+          setTab('home');
+          try { window.scrollTo(0, 0); } catch (e) { }
+        }
+        w.addEventListener('click', go);
+        w.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ' || ev.key === 'Spacebar') { ev.preventDefault(); go(); }
+        });
+      })(wms[i]);
+    }
+  }
+
   /* ------------------------------ 이벤트 연결 ------------------------------ */
   function bindEvents() {
+    bindBrandHome();
     var bar = $('pjTabbar');
     if (bar) {
       bar.addEventListener('click', function (ev) {
@@ -1077,6 +1204,8 @@
       });
       var up = $('pjBirthUnknown');
       if (up) up.addEventListener('change', function () { var t = $('pjBirthTime'); if (t) { t.disabled = up.checked; if (up.checked) t.value = ''; } });
+      bindBirthAutoAdvance();   // [#26382] 년→월→일→태어난 시각 자동 넘김(홈 무료 풀이 폼과 같은 동작)
+      bindBirthTimeAuto();      // [#26394] 1350 → 오후 1:50 (홈 무료 풀이 폼과 같은 시각 표기)
     }
     if ($('pjBirthDelBtn')) $('pjBirthDelBtn').addEventListener('click', deleteBirthFromMy);
     if ($('pjLogoutBtn')) $('pjLogoutBtn').addEventListener('click', doLogout);

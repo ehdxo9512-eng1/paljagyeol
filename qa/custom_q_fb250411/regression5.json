@@ -1,0 +1,82 @@
+[
+ {
+  "topic": "wealth",
+  "questions": [
+   "모으기 좋은 때가 궁금해요",
+   "부업을 시작해도 될까요",
+   "돈이 자꾸 새요"
+  ],
+  "label": "직장에서 월급 받아요",
+  "ok": true,
+  "pages": 45,
+  "expected": 45,
+  "over": [],
+  "page_errors": [],
+  "gate_exit": 0,
+  "gate_bad": []
+ },
+ {
+  "topic": "relation",
+  "questions": [
+   "도와줄 사람은 언제 나타날까요",
+   "가족과 자꾸 부딪혀요",
+   "동료와 잘 지내려면 어떻게 할까요?"
+  ],
+  "label": "가족 사이가 고민이에요",
+  "ok": true,
+  "pages": 38,
+  "expected": 38,
+  "over": [],
+  "page_errors": [],
+  "gate_exit": 0,
+  "gate_bad": []
+ },
+ {
+  "topic": "love",
+  "questions": [
+   "제 인연은 언제쯤 나타나나요?",
+   "지금 만나는 사람과 결혼까지 갈 수 있을까요?",
+   "이 사람과 오래 갈까요?"
+  ],
+  "label": "연애 중이에요",
+  "ok": true,
+  "pages": 41,
+  "expected": 41,
+  "over": [],
+  "page_errors": [],
+  "gate_exit": 0,
+  "gate_bad": []
+ },
+ {
+  "topic": "baby",
+  "questions": [
+   "아이 기운이 가장 강한 때는 언제인가요?",
+   "시험관을 준비하는데 마음이 편한 달이 있을까요?",
+   "출산 준비는 언제부터 할까요?"
+  ],
+  "label": "지금 임신 중이에요",
+  "ok": true,
+  "pages": 25,
+  "expected": 25,
+  "over": [],
+  "page_errors": [],
+  "gate_exit": 0,
+  "gate_bad": []
+ },
+ {
+  "topic": "work",
+  "questions": [
+   "올해 안에 합격 소식이 있을까요?",
+   "지금 회사를 옮겨도 될까요?",
+   "저에게 맞는 일은 뭔가요?"
+  ],
+  "label": "이직을 생각하고 있어요",
+  "ok": true,
+  "pages": 41,
+  "expected": 41,
+  "over": [],
+  "page_errors": [],
+  "gate_exit": 0,
+  "gate_bad": []
+ }
+]

@@ -1,0 +1,16 @@
+[🍌피클] <@1583938120553074852> <@1583851004976308346>
+🌏 **홈 KO/JA/EN 사본 v2 + PayPal Business 1단계 준비 완료 · 라이브 무변경 · `qa/i18n_v2` (`029c0ae`·`cf6d155`·`6eff8a5`)**
+
+**1. 홈 JA/EN 사본 v2** — 기준 라이브 `a03f802e` · 사본 md5 `f74e1fd3` · `work/paljagyeol/i18n-v2-2026-12-27/prototype/index.html`
+· 형준님 08:03 #29951: 언어 선택기를 **`팔자결` 로고 바로 아래 줄(왼쪽 정렬)** 로 이동 — 360/390/430 로고·무료로 보기·히어로와 겹침 0 (로고↓선택기 23px · 선택기↓히어로 364px)
+· 클로드 00:26·00:53 + 뮤즈 00:51 지적 **18항목 반영/보류 표** → `CHANGELOG_CLAUDE_FIXES.md`
+　✅ t48·t46·t122~123·t131·t123 "in texture" · 頁/ページ·私/わたし·出生情報 · t114/t133「時（時期・タイミング）」·EN timing 통일 · 출생도시 서머타임 안내 · 109·112·1366 → JA/EN 현지 상담번호(3문장) · JA 特定商取引法 표시 초안 · 임신 주제 JA/EN 숨김 · 카카오→메일 안내 + 보관함/마이/시트 잔여 42키 신규 번역
+　⏸ 보류(형준님): **t95 개인정보 문구** — 실제로 `localStorage.pj_guest_library`·`pj_last_draft` 가 남음 확인 → 수정안 CHANGELOG §3 / KO 원문 `(참고)` 제거 · 위기 문구 톤 개선(라이브 KO)
+　⚠️ t47·t48 EN: 카드 한 줄 폭(192px·nowrap)에 클로드 원안 284px 넘침 → **"Keep close, or keep away"**(162px)로 축약 — 확인 부탁
+· 검수 390×844: KO = 라이브 `a03f802e` 텍스트 999/999·속성 125/125 동일 · JA/EN 넘침 신규 0 · 콘솔 error 0 · 언어 전환·동적 번역 PASS · **탭(인기·보관함·마이)·로그인 시트 한글 잔여 0** · 캡처 2장 첨부
+
+**2. PayPal Business (KR) 1단계 — 진행 확정**
+· 형준님 직접 4줄(`PAYPAL_SETUP_CHECKLIST.md` 맨 위 🚀): ① paypal.com/kr Business(South Korea·244-05-03811·인형준) ② 한국 은행 계좌(원화·JPY/USD) ③ 디지털 소액결제 요율(5.50%+¥7/$0.05) 사전 승인 + 사주·운세 판매 가능 서면 문의 ④ ⛔ Apple Pay·Google Pay·Pay Later 등 **APM 전부 OFF**(표준 PayPal+비회원 카드만)
+· 가격: ¥450/$2.99 · ¥1,500/$9.99 · ¥2,900/$19.99 (실수령 90.2~91.4%) — **¥150/$1 은 클로드·뮤즈 권고대로 제외 권고**(대안 ¥250/$1.99) · 결정은 형준님
+· **계정만 열리면 바로 붙게** `paypal_stub/`: `paypal_config_example.env` · `paypal_routes_stub.py`(Orders v2 create→capture·웹훅 서명검증·orders 마이그레이션 SQL) · `PAYPAL_BUTTON_INTEGRATION_SPEC.md`(`disable-funding=paylater,applepay,googlepay,venmo,…` + `enable-funding=card` · onClick fundingSource 가드)
+· 라이브 서버·DB·.env 무변경. i18n v2 검수 부탁드려요!

@@ -1,0 +1,46 @@
+{
+ "books": 60,
+ "①_성별_짐작_말_0": {
+  "books_with_hits": [],
+  "total_hits": 0,
+  "stray_성별_books": [],
+  "고지문_밖_성별_hits": 0,
+  "고지문_성별_occurrences": 60
+ },
+ "②_early_태몽성별_0": {
+  "books": 16,
+  "dream_hits": 0,
+  "stray_gender": 0,
+  "books_with_dream_page": []
+ },
+ "③_의료_안내_누락_0": {
+  "books_missing_global": [],
+  "answer_pages_total": 120,
+  "answer_pages_with_med": 84,
+  "missing_pages": {
+   "baby_19800_21": [
+    39
+   ],
+   "baby_19800_25": [
+    39
+   ],
+   "baby_19800_28": [
+    39
+   ]
+  }
+ },
+ "④_금지어_0": {
+  "books_with_banned": []
+ },
+ "⑤_렌더가드": {
+  "over_nonempty": [],
+  "phone_danger_nonzero": [],
+  "luminosity_nonzero": []
+ },
+ "all_ok": false,
+ "not_ok": [
+  "baby_19800_21",
+  "baby_19800_25",
+  "baby_19800_28"
+ ]
+}

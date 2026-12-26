@@ -1,0 +1,30 @@
+{
+ "probe_mid_six": {
+  "person": "장미영 (시각 모름)",
+  "state": "mid",
+  "week": 20,
+  "pages": {
+   "19800": 24,
+   "9900": 16
+  },
+  "gate7_BABY_mid_expected": {
+   "19800": 25,
+   "9900": 17
+  },
+  "note": "임신(중기)+시각 모름 → 자리 쪽(아이와 나 사이)이 빠져 1쪽 적음. 동적 가드 expected 24/16 통과. gate 7판 BABY mid 고정 25/17 과는 불일치."
+ },
+ "probe_early_six": {
+  "person": "서준혁 (시각 모름)",
+  "state": "early",
+  "week": 9,
+  "pages": {
+   "19800": 22,
+   "9900": 14
+  },
+  "gate7_BABY_early_expected": {
+   "19800": 23,
+   "9900": 15
+  },
+  "note": "임신 초기+시각 모름 → 1쪽 적음(22/14)."
+ }
+}

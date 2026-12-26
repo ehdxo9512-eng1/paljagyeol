@@ -1,0 +1,302 @@
+{
+ "baby_19800_00": {
+  "pages": 23,
+  "md5": "3d58b4475aa2219efa1af40898fdd2b0",
+  "verdict": "FAIL"
+ },
+ "baby_19800_01": {
+  "pages": 23,
+  "md5": "d46822255c76513f2955baf1047482cc",
+  "verdict": "FAIL"
+ },
+ "baby_19800_02": {
+  "pages": 23,
+  "md5": "d4f0e487498ccd2e6540cd5b4da9dc1b",
+  "verdict": "FAIL"
+ },
+ "baby_19800_03": {
+  "pages": 23,
+  "md5": "a92307f3968d295782895bf0cb89b80d",
+  "verdict": "FAIL"
+ },
+ "baby_19800_04": {
+  "pages": 23,
+  "md5": "a97903c7ed55bb86475ae8d51ed49682",
+  "verdict": "FAIL"
+ },
+ "baby_19800_05": {
+  "pages": 23,
+  "md5": "4e6d0e88acbab62af29c0712a9d99302",
+  "verdict": "FAIL"
+ },
+ "baby_19800_06": {
+  "pages": 23,
+  "md5": "7c94c131573468131d92bccf5b545eb0",
+  "verdict": "FAIL"
+ },
+ "baby_19800_07": {
+  "pages": 23,
+  "md5": "6e41d624566a0902683631adbcee4695",
+  "verdict": "FAIL"
+ },
+ "baby_19800_08": {
+  "pages": 25,
+  "md5": "4c192277fbcd2f2eb51693269a091052",
+  "verdict": "PASS"
+ },
+ "baby_19800_09": {
+  "pages": 40,
+  "md5": "0bbcce83c96731db4ad7b3ea396ffd37",
+  "verdict": "PASS"
+ },
+ "baby_19800_10": {
+  "pages": 40,
+  "md5": "bdb195edab181897ecc8af4e4edea1ac",
+  "verdict": "FAIL"
+ },
+ "baby_19800_11": {
+  "pages": 25,
+  "md5": "f9593c3c898f72013995db6b0dcfeaa3",
+  "verdict": "FAIL"
+ },
+ "baby_19800_12": {
+  "pages": 25,
+  "md5": "512d68aa8558f3c475e7a58d86b065cf",
+  "verdict": "FAIL"
+ },
+ "baby_19800_13": {
+  "pages": 25,
+  "md5": "eb9c1e9031a8c506f5bbfde7c29799d8",
+  "verdict": "PASS"
+ },
+ "baby_19800_14": {
+  "pages": 40,
+  "md5": "4e6fe399dabdce5292e9799b073ac075",
+  "verdict": "FAIL"
+ },
+ "baby_19800_15": {
+  "pages": 25,
+  "md5": "2d4de80bbc0c386683db3c4d756d1b77",
+  "verdict": "FAIL"
+ },
+ "baby_19800_16": {
+  "pages": 25,
+  "md5": "33f4f4dd6d7b8ca6ad875e62cb4101ef",
+  "verdict": "FAIL"
+ },
+ "baby_19800_17": {
+  "pages": 25,
+  "md5": "ff4477b64874da8ee72c01be1f80945f",
+  "verdict": "PASS"
+ },
+ "baby_19800_18": {
+  "pages": 25,
+  "md5": "e69d7842570beb2570a3d80b87892ff5",
+  "verdict": "FAIL"
+ },
+ "baby_19800_19": {
+  "pages": 41,
+  "md5": "a5f1845840c7b9bf857aadb3967f817c",
+  "verdict": "PASS"
+ },
+ "baby_19800_20": {
+  "pages": 41,
+  "md5": "8f3c9bbf10a59401eb3f1664ee105f6c",
+  "verdict": "FAIL"
+ },
+ "baby_19800_21": {
+  "pages": 41,
+  "md5": "c6835b2966ec0c4189570886291d3b34",
+  "verdict": "FAIL"
+ },
+ "baby_19800_22": {
+  "pages": 40,
+  "md5": "2fde34b333f98ddaf94c343c98b245bb",
+  "verdict": "FAIL"
+ },
+ "baby_19800_23": {
+  "pages": 41,
+  "md5": "e160ba0429cbe5d77be0a50c87d2ef6c",
+  "verdict": "PASS"
+ },
+ "baby_19800_24": {
+  "pages": 41,
+  "md5": "55d1f3751b767b204a38784d8bd7c9b3",
+  "verdict": "FAIL"
+ },
+ "baby_19800_25": {
+  "pages": 41,
+  "md5": "a7cbea5d039bd57f24071ade667c118e",
+  "verdict": "FAIL"
+ },
+ "baby_19800_26": {
+  "pages": 41,
+  "md5": "c04a993f60756a4e793ae6d64e26e761",
+  "verdict": "PASS"
+ },
+ "baby_19800_27": {
+  "pages": 41,
+  "md5": "dcd3d770aa780c93c74deda5db33cd5a",
+  "verdict": "FAIL"
+ },
+ "baby_19800_28": {
+  "pages": 41,
+  "md5": "42bbe30af4bb0c5de981516e002e3943",
+  "verdict": "FAIL"
+ },
+ "baby_19800_29": {
+  "pages": 40,
+  "md5": "ca026894e768d9612cd754d625994bcc",
+  "verdict": "PASS"
+ },
+ "baby_9900_00": {
+  "pages": 15,
+  "md5": "f48a58d432688a229eb1067aa7b875af",
+  "verdict": "PASS"
+ },
+ "baby_9900_01": {
+  "pages": 15,
+  "md5": "6f535a60c649136c1a57aaffcfaa519c",
+  "verdict": "PASS"
+ },
+ "baby_9900_02": {
+  "pages": 15,
+  "md5": "05f2746dad26410935282c7a9287e4bb",
+  "verdict": "PASS"
+ },
+ "baby_9900_03": {
+  "pages": 15,
+  "md5": "6d59920be268f36397892a323761e490",
+  "verdict": "PASS"
+ },
+ "baby_9900_04": {
+  "pages": 15,
+  "md5": "0b7262ad6e6e43c3de285369e7d2810e",
+  "verdict": "PASS"
+ },
+ "baby_9900_05": {
+  "pages": 15,
+  "md5": "4637561b5a0be05eebdd5bafbd29dd6f",
+  "verdict": "PASS"
+ },
+ "baby_9900_06": {
+  "pages": 15,
+  "md5": "3a1cedf2a97fe5c7804aca8313a5ed6f",
+  "verdict": "PASS"
+ },
+ "baby_9900_07": {
+  "pages": 15,
+  "md5": "a265c5e2b878cbd940265c2a8216ba74",
+  "verdict": "PASS"
+ },
+ "baby_9900_08": {
+  "pages": 17,
+  "md5": "3184dbcf07997b114c0db420bb9e2b31",
+  "verdict": "PASS"
+ },
+ "baby_9900_09": {
+  "pages": 32,
+  "md5": "fa77c3b8790c1cdf1cb96d6bf70c5660",
+  "verdict": "PASS"
+ },
+ "baby_9900_10": {
+  "pages": 32,
+  "md5": "a4de144ec1ab6b40a3ea589225d55366",
+  "verdict": "PASS"
+ },
+ "baby_9900_11": {
+  "pages": 17,
+  "md5": "d9c65b76f3ea1be8276f9f7d50fa5e5b",
+  "verdict": "PASS"
+ },
+ "baby_9900_12": {
+  "pages": 17,
+  "md5": "135d7e4b83bb7ec8ccd926b490334956",
+  "verdict": "PASS"
+ },
+ "baby_9900_13": {
+  "pages": 17,
+  "md5": "07708e63ce903545d0f77ec3bca30438",
+  "verdict": "PASS"
+ },
+ "baby_9900_14": {
+  "pages": 32,
+  "md5": "ec11d40261fd627d06dc585d49a0f166",
+  "verdict": "PASS"
+ },
+ "baby_9900_15": {
+  "pages": 17,
+  "md5": "3f63f01842092b5068abe6c4401e7e3d",
+  "verdict": "PASS"
+ },
+ "baby_9900_16": {
+  "pages": 17,
+  "md5": "302f561de16bd158ae0e4a5a78418326",
+  "verdict": "PASS"
+ },
+ "baby_9900_17": {
+  "pages": 17,
+  "md5": "28b656d38fd9d24563eee7c969ce05e1",
+  "verdict": "PASS"
+ },
+ "baby_9900_18": {
+  "pages": 17,
+  "md5": "371730f859ff7c24b344a5939f060c44",
+  "verdict": "PASS"
+ },
+ "baby_9900_19": {
+  "pages": 33,
+  "md5": "fad36d0792bec4c2b67afedce88c9f3f",
+  "verdict": "PASS"
+ },
+ "baby_9900_20": {
+  "pages": 33,
+  "md5": "048b14bb180f44a449656b28aceff4e0",
+  "verdict": "PASS"
+ },
+ "baby_9900_21": {
+  "pages": 33,
+  "md5": "4bc34305dabcf109646b7cfa81045fd5",
+  "verdict": "PASS"
+ },
+ "baby_9900_22": {
+  "pages": 32,
+  "md5": "582b6113f0a3ac52e7649c5e8e15ca01",
+  "verdict": "PASS"
+ },
+ "baby_9900_23": {
+  "pages": 33,
+  "md5": "27c132c0cebaf272e809d32758be980c",
+  "verdict": "PASS"
+ },
+ "baby_9900_24": {
+  "pages": 33,
+  "md5": "c2004e031bc348258dfdc9ddde180d77",
+  "verdict": "PASS"
+ },
+ "baby_9900_25": {
+  "pages": 33,
+  "md5": "10c827491569ba8e4f8fbd2da1b230f6",
+  "verdict": "PASS"
+ },
+ "baby_9900_26": {
+  "pages": 33,
+  "md5": "084436645c023ad999a45fb0b8a4b16f",
+  "verdict": "PASS"
+ },
+ "baby_9900_27": {
+  "pages": 33,
+  "md5": "eda9d3d940b56769fbc244ea5da6b0bd",
+  "verdict": "PASS"
+ },
+ "baby_9900_28": {
+  "pages": 33,
+  "md5": "14fd1286cc2075909406e891d9a04e2c",
+  "verdict": "PASS"
+ },
+ "baby_9900_29": {
+  "pages": 32,
+  "md5": "a212f500e926e0d31364ca6e6894a4f8",
+  "verdict": "PASS"
+ }
+}

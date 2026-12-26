@@ -1,0 +1,74 @@
+[
+ {
+  "state": "early",
+  "file": "baby_19800_00_early_yundohyun.pdf",
+  "src": "baby_19800_00",
+  "person": "윤도현",
+  "pages": 23,
+  "verdict": "FAIL",
+  "n_bad": 2,
+  "kinds": [
+   "같은 문장"
+  ],
+  "qs": [
+   "남은 기간 마음 편히 지내려면",
+   "몸과 마음 챙길 때는",
+   "두 사람이 함께할 일은"
+  ],
+  "md5": "3d58b4475aa2219efa1af40898fdd2b0",
+  "bytes": 1763987
+ },
+ {
+  "state": "mid",
+  "file": "baby_19800_08_mid_osehun.pdf",
+  "src": "baby_19800_08",
+  "person": "오세훈",
+  "pages": 25,
+  "verdict": "PASS",
+  "n_bad": 0,
+  "kinds": [],
+  "qs": [
+   "남은 기간 마음 편히 지내려면",
+   "몸과 마음 챙길 때는",
+   "출산 준비는 언제부터"
+  ],
+  "md5": "4c192277fbcd2f2eb51693269a091052",
+  "bytes": 2188476
+ },
+ {
+  "state": "wait",
+  "file": "baby_19800_09_wait_jangmiyoung.pdf",
+  "src": "baby_19800_09",
+  "person": "장미영",
+  "pages": 40,
+  "verdict": "PASS",
+  "n_bad": 0,
+  "kinds": [],
+  "qs": [
+   "아이 소식은 언제쯤",
+   "마음 편히 기다리려면",
+   "두 사람이 함께할 일은"
+  ],
+  "md5": "0bbcce83c96731db4ad7b3ea396ffd37",
+  "bytes": 3116265
+ },
+ {
+  "state": "care",
+  "file": "baby_19800_21_care_nojunyoung.pdf",
+  "src": "baby_19800_21",
+  "person": "노준영",
+  "pages": 41,
+  "verdict": "FAIL",
+  "n_bad": 2,
+  "kinds": [
+   "같은 문장"
+  ],
+  "qs": [
+   "시술을 기다리며 챙길 것은",
+   "마음 편히 지나가려면",
+   "몸 쉬어 갈 때는"
+  ],
+  "md5": "c6835b2966ec0c4189570886291d3b34",
+  "bytes": 3114676
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "name": "baby_19800_10",
+ "person": "서준혁",
+ "state": "wait",
+ "tier": "19800",
+ "week": null,
+ "pages": 40,
+ "exit": 1,
+ "n_bad": 1,
+ "bad": [
+  [
+   37,
+   "같은 문장",
+   "[37, 38] 아이가오는때와건강은사주로알수없어요"
+  ]
+ ],
+ "kinds": [
+  "같은 문장"
+ ],
+ "verdict": "FAIL",
+ "stdout": "불합격 baby_19800_10.pdf 40쪽 1건 (글자를 못 읽는 그림 쪽 [6, 7, 8, 9, 10, 16, 34]: 사람이 봐요)\n   37쪽 같은 문장: [37, 38] 아이가오는때와건강은사주로알수없어요\n모두 1 권, 걸린 것 1",
+ "stderr": "",
+ "secs": 1.0,
+ "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/baby-open-2026-12-26/gate_v7_c30238c9.py --date 2026-12-26 --sex m --age 38 --asks 3 --state wait --graph /workspace/work/paljagyeol/baby-open-2026-12-26/out/graph/baby_19800_10.json baby_19800_10.pdf"
+}

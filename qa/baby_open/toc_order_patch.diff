@@ -1,0 +1,61 @@
+--- a/topic_maker_v2.v26r5.html (00ef4f06)
++++ b/topic_maker_v2.babyfix.html
+@@ -17870,5 +17870,5 @@
+     relation:['타고난 나','인연의 그림','앞으로의 흐름','내 고민에 대한 답'],
+     work:['타고난 나','일의 그림','앞으로의 흐름','내 고민에 대한 답'],
+-    baby:['타고난 나','아이의 그림','앞으로의 흐름','내 고민에 대한 답']
++    baby:['타고난 나','아이의 그림','더 깊이 보는 나','앞으로의 흐름','내 고민에 대한 답']
+   };
+   var FIVE_CANON={wealth:'다섯 해 돈의 큰 흐름', love:'다섯 해 사랑의 흐름', relation:'다섯 해 인연의 흐름', work:'다섯 해 일의 흐름', baby:'다섯 해 우리 집의 흐름'};
+@@ -17916,11 +17916,11 @@
+       '한눈에 보는 나':1,
+       '부모가 되는 내 마음':1,'부모로서의 나':1,'자녀의 별로 본 마음':1,'아이와 나 사이':1,
+-      '내가 지치는 이유':1,'나를 채워 주는 것':1,'두 사람이 함께일 때':1,
+       '상상으로 그린 아이 1':2,'상상으로 그린 아이 2':2,'삼신할머니의 한마디':2,
+       '어울리는 꿈 그림':2,'배우자와 나눌 일':2,'둘이 쉬기 좋은 날':2,
+-      '마음이 편해지기 쉬운 세 달':3,'열두 달 마음의 흐름 · 쉬어 갈 달':3,
+-      '다섯 해 우리 집의 흐름':3,'지금 지나는 십 년':3,'2027년의 마음 날씨':3,
+-      '마음이 흔들릴 때':3,'내가 물려줄 것, 함께 배울 것':3,
+-      '용어 풀이':4
++      '내가 지치는 이유':3,'나를 채워 주는 것':3,'두 사람이 함께일 때':3,
++      '마음이 편해지기 쉬운 세 달':4,'열두 달 마음의 흐름 · 쉬어 갈 달':4,
++      '다섯 해 우리 집의 흐름':4,'지금 지나는 십 년':4,'2027년의 마음 날씨':4,
++      '마음이 흔들릴 때':4,'내가 물려줄 것, 함께 배울 것':4,
++      '용어 풀이':5
+     }
+   };
+@@ -18151,4 +18151,5 @@
+     var sheet=tocPg.querySelector('.sumbody'), box=tocPg.querySelector('.toc'); if(!sheet||!box) return null;
+     var pgs=pgList(strip), MAP=TOC_MAP[topic]||{}, rows=[], seen={}, monthDone=false;
++    var NG=TOC_GROUPS[topic].length, FLOWG=NG-1;
+ 
+     for(var i=0;i<pgs.length;i++){
+@@ -18157,7 +18158,7 @@
+       if(p.classList.contains('qq')){
+         var h3=p.querySelector('.qcard h3'); if(!h3) continue;
+-        title=norm(h3.innerText); g=4;
++        title=norm(h3.innerText); g=NG;
+       } else if(p.getAttribute && p.getAttribute('data-ans')){
+-        title=p.getAttribute('data-ask')||''; g=4;
++        title=p.getAttribute('data-ask')||''; g=NG;
+       } else if(p.classList.contains('endpg')){
+         continue;
+@@ -18167,9 +18168,9 @@
+         if(/^\d{4}년 \d+월/.test(title)){
+           if(monthDone) continue;
+-          monthDone=true; title='달마다 할 일'; g=3;
++          monthDone=true; title='달마다 할 일'; g=FLOWG;
+         } else {
+           if(/^다섯 해 /.test(title)){
+             var fc=FIVE_CANON[topic]||title.split(' · ')[0];
+-            title=fc; g=3;
++            title=fc; g=FLOWG;
+           } else { g=MAP[title]||0; }
+         }
+@@ -18181,5 +18182,5 @@
+ 
+     var html='', n=0, out=[];
+-    [1,2,3,4].forEach(function(g){
++    Array.from({length:NG},function(_,i){return i+1;}).forEach(function(g){
+       var rr=rows.filter(function(x){ return x.g===g; }); if(!rr.length) return;
+       rr.sort(function(a,b){ return a.pno-b.pno; });

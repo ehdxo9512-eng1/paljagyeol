@@ -1,0 +1,86 @@
+{
+ "name": "baby_9900_09",
+ "i": 9,
+ "person": "장미영",
+ "state": "mid",
+ "state_ko": "임신 중(13주 이후)",
+ "tier": "9900",
+ "week": 20,
+ "status_label": "지금 임신 중이에요",
+ "qs": [
+  "산후조리는 어떻게 준비할까요"
+ ],
+ "qs3": [
+  "산후조리는 어떻게 준비할까요",
+  "출산이 무서워요 어떻게 할까요",
+  "아이와 나는 어떤 결일까요"
+ ],
+ "kv": 2,
+ "sex": "f",
+ "age": 51,
+ "asks": 1,
+ "pdf": "/workspace/work/paljagyeol/baby-open-2026-12-26/out/pdf/baby_9900_09.pdf",
+ "ok": true,
+ "pages": 16,
+ "expected": 16,
+ "dom_pages": 16,
+ "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+ "over": [],
+ "over_pages": [],
+ "five_tie": 0,
+ "guard": {
+  "topic": "baby",
+  "deep": 9,
+  "deepDom": 9,
+  "months": 0,
+  "monthDom": 0,
+  "years": 2,
+  "yearDom": 2,
+  "answers": 1,
+  "ansDom": 1,
+  "baseDom": 10,
+  "daysDom": 0,
+  "total": 22
+ },
+ "barlabel": {
+  "n": 0,
+  "items": []
+ },
+ "cap": null,
+ "cap_topic": null,
+ "five_label": {
+  "changed": 1,
+  "ties": 1
+ },
+ "deep_err": null,
+ "bar_err": null,
+ "trimmed_over": [],
+ "phone_danger": 0,
+ "phone_flattened_pages": 4,
+ "page_errors": [],
+ "console_errors": [],
+ "warnings_n": 3,
+ "bytes": 1673544,
+ "luminosity": 0,
+ "smask": 2,
+ "kkadak_pdf": 0,
+ "kkadak_text": 0,
+ "banned_text": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "banned_raw": {
+  "연금": 0,
+  "퇴직금": 0,
+  "며느리": 0,
+  "사위": 0
+ },
+ "msg": "준비됐습니다. 아래 내용을 눈으로 확인한 뒤 저장하세요. 인쇄 창에서 대상은 PDF로 저장, 배경 그래픽은 켜기입니다.",
+ "gate_graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "secs": 6.7
+}

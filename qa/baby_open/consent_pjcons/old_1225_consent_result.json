@@ -1,0 +1,215 @@
+{
+ "step1": "1 / 2 | 임신·아기 풀이 | 지금 어디쯤 와 있어요? | 안 골라도 돼요 | 병원 검사나 진료를 대신하지 않아요. | 성별은 알려 드리지 않아요. | 자연 기다림 | 시험관·시술 | 임신 중 | 기타(직접 적기) | 다음",
+ "step2": "2 / 2 | 임신·아기 풀이 | 가장 궁금한 걸 한 줄로 적어 주세요 | 비워 두면 큰 흐름으로 읽어 드려요 | 생각이 안 나면 눌러서 골라도 돼요 | 남은 기간 마음 편히 지내려면 | 몸과 마음 챙길 때는 | 아이와 나는 어떤 결일까 | 출산 준비는 언제부터 | 두 사람이 함께할 일은 | 임신 중이라면 하나만 아셔도 돼요 · 선택 | 지금 주수 | 출산예정일 | 내 여덟 글자 펼치기",
+ "after_result": {
+  "pcs": [
+   {
+    "i": "0",
+    "txt": "990원 | 우리 아이 상상화 맛보기 | 부모가 되는 내 마음자녀의 별로 본 마음삼신할머니의 한마디내가 지치는 이유이메일로 받은 링크에서 바로 보기",
+    "pressed": "false"
+   },
+   {
+    "i": "1",
+    "txt": "9,900원 | 어떤 아이일까, 나는 어떤 부모가 될까 | 고민 1개에 답해 드려요 | 우리 아이 상상화 두 장, 성격과 좋아할 놀이 | 삼신할머니 그림과 한마디 | 나는 어떤 부모가 될까, 가족 그림 | 배우자와 나눌 일 | 앞으로 다섯 해 | PD",
+    "pressed": "false"
+   },
+   {
+    "i": "2",
+    "txt": "19,800원 | 아이의 모습부터 부모의 십 년까지 | 추천 |  금색 줄은 19,800원에만 있는 내용이에요 | 고민 3개에 하나씩 따로 답해 드려요 | 우리 아이 상상화 두 장, 성격과 좋아할 놀이 | 삼신할머니 그림과 한마디 | 나는 어떤 부모가",
+    "pressed": "false"
+   }
+  ],
+  "buy": {
+   "text": "상품을 고르면 결제할 수 있어요",
+   "disabled": true,
+   "dataUrl": null
+  },
+  "lockVisible": true,
+  "swap": "pjcons-exists",
+  "lockText": "여기서부터는 테스트님만을 위해 적어 둔 이야기예요. | 무료 풀이 8쪽 · 이어지는 장 8쪽 · 여기서부터는 유료 안내예요 | 적어 주신 고민에 비춰, 일간 큰 강과 바다(壬)에 흙과 물 기운이 5개(지장간 포함)로 함께 두텁고, 아이를 보는 자리는 쇠 자리예요. 이 결에 맞춰 적어 주신 질문에 맞춰 걸어야 할 때와 조심할 때, 지금 해 둘 일이 무엇인지를 유료 풀이에서 구체적으로 짚어 드려요. | 적어 주신 고민 | 지금 상태 · 임신 중 | 남은 기간 마음 편히 지내려면 어떻게 할까요 | 적어 주신 고민에 비춰 | 편히 지내려면 일로 마음이 쓰인다면, 멀리 흐르는 큰 강 같은 내 결은 하루 한 번 숨 고르는 시간을 둘 때 편해져요. | 유료에서 이어서 답할 질문 | 1. 적어 주신 고민에 답하기 | 2. 출산 예정일과 좋은 날은 언제인가요? | 3. 아이는 어떤 아이일까요? | 유료 풀이의 ‘내 질문에 따로 쓴 답’에서 이어서 드려요. | 어떤 아이일까: 아이의 별로 본 성격, "
+ },
+ "snap_result_before_select": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "상품을 고르면 결제할 수 있어요",
+   "disabled": true,
+   "dataUrl": null
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "snap_990_selected": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "990원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/nmmWR"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "step_990_buy_before_click": {
+  "text": "990원 결제하기",
+  "disabled": false,
+  "dataUrl": "https://www.latpeed.com/products/nmmWR"
+ },
+ "snap_990_after_buy_click": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": false,
+  "consVisible": true,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "990원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/nmmWR"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "cons_modal_text": "한 가지만 확인할게요 | 적어 주신 임신·출산 상황은 건강에 관한 민감한 정보예요. 풀이를 만드는 데만 쓰고, 보내 드린 뒤 30일까지만 보관해요. 결제하지 않으면 24시간 뒤에 지워요. 동의하지 않으셔도 무료 풀이는 그대로 볼 수 있어요. | (필수) 임신·출산 상황을 풀이를 만드는 데 쓰는 것에 동의해요. 자세히 | 동의하고 계속하기 | 그만두기",
+ "snap_990_after_ok_disabled_click": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": false,
+  "consVisible": true,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "990원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/nmmWR"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "drafts_after_disabled_ok": [],
+ "snap_990_after_no": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "990원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/nmmWR"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "snap_9900_selected": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "9,900원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/gm68X"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "snap_9900_after_buy_click": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": false,
+  "consVisible": true,
+  "ckChecked": false,
+  "okDisabled": true,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "9,900원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/gm68X"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "snap_9900_checked": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": false,
+  "consVisible": true,
+  "ckChecked": true,
+  "okDisabled": false,
+  "sheetHidden": true,
+  "askHidden": true,
+  "buy": {
+   "text": "9,900원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/gm68X"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "snap_9900_after_agree": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": true,
+  "okDisabled": false,
+  "sheetHidden": false,
+  "askHidden": false,
+  "buy": {
+   "text": "9,900원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/gm68X"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "sheet_text_after_agree": "× | 팔자결 · 내 고민 | 고민 1개를 적어 주세요 | 이 고민에 한 쪽을 써서 답해 드려요. | 지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요. | 내 고민 | ‘기다리는 마음’ 고민으로 읽고, 어떻게 하면 좋을지 답해 드려요. | 생각이 안 나면 눌러서 골라도 돼요 | 남은 기간 마음 편히 지내려면 | 몸과 마음 챙길 때는 | 아이와 나는 어떤 결일까 | 출산 준비는 언제부터 | 두 사람이 함께할 일은 | 좋아요. 이 고민에 답해 드릴게요. | 이 고민으로 계속하기",
+ "drafts_after_agree": [],
+ "snap_after_close": {
+  "url": "https://paljagyeol.com/?v=1798209262",
+  "consHidden": true,
+  "consVisible": false,
+  "ckChecked": true,
+  "okDisabled": false,
+  "sheetHidden": true,
+  "askHidden": false,
+  "buy": {
+   "text": "9,900원 결제하기",
+   "disabled": false,
+   "dataUrl": "https://www.latpeed.com/products/gm68X"
+  },
+  "topic": "baby",
+  "sw": 390,
+  "cw": 390
+ },
+ "drafts_final": [],
+ "allreq_drafts": [],
+ "allreq_latpeed": [],
+ "errs": [],
+ "cerrs": []
+}

@@ -1,0 +1,30 @@
+{
+ "name": "baby_19800_03",
+ "person": "최현우",
+ "state": "early",
+ "tier": "19800",
+ "week": 10,
+ "pages": 23,
+ "exit": 1,
+ "n_bad": 2,
+ "bad": [
+  [
+   20,
+   "같은 문장",
+   "[20, 21] 가까운자리에책임이앉아있어서내바람보다해야할일이먼저떠올라요"
+  ],
+  [
+   20,
+   "같은 문장",
+   "[20, 21] 태어난날아래글자戌술은나에게편관이에요"
+  ]
+ ],
+ "kinds": [
+  "같은 문장"
+ ],
+ "verdict": "FAIL",
+ "stdout": "불합격 baby_19800_03.pdf 23쪽 2건 (글자를 못 읽는 그림 쪽 [7, 8, 17]: 사람이 봐요)\n   20쪽 같은 문장: [20, 21] 가까운자리에책임이앉아있어서내바람보다해야할일이먼저떠올라요\n   20쪽 같은 문장: [20, 21] 태어난날아래글자戌술은나에게편관이에요\n모두 1 권, 걸린 것 2",
+ "stderr": "",
+ "secs": 0.7,
+ "cmd": "/usr/local/bin/python3 /workspace/work/paljagyeol/baby-open-2026-12-26/gate_v7_c30238c9.py --date 2026-12-26 --sex m --age 44 --asks 3 --state early --graph /workspace/work/paljagyeol/baby-open-2026-12-26/out/graph/baby_19800_03.json baby_19800_03.pdf"
+}

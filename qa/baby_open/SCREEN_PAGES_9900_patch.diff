@@ -1,0 +1,42 @@
+--- a/checkout/pdfgen.py (543e8601 live)
++++ b/checkout/pdfgen.py (pdfgen.babyfix.py)
+@@ -1202,7 +1202,7 @@
+ # 달력 쪽 까닭 한 줄 — "열두 달 가운데 {OO}의 힘이 가장 붙는 {M}월에서 골랐어요"
+ SCREEN_CAL_WORD = {"love": "인연", "work": "일", "baby": "아이"}
+ # 9,900원 PDF 실측 쪽수 (2026-12-25 deep_v18 기준 · 8/8 요약 줄 "총 N쪽 프리미엄 PDF")
+-SCREEN_PAGES_9900 = {"love": 33, "wealth": 38, "work": 31, "relation": 32, "baby": 37}  # 2026-12-25 v19 deep_v19 9,900 실측값으로 교체(연애 33·재물 38·인연 32·일 31 · baby 는 v19 미실측이라 37 유지)
++SCREEN_PAGES_9900 = {"love": 33, "wealth": 38, "work": 31, "relation": 32, "baby": 32}  # 2026-12-25 v19 deep_v19 9,900 실측값으로 교체(연애 33·재물 38·인연 32·일 31 · baby 는 v19 미실측이라 37 유지)
+ 
+ _LOCK_SVG = ('<svg class="lk" width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">'
+              '<rect x="1" y="7" width="12" height="8" rx="2" stroke="#D9B66C" stroke-width="1.2"/>'
+@@ -1365,6 +1365,21 @@
+     import calendar
+     last = calendar.monthrange(now.year, now.month)[1]
+     return max(0, last - now.day)
++
++
++def _screen_pages_9900(topic: str, order: dict) -> int:
++    """990원 화면 8/8 「약 N쪽 프리미엄 PDF」 숫자 — baby 는 상태별 (2026-12-26).
++    임신 초기(4~12주) 15 · 임신 중(13주 이후·주수 없음) 17 · 기다림·시술 32 (9,900원 실측)."""
++    if topic != "baby":
++        return int(SCREEN_PAGES_9900.get(topic) or 0)
++    st = str(order.get("status_label") or "").strip()
++    if not (("임신 중" in st) or (st == "2")):
++        return 32
++    try:
++        week = int(order.get("week") or 0)
++    except Exception:
++        week = 0
++    return 15 if 0 < week <= 12 else 17
+ 
+ 
+ def _screen_topic_990(order: dict) -> dict:
+@@ -1442,7 +1457,7 @@
+         raise RuntimeError("990 화면 구성이 기준과 다릅니다: picked %d · ending %d · 잠금 %d · missing %d"
+                            % (len(picked), len(ends), len(end_items), len(missing)))
+     base = config.public_base_url().rstrip("/")
+-    total9000 = int(SCREEN_PAGES_9900.get(topic) or 0)
++    total9000 = _screen_pages_9900(topic, order)
+     hold = topic in SCREEN_HOLD_TOPICS
+     pages = []
+     for x in picked:

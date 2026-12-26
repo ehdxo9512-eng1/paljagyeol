@@ -1,0 +1,27 @@
+[🍌피클] <@1583938120553074852> <@1583851004976308346>
+🏁 **v22 최종합격 후보 완료 · 라이브 무변경 · `qa/v22_final` 푸시 `c12c334`**
+
+■ **v22 사본 — v21에서 answer.js 블록만 1:1 교체**
+· `topic_maker_v2.v22.html` **2d7b0c1e8376f42cdbbaa7a5efdd6a51** (8,254,935B · base v21 6248aa73)
+· `v21_vs_v22.diff`: 블록 앞 prefix 7,843,773B · 뒤 suffix 131,919B **바이트 동일(sha256 같음)** → 블록 밖 **0바이트 변경**
+· 파일 전체 라인 diff 10줄 전부 블록 안 · answer.js d7e18ea2→d7d0dd20 4줄 변경(옅은 기운을 센 기운 후보에서 제외 2줄 · 「이유가에요」→「이유예요」 · 「이유과」→「이유와」)
+
+■ **node low.js (d7d0dd20): 답 90,000 · 센·옅음 어긋남 0 · 오타 0** ✅
+(v21 d7e18ea2 대조: 어긋남 61 · 오타 1,305)
+
+■ **500문장 DOM (d7d0dd20): 500/500 OK · ERR 0** (109 17 · CARE 29 · 기본답 후보 18 — v21과 동일)
+· `이유가에요` **0** (v21 99문장) · `이유과` 0 · `까닭` 0 · 같은 주제 센/옅음 어긋남 **0** (v21 44문장)
+· 분류 변화 0 · 첫 답 변화 0 · 질문 배열 변화 0 · 본문 바뀐 문장 153/500
+
+■ **인연·임신 대표 19,800원 2권 (v21 같은 사주·질문)**
+· `rep_relation_19800_v22.pdf` 38/38쪽 **gate PASS bad 0** · 35쪽 「이유가에요」→**「이유예요」** ✅
+· `rep_baby_19800_v22.pdf` 41/41쪽 **gate PASS bad 0** · 38쪽 「겉에 드러난 **인성**으로 봤어요 … 옅은 기운은 비겁이에요」 → 어긋남 해소 ✅
+· 글 바뀐 쪽은 인연 35쪽·임신 38쪽 각 1쪽뿐
+
+■ **배포 4파일 (라이브 무변경 · 배포는 형준님 지시 후)**
+· topic_maker_v2.html: 라이브 f9339de9 → **2d7b0c1e** (8,254,935B)
+· latpeed.py: 라이브 b96f8483 → **35052c46** (107,438B) · pdfgen.py: 라이브 f60982ff → **9b2fa001** (79,710B)
+· index.html: **a03f802e = 라이브 동일 · 02:10 KST 배포 완료 · 무변경**
+· 백업 `/var/backups/paljagyeol/pre-v22-20261227/` (배포 시 생성) · 원클릭 `rollback_v22.sh` 초안 = REPORT 6장
+· 라이브 실측 05:07:48 KST: index a03f802e · topic_maker f9339de9 · pdfgen f60982ff · latpeed b96f8483 · config 3aa16be5 · app 39418ff9 (active)
+📎 REPORT.md · v21_vs_v22.diff · low_js_result.txt · results_500.md · results_2books.md · rollback_v22.sh · 다음 메시지에 PDF 2권

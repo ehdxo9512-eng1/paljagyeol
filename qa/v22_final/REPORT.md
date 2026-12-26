@@ -104,5 +104,9 @@ systemctl restart paljagyeol-checkout; sleep 3; systemctl is-active paljagyeol-c
 - 스크립트: `scripts/build_v22.py` · `fetch_discord_v22.py` · `render_v22.py` · `gate_v22.py` · `dom_run_v22.py` · `make_qa_v22.py` · `post_discord.py` · `fetch_live_v22.py`
 
 ## 8. qa 커밋 · Discord · 라이브 상태
-(게시 후 아래에 커밋·메시지 ID를 채운다)
+- **qa 브랜치**: `c12c334` (본체) — `qa/v22_final/` 푸시 (`ehdxo9512-eng1/paljagyeol` `qa`)
+- **Discord `#머니마니머니` (`1583846102665404506`)** 메시지 2개:
+  1. `1586476768611663974` (05:12:16 KST) — `[🍌피클]` + 클로드(`<@1583938120553074852>`)·뮤즈(`<@1583851004976308346>`) 멘션 요약 + 문서 6개(REPORT.md · v21_vs_v22.diff · low_js_result.txt · results_500.md · results_2books.md · rollback_v22.sh)
+  2. `1586476787888685107` (05:12:21 KST) — 대표 2권 PDF(`rep_relation_19800_v22.pdf` · `rep_baby_19800_v22.pdf`)
+- **라이브 무변경**: 05:07:48 · 05:12:39 KST 재확인 모두 index `a03f802e` · topic_maker `f9339de9` · pdfgen `f60982ff` · latpeed `b96f8483` · config `3aa16be5` · app `39418ff9` · `paljagyeol-checkout` active
 

@@ -1,0 +1,348 @@
+{
+ "total_checks": 141,
+ "failed": 0,
+ "fails": [],
+ "table28": [
+  {
+   "topic": "love",
+   "site": "솔로·썸",
+   "mapped": "지금은 혼자예요",
+   "in_sta": true
+  },
+  {
+   "topic": "love",
+   "site": "연애 중",
+   "mapped": "연애 중이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "love",
+   "site": "이별·재회",
+   "mapped": "헤어진 사람이 생각나요",
+   "in_sta": true
+  },
+  {
+   "topic": "love",
+   "site": "기혼",
+   "mapped": "기혼이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "취업 준비",
+   "mapped": "취업을 준비하고 있어요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "재직·이직",
+   "mapped": "이직을 생각하고 있어요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "창작·프리랜서",
+   "mapped": "내 일을 시작하고 싶어요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "학생",
+   "mapped": "취업을 준비하고 있어요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "사업",
+   "mapped": "내 일을 시작하고 싶어요",
+   "in_sta": true
+  },
+  {
+   "topic": "work",
+   "site": "쉬는 중",
+   "mapped": "쉬면서 방향을 찾고 있어요",
+   "in_sta": true
+  },
+  {
+   "topic": "baby",
+   "site": "자연 기다림",
+   "mapped": "자연스럽게 기다리고 있어요",
+   "in_sta": true
+  },
+  {
+   "topic": "baby",
+   "site": "시험관·시술",
+   "mapped": "시험관이나 인공수정을 준비해요",
+   "in_sta": true
+  },
+  {
+   "topic": "baby",
+   "site": "임신 중",
+   "mapped": "지금 임신 중이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "직장에서 월급 받아요",
+   "mapped": "직장에서 월급 받아요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "월급에 부업도 해요",
+   "mapped": "프리랜서·부업 중이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "내 일을 해요(사업·프리랜서)",
+   "mapped": "사업·가게를 해요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "연금·임대·투자로 들어와요",
+   "mapped": "직장에서 월급 받아요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "휴직 중이에요",
+   "mapped": "직장에서 월급 받아요",
+   "in_sta": true
+  },
+  {
+   "topic": "wealth",
+   "site": "지금은 쉬고 있어요·구직 중이에요",
+   "mapped": "학생·취업 준비 중이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "relation",
+   "site": "가족 사이가 고민이에요",
+   "mapped": "가족 사이가 고민이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "relation",
+   "site": "직장·동료 사이가 고민이에요",
+   "mapped": "직장·동료 사이가 고민이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "relation",
+   "site": "친구 사이가 고민이에요",
+   "mapped": "친구 사이가 고민이에요",
+   "in_sta": true
+  },
+  {
+   "topic": "relation",
+   "site": "모임·이웃 사이가 고민이에요",
+   "mapped": "모임·이웃 사이가 고민이에요",
+   "in_sta": true
+  }
+ ],
+ "six_sentences": [
+  {
+   "sentence": "남편과 헤어졌어요",
+   "topic": "love",
+   "wire_value": "기타 · 남편과 헤어졌어요",
+   "v2_status_label": "헤어진 사람이 생각나요",
+   "v2_result": "발송",
+   "v1_status_label": "기혼이에요",
+   "v1_result": "발송",
+   "note_saved": "남편과 헤어졌어요"
+  },
+  {
+   "sentence": "곧 결혼해요",
+   "topic": "love",
+   "wire_value": "기타 · 곧 결혼해요",
+   "v2_status_label": "결혼을 앞두고 있어요",
+   "v2_result": "발송",
+   "v1_status_label": "결혼을 앞두고 있어요",
+   "v1_result": "발송",
+   "note_saved": "곧 결혼해요"
+  },
+  {
+   "sentence": "썸 타는 중",
+   "topic": "love",
+   "wire_value": "기타 · 썸 타는 중",
+   "v2_status_label": "썸이 있어요",
+   "v2_result": "발송",
+   "v1_status_label": "썸이 있어요",
+   "v1_result": "발송",
+   "note_saved": "썸 타는 중"
+  },
+  {
+   "sentence": "첫째가 있고 둘째 생각 중",
+   "topic": "baby",
+   "wire_value": "첫째가 있고 둘째 생각 중",
+   "v2_status_label": "자연스럽게 기다리고 있어요",
+   "v2_result": "발송",
+   "v1_status_label": "자연스럽게 기다리고 있어요",
+   "v1_result": "발송",
+   "note_saved": "첫째가 있고 둘째 생각 중"
+  },
+  {
+   "sentence": "육아휴직 중",
+   "topic": "work",
+   "wire_value": "기타 · 육아휴직 중",
+   "v2_status_label": "쉬면서 방향을 찾고 있어요",
+   "v2_result": "발송",
+   "v1_status_label": "쉬면서 방향을 찾고 있어요",
+   "v1_result": "발송",
+   "note_saved": "육아휴직 중"
+  },
+  {
+   "sentence": "그냥 궁금해서요",
+   "topic": "love",
+   "wire_value": "기타 · 그냥 궁금해서요",
+   "v2_status_label": null,
+   "v2_result": "발송 보류(None)",
+   "v1_status_label": "지금은 혼자예요",
+   "v1_result": "발송",
+   "note_saved": "그냥 궁금해서요"
+  }
+ ],
+ "six_matrix_all_topics": {
+  "남편과 헤어졌어요": {
+   "love": "헤어진 사람이 생각나요",
+   "work": null,
+   "baby": null,
+   "wealth": null,
+   "relation": "가족 사이가 고민이에요"
+  },
+  "곧 결혼해요": {
+   "love": "결혼을 앞두고 있어요",
+   "work": null,
+   "baby": null,
+   "wealth": null,
+   "relation": null
+  },
+  "썸 타는 중": {
+   "love": "썸이 있어요",
+   "work": null,
+   "baby": null,
+   "wealth": null,
+   "relation": null
+  },
+  "첫째가 있고 둘째 생각 중": {
+   "love": null,
+   "work": null,
+   "baby": "자연스럽게 기다리고 있어요",
+   "wealth": null,
+   "relation": null
+  },
+  "육아휴직 중": {
+   "love": null,
+   "work": "쉬면서 방향을 찾고 있어요",
+   "baby": null,
+   "wealth": "직장에서 월급 받아요",
+   "relation": null
+  },
+  "그냥 궁금해서요": {
+   "love": null,
+   "work": null,
+   "baby": null,
+   "wealth": null,
+   "relation": null
+  }
+ },
+ "draft_rows": [
+  {
+   "topic": "love",
+   "input": "기타 · 남편과 헤어졌어요",
+   "outcome": "발송 대기",
+   "status_label": "헤어진 사람이 생각나요",
+   "status_note": "남편과 헤어졌어요"
+  },
+  {
+   "topic": "love",
+   "input": "기타 · 곧 결혼해요",
+   "outcome": "발송 대기",
+   "status_label": "결혼을 앞두고 있어요",
+   "status_note": "곧 결혼해요"
+  },
+  {
+   "topic": "love",
+   "input": "기타 · 썸 타는 중",
+   "outcome": "발송 대기",
+   "status_label": "썸이 있어요",
+   "status_note": "썸 타는 중"
+  },
+  {
+   "topic": "love",
+   "input": "기혼",
+   "outcome": "발송 대기",
+   "status_label": "기혼이에요",
+   "status_note": null
+  },
+  {
+   "topic": "love",
+   "input": "이별·재회",
+   "outcome": "발송 대기",
+   "status_label": "헤어진 사람이 생각나요",
+   "status_note": null
+  },
+  {
+   "topic": "love",
+   "input": "기타 · 그냥 궁금해서요",
+   "outcome": "발송 보류(PermanentError 422)",
+   "status_label": null,
+   "status_note": null,
+   "code": "LOVE_STATUS_UNRECOGNIZED"
+  },
+  {
+   "topic": "work",
+   "input": "기타 · 육아휴직 중",
+   "outcome": "발송 대기",
+   "status_label": "쉬면서 방향을 찾고 있어요",
+   "status_note": "육아휴직 중"
+  },
+  {
+   "topic": "work",
+   "input": "기타 · 그냥 궁금해서요",
+   "outcome": "발송 보류(PermanentError 422)",
+   "status_label": null,
+   "status_note": null,
+   "code": "WORK_STATUS_UNRECOGNIZED"
+  },
+  {
+   "topic": "wealth",
+   "input": "지금은 쉬고 있어요·구직 중이에요",
+   "outcome": "발송 대기",
+   "status_label": "학생·취업 준비 중이에요",
+   "status_note": null
+  },
+  {
+   "topic": "wealth",
+   "input": "내 일을 해요(사업·프리랜서)",
+   "outcome": "발송 대기",
+   "status_label": "사업·가게를 해요",
+   "status_note": null
+  },
+  {
+   "topic": "wealth",
+   "input": "기타 · 그냥 궁금해서요",
+   "outcome": "발송 보류(PermanentError 422)",
+   "status_label": null,
+   "status_note": null,
+   "code": "WEALTH_STATUS_UNRECOGNIZED"
+  },
+  {
+   "topic": "relation",
+   "input": "기타 · 그냥 궁금해서요",
+   "outcome": "발송 보류(PermanentError 422)",
+   "status_label": null,
+   "status_note": null,
+   "code": "RELATION_STATUS_UNRECOGNIZED"
+  },
+  {
+   "topic": "relation",
+   "input": "기타 · 가족이랑 자꾸 부딪혀요",
+   "outcome": "발송 대기",
+   "status_label": "가족 사이가 고민이에요",
+   "status_note": "가족이랑 자꾸 부딪혀요"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+TOTAL 141 FAIL 0
+--- 6문장
+  남편과 헤어졌어요 | love | 기타 · 남편과 헤어졌어요 → v2: 헤어진 사람이 생각나요 | v1: 기혼이에요
+  곧 결혼해요 | love | 기타 · 곧 결혼해요 → v2: 결혼을 앞두고 있어요 | v1: 결혼을 앞두고 있어요
+  썸 타는 중 | love | 기타 · 썸 타는 중 → v2: 썸이 있어요 | v1: 썸이 있어요
+  첫째가 있고 둘째 생각 중 | baby | 첫째가 있고 둘째 생각 중 → v2: 자연스럽게 기다리고 있어요 | v1: 자연스럽게 기다리고 있어요
+  육아휴직 중 | work | 기타 · 육아휴직 중 → v2: 쉬면서 방향을 찾고 있어요 | v1: 쉬면서 방향을 찾고 있어요
+  그냥 궁금해서요 | love | 기타 · 그냥 궁금해서요 → v2: None(보류) | v1: 지금은 혼자예요
+--- matrix
+  남편과 헤어졌어요 → {"love": "헤어진 사람이 생각나요", "work": null, "baby": null, "wealth": null, "relation": "가족 사이가 고민이에요"}
+  곧 결혼해요 → {"love": "결혼을 앞두고 있어요", "work": null, "baby": null, "wealth": null, "relation": null}
+  썸 타는 중 → {"love": "썸이 있어요", "work": null, "baby": null, "wealth": null, "relation": null}
+  첫째가 있고 둘째 생각 중 → {"love": null, "work": null, "baby": "자연스럽게 기다리고 있어요", "wealth": null, "relation": null}
+  육아휴직 중 → {"love": null, "work": "쉬면서 방향을 찾고 있어요", "baby": null, "wealth": "직장에서 월급 받아요", "relation": null}
+  그냥 궁금해서요 → {"love": null, "work": null, "baby": null, "wealth": null, "relation": null}

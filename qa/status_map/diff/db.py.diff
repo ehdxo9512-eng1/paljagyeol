@@ -1,0 +1,10 @@
+--- live_db.py	2026-12-26 20:22:03.715371337 +0900
++++ db.py	2026-12-26 21:13:13.851500830 +0900
+@@ -175,6 +175,7 @@
+         "sensitive_consent_at": "TEXT",
+         "draft_code": "TEXT",
+         "first_opened_at": "TEXT",
++        "status_note": "TEXT",           # 2026-12-26: 사이트 '기타(직접 적기)' 상황 문장 보존
+         "dream_json": "TEXT",
+         "deliverable_type": "TEXT NOT NULL DEFAULT 'pdf'",
+         "screen_status": "TEXT NOT NULL DEFAULT 'none'",

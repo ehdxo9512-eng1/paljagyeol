@@ -1,0 +1,20 @@
+HTML f9339de9e709ef672f918da33443e1b7 INDEX 737d672d443228020aad9b1f5feb32ce V2 da9dff98fc24ad5267b74eaa9338184e
+QST_LABELS 28 {'love': 5, 'work': 7, 'baby': 4, 'wealth': 7, 'relation': 5}
+STA_OPTIONS_EQ_CONFIG True
+LABELS28_OK True []
+SIX 남편과 헤어졌어요 | love | 기타 · 남편과 헤어졌어요 → 헤어진 사람이 생각나요 | 발송 대기(주문 생성) 
+SIX 곧 결혼해요 | love | 기타 · 곧 결혼해요 → 결혼을 앞두고 있어요 | 발송 대기(주문 생성) 
+SIX 썸 타는 중 | love | 기타 · 썸 타는 중 → 썸이 있어요 | 발송 대기(주문 생성) 
+SIX 첫째가 있고 둘째 생각 중 | baby | 첫째가 있고 둘째 생각 중 → 자연스럽게 기다리고 있어요 | 발송 대기(주문 생성) 
+SIX 육아휴직 중 | work | 기타 · 육아휴직 중 → 쉬면서 방향을 찾고 있어요 | 발송 대기(주문 생성) 
+SIX 그냥 궁금해서요 | love | 기타 · 그냥 궁금해서요 → None | 발송 보류(PermanentError 422) LOVE_STATUS_UNRECOGNIZED
+BOOK married {"ok": true, "status_label": "기혼이에요", "sta_index": 5, "pages": 41, "cover_name": "부부 이야기", "cover_sub": "두 사람의 때와 마음을, 사주 근거와 함께", "toc04": "우리 둘의 분위기", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "2a069dace9f68ef2f29ecebbc2426c07", "secs": 14.1, "error": null}
+BOOK breakup {"ok": true, "status_label": "헤어진 사람이 생각나요", "sta_index": 4, "pages": 41, "cover_name": "사랑 이야기", "cover_sub": "인연의 때와 사람을, 사주 근거와 함께", "toc04": "내게 편한 사람의 분위기", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "561e841b8b194030dd9198d413d11f4e", "secs": 15.3, "error": null}
+BOOK jobseeking {"ok": true, "status_label": "학생·취업 준비 중이에요", "sta_index": 3, "pages": 44, "cover_name": "재물 이야기", "cover_sub": "내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께", "toc04": "돈의 별", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "50a98b3d3d56e2bff95924d41b515c40", "secs": 21.7, "error": null}
+BOOK mywork {"ok": true, "status_label": "사업·가게를 해요", "sta_index": 1, "pages": 43, "cover_name": "재물 이야기", "cover_sub": "내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께", "toc04": "돈의 별", "toc04_page": 6, "over": [], "phone_danger": 0, "luminosity": 0, "md5": "abaf23ebf05f349cc2e2b7536a716d6e", "secs": 21.9, "error": null}
+DONE
+[exit 0]
+
+[stderr]
+/opt/paljagyeol/venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(

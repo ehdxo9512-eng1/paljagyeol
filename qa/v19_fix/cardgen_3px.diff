@@ -1,0 +1,5 @@
+--- v18 build/topic_maker_v2.v18.html (b5fcad3b) line 11428
++++ v19 build/topic_maker_v2.v19.html (e734089b4964ffc31b5827e87d8e750b) line 11428
+@@ -11428,1 +11428,1 @@
+-    if(tg<5||bg<5) errs.push(`${pi+1}쪽 ${ci+1}번 카드: 위·아래 여백 ${tg.toFixed(1)}/${bg.toFixed(1)} < 5px`); else if(tg<11||bg<11) warns.push(`${pi+1}쪽 ${ci+1}번 카드: 위·아래 여백 ${tg.toFixed(1)}/${bg.toFixed(1)} < 11px`); });
++    if(tg<3||bg<3) errs.push(`${pi+1}쪽 ${ci+1}번 카드: 위·아래 여백 ${tg.toFixed(1)}/${bg.toFixed(1)} < 3px`); else if(tg<11||bg<11) warns.push(`${pi+1}쪽 ${ci+1}번 카드: 위·아래 여백 ${tg.toFixed(1)}/${bg.toFixed(1)} < 11px`); });

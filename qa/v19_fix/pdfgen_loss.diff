@@ -1,0 +1,62 @@
+--- live pdfgen.py (f60982ff)
++++ QA cs/checkout/pdfgen.py (v19-fix)
+@@ -356,7 +356,7 @@
+     return int(base)
+ 
+ 
+-def _guard_dynamic_pages(pages: int, dom_pages: int, order: dict, guard: dict, trimmed):
++def _guard_dynamic_pages(pages: int, dom_pages: int, order: dict, guard: dict, trimmed, meta=None):
+     """동적 쪽수 가드. 통과하면 {expected, base, deep, mode}, 아니면 RuntimeError."""
+     kind = str(order.get('_pdf_kind') or order.get('product_id') or '')
+     topic = str(order.get('topic') or '')
+@@ -365,6 +365,12 @@
+     base = _deep_base_for(order, kind)
+     if base is None:
+         return None
++    # 2026-12-27 v19(fix): 유산 이야기가 든 임신 책은 topic_maker 의 LOSS 가 아이 그림 3쪽을 빼고 만든다(EXCL).
++    #   → meta.loss 가 참이면 그림 기준에서 3을 뺀다 (19,800: 14→11 = 그림 11장·PDF 38쪽 / 9,900: 12→9 = 그림 9장·PDF 30쪽).
++    #   숫자 검사(base_dom != base · PDF != expected 등)는 그대로 유지한다(끄지 않는다).
++    loss = bool((meta or {}).get('loss')) if topic == 'baby' else False
++    if loss:
++        base = base - 3
+     guard = guard or {}
+     probs = []
+     if kind == 'topic_19800':
+@@ -397,7 +403,8 @@
+             raise RuntimeError('PDF 쪽수가 동적 기준과 달라 보내지 않습니다: ' + ' · '.join(probs)
+                                + f' ({topic}/{kind})')
+         return {'expected': expected, 'base': base, 'deep': deep_make,
+-                'months': mD, 'years': yD, 'answers': aD, 'mode': '그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답'}
++                'months': mD, 'years': yD, 'answers': aD, 'loss': loss,
++                'mode': '그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답' + (' · loss base-3' if loss else '')}
+     # 9,900원 — trim 뒤 남은 쪽수로 같은 식
+     tm = trimmed or {}
+     deep_kept = int(tm.get('deepKept') or 0)
+@@ -422,7 +429,8 @@
+         raise RuntimeError('PDF 쪽수가 동적 기준과 달라 보내지 않습니다(9,900): ' + ' · '.join(probs)
+                            + f' ({topic}/{kind})')
+     return {'expected': expected, 'base': base, 'deep': deep_kept, 'months': month_kept,
+-            'years': year_kept, 'answers': ans_kept, 'mode': '그림·그래프 + deep유지(k 기준 trim)'}
++            'years': year_kept, 'answers': ans_kept, 'loss': loss,
++            'mode': '그림·그래프 + deep유지(k 기준 trim)' + (' · loss base-3' if loss else '')}
+ 
+ 
+ 
+@@ -636,7 +644,7 @@
+                         f"PAGE.over: 9,900원 trim 뒤에도 넘친 쪽이 있습니다 {trimmed['over']} ({topic}/{order.get('product_id')})"
+                     )
+             try:
+-                guardinfo = page.evaluate("()=>({guard:window.__DEEP_GUARD||null, trim:window.__DEEP_TRIM||null, over:window.__DEEP_OVER||null, over_pages:window.__DEEP_OVER_PAGES||null, five_tie:window.__DEEP_FIVE_TIE||0})")
++                guardinfo = page.evaluate("()=>({guard:window.__DEEP_GUARD||null, trim:window.__DEEP_TRIM||null, over:window.__DEEP_OVER||null, over_pages:window.__DEEP_OVER_PAGES||null, five_tie:window.__DEEP_FIVE_TIE||0, gate_graph:window.__GATE_GRAPH||null, meta:(window.__CARDDATA&&window.__CARDDATA.meta)?{loss:!!window.__CARDDATA.meta.loss}:null})")
+             except Exception:
+                 guardinfo = None
+ 
+@@ -679,7 +687,7 @@
+     guard_mode = None
+     try:
+         _g = (guardinfo or {}).get('guard') if isinstance(guardinfo, dict) else None
+-        _gd = _guard_dynamic_pages(pages, dom_pages, order, _g, trimmed) if guardinfo is not None else None
++        _gd = _guard_dynamic_pages(pages, dom_pages, order, _g, trimmed, (guardinfo or {}).get('meta')) if guardinfo is not None else None
+         if _gd:
+             expected_pages = _gd['expected']
+             guard_mode = _gd['mode']

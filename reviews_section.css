@@ -1,5 +1,5 @@
 /* ==========================================================================
-   팔자결 실제 후기 — reviews_section.css (v1.1 · 2026-12-26 · 20:06 클로드·뮤즈 검수 반영)
+   팔자결 실제 후기 — reviews_section.css (v1.2 · 2026-12-26 22:52 · 부제 금빛 강조·여백 + 카드 밤하늘 네이비·금빛 고급화 · v1.1 20:06 클로드·뮤즈 검수 반영)
    - 기존 index.html 의 밤하늘 네이비(#070a14·#0d1324)와 금빛(#f4cd88·#e5bf87) 위에
      yongyong.ai 리뷰 UI 를 팔자결 톤(#f0cf7a / #d8b464)으로 다시 그렸습니다.
    - 모든 선택자는 .rv-* / #rv* 로만 시작합니다. 기존 스타일을 덮지 않습니다.
@@ -41,12 +41,19 @@
 }
 .rv-sum-label{font-size:12px;font-weight:700;color:var(--rv-sub)}
 .rv-sum-count{font-size:12.5px;color:var(--rv-mut);font-variant-numeric:tabular-nums}
-.rv-lead{margin:6px 0 0;font-size:13px;line-height:1.5;color:var(--rv-sub);text-wrap:balance}
+/* 부제 — 2026-12-26 22:51 형준님: "실제 구매하신 분들의 후기예요"를 큰 금빛 글씨로 강조하고,
+   아래 첫 카드와는 숨 쉴 만큼(20px) 떼어 놓는다 */
+.rv-lead{
+  margin:10px 0 20px;
+  font-size:16.5px;font-weight:700;letter-spacing:-.02em;line-height:1.45;
+  color:#f2cf7e;text-shadow:0 0 14px rgba(242,207,126,.22);
+  text-wrap:balance;
+}
 
 /* ---------- 작성하기 버튼 (0건 화면 · 1건 이상 상·하단 공통) ---------- */
 .rv-actions{margin:12px 0 0;text-align:center}
 .rv-actions-top{margin:12px 0 0}
-.rv-actions-bot{margin:12px 0 2px}
+.rv-actions-bot{margin:16px 0 2px}
 
 /* ---------- 페이지네이션 < 1 / N > (pages > 1 일 때만 표시 — JS가 hidden 해제) ---------- */
 .rv-pager{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px 0 12px}
@@ -59,35 +66,49 @@
 .rv-pgbtn:disabled{opacity:.28;cursor:default}
 .rv-pgno{min-width:52px;font-size:13px;letter-spacing:.02em;color:var(--rv-sub);font-variant-numeric:tabular-nums}
 
-/* ---------- 후기 카드 ---------- */
-.rv-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:left}
+/* ---------- 후기 카드 (22:52 형준님 "후기 칸도 멋지게" — 밤하늘 네이비 그라데이션 + 얇은 금빛 림) ---------- */
+.rv-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;text-align:left}
 .rv-card{
-  border:1px solid var(--rv-line);border-radius:16px;
-  background:linear-gradient(180deg,#111a33 0%,#0b1224 100%);
-  padding:14px 15px 15px;box-shadow:inset 0 1px 0 #ffffff0f;
+  position:relative;
+  border:1px solid rgba(242,207,126,.24);border-radius:18px;
+  background:linear-gradient(160deg,#161f38 0%,#0f162a 100%);
+  padding:18px 18px 16px;
+  box-shadow:0 10px 26px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,235,180,.12);
 }
-.rv-head{display:flex;align-items:flex-start;gap:11px}
-/* 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타 제거, 깔끔한 금빛 별로 통일 */
+/* 카드 위 가장자리 — 은은한 금빛 한 줄 */
+.rv-card::before{
+  content:"";position:absolute;left:20px;right:20px;top:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(242,207,126,.5),transparent);
+}
+.rv-head{display:flex;align-items:flex-start;gap:12px}
+/* 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타 제거 · 22:52 금빛 테두리 글로우로 또렷하게 */
 .rv-ava{
-  width:44px;height:44px;flex:none;border-radius:50%;overflow:hidden;
-  display:grid;place-items:center;font-size:18px;line-height:1;color:var(--rv-gold);
-  background:radial-gradient(circle at 50% 32%,#1d2c52 0%,#0a1122 74%);
-  border:1px solid #e5bf8780;box-shadow:0 0 0 3px #e5bf8712,inset 0 1px 0 #ffffff1f;
+  width:46px;height:46px;flex:none;border-radius:50%;
+  display:grid;place-items:center;font-size:19px;line-height:1;color:#f7d98c;
+  background:radial-gradient(circle at 50% 30%,#22345f 0%,#0b1326 74%);
+  border:1px solid rgba(242,207,126,.55);
+  box-shadow:0 0 0 3px rgba(242,207,126,.09),0 0 16px rgba(242,207,126,.20),inset 0 1px 0 rgba(255,255,255,.14);
+  text-shadow:0 0 10px rgba(247,217,140,.45);
 }
 .rv-who{flex:1;min-width:0}
-.rv-name{margin:1px 0 0;font-size:15px;font-weight:800;line-height:1.3;color:#fff8f0;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.rv-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.rv-name{margin:1px 0 0;font-size:15.5px;font-weight:800;line-height:1.3;color:#fff8f0;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .rv-chip{
-  display:inline-flex;align-items:center;font-size:11px;font-weight:700;line-height:1.3;
-  padding:3px 8px;border-radius:999px;white-space:nowrap;
+  display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;line-height:1.3;
+  padding:3px 9px;border-radius:999px;white-space:nowrap;
 }
-.rv-chip.topic{color:var(--rv-gold3);border:1px solid #e5bf8744;background:#e5bf8710}
-.rv-rate{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;padding-top:1px}
-.rv-score{display:inline-flex;align-items:center;gap:3px;font-size:13.5px;font-weight:800;color:var(--rv-gold);font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif;letter-spacing:.01em}
-.rv-score .rv-st{font-style:normal;font-size:13px;line-height:1}
-.rv-date{font-size:11.5px;color:var(--rv-mut);letter-spacing:.01em;font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif}
+.rv-chip.topic{
+  color:#f4d590;letter-spacing:.01em;
+  border:1px solid rgba(242,207,126,.36);
+  background:linear-gradient(180deg,rgba(242,207,126,.16) 0%,rgba(242,207,126,.06) 100%);
+  box-shadow:inset 0 1px 0 rgba(255,240,200,.10);
+}
+.rv-rate{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:5px;text-align:right;padding-top:2px}
+.rv-score{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:800;color:#f6d68b;font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif;letter-spacing:.01em}
+.rv-score .rv-st{font-style:normal;font-size:15px;line-height:1;color:#f2cf7e;text-shadow:0 0 10px rgba(242,207,126,.5)}
+.rv-date{font-size:11.5px;color:#a89a92;letter-spacing:.02em;font-family:"PjRound","Pretendard Variable",Pretendard,sans-serif}
 .rv-text{
-  margin:11px 0 0;font-size:14px;line-height:1.66;color:#efe2d9;
+  margin:12px 0 0;font-size:14.5px;line-height:1.65;color:#efe2d9;
   word-break:keep-all;overflow-wrap:anywhere;
   display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
 }
@@ -103,10 +124,10 @@
 .rv-empty-s{margin:4px 0 0;font-size:12px;line-height:1.5;color:var(--rv-sub)}
 .rv-write{
   margin-top:10px;min-height:44px;padding:0 20px;
-  border:1px solid #f0cf7ab3;border-radius:12px;
+  border:1px solid rgba(242,207,126,.72);border-radius:12px;
   background:linear-gradient(180deg,#1e2a4e 0%,#131c38 100%);
   color:var(--rv-gold);font-size:14px;font-weight:700;cursor:pointer;
-  box-shadow:inset 0 1px 0 #ffffff1a; -webkit-tap-highlight-color:transparent;
+  box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.16); -webkit-tap-highlight-color:transparent;
 }
 .rv-write:active{background:#0f1730}
 .rv-write-sm{min-height:42px;margin-top:0;padding:0 18px;font-size:13.5px;border-radius:12px}
@@ -204,6 +225,7 @@ body:has(#rvSheet:not([hidden])) #pjTabbar{display:none}
 
 @media (min-width:640px){
   .rv-h{font-size:30px}
+  .rv-lead{font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){
   .rv-sec *,#rvSheet *{transition:none!important;animation:none!important}

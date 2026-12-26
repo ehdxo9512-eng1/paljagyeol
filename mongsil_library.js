@@ -967,13 +967,20 @@
     return Promise.resolve();
   }
   function handleLoginPending() {
+    var pending = false;
     try {
       if (sessionStorage.getItem('pj_login_pending') === '1') {
         sessionStorage.removeItem('pj_login_pending');
-        if (state.me) toast('카카오로 로그인했어요 · ' + (state.me.nickname || '') + '님');
+        pending = true;
       }
     } catch (e) { }
-    return Promise.resolve();
+    if (pending) {
+      if (state.me) toast('카카오로 로그인했어요 · ' + (state.me.nickname || '') + '님');
+      else toast('로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.');
+      /* 2026-12-26 night P0: 로그인 복귀(성공·취소·뒤로 가기 모두) → 묻지 않고 보던 결과를 바로 펴고 보던 자리로 */
+      try { if (typeof window.__pjAutoRestore === 'function') window.__pjAutoRestore(); } catch (e) { }
+    }
+    return Promise.resolve(!!state.me);
   }
   function cleanupLoginQuery() {
     try {
@@ -1247,9 +1254,10 @@
       var pd = $('paydock');
       if (pd) {
         var po = new MutationObserver(function () {
-          if (pd.classList.contains('on') && !state.me && !state.paySheetShown && sheetCooldownOver()) {
+          /* 2026-12-26 night P0: 결제 막대 첫 등장 시 로그인 시트 자동 오픈 OFF
+             — 결제는 로그인 없이 되므로 손님이 '보관함에 담기'·로그인 버튼을 직접 누를 때만 연다 */
+          if (pd.classList.contains('on') && !state.me && !state.paySheetShown) {
             state.paySheetShown = true;
-            openSheet('pay');
           }
         });
         po.observe(pd, { attributes: true, attributeFilter: ['class'] });
@@ -1288,7 +1296,10 @@
 
     refreshMe().then(function (me) {
       renderWho();
-      if (!me) { ensureSaveProfileCheckbox(); renderMy(); renderLibrary(); return; }
+      if (!me) {
+        handleLoginPending();   /* 2026-12-26 night P0: 로그인 취소·뒤로 가기 복귀도 보던 결과를 바로 복원 */
+        ensureSaveProfileCheckbox(); renderMy(); renderLibrary(); return;
+      }
       return handleLoginPending()
         .then(function () { return refreshBirth(); })
         .then(function () { return autoClaimGuest(); })

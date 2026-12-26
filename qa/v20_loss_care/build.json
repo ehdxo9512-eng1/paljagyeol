@@ -1,0 +1,28 @@
+{
+ "answer_block": {
+  "old_len": 125346,
+  "new_len": 125674,
+  "a0": 6822676,
+  "a1": 6948022
+ },
+ "crisis_3": {
+  "plain": 2,
+  "escaped": 1,
+  "new_re_len": 1205
+ },
+ "topic_maker": {
+  "base_md5": "e734089b4964ffc31b5827e87d8e750b",
+  "dst_md5": "3e671873fade0480cdd81963c49c4a67",
+  "size": 8246627,
+  "answer_md5": "5fc6d928258b80f9e1d7d6a718b50042",
+  "crisis_md5": "467f32c0a2e9b45ffb42a05ea1444dc1"
+ },
+ "crisis_after": {
+  "old_plain": 0,
+  "old_esc": 0,
+  "new_plain": 3,
+  "new_esc": 1
+ },
+ "lossv_uses": 7,
+ "diff_lines": 77
+}

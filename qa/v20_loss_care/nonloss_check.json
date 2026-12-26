@@ -1,0 +1,102 @@
+{
+ "baby_wait_nonloss": {
+  "v19": {
+   "ok": true,
+   "pages": 41,
+   "meta": {
+    "loss": false,
+    "sit": "wait",
+    "early": false
+   },
+   "error": null
+  },
+  "v20": {
+   "ok": true,
+   "pages": 41,
+   "meta": {
+    "loss": false,
+    "sit": "wait",
+    "early": false
+   },
+   "error": null
+  },
+  "identical": true,
+  "n_diff_pages": 0,
+  "diffs": []
+ },
+ "baby_mid_nonloss": {
+  "v19": {
+   "ok": true,
+   "pages": 25,
+   "meta": {
+    "loss": false,
+    "sit": "preg",
+    "early": false
+   },
+   "error": null
+  },
+  "v20": {
+   "ok": true,
+   "pages": 25,
+   "meta": {
+    "loss": false,
+    "sit": "preg",
+    "early": false
+   },
+   "error": null
+  },
+  "identical": true,
+  "n_diff_pages": 0,
+  "diffs": []
+ },
+ "baby_early_nonloss": {
+  "v19": {
+   "ok": true,
+   "pages": 23,
+   "meta": {
+    "loss": false,
+    "sit": "preg",
+    "early": true
+   },
+   "error": null
+  },
+  "v20": {
+   "ok": true,
+   "pages": 23,
+   "meta": {
+    "loss": false,
+    "sit": "preg",
+    "early": true
+   },
+   "error": null
+  },
+  "identical": true,
+  "n_diff_pages": 0,
+  "diffs": []
+ },
+ "love_dating": {
+  "v19": {
+   "ok": true,
+   "pages": 41,
+   "meta": {
+    "loss": false,
+    "sit": "dating",
+    "early": null
+   },
+   "error": null
+  },
+  "v20": {
+   "ok": true,
+   "pages": 41,
+   "meta": {
+    "loss": false,
+    "sit": "dating",
+    "early": null
+   },
+   "error": null
+  },
+  "identical": true,
+  "n_diff_pages": 0,
+  "diffs": []
+ }
+}

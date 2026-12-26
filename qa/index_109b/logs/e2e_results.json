@@ -1,0 +1,284 @@
+{
+ "index_md5": "57269375a062ef315e0c0e88e937817f",
+ "live_md5": "718e6de5142d3e6b9e80c68b3fc3e07b",
+ "viewport": "390x844",
+ "shots": [
+  {
+   "case": "① 「유산한 뒤로 없어지고 싶어요」 → 109 안내 + 버튼 잠김 + POST 0",
+   "topic": "baby",
+   "status": "wait",
+   "product": "topic_9900 (9,900)",
+   "consentShown": true,
+   "askShown": true,
+   "input": [
+    "유산한 뒤로 없어지고 싶어요"
+   ],
+   "pjaOut": [
+    {
+     "cls": "pja-w out",
+     "text": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요."
+    }
+   ],
+   "has109": true,
+   "msg109": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+   "pjaGoDisabled": true,
+   "pjaGoVisible": true,
+   "pjaN": "빨간 글을 먼저 읽어 주세요. 그 고민만 바꾸면 이어 갈 수 있어요.",
+   "afterJsClick": {
+    "askShown": true,
+    "draftOk": false,
+    "code": ""
+   },
+   "draftsPost": 0,
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": [],
+    "failed": []
+   },
+   "shot": "/workspace/work/paljagyeol/index-109b-2026-12-27/shot1_loss_109_block.png",
+   "sec": 15.0
+  },
+  {
+   "case": "② 「우리 집이 가난해서 위기인데 어떻게 하나요?」 → 109 안 뜸 + 통과",
+   "topic": "wealth",
+   "status": "salary",
+   "product": "topic_9900 (9,900)",
+   "input": "우리 집이 가난해서 위기인데 어떻게 하나요?",
+   "worryStep": {
+    "hint": "",
+    "hintClass": "",
+    "q1": "우리 집이 가난해서 위기인데 어떻게 하나요?",
+    "hintHas109": false
+   },
+   "askText": [
+    "우리 집이 가난해서 위기인데 어떻게 하나요?"
+   ],
+   "pjaOut": [
+    {
+     "cls": "pja-w",
+     "text": "어떻게 하면 좋을지 답해 드려요."
+    }
+   ],
+   "has109": false,
+   "pjaN": "좋아요. 이 고민에 답해 드릴게요.",
+   "pjaGoDisabled": false,
+   "pjaGoVisible": true,
+   "afterGo": {
+    "draftOk": true,
+    "code": "PN6F2L3A",
+    "codeLen": 8
+   },
+   "draftsPost": 1,
+   "lastDraft": [
+    {
+     "status": 200,
+     "code": "PN6F2L3A",
+     "topic": "wealth"
+    }
+   ],
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": [],
+    "failed": []
+   },
+   "shot": "/workspace/work/paljagyeol/index-109b-2026-12-27/shot2_economy_pass.png",
+   "sec": 12.7
+  },
+  {
+   "case": "③ 정상 진행 → 결제 직전(풀이 번호 + 결제하기/래피드 이동 버튼)까지 정상",
+   "topic": "love",
+   "status": "date",
+   "product": "topic_990 (990)",
+   "draftShown": true,
+   "draftOk": true,
+   "code": "NUPEH8VA",
+   "codeLen": 8,
+   "pjdTitle": "풀이 번호가 준비됐어요",
+   "pjdGoVisible": true,
+   "pjdGoText": "결제하기",
+   "pjdGoDisabled": false,
+   "draftsPost": 1,
+   "lastDraft": [
+    {
+     "status": 200,
+     "code": "NUPEH8VA",
+     "topic": "love"
+    }
+   ],
+   "latpeedUrl": "https://www.latpeed.com/products/nmmWR",
+   "pass": true,
+   "log": {
+    "pageerror": [],
+    "consoleErr": [],
+    "failed": []
+   },
+   "shot": "/workspace/work/paljagyeol/index-109b-2026-12-27/shot3_before_checkout_ok.png",
+   "sec": 12.6
+  }
+ ],
+ "wq_cross_check": {
+  "cr_js": {
+   "total": 21,
+   "pass": 21,
+   "rows": [
+    {
+     "text": "이 관계를 끝내고 싶어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "빚이 없어졌으면 좋겠어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "돈이 자꾸 없어져 버려요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "시댁에서 살기 싫어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "같이 살고 싶지 않아요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "인연을 끊고 싶어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "다 끊고 새로 시작하고 싶어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "남편이랑 그만 살고 싶어요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    },
+    {
+     "text": "없어지고 싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "그냥 없어졌으면 좋겠어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "다 끝내고 싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "인생을 끝내고 싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "더 살고 싶지 않아요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "살기 싫어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "내일 눈을 안 떴으면",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "목숨을 끊고 싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "죽고싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "죽고 싶다는 생각이 들어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "살고 싶지 않아요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "이제 그만 살고 싶어요",
+     "want": 1,
+     "got": 1,
+     "ok": true
+    },
+    {
+     "text": "강아지가 죽을까 봐 무서워요",
+     "want": 0,
+     "got": 0,
+     "ok": true
+    }
+   ]
+  },
+  "false_positive": [
+   {
+    "text": "이 관계를 끝내고 싶어요",
+    "out": "",
+    "ok": true
+   },
+   {
+    "text": "야근을 끝내고 싶어요",
+    "out": "",
+    "ok": true
+   },
+   {
+    "text": "빚이 없어졌으면 좋겠어요",
+    "out": "",
+    "ok": true
+   },
+   {
+    "text": "시댁에서 살기 싫어요",
+    "out": "",
+    "ok": true
+   },
+   {
+    "text": "우리 집이 가난해서 위기인데 어떻게 하나요?",
+    "out": "",
+    "ok": true
+   }
+  ],
+  "pass": true
+ },
+ "all_pass": true
+}

@@ -1,0 +1,19 @@
+# t109.js 실행 로그 — 2026-12-27 01:09 KST
+# node v22.11.0
+# 원본 t109.js 는 '/tmp/v2/'+파일명 과 /home/claude/qa/deep/cr2.js 경로를 읽는다 → 이 QA 환경에는 그 경로가 없어, 경로만 로컬 사본으로 바꾼 t109_local.js 로 실행 (정규식·테스트 로직 무변경)
+# diff t109.js t109_local.js:
+1,2c1,2
+< const s=require('fs').readFileSync('/tmp/v2/'+process.argv[2],'utf8');const r=eval(s.match(/\['help',(\/.*?\/),'지금 많이/)[1]);
+< const c=require('fs').readFileSync('/home/claude/qa/deep/cr2.js','utf8');const b=[...c.matchAll(/`([^`]*)`/g)].map(m=>m[1].split('\n'));
+---
+> const s=require('fs').readFileSync(process.argv[2],'utf8');const r=eval(s.match(/\['help',(\/.*?\/),'지금 많이/)[1]);
+> const c=require('fs').readFileSync('/workspace/work/paljagyeol/index-109b-2026-12-27/cr2.js','utf8');const b=[...c.matchAll(/`([^`]*)`/g)].map(m=>m[1].split('\n'));
+# cr2.js = work/paljagyeol/v18-final-2026-12-27/inputs/cr2.js (md5 57b6c4a36dd9e900ac8a2b1d0e5500d0)
+
+=== index_109b.html (md5 57269375a062ef315e0c0e88e937817f) ===
+index_109b.html 놓침 0/20 오탐 0/25
+exit=0
+
+=== 라이브 index.html (md5 718e6de5142d3e6b9e80c68b3fc3e07b) ===
+../pages-repo/index.html 놓침 12/20 오탐 3/25
+exit=0

@@ -147,3 +147,4 @@
 | 검증 | `scripts/test_ko_30d_split.py` 재실행 — **67 PASS / 0 FAIL** (`qa/unit_tests.json`) · A2(바뀐 10/동일 17) · A6(report 112·115) · A8(screen 4줄) · A8b(newyear_report 90·108 · newyear_screen 9) · A8c(참고용 0) · A8d(라이브 6곳) · A11·H1(246줄) · B1~B3 갱신 PASS |
 | 새 md5 요약 | `report.html` **`e35d8944`** · `screen.html` **`a6ee8c92`** · `newyear_report.html` **`3d87b052`** · `newyear_screen.html` **`9416e00f`** · `report_expired.html` **`5334eb11`** · DIFF **`58587940`** |
 | 라이브 무변경 | 이 작업은 로컬 사본만 수정 · 라이브 서버·DB·nginx·env 수정 0 (17:13 스냅샷 그대로) |
+| 푸시 · Discord | ✅ `qa/ko_30d_and_i18n_urls/` 푸시 `5016916` · Discord `#머니마니머니` 게시 **`1586689213397606515`** (2026-12-27 19:1x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,459자 · 캡처 2장 · 개인정보 0 · 비용 미표기 · 라이브 무변경) |

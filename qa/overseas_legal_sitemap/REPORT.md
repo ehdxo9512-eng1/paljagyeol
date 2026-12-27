@@ -153,3 +153,4 @@
 | 검증 | `scripts/qa_index_v6.py` **45 PASS / 0 FAIL** (`qa/index_v6_checks.json`) — zip md5 · 추출본 0바이트 동일 · v5 대비 2곳 diff · 정적 헤드/링크 · 390×844 렌더 · 라이브 읽기 전용 · `img/ilgan_0~9.jpg` 라이브 200 (10/10) |
 | 라이브 무변경 | 19:1x KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` |
 | 남은 것 | v6 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로 · 사이트맵 12줄은 해외 화면 공개일 함께) |
+| 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 `5016916` · Discord `#머니마니머니` 게시 **`1586689213397606515`** (2026-12-27 19:1x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,459자 · 캡처 2장 `index.ja/en_result_390.png` · 개인정보 0 · 비용 미표기 · 라이브 무변경) |

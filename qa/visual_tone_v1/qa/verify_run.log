@@ -1,0 +1,16 @@
+PASS src.NL_H=0 0
+PASS src.참고용=0 0
+PASS src.❤=0 
+PASS src.mz-col nl=0 
+PASS src.mz-row nl=0 
+PASS src.참고 잔여(의미상 다른 말·주석만) [(1666, 1, '/* 초록 참고 박스: 제목↔큰 글자 붙이고 본문 줄간격을 다른 본문과 같은 리듬으로 */'), (2997, 1, '   - 표준 12운성 / 십신 10종 / 신살 10종 / 합충형파해 / 신강·신약·용신·희신·기신(조후 참고)'), (3103, 1, '/* 신강·신약 + 용신·희신·기신 (억부 + 조후 참고) */'), (3931, 1, 'const MR_AVOID6={"love": {"up": ["너무 빨리 결론을 재촉하지 마세요.", "들뜬 마음에 약속을 과하'), (5155, 1, ' detail:[[/
+== love pages 16 small 0 cham [] over []
+== wealth pages 16 small 0 cham [] over []
+== work pages 16 small 0 cham [] over []
+== baby pages 16 small 0 cham [] over []
+== relation pages 16 small 0 cham [] over []
+== home small 0
+== overlay small today [] newyear []
+== library small 0
+written qa/verify_tone.json
+SUMMARY {"total": 84, "pass": 84, "all_pass": true} FAILS []

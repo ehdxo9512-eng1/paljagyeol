@@ -1,0 +1,32 @@
+{
+ "990": {
+  "ok": true,
+  "code": "QATEST01",
+  "opened": [
+   "https://www.latpeed.com/products/nmmWR?draft=QATEST01"
+  ],
+  "expect": "https://www.latpeed.com/products/nmmWR?draft=QATEST01",
+  "pass": true
+ },
+ "9900": {
+  "ok": true,
+  "code": "QATEST01",
+  "opened": [
+   "https://www.latpeed.com/products/gm68X?draft=QATEST01"
+  ],
+  "expect": "https://www.latpeed.com/products/gm68X?draft=QATEST01",
+  "pass": true
+ },
+ "drafts_posted": 2,
+ "drafts_products": [
+  "topic_990",
+  "topic_9900"
+ ],
+ "errs": {
+  "pageerror": [],
+  "console": [],
+  "console_resource_fail_count": 0,
+  "requestfailed": []
+ },
+ "all_pass": true
+}

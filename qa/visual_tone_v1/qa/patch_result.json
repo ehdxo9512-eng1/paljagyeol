@@ -1,0 +1,237 @@
+{
+ "edits": [
+  {
+   "label": "p5x: 시안 A 마크업 + (참고)·겉 글자만 삭제",
+   "count": 1,
+   "old": "me(ve(\"내 안의 다섯 기운\",\"오행으로 보는 나\")+`<p class=\"el-note\">지장간까지 센 오행 · 합 ${(t.nh||t.n).reduce((a,b)=>a+b,0)}개</p><div class=\"e",
+   "new": "me(ve(\"내 안의 다섯 기운\",\"오행으로 보는 나\")+`<p class=\"el-note\">지장간까지 센 오행 · 합 ${(t.nh||t.n).reduce((a,b)=>a+b,0)}개</p><div class=\"o"
+  },
+  {
+   "label": "stat: 「다섯 기운 균형」 막대 블록 삭제 (3쪽)",
+   "count": 1,
+   "old": " +'<div class=\"mc-sec\"><p class=\"mc-h\"><b>다섯 기운 균형</b><span>'+(t.P.length===4?gl+' 그대로':'겉 글자 6개 기준')+'</span></p><div c",
+   "new": ""
+  },
+  {
+   "label": "stat: 곁에 두면 좋은 기운(참고) → (참고) 제거",
+   "count": 1,
+   "old": "<span class=\"mc-gk\">곁에 두면 좋은 기운(참고)</span>",
+   "new": "<span class=\"mc-gk\">곁에 두면 좋은 기운</span>"
+  },
+  {
+   "label": "용신 문장: 참고해요 → 좋아요",
+   "count": 4,
+   "old": "' 보태는 쪽으로 참고해요.'",
+   "new": "' 보태는 쪽이 좋아요.'"
+  },
+  {
+   "label": "용신 문장: 함께 참고해요 → 함께 보태면 좋아요",
+   "count": 1,
+   "old": "' 함께 참고해요.'",
+   "new": "' 함께 보태면 좋아요.'"
+  },
+  {
+   "label": "johuLine: 조후 참고 → 계절로 보면",
+   "count": 4,
+   "old": "'조후 참고: ",
+   "new": "'계절로 보면: "
+  },
+  {
+   "label": "johuLine: 참고돼요 → 좋아요",
+   "count": 2,
+   "old": "참고돼요.",
+   "new": "좋아요."
+  },
+  {
+   "label": "용어 풀이: 보는 참고예요 → 보는 말이에요",
+   "count": 3,
+   "old": "섬세한지 보는 참고예요. 좋고 나쁨은 아니에요.",
+   "new": "섬세한지 보는 말이에요. 좋고 나쁨은 아니에요."
+  },
+  {
+   "label": "6쪽: 참고가 돼요 → 좋아요",
+   "count": 1,
+   "old": "쪽이 참고가 돼요.",
+   "new": "쪽이 좋아요."
+  },
+  {
+   "label": "샘플 캡션: (참고)·다섯 기운 균형 문구 정리",
+   "count": 1,
+   "old": "여덟 글자 오행 배치 · 다섯 기운 균형(지장간까지 센 오행 16개) · 곁에 두면 좋은 기운(참고)",
+   "new": "여덟 글자 오행 배치 · 곁에 두면 좋은 기운"
+  },
+  {
+   "label": "직업 약한 기운 문장: 참고예요 제거",
+   "count": 1,
+   "old": "단정이 아니라 참고예요.",
+   "new": "단정이 아니에요."
+  },
+  {
+   "label": "임신 유료 목록: 기운 참고로 → 기운에 맞춰",
+   "count": 2,
+   "old": "기운 참고로 고른 날 5일 달력",
+   "new": "기운에 맞춰 고른 날 5일 달력"
+  },
+  {
+   "label": "질문 라벨: (참고) 제거",
+   "count": 1,
+   "old": "'곁에 두면 좋은 기운(참고)은?'",
+   "new": "'곁에 두면 좋은 기운은?'"
+  },
+  {
+   "label": "임신 리포트 목차: 기운 참고로 → 기운에 맞춰",
+   "count": 1,
+   "old": "\"기운 참고로 고른 날\"",
+   "new": "\"기운에 맞춰 고른 날\""
+  },
+  {
+   "label": "초롱카드 저장 그림 라벨: (참고) 제거",
+   "count": 1,
+   "old": "var pre=\"곁에 두면 좋은 기운(참고)  \"",
+   "new": "var pre=\"곁에 두면 좋은 기운  \""
+  },
+  {
+   "label": "해몽 안내: 참고 풀이예요 → 풀이예요",
+   "count": 1,
+   "old": "전통 해몽을 바탕으로 한 참고 풀이예요.",
+   "new": "전통 해몽을 바탕으로 한 풀이예요."
+  },
+  {
+   "label": "mst: 전문 용어 4블록 → 접기 1개(기본 접힘) · (참고) 제거 · 조후 참고 → 계절로 보면",
+   "count": 1,
+   "old": " h+='<div class=\"mxr mx-st\"><b>'+c.st.label+' <small class=\"mxs-gap\">참고</small></b><details class=\"mstd\" open><summary><",
+   "new": " h+='<details class=\"fold mstfold\"><summary><span class=\"fold-t\">명식표 더 읽기 · 용어와 근거</span></summary><div class=\"mstfold-b"
+  },
+  {
+   "label": "mz13: NL_H 가짜 막대 → mzPane 가린 글 판",
+   "count": 1,
+   "old": "  var NL_H=[72,78,84,86,82,76,70,67,69,75,81,85];\n  var cols=NL_H.map(function(hh){\n   return '<div class=\"mz-col nl\" ar",
+   "new": "  X+='<section class=\"pg dk me mz mz13\"><div class=\"glow\"></div><div class=\"mz-wrap\"><header><h2>'+P.p12[0]+'</h2></head"
+  },
+  {
+   "label": "mz14: 스켈레톤 달 행 → mzPane 가린 글 판",
+   "count": 1,
+   "old": " if((BABY&&!PB2)||\"love\"===n||\"work\"===n){\n  var rows=\"\",sum=\"\";\n  if(typeof pjY!==\"undefined\"&&pjY&&pjY.length===12){\n ",
+   "new": " X+='<section class=\"pg dk me mz mz14\"><div class=\"glow\"></div><div class=\"mz-wrap\"><header><h2>'+P.p14[0]+'</h2></heade"
+  },
+  {
+   "label": "mz9: 재물·직업 그림 교체 (thumb_wealth / thumb_work)",
+   "count": 1,
+   "old": "X+=he(\"guide_thread\",\"<div class=\\\"mz-wrap\\\"><h2 class=\\\"mz-t\\\">\"+P.p9[0]",
+   "new": "X+=he(\"wealth\"===n?\"mz9_wealth\":\"work\"===n?\"mz9_work\":\"guide_thread\",\"<div class=\\\"mz-wrap\\\"><h2 class=\\\"mz-t\\\">\"+P.p9[0"
+  },
+  {
+   "label": "mz16: 뿌연 veil_* → 또렷한 초롱 하늘(veil_love_neutral) 1장 통일",
+   "count": 1,
+   "old": "X+=he((\"love\"===n&&\"m\"===m(\"lik\").value)?\"veil_love_neutral\":\"veil_\"+n,\"<div class=\\\"mz-wrap\\\"><h2 class=\\\"mz-t veil-t\\\"",
+   "new": "X+=he(\"veil_love_neutral\",\"<div class=\\\"mz-wrap\\\"><h2 class=\\\"mz-t veil-t\\\">\""
+  },
+  {
+   "label": "se: mz9_wealth / mz9_work 이미지 등록",
+   "count": 1,
+   "old": "se={guide_cover:\"img/guide_cover.jpg\",",
+   "new": "se={mz9_wealth:\"img/thumb_wealth_350.webp\",mz9_work:\"img/thumb_work_350.webp\",guide_cover:\"img/guide_cover.jpg\","
+  },
+  {
+   "label": "desktop: 새 data-im 도 390 비율 유지 목록에 추가",
+   "count": 1,
+   "old": "#strip>.pg[data-im=\"guide_thread\"],#strip>.pg[data-im=\"guide_work\"],#strip>.pg[data-im=\"guide_baby\"]{width:390px",
+   "new": "#strip>.pg[data-im=\"guide_thread\"],#strip>.pg[data-im=\"guide_work\"],#strip>.pg[data-im=\"guide_baby\"],#strip>.pg[data-im="
+  },
+  {
+   "label": "svg: 금빛 초롱 심볼 pj-ic-lantern 추가",
+   "count": 1,
+   "old": "",
+   "new": "pj-ic-lantern"
+  },
+  {
+   "label": "신년 작은 카드: ❤️ → 금빛 초롱",
+   "count": 1,
+   "old": "<span class=\"gqs\">커피 한 잔 값으로 보는 2027 나의 운세 ❤️</span>",
+   "new": "<span class=\"gqs\">커피 한 잔 값으로 보는 2027 나의 운세<svg class=\"ny-lt\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#pj-ic-lant"
+  },
+  {
+   "label": "신년 첫 화면: ❤️ → 금빛 초롱",
+   "count": 1,
+   "old": "<p class=\"ov-sub\">커피 한 잔 값으로 보는 2027 나의 운세 ❤️<br>",
+   "new": "<p class=\"ov-sub\">커피 한 잔 값으로 보는 2027 나의 운세<svg class=\"ny-lt\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#pj-ic-lant"
+  },
+  {
+   "label": "보관함 필터 칩 정적 라벨: 전체 0 → 전체",
+   "count": 1,
+   "old": ">전체 0</button>",
+   "new": ">전체</button>"
+  },
+  {
+   "label": "보관함 필터 칩 정적 라벨: 화면 0 → 화면",
+   "count": 1,
+   "old": ">화면 0</button>",
+   "new": ">화면</button>"
+  },
+  {
+   "label": "보관함 필터 칩 정적 라벨: PDF 0 → PDF",
+   "count": 1,
+   "old": ">PDF 0</button>",
+   "new": ">PDF</button>"
+  },
+  {
+   "label": "보관함 필터 칩 정적 라벨: 무료 0 → 무료",
+   "count": 1,
+   "old": ">무료 0</button>",
+   "new": ">무료</button>"
+  },
+  {
+   "label": "body 끝: <style id=\"tonev1\"> 주입 (본문 뒤쪽 <style> 들보다 뒤 → 우선 적용)",
+   "count": 1,
+   "old": "</body>",
+   "new": "<style id=\"tonev1\">…</style></body>"
+  },
+  {
+   "label": "reviews.js: 아바타 → 금박 이니셜",
+   "count": 1,
+   "old": "    // 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타·띠 이름 제거(개인 특정 방지)\n    var ava = el('span', 'rv-ava', AVI);\n    ava.setAttribute('a",
+   "new": "    // visual-tone-v1: 먹색 원 + 금박 이니셜 (닉네임 첫 글자 · 회색 ✦ 플레이스홀더 제거)\n    var ava = el('span', 'rv-ava', (String(r.nickname |"
+  },
+  {
+   "label": "reviews.js: 상단 몰림 → 하단 메타 행(날짜·별점) 분리",
+   "count": 1,
+   "old": "    var rate = el('div', 'rv-rate');\n    var score = el('span', 'rv-score');\n    score.setAttribute('role', 'img');\n    ",
+   "new": "    // visual-tone-v1: 날짜·별점은 하단 메타 행으로 분리 (값 자체는 그대로)\n    var score = el('span', 'rv-score');\n    score.setAttribute('r"
+  },
+  {
+   "label": "library.js: 필터 칩 0 기계 표기 제거(0 이면 숫자 없이)",
+   "count": 1,
+   "old": "        btns[i].textContent = (f === 'all' ? '전체' : f === 'screen' ? '화면' : f === 'pdf' ? 'PDF' : '무료') + ' ' + (counts[",
+   "new": "        var cN = counts[f] || 0;\n        btns[i].textContent = (f === 'all' ? '전체' : f === 'screen' ? '화면' : f === 'pdf'"
+  },
+  {
+   "label": "library.js: 무료로 내 사주 보기 → 금박 버튼(.pj-freebtn), 카카오 노랑은 유지",
+   "count": 1,
+   "old": "        var go = el('button', 'pj-kakao sm', '무료로 내 사주 보기');",
+   "new": "        var go = el('button', 'pj-freebtn', '무료로 내 사주 보기');"
+  }
+ ],
+ "assets": {
+  "reviews_section.css": {
+   "md5": "efe569c0946def807994a31e0be8ab38",
+   "bytes": 14665
+  },
+  "reviews_section.js": {
+   "md5": "52f72ff01e294d51828fc57120ce18b1",
+   "bytes": 16461
+  },
+  "mongsil_library.css": {
+   "md5": "067e69ff2ed21f7c1bf39504121497ec",
+   "bytes": 32489
+  },
+  "mongsil_library.js": {
+   "md5": "11ac1495db15323531bc3e31d8d2d95a",
+   "bytes": 67368
+  }
+ },
+ "html": {
+  "bytes": 1108455,
+  "md5": "e32422b006ceb874e8c69d9b1bf3f523",
+  "lines": 8198
+ }
+}

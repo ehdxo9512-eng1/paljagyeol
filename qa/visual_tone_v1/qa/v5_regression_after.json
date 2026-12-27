@@ -1,0 +1,1225 @@
+{
+ "at_kst": "2026-12-27 20:02:56",
+ "viewport": "390x844 (is_mobile=True, has_touch=True → pointer:coarse)",
+ "target": "index_tone_v1.html (visual-tone-v1 사본) + 4 asset overrides, assets proxied read-only from live",
+ "base": "http://127.0.0.1:8791/index.html",
+ "states": [
+  {
+   "topic": "love",
+   "status": "solo",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "solo"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "새 인연은 언제쯤",
+    "이 사람과 이어질까",
+    "나와 맞는 사람은",
+    "고백하기 좋은 때는",
+    "연락을 먼저 해도 될까"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "love",
+   "status": "date",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "date"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "이 사람과 오래 갈까",
+    "결혼은 언제가 좋을까",
+    "자주 부딪히는 이유는",
+    "서로 맞춰 가려면",
+    "관계가 깊어지는 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "love",
+   "status": "back",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "back"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "다시 연락해도 될까",
+    "다시 만날 흐름이 있을까",
+    "마음 정리는 언제쯤",
+    "새 인연은 언제쯤",
+    "같은 일을 반복하지 않으려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "love",
+   "status": "married",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "married"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "부부 사이가 편해지려면",
+    "서로 맞춰 가는 법은",
+    "함께 큰일 정하기 좋은 때는",
+    "가족 일로 부딪힐 때는",
+    "둘만의 시간 갖기 좋은 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "prep",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "prep"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "합격 소식은 언제쯤",
+    "나와 맞는 일은",
+    "지원 많이 넣기 좋은 때는",
+    "자격 준비는 언제 시작할까",
+    "면접에서 나를 보여 주려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "move",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "move"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "언제 옮기면 좋을까",
+    "지금 자리에 남을까",
+    "승진·평가가 좋은 때는",
+    "연봉 이야기 꺼내기 좋은 때는",
+    "윗사람과 잘 지내려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "free",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "free"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "일이 몰리는 때는",
+    "내 일을 알리기 좋은 때는",
+    "단가 올리기 좋은 때는",
+    "쉬어 갈 때는 언제",
+    "나와 맞는 일의 방식은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "student",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "student"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "공부가 손에 안 잡힐 때는",
+    "시험에 힘이 붙는 때는",
+    "나와 맞는 공부 방법은",
+    "진로는 어떻게 정할까",
+    "시험 앞두고 떨릴 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "biz",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "biz"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "손님은 어떻게 모을까",
+    "일을 넓혀도 될까",
+    "가격을 올려도 될까",
+    "함께 일할 사람은",
+    "계속할지 줄일지 고민될 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "rest",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "rest"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "다시 움직이기 좋은 때는",
+    "나와 맞는 일은",
+    "내 일을 시작해도 될까",
+    "배움을 시작하기 좋은 때는",
+    "지금 무엇부터 할까"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "baby",
+   "status": "wait",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "wait"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "아이 소식은 언제쯤",
+    "마음 편히 기다리려면",
+    "지금 무엇을 챙기면 좋을까",
+    "두 사람이 함께할 일은",
+    "쉬어 갈 때는 언제"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "baby",
+   "status": "ivf",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "ivf"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "시술을 기다리며 챙길 것은",
+    "마음 편히 지나가려면",
+    "몸 쉬어 갈 때는",
+    "두 사람이 함께할 일은",
+    "기다리는 동안 챙길 것은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "baby",
+   "status": "preg",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "preg"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "남은 기간 마음 편히 지내려면",
+    "몸과 마음 챙길 때는",
+    "아이와 나는 어떤 결일까",
+    "출산 준비는 언제부터",
+    "두 사람이 함께할 일은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "salary",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "salary"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "돈이 모이는 때는",
+    "새기 쉬운 곳은",
+    "부업을 시작해도 될까",
+    "큰 지출은 언제가 나을까",
+    "모으는 습관 만들려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "side",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "side"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "부업을 키워도 될까",
+    "두 수입 관리하려면",
+    "새기 쉬운 곳은",
+    "부업 정리할 때는",
+    "돈이 모이는 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "biz",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "biz"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "들어오는 때와 나가는 때는",
+    "일을 넓혀도 될까",
+    "새기 쉬운 곳은",
+    "정산·정리하기 좋은 때는",
+    "나에게 맞는 돈 버는 방식은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "asset",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "asset"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "지키기 좋은 때는",
+    "큰 결정을 앞두고 챙길 것은",
+    "새기 쉬운 곳은",
+    "정리하기 좋은 때는",
+    "나에게 맞는 돈 관리 방식은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "leave",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "leave"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "다시 들어오는 때는",
+    "지금 지출 줄이려면",
+    "복귀 준비는 언제",
+    "새기 쉬운 곳은",
+    "작게 벌어 보기 좋은 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "rest",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "rest"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "다시 들어오는 때는",
+    "지금 지출 줄이려면",
+    "나에게 맞는 돈 버는 방식은",
+    "작게 벌어 보기 좋은 때는",
+    "새기 쉬운 곳은"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "status": "family",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "family"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "가족과 편해지려면",
+    "부딪히는 이유는",
+    "먼저 다가가기 좋은 때는",
+    "거리 두기가 필요할 때는",
+    "내 마음 지키려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "status": "work",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "work"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "동료와 잘 지내려면",
+    "윗사람과 부딪힐 때는",
+    "도와줄 사람은 언제",
+    "말 꺼내기 좋은 때는",
+    "거리 두기가 필요할 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "status": "friend",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "friend"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "이 친구와 잘 지낼까",
+    "서운함 풀기 좋은 때는",
+    "새 친구가 생기는 때는",
+    "거리 두기가 필요할 때는",
+    "내 마음 지키려면"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "status": "group",
+   "coarse": true,
+   "pre_hq1": true,
+   "pre_hq2": false,
+   "pre_pressed": [],
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "group"
+   ],
+   "activeId": "",
+   "activeTag": "BODY",
+   "focusLog": [],
+   "xwFocused": false,
+   "chips": [
+    "모임에서 편해지려면",
+    "관계가 넓어지는 때는",
+    "부딪히는 사람과 어떻게",
+    "도와줄 사람은 언제",
+    "거리 두기가 필요할 때는"
+   ],
+   "scrollW": 390,
+   "innerW": 390,
+   "stepOver": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  }
+ ],
+ "etc": [
+  {
+   "topic": "love",
+   "stay": {
+    "hq1": true,
+    "hq2": false,
+    "hqn": "1",
+    "pressed": [
+     "etc"
+    ],
+    "xetcWrapHidden": false,
+    "xetcVisible": true,
+    "activeId": "xetc",
+    "focusLog": []
+   },
+   "empty_next": {
+    "erShown": true,
+    "erText": "지금 상황을 한 줄로 적어 주세요.",
+    "hq1": true,
+    "hq2": false
+   },
+   "after_text_next": {
+    "hq1": false,
+    "hq2": true,
+    "hqn": "2",
+    "pressed": [
+     "etc"
+    ],
+    "activeId": "",
+    "focusLog": []
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "stay": {
+    "hq1": true,
+    "hq2": false,
+    "hqn": "1",
+    "pressed": [
+     "etc"
+    ],
+    "xetcWrapHidden": false,
+    "xetcVisible": true,
+    "activeId": "xetc",
+    "focusLog": []
+   },
+   "empty_next": {
+    "erShown": true,
+    "erText": "지금 상황을 한 줄로 적어 주세요.",
+    "hq1": true,
+    "hq2": false
+   },
+   "after_text_next": {
+    "hq1": false,
+    "hq2": true,
+    "hqn": "2",
+    "pressed": [
+     "etc"
+    ],
+    "activeId": "",
+    "focusLog": []
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "baby",
+   "stay": {
+    "hq1": true,
+    "hq2": false,
+    "hqn": "1",
+    "pressed": [
+     "etc"
+    ],
+    "xetcWrapHidden": false,
+    "xetcVisible": true,
+    "activeId": "xetc",
+    "focusLog": []
+   },
+   "empty_next": {
+    "erShown": true,
+    "erText": "지금 상황을 한 줄로 적어 주세요.",
+    "hq1": true,
+    "hq2": false
+   },
+   "after_text_next": {
+    "hq1": false,
+    "hq2": true,
+    "hqn": "2",
+    "pressed": [
+     "etc"
+    ],
+    "activeId": "",
+    "focusLog": []
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "stay": {
+    "hq1": true,
+    "hq2": false,
+    "hqn": "1",
+    "pressed": [
+     "etc"
+    ],
+    "xetcWrapHidden": false,
+    "xetcVisible": true,
+    "activeId": "xetc",
+    "focusLog": []
+   },
+   "empty_next": {
+    "erShown": true,
+    "erText": "지금 상황을 한 줄로 적어 주세요.",
+    "hq1": true,
+    "hq2": false
+   },
+   "after_text_next": {
+    "hq1": false,
+    "hq2": true,
+    "hqn": "2",
+    "pressed": [
+     "etc"
+    ],
+    "activeId": "",
+    "focusLog": []
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "stay": {
+    "hq1": true,
+    "hq2": false,
+    "hqn": "1",
+    "pressed": [
+     "etc"
+    ],
+    "xetcWrapHidden": false,
+    "xetcVisible": true,
+    "activeId": "xetc",
+    "focusLog": []
+   },
+   "empty_next": {
+    "erShown": true,
+    "erText": "지금 상황을 한 줄로 적어 주세요.",
+    "hq1": true,
+    "hq2": false
+   },
+   "after_text_next": {
+    "hq1": false,
+    "hq2": true,
+    "hqn": "2",
+    "pressed": [
+     "etc"
+    ],
+    "activeId": "",
+    "focusLog": []
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  }
+ ],
+ "chip_click": {
+  "chips": [
+   "새 인연은 언제쯤",
+   "이 사람과 이어질까",
+   "나와 맞는 사람은",
+   "고백하기 좋은 때는",
+   "연락을 먼저 해도 될까"
+  ],
+  "after_chip1": {
+   "xwValue": "새 인연은 언제쯤",
+   "activeId": "",
+   "activeTag": "BUTTON",
+   "focusLog": [],
+   "xwFocused": false
+  },
+  "after_chip2": {
+   "xwValue": "이 사람과 이어질까",
+   "activeId": "",
+   "activeTag": "BUTTON",
+   "focusLog": [],
+   "xwFocused": false
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "pass": true
+ },
+ "back": {
+  "bk_visible_step2": true,
+  "after_first_back": {
+   "hq1": true,
+   "hq2": false,
+   "hqn": "1",
+   "pressed": [
+    "solo"
+   ]
+  },
+  "reselect_other_state": {
+   "hq1": false,
+   "hq2": true,
+   "hqn": "2",
+   "pressed": [
+    "date"
+   ]
+  },
+  "back_again": {
+   "hq1": true,
+   "hq2": false,
+   "pressed": [
+    "date"
+   ]
+  },
+  "same_state_retap_observation": {
+   "hq1": true,
+   "hq2": false,
+   "pressed": []
+  },
+  "reselect_date_again": {
+   "hq2": true,
+   "pressed": [
+    "date"
+   ]
+  },
+  "back_to_step1_before_exit": {
+   "hq1": true,
+   "hq2": false
+  },
+  "prev_step": {
+   "hq1": false,
+   "hq2": false,
+   "xy": true,
+   "hqBack": "object",
+   "scrollW": 390,
+   "innerW": 390
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "pass": true
+ },
+ "flows": [
+  {
+   "topic": "love",
+   "status": "solo",
+   "chip": "새 인연은 언제쯤",
+   "resultShown": true,
+   "pjafExists": true,
+   "pjafVisible": true,
+   "q1": "새 인연은 언제쯤",
+   "heading": "「새 인연은 언제쯤」",
+   "scrollW": 390,
+   "innerW": 390,
+   "docOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "work",
+   "status": "prep",
+   "chip": "합격 소식은 언제쯤",
+   "resultShown": true,
+   "pjafExists": true,
+   "pjafVisible": true,
+   "q1": "합격 소식은 언제쯤",
+   "heading": "「합격 소식은 언제쯤」",
+   "scrollW": 390,
+   "innerW": 390,
+   "docOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "baby",
+   "status": "wait",
+   "chip": "아이 소식은 언제쯤",
+   "resultShown": true,
+   "pjafExists": true,
+   "pjafVisible": true,
+   "q1": "아이 소식은 언제쯤",
+   "heading": "「아이 소식은 언제쯤」",
+   "scrollW": 390,
+   "innerW": 390,
+   "docOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "wealth",
+   "status": "salary",
+   "chip": "돈이 모이는 때는",
+   "resultShown": true,
+   "pjafExists": true,
+   "pjafVisible": true,
+   "q1": "돈이 모이는 때는",
+   "heading": "「돈이 모이는 때는」",
+   "scrollW": 390,
+   "innerW": 390,
+   "docOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "topic": "relation",
+   "status": "family",
+   "chip": "가족과 편해지려면",
+   "resultShown": true,
+   "pjafExists": true,
+   "pjafVisible": true,
+   "q1": "가족과 편해지려면",
+   "heading": "「가족과 편해지려면」",
+   "scrollW": 390,
+   "innerW": 390,
+   "docOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  }
+ ],
+ "desktop_pointer_fine": {
+  "coarse": false,
+  "hq2": true,
+  "after_advance_activeId": "xw",
+  "after_advance_focusLog": [
+   "xw@4501"
+  ],
+  "after_chip_activeId": "xw",
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "pass": true,
+  "note": "fine pointer(데스크톱) 게이트 확인용 — 기존처럼 자동 포커스 동작"
+ },
+ "summary": {
+  "states_total": 23,
+  "states_pass": 23,
+  "etc_total": 5,
+  "etc_pass": 5,
+  "chip_click_pass": true,
+  "back_pass": true,
+  "flows_total": 5,
+  "flows_pass": 5,
+  "desktop_gate_pass": true,
+  "asset_requests": 783,
+  "asset_non200": [],
+  "ev_local_204_count": 5
+ },
+ "all_pass": true
+}

@@ -1,0 +1,132 @@
+{
+ "baby:preg": {
+  "n": 16,
+  "cham": false,
+  "nlh": 0,
+  "im16": {
+   "im": "veil_love_neutral",
+   "n": "16",
+   "total": "16"
+  },
+  "im9": {
+   "im": "guide_thread",
+   "n": "9",
+   "total": "16"
+  },
+  "exfold": true,
+  "mz13pane": 1,
+  "mz14pane": 1,
+  "mstfold": false,
+  "docOver": false,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  }
+ },
+ "love:date": {
+  "n": 16,
+  "cham": false,
+  "nlh": 0,
+  "im16": {
+   "im": "veil_love_neutral",
+   "n": "16",
+   "total": "16"
+  },
+  "im9": {
+   "im": "guide_thread",
+   "n": "9",
+   "total": "16"
+  },
+  "exfold": true,
+  "mz13pane": 1,
+  "mz14pane": 1,
+  "mstfold": false,
+  "docOver": false,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  }
+ },
+ "work:biz": {
+  "n": 16,
+  "cham": false,
+  "nlh": 0,
+  "im16": {
+   "im": "veil_love_neutral",
+   "n": "16",
+   "total": "16"
+  },
+  "im9": {
+   "im": "mz9_work",
+   "n": "9",
+   "total": "16"
+  },
+  "exfold": true,
+  "mz13pane": 1,
+  "mz14pane": 1,
+  "mstfold": false,
+  "docOver": false,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  }
+ },
+ "wealth:asset": {
+  "n": 16,
+  "cham": false,
+  "nlh": 0,
+  "im16": {
+   "im": "veil_love_neutral",
+   "n": "16",
+   "total": "16"
+  },
+  "im9": {
+   "im": "mz9_wealth",
+   "n": "9",
+   "total": "16"
+  },
+  "exfold": true,
+  "mz13pane": 1,
+  "mz14pane": 1,
+  "mstfold": false,
+  "docOver": false,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  }
+ },
+ "relation:group": {
+  "n": 16,
+  "cham": false,
+  "nlh": 0,
+  "im16": {
+   "im": "veil_love_neutral",
+   "n": "16",
+   "total": "16"
+  },
+  "im9": {
+   "im": "guide_thread",
+   "n": "9",
+   "total": "16"
+  },
+  "exfold": true,
+  "mz13pane": 1,
+  "mz14pane": 1,
+  "mstfold": false,
+  "docOver": false,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  }
+ }
+}

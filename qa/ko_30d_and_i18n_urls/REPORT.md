@@ -98,7 +98,7 @@
 | `patch/DIFF_vs_live.patch` · `patch/checkout/` | 190줄 diff · 바뀐 7파일 사본 |
 | `docs/URL_STRUCTURE_JA_EN.md` · `docs/live_nginx_paljagyeol.conf.txt` | URL 구조 제안 · 라이브 nginx 설정 사본(md5 `46774f29`) |
 | `inputs/live_site/` | 라이브 index.html(`697f7486`) · done/terms/refund/privacy · robots · sitemap 사본 |
-| `qa/` | `unit_tests.json`(64/0) · `patch_manifest.json` · `live_snapshot.json` · `live_unchanged_recheck.json` · `live_probe.json` · `i18n_urls_checks.json` · `entry_paths.json` · `old_ko_tests.json` · `renders/`(`live_ko_outputs.json`·`patched_ko_outputs.json`·`ko_order_seed.json`) · `post_result.json` |
+| `qa/` | `unit_tests.json`(64/0) · `patch_manifest.json` · `live_snapshot.json` · `live_unchanged_recheck.json` · `i18n_urls_checks.json` · `entry_paths.json` · `old_ko_tests.json` · `renders/`(`live_ko_outputs.json`·`patched_ko_outputs.json`·`ko_order_seed.json`) · `post_result.json` |
 | `scripts/` | `snapshot_live_ko.py` · `make_patch_ko_30d.py` · `render_ko_split.py` · `check_i18n_urls.py` · `test_ko_30d_split.py` · `post_discord_report_ko30.py` |
 | `discord/post_result.json` | Discord 게시 결과 |
 

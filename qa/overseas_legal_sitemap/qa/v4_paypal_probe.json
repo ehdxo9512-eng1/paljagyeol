@@ -1,0 +1,42 @@
+{
+ "ja": {
+  "hasbuy_before": false,
+  "hasbuy_after": true,
+  "state": {
+   "pjDraftAttrHidden": false,
+   "pjDraftDisplay": "none",
+   "code": "12345678",
+   "visibleTop": [
+    "ov"
+   ],
+   "paypalSheet": false,
+   "scrollW": 390
+  },
+  "reqs": [
+   "GET https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvari",
+   "GET https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@40",
+   "POST https://api.paljagyeol.com/api/drafts"
+  ],
+  "errs": []
+ },
+ "en": {
+  "hasbuy_before": false,
+  "hasbuy_after": true,
+  "state": {
+   "pjDraftAttrHidden": false,
+   "pjDraftDisplay": "none",
+   "code": "12345678",
+   "visibleTop": [
+    "ov"
+   ],
+   "paypalSheet": false,
+   "scrollW": 390
+  },
+  "reqs": [
+   "GET https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvari",
+   "GET https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@40",
+   "POST https://api.paljagyeol.com/api/drafts"
+  ],
+  "errs": []
+ }
+}

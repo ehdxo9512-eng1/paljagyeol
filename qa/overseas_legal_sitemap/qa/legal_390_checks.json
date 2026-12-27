@@ -1,0 +1,809 @@
+{
+ "pages": {
+  "refund.ja.html": {
+   "lang": "ja",
+   "title": "八字結 返金について",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2130,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "返金について",
+   "h2n": 10,
+   "small": null,
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/refund.ja_390.png"
+  },
+  "terms.ja.html": {
+   "lang": "ja",
+   "title": "八字結 利用規約",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2244,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "利用規約",
+   "h2n": 9,
+   "small": "最終改定日：2026年12月27日",
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/terms.ja_390.png"
+  },
+  "privacy.ja.html": {
+   "lang": "ja",
+   "title": "八字結 プライバシーポリシー",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2508,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "プライバシーポリシー",
+   "h2n": 9,
+   "small": "最終改定日：2026年12月27日。変更するときは、7日前にこのページでお知らせします。",
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/privacy.ja_390.png"
+  },
+  "refund.en.html": {
+   "lang": "en",
+   "title": "Paljagyeol refund policy",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2041,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "Refund policy",
+   "h2n": 10,
+   "small": null,
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/refund.en_390.png"
+  },
+  "terms.en.html": {
+   "lang": "en",
+   "title": "Paljagyeol Terms of use",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2214,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "Terms of use",
+   "h2n": 9,
+   "small": "Last updated: December 27, 2026",
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/terms.en_390.png"
+  },
+  "privacy.en.html": {
+   "lang": "en",
+   "title": "Paljagyeol Privacy policy",
+   "scrollW": 390,
+   "clientW": 390,
+   "scrollH": 2360,
+   "over": [],
+   "hangulOutsideBiz": 0,
+   "hangulBiz": 43,
+   "bodyFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "pFont": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1Font": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "h1": "Privacy policy",
+   "h2n": 9,
+   "small": "Last updated: December 27, 2026. If this changes, we will post a notice here 7 days before.",
+   "linkCount": 4,
+   "pageerrors": [],
+   "capture": "qa/captures/privacy.en_390.png"
+  }
+ },
+ "sitemap": {},
+ "index_links": {
+  "index.ja.html": {
+   "visibleTop": [
+    "gate",
+    "ov"
+   ],
+   "hangulOv": 0,
+   "scrollW": 390,
+   "foot": [
+    "refund.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  "index.en.html": {
+   "visibleTop": [
+    "gate",
+    "ov"
+   ],
+   "hangulOv": 0,
+   "scrollW": 390,
+   "foot": [
+    "refund.en.html",
+    "terms.en.html",
+    "privacy.en.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  }
+ },
+ "pass": 112,
+ "fail": 0,
+ "checks": [
+  {
+   "name": "refund.ja.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "refund.ja.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "refund.ja.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.ja.html 내부 링크 실재 (['index.ja.html', 'terms.ja.html', 'privacy.ja.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.ja.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html"
+   ]
+  },
+  {
+   "name": "terms.ja.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.ja.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "terms.ja.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "terms.ja.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.ja.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.ja.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.ja.html 내부 링크 실재 (['index.ja.html', 'refund.ja.html', 'privacy.ja.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.ja.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.ja.html",
+    "refund.ja.html",
+    "privacy.ja.html"
+   ]
+  },
+  {
+   "name": "privacy.ja.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.ja.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "privacy.ja.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "privacy.ja.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.ja.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.ja.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.ja.html 내부 링크 실재 (['index.ja.html', 'terms.ja.html', 'refund.ja.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.ja.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.ja.html",
+    "terms.ja.html",
+    "refund.ja.html"
+   ]
+  },
+  {
+   "name": "refund.en.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "refund.en.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "refund.en.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.en.html 내부 링크 실재 (['index.en.html', 'terms.en.html', 'privacy.en.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.en.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.en.html",
+    "terms.en.html",
+    "privacy.en.html"
+   ]
+  },
+  {
+   "name": "terms.en.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "terms.en.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "terms.en.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.en.html 내부 링크 실재 (['index.en.html', 'refund.en.html', 'privacy.en.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.en.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.en.html",
+    "refund.en.html",
+    "privacy.en.html"
+   ]
+  },
+  {
+   "name": "privacy.en.html exists",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.en.html 본문 한글 0 (s10 사업자 값 제외)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "privacy.en.html s10 사업자 정보 블록 = refund와 동일 예외(data-i18n-excuse)",
+   "ok": true,
+   "detail": {
+    "biz_hangul": 43
+   }
+  },
+  {
+   "name": "privacy.en.html 산세리프 스택 (body Noto Sans KR/JP + sans-serif, h1 Hahmlet + sans-serif fallback)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.en.html Google Fonts link (Hahmlet · Noto Sans JP · Noto Sans KR)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.en.html 자리표시자 잔여 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.en.html 내부 링크 실재 (['index.en.html', 'terms.en.html', 'refund.en.html'])",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.en.html 링크는 같은 언어(index/terms/refund/privacy .lang.html)",
+   "ok": true,
+   "detail": [
+    "index.en.html",
+    "terms.en.html",
+    "refund.en.html"
+   ]
+  },
+  {
+   "name": "terms.ja JSON 문장 누락 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.ja 제목 = JSON title",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.ja JSON 문장 누락 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.ja 제목 = JSON title",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en JSON 문장 누락 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.en 제목 = JSON title",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.en JSON 문장 누락 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.en 제목 = JSON title",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html = v6 원본(957341b4) 링크 2곳만 교체 · 나머지 0바이트 동일",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html 링크 같은 언어(terms/privacy.ja.html)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html = v6 원본(9de0d523) 링크 2곳만 교체 · 나머지 0바이트 동일",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html 링크 같은 언어(terms/privacy.en.html)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.ja 「お届けした日から」 있음",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en 「from the day we deliver」 있음",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.ja.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.ja.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.ja.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "refund.en.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "terms.en.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "privacy.en.html 옛 문구 없음 (お支払いの日から / day of payment)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "sitemap KO 4 URL 원문 그대로 접두 보존",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "sitemap XML 파싱 ok · URL 12개 (KO 4 + JA/EN 8)",
+   "ok": true,
+   "detail": [
+    "https://paljagyeol.com/",
+    "https://paljagyeol.com/terms.html",
+    "https://paljagyeol.com/refund.html",
+    "https://paljagyeol.com/privacy.html",
+    "https://paljagyeol.com/index.ja.html",
+    "https://paljagyeol.com/terms.ja.html",
+    "https://paljagyeol.com/refund.ja.html",
+    "https://paljagyeol.com/privacy.ja.html",
+    "https://paljagyeol.com/index.en.html",
+    "https://paljagyeol.com/terms.en.html",
+    "https://paljagyeol.com/refund.en.html",
+    "https://paljagyeol.com/privacy.en.html"
+   ]
+  },
+  {
+   "name": "sitemap JA/EN 8 URL 전부 out/site 파일 실재",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "sitemap KO 4 URL 무변경",
+   "ok": true,
+   "detail": [
+    "https://paljagyeol.com/",
+    "https://paljagyeol.com/terms.html",
+    "https://paljagyeol.com/refund.html",
+    "https://paljagyeol.com/privacy.html"
+   ]
+  },
+  {
+   "name": "refund.ja.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.ja.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "refund.ja.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "refund.ja.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.ja.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.ja.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "terms.ja.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "terms.ja.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.ja.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.ja.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "privacy.ja.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "privacy.ja.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.en.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "refund.en.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "refund.en.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "refund.en.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.en.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "terms.en.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "terms.en.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "terms.en.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.en.html 390px 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "privacy.en.html 화면 텍스트 한글 0 (s10 제외)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "privacy.en.html computed body/p = sans-serif 스택 · h1 = Hahmlet + sans-serif",
+   "ok": true,
+   "detail": [
+    "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif"
+   ]
+  },
+  {
+   "name": "privacy.en.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.ja.html 푸터에 ['refund.ja.html', 'terms.ja.html', 'privacy.ja.html'] 링크",
+   "ok": true,
+   "detail": [
+    "refund.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html"
+   ]
+  },
+  {
+   "name": "index.ja.html canonical = https://paljagyeol.com/index.ja.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html #nyonly CSS에 #paypal-sheet 허용 · #ov/#gate만 노출",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html 첫 화면 390 넘침 0 · #ov/#gate만 표시",
+   "ok": true,
+   "detail": [
+    "gate",
+    "ov"
+   ]
+  },
+  {
+   "name": "index.ja.html 첫 화면(#ov) 한글 0",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "index.ja.html 푸터 링크 렌더 = refund/terms/privacy .ja.html + 문의 mailto",
+   "ok": true,
+   "detail": [
+    "refund.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  {
+   "name": "index.ja.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.en.html 푸터에 ['refund.en.html', 'terms.en.html', 'privacy.en.html'] 링크",
+   "ok": true,
+   "detail": [
+    "refund.en.html",
+    "terms.en.html",
+    "privacy.en.html"
+   ]
+  },
+  {
+   "name": "index.en.html canonical = https://paljagyeol.com/index.en.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html #nyonly CSS에 #paypal-sheet 허용 · #ov/#gate만 노출",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html 첫 화면 390 넘침 0 · #ov/#gate만 표시",
+   "ok": true,
+   "detail": [
+    "gate",
+    "ov"
+   ]
+  },
+  {
+   "name": "index.en.html 첫 화면(#ov) 한글 0",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "index.en.html 푸터 링크 렌더 = refund/terms/privacy .en.html + 문의 mailto",
+   "ok": true,
+   "detail": [
+    "refund.en.html",
+    "terms.en.html",
+    "privacy.en.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  {
+   "name": "index.en.html 페이지 오류 0",
+   "ok": true,
+   "detail": []
+  }
+ ]
+}

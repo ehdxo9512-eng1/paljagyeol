@@ -1,0 +1,33 @@
+{
+ "checked_at_kst": "2026-12-27 17:47:20",
+ "method": "read-only GET https://paljagyeol.com/* (배포·수정 0)",
+ "live": {
+  "sitemap.xml": {
+   "md5": "43360f450ddef1bebaf72cd05c265000",
+   "bytes": 322
+  },
+  "terms.html": {
+   "md5": "a86cccbb963ea138f912062e2dce1b4f",
+   "bytes": 5474
+  },
+  "privacy.html": {
+   "md5": "df0ccbc42b931fd8b3636056cab4dc75",
+   "bytes": 9294
+  },
+  "refund.html": {
+   "md5": "5f0f7d4505448c41ac5f59ac9dc3957b",
+   "bytes": 4048
+  },
+  "index.html": {
+   "md5": "697f748651d82f5e81fd44026f973b67",
+   "bytes": 1097347
+  }
+ },
+ "ja_en_not_live": {
+  "index.ja.html": "404",
+  "terms.ja.html": "404"
+ },
+ "base_matches_live": true,
+ "pages_repo_head": "0a76f9c (bundle v3 index 697f7486 · 2026-12-27 14:17 KST)",
+ "note": "라이브 index 는 아직 bundle v3(697f7486) — index_v4_answer_first(504b80be) 는 라이브 전. 우리 산출물은 out/site 사본만."
+}

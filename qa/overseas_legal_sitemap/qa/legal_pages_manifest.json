@@ -1,0 +1,111 @@
+{
+ "inputs": {
+  "terms_privacy_ja_en.json": {
+   "md5": "a13a9934c5144fdbde402e789de651d6",
+   "bytes": 11354
+  },
+  "mail_refund_ja_en.json": {
+   "md5": "ad63a11ee315654e968e3621bd240c55",
+   "bytes": 9958
+  },
+  "refund.ja.html": {
+   "md5": "957341b4aa2a91538061e63969efb9e0",
+   "bytes": 4004
+  },
+  "refund.en.html": {
+   "md5": "9de0d523d19ef84afc078f2c6e1e6b7d",
+   "bytes": 3486
+  },
+  "newyear_lang_v4.zip": {
+   "md5": "13d613c38975db66ad58547f4c04232e",
+   "bytes": 111992
+  },
+  "claude_msg_v4.json": {
+   "md5": "a85bef43103749f696db225f64d06afc",
+   "bytes": 4489
+  },
+  "overseas_first.png": {
+   "md5": "2aad50005502e4707acb2517d27942de",
+   "bytes": 664065
+  }
+ },
+ "pages": {
+  "refund.ja.html": {
+   "md5": "093aaf090afeefeba08d71f858256b3b",
+   "bytes": 4010,
+   "origin": "inputs/refund.ja.html (overseas-server-v6 out/site 그대로) + 하단 링크 2곳 같은 언어로 교체",
+   "v6_md5": "957341b4aa2a91538061e63969efb9e0",
+   "v6_bytes": 4004,
+   "link_patch": [
+    [
+     "terms.html",
+     "terms.ja.html"
+    ],
+    [
+     "privacy.html",
+     "privacy.ja.html"
+    ]
+   ],
+   "only_2_links_changed": true
+  },
+  "refund.en.html": {
+   "md5": "28de7f4d4d7c858cc4ae32ff5dc174b9",
+   "bytes": 3492,
+   "origin": "inputs/refund.en.html (overseas-server-v6 out/site 그대로) + 하단 링크 2곳 같은 언어로 교체",
+   "v6_md5": "9de0d523d19ef84afc078f2c6e1e6b7d",
+   "v6_bytes": 3486,
+   "link_patch": [
+    [
+     "terms.html",
+     "terms.en.html"
+    ],
+    [
+     "privacy.html",
+     "privacy.en.html"
+    ]
+   ],
+   "only_2_links_changed": true
+  },
+  "terms.ja.html": {
+   "md5": "10948fd555b502f390a438ead484ba43",
+   "bytes": 4151,
+   "origin": "inputs/terms_privacy_ja_en.json"
+  },
+  "privacy.ja.html": {
+   "md5": "d822aeee111dec7597ba61c3f03ae576",
+   "bytes": 4515,
+   "origin": "inputs/terms_privacy_ja_en.json"
+  },
+  "terms.en.html": {
+   "md5": "ae61297bfeb36370475ceb465ef633a2",
+   "bytes": 3681,
+   "origin": "inputs/terms_privacy_ja_en.json"
+  },
+  "privacy.en.html": {
+   "md5": "942f8014a8564735b532f4096e7ded83",
+   "bytes": 3935,
+   "origin": "inputs/terms_privacy_ja_en.json"
+  }
+ },
+ "sitemap": {
+  "md5": "88552520a116fa9d7a2df7a20b53aac6",
+  "bytes": 792,
+  "ko_prefix_identical": true,
+  "ko_urls": [
+   "https://paljagyeol.com/",
+   "https://paljagyeol.com/terms.html",
+   "https://paljagyeol.com/refund.html",
+   "https://paljagyeol.com/privacy.html"
+  ],
+  "added_urls": [
+   "https://paljagyeol.com/index.ja.html",
+   "https://paljagyeol.com/terms.ja.html",
+   "https://paljagyeol.com/refund.ja.html",
+   "https://paljagyeol.com/privacy.ja.html",
+   "https://paljagyeol.com/index.en.html",
+   "https://paljagyeol.com/terms.en.html",
+   "https://paljagyeol.com/refund.en.html",
+   "https://paljagyeol.com/privacy.en.html"
+  ]
+ }
+}

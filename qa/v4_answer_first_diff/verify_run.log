@@ -1,0 +1,23 @@
+love_solo pass= True | heading 「새 인연은 언제쯤」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+love_date pass= True | heading 「이 사람과 오래 갈까」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+love_back pass= True | heading 「다시 연락해도 될까」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+love_married pass= True | heading 「부부 사이가 편해지려면」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+work_student pass= True | heading 「시험에 힘이 붙는 때는」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+work_biz pass= True | heading 「손님은 어떻게 모을까」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+work_rest pass= True | heading 「다시 움직이기 좋은 때는」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+wealth_salary pass= True | heading 「돈이 모이는 때는」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+relation_family pass= True | heading 「가족과 편해지려면」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+baby_wait pass= True | heading 「아이 소식은 언제쯤」 | ansVis 1 | qansline [False] | mzwk [False] | wqans 0 | pjafIdx 1
+no_worry pass= True pjaf False result True
+crisis pass= True q1= '' pjaf False
+harm pass= True q1= '' pjaf False
+other_topic info pass= True q1= '시험관 일정이 걱정돼요'
+chips student ['공부가 손에 안 잡힐 때는', '시험에 힘이 붙는 때는', '나와 맞는 공부 방법은', '진로는 어떻게 정할까', '시험 앞두고 떨릴 때는']
+chips biz ['손님은 어떻게 모을까', '일을 넓혀도 될까', '가격을 올려도 될까', '함께 일할 사람은', '계속할지 줄일지 고민될 때는']
+chips rest ['다시 움직이기 좋은 때는', '나와 맞는 일은', '내 일을 시작해도 될까', '배움을 시작하기 좋은 때는', '지금 무엇부터 할까']
+button clicks: {'9900': {'clicked': '9900', 'scrollY': 14875, 'prcards_rect_top': 0, 'lock_rect_top': -1887, 'scroll_to_prcards': True, 'selected_pc': [{'i': '1', 'hot': True, 'aria': 'true'}], 'selected_expected': '1', 'pickedVal': '9,900원 고민 1개 리포트', 'buyText': '9,900원 결제하기', 'buyDisabled': False, 'buyUrl': 'https://www.latpeed.com/products/gm68X', 'opened': [], 'loc': 'http://127.0.0.1:8791/index.html', 'pass': True}, '990': {'clicked': '990', 'scrollY': 14875, 'prcards_rect_top': 0, 'lock_rect_top': -1887, 'scroll_to_prcards': True, 'selected_pc': [{'i': '0', 'hot': True, 'aria': 'true'}], 'selected_expected': '0', 'pickedVal': '990원 맛보기', 'buyText': '990원 결제하기', 'buyDisabled': False, 'buyUrl': 'https://www.latpeed.com/products/nmmWR', 'opened': [], 'loc': 'http://127.0.0.1:8791/index.html', 'pass': True}, 'no_errors': True, 'all_pass': True}
+pjDraftJoin unit: {'error': 'Page.evaluate: ReferenceError: pjDraftJoin is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:3:15)\n    at UtilityScript.evaluate (<anonymous>:'} False
+draft mock: {"posts_before_click": 0, "steps": {"9900": {"after_answer_button": {"opened_delta": 0, "pcs": [{"i": "1", "hot": true, "aria": "true"}]}, "draft_sheet": {"okShown": true, "code": "QATEST01"}, "opened_after_pjdGo": ["https://www.latpeed.com/products/gm68X?draft=QATEST01"], "expect": "https://www.latpeed.com/products/gm68X?draft=QATEST01", "posts_count_now": 1, "pass": true, "ask_view": {"askShown": true, "ta": ["새 인연은 언제쯤"], "goDisabled": false}}, "990": {"after_answer_button": {"opened_delta": 0, "pcs": [{"i": "0", "hot": true, "aria": "true"}]}, "draft_sheet": {"okShown": true, "code": "QATEST01"}, "opened_after_pjdGo": ["https://www.latpeed.com/products/nmmWR?draft=QATEST01"], "expect": "https://www.latpeed.com/products/nmmWR?draft=QATEST01", "posts_count_now": 2, "pass": true}}, "drafts_posts_total": 2, "posted_product_ids": ["topic_9900", "topic_990"], "posted_has_draft_fields": [false, false], "api_non_draft_blocked": [], "no_errors": true, "all_pass": true}
+newyear pass= True {"openCount": 1, "openHead": "첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월", "firstLabel": "2027년 2월", "lockMo": 11, "lockBlur": 11, "four": ["한 해 총평과 열두 달을 모두 볼 수 있어요", "결제하면 1~3분 안에 메일로 보는 링크가 와요", "받은 날부터 30일 동안 다시 볼 수 있어요", "열어 보기 전이면 7일 안에 전액 환불돼요"], "buyTxt": "2,990원으로 열두 달 펼쳐 보기", "noPdf": "화면으로 보는 상품이고 PDF는 없어요", "pjafExists": false, "pjafOn": false, "scrollW": 390, "innerW": 390, "nyResShown": true, "pass": true}
+SUMMARY {"cases_total": 13, "cases_pass": 13, "work_chips_pass": true, "button_clicks_pass": true, "pjDraftJoin_unit_pass": null, "pjDraftJoin_inline_helper_only": true, "draft_mock_pass": true, "newyear_pass": true, "asset_non200": [], "asset_requests": 646, "ev_local_204_count": 14}
+ALL_PASS True

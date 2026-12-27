@@ -1,0 +1,251 @@
+{
+ "files": {
+  "live_index": {
+   "md5": "697f748651d82f5e81fd44026f973b67",
+   "size": 1097347,
+   "source": "iwinv 49.247.211.241:/var/www/paljagyeol/index.html 읽기 전용 사본 @ 2026-12-27 15:07 KST (pages-repo 동일 md5)"
+  },
+  "v4_answer_first": {
+   "md5": "504b80be1e83bfd0d189ce311ee71b6e",
+   "size": 1100050,
+   "source": "Discord 1586623478059110526 첨부 index_v4_answer_first.html"
+  },
+  "fix4_py": {
+   "md5": "b9e4e894864606e2aa0d793b807bf0fb",
+   "size": 3699,
+   "source": "Discord 1586623478059110526 첨부 fix4.py"
+  },
+  "answer_first_png": {
+   "md5": "1f8f32b0b33372d44807a154904ac070",
+   "size": 343901
+  },
+  "rerun_fix4_on_live": {
+   "md5": "504b80be1e83bfd0d189ce311ee71b6e",
+   "size": 1100050
+  }
+ },
+ "md5_expected_v4": "504b80be1e83bfd0d189ce311ee71b6e",
+ "md5_expected_live": "697f748651d82f5e81fd44026f973b67",
+ "v4_md5_match": true,
+ "live_md5_match": true,
+ "rerun_fix4_reproduces_v4_bytes": true,
+ "size_delta_bytes": 2703,
+ "live_lines": 8099,
+ "v4_lines": 8108,
+ "hunk_count": 6,
+ "hunks_raw": [
+  {
+   "old_start": 2589,
+   "old_len": 6,
+   "new_start": 2589,
+   "new_len": 7,
+   "removed": 0,
+   "added": 1,
+   "old_first80": "",
+   "new_first80": "<style id=\"pjafcss\">.pg.pjaf{height:auto;min-height:0;overflow:visible;padding:4"
+  },
+  {
+   "old_start": 3402,
+   "old_len": 7,
+   "new_start": 3403,
+   "new_len": 7,
+   "removed": 1,
+   "added": 1,
+   "old_first80": "let prSel=-1,prTO=0;const PCHK='<span class=\"pck\" aria-hidden=\"true\"><svg viewBo",
+   "new_first80": "let prSel=-1,prTO=0;const PCHK='<span class=\"pck\" aria-hidden=\"true\"><svg viewBo"
+  },
+  {
+   "old_start": 3750,
+   "old_len": 7,
+   "new_start": 3751,
+   "new_len": 7,
+   "removed": 1,
+   "added": 1,
+   "old_first80": "},{bg:\"guide_thread\",h:()=>(g=!1,oe(),`<p class=\"say\">${m(\"nm\").value?v(m(\"nm\").",
+   "new_first80": "},{bg:\"guide_thread\",h:()=>(g=!1,oe(),`<p class=\"say\">${m(\"nm\").value?v(m(\"nm\")."
+  },
+  {
+   "old_start": 3764,
+   "old_len": 7,
+   "new_start": 3765,
+   "new_len": 9,
+   "removed": 1,
+   "added": 3,
+   "old_first80": " \"학생·사업·쉬는 중\":[\"다시 움직이기 좋은 때는\",\"나와 맞는 일은\",\"내 일을 시작해도 될까\",\"배움을 시작하기 좋은 때는\",\"지금 무엇",
+   "new_first80": " \"학생\":[\"공부가 손에 안 잡힐 때는\",\"시험에 힘이 붙는 때는\",\"나와 맞는 공부 방법은\",\"진로는 어떻게 정할까\",\"시험 앞두고 떨릴 때"
+  },
+  {
+   "old_start": 3793,
+   "old_len": 7,
+   "new_start": 3796,
+   "new_len": 7,
+   "removed": 1,
+   "added": 1,
+   "old_first80": " if(topic===\"work\"&&[\"학생\",\"사업\",\"쉬는 중\"].indexOf(key)>=0)key=\"학생·사업·쉬는 중\";",
+   "new_first80": " if(topic===\"work\"&&!T[key]&&[\"학생\",\"사업\",\"쉬는 중\"].indexOf(key)>=0)key=\"학생·사업·쉬는 중\""
+  },
+  {
+   "old_start": 4417,
+   "old_len": 6,
+   "new_start": 4420,
+   "new_len": 12,
+   "removed": 0,
+   "added": 6,
+   "old_first80": "",
+   "new_first80": "/* 고민에 먼저 답하기: 표지 바로 뒤에 손님이 고른 고민과 답 한 장, 이어 볼 상품 두 가지. 고민이 없거나 답할 수 없는 고민이면 넣지 "
+  }
+ ],
+ "changes": [
+  {
+   "kind": "block",
+   "class": "① 「고민에 먼저 답할게요」 카드 CSS(pjafcss)",
+   "old_snippet": "(block 0 lines)",
+   "new_snippet": "(block 1 lines)",
+   "old_chars": 0,
+   "new_chars": 1155
+  },
+  {
+   "kind": "replace",
+   "class": "② 버튼 클릭 시 가격 카드(#prcards)로 스크롤(기존 #lock top → #prcards)",
+   "old_snippet": "try{m(\"lock\").scrollIntoView({behavior:\"smooth\",block:\"start\"})}catch(err){try{m(\"lock\")",
+   "new_snippet": "const go=m(\"prcards\")||m(\"lock\");try{go.scrollIntoView({behavior:\"smooth\",block:\"start\"})}catch(err){try{go",
+   "old_chars": 88,
+   "new_chars": 107
+  },
+  {
+   "kind": "replace",
+   "class": "① 결과 렌더 직후 pjAnsFirst(e) 호출(표지 뒤 답 카드 삽입)",
+   "old_snippet": "",
+   "new_snippet": "try{pjAnsFirst(e)}catch(er){}",
+   "old_chars": 0,
+   "new_chars": 29
+  },
+  {
+   "kind": "block",
+   "class": "④ 학생·사업 고민 5개씩 신설",
+   "old_snippet": "(block 1 lines)",
+   "new_snippet": "(block 3 lines)",
+   "old_chars": 88,
+   "new_chars": 251
+  },
+  {
+   "kind": "replace",
+   "class": "④ 학생·사업 고민 칩 분기(!T[key] 조건 추가)",
+   "old_snippet": "",
+   "new_snippet": "!T[key]&&",
+   "old_chars": 0,
+   "new_chars": 9
+  },
+  {
+   "kind": "block",
+   "class": "① pjAnsFirst() 함수(표지 뒤 답 카드 + 9,900/990 버튼)",
+   "old_snippet": "(block 0 lines)",
+   "new_snippet": "(block 6 lines)",
+   "old_chars": 0,
+   "new_chars": 847
+  }
+ ],
+ "unclassified_count": 0,
+ "sensitive_checks": {
+  "latpeed_urls_identical": true,
+  "latpeed_urls": [
+   "https://www.latpeed.com/products/3yJN5",
+   "https://www.latpeed.com/products/edFxr",
+   "https://www.latpeed.com/products/gm68X",
+   "https://www.latpeed.com/products/nmmWR"
+  ],
+  "latpeed_url_occurrences_live_v4": [
+   4,
+   4
+  ],
+  "prU_identical": true,
+  "prU": "prU=[\"https://www.latpeed.com/products/nmmWR\",\"https://www.latpeed.com/products/gm68X\",\"https://www.latpeed.com/products/3yJN5\"]",
+  "draft_mentions_live_v4": [
+   5,
+   5
+  ],
+  "draft_param_regex_identical": true,
+  "pjDraftJoin_identical": true,
+  "pjDraftJoin_md5": "2525ff58477f7c4e2e0cbb37a3decd00",
+  "payGo_identical": true,
+  "nypay_style_identical": true,
+  "nypay_style_md5": "5fef187a2a8857ed65b647419c7983e1",
+  "ny_token_counts_live_v4": [
+   243,
+   243
+  ],
+  "nyBuy_identical": true,
+  "reviews_markers_identical": true,
+  "reviews_js_block_identical": null,
+  "evjs_block_identical": true,
+  "evjs_md5": "c9335a5ed085dbc0edead5342ad33163",
+  "privacy_string_counts_live_v4": {
+   "개인정보": [
+    8,
+    8
+   ],
+   "privacy.html": [
+    7,
+    7
+   ],
+   "이용약관": [
+    6,
+    6
+   ],
+   "terms.html": [
+    5,
+    5
+   ]
+  },
+  "privacy_counts_identical": true,
+  "external_url_sets_identical": true,
+  "external_urls_added": [],
+  "external_urls_removed": [],
+  "count_<script src=": [
+   2,
+   2
+  ],
+  "count_<link rel=\"stylesheet\"": [
+   4,
+   4
+  ],
+  "script_src_sets_identical": true,
+  "link_href_sets_identical": true,
+  "style_tag_counts_live_v4": [
+   18,
+   19
+  ],
+  "ids_added": [
+   "pjafcss"
+  ],
+  "ids_removed": [],
+  "pjafcss_id_count_v4": 1,
+  "token_like_added": [],
+  "new_code_scan": {
+   "http://": 0,
+   "https://": 0,
+   "fetch(": 0,
+   "XMLHttpRequest": 0,
+   "sendBeacon": 0,
+   "navigator.": 0,
+   "document.cookie": 0,
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "/ev": 0,
+   "draft": 0,
+   "eval(": 0,
+   "new Function": 0,
+   "@import": 0,
+   "url(": 0,
+   "latpeed": 0,
+   "location.": 0,
+   "window.open": 0
+  },
+  "new_code_chars": [
+   0,
+   847
+  ]
+ },
+ "all_sensitive_unchanged": true,
+ "unintended_changes": 0
+}

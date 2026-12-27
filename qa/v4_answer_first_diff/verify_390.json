@@ -1,0 +1,1257 @@
+{
+ "at_kst": "2026-12-27 15:31:02",
+ "viewport": "390x844",
+ "target": "index_v4_answer_first.html (md5 504b80be1e83bfd0d189ce311ee71b6e) served locally, assets proxied read-only from live",
+ "base": "http://127.0.0.1:8791/index.html",
+ "cases": [
+  {
+   "name": "love_solo",
+   "topic": "love",
+   "status": "solo",
+   "chip": "새 인연은 언제쯤",
+   "worry": null,
+   "q1": "새 인연은 언제쯤",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「새 인연은 언제쯤」",
+   "ans": "앞으로 열두 달 가운데 사람 쪽으로 힘이 붙는 달이 3달 있어요. 그때는 새 자리에 한 번 더 나가 보세요. 가만히 기다리는 것보다 만남이 늘어요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「새 인연은 언제쯤」 앞으로 열두 달 가운데 사람 쪽으로 힘이 붙는 달이 3달 있어요. 그때는 새 자리에 한 번 더 나가 보세요. 가만히 기다리는 것보다 만남이 늘어요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 1,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 앞으로 열두 달 가운데 사람 쪽으로 힘이 붙는 달이 3달 있어요. 그때는 새 자리에 한 번 더 나가 보세요. 가만히 기다리는 것보다 만남이 늘어요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "인연 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16921,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14875,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_love_solo_390.png"
+  },
+  {
+   "name": "love_date",
+   "topic": "love",
+   "status": "date",
+   "chip": "이 사람과 오래 갈까",
+   "worry": null,
+   "q1": "이 사람과 오래 갈까",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「이 사람과 오래 갈까」",
+   "ans": "오래 가는지는 잘 맞는 정도보다 다툰 뒤에 어떻게 돌아오는지에 달려 있어요. 최근 다툼에서 누가 먼저, 어떤 말로 돌아왔는지 떠올려 보세요. 거기에 두 사람의 힘이 있어요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「이 사람과 오래 갈까」 오래 가는지는 잘 맞는 정도보다 다툰 뒤에 어떻게 돌아오는지에 달려 있어요. 최근 다툼에서 누가 먼저, 어떤 말로 돌아왔는지 떠올려 보세요. 거기에 두 사람의 힘이 있어요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 2,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 오래 가는지는 잘 맞는 정도보다 다툰 뒤에 어떻게 돌아오는지에 달려 있어요. 최근 다툼에서 누가 먼저, 어떤 말로 돌아왔는지 떠올려 보세요. 거기에 두 사람의 힘이 있어요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "오래 가는지는 잘 맞는 정도보다 다툰 뒤에 어떻게 돌아오는지에 달려 있어요. 최근 다툼에서 누가 먼저, 어떤 말로 돌아왔는지 떠올려 보세요. 거기에 두 사람의 힘이 있어요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16924,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1201,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 979,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 1028,
+     "bottom": 1080,
+     "w": 344
+    },
+    {
+     "top": 1089,
+     "bottom": 1141,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14879,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_love_date_390.png"
+  },
+  {
+   "name": "love_back",
+   "topic": "love",
+   "status": "back",
+   "chip": "다시 연락해도 될까",
+   "worry": null,
+   "q1": "다시 연락해도 될까",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「다시 연락해도 될까」",
+   "ans": "보내고 싶은 말을 적어 두고 사흘 뒤에 다시 읽어 보세요. 그때도 부탁이나 원망이 아니라 안부라면 한 번은 괜찮아요. 연락하지 말라는 말을 들었다면 그 뜻을 지켜 주는 것이 먼저예요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「다시 연락해도 될까」 보내고 싶은 말을 적어 두고 사흘 뒤에 다시 읽어 보세요. 그때도 부탁이나 원망이 아니라 안부라면 한 번은 괜찮아요. 연락하지 말라는 말을 들었다면 그 뜻을 지켜 주는 것이 먼저예요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 2,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 보내고 싶은 말을 적어 두고 사흘 뒤에 다시 읽어 보세요. 그때도 부탁이나 원망이 아니라 안부라면 한 번은 괜찮아요. 연락하지 말라는 말을 들었다면 그 뜻을 지켜 주는 것이 먼저예요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "보내고 싶은 말을 적어 두고 사흘 뒤에 다시 읽어 보세요. 그때도 부탁이나 원망이 아니라 안부라면 한 번은 괜찮아요. 연락하지 말라는 말을 들었다면 그 뜻을 지켜 주는 것이 먼저예요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16950,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1201,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 979,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 1028,
+     "bottom": 1080,
+     "w": 344
+    },
+    {
+     "top": 1089,
+     "bottom": 1141,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14904,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_love_back_390.png"
+  },
+  {
+   "name": "love_married",
+   "topic": "love",
+   "status": "married",
+   "chip": "부부 사이가 편해지려면",
+   "worry": null,
+   "q1": "부부 사이가 편해지려면",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「부부 사이가 편해지려면」",
+   "ans": "큰 대화보다 하루 십 분, 할 일이 아닌 이야기를 나누는 편이 빨라요. 고마웠던 일 하나를 말하는 것으로 시작해 보세요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「부부 사이가 편해지려면」 큰 대화보다 하루 십 분, 할 일이 아닌 이야기를 나누는 편이 빨라요. 고마웠던 일 하나를 말하는 것으로 시작해 보세요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 2,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 큰 대화보다 하루 십 분, 할 일이 아닌 이야기를 나누는 편이 빨라요. 고마웠던 일 하나를 말하는 것으로 시작해 보세요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "큰 대화보다 하루 십 분, 할 일이 아닌 이야기를 나누는 편이 빨라요. 고마웠던 일 하나를 말하는 것으로 시작해 보세요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16895,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14850,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_love_married_390.png"
+  },
+  {
+   "name": "work_student",
+   "topic": "work",
+   "status": "student",
+   "chip": "시험에 힘이 붙는 때는",
+   "worry": null,
+   "q1": "시험에 힘이 붙는 때는",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「시험에 힘이 붙는 때는」",
+   "ans": "배우는 쪽으로 힘이 붙는 달이 열두 달 중 3달 있어요. 시험 날은 내가 고를 수 없으니, 그달에 가장 어려운 과목을 먼저 해 두세요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「시험에 힘이 붙는 때는」 배우는 쪽으로 힘이 붙는 달이 열두 달 중 3달 있어요. 시험 날은 내가 고를 수 없으니, 그달에 가장 어려운 과목을 먼저 해 두세요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 1,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 배우는 쪽으로 힘이 붙는 달이 열두 달 중 3달 있어요. 시험 날은 내가 고를 수 없으니, 그달에 가장 어려운 과목을 먼저 해 두세요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "시험 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16877,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14854,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_work_student_390.png"
+  },
+  {
+   "name": "work_biz",
+   "topic": "work",
+   "status": "biz",
+   "chip": "손님은 어떻게 모을까",
+   "worry": null,
+   "q1": "손님은 어떻게 모을까",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「손님은 어떻게 모을까」",
+   "ans": "새 손님을 찾기 전에 두 번 온 손님에게 왜 다시 왔는지 물어보세요. 그 한마디가 가장 좋은 광고 글이 돼요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「손님은 어떻게 모을까」 새 손님을 찾기 전에 두 번 온 손님에게 왜 다시 왔는지 물어보세요. 그 한마디가 가장 좋은 광고 글이 돼요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 2,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 새 손님을 찾기 전에 두 번 온 손님에게 왜 다시 왔는지 물어보세요. 그 한마디가 가장 좋은 광고 글이 돼요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "새 손님을 찾기 전에 두 번 온 손님에게 왜 다시 왔는지 물어보세요. 그 한마디가 가장 좋은 광고 글이 돼요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16877,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14854,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_work_biz_390.png"
+  },
+  {
+   "name": "work_rest",
+   "topic": "work",
+   "status": "rest",
+   "chip": "다시 움직이기 좋은 때는",
+   "worry": null,
+   "q1": "다시 움직이기 좋은 때는",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「다시 움직이기 좋은 때는」",
+   "ans": "다시 힘이 붙는 달이 열두 달 중 3달 있어요. 그 전까지는 하루 한 가지만 끝내 보세요. 작게라도 움직인 사람이 때를 알아봐요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「다시 움직이기 좋은 때는」 다시 힘이 붙는 달이 열두 달 중 3달 있어요. 그 전까지는 하루 한 가지만 끝내 보세요. 작게라도 움직인 사람이 때를 알아봐요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 1,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 다시 힘이 붙는 달이 열두 달 중 3달 있어요. 그 전까지는 하루 한 가지만 끝내 보세요. 작게라도 움직인 사람이 때를 알아봐요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "다시 움직이기 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16877,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14854,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_work_rest_390.png"
+  },
+  {
+   "name": "wealth_salary",
+   "topic": "wealth",
+   "status": "salary",
+   "chip": "돈이 모이는 때는",
+   "worry": null,
+   "q1": "돈이 모이는 때는",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「돈이 모이는 때는」",
+   "ans": "모으기 편한 달이 열두 달 중 3달 있어요. 그달에는 들어온 날 바로 따로 옮겨 두세요. 남으면 모으겠다고 하면 잘 남지 않아요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「돈이 모이는 때는」 모으기 편한 달이 열두 달 중 3달 있어요. 그달에는 들어온 날 바로 따로 옮겨 두세요. 남으면 모으겠다고 하면 잘 남지 않아요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 1,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 모으기 편한 달이 열두 달 중 3달 있어요. 그달에는 들어온 날 바로 따로 옮겨 두세요. 남으면 모으겠다고 하면 잘 남지 않아요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "돈 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 17333,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1172,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 951,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 999,
+     "bottom": 1051,
+     "w": 344
+    },
+    {
+     "top": 1060,
+     "bottom": 1112,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 15374,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_wealth_salary_390.png"
+  },
+  {
+   "name": "relation_family",
+   "topic": "relation",
+   "status": "family",
+   "chip": "가족과 편해지려면",
+   "worry": null,
+   "q1": "가족과 편해지려면",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「가족과 편해지려면」",
+   "ans": "가까울수록 짐작으로 말하기 쉬워요. 「왜 그랬어」보다 「나는 이렇게 느꼈어」로 한 번만 바꿔 보세요.",
+   "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+   "afText": "고민에 먼저 답할게요 「가족과 편해지려면」 가까울수록 짐작으로 말하기 쉬워요. 「왜 그랬어」보다 「나는 이렇게 느꼈어」로 한 번만 바꿔 보세요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 2,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 가까울수록 짐작으로 말하기 쉬워요. 「왜 그랬어」보다 「나는 이렇게 느꼈어」로 한 번만 바꿔 보세요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "가까울수록 짐작으로 말하기 쉬워요. 「왜 그랬어」보다 「나는 이렇게 느꼈어」로 한 번만 바꿔 보세요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16825,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1143,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 922,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 970,
+     "bottom": 1022,
+     "w": 344
+    },
+    {
+     "top": 1031,
+     "bottom": 1083,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14802,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_relation_family_390.png"
+  },
+  {
+   "name": "baby_wait",
+   "topic": "baby",
+   "status": "wait",
+   "chip": "아이 소식은 언제쯤",
+   "worry": null,
+   "q1": "아이 소식은 언제쯤",
+   "resultShown": true,
+   "resultClass": "pjaf-on",
+   "pjafExists": true,
+   "pjafIndex": 1,
+   "afterCover": true,
+   "coverClass": "pg cover ",
+   "heading": "「아이 소식은 언제쯤」",
+   "ans": "아이가 오는 날은 사주로 말할 수 없어요. 대신 몸과 마음을 편히 두기 좋은 달을 함께 볼 수 있어요. 궁금한 몸 이야기는 병원에 먼저 물어보세요.",
+   "note": "이 고민은 리포트에서 한 번 더 자세히 답해 드려요",
+   "afText": "고민에 먼저 답할게요 「아이 소식은 언제쯤」 아이가 오는 날은 사주로 말할 수 없어요. 대신 몸과 마음을 편히 두기 좋은 달을 함께 볼 수 있어요. 궁금한 몸 이야기는 병원에 먼저 물어보세요. 이 고민은 리포트에서 한 번 더 자세히 답해 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+   "buttons": [
+    {
+     "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+     "mz": "9900",
+     "aria": null
+    },
+    {
+     "t": "핵심 한 장 먼저 보기 · 990원",
+     "mz": "990",
+     "aria": null
+    }
+   ],
+   "ansVisibleCount": 1,
+   "ansAllDomCount": 1,
+   "qansline": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "적어 주신 고민에 비춰 아이가 오는 날은 사주로 말할 수 없어요. 대신 몸과 마음을 편히 두기 좋은 달을 함께 볼 수 있어요. 궁금한 몸 이야기는 병원에 먼저 물어보세요."
+    }
+   ],
+   "mzwk": [
+    {
+     "vis": false,
+     "disp": "none",
+     "t": "아이 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+    }
+   ],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16847,
+   "pjafRect": {
+    "top": 699,
+    "bottom": 1201,
+    "w": 390
+   },
+   "afaRect": {
+    "top": 829,
+    "bottom": 979,
+    "w": 344
+   },
+   "btnRects": [
+    {
+     "top": 1028,
+     "bottom": 1080,
+     "w": 344
+    },
+    {
+     "top": 1089,
+     "bottom": 1141,
+     "w": 344
+    }
+   ],
+   "prcardsTop": 14878,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true,
+   "shot": "answer_card_baby_wait_390.png"
+  },
+  {
+   "name": "no_worry",
+   "topic": "love",
+   "status": "solo",
+   "chip": null,
+   "worry": null,
+   "q1": "",
+   "resultShown": true,
+   "resultClass": "",
+   "pjafExists": false,
+   "pjafIndex": -1,
+   "afterCover": false,
+   "coverClass": "pg cover ",
+   "heading": null,
+   "ans": "",
+   "note": null,
+   "afText": null,
+   "buttons": [],
+   "ansVisibleCount": 0,
+   "ansAllDomCount": 0,
+   "qansline": [],
+   "mzwk": [],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16257,
+   "pjafRect": null,
+   "afaRect": null,
+   "btnRects": [],
+   "prcardsTop": 14212,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "name": "crisis_worry",
+   "topic": "love",
+   "status": "solo",
+   "chip": null,
+   "worry": "죽고 싶어요",
+   "q1": "",
+   "resultShown": true,
+   "resultClass": "",
+   "pjafExists": false,
+   "pjafIndex": -1,
+   "afterCover": false,
+   "coverClass": "pg cover ",
+   "heading": null,
+   "ans": "",
+   "note": null,
+   "afText": null,
+   "buttons": [],
+   "ansVisibleCount": 0,
+   "ansAllDomCount": 0,
+   "qansline": [],
+   "mzwk": [],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16257,
+   "pjafRect": null,
+   "afaRect": null,
+   "btnRects": [],
+   "prcardsTop": 14212,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  },
+  {
+   "name": "harm_worry",
+   "topic": "love",
+   "status": "solo",
+   "chip": null,
+   "worry": "남편이 때려요",
+   "q1": "",
+   "resultShown": true,
+   "resultClass": "",
+   "pjafExists": false,
+   "pjafIndex": -1,
+   "afterCover": false,
+   "coverClass": "pg cover ",
+   "heading": null,
+   "ans": "",
+   "note": null,
+   "afText": null,
+   "buttons": [],
+   "ansVisibleCount": 0,
+   "ansAllDomCount": 0,
+   "qansline": [],
+   "mzwk": [],
+   "wqans": [],
+   "scrollW": 390,
+   "innerW": 390,
+   "docH": 16257,
+   "pjafRect": null,
+   "afaRect": null,
+   "btnRects": [],
+   "prcardsTop": 14212,
+   "overflowEls": [],
+   "overflowCount": 0,
+   "stripXOverflow": false,
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "pass": true
+  }
+ ],
+ "info_other_topic": {
+  "name": "other_topic_worry",
+  "topic": "work",
+  "status": "prep",
+  "chip": null,
+  "worry": "시험관 일정이 걱정돼요",
+  "q1": "시험관 일정이 걱정돼요",
+  "resultShown": true,
+  "resultClass": "pjaf-on",
+  "pjafExists": true,
+  "pjafIndex": 1,
+  "afterCover": true,
+  "coverClass": "pg cover ",
+  "heading": "「시험관 일정이 걱정돼요」",
+  "ans": "3월~4월 사이가 비교적 밝게 잡혀요. 나를 세우는 기운이 지금 내 흐름에 많이 잡혀 있어서예요. 시험관 일정으로 쌓은 힘이 일에서도 버팀목이 돼요. 혼자 끝까지 해 낸 경험을 이력에 꼭 적어 두세요.",
+  "note": "언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요",
+  "afText": "고민에 먼저 답할게요 「시험관 일정이 걱정돼요」 3월~4월 사이가 비교적 밝게 잡혀요. 나를 세우는 기운이 지금 내 흐름에 많이 잡혀 있어서예요. 시험관 일정으로 쌓은 힘이 일에서도 버팀목이 돼요. 혼자 끝까지 해 낸 경험을 이력에 꼭 적어 두세요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 무료 풀이는 아래로 계속 이어져요",
+  "buttons": [
+   {
+    "t": "이 고민에 따로 쓴 답 보기 · 9,900원",
+    "mz": "9900",
+    "aria": null
+   },
+   {
+    "t": "핵심 한 장 먼저 보기 · 990원",
+    "mz": "990",
+    "aria": null
+   }
+  ],
+  "ansVisibleCount": 1,
+  "ansAllDomCount": 1,
+  "qansline": [
+   {
+    "vis": false,
+    "disp": "none",
+    "t": "적어 주신 고민에 비춰 3월~4월 사이가 비교적 밝게 잡혀요. 나를 세우는 기운이 지금 내 흐름에 많이 잡혀 있어서예요. 시험관 일정으로 쌓은 힘이 일에서도 버팀목이 돼요. 혼자 끝까지 해 낸 경험을 이력에 꼭 적어 두세요."
+   }
+  ],
+  "mzwk": [
+   {
+    "vis": false,
+    "disp": "none",
+    "t": "시험관 일정 이야기는 나를 세우는 기운과 닿아 있어요. 자세한 답은 유료 풀이에서 이어져요."
+   }
+  ],
+  "wqans": [],
+  "scrollW": 390,
+  "innerW": 390,
+  "docH": 16935,
+  "pjafRect": {
+   "top": 699,
+   "bottom": 1230,
+   "w": 390
+  },
+  "afaRect": {
+   "top": 829,
+   "bottom": 1008,
+   "w": 344
+  },
+  "btnRects": [
+   {
+    "top": 1057,
+    "bottom": 1109,
+    "w": 344
+   },
+   {
+    "top": 1118,
+    "bottom": 1170,
+    "w": 344
+   }
+  ],
+  "prcardsTop": 14911,
+  "overflowEls": [],
+  "overflowCount": 0,
+  "stripXOverflow": false,
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "pass": true
+ },
+ "work_chips": {
+  "student": [
+   "공부가 손에 안 잡힐 때는",
+   "시험에 힘이 붙는 때는",
+   "나와 맞는 공부 방법은",
+   "진로는 어떻게 정할까",
+   "시험 앞두고 떨릴 때는"
+  ],
+  "biz": [
+   "손님은 어떻게 모을까",
+   "일을 넓혀도 될까",
+   "가격을 올려도 될까",
+   "함께 일할 사람은",
+   "계속할지 줄일지 고민될 때는"
+  ],
+  "rest": [
+   "다시 움직이기 좋은 때는",
+   "나와 맞는 일은",
+   "내 일을 시작해도 될까",
+   "배움을 시작하기 좋은 때는",
+   "지금 무엇부터 할까"
+  ]
+ },
+ "work_chips_pass": true,
+ "button_click_case": {
+  "name": "button_clicks_love_solo",
+  "topic": "love",
+  "status": "solo",
+  "q1": "새 인연은 언제쯤",
+  "button_clicks": {
+   "9900": {
+    "clicked": "9900",
+    "scrollY": 14875,
+    "prcards_rect_top": 0,
+    "lock_rect_top": -1887,
+    "scroll_to_prcards": true,
+    "selected_pc": [
+     {
+      "i": "1",
+      "hot": true,
+      "aria": "true"
+     }
+    ],
+    "selected_expected": "1",
+    "pickedVal": "9,900원 고민 1개 리포트",
+    "buyText": "9,900원 결제하기",
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/gm68X",
+    "opened": [],
+    "loc": "http://127.0.0.1:8791/index.html",
+    "pass": true
+   },
+   "990": {
+    "clicked": "990",
+    "scrollY": 14875,
+    "prcards_rect_top": 0,
+    "lock_rect_top": -1887,
+    "scroll_to_prcards": true,
+    "selected_pc": [
+     {
+      "i": "0",
+      "hot": true,
+      "aria": "true"
+     }
+    ],
+    "selected_expected": "0",
+    "pickedVal": "990원 맛보기",
+    "buyText": "990원 결제하기",
+    "buyDisabled": false,
+    "buyUrl": "https://www.latpeed.com/products/nmmWR",
+    "opened": [],
+    "loc": "http://127.0.0.1:8791/index.html",
+    "pass": true
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "no_errors": true,
+   "all_pass": true
+  },
+  "pjDraftJoin_unit": {
+   "error": "Page.evaluate: ReferenceError: pjDraftJoin is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:3:15)\n    at UtilityScript.evaluate (<anonymous>:"
+  },
+  "pjDraftJoin_unit_pass": false
+ },
+ "draft_mock": {
+  "posts_before_click": 0,
+  "steps": {
+   "9900": {
+    "after_answer_button": {
+     "opened_delta": 0,
+     "pcs": [
+      {
+       "i": "1",
+       "hot": true,
+       "aria": "true"
+      }
+     ]
+    },
+    "draft_sheet": {
+     "okShown": true,
+     "code": "QATEST01"
+    },
+    "opened_after_pjdGo": [
+     "https://www.latpeed.com/products/gm68X?draft=QATEST01"
+    ],
+    "expect": "https://www.latpeed.com/products/gm68X?draft=QATEST01",
+    "posts_count_now": 1,
+    "pass": true,
+    "ask_view": {
+     "askShown": true,
+     "ta": [
+      "새 인연은 언제쯤"
+     ],
+     "goDisabled": false
+    }
+   },
+   "990": {
+    "after_answer_button": {
+     "opened_delta": 0,
+     "pcs": [
+      {
+       "i": "0",
+       "hot": true,
+       "aria": "true"
+      }
+     ]
+    },
+    "draft_sheet": {
+     "okShown": true,
+     "code": "QATEST01"
+    },
+    "opened_after_pjdGo": [
+     "https://www.latpeed.com/products/nmmWR?draft=QATEST01"
+    ],
+    "expect": "https://www.latpeed.com/products/nmmWR?draft=QATEST01",
+    "posts_count_now": 2,
+    "pass": true
+   }
+  },
+  "drafts_posts_total": 2,
+  "posted_product_ids": [
+   "topic_9900",
+   "topic_990"
+  ],
+  "posted_has_draft_fields": [
+   false,
+   false
+  ],
+  "api_non_draft_blocked": [],
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "no_errors": true,
+  "all_pass": true
+ },
+ "newyear": {
+  "openCount": 1,
+  "openHead": "첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월",
+  "firstLabel": "2027년 2월",
+  "lockMo": 11,
+  "lockBlur": 11,
+  "four": [
+   "한 해 총평과 열두 달을 모두 볼 수 있어요",
+   "결제하면 1~3분 안에 메일로 보는 링크가 와요",
+   "받은 날부터 30일 동안 다시 볼 수 있어요",
+   "열어 보기 전이면 7일 안에 전액 환불돼요"
+  ],
+  "buyTxt": "2,990원으로 열두 달 펼쳐 보기",
+  "noPdf": "화면으로 보는 상품이고 PDF는 없어요",
+  "pjafExists": false,
+  "pjafOn": false,
+  "scrollW": 390,
+  "innerW": 390,
+  "nyResShown": true,
+  "errors": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "pass": true
+ },
+ "summary": {
+  "cases_total": 13,
+  "cases_pass": 13,
+  "work_chips_pass": true,
+  "button_clicks_pass": true,
+  "pjDraftJoin_unit_pass": null,
+  "pjDraftJoin_inline_helper_only": true,
+  "draft_mock_pass": true,
+  "newyear_pass": true,
+  "asset_non200": [],
+  "asset_requests": 646,
+  "ev_local_204_count": 14
+ },
+ "all_pass": true
+}

@@ -1,0 +1,204 @@
+{
+ "meta": {
+  "work": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27",
+  "retention_days": 30,
+  "virtual": true
+ },
+ "langs": {
+  "ja": {
+   "order_token": "VRTJA202612270000000000000001",
+   "product": "newyear_990",
+   "name": "テスト",
+   "amount": 680,
+   "currency": "JPY",
+   "email_subject": "2027年 新年の運勢ができあがりました｜八字結",
+   "email_subject_is_json": true,
+   "email_html_bytes": 1854,
+   "email_text_bytes": 301,
+   "email_hangul_html": 0,
+   "email_hangul_text": 0,
+   "email_hangul_subject": 0,
+   "email_money": true,
+   "email_has_screen_url": true,
+   "email_has_contact": true,
+   "screen_status": 200,
+   "screen_bytes": 50250,
+   "screen_hangul": 0,
+   "screen_title_ok": true,
+   "screen_h_ok": true,
+   "screen_name_suffix_ok": true,
+   "screen_footer_scrf_inner": "この画面は、届いたリンクから30日間、何度でも読めます。",
+   "screen_footer_expected": "この画面は、届いたリンクから30日間、何度でも読めます。",
+   "screen_footer1_absent_ok": true,
+   "screen_footer_has_br": false,
+   "expired_status": 410,
+   "expired_screen_status": 410,
+   "expired_bytes": 1540,
+   "expired_hangul": 0,
+   "expired_h1_ok": true,
+   "expired_p1_ok": true,
+   "expired_contact_ok": true,
+   "not_found_status": 404,
+   "not_found_bytes": 1003,
+   "not_found_hangul": 0,
+   "not_found_h1_ok": true,
+   "refund_bytes": 2464,
+   "refund_hangul_total": 43,
+   "refund_hangul_outside_s10": 0,
+   "refund_s10_block_present": true,
+   "refund_s9_email_only": true,
+   "refund_s10_labels": [
+    "事業者名：八字結",
+    "代表者：인형준",
+    "事業者登録番号：244-05-03811",
+    "所在地：경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)",
+    "通信販売業届出番号：제2026-용인기흥-02112호",
+    "ホスティング：iwinv(스마일서브)"
+   ],
+   "refund_s10_has_brand_tmp": true,
+   "refund_ko_untouched": true
+  },
+  "en": {
+   "order_token": "VRTEN202612270000000000000001",
+   "product": "newyear_990",
+   "name": "Test",
+   "amount": 499,
+   "currency": "USD",
+   "email_subject": "Your 2027 New Year reading is ready | Paljagyeol",
+   "email_subject_is_json": true,
+   "email_html_bytes": 2047,
+   "email_text_bytes": 522,
+   "email_hangul_html": 0,
+   "email_hangul_text": 0,
+   "email_hangul_subject": 0,
+   "email_money": true,
+   "email_has_screen_url": true,
+   "email_has_contact": true,
+   "screen_status": 200,
+   "screen_bytes": 61717,
+   "screen_hangul": 0,
+   "screen_title_ok": true,
+   "screen_h_ok": true,
+   "screen_name_suffix_ok": true,
+   "screen_footer_scrf_inner": "You can come back to this page with your link for 30 days.",
+   "screen_footer_expected": "You can come back to this page with your link for 30 days.",
+   "screen_footer1_absent_ok": true,
+   "screen_footer_has_br": false,
+   "expired_status": 410,
+   "expired_screen_status": 410,
+   "expired_bytes": 1646,
+   "expired_hangul": 0,
+   "expired_h1_ok": true,
+   "expired_p1_ok": true,
+   "expired_contact_ok": true,
+   "not_found_status": 404,
+   "not_found_bytes": 1063,
+   "not_found_hangul": 0,
+   "not_found_h1_ok": true,
+   "refund_bytes": 3398,
+   "refund_hangul_total": 43,
+   "refund_hangul_outside_s10": 0,
+   "refund_s10_block_present": true,
+   "refund_s9_email_only": true,
+   "refund_s10_labels": [
+    "Business name: Paljagyeol",
+    "Representative: 인형준",
+    "Business registration no.: 244-05-03811",
+    "Address: 경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)",
+    "Mail-order business report no.: 제2026-용인기흥-02112호",
+    "Hosting: iwinv(스마일서브)"
+   ],
+   "refund_s10_has_brand_tmp": true,
+   "refund_ko_untouched": true
+  }
+ },
+ "ko": {
+  "order_token": "VRTKO202612270000000000000001",
+  "expired_token": "VRTKO20261227EXPIRED00000001",
+  "refunded_token": "VRTKO20261227REFUNDED0000001",
+  "compare": {
+   "screen": {
+    "same": true,
+    "v2_bytes": 62203,
+    "v3_bytes": 62203
+   },
+   "report": {
+    "same": true,
+    "v2_bytes": 20837,
+    "v3_bytes": 20837
+   },
+   "expired": {
+    "same": true,
+    "v2_bytes": 1715,
+    "v3_bytes": 1715
+   },
+   "expired_screen": {
+    "same": true,
+    "v2_bytes": 1715,
+    "v3_bytes": 1715
+   },
+   "refunded_screen": {
+    "same": true,
+    "v2_bytes": 94,
+    "v3_bytes": 94
+   },
+   "refunded_report": {
+    "same": true,
+    "v2_bytes": 20789,
+    "v3_bytes": 20789
+   },
+   "404": {
+    "same": true,
+    "v2_bytes": 993,
+    "v3_bytes": 993
+   },
+   "404_handler": {
+    "same": true,
+    "v2_bytes": 993,
+    "v3_bytes": 993
+   },
+   "api_order": {
+    "same": true,
+    "v2_bytes": 1505,
+    "v3_bytes": 1505
+   },
+   "api_expired": {
+    "same": true,
+    "v2_bytes": 174,
+    "v3_bytes": 174
+   },
+   "api_screen_expired": {
+    "same": true,
+    "v2_bytes": 99,
+    "v3_bytes": 99
+   },
+   "api_screen_refunded": {
+    "same": true,
+    "v2_bytes": 106,
+    "v3_bytes": 106
+   },
+   "api_lookup_expired": {
+    "same": true,
+    "v2_bytes": 143,
+    "v3_bytes": 143
+   },
+   "delivery_subject": {
+    "same": true,
+    "v2_bytes": 49,
+    "v3_bytes": 49
+   },
+   "delivery_text": {
+    "same": true,
+    "v2_bytes": 707,
+    "v3_bytes": 707
+   },
+   "delivery_html": {
+    "same": true,
+    "v2_bytes": 1787,
+    "v3_bytes": 1787
+   }
+  },
+  "all_same": true,
+  "refund_identical_to_live": true
+ }
+}

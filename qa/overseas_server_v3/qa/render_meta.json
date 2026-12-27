@@ -1,0 +1,16 @@
+{
+ "ja": {
+  "email_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/ja_email.html",
+  "screen_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/ja_newyear_screen.html",
+  "expired_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/ja_expired.html",
+  "404_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/ja_404.html",
+  "refund_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/ja_refund.html"
+ },
+ "en": {
+  "email_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/en_email.html",
+  "screen_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/en_newyear_screen.html",
+  "expired_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/en_expired.html",
+  "404_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/en_404.html",
+  "refund_html": "/workspace/work/paljagyeol/overseas-server-v3-2026-12-27/qa/renders/en_refund.html"
+ }
+}

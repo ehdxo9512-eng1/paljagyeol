@@ -1,0 +1,431 @@
+{% if screen.type == 'newyear' and screen.data and screen.data.html and screen.data.css %}{# 2026-12-24 fix97 — fin4 newyear_extract.js 가 준 html·css 그대로 새 신년 990 화면(newyear_screen.html). 구버전 screen_json(id=9: 새 키 없음)은 아래 예전 화면으로 안전하게 그린다. #}{% set CSS = screen.data.css %}{% set HTML = screen.data.html %}{% set LANG = (order.lang if order.lang in ('ja','en') else 'ko') %}{% set INTL = (LANG in ('ja','en')) %}{% if INTL %}{% set NAME = (mi18n_fmt(LANG, 'ny_screen.name_suffix', '{name}', name=order.customerName) if order.customerName else '') %}{% else %}{% set NAME = ((order.customerName ~ '님') if order.customerName else '') %}{% endif %}{% include 'newyear_screen.html' %}{% else %}<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>팔자결 · {{ screen.title }}</title>
+<style>
+  :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:var(--ink); font:16px/1.8 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:keep-all; overflow-wrap:break-word; }
+  .wrap { max-width:640px; margin:0 auto; padding:28px 16px 64px; }
+  .brand { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-weight:800; font-size:24px; color:var(--gold); letter-spacing:.04em; }
+  .sub { color:var(--mut); font-size:13.5px; margin:2px 0 18px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin-bottom:14px; }
+  h1 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:24px; margin:0 0 6px; line-height:1.4; color:#fff6df; }
+  h2 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:19px; margin:0 0 10px; line-height:1.45; color:var(--gold2); }
+  p { margin:0 0 12px; }
+  .muted { color:var(--mut); font-size:13px; }
+  .chip { display:inline-block; font-size:12.5px; border:1px solid var(--line); border-radius:20px; padding:2px 10px; color:var(--gold2); margin-bottom:8px; }
+  .hero { text-align:center; padding:26px 18px; }
+  .hero .big { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:30px; color:var(--gold2); line-height:1.35; margin:6px 0; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed rgba(169,180,214,.16); font-size:14.5px; }
+  .row:last-child { border-bottom:0; }
+  .row .k { color:var(--gold2); font-weight:700; flex:0 0 auto; }
+  .row .v { text-align:right; color:#e6e9f5; }
+  .month { border:1px solid rgba(169,180,214,.16); border-radius:12px; padding:12px 13px; margin-bottom:9px; background:rgba(7,10,24,.35); }
+  .month b { font-family:"Gowun Batang","Noto Serif CJK KR",serif; color:var(--gold2); font-size:16px; }
+  .month .tag { float:right; font-size:12px; color:#1a1408; background:var(--gold2); border-radius:20px; padding:1px 9px; font-weight:800; }
+  .month p { margin:6px 0 0; font-size:14px; color:#dfe4f3; }
+  .section { margin-bottom:14px; }
+  .section h2 { margin-bottom:8px; }
+  .section .body { font-size:15px; color:#e9ecf7; }
+  .actions { display:grid; gap:10px; margin-top:16px; }
+  .btn { display:block; width:100%; text-align:center; padding:16px; border-radius:14px; text-decoration:none; font-weight:800; font-size:17px; border:0; cursor:pointer; }
+  .btn.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; }
+  .btn.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+  .copy-ok { color:var(--ok); font-size:13.5px; margin-top:8px; min-height:1.2em; text-align:center; }
+  .foot { color:#8d97b8; font-size:12px; margin-top:18px; line-height:1.7; }
+  .pill { display:inline-block; border:1px solid var(--line); border-radius:20px; padding:1px 9px; font-size:12px; color:var(--gold2); }
+  /* 2026-12-21 fix55 — 990 '핵심 한 장' 구조 복원: 목차 목록 · 소제목/핵심/근거/해보기 · 직업 카드/목록 · 달력 표 */
+  .hero .ans { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-size:23px; line-height:1.4; color:#fff6df; margin:8px 0 6px; }
+  .hero .when { display:inline-block; font-size:12.5px; font-weight:800; color:#1a1408; background:var(--gold2); border-radius:20px; padding:2px 11px; margin-bottom:10px; }
+  .hero .lead { font-size:15px; line-height:1.7; color:#e9ecf7; margin:4px 0 14px; }
+  .hero .toc-h { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:15px; color:var(--gold); margin:14px 0 8px; padding-top:12px; border-top:1px solid var(--line); }
+  .toc { list-style:none; margin:0; padding:0; display:grid; gap:7px; text-align:left; }
+  .toc li { display:flex; gap:10px; align-items:flex-start; padding:9px 11px; border:1px solid rgba(169,180,214,.18); border-radius:10px; background:rgba(7,10,24,.35); }
+  .toc .tn { flex:0 0 auto; min-width:22px; font-weight:800; color:var(--gold2); font-size:13px; line-height:1.5; }
+  .toc b { display:block; font-size:14.5px; color:#fff6df; line-height:1.45; font-weight:800; }
+  .toc .tx { display:block; font-size:12.5px; color:var(--mut); line-height:1.45; margin-top:2px; }
+  .sec-body { font-size:15px; color:#e9ecf7; line-height:1.72; word-break:keep-all; }
+  .sec-body h3 { font-family:"Gowun Batang","Noto Serif CJK KR",serif; font-size:16.5px; color:var(--gold2); margin:16px 0 6px; line-height:1.4; }
+  .sec-body h4 { font-size:14px; color:var(--gold2); margin:12px 0 4px; }
+  .sec-body p { margin:0 0 10px; }
+  /* 2026-12-22 fix57 — 핵심 문장(core)/근거(why) 문단 분리 · 해 보기/피하기(act) 문단 분리 */
+  .sec-body p.core { margin:0 0 6px; }
+  .sec-body p.why { margin:0 0 12px; }
+  .sec-body p.act { margin:0 0 8px; padding-left:10px; border-left:3px solid rgba(231,198,128,.45); }
+  .sec-body p.act b.gd { margin-right:4px; }
+  .sec-body .sub { font-size:13px; font-weight:700; color:var(--gold); margin:-4px 0 10px; }
+  .sec-body .small { font-size:12.5px; line-height:1.55; color:var(--mut); }
+  .sec-body .lead { font-weight:700; color:#fff6df; }
+  .sec-body b.gd { color:var(--gold2); }
+  .sec-body .tline { font-size:12.5px; color:var(--mut); margin:4px 0 10px; }
+  .sec-body .tline b { color:var(--gold2); }
+  .sec-body .term { border-left:3px solid var(--gold); background:rgba(231,198,128,.08); border-radius:0 10px 10px 0; padding:8px 11px; font-size:12.8px; line-height:1.55; color:#dfe4f3; margin:8px 0; }
+  .sec-body .term p { margin:0; }
+  .sec-body .term p + p { margin-top:4px; }
+  .sec-body .whybox { background:rgba(181,18,46,.16); border:1px solid rgba(255,109,134,.3); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#ffd9df; margin:10px 0; }
+  .sec-body .whybox b { color:#ff8fa0; margin-right:4px; }
+  .sec-body .force { background:rgba(127,224,176,.1); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#c9f3de; margin:10px 0; }
+  .sec-body .how { background:rgba(120,160,255,.12); border-radius:10px; padding:8px 11px; font-size:13px; line-height:1.55; color:#d5e0ff; margin:10px 0; }
+  .sec-body .force b, .sec-body .how b { display:block; font-size:12px; margin-bottom:2px; }
+  .sec-body .force p, .sec-body .how p { margin:0; }
+  .sec-body .tlgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:8px 0 12px; }
+  .sec-body .tl { border:1px solid var(--line); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); }
+  .sec-body .tl .medal { display:none; }
+  .sec-body .tl b { display:block; font-size:12px; color:var(--gold); margin-bottom:3px; }
+  .sec-body .tl p { margin:0; font-size:13.5px; line-height:1.5; color:#f2f4fb; }
+  .sec-body .jlist { list-style:none; padding:0; margin:6px 0 12px; display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .sec-body .jlist li { border:1px solid var(--line); border-radius:10px; padding:8px 10px; font-size:13.5px; line-height:1.45; background:rgba(231,198,128,.07); color:#fff6df; }
+  .sec-body .jlist.weak li { background:rgba(169,180,214,.08); border-color:rgba(169,180,214,.25); color:#e6e9f5; }
+  .sec-body .cals2 { margin:8px 0 10px; }
+  .sec-body .cal { border:1px solid var(--line); border-radius:12px; padding:10px 10px 12px; background:rgba(7,10,24,.35); }
+  .sec-body .cal h3 { margin:0 0 6px; text-align:center; font-size:16px; color:var(--gold2); }
+  .sec-body .cal div { display:grid; grid-template-columns:repeat(7,1fr); text-align:center; font-size:13px; line-height:27px; }
+  .sec-body .cal i { font-style:normal; font-size:11px; color:var(--mut); }
+  .sec-body .cal u { text-decoration:none; color:#dfe4f3; }
+  .sec-body .cal .on { background:var(--gold2); color:#1a1408; font-weight:800; border-radius:50%; width:25px; height:25px; line-height:25px; margin:1px auto; }
+  .sec-body .daylist { display:grid; gap:0; margin:6px 0 10px; }
+  .sec-body .dayrow { display:flex; gap:10px; align-items:flex-start; font-size:13.5px; padding:8px 0; border-bottom:1px dashed rgba(169,180,214,.16); }
+  .sec-body .dayrow b { flex:0 0 auto; color:var(--gold2); }
+  .sec-body .dayrow span { color:#e6e9f5; }
+  .sec-body .gyeolbox { margin-top:12px; padding:10px 0 0; border-top:1px solid var(--line); font-size:13.5px; line-height:1.6; color:#dfe4f3; }
+  .sec-body .gyeolbox b { display:block; color:var(--gold2); font-size:12px; margin-bottom:2px; }
+  .sec-body .gyeolbox p { margin:0; }
+  .sec-body .gbars { display:grid; gap:6px; margin:8px 0; }
+  .sec-body .gbar { display:flex; align-items:center; gap:8px; font-size:12.5px; }
+  .sec-body .gbar b { flex:0 0 26px; color:var(--gold2); }
+  .sec-body .gtrack { flex:1; height:8px; border-radius:6px; background:rgba(169,180,214,.15); overflow:hidden; }
+  .sec-body .gtrack i { display:block; height:100%; border-radius:6px; }
+  .sec-body .gbar em { font-style:normal; font-weight:800; color:#fff6df; min-width:12px; text-align:right; }
+  .sec-body .gbar small { color:var(--mut); font-size:11px; }
+  .sec-body .ghint { font-size:12px; color:var(--mut); margin:0 0 8px; }
+  .sec-body .gblock { border:1px solid var(--line); border-radius:10px; background:rgba(7,10,24,.35); padding:8px 11px; margin-bottom:7px; }
+  .sec-body .gblock small { display:block; font-size:11.5px; color:var(--gold); font-weight:700; }
+  .sec-body .gblock b { display:block; font-size:14px; color:#fff6df; margin:1px 0; }
+  .sec-body .gblock p { margin:0; font-size:12.5px; color:var(--mut); }
+  .sec-body .mcards { display:grid; gap:8px; margin:8px 0 10px; }
+  .sec-body .mc { border:1px solid var(--line); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); }
+  .sec-body .mc .rk { display:inline-block; min-width:20px; font-weight:800; color:var(--gold2); font-size:12px; }
+  .sec-body .mc .hd b { display:block; font-size:14px; color:#fff6df; }
+  .sec-body .mc .hd em { font-style:normal; font-size:12px; color:var(--gold); }
+  .sec-body .mc p { font-size:13px; margin:5px 0 0; }
+  .sec-body .mc p.ssm { font-weight:700; color:var(--gold2); }
+  .sec-body .mdet { border:1px solid rgba(169,180,214,.18); border-radius:12px; padding:10px 11px; background:rgba(7,10,24,.35); margin-bottom:8px; }
+  .sec-body .mdet .mh b { font-size:14px; color:#fff6df; }
+  .sec-body .mdet .mh em { font-style:normal; font-size:12px; color:var(--gold); margin-left:6px; }
+  .sec-body .mdet p { font-size:13px; margin:5px 0 0; }
+  .sec-body .mdet p i { font-style:normal; font-weight:800; color:var(--gold2); margin-right:5px; }
+  .sec-body .mdet p.ssm { font-weight:700; color:var(--gold2); }
+  .sec-body .mdet p.av { color:var(--mut); }
+  .sec-body .mchart { margin:2px 0 10px; }
+  .sec-body .mchart svg { display:block; max-width:100%; height:auto; }
+  .sec-body .ilgr { border:1px solid var(--line); border-radius:10px; padding:7px 11px; font-size:12.5px; color:var(--gold); margin:0 0 8px; }
+  .sec-body .ilgr img { display:block; max-width:100%; height:auto; border-radius:10px; margin:4px 0 0; }
+  .sec-body img.aimg { display:block; width:100%; height:auto; border-radius:12px; border:1px solid rgba(226,184,87,.42); margin:2px 0 10px; }
+  .sec-body img.aimg.mapimg { background:#0B0F1C; }
+  .sec-body .aimg-duo { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:2px 0 10px; }
+  .sec-body .aimg-duo img.aimg { margin:0; }
+  .sec-body table { width:100%; border-collapse:collapse; font-size:13px; margin:6px 0 10px; }
+  .sec-body th, .sec-body td { border:1px solid var(--line); padding:5px 6px; text-align:center; }
+  .sec-body th { color:var(--gold2); background:rgba(7,10,24,.35); }
+  /* 2026-12-24 fix: 990원 본문 카드 스타일(cardgen 동기화) */
+  .sec-body em { font-style:normal; color:var(--gold); }
+  .sec-body .gminis { display:grid; gap:10px; margin:12px 0 6px; }
+  .sec-body .gmini { display:grid; grid-template-columns:42px 1fr; gap:12px; align-items:start; padding:12px 13px; border-radius:14px; border:1px solid rgba(226,184,87,.28); background:rgba(14,20,40,.72); }
+  .sec-body .gmini .gm-g { display:grid; place-items:center; width:42px; height:42px; border-radius:11px; border:1px solid rgba(226,184,87,.45); background:rgba(226,184,87,.12); font:700 20px/1 "Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; color:var(--gold2); }
+  .sec-body .gmini em { display:block; font-style:normal; font-size:12px; font-weight:700; color:var(--gold); margin:0 0 3px; }
+  .sec-body .gmini b { display:block; font-size:14.5px; line-height:1.45; color:#fff6df; margin:0 0 3px; word-break:keep-all; }
+  .sec-body .gmini p { margin:0; font-size:13px; line-height:1.55; color:var(--mut); word-break:keep-all; }
+  .sec-body .fill { display:grid; gap:10px; margin:10px 0 12px; }
+  .sec-body .q.chg { border:1.5px solid rgba(226,184,87,.65); border-radius:14px; padding:13px 15px; background:rgba(226,184,87,.09); }
+  .sec-body .q.chg em { display:block; font-style:normal; font-size:12px; font-weight:700; color:var(--gold); margin:0 0 4px; }
+  .sec-body .q.chg b { display:block; font-size:16px; line-height:1.45; color:#fff6df; word-break:keep-all; }
+  .sec-body .c { display:grid; grid-template-columns:42px 1fr; gap:12px; align-items:start; padding:12px 13px; border-radius:14px; border:1px solid rgba(169,180,214,.22); background:rgba(14,20,40,.72); }
+  .sec-body .c .g { display:grid; place-items:center; width:42px; height:42px; border-radius:11px; border:1px solid rgba(226,184,87,.42); background:rgba(226,184,87,.12); font:700 20px/1 "Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; color:var(--gold2); }
+  .sec-body .c em { display:block; font-style:normal; font-size:12px; font-weight:700; color:var(--gold); margin:0 0 3px; }
+  .sec-body .c b { display:block; font-size:14.5px; line-height:1.45; color:#fff6df; margin:0 0 3px; word-break:keep-all; }
+  .sec-body .c p { margin:0; font-size:13px; line-height:1.55; color:var(--mut); word-break:keep-all; }
+  .sec-body .do { display:grid; grid-template-columns:1fr 1fr; gap:9px; margin:12px 0 4px; }
+  .sec-body .do .y, .sec-body .do .n { border-radius:12px; padding:10px 12px; font-size:13px; line-height:1.5; word-break:keep-all; }
+  .sec-body .do .y { border:1px solid rgba(226,184,87,.42); background:rgba(226,184,87,.10); color:#fbf0e2; }
+  .sec-body .do .n { border:1px solid rgba(229,143,134,.40); background:rgba(229,143,134,.09); color:#fbf0e2; }
+  .sec-body .do .y b, .sec-body .do .n b { display:block; font-size:12px; font-weight:800; margin:0 0 3px; }
+  .sec-body .do .y b { color:var(--gold2); }
+  .sec-body .do .n b { color:#ffc9c2; }
+  .sec-body .hd p { margin:0 0 6px; font-size:13.5px; color:var(--gold); }
+  /* 2026-12-24 fix96 — 신년 990 결과 화면: 유료 결과의 👊/✋ 두 칸(근거 3장·날짜별 일정 1·2·3·체크리스트)
+     홈페이지 유료 결과(.ny-two)와 같은 모양. index.html <style id="newyear990">에서 옮겨 .ny-two 아래로 한정했다. */
+  .ny-two { display:grid; gap:18px; margin:14px 0 14px; }
+  .ny-two .ny-twohd { display:flex; align-items:center; gap:10px; margin:0; font:700 16px/1.4 "Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; color:#f4cd88; text-align:center; word-break:keep-all; }
+  .ny-two .ny-twohd span { flex:0 1 auto; }
+  .ny-two .ny-twohd:before, .ny-two .ny-twohd:after { content:""; flex:1; height:1px; background:linear-gradient(90deg,transparent,#f4cd88aa); }
+  .ny-two .ny-twohd:after { transform:scaleX(-1); }
+  .ny-two .ny-t { position:relative; border-radius:20px; padding:20px 18px 18px; border:2px solid #f4cd88; background:radial-gradient(120% 90% at 50% 0,#6a4a1f 0,#35263a 48%,#1d1a35 100%); box-shadow:0 0 0 4px #f4cd8822,0 10px 34px #f4cd883d; }
+  .ny-two .ny-t.ca { border-color:#e58f86; background:radial-gradient(120% 90% at 50% 0,#5a2a34 0,#33203a 48%,#1d1a35 100%); box-shadow:0 0 0 4px #e58f861c,0 8px 24px #0006; }
+  .ny-two .ny-th { display:flex; align-items:center; gap:9px; margin-bottom:13px; }
+  .ny-two .ny-ic { display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:linear-gradient(180deg,#f7dc9e,#e5bf87); font-size:26px; line-height:1; }
+  .ny-two .ny-t.ca .ny-ic { background:linear-gradient(180deg,#f3b3ab,#dd8b82); }
+  .ny-two .ny-tl { font-size:18px; font-weight:800; color:#ffe3a6; word-break:keep-all; }
+  .ny-two .ny-t.ca .ny-tl { color:#ffc9c2; }
+  .ny-two .ny-mb { display:inline-block; padding:5px 14px; border-radius:999px; font-size:15px; font-weight:800; color:#1a1408; background:linear-gradient(180deg,#f7dc9e,#e5bf87); }
+  .ny-two .ny-t.ca .ny-mb { background:linear-gradient(180deg,#f3b3ab,#dd8b82); }
+  .ny-two .ny-mb small { font-size:12.5px; font-weight:700; margin-left:3px; }
+  .ny-two .ny-t h3 { margin:11px 0 8px; font:700 24px/1.4 "Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; color:#fffaf2; word-break:keep-all; }
+  .ny-two .ny-t p { margin:0; font-size:15.5px; line-height:1.7; color:#fbf0e2; word-break:keep-all; }
+  .ny-two .nb { white-space:nowrap; }
+  .ny-two .ln { display:block; text-wrap:balance; }
+  .ny-two .ln + .ln { margin-top:3px; }
+  .ny-two .ny-wh { font-weight:800 !important; font-size:15px !important; color:#ffe3a6 !important; margin:0 0 7px !important; }
+  .ny-two .ny-t.ca .ny-wh { color:#ffc9c2 !important; }
+  .ny-two .ny-w3 { margin-top:18px !important; }
+  .ny-two .ny-why3 { display:grid; gap:8px; }
+  .ny-two .ny-c { display:grid; grid-template-columns:52px 1fr; gap:13px; align-items:center; padding:12px 13px; border-radius:14px; background:#0b0f2399; border:1px solid #f4cd8833; }
+  .ny-two .ny-t.ca .ny-c { border-color:#e58f8640; }
+  .ny-two .ny-gl { display:grid; place-items:center; width:52px; height:52px; border-radius:12px; font:700 27px/1 "Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; color:#ffe3a6; background:#f4cd8820; border:1px solid #f4cd8866; }
+  .ny-two .ny-gl.g2 { font-size:20px; letter-spacing:0; white-space:nowrap; }
+  .ny-two .ny-t.ca .ny-gl { color:#ffc9c2; background:#e58f8620; border-color:#e58f8666; }
+  .ny-two .ny-c em { display:block; font:600 12px/1.4 inherit; font-size:12.5px; font-style:normal; color:#cdbfae; }
+  .ny-two .ny-c b { display:block; margin:1px 0 2px; font-size:16.5px; line-height:1.4; color:#fffaf2; word-break:keep-all; text-wrap:balance; }
+  .ny-two .ny-t .ny-c p { font-size:13.5px; line-height:1.5; color:#dccfc2; }
+  .ny-two .ny-act { margin-top:22px; }
+  .ny-two .ny-act ol, .ny-two .ny-act ul { margin:0; padding:0; list-style:none; }
+  .ny-two .ny-act li { position:relative; font-size:15.5px; line-height:1.5; color:#fffaf2; word-break:keep-all; text-wrap:balance; }
+  .ny-two .ny-act ol li { display:grid; grid-template-columns:28px 1fr; gap:12px; padding-bottom:16px; }
+  .ny-two .ny-act ol li:last-child { padding-bottom:0; }
+  .ny-two .ny-act ol li:not(:last-child):before { content:""; position:absolute; left:13px; top:28px; bottom:0; width:2px; background:#f4cd8855; }
+  .ny-two .ny-act ol i { display:grid; place-items:center; width:28px; height:28px; border-radius:50%; font-size:14px; font-style:normal; font-weight:800; color:#1a1408; background:#f4cd88; }
+  .ny-two .ny-act ol b { display:block; font-size:13px; color:#f4cd88; }
+  .ny-two .ny-act ul { display:grid; gap:8px; }
+  .ny-two .ny-act ul li { padding:11px 13px 11px 38px; border-radius:12px; background:#ffffff12; }
+  .ny-two .ny-act ul li:before { content:""; position:absolute; left:16px; top:15px; width:6px; height:11px; border:solid #9fd8b4; border-width:0 2.5px 2.5px 0; transform:rotate(42deg); }
+  .ny-two .ny-t .ny-no { margin:0; padding:12px 14px; border-radius:12px; background:#e58f8630; border:1px solid #e58f8688; font-weight:700; font-size:16.5px; color:#fffaf2; }
+  .ny-two .ny-in.ny-wh { margin-top:20px !important; }
+  @media(max-width:379px) {
+    .ny-two .ny-c { grid-template-columns:42px 1fr; gap:10px; padding:11px 10px; }
+    .ny-two .ny-gl { width:42px; height:42px; font-size:22px; }
+    .ny-two .ny-gl.g2 { font-size:16px; }
+    .ny-two .ny-c b { font-size:15.5px; letter-spacing:-.3px; }
+    .ny-two .ny-t .ny-c p { font-size:13px; }
+  }
+  .ovt { font-family:"Gowun Batang","Noto Serif CJK KR","Noto Serif KR",serif; font-size:15px; color:#ffe3a6; margin:-4px 0 8px; }
+</style>
+</head>
+<body>
+{% if screen.type == 'topic' and screen.layout == 'v18' and screen.pages %}
+<style id="v18css">{{ screen.css | safe }}</style>
+<style id="v18page">
+  html,body{margin:0!important;padding:0!important;background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%)!important;min-height:100vh}
+  body{color:#f3ead7!important;font:16px/1.8 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif!important;word-break:keep-all;overflow-wrap:break-word}
+  .v18wrap{max-width:640px;margin:0 auto;padding:28px 0 64px}
+  .v18pad{padding:0 16px}
+  .v18holder{width:100%;overflow:hidden}
+  #strip{width:390px;margin:0 auto;display:block;transform-origin:top left}
+  #strip > .pg{display:block;margin:0 auto}
+  #strip .pg.t990next{padding:0!important}
+  #strip .t990nextwrap{position:absolute;left:22px;right:22px;top:50%;transform:translateY(-50%);text-align:center}
+  #strip .t990em{display:block;background:none!important;border:0!important;padding:0!important;font-style:normal;font-size:12.5px;letter-spacing:.16em;color:#e7c680;font-weight:800;margin:0 0 16px}
+  #strip .t990nextwrap h2{font-family:"Gowun Batang","Noto Serif CJK KR",serif;font-size:27px;line-height:1.42;color:#fff6df;margin:0 0 18px;word-break:keep-all}
+  #strip .t990nextwrap .t990q{margin:0 0 26px;font-size:15.2px;line-height:1.72;color:#dfe4f3;word-break:keep-all}
+  #strip .t990cta{display:inline-block}
+  #strip .lux-cta-sub{margin-top:11px;font-size:11.5px;letter-spacing:.04em;color:rgba(217,182,108,.72);text-align:center}
+  #strip .t990holdline{display:inline-block;padding:15px 24px;border-radius:999px;border:1px solid rgba(226,184,87,.4);color:#e7c680;font-size:13.5px;font-weight:700}
+  #strip .t990lockhd{margin:44px 0 16px;font-size:13px;letter-spacing:.08em;color:#e7c680;font-weight:800}
+  #strip .t990locks{display:grid;gap:16px}
+  #strip .t990lock{position:relative;display:flex;align-items:center;gap:14px;padding:20px 16px;border-radius:14px;border:1px solid rgba(217,182,108,.32);background:linear-gradient(180deg,rgba(30,40,80,.5),rgba(12,17,38,.72));overflow:hidden}
+  #strip .t990lock .n{flex:0 0 auto;width:auto;height:auto;border-radius:0;background:none!important;font-family:"Gowun Batang","Noto Serif CJK KR",serif;font-size:15px;letter-spacing:.06em;color:#D9B66C;font-weight:700;line-height:1}
+  #strip .t990lock .vline{flex:0 0 auto;width:1px;height:20px;background:rgba(217,182,108,.45)}
+  #strip .t990lock b{flex:1;text-align:left;font-size:15.5px;font-weight:600!important;color:#f3ead7;opacity:.86;filter:none;word-break:keep-all;line-height:1.45}
+  #strip .t990lock svg.lk{flex:0 0 auto;width:16px;height:18px;opacity:.75}
+  #strip .t990lock:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 45%);pointer-events:none}
+  #strip .t990sum{margin-top:26px;text-align:center;font-size:13.5px;line-height:1.65;color:rgba(242,236,222,0.92);letter-spacing:.01em}
+  #strip .t990sum span{display:inline-block;color:#E8CA82;font-weight:700;font-size:14px}
+  #strip .phcap .phnote{margin:7px 0 0;font-size:11.5px;line-height:1.5;color:rgba(243,234,215,.72);font-weight:400;letter-spacing:.01em}
+  #strip .sheet.calpage .calpick{margin:7px 0 0;font-size:12.5px;line-height:1.55;color:#f4cd88;font-weight:600}
+</style>
+<div class="v18wrap">
+  <div class="v18pad">
+    <div class="brand">팔자결</div>
+    <div class="sub">화면 열람 · {{ order.productName }} <span class="pill">PDF 없음</span></div>
+  </div>
+  <div class="v18holder" id="v18holder">
+    <div id="strip" class="{{ screen.stripClass or '' }}">{% for pg in screen.pages %}{{ pg.html | safe }}{% endfor %}</div>
+  </div>
+  <div class="v18pad">
+    <p class="muted" style="text-align:center;margin-top:14px">{{ screen.notice or '화면으로 보는 상품이에요. PDF는 제공되지 않아요.' }}</p>
+    <div class="actions">
+      <button class="btn gold" id="copyBtn" type="button">링크 복사</button>
+      <a class="btn ghost" href="/report/{{ token }}">주문 재열람 페이지로</a>
+    </div>
+    <div class="copy-ok" id="copyOk"></div>
+    <div class="foot">
+      다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
+      팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  function fit(){var h=document.getElementById('v18holder'), s=document.getElementById('strip'); if(!h||!s||!s.offsetWidth) return;
+    var w=h.clientWidth; var z=Math.min(1, w/390); s.style.zoom = z<1 ? z : ''; }
+  /* 2026-12-25 deep_v20(클로드 18:08 5번): 화면 글씨체가 다 불러와진 뒤 PAGE.fit() 한 번 더 —
+     넘친 .dp 만(연애 2쪽·인연 7쪽·일 6쪽) 한 단계씩 줄여 바닥 잘림을 없앤다. 이미 맞는 쪽은 그대로 둔다 */
+  function pageFit(){
+    var C=['x','l','m','','s','t','u'];
+    var dps=document.querySelectorAll('#strip .dp');
+    for(var i=0;i<dps.length;i++){
+      var e=dps[i], b=e.querySelector('.bd'); if(!b) continue;
+      if(e.scrollHeight<=e.clientHeight+1 && b.scrollHeight<=b.clientHeight+1) continue;
+      for(var j=0;j<C.length;j++){
+        for(var k=0;k<C.length;k++){ if(C[k]) e.classList.remove(C[k]); }
+        if(C[j]) e.classList.add(C[j]);
+        if(e.scrollHeight<=e.clientHeight && b.scrollHeight<=b.clientHeight) break;
+      }
+    }
+  }
+  /* 일 6/8 달력 쪽(.sheet.calpage)처럼 .dp 가 아닌 옛 쪽이 아래로 넘치면 마지막 칸의 윗 여백만큼 당겨 맞춘다 */
+  function sheetFit(){
+    var shs=document.querySelectorAll('#strip .sheet');
+    for(var i=0;i<shs.length;i++){
+      var sh=shs[i]; var sr=sh.getBoundingClientRect(); var maxB=0;
+      var els=sh.querySelectorAll('*');
+      for(var j=0;j<els.length;j++){ var r=els[j].getBoundingClientRect(); if(r.width&&r.height&&r.bottom>maxB) maxB=r.bottom; }
+      var ov=maxB-sr.bottom;
+      if(ov>1){
+        var last=sh.lastElementChild;
+        if(last){ var mt=parseFloat(getComputedStyle(last).marginTop)||0; if(mt>0) last.style.setProperty('margin-top', Math.max(0, mt-ov-1)+'px','important'); }
+      }
+    }
+  }
+  function run(){ fit(); requestAnimationFrame(fit); window.addEventListener('resize', fit); window.addEventListener('load', fit); }
+  function afterFonts(){ try{ pageFit(); sheetFit(); }catch(e){}
+    try{ if(document.fonts && document.fonts.ready && document.fonts.ready.then) document.fonts.ready.then(function(){ try{ pageFit(); sheetFit(); fit(); }catch(e){} }); }catch(e){} }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', function(){ run(); afterFonts(); }); else { run(); afterFonts(); }
+  window.addEventListener('load', afterFonts);
+  setTimeout(fit, 600); setTimeout(afterFonts, 600); setTimeout(afterFonts, 1800);
+  /* 2026-12-25 19:30 — 990원 8/8 「9,900원으로 이어서 보기」 버튼: 누르면 같은 사주·주제로 paljagyeol.com 이어 보기(?from990=<token>) */
+  try{
+    var ctas=document.querySelectorAll('#strip .t990cta');
+    for(var ci=0;ci<ctas.length;ci++){(function(el){
+      el.style.cursor='pointer'; el.setAttribute('role','link'); el.setAttribute('tabindex','0');
+      el.setAttribute('aria-label','9,900원으로 이어서 보기');
+      var go=function(){ location.href='https://paljagyeol.com/?from990='+encodeURIComponent({{ token | tojson }}); };
+      el.addEventListener('click',go);
+      el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } });
+    })(ctas[ci]);}
+  }catch(e){}
+})();
+</script>
+{% else %}
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <div class="sub">화면 열람 · {{ order.productName }} <span class="pill">PDF 없음</span></div>
+
+  {% if screen.type == 'newyear' %}
+    {% set d = screen.data %}
+    <div class="card hero">
+      <div class="chip">{{ d.chip or '2027 신년운세' }}</div>
+      <div class="muted">{{ d.sub or '' }}</div>
+      <h1>{{ d.title or screen.title }}</h1>
+      <div class="big">{{ d.bestb or '' }}</div>
+      <div class="muted">{{ d.bestlb or '힘이 붙는 달' }}{% if d.bests %} · {{ d.bests }}{% endif %}</div>
+      {% if d.why %}<p style="margin-top:12px">{{ d.why }}</p>{% endif %}
+    </div>
+    {% if d.oh3 or d.ohead or d.body %}
+    <div class="card">
+      <h2>{% if d.ohead %}{{ d.ohead }}{% else %}{{ d.oh3 or '한 해 총평' }}{% endif %}</h2>
+      {% if d.ovt %}<p class="ovt">{{ d.ovt }}</p>{% endif %}
+      <p>{{ d.body or '' }}</p>
+      {% if d.care %}<p class="muted">{{ d.care }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {# 2026-12-24 fix96 — 결제 후에도 홈페이지 유료 결과가 약속한 👊/✋ 두 칸(근거 3장·날짜별 일정 1·2·3·체크리스트)을 그대로 보여 준다.
+       옛 screen_json(두 칸 없음)이면 이 블록을 건너뛰고 아래 열두 달만 그린다. #}
+    {% if d.two and d.two.html %}
+      {{ d.two.html | safe }}
+    {% endif %}
+    <div class="card">
+      <h2>열두 달 전체</h2>
+      {% for r in d.rows %}
+        <div class="month"><span class="tag">{{ r.tag }}</span><b>{{ r.h }}{% if r.gz %} · {{ r.gz }}{% endif %}</b><p>{{ r.p }}</p></div>
+      {% endfor %}
+      {% if d.note %}<p class="muted" style="margin-top:8px">{{ d.note }}</p>{% endif %}
+    </div>
+  {% elif screen.type == 'topic' %}
+    {% if screen.summary and (screen.summary.answer or screen.summary.toc) %}
+    <div class="card hero">
+      {# 2026-12-22 fix57 — 상단 배지('일·이직 · 핵심 한 장')가 큰 제목과 글자 그대로 중복되어 배지를 뺐다 #}
+      <h1>{{ screen.title }}</h1>
+      {% if screen.summary.answer %}<div class="ans">{{ screen.summary.answer }}</div>{% endif %}
+      {% if screen.summary.when %}<div class="when">{{ screen.summary.when }}</div>{% endif %}
+      {% if screen.summary.lead %}<p class="lead">{{ screen.summary.lead }}</p>{% endif %}
+      {% if screen.summary.toc %}
+      <h2 class="toc-h">목차</h2>
+      <ol class="toc">
+        {% for r in screen.summary.toc %}
+        <li><span class="tn">{{ r.tn }}</span><div><b>{{ r.b }}</b>{% if r.tx %}<span class="tx">{{ r.tx }}</span>{% endif %}</div></li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+      {% if screen.summary.note %}<p class="muted" style="margin:10px 0 0">{{ screen.summary.note }}</p>{% endif %}
+    </div>
+    {% else %}
+    <div class="card">
+      <h1>{{ screen.title }}</h1>
+      {% if screen.summary %}<p style="color:#e9ecf7">{{ screen.summary.text or screen.summary.lead or '' }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% for s in screen.sections %}
+      <div class="card section"{% if s.cls %} data-sec="{{ s.cls }}"{% endif %}>
+        <h2>{{ s.head }}</h2>
+        {% if s.html %}<div class="sec-body">{{ s.html | safe }}</div>{% else %}<div class="body">{{ s.text }}</div>{% endif %}
+      </div>
+    {% endfor %}
+  {% else %}
+    <div class="card">
+      <div class="chip">꿈해석 심화</div>
+      <h1>{{ screen.title }}</h1>
+      <p>{{ screen.message or '' }}</p>
+      {% if screen.dream %}
+        <div class="row"><span class="k">꿈</span><span class="v">{{ screen.dream.text }}</span></div>
+        {% if screen.dream.emotion %}<div class="row"><span class="k">감정</span><span class="v">{{ screen.dream.emotion }}</span></div>{% endif %}
+        {% if screen.dream.place %}<div class="row"><span class="k">장소</span><span class="v">{{ screen.dream.place }}</span></div>{% endif %}
+        {% if screen.dream.person %}<div class="row"><span class="k">사람</span><span class="v">{{ screen.dream.person }}</span></div>{% endif %}
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <p class="muted" style="text-align:center">{{ screen.notice or '화면으로 보는 상품이에요. PDF는 제공되지 않아요.' }}</p>
+
+  <div class="actions">
+    <button class="btn gold" id="copyBtn" type="button">링크 복사</button>
+    <a class="btn ghost" href="/report/{{ token }}">주문 재열람 페이지로</a>
+  </div>
+  <div class="copy-ok" id="copyOk"></div>
+
+  <div class="foot">
+    다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
+    팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+  </div>
+</div>
+<script>
+const REPORT_URL = {{ order.reportUrl | tojson }};
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  let ok = false;
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(REPORT_URL); ok = true; } } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea'); ta.value = REPORT_URL; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  document.getElementById('copyOk').textContent = ok ? '링크를 복사했어요. 메신저나 메모에 붙여 두세요.' : '자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.';
+  setTimeout(() => { document.getElementById('copyOk').textContent = ''; }, 4000);
+});
+</script>
+{% endif %}
+</body>
+</html>
+{% endif %}

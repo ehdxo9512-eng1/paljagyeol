@@ -1,0 +1,487 @@
+{
+ "passed": 96,
+ "failed": 0,
+ "total": 96,
+ "results": [
+  {
+   "name": "A1 ja/en 키 59/59 완전 일치 · 값 한글 0",
+   "ok": true,
+   "detail": "(59, 59, [])"
+  },
+  {
+   "name": "A2 코드·템플릿이 쓰는 키 전부 JSON 에 존재(오타 0)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A3 ny_screen.footer1 은 JSON 에 없음(일부러 빈 자리) · ny_screen_footer1() == \"\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 브랜드 임시 표기 — ja 八字結 · en Paljagyeol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1 ja 제목 = email.subject.newyear_990",
+   "ok": true,
+   "detail": "2027年 新年の運勢ができあがりました｜八字結"
+  },
+  {
+   "name": "B2 en 제목 = email.subject.newyear_990",
+   "ok": true,
+   "detail": "Your 2027 New Year reading is ready | Paljagyeol"
+  },
+  {
+   "name": "B3 ja 메일 HTML·텍스트·제목 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "B4 en 메일 HTML·텍스트·제목 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B5 ja 금액 ¥680 (JPY) · en $4.99 (USD 499센트→소수)",
+   "ok": true,
+   "detail": "(['■ 商品：2027年 新年の運勢', '■ 金額：¥680'], ['Item: 2027 New Year reading', 'Amount: $4.99'])"
+  },
+  {
+   "name": "B6 ja 텍스트 = JSON 키 그대로 조합(인사·리드·상품·금액·방법·불릿·링크·면책·문의)",
+   "ok": true,
+   "detail": "テスト様、八字結です。\n\nお支払いいただいた2027年 新年の運勢ができあがりました。下のリンクからすぐにご覧いただけます。\n\n■ 商品：2027年 新年の運勢\n■ 金額：¥680\n■ ご覧になる方法：画面で読む\n\n・リンクは今日から30日間開いています。\n・期間のうちに、画面を保存しておくことをおすすめします。\n・今すぐ読む：https://api.paljagyeol.com/report/TJA000000000000000000000001/screen\n\n健康・法律・お金に関する決めごとは、必ず専門家にご相談ください。\nお問い合わせ：ehdxo9518@gmail.com・八字結\n"
+  },
+  {
+   "name": "B7 en 텍스트 = JSON 키 그대로 조합",
+   "ok": true,
+   "detail": "Hi Test, this is Paljagyeol.\n\nThank you for your order. Your 2027 New Year reading is ready, and you can open it with the link below.\n\nItem: 2027 New Year reading\nAmount: $4.99\nHow to read: on screen\n\nThe link stays open for 30 days from today.\nPlease save or screenshot anything you want to keep before then.\nRead it now: https://api.paljagyeol.com/report/TEN000000000000000000000001/screen\n\nFor dec"
+  },
+  {
+   "name": "B8 ja/en HTML — lang 속성·버튼·안내·라벨·문의",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B9 ja 이름 없음 → email.text.greet.noname (八字結です。)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B10 en 이름 없음 → email.text.greet.noname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B11 ko 신년 메일은 기존 한국어 그대로 (회귀 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B12 금액 표기 — JPY 1,800→\"1,800\" · USD 499→\"4.99\" · KRW 2990→\"2,990\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B13 신년 외 상품·PDF 는 이 패치 범위 밖(한국어 유지) — ja 여도 newyear 아니면 기존 경로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1 ja 화면 200 · <html lang=\"ja\"> · 제목·헤딩·이름접미(テスト様)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2 en 화면 200 · <html lang=\"en\"> · 제목·헤딩·이름(Test)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3 ja 화면 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C4 en 화면 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5 ja footer = footer2만 · <br>·빈 줄 자리 없음(footer1 미렌더)",
+   "ok": true,
+   "detail": "'この画面は、届いたリンクから30日間、何度でも読めます。'"
+  },
+  {
+   "name": "C6 en footer = footer2만 · <br> 없음",
+   "ok": true,
+   "detail": "'You can come back to this page with your link for 30 days.'"
+  },
+  {
+   "name": "C7 ko 화면은 기존 한국어 그대로 (title·h·footer·님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C8 ja/en 화면에 auto-phrase 줄바꿈 보정 CSS 들어감(390px 넘침 방지)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1 ja 만료 410 · lang ja · title/h1/p1/p1b/연락처",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2 en 만료 410 · lang en · 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 ja 만료 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D4 ko 만료는 기존 한국어 그대로(제목·h1·문의)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D5 404 ja — ?lang=ja · 제목·h1·문의(mailto) · 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 404 en — ?lang=en · 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7 404 ko(기본)는 기존 한국어 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D8 미지원 lang(예: fr) → ko(기본)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9 전역 404 핸들러도 ?lang=ja 반영",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E1 /refund (ko) = 라이브 refund.html 과 0바이트 차이",
+   "ok": true,
+   "detail": "(4048, 4048)"
+  },
+  {
+   "name": "E2 out/site/refund.html = 라이브 원본 그대로(md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E3[ja] 제목·h1·뒤로·s1~s8 h2/p1 모두 JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E4[ja] s9 = 이메일 주소만 (한국 전화번호 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E5[ja] s10 이름표 6개 정확히 지시대로",
+   "ok": true,
+   "detail": "['事業者名：八字結', '代表者：인형준']"
+  },
+  {
+   "name": "E6[ja] s10 값 = 한국어 페이지 기존 값 · 상호만 임시 八字結 · 나머지 한글 값 유지",
+   "ok": true,
+   "detail": "事業者名：八字結"
+  },
+  {
+   "name": "E7[ja] 한글은 s10 블록 안에만 (블록 밖 0자)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "E8[ja] 용어 링크 = JSON (terms/privacy)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E9[ja] s10 블록에 예외 표기(data-i18n-excuse) 있음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E3[en] 제목·h1·뒤로·s1~s8 h2/p1 모두 JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E4[en] s9 = 이메일 주소만 (한국 전화번호 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E5[en] s10 이름표 6개 정확히 지시대로",
+   "ok": true,
+   "detail": "['Business name: Paljagyeol', 'Representative: 인형준']"
+  },
+  {
+   "name": "E6[en] s10 값 = 한국어 페이지 기존 값 · 상호만 임시 Paljagyeol · 나머지 한글 값 유지",
+   "ok": true,
+   "detail": "Business name: Paljagyeol"
+  },
+  {
+   "name": "E7[en] 한글은 s10 블록 안에만 (블록 밖 0자)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "E8[en] 용어 링크 = JSON (terms/privacy)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E9[en] s10 블록에 예외 표기(data-i18n-excuse) 있음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F1[ja] /api/orders/<token>/screen 만료 → 410 · expired.api.REPORT_EXPIRED",
+   "ok": true,
+   "detail": "{'error': {'code': 'REPORT_EXPIRED', 'message': '保管期間が過ぎたため、削除されたご注文です。'}}"
+  },
+  {
+   "name": "F2[ja] /api/orders/<token> 만료 → 410 · 같은 메시지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F3[ja] 환불 주문 화면 API → 410 · expired.api.ORDER_REFUNDED",
+   "ok": true,
+   "detail": "{'error': {'code': 'ORDER_REFUNDED', 'message': '返金済みのご注文です。画面は閉じられました。'}}"
+  },
+  {
+   "name": "F4[ja] 환불 주문 화면 페이지 → 410 · expired.html.refunded.screen 그대로",
+   "ok": true,
+   "detail": "<h1>返金済みのご注文です</h1><p>返金が完了したため、画面は閉じられました。</p>"
+  },
+  {
+   "name": "F5a[ja] (화면 상품) PDF 라우트 → 409 화면 상품 안내(기존 순서 그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F5[ja] 환불 주문 PDF → 410 · expired.html.refunded.screen",
+   "ok": true,
+   "detail": "(410, '<h1>返金済みのご注文です</h1><p>返金が完了したため、画面は閉じられました。</p>')"
+  },
+  {
+   "name": "F6[ja] _lookup_order_result 환불 메시지 = expired.api.ORDER_REFUNDED_2",
+   "ok": true,
+   "detail": "返金済みのご注文です。"
+  },
+  {
+   "name": "F7[ja] _lookup_order_result 만료 메시지 = expired.api.REPORT_EXPIRED_alt",
+   "ok": true,
+   "detail": "保管期間が過ぎたご注文です。"
+  },
+  {
+   "name": "F1[en] /api/orders/<token>/screen 만료 → 410 · expired.api.REPORT_EXPIRED",
+   "ok": true,
+   "detail": "{'error': {'code': 'REPORT_EXPIRED', 'message': 'This order has expired and was deleted.'}}"
+  },
+  {
+   "name": "F2[en] /api/orders/<token> 만료 → 410 · 같은 메시지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F3[en] 환불 주문 화면 API → 410 · expired.api.ORDER_REFUNDED",
+   "ok": true,
+   "detail": "{'error': {'code': 'ORDER_REFUNDED', 'message': 'This order was refunded, so the reading is closed.'}}"
+  },
+  {
+   "name": "F4[en] 환불 주문 화면 페이지 → 410 · expired.html.refunded.screen 그대로",
+   "ok": true,
+   "detail": "<h1>This order was refunded</h1><p>Your refund is complete, so the reading is closed.</p>"
+  },
+  {
+   "name": "F5a[en] (화면 상품) PDF 라우트 → 409 화면 상품 안내(기존 순서 그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F5[en] 환불 주문 PDF → 410 · expired.html.refunded.screen",
+   "ok": true,
+   "detail": "(410, '<h1>This order was refunded</h1><p>Your refund is complete, so the reading is cl')"
+  },
+  {
+   "name": "F6[en] _lookup_order_result 환불 메시지 = expired.api.ORDER_REFUNDED_2",
+   "ok": true,
+   "detail": "This order was refunded."
+  },
+  {
+   "name": "F7[en] _lookup_order_result 만료 메시지 = expired.api.REPORT_EXPIRED_alt",
+   "ok": true,
+   "detail": "This order has expired."
+  },
+  {
+   "name": "F8 ko 만료 API 메시지 = 기존 한국어 그대로",
+   "ok": true,
+   "detail": "{'error': {'code': 'REPORT_EXPIRED', 'message': '보관 기간이 지나 삭제된 주문입니다.'}}"
+  },
+  {
+   "name": "F9 ko 환불 화면 HTML = 기존 한국어 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[ja] 메일·화면·만료·404 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G2[ja] 화면 footer1 빈 줄 없음(footer2만·br 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[ja] 환불 s10 밖 한글 0 · s9 이메일만",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[en] 메일·화면·만료·404 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G2[en] 화면 footer1 빈 줄 없음(footer2만·br 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[en] 환불 s10 밖 한글 0 · s9 이메일만",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G4 ko 회귀 전부 0바이트 동일",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "G5 환불 ko 파일 원본 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 새 mail_refund_ja_en.json md5 = e4f7f2569a706372316d318a127f0ed2 (입력 그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2 JA expired.h1 = 「保管期間が終了しました」 (이전 「保管期間が過ぎたため、削除しました」 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H3 v3.2 JA 사전 — 어색한 한 줄 수정 반영(새 문장 있고 옛 문장 없음)",
+   "ok": true,
+   "detail": "友人に相手の話を何でも打ち明ける"
+  },
+  {
+   "name": "H4 v3.2 ja/en 빌드 md5 = 3810854e… / c7d550a9…",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H5 v3.1→v3.2 변경 줄 = ja 1줄(어색한 문장) · en 1줄(표지 ilgan) 만",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "H6 v3.2 ja = 새 문장 포함 · 옛 문장 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H7 v3.2 en 표지 = ilgan_<일간>.jpg (끝 그림 lantern_end.jpg 와 다름 · guide_cover.jpg 표지 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H8[ja] 환불 = 산세리프 스택(Noto Sans KR/JP + Google Fonts link) · Gothic A1/Noto Serif 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H9[ja] 환불 h1 = Hahmlet → 안 되면 산세리프(Noto Sans JP/KR, serif 기본값 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H8[en] 환불 = 산세리프 스택(Noto Sans KR/JP + Google Fonts link) · Gothic A1/Noto Serif 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H9[en] 환불 h1 = Hahmlet → 안 되면 산세리프(Noto Sans JP/KR, serif 기본값 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H10[ja] 메일 HTML = 같은 산세리프 스택 + Google Fonts link(card 에도 스택)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H11[ja] 메일 HTML 한글 0 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H10[en] 메일 HTML = 같은 산세리프 스택 + Google Fonts link(card 에도 스택)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H11[en] 메일 HTML 한글 0 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H12 EN 표지 10종(일간 그림 10장) 전부 로드 · 390px 넘침 0 · 서로 다른 파일 10개",
+   "ok": true,
+   "detail": "['ilgan_0.jpg', 'ilgan_1.jpg', 'ilgan_2.jpg', 'ilgan_3.jpg', 'ilgan_4.jpg', 'ilgan_5.jpg', 'ilgan_6.jpg', 'ilgan_7.jpg', 'ilgan_8.jpg', 'ilgan_9.jpg']"
+  },
+  {
+   "name": "H13 JA 지난 링크 제목 「保管期間が終了しました」 390px 에서 1줄",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "H14[ja] 390px 실측 — 환불 body 산세리프 · 메일 p 산세리프",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', '\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif')"
+  },
+  {
+   "name": "H14[en] 390px 실측 — 환불 body 산세리프 · 메일 p 산세리프",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', '\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif')"
+  },
+  {
+   "name": "H15 390px 캡처 10장 전부 넘침 0 · 실패 요청 0",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}

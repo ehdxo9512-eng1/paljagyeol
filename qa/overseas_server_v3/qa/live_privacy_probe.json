@@ -1,0 +1,748 @@
+{
+ "probed_at": "2026-12-27 14:25:08 KST",
+ "url": "https://paljagyeol.com/",
+ "phases": {
+  "load": {
+   "cookies_after_load": [],
+   "document_cookie": "",
+   "localStorage_keys": [],
+   "sessionStorage_keys": [
+    "pj_evq_20261226_arrive",
+    "pjg_gate",
+    "pj_entry_v1"
+   ]
+  },
+  "newyear_free": {
+   "result_visible": true,
+   "result_chars": 1751,
+   "cookies": [],
+   "document_cookie": "",
+   "localStorage_keys": [],
+   "sessionStorage_keys": [
+    "pj_back_v1",
+    "pj_evq_20261226_hq",
+    "pj_evq_20261226_arrive",
+    "pjg_gate",
+    "pj_entry_v1",
+    "pj_evq_20261226_hqr"
+   ]
+  },
+  "main_free": {
+   "result_visible": false,
+   "visible_sections": [
+    "hq1"
+   ],
+   "cookies": [],
+   "document_cookie": "",
+   "localStorage_keys": [],
+   "sessionStorage_keys": [
+    "pj_back_v1",
+    "pj_evq_20261226_hq",
+    "pj_evq_20261226_arrive",
+    "pjg_gate",
+    "pj_entry_v1",
+    "pj_evq_20261226_hqr"
+   ]
+  }
+ },
+ "set_cookie_headers": [],
+ "all_requests": [
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/mongsil_library.css?v=20270102b",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/reviews_section.css?v=20261226b",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/sample_card_480.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/assets/mongsil/cloud_dosa_transparent.png",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/mongsil_library.js?v=20270102d",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/reviews_section.js?v=20261226b",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.116.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.114.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0Z__ajQ.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.119.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.118.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.117.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.113.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.112.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.91.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.78.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/guide_cover_m.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/sample_ilgan_480.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/sample_who_480.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.118.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OI6T_N7.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR94z5ZnPydRjlCCwlKa8cv.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.90.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.89.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.100.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.88.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.87.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.86.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.84.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.119.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.117.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.112.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.79.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.85.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.115.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.81.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.82.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.115.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.114.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.83.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.72.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngIUXpCQ3nKpIo0V_24mv3Erc_zhHnsJJyNIqbDBDB2fQ.110.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.80.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.77.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/guide_cover.jpg",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/ilgan_2.jpg",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/guide_thread.jpg",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/veil_love.jpg",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/thumb_love_180.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/thumb_work_180.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/thumb_baby_180.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/thumb_wealth_180.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/img/thumb_relation_180.webp",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/ev?s=arrive&e=direct&v=live1",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://api.paljagyeol.com/api/auth/me",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://api.paljagyeol.com/api/reviews?page=1&size=3",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/fonts/NanumSquareRoundEB.ttf",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/fonts/NanumSquareRoundR.ttf",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "load",
+   "method": "GET",
+   "url": "https://paljagyeol.com/fonts/NanumSquareRoundB.ttf",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXRudj1Q.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.118.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.117.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.93.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.83.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.116.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://paljagyeol.com/ev?s=hq&e=direct&v=live1",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.65.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.115.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.119.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.113.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/notoserifkr/v32/3Jn7SDn90Gmq2mr3blnHaTZXduUBwuF9Wxop-KlAZIoTrf6uFZh_9Q.106.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.75.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.73.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://paljagyeol.com/ev?s=hqr&e=direct&v=live1",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR94z5ZnPydRjlCCwl6aaU4Qt0V05ZAcgT3T1VKO2vL6LbP.93.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  },
+  {
+   "phase": "newyear_free",
+   "method": "GET",
+   "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlC0OIKTZFstupOfBjNSl5zPnvB_dOjwqCu.93.woff2",
+   "post_len": 0,
+   "post_has_birth": false,
+   "url_has_birth": false
+  }
+ ],
+ "summary": {
+  "total_requests": 80,
+  "any_request_with_birth": [],
+  "api_calls": [
+   {
+    "phase": "load",
+    "method": "GET",
+    "url": "https://paljagyeol.com/ev?s=arrive&e=direct&v=live1",
+    "post_len": 0,
+    "post_has_birth": false,
+    "url_has_birth": false
+   },
+   {
+    "phase": "load",
+    "method": "GET",
+    "url": "https://api.paljagyeol.com/api/auth/me",
+    "post_len": 0,
+    "post_has_birth": false,
+    "url_has_birth": false
+   },
+   {
+    "phase": "load",
+    "method": "GET",
+    "url": "https://api.paljagyeol.com/api/reviews?page=1&size=3",
+    "post_len": 0,
+    "post_has_birth": false,
+    "url_has_birth": false
+   },
+   {
+    "phase": "newyear_free",
+    "method": "GET",
+    "url": "https://paljagyeol.com/ev?s=hq&e=direct&v=live1",
+    "post_len": 0,
+    "post_has_birth": false,
+    "url_has_birth": false
+   },
+   {
+    "phase": "newyear_free",
+    "method": "GET",
+    "url": "https://paljagyeol.com/ev?s=hqr&e=direct&v=live1",
+    "post_len": 0,
+    "post_has_birth": false,
+    "url_has_birth": false
+   }
+  ],
+  "ev_calls": [
+   "https://paljagyeol.com/ev?s=arrive&e=direct&v=live1",
+   "https://paljagyeol.com/ev?s=hq&e=direct&v=live1",
+   "https://paljagyeol.com/ev?s=hqr&e=direct&v=live1"
+  ],
+  "cookies_set_any": [],
+  "third_party_hosts": [
+   "cdn.jsdelivr.net",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ]
+ }
+}

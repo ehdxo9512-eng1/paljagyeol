@@ -1,0 +1,18 @@
+{
+ "ko": {
+  "file": "out/site/refund.html",
+  "md5": "5f0f7d4505448c41ac5f59ac9dc3957b",
+  "bytes": 4048,
+  "same_as_live": true
+ },
+ "ja": {
+  "file": "out/site/refund.ja.html",
+  "md5": "957341b4aa2a91538061e63969efb9e0",
+  "bytes": 4004
+ },
+ "en": {
+  "file": "out/site/refund.en.html",
+  "md5": "9de0d523d19ef84afc078f2c6e1e6b7d",
+  "bytes": 3486
+ }
+}

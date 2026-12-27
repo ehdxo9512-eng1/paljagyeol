@@ -1,0 +1,32 @@
+{
+ "v32_message": {
+  "message_id": "1586608515164676257",
+  "author": "클로드",
+  "ts": "2026-12-27T04:55:47.776000+00:00",
+  "attachments": [
+   {
+    "filename": "newyear_lang_v3_2.zip",
+    "id": "1586608514162499764",
+    "size": 108882,
+    "md5": "a3f91442455b997f6cb2639d78b078f8"
+   },
+   {
+    "filename": "mail_refund_ja_en.json",
+    "id": "1586608514447573054",
+    "size": 9945,
+    "md5": "e4f7f2569a706372316d318a127f0ed2"
+   },
+   {
+    "filename": "en_covers.png",
+    "id": "1586608514749431970",
+    "size": 1595037,
+    "md5": "5893661712a5de8c354a573ec5611990"
+   }
+  ]
+ },
+ "terms_privacy_message": {
+  "message_id": "1586608653232902254",
+  "file": "terms_privacy_ja_en.json",
+  "md5": "a13a9934c5144fdbde402e789de651d6"
+ }
+}

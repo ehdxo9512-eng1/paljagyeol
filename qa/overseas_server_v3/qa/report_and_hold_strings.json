@@ -1,0 +1,1024 @@
+{
+ "generated_at": "2026-12-27 14:18:47 KST",
+ "purpose": "report.html(재열람 페이지) · report_hold.html(보류/멈춤 화면) 의 모든 사용자 노출 한국어 문구 — ja/en 번역용.",
+ "scope": "out/checkout/templates/report.html · report_hold.html (2026-12-27 overseas_server_v3 사본, 라이브 12:14 스냅샷 기준 — 12-24 fin9 보류 반영)",
+ "placeholder_legend": {
+  "{{ ... }}": "Jinja 서버 렌더 값 (HTML 쪽)",
+  "{name}": "문자열 안에 끼워 넣는 값 — 변수명 그대로 유지",
+  "contact_email": "config.CONTACT_EMAIL = ehdxo9518@gmail.com (메일 주소 그대로)",
+  "retention_days": "config.report_retention_days() — 현재 30",
+  "regenLeft": "(N회 남음) 또는 (사용 완료) — 아래 report.regen.left / report.regen.used",
+  "notice": "report_hold.html 전용 — 아래 server_notice_variants 중 하나",
+  "order.productName / order.orderId / order.amount": "주문 데이터 값(고유 값, 번역 안 함)"
+ },
+ "files": {
+  "report_hold.html": {
+   "md5": "5f730caef4e4a1fe92ac93515449ec56",
+   "bytes": 2830,
+   "string_count": 12,
+   "strings": [
+    {
+     "key": "hold.title",
+     "ko": "팔자결 · 한 권씩 확인 중",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 8,
+     "note": "<title>"
+    },
+    {
+     "key": "hold.brand",
+     "ko": "팔자결",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 25,
+     "note": "상단 브랜드 글자(.brand)"
+    },
+    {
+     "key": "hold.h1",
+     "ko": "지금 한 권씩 확인 중입니다",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 26,
+     "note": "<h1> 제목"
+    },
+    {
+     "key": "hold.notice",
+     "ko": "{notice}",
+     "placeholders": [
+      "notice"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 27,
+     "note": "서버가 넣는 안내문 — 아래 server_notice_variants 중 하나(또는 번역된 값)"
+    },
+    {
+     "key": "hold.p1",
+     "ko": "확인이 끝나면 적어 주신 이메일로 보내 드려요. 보내기 전에는 전액 환불하실 수 있어요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 28,
+     "note": "안내문 아래 본문"
+    },
+    {
+     "key": "hold.contact",
+     "ko": "문의: {contact_email}",
+     "placeholders": [
+      "contact_email"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 29,
+     "note": "문의 줄 — 메일 주소는 링크(mailto)"
+    },
+    {
+     "key": "hold.meta.product",
+     "ko": "주문 상품: {order.productName}",
+     "placeholders": [
+      "order.productName"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 31,
+     "note": "하단 메타(주문 상품 — 상품명은 주문 데이터 값)"
+    },
+    {
+     "key": "hold.meta.amount",
+     "ko": "결제 금액: {order.amount:,}원",
+     "placeholders": [
+      "order.amount"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 32,
+     "note": "하단 메타 · 금액 + 원 단위"
+    },
+    {
+     "key": "hold.meta.order_id",
+     "ko": "주문번호: {order.orderId}",
+     "placeholders": [
+      "order.orderId"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 33,
+     "note": "하단 메타(주문번호)"
+    },
+    {
+     "key": "hold.btn.home",
+     "ko": "첫 화면으로 가기",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 35,
+     "note": "버튼 → https://paljagyeol.com/"
+    },
+    {
+     "key": "hold.foot.biz1",
+     "ko": "팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 36,
+     "note": "하단 사업자 정보 1줄(고유명사·번호는 번역 대상 아님)"
+    },
+    {
+     "key": "hold.foot.biz2",
+     "ko": "통신판매업 신고번호 제2026-용인기흥-02112호",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report_hold.html",
+     "line": 36,
+     "note": "하단 사업자 정보 2줄(고유명사·번호)"
+    }
+   ]
+  },
+  "report.html": {
+   "md5": "de32cf2820ef693a24ecc43877c3cc1b",
+   "bytes": 19626,
+   "string_count": 82,
+   "strings": [
+    {
+     "key": "report.title",
+     "ko": "팔자결 · 주문 재열람",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 7,
+     "note": "<title>"
+    },
+    {
+     "key": "report.brand",
+     "ko": "팔자결",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 52,
+     "note": "상단 브랜드 글자(.brand)"
+    },
+    {
+     "key": "report.sub",
+     "ko": "주문 확인 · 유료 리포트 재열람",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 53,
+     "note": "브랜드 아래 부제(.sub)"
+    },
+    {
+     "key": "report.row.amount_label",
+     "ko": "결제 금액",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 57,
+     "note": "주문 카드 행 이름"
+    },
+    {
+     "key": "report.row.amount_value",
+     "ko": "{order.amount:,}원",
+     "placeholders": [
+      "order.amount"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 57,
+     "note": "금액 + 원 단위"
+    },
+    {
+     "key": "report.row.order_id_label",
+     "ko": "주문번호",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 58,
+     "note": "주문 카드 행 이름"
+    },
+    {
+     "key": "report.row.paymethod_label",
+     "ko": "결제수단",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 59,
+     "note": "주문 카드 행 이름(value 는 paylabel 3종 중 하나)"
+    },
+    {
+     "key": "report.row.createdat_label",
+     "ko": "주문 시각",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 60,
+     "note": "주문 카드 행 이름(value 는 날짜 서식)"
+    },
+    {
+     "key": "report.status.loading",
+     "ko": "상태를 확인하고 있어요",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 64,
+     "note": "상태 카드 첫 기본 문구(#stTitle)"
+    },
+    {
+     "key": "report.btn.download",
+     "ko": "PDF 저장",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 67,
+     "note": "버튼(#downloadBtn, PDF 상품 ready)"
+    },
+    {
+     "key": "report.btn.screen",
+     "ko": "화면 열람하기",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 68,
+     "note": "버튼(#screenBtn, 화면 상품 ready)"
+    },
+    {
+     "key": "report.btn.copy",
+     "ko": "링크 복사",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 69,
+     "note": "버튼(#copyBtn)"
+    },
+    {
+     "key": "report.btn.retry",
+     "ko": "다시 만들기",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 72,
+     "note": "버튼(#retryBtn, 생성 실패 시)"
+    },
+    {
+     "key": "report.refund.label",
+     "ko": "환불",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 78,
+     "note": "환불 카드 행 이름"
+    },
+    {
+     "key": "report.refund.ready_hint",
+     "ko": "결과물이 준비되지 않으면 문의 주세요. 바로 전액 환불해 드려요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 78,
+     "note": "환불 카드 설명"
+    },
+    {
+     "key": "report.refund.summary",
+     "ko": "환불 요청하기",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 80,
+     "note": "<summary> 접기/펼치기"
+    },
+    {
+     "key": "report.refund.reason_placeholder",
+     "ko": "환불 사유 (예: 단순 변심)",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 82,
+     "note": "입력칸 placeholder(#refundReason)"
+    },
+    {
+     "key": "report.refund.reason_default",
+     "ko": "단순 변심",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 82,
+     "note": "입력칸 기본값"
+    },
+    {
+     "key": "report.refund.btn",
+     "ko": "환불 요청",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 83,
+     "note": "버튼(#refundBtn)"
+    },
+    {
+     "key": "report.refund.hint",
+     "ko": "결제를 취소하면 이 재열람 링크의 열람도 함께 닫혀요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 85,
+     "note": "환불 안내 힌트"
+    },
+    {
+     "key": "report.refund_closed.label",
+     "ko": "환불",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 78,
+     "note": "환불 닫힘 카드 행 이름(같은 글자)"
+    },
+    {
+     "key": "report.refund_closed.msg",
+     "ko": "열람·다운로드가 시작된 맞춤 리포트는 단순 변심 환불이 어려워요. (오류·누락 시 {contact_email})",
+     "placeholders": [
+      "contact_email"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 90,
+     "note": "열람·다운로드 뒤 환불 닫힘 안내 — 괄호 안 메일 주소는 mailto 링크"
+    },
+    {
+     "key": "report.refund_closed.hint",
+     "ko": "결과물이 준비되지 않았거나 오류·누락이 있다면 위 메일로 알려 주세요. 확인 후 전액 환불해 드려요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 91,
+     "note": "환불 닫힘 힌트"
+    },
+    {
+     "key": "report.regen.summary",
+     "ko": "생년월일을 잘못 넣었나요? · 무료 재생성 {regenLeft}",
+     "placeholders": [
+      "regenLeft"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 96,
+     "note": "<summary> — 뒤에 (N회 남음)/(사용 완료)"
+    },
+    {
+     "key": "report.regen.hint",
+     "ko": "받기 전이거나 이름·생년월일·시각을 단순 오타 수준으로 잘못 넣었을 때 1회 무료로 다시 만들어 드려요. 다른 분의 사주로 바꾸려면 새로 구매해 주세요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 97,
+     "note": "앞 문장의 「단순 오타 수준」「1회 무료」는 굵게(<b>)"
+    },
+    {
+     "key": "report.regen.label.year",
+     "ko": "년",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 99,
+     "note": "무료 재생성 입력칸 라벨"
+    },
+    {
+     "key": "report.regen.label.month",
+     "ko": "월",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 100,
+     "note": "무료 재생성 입력칸 라벨"
+    },
+    {
+     "key": "report.regen.label.day",
+     "ko": "일",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 101,
+     "note": "무료 재생성 입력칸 라벨"
+    },
+    {
+     "key": "report.regen.label.time",
+     "ko": "태어난 시각",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 103,
+     "note": "무료 재생성 시간 입력칸 라벨"
+    },
+    {
+     "key": "report.regen.unknown_time",
+     "ko": "태어난 시각을 몰라요",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 104,
+     "note": "체크박스(#fixUnknown) 라벨"
+    },
+    {
+     "key": "report.regen.btn",
+     "ko": "고친 정보로 무료 재생성",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 105,
+     "note": "버튼(#regenBtn)"
+    },
+    {
+     "key": "report.foot.lead_bold",
+     "ko": "잠깐!",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 111,
+     "note": "하단 안내 첫 굵은 말"
+    },
+    {
+     "key": "report.foot.lead",
+     "ko": "결제 완료 화면에서 링크 복사로 이 주소를 꼭 저장해 두세요. 이메일로도 같은 링크를 보내 드려요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 111,
+     "note": "「링크 복사」는 굵게(<b>)"
+    },
+    {
+     "key": "report.foot.retention",
+     "ko": "다시 열어 보는 링크는 결제일로부터 {retention_days}일 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.",
+     "placeholders": [
+      "retention_days"
+     ],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 112,
+     "note": "retention_days > 0 일 때 — 일수는 굵게(<b>)"
+    },
+    {
+     "key": "report.foot.retention_unlimited",
+     "ko": "재열람 보관: 주문이 유지되는 동안 무기한.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 112,
+     "note": "retention_days == 0 일 때(둘 중 하나만 표시)"
+    },
+    {
+     "key": "report.foot.pdf_lifetime",
+     "ko": "PDF로 내려받아 저장하면 기간 제한 없이 소장할 수 있어요. (990원·2,990원 화면 상품은 화면으로만 보여 드리고 PDF는 없어요.)",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 113,
+     "note": "하단 안내"
+    },
+    {
+     "key": "report.foot.find_link",
+     "ko": "링크를 잃어버렸다면 주문번호·생년월일·결제수단 3가지로 다시 찾기를 이용해 주세요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 114,
+     "note": "checkout_ui=true 일 때만 — 「다시 찾기」는 /checkout#find 링크"
+    },
+    {
+     "key": "report.foot.disclaimer",
+     "ko": "팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.",
+     "placeholders": [],
+     "kind": "html",
+     "file": "out/checkout/templates/report.html",
+     "line": 115,
+     "note": "하단 고지"
+    },
+    {
+     "key": "report.paylabel.card",
+     "ko": "카드",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 126,
+     "note": "PAYLABEL — 결제수단 표시"
+    },
+    {
+     "key": "report.paylabel.kakaopay",
+     "ko": "카카오페이",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 126,
+     "note": "PAYLABEL"
+    },
+    {
+     "key": "report.paylabel.tosspay",
+     "ko": "토스페이",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 126,
+     "note": "PAYLABEL"
+    },
+    {
+     "key": "report.copy.ok",
+     "ko": "링크를 복사했어요. 메신저나 메모에 붙여 두세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 153,
+     "note": "링크 복사 성공(#copyOk, 4초 표시)"
+    },
+    {
+     "key": "report.copy.fail",
+     "ko": "자동 복사가 안 됐어요. 주소창의 주소를 직접 복사해 주세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 153,
+     "note": "링크 복사 실패"
+    },
+    {
+     "key": "report.regen.left",
+     "ko": "({n}회 남음)",
+     "placeholders": [
+      "n"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 172,
+     "note": "무료 재생성 남은 횟수 — '(' + o.regenRemaining + '회 남음)'"
+    },
+    {
+     "key": "report.regen.used",
+     "ko": "(사용 완료)",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 172,
+     "note": "무료 재생성 소진"
+    },
+    {
+     "key": "report.status.pending.title",
+     "ko": "결제를 기다리고 있어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 175,
+     "note": "상태 제목 — status=pending"
+    },
+    {
+     "key": "report.status.pending.msg",
+     "ko": "결제가 끝나면 이 화면에 결과물이 자동으로 나타나요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 176,
+     "note": "status=pending 본문"
+    },
+    {
+     "key": "report.status.pending.btn",
+     "ko": "결제 화면으로 돌아가기",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 179,
+     "note": "버튼 → /checkout (checkout_ui=true)"
+    },
+    {
+     "key": "report.status.failed.title",
+     "ko": "결제에 실패했어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 188,
+     "note": "status=failed"
+    },
+    {
+     "key": "report.status.failed.msg",
+     "ko": "결제가 완료되지 않아 결과물이 만들어지지 않았어요. 다시 결제해 주세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 189,
+     "note": "status=failed 본문"
+    },
+    {
+     "key": "report.status.failed.btn",
+     "ko": "다시 결제하기",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 191,
+     "note": "버튼 → /checkout (checkout_ui=true)"
+    },
+    {
+     "key": "report.status.cancelled.title",
+     "ko": "취소된 주문이에요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 197,
+     "note": "status=cancelled"
+    },
+    {
+     "key": "report.status.cancelled.msg",
+     "ko": "이 주문은 취소되었습니다. 새로 주문해 주세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 198,
+     "note": "status=cancelled 본문"
+    },
+    {
+     "key": "report.status.refunded.title",
+     "ko": "환불이 완료됐어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 202,
+     "note": "status=refunded"
+    },
+    {
+     "key": "report.status.refunded.msg",
+     "ko": "환불을 접수했어요. 결제 수단에 따라 실제 반영까지 며칠 걸릴 수 있어요. 환불된 주문의 다시 보기 링크는 더 이상 열 수 없어요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 203,
+     "note": "status=refunded 본문"
+    },
+    {
+     "key": "report.status.refunded.meta",
+     "ko": "환불 시각 {refundedAt}",
+     "placeholders": [
+      "refundedAt"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 204,
+     "note": "status=refunded 메타 — 시각은 ko-KR 날짜 서식"
+    },
+    {
+     "key": "report.status.pending_review.title",
+     "ko": "지금 한 권씩 확인 중입니다",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 210,
+     "note": "pendingReview=true(보류 주문)"
+    },
+    {
+     "key": "report.status.pending_review.msg",
+     "ko": "지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 211,
+     "note": "pendingReview 본문"
+    },
+    {
+     "key": "report.meta.contact",
+     "ko": "문의: {contact_email}",
+     "placeholders": [
+      "contact_email"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 212,
+     "note": "여러 상태에서 쓰는 메타 줄 — CONTACT 값"
+    },
+    {
+     "key": "report.status.screen_ready.title",
+     "ko": "화면이 준비됐어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 219,
+     "note": "screen 상품 · screenStatus=ready"
+    },
+    {
+     "key": "report.status.screen_ready.msg",
+     "ko": "아래 버튼으로 화면을 여세요. 이 상품은 PDF를 만들지 않아요. 링크를 복사해 두면 기간 안에 다시 볼 수 있어요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 220,
+     "note": "screenStatus=ready 본문"
+    },
+    {
+     "key": "report.status.screen_ready.meta",
+     "ko": "화면 제공 · PDF 없음",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 223,
+     "note": "screenStatus=ready 메타"
+    },
+    {
+     "key": "report.status.screen_failed.title",
+     "ko": "화면을 만들지 못했어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 227,
+     "note": "screenStatus=failed"
+    },
+    {
+     "key": "report.status.retry_msg_fail",
+     "ko": "다시 해도 안 되면 문의 주세요. 바로 전액 환불해 드려요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 228,
+     "note": "screen/pdf 실패 공통 본문"
+    },
+    {
+     "key": "report.status.screen_processing.title",
+     "ko": "화면을 준비하고 있어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 233,
+     "note": "screenStatus 준비 중"
+    },
+    {
+     "key": "report.status.screen_processing.msg",
+     "ko": "보통 15초 안쪽 걸려요. 이 화면은 자동으로 새로 고쳐져요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 234,
+     "note": "screenStatus 준비 중 본문"
+    },
+    {
+     "key": "report.status.pdf_ready.title",
+     "ko": "PDF가 준비됐어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 242,
+     "note": "PDF 상품 · pdfStatus=ready"
+    },
+    {
+     "key": "report.status.pdf_ready.msg",
+     "ko": "아래 큰 버튼으로 PDF를 저장하거나 링크를 복사해 두세요. PDF는 기간 제한 없이 보관하세요. 다시 보기 링크는 오늘부터 {retention_days}일 열려요.",
+     "placeholders": [
+      "retention_days"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 243,
+     "note": "뒤에 '일 열려요.' 이어 붙음 — RETENTION_DAYS 숫자"
+    },
+    {
+     "key": "report.status.pdf_ready.suffix",
+     "ko": "일 열려요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 243,
+     "note": "pdf_ready.msg 뒤에 붙는 조각"
+    },
+    {
+     "key": "report.status.pdf_ready.pages",
+     "ko": "{pdfPages}쪽",
+     "placeholders": [
+      "pdfPages"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 247,
+     "note": "PDF 메타 — 쪽수"
+    },
+    {
+     "key": "report.status.pdf_ready.mb",
+     "ko": "{pdfBytes}MB",
+     "placeholders": [
+      "pdfBytes"
+     ],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 248,
+     "note": "PDF 메타 — 용량(MB, 소수 2자리)"
+    },
+    {
+     "key": "report.status.pdf_failed.title",
+     "ko": "PDF를 만들지 못했어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 253,
+     "note": "pdfStatus=failed"
+    },
+    {
+     "key": "report.status.pdf_creating.title_none",
+     "ko": "PDF 생성을 준비하고 있어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 259,
+     "note": "pdfStatus=none"
+    },
+    {
+     "key": "report.status.pdf_creating.title",
+     "ko": "PDF를 만들고 있어요",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 259,
+     "note": "pdfStatus=queued/processing"
+    },
+    {
+     "key": "report.status.pdf_creating.msg",
+     "ko": "보통 30초 안쪽 걸려요. 이 화면은 자동으로 새로 고쳐져요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 260,
+     "note": "PDF 생성 중 본문"
+    },
+    {
+     "key": "report.err.retry_fail",
+     "ko": "요청에 실패했어요. 잠시 후 다시 시도해 주세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 287,
+     "note": "다시 만들기 네트워크 실패(#errBox)"
+    },
+    {
+     "key": "report.confirm.refund",
+     "ko": "환불을 요청할까요? 환불이 완료되면 결과물을 더는 볼 수 없어요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 293,
+     "note": "confirm() 창"
+    },
+    {
+     "key": "report.refund.request_default_reason",
+     "ko": "고객 환불 요청",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 296,
+     "note": "사유를 비웠을 때 보내는 기본 사유(서버 기록용)"
+    },
+    {
+     "key": "report.err.refund_fail",
+     "ko": "환불 요청에 실패했어요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 301,
+     "note": "환불 요청 네트워크 실패(#errBox)"
+    },
+    {
+     "key": "report.err.regen_birth_required",
+     "ko": "고친 생년월일을 넣어 주세요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 310,
+     "note": "무료 재생성 — 년/월/일 빈칸(#regenErr)"
+    },
+    {
+     "key": "report.regen.request_reason",
+     "ko": "생년월일 입력 오류 정정",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 313,
+     "note": "무료 재생성 요청 body.reason(서버 기록용)"
+    },
+    {
+     "key": "report.err.regen_fail",
+     "ko": "재생성 요청에 실패했어요.",
+     "placeholders": [],
+     "kind": "js",
+     "file": "out/checkout/templates/report.html",
+     "line": 317,
+     "note": "무료 재생성 네트워크 실패(#regenErr)"
+    }
+   ]
+  }
+ },
+ "server_notice_variants": [
+  {
+   "key": "hold.notice.pending_review",
+   "ko": "지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.",
+   "placeholders": [],
+   "kind": "server",
+   "file": "out/checkout/app.py",
+   "line": 254,
+   "const": "PENDING_REVIEW_NOTICE",
+   "note": "9,900·19,800원 pending_review 보류 주문"
+  },
+  {
+   "key": "hold.notice.city_hold",
+   "ko": "입력하신 도시를 저희 도시 목록에서 찾지 못해 직접 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.",
+   "placeholders": [],
+   "kind": "server",
+   "file": "out/checkout/app.py",
+   "line": 269,
+   "const": "CITY_HOLD_NOTICE",
+   "note": "도시 확인 필요 HOLD(hold_reason=CITY_UNRECOGNIZED) 주문"
+  }
+ ],
+ "server_api_messages_report_errbox": {
+  "retry": [
+   [
+    "ORDER_NOT_FOUND",
+    "주문을 찾을 수 없습니다."
+   ],
+   [
+    "ORDER_NOT_PAID",
+    "결제 완료된 주문만 다시 만들 수 있습니다."
+   ],
+   [
+    "REPORT_EXPIRED",
+    "(키) expired.api.REPORT_EXPIRED — ja/en 이면 주문 언어 문구"
+   ],
+   [
+    "CITY_HOLD",
+    "CITY_HOLD_MSG — 서버 상수(도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.)"
+   ],
+   [
+    "ALREADY_READY",
+    "화면이 이미 준비되어 있습니다. / PDF가 이미 준비되어 있습니다."
+   ]
+  ],
+  "refund": [
+   [
+    "ORDER_NOT_FOUND",
+    "주문을 찾을 수 없습니다."
+   ],
+   [
+    "NOT_PAID",
+    "결제 완료된 주문만 환불할 수 있습니다."
+   ],
+   [
+    "ALREADY_OPENED",
+    "이미 열람하거나 내려받은 맞춤 리포트는 단순 변심으로 취소할 수 없어요. 오류·미발송 시 ehdxo9518@gmail.com 으로 알려 주세요."
+   ],
+   [
+    "(PG 오류)",
+    "portone.cancel_payment 오류 메시지(포트원 응답 그대로)"
+   ]
+  ],
+  "regenerate": [
+   [
+    "ORDER_NOT_FOUND",
+    "주문을 찾을 수 없습니다."
+   ],
+   [
+    "ORDER_NOT_PAID",
+    "결제 완료된 주문만 재생성할 수 있습니다."
+   ],
+   [
+    "REPORT_EXPIRED",
+    "(키) expired.api.REPORT_EXPIRED"
+   ],
+   [
+    "CITY_HOLD",
+    "CITY_HOLD_MSG"
+   ],
+   [
+    "FREE_REGENERATION_EXHAUSTED",
+    "무료 재생성은 {n}회까지 가능합니다. 추가 문의는 환불/고객센터로 부탁드려요."
+   ],
+   [
+    "INVALID_INPUT",
+    "corrected 값이 올바르지 않습니다."
+   ],
+   [
+    "REGENERATION_NOT_ALLOWED",
+    "무료 재생성은 토픽을 바꿀 수 없어요. 다른 주제는 새로 구매해 주세요."
+   ],
+   [
+    "REGENERATION_NOT_ALLOWED",
+    "무료 재생성은 받기 전이거나 이름·생년월일·시각의 단순 오타 수준 정정만 가능해요. 다른 분의 사주로 바꾸려면 새로 구매해 주세요."
+   ],
+   [
+    "INVALID_INPUT(parse_birth/parse_questions)",
+    "birth(생년월일) 값이 필요합니다. · 생년월일의 년·월·일을 숫자로 넣어 주세요. · 출생 연도는 1921~2026년 사이여야 합니다. · 존재하지 않는 생년월일입니다. · calendar는 solar 또는 lunar만 가능합니다. · 태어난 시각(time)을 넣거나 시각을 모른다는 표시(unknownTime)가 필요합니다. · time은 HH:MM 형식이어야 합니다. · gender는 male 또는 female여야 합니다."
+   ]
+  ]
+ },
+ "coverage": {
+  "report_hold.html": {
+   "fragments": 11,
+   "unmatched": []
+  },
+  "report.html": {
+   "fragments": 88,
+   "unmatched": []
+  }
+ },
+ "translation_notes": [
+  "report_hold.html 은 지금까지 언어 분기 없음 — lang 은 HTML lang=\"ko\" 고정, report_page 가 lang 을 넘기지 않는다. ja/en 주문이 /report/<token> 로 바로 오면 이 화면이 한국어다.",
+  "report.html 도 lang 분기 없음(재열람 페이지). 메일은 ja/en 모두 /report/<token>/screen 로 연결한다.",
+  "금액 단위 「원」·날짜 ko-KR 서식(kst)은 report.html 안에 있다 — ja 는 ¥, en 은 $ 표기가 필요할 수 있음(범위 밖 확인).",
+  "사업자 정보(상호·대표자·등록번호·주소·통신판매업·호스팅)는 환불 페이지 s10 과 같은 문제 — 표기 확정은 형준님 확인 대기."
+ ]
+}

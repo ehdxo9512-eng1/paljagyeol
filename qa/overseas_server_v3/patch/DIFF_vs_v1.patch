@@ -1,0 +1,578 @@
+Only in out/checkout: __pycache__
+diff -ru base/v1/checkout/app.py out/checkout/app.py
+--- base/v1/checkout/app.py	2026-12-27 13:41:16.447858957 +0900
++++ out/checkout/app.py	2026-12-27 13:43:17.907863396 +0900
+@@ -37,7 +37,7 @@
+ 
+ from flask import Flask, jsonify, render_template, request, send_file
+ 
+-from . import alerts, config, db, latpeed, maintenance, pdfgen, portone, stats
++from . import alerts, config, db, latpeed, mail_i18n, maintenance, pdfgen, portone, stats
+ 
+ WORKER = None
+ TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+@@ -59,6 +59,38 @@
+     return request.get_json(silent=True) or {}
+ 
+ 
++# ---------------------------------------------------------------------------
++# 2026-12-27 overseas_server_v2 — 주문 언어별 화면·API 문구(ko 기본 · ja/en 은 mail_refund_ja_en.json 키 그대로)
++# ---------------------------------------------------------------------------
++def _order_lang(o) -> str:
++    """주문 언어(ko|ja|en) — 그 외·없음은 ko(기존 한국어 문구 그대로 = 회귀 0)."""
++    lg = str((o or {}).get("lang") or "ko").strip().lower()
++    return lg if lg in ("ja", "en") else "ko"
++
++
++def _request_lang() -> str:
++    """주문을 모르는 화면(404 등)의 언어 — ?lang=ja|en 만 받고 그 외는 ko."""
++    lg = str(request.args.get("lang") or "").strip().lower()
++    return lg if lg in ("ja", "en") else "ko"
++
++
++def _i18n(lang: str, key: str, default=None):
++    return mail_i18n.t(lang, key, default)
++
++
++def _i18n_fmt(lang: str, key: str, default=None, **kw):
++    return mail_i18n.fmt(lang, key, default, **kw)
++
++
++def _html_i18n_page(lang: str, html_key: str, fallback: str):
++    """ja/en 이면 mail_refund_ja_en.json 의 HTML 조각(expired.html.refunded.screen) 그대로, 아니면 기존 한국어 HTML."""
++    if lang in ("ja", "en"):
++        frag = mail_i18n.t(lang, html_key, "")
++        if frag:
++            return frag
++    return fallback
++
++
+ def _sha(obj) -> str:
+     raw = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+@@ -406,6 +438,7 @@
+     open_now=True 이고 결과가 준비됐으면 first_opened_at 을 1회 기록한다.
+     """
+     base = config.public_base_url()
++    ln = _order_lang(o)
+     deliverable = _deliverable(o)
+     token = o["order_token"]
+     st = o["status"]
+@@ -428,7 +461,7 @@
+     }
+     if st == "refunded":
+         out["state"] = "refunded"
+-        out["message"] = "환불된 주문이에요."
++        out["message"] = mail_i18n.t(ln, "expired.api.ORDER_REFUNDED_2", "환불된 주문이에요.")
+         return out
+     if st != "paid":
+         out["state"] = "pending"
+@@ -436,7 +469,7 @@
+         return out
+     if is_expired(o):
+         out["state"] = "expired"
+-        out["message"] = "보관 기간이 지난 주문이에요."
++        out["message"] = mail_i18n.t(ln, "expired.api.REPORT_EXPIRED_alt", "보관 기간이 지난 주문이에요.")
+         return out
+ 
+     # 2026-12-24 fin9 — 보류(pending_review) 주문은 PDF·화면 URL을 주지 않는다(열람 기록도 남기지 않음)
+@@ -500,6 +533,13 @@
+ def create_app() -> Flask:
+     db.init_db()
+     app = Flask(__name__, template_folder="templates", static_folder=str(config.BASE_DIR / "static"), static_url_path="/static")
++    # 2026-12-27 overseas_server_v2 — 템플릿에서 mail_refund_ja_en.json 키를 바로 쓴다(ko 는 템플릿 기존 글자 그대로).
++    app.jinja_env.globals["mi18n"] = mail_i18n.t
++    app.jinja_env.globals["mi18n_fmt"] = mail_i18n.fmt
++    app.jinja_env.globals["mi18n_ny_footer1"] = mail_i18n.ny_screen_footer1
++    app.jinja_env.globals["mi18n_contact_html"] = mail_i18n.contact_html
++    app.jinja_env.globals["mi18n_brand"] = mail_i18n.brand
++    app.jinja_env.globals["mi18n_business_rows"] = mail_i18n.refund_business_rows
+     app.json.ensure_ascii = False
+     app.config["MAX_CONTENT_LENGTH"] = 1024 * 1024
+     app.json.sort_keys = False
+@@ -681,7 +721,7 @@
+         if not o:
+             return _error("ORDER_NOT_FOUND", "주문을 찾을 수 없습니다.", 404)
+         if is_expired(o):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410,
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(o), "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410,
+                           {"expired": True, "orderToken": token, "purgedAt": o.get("purged_at")})
+         return jsonify({"order": public_order(o)})
+ 
+@@ -942,7 +982,7 @@
+             return _error("ORDER_NOT_PAID", "결제 완료된 주문만 다시 만들 수 있습니다.", 409,
+                           {"order": public_order(order)})
+         if is_expired(order):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(order), "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410)
+         if _is_city_hold(order):
+             return _error("CITY_HOLD", CITY_HOLD_MSG, 409, {"order": public_order(order)})
+         if _deliverable(order) == "screen":
+@@ -974,7 +1014,7 @@
+         if order["status"] != "paid":
+             return _error("ORDER_NOT_PAID", "결제 완료된 주문만 재생성할 수 있습니다.", 409)
+         if is_expired(order):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(order), "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410)
+         if _is_city_hold(order):
+             return _error("CITY_HOLD", CITY_HOLD_MSG, 409, {"order": public_order(order)})
+         if order["regen_count"] >= config.free_regenerations():
+@@ -1063,7 +1103,7 @@
+         if not order or order["status"] != "paid":
+             return not_found
+         if is_expired(order):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(order), "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410)
+         try:
+             ob = json.loads(order["birth_json"] or "{}")
+             birth_ok = (int(ob.get("y", -1)), int(ob.get("m", -1)), int(ob.get("d", -1))) == (y, m, d)
+@@ -1132,7 +1172,7 @@
+         if not order:
+             return _error("LOOKUP_NOT_FOUND", "번호를 다시 확인해 주세요.", 404)
+         if is_expired(order):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지난 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(order), "expired.api.REPORT_EXPIRED_alt", "보관 기간이 지난 주문입니다."), 410)
+         return jsonify(_lookup_order_result(order, code, open_now=open_now))
+ 
+     @app.post("/api/latpeed/lookup")
+@@ -1274,10 +1314,11 @@
+         o = db.get_by_token(token)
+         if not o:
+             return render_template("report_404.html", checkout_ui=config.mock_checkout_ui_enabled(),
+-                                   contact_email=config.CONTACT_EMAIL), 404
++                                   contact_email=config.CONTACT_EMAIL, lang=_request_lang()), 404
+         if is_expired(o):
+             return render_template("report_expired.html", retention_days=config.report_retention_days(),
+-                                   contact_email=config.CONTACT_EMAIL, checkout_ui=config.mock_checkout_ui_enabled()), 410
++                                   contact_email=config.CONTACT_EMAIL, checkout_ui=config.mock_checkout_ui_enabled(),
++                                   lang=_order_lang(o)), 410
+         if _is_pending_review(o):
+             # 2026-12-24 fin9 — 보류 주문은 재열람 페이지에서도 PDF를 열어 주지 않고 지연 안내만 보여 준다
+             return render_template("report_hold.html", order=public_order(o), notice=PENDING_REVIEW_NOTICE,
+@@ -1299,13 +1340,15 @@
+     def api_order_screen(token):
+         o = db.get_by_token(token)
+         if not o:
+-            return _error("ORDER_NOT_FOUND", "주문을 찾을 수 없습니다.", 404)
++            ln0 = _request_lang()
++            return _error("ORDER_NOT_FOUND", mail_i18n.t(ln0, "report_404.1", "주문을 찾을 수 없습니다."), 404)
++        ln = _order_lang(o)
+         if is_expired(o):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(ln, "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410)
+         if _deliverable(o) != "screen":
+             return _error("NOT_SCREEN_PRODUCT", "화면 제공 상품이 아닙니다(PDF 상품).", 409)
+         if o["status"] == "refunded":
+-            return _error("ORDER_REFUNDED", "환불된 주문입니다. 화면 열람이 닫혔어요.", 410)
++            return _error("ORDER_REFUNDED", mail_i18n.t(ln, "expired.api.ORDER_REFUNDED", "환불된 주문입니다. 화면 열람이 닫혔어요."), 410)
+         if o["status"] != "paid":
+             return _error("ORDER_NOT_PAID", "결제 완료 후 볼 수 있어요.", 402)
+         if _is_pending_review(o):
+@@ -1333,14 +1376,18 @@
+         o = db.get_by_token(token)
+         if not o:
+             return render_template("report_404.html", checkout_ui=config.mock_checkout_ui_enabled(),
+-                                   contact_email=config.CONTACT_EMAIL), 404
++                                   contact_email=config.CONTACT_EMAIL, lang=_request_lang()), 404
++        ln = _order_lang(o)
+         if is_expired(o):
+             return render_template("report_expired.html", retention_days=config.report_retention_days(),
+-                                   contact_email=config.CONTACT_EMAIL, checkout_ui=config.mock_checkout_ui_enabled()), 410
++                                   contact_email=config.CONTACT_EMAIL, checkout_ui=config.mock_checkout_ui_enabled(),
++                                   lang=ln), 410
+         if _deliverable(o) != "screen":
+             return ("<h1>화면 제공 상품이 아닙니다</h1>", 409, {"Content-Type": "text/html; charset=utf-8"})
+         if o["status"] == "refunded":
+-            return ("<h1>환불된 주문입니다</h1><p>환불이 완료되어 화면 열람이 닫혔어요.</p>", 410, {"Content-Type": "text/html; charset=utf-8"})
++            return (_html_i18n_page(ln, "expired.html.refunded.screen",
++                                    "<h1>환불된 주문입니다</h1><p>환불이 완료되어 화면 열람이 닫혔어요.</p>"),
++                    410, {"Content-Type": "text/html; charset=utf-8"})
+         if o["status"] != "paid":
+             return ("<h1>결제가 완료되지 않았습니다</h1>", 402, {"Content-Type": "text/html; charset=utf-8"})
+         if _is_pending_review(o):
+@@ -1375,9 +1422,9 @@
+         if not o:
+             return _error("ORDER_NOT_FOUND", "주문을 찾을 수 없습니다.", 404)
+         if is_expired(o):
+-            return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++            return _error("REPORT_EXPIRED", mail_i18n.t(_order_lang(o), "expired.api.REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다."), 410)
+         if o["status"] == "refunded":
+-            return _error("ORDER_REFUNDED", "환불된 주문입니다.", 410)
++            return _error("ORDER_REFUNDED", mail_i18n.t(_order_lang(o), "expired.api.ORDER_REFUNDED_2", "환불된 주문입니다."), 410)
+         if o["status"] != "paid":
+             return _error("ORDER_NOT_PAID", "결제 완료 후 이어서 볼 수 있어요.", 402)
+         if _deliverable(o) != "screen" or (o.get("product_id") or "") != "topic_990":
+@@ -1426,17 +1473,29 @@
+     def report_pdf(token):
+         o = db.get_by_token(token)
+         if not o:
++            ln0 = _request_lang()
++            if ln0 in ("ja", "en"):
++                h1 = mail_i18n.t(ln0, "report_404.1", "")
++                p = mail_i18n.fmt(ln0, "report_404.2", "", contact=config.CONTACT_EMAIL)
++                return (f"<h1>{h1}</h1><p>{p}</p>", 404, {"Content-Type": "text/html; charset=utf-8"})
+             return (f"<h1>주문을 찾을 수 없습니다</h1><p>링크가 올바른지 확인해 주세요. 문의: {config.CONTACT_EMAIL}</p>", 404,
+                     {"Content-Type": "text/html; charset=utf-8"})
++        ln = _order_lang(o)
+         if is_expired(o):
++            if ln in ("ja", "en"):
++                h1 = mail_i18n.t(ln, "expired.h1", "")
++                p = mail_i18n.fmt(ln, "expired.p1", "", retention_days=config.report_retention_days())
++                c = mail_i18n.fmt(ln, "expired.contact", "", contact_email=config.CONTACT_EMAIL)
++                return (f"<h1>{h1}</h1><p>{p}</p><p>{c}</p>", 410, {"Content-Type": "text/html; charset=utf-8"})
+             return (f"<h1>보관 기간이 지나 삭제되었습니다</h1><p>재열람 보관 기간이 끝나 입력값과 PDF가 삭제되었어요. 문의: {config.CONTACT_EMAIL}</p>", 410,
+                     {"Content-Type": "text/html; charset=utf-8"})
+         if _deliverable(o) == "screen":
+             return ("<h1>화면으로 보는 상품입니다</h1><p>990원 상품은 PDF를 만들지 않고 화면으로 보여 드려요. 재열람 페이지에서 확인해 주세요.</p>", 409,
+                     {"Content-Type": "text/html; charset=utf-8"})
+         if o["status"] == "refunded":
+-            return ("<h1>환불된 주문입니다</h1><p>환불이 완료되어 PDF를 내려받을 수 없어요.</p>", 410,
+-                    {"Content-Type": "text/html; charset=utf-8"})
++            return (_html_i18n_page(ln, "expired.html.refunded.screen",
++                                    "<h1>환불된 주문입니다</h1><p>환불이 완료되어 PDF를 내려받을 수 없어요.</p>"),
++                    410, {"Content-Type": "text/html; charset=utf-8"})
+         if o["status"] != "paid":
+             return ("<h1>결제가 완료되지 않았습니다</h1><p>결제 완료 후 PDF를 내려받을 수 있어요.</p>", 402,
+                     {"Content-Type": "text/html; charset=utf-8"})
+@@ -1475,12 +1534,21 @@
+     def checkout_page():
+         return app.send_static_file("checkout.html")
+ 
++    @app.get("/refund")
++    def refund_page():
++        """2026-12-27 overseas_server_v2 — 환불 안내(refund.html) 언어 분기.
++
++        ko 는 라이브 pages-repo/refund.html 과 같은 글자 그대로(회귀 0). ja/en 은 mail_refund_ja_en.json refund.* 키.
++        ?lang=ko|ja|en (기본 ko). 정적 사이트(pages-repo)에는 같은 템플릿을 렌더한 out/site/refund.ja.html · refund.en.html.
++        """
++        return render_template("refund.html", lang=_request_lang(), contact_email=config.CONTACT_EMAIL)
++
+     @app.errorhandler(404)
+     def not_found(e):
+         if request.path.startswith("/api/"):
+             return _error("NOT_FOUND", "없는 API입니다.", 404)
+         return render_template("report_404.html", checkout_ui=config.mock_checkout_ui_enabled(),
+-                               contact_email=config.CONTACT_EMAIL), 404
++                               contact_email=config.CONTACT_EMAIL, lang=_request_lang()), 404
+ 
+     # 2026-12-26 카카오 로그인·내 풀이 보관함(몽실) — 새 테이블 4개(IF NOT EXISTS) 보장 + 블루프린트 등록
+     #   users · sessions · order_owners · user_birth_profiles 만 추가한다(기존 orders 등 무변경).
+diff -ru base/v1/checkout/delivery.py out/checkout/delivery.py
+--- base/v1/checkout/delivery.py	2026-12-27 13:41:16.451858957 +0900
++++ out/checkout/delivery.py	2026-12-27 14:12:17.215472643 +0900
+@@ -13,7 +13,7 @@
+ import re
+ from datetime import datetime, timedelta, timezone
+ 
+-from . import alerts, config, db, mailer
++from . import alerts, config, db, mail_i18n, mailer
+ 
+ _EMAIL_LIKE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+ 
+@@ -69,6 +69,120 @@
+     return f"[팔자결] {label} 리포트 PDF가 도착했어요"
+ 
+ 
++def _order_lang(order: dict) -> str:
++    """주문 언어 — ko|ja|en 외 값·없음은 ko (기존 한국어 메일 회귀 0)."""
++    lg = str((order or {}).get("lang") or "ko").strip().lower()
++    return lg if lg in ("ja", "en") else "ko"
++
++
++def _is_newyear(order: dict) -> bool:
++    return (order.get("product_id") == "newyear_990") or ((order.get("topic") or "") == "newyear")
++
++
++def _money_value(order: dict, lang: str) -> str:
++    """해외 메일 {amount} 자리 숫자 — ja 「¥{amount}」· en 「${amount}」 템플릿 그대로.
++
++    currency 기본값: ja=JPY · en=USD. JPY/KRW 는 정수 그대로(천 단위 쉼표), USD 는 최소단위(센트) 정수 → 소수 2자리.
++    (확정 해외 가격표 i18n_v3: newyear_990 JPY 680 · USD 499 → ¥680 · $4.99)
++    """
++    amount = order.get("amount")
++    if amount is None:
++        amount = 0
++    cur = str(order.get("currency") or ("JPY" if lang == "ja" else "USD" if lang == "en" else "KRW")).upper()
++    if cur in ("JPY", "KRW"):
++        try:
++            return f"{int(amount):,}"
++        except Exception:
++            return str(amount)
++    if cur == "USD":
++        try:
++            if isinstance(amount, int) or str(amount).strip().isdigit():
++                return f"{int(amount) / 100:.2f}"
++            return f"{float(amount):.2f}"
++        except Exception:
++            return str(amount)
++    return str(amount)
++
++
++def _money_display(order: dict, lang: str) -> str:
++    """HTML 메일 금액 표시 — JSON 「email.text.amount」와 같은 통화 기호(¥ / $)를 쓴다."""
++    v = _money_value(order, lang)
++    return ("¥" + v) if lang == "ja" else ("$" + v)
++
++
++def _build_newyear_intl(order: dict, lang: str) -> dict:
++    """2026-12-27 overseas_server_v2 — 신년(화면) 메일 ja/en.
++
++    키는 checkout/i18n/mail_refund_ja_en.json 그대로 (email.*). 한국어 문구를 섞지 않는다.
++    """
++    base = config.public_base_url()
++    token = order["order_token"]
++    screen_url = f"{base}/report/{token}/screen"
++    name = (order.get("customer_name") or "").strip()
++    days = config.report_retention_days()
++    contact = config.CONTACT_EMAIL
++    label = mail_i18n.t(lang, "email.label.newyear", "") or ""
++    product_name = mail_i18n.t(lang, "email.product_name.newyear_990", label) or label
++    money = _money_value(order, lang)
++    money_disp = _money_display(order, lang)
++    greet = mail_i18n.fmt(lang, "email.text.greet", "", name=name) if name else mail_i18n.t(lang, "email.text.greet.noname", "")
++    subject = mail_i18n.t(lang, "email.subject.newyear_990", "") or product_name
++    lead = mail_i18n.fmt(lang, "email.text.lead.screen", "", label=label)
++    product_line = mail_i18n.fmt(lang, "email.text.product", "", product_name=product_name)
++    amount_line = mail_i18n.fmt(lang, "email.text.amount", "", amount=money)
++    body_kind = mail_i18n.t(lang, "email.text.body_kind.screen", "")
++    b1 = mail_i18n.fmt(lang, "email.text.screen.bullet1", "", days=days)
++    b2 = mail_i18n.t(lang, "email.text.screen.bullet2", "")
++    link_now = mail_i18n.fmt(lang, "email.text.link.now", "", screen_url=screen_url)
++    disclaimer = mail_i18n.t(lang, "email.text.footer.disclaimer", "")
++    contact_line = mail_i18n.fmt(lang, "email.text.footer.contact", "", contact=contact)
++    lbl_product = mail_i18n.t(lang, "email.html.label.product", "")
++    lbl_amount = mail_i18n.t(lang, "email.html.label.amount", "")
++    btn_text = mail_i18n.t(lang, "email.html.btn.screen", "")
++    note = mail_i18n.fmt(lang, "email.html.note.days", "", days=days)
++
++    text = "\n".join([
++        greet, "", lead, "",
++        product_line, amount_line, body_kind, "",
++        b1, b2, link_now, "",
++        disclaimer, contact_line,
++    ]) + "\n"
++
++    e = html_mod.escape
++    # 2026-12-27 overseas_server_v3 — 결과 화면과 같은 산세리프 폰트 스택(Noto Sans KR/JP + Google Fonts link).
++    # 클라이언트가 body 스타일을 지워도 카드에서 이어받게 card 에도 같은 스택을 둔다.
++    font_stack = "'Noto Sans KR','Noto Sans JP','Apple SD Gothic Neo',Arial,sans-serif"
++    style_wrap = ("margin:0;padding:24px 12px;background:#0b1026;"
++                  "font-family:" + font_stack + ";color:#f3ead7;")
++    card = ("max-width:560px;margin:0 auto;background:#141c3d;border:1px solid rgba(231,198,128,.28);"
++            "border-radius:16px;padding:28px 24px;font-family:" + font_stack + ";")
++    btn = ("display:inline-block;padding:14px 22px;border-radius:12px;"
++           "background:linear-gradient(135deg,#e7c680,#f4d58a);color:#1a1408;"
++           "font-weight:800;text-decoration:none;font-size:16px;")
++    font_link = ("<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?"
++                 "family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap\">")
++    html = f"""<!DOCTYPE html>
++<html lang="{e(lang)}"><head><meta charset="utf-8">{font_link}</head><body style="{style_wrap}">
++<div style="{card}">
++  <div style="font-size:22px;font-weight:800;color:#e7c680;letter-spacing:.04em;">{e(mail_i18n.brand(lang))}</div>
++  <p style="margin:18px 0 6px;font-size:16px;line-height:1.7;">{e(greet)}</p>
++  <p style="margin:0 0 18px;font-size:15px;line-height:1.7;color:#e2e6f4;">{e(lead)}</p>
++  <div style="border:1px solid rgba(169,180,214,.22);border-radius:12px;padding:14px 16px;margin:0 0 18px;font-size:14px;line-height:1.8;color:#e2e6f4;">
++    <div><b style="color:#f4d58a;">{e(lbl_product)}</b> &nbsp;{e(product_name)}</div>
++    <div><b style="color:#f4d58a;">{e(lbl_amount)}</b> &nbsp;{e(money_disp)}</div>
++  </div>
++  <p style="margin:0 0 18px;"><a href="{e(screen_url)}" style="{btn}">{e(btn_text)}</a></p>
++  <p style="margin:0 0 6px;font-size:13px;line-height:1.7;color:#a9b4d6;">{e(note)}</p>
++  <hr style="border:0;border-top:1px solid rgba(169,180,214,.25);margin:20px 0;">
++  <p style="margin:0;font-size:12px;line-height:1.7;color:#8d97b8;">
++    {e(disclaimer)}<br>
++    {e(contact_line)}
++  </p>
++</div>
++</body></html>"""
++    return {"subject": subject, "text": text, "html": html, "attachments": []}
++
++
+ def build_message(order: dict) -> dict:
+     base = config.public_base_url()
+     token = order["order_token"]
+@@ -77,6 +191,9 @@
+     is_pdf = deliverable == "pdf" and order.get("pdf_status") == "ready" and order.get("pdf_path")
+     screen_url = f"{base}/report/{token}/screen"
+     download_url = f"{base}/report/{token}/pdf"
++    if _order_lang(order) in ("ja", "en") and _is_newyear(order) and not is_pdf:
++        # 2026-12-27 overseas_server_v2 — 신년 화면 메일 ja/en (ko·기타 상품·PDF 는 기존 한국어 그대로)
++        return _build_newyear_intl(order, _order_lang(order))
+     name = (order.get("customer_name") or "").strip()
+     greet = f"{name}님, " if name else ""
+     label = _topic_label(order)
+diff -ru base/v1/checkout/i18n/mail_refund_ja_en.json out/checkout/i18n/mail_refund_ja_en.json
+--- base/v1/checkout/i18n/mail_refund_ja_en.json	2026-12-27 13:41:16.443858956 +0900
++++ out/checkout/i18n/mail_refund_ja_en.json	2026-12-27 14:12:02.003472001 +0900
+@@ -19,7 +19,7 @@
+   "email.html.note.days": "リンクは今日から{days}日間開いています。",
+   "email.product_name.newyear_990": "2027年 新年の運勢",
+   "expired.title": "八字結・保管期間が終了しました",
+-  "expired.h1": "保管期間が過ぎたため、削除しました",
++  "expired.h1": "保管期間が終了しました",
+   "expired.p1": "ご注文のリンクは、お支払いの日から{retention_days}日間だけ開きます。",
+   "expired.p1b": "期間が終わると、生年月日などのご入力内容と画面のデータをすみやかに削除します。",
+   "expired.contact": "お問い合わせ：{contact_email}",
+diff -ru base/v1/checkout/mail_i18n.py out/checkout/mail_i18n.py
+--- base/v1/checkout/mail_i18n.py	2026-12-27 13:41:16.443858956 +0900
++++ out/checkout/mail_i18n.py	2026-12-27 13:41:52.619860279 +0900
+@@ -14,6 +14,7 @@
+       s10 「事業者情報 / Business information」 → 사업자 정보(상호·대표·등록번호·주소·통신판매업·호스팅)는
+           번역 JSON 에 없다. 한국어 refund.html 의 값을 그대로 붙이거나(로마자/현지 표기는 형준님 확인 후) 별도 번역 키가 필요하다.
+ """
++import html as _html
+ import json
+ import pathlib
+ import re
+@@ -27,6 +28,28 @@
+ REFUND_CONTACT_KEY = "refund.s9.h2"
+ REFUND_BUSINESS_KEY = "refund.s10.h2"
+ NY_SCREEN_OPTIONAL_EMPTY_KEYS = ("ny_screen.footer1",)
++# 2026-12-27 overseas_server_v2 — 브랜드 표기(임시 — 클로드 JSON 값에서 그대로: ja 「八字結」 / en `Paljagyeol`).
++#   형준님이 표기를 정하면 이 두 값과 JSON 을 한 번에 바꾼다.
++BRANDS = {"ja": "八字結", "en": "Paljagyeol"}
++# 2026-12-27 overseas_server_v2 — 환불 안내 s10 (refund.s10) 사업자 정보.
++#   이름표(라벨)만 클로드 지시 그대로 옮기고, 값은 한국어 refund.html 의 기존 값 그대로 연결.
++#   ※ 상호·대표자의 영·일 표기는 형준님 확정 대기: 상호만 임시 BRANDS(八字結/Paljagyeol),
++#     대표자·등록번호·주소·통신판매업·호스팅은 한국어 페이지 값 그대로(한글 값 유지 — 확정 전 임시).
++REFUND_BUSINESS_LABELS = {
++    "ja": ("事業者名", "代表者", "事業者登録番号", "所在地", "通信販売業届出番号", "ホスティング"),
++    "en": ("Business name", "Representative", "Business registration no.", "Address",
++           "Mail-order business report no.", "Hosting"),
++}
++REFUND_BUSINESS_VALUES = (
++    "{brand}",                                    # 상호 — 임시 八字結 / Paljagyeol
++    "인형준",                                    # 대표자 (표기 확정 대기)
++    "244-05-03811",                              # 사업자등록번호
++    "경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)",
++    "제2026-용인기흥-02112호",                  # 통신판매업 신고번호
++    "iwinv(스마일서브)",                        # 호스팅
++)
++# refund.s9 문의처 — 이메일 주소만(전화 번호 없음 — 형준님 확인 대기, 2026-12-27 클로드 1586602479179796582).
++REFUND_CONTACT_EMAIL_ONLY_NOTE = "s9: email only (phone pending 형준님 확인)"
+ 
+ 
+ def _load() -> dict:
+@@ -100,6 +123,39 @@
+     return _load()[lg].get("ny_screen.footer1", "")
+ 
+ 
++def brand(lang) -> str:
++    """브랜드 표기 — ja 八字結 · en Paljagyeol (ko 는 이 파일 범위 밖 = 팔자결)."""
++    lg = str(lang or "").strip().lower()
++    return BRANDS.get(lg, "팔자결")
++
++
++def refund_business_rows(lang) -> list:
++    """refund.s10 사업자 정보 (라벨, 값) 6행 — 라벨은 ja/en, 값은 한국어 refund.html 값 그대로(상호만 임시)."""
++    lg = str(lang or "").strip().lower()
++    labels = REFUND_BUSINESS_LABELS.get(lg)
++    if not labels:
++        return []
++    return [(labels[i], (v.replace("{brand}", brand(lg)) if "{brand}" in v else v))
++            for i, v in enumerate(REFUND_BUSINESS_VALUES)]
++
++
++def contact_html(lang, key, default, contact, placeholder="contact") -> str:
++    """{contact}/{contact_email} 자리를 mailto 링크로 바꾼 HTML 조각(나머지는 escape).
++
++    화면 템플릿(report_expired · report_404)용 — 연락처는 config.CONTACT_EMAIL 하나뿐(전화 없음).
++    """
++    contact = str(contact or "")
++    raw = fmt(lang, key, default, contact=contact, contact_email=contact)
++    if raw is None:
++        return _html.escape(default or "")
++    esc = _html.escape(str(raw))
++    if not contact:
++        return esc
++    c_esc = _html.escape(contact)
++    anchor = '<a href="mailto:%s" style="color:#f4d58a">%s</a>' % (c_esc, c_esc)
++    return esc.replace(c_esc, anchor, 1)
++
++
+ def placeholders(text) -> set:
+     return set(_PLACEHOLDER_RE.findall(str(text or "")))
+ 
+diff -ru base/v1/checkout/templates/newyear_screen.html out/checkout/templates/newyear_screen.html
+--- base/v1/checkout/templates/newyear_screen.html	2026-12-27 13:41:16.451858957 +0900
++++ out/checkout/templates/newyear_screen.html	2026-12-27 13:50:19.091878790 +0900
+@@ -1,9 +1,10 @@
+-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>2027 신년 결 · 팔자결</title>
+-{# 2026-12-24 fix97 — fin4.zip newyear_screen.html. newyear_extract.js 가 준 CSS·HTML을 그대로 쓴다(홈 유료 결과와 같은 모습).
++<!doctype html><html lang="{{ LANG }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{% if INTL %}{{ mi18n(LANG, 'ny_screen.title', '') }}{% else %}2027 신년 결 · 팔자결{% endif %}</title>
++{# 2026-12-24 fix97 — [2026-12-27 overseas_server_v2: LANG(ko|ja|en)·INTL 은 screen.html 에서 넘어온다. ja/en: ny_screen.* 키, footer1 은 빈 문자열이면 <br>·빈 줄 자리 자체를 그리지 않는다. ko: 아래 글자 그대로(회귀 0)] fin4.zip newyear_screen.html. newyear_extract.js 가 준 CSS·HTML을 그대로 쓴다(홈 유료 결과와 같은 모습).
+    {{ HTML }}/{{ CSS }}는 index.html 이 계산한 화면(신뢰)이라 safe, {{ NAME }}은 손님이 적은 이름이라 자동 이스케이프. #}
+-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
++<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">{% if INTL %}<style>/* overseas_server_v2: ja/en line-break inside 390px (no .ny-wrap in extracted html) */
++.scr,.scr *{word-break:auto-phrase !important;overflow-wrap:anywhere}</style>{% endif %}
+ <style>{{ CSS | safe }}
+ html{background:#070b18}body{margin:0;padding:22px 14px 40px;background:#070b18;color:#f0e4dc;font-family:"Noto Sans KR",sans-serif}
+ .scr{max-width:520px;margin:0 auto;word-break:keep-all}.scr h2,.scr h3,.scr p{word-break:keep-all;text-wrap:pretty}.scr-h{text-align:center;margin:0 0 16px}.scr-h b{display:block;font:700 22px/1.4 Hahmlet,serif;color:#f4cd88}.scr-h span{font-size:14px;color:#cbbfb4}
+ .scr-f{margin:22px 0 0;text-align:center;font-size:12.5px;line-height:1.6;color:#a99d94;word-break:keep-all}</style></head>
+-<body><main class="scr"><p class="scr-h"><b>2027 신년 결</b><span>{{ NAME }}</span></p>{{ HTML | safe }}<p class="scr-f">사주를 바탕으로 한 참고용 풀이예요. 풀이 글은 AI로 만들었어요.<br>이 화면은 받은 링크로 {{ retention_days }}일 동안 다시 볼 수 있어요.</p></main></body></html>
++<body><main class="scr"><p class="scr-h"><b>{% if INTL %}{{ mi18n(LANG, 'ny_screen.h', '') }}{% else %}2027 신년 결{% endif %}</b><span>{{ NAME }}</span></p>{{ HTML | safe }}{% if INTL %}<p class="scr-f">{% set f1 = mi18n_ny_footer1(LANG) %}{% if f1 %}{{ f1 }}<br>{% endif %}{{ mi18n_fmt(LANG, 'ny_screen.footer2', '', retention_days=retention_days) }}</p>{% else %}<p class="scr-f">사주를 바탕으로 한 참고용 풀이예요. 풀이 글은 AI로 만들었어요.<br>이 화면은 받은 링크로 {{ retention_days }}일 동안 다시 볼 수 있어요.</p>{% endif %}</main></body></html>
+Only in out/checkout/templates: refund.html
+diff -ru base/v1/checkout/templates/report_404.html out/checkout/templates/report_404.html
+--- base/v1/checkout/templates/report_404.html	2026-12-27 13:41:16.451858957 +0900
++++ out/checkout/templates/report_404.html	2026-12-27 13:47:41.979873047 +0900
+@@ -1,4 +1,7 @@
+-<!DOCTYPE html>
++{% if lang in ('ja','en') %}<!DOCTYPE html>
++<html lang="{{ lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{ mi18n(lang, 'report_404.title', '') }}</title>
++<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%);color:#f3ead7;font:16px/1.7 "Pretendard Variable",Pretendard,"Noto Sans CJK JP","Noto Sans JP","Noto Sans CJK KR",sans-serif;text-align:center;padding:24px}.box{max-width:420px}.b{font-family:"Gowun Batang","Noto Serif CJK JP","Noto Serif JP","Noto Serif CJK KR",serif;color:#e7c680;font-size:26px;font-weight:800;margin-bottom:12px}h1{font-size:20px;margin:0 0 8px}p{color:#a9b4d6;margin:0}a{color:#f4d58a}</style></head>
++<body><div class="box"><div class="b">{{ mi18n_brand(lang) }}</div><h1>{{ mi18n(lang, 'report_404.1', '') }}</h1><p>{{ mi18n_contact_html(lang, 'report_404.2', '', contact_email) | safe }}</p></div></body></html>{% else %}<!DOCTYPE html>
+ <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>팔자결 · 찾을 수 없음</title>
+ <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%);color:#f3ead7;font:16px/1.7 "Pretendard Variable",Pretendard,"Noto Sans CJK KR",sans-serif;text-align:center;padding:24px}.box{max-width:420px}.b{font-family:"Gowun Batang","Noto Serif CJK KR",serif;color:#e7c680;font-size:26px;font-weight:800;margin-bottom:12px}h1{font-size:20px;margin:0 0 8px}p{color:#a9b4d6;margin:0}a{color:#f4d58a}</style></head>
+-<body><div class="box"><div class="b">팔자결</div><h1>주문을 찾을 수 없어요</h1><p>재열람 링크가 올바른지 확인해 주세요.<br>{% if checkout_ui %}링크를 잃어버렸다면 <a href="/checkout#find">주문번호·생년월일·결제수단으로 다시 찾기</a><br>{% endif %}문의: <a href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p></div></body></html>
++<body><div class="box"><div class="b">팔자결</div><h1>주문을 찾을 수 없어요</h1><p>재열람 링크가 올바른지 확인해 주세요.<br>{% if checkout_ui %}링크를 잃어버렸다면 <a href="/checkout#find">주문번호·생년월일·결제수단으로 다시 찾기</a><br>{% endif %}문의: <a href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p></div></body></html>{% endif %}
+\ No newline at end of file
+diff -ru base/v1/checkout/templates/report_expired.html out/checkout/templates/report_expired.html
+--- base/v1/checkout/templates/report_expired.html	2026-12-27 13:41:16.451858957 +0900
++++ out/checkout/templates/report_expired.html	2026-12-27 13:47:41.979873047 +0900
+@@ -1,4 +1,30 @@
+-<!DOCTYPE html>
++{% if lang in ('ja','en') %}<!DOCTYPE html>
++<html lang="{{ lang }}">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width,initial-scale=1">
++<meta name="robots" content="noindex,nofollow">
++<title>{{ mi18n(lang, 'expired.title', '') }}</title>
++<style>
++  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:#f3ead7; font:16px/1.75 "Pretendard Variable",Pretendard,"Noto Sans CJK JP","Noto Sans JP","Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:normal;overflow-wrap:break-word; }
++  .wrap { max-width:520px; margin:0 auto; padding:48px 18px; text-align:center; }
++  .brand { font-family:"Gowun Batang","Noto Serif CJK JP","Noto Serif JP","Noto Serif CJK KR",serif; font-weight:800; font-size:24px; color:#e7c680; letter-spacing:.04em; margin-bottom:26px; }
++  h1 { font-family:"Gowun Batang","Noto Serif CJK JP","Noto Serif JP","Noto Serif CJK KR",serif; font-size:22px; margin:0 0 10px; line-height:1.45; }
++  p { color:#a9b4d6; font-size:14.5px; margin:0 0 14px; }
++  a.btn { display:inline-block; margin-top:14px; padding:14px 22px; border-radius:12px; background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; font-weight:800; text-decoration:none; }
++</style>
++</head>
++<body>
++<div class="wrap">
++  <div class="brand">{{ mi18n_brand(lang) }}</div>
++  <h1>{{ mi18n(lang, 'expired.h1', '') }}</h1>
++  <p>{{ mi18n_fmt(lang, 'expired.p1', '', retention_days=retention_days) }}<br>
++     {{ mi18n(lang, 'expired.p1b', '') }}</p>
++  <p style="font-size:13.5px">{{ mi18n_contact_html(lang, 'expired.contact', '', contact_email) | safe }}</p>
++  {% if checkout_ui %}<a class="btn" href="/checkout?lang={{ lang }}">{{ mi18n(lang, 'expired.btn.order', '') }}</a>{% endif %}
++</div>
++</body>
++</html>{% else %}<!DOCTYPE html>
+ <html lang="ko">
+ <head>
+ <meta charset="utf-8">
+@@ -25,4 +51,4 @@
+   {% if checkout_ui %}<a class="btn" href="/checkout">새로 주문하기</a>{% endif %}
+ </div>
+ </body>
+-</html>
++</html>{% endif %}
+\ No newline at end of file
+diff -ru base/v1/checkout/templates/screen.html out/checkout/templates/screen.html
+--- base/v1/checkout/templates/screen.html	2026-12-27 13:41:16.451858957 +0900
++++ out/checkout/templates/screen.html	2026-12-27 13:42:16.567861154 +0900
+@@ -1,4 +1,4 @@
+-{% if screen.type == 'newyear' and screen.data and screen.data.html and screen.data.css %}{# 2026-12-24 fix97 — fin4 newyear_extract.js 가 준 html·css 그대로 새 신년 990 화면(newyear_screen.html). 구버전 screen_json(id=9: 새 키 없음)은 아래 예전 화면으로 안전하게 그린다. #}{% set CSS = screen.data.css %}{% set HTML = screen.data.html %}{% set NAME = ((order.customerName ~ '님') if order.customerName else '') %}{% include 'newyear_screen.html' %}{% else %}<!DOCTYPE html>
++{% if screen.type == 'newyear' and screen.data and screen.data.html and screen.data.css %}{# 2026-12-24 fix97 — fin4 newyear_extract.js 가 준 html·css 그대로 새 신년 990 화면(newyear_screen.html). 구버전 screen_json(id=9: 새 키 없음)은 아래 예전 화면으로 안전하게 그린다. #}{% set CSS = screen.data.css %}{% set HTML = screen.data.html %}{% set LANG = (order.lang if order.lang in ('ja','en') else 'ko') %}{% set INTL = (LANG in ('ja','en')) %}{% if INTL %}{% set NAME = (mi18n_fmt(LANG, 'ny_screen.name_suffix', '{name}', name=order.customerName) if order.customerName else '') %}{% else %}{% set NAME = ((order.customerName ~ '님') if order.customerName else '') %}{% endif %}{% include 'newyear_screen.html' %}{% else %}<!DOCTYPE html>
+ <html lang="ko">
+ <head>
+ <meta charset="utf-8">

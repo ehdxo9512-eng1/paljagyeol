@@ -1,0 +1,54 @@
+{
+ "changed_vs_v2": {
+  "delivery.py": {
+   "v2": "09fa0cd13438a28003646c67afab02a4",
+   "v3": "84c445f3caf127659fc288f982de1a78",
+   "bytes": 15630
+  },
+  "templates/refund.html": {
+   "v2": "b59b5f924a455bfa171024f98323c147",
+   "v3": "79adb026820602fdf2a19e1926be6a64",
+   "bytes": 6713
+  },
+  "i18n/mail_refund_ja_en.json": {
+   "v2": "814d1ab5d9bc3e3646cf678bb0648568",
+   "v3": "e4f7f2569a706372316d318a127f0ed2",
+   "bytes": 9945
+  }
+ },
+ "changed_vs_v1": {
+  "delivery.py": {
+   "v1": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+   "v3": "84c445f3caf127659fc288f982de1a78",
+   "bytes": 15630
+  },
+  "templates/refund.html": {
+   "v1": null,
+   "v3": "79adb026820602fdf2a19e1926be6a64",
+   "bytes": 6713
+  },
+  "i18n/mail_refund_ja_en.json": {
+   "v1": "814d1ab5d9bc3e3646cf678bb0648568",
+   "v3": "e4f7f2569a706372316d318a127f0ed2",
+   "bytes": 9945
+  }
+ },
+ "unchanged_files_count": 28,
+ "changed_or_new_files": [
+  "delivery.py",
+  "i18n/mail_refund_ja_en.json",
+  "templates/refund.html"
+ ],
+ "build": {
+  "v31_ja": "b4ef7fe4d1b6162f79fce523c0ff3971",
+  "v31_en": "09ff44a956929a180676689b445bc682",
+  "v32_ja": "3810854ef80fdd6dd70cc7bf4023fdad",
+  "v32_en": "c7d550a925e1b1e5e5f56e1fd4f0f8b8",
+  "index_bundle_v3_ko": "697f748651d82f5e81fd44026f973b67"
+ },
+ "site": {
+  "refund.html": "5f0f7d4505448c41ac5f59ac9dc3957b",
+  "refund.ja.html": "957341b4aa2a91538061e63969efb9e0",
+  "refund.en.html": "9de0d523d19ef84afc078f2c6e1e6b7d"
+ }
+}

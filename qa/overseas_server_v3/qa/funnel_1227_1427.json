@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-27 14:28 KST (access.log 마지막 줄 14:25:53)",
+ "source": "iwinv nginx /var/log/nginx/access.log + /var/lib/paljagyeol/data/checkout.db 스냅샷 14:27 (읽기 전용)",
+ "landing": {
+  "total_200": 662,
+  "bot": 337,
+  "team_qa_ip": 63,
+  "syn": 4,
+  "qa947_cluster": 6,
+  "other_desktop_no_utm": 66,
+  "clean_pv": 186,
+  "clean_uv": 170
+ },
+ "buckets": {
+  "A_형준Meta": {
+   "pv": 58,
+   "uv": 52
+  },
+  "B_클로드Meta": {
+   "pv": 43,
+   "uv": 40
+  },
+  "L_love_talk_1227": {
+   "pv": 58,
+   "uv": 56
+  },
+  "O_오가닉": {
+   "pv": 27,
+   "uv": 23
+  }
+ },
+ "buckets_first_uv": {
+  "B_클로드Meta": 40,
+  "A_형준Meta": 52,
+  "O_오가닉": 22,
+  "L_love_talk_1227": 56
+ },
+ "hourly": {
+  "00": {
+   "pv": 24,
+   "uv": 23
+  },
+  "01": {
+   "pv": 13,
+   "uv": 13
+  },
+  "02": {
+   "pv": 4,
+   "uv": 4
+  },
+  "03": {
+   "pv": 4,
+   "uv": 4
+  },
+  "04": {
+   "pv": 2,
+   "uv": 2
+  },
+  "05": {
+   "pv": 3,
+   "uv": 3
+  },
+  "06": {
+   "pv": 3,
+   "uv": 3
+  },
+  "07": {
+   "pv": 8,
+   "uv": 7
+  },
+  "08": {
+   "pv": 8,
+   "uv": 7
+  },
+  "09": {
+   "pv": 19,
+   "uv": 16
+  },
+  "10": {
+   "pv": 8,
+   "uv": 8
+  },
+  "11": {
+   "pv": 41,
+   "uv": 39
+  },
+  "12": {
+   "pv": 25,
+   "uv": 23
+  },
+  "13": {
+   "pv": 22,
+   "uv": 19
+  },
+  "14": {
+   "pv": 2,
+   "uv": 2
+  }
+ },
+ "utm_top": [
+  {
+   "utm": [
+    "meta",
+    "paid",
+    "love_talk_1227"
+   ],
+   "pv": 58,
+   "uv": 56
+  },
+  {
+   "utm": [
+    "meta",
+    "paid",
+    "ny_2027_meme"
+   ],
+   "pv": 38,
+   "uv": 35
+  },
+  {
+   "utm": [
+    "instagram",
+    "profile",
+    "120253060561540190"
+   ],
+   "pv": 28,
+   "uv": 24
+  },
+  {
+   "utm": [
+    "instagram",
+    "profile",
+    "120253044291820190"
+   ],
+   "pv": 24,
+   "uv": 24
+  },
+  {
+   "utm": [
+    "-",
+    "-",
+    "-"
+   ],
+   "pv": 14,
+   "uv": 12
+  },
+  {
+   "utm": [
+    "instagram",
+    "profile",
+    "120253076311430190"
+   ],
+   "pv": 6,
+   "uv": 5
+  },
+  {
+   "utm": [
+    "meta",
+    "paid",
+    "ny_2027_year"
+   ],
+   "pv": 5,
+   "uv": 5
+  },
+  {
+   "utm": [
+    "instagram",
+    "profile",
+    "-"
+   ],
+   "pv": 2,
+   "uv": 2
+  },
+  {
+   "utm": [
+    "youtube",
+    "shorts",
+    "ny_2027_4060a"
+   ],
+   "pv": 2,
+   "uv": 2
+  },
+  {
+   "utm": [
+    "youtube",
+    "shorts",
+    "love_chat_1227"
+   ],
+   "pv": 2,
+   "uv": 2
+  },
+  {
+   "utm": [
+    "youtube",
+    "shorts",
+    "ny_2027_cinema"
+   ],
+   "pv": 2,
+   "uv": 2
+  },
+  {
+   "utm": [
+    "youtube",
+    "shorts",
+    "night_talk_1227"
+   ],
+   "pv": 2,
+   "uv": 2
+  }
+ ],
+ "love_talk_1227": {
+  "landing_pv": 58,
+  "landing_uv": 56,
+  "landing_first": "11:24:28",
+  "landing_last": "14:19:31",
+  "ev_uv": 56,
+  "ev_first": "11:24:28",
+  "funnel": {
+   "arrive": {
+    "pv": 56,
+    "uv": 56,
+    "first": "11:24:28",
+    "last": "14:19:32"
+   },
+   "hq": {
+    "pv": 17,
+    "uv": 17,
+    "first": "11:28:03",
+    "last": "14:03:53"
+   },
+   "hqr": {
+    "pv": 13,
+    "uv": 13,
+    "first": "11:28:25",
+    "last": "14:04:16"
+   },
+   "price": {
+    "pv": 0,
+    "uv": 0,
+    "first": null,
+    "last": null
+   },
+   "pay_click": {
+    "pv": 0,
+    "uv": 0,
+    "first": null,
+    "last": null
+   }
+  },
+  "paid_today": 0,
+  "note": "ev 의 ref 로 첫 캠페인을 판정(대시보드와 같은 방식). 결제 0건 — 오늘 결제 #17 은 120253044291820190(형준님 Meta) 유력 추정."
+ },
+ "funnel_today": {
+  "ev_clean_ips": 168,
+  "ev_clean_events": 335,
+  "steps": {
+   "arrive": {
+    "pv": 175,
+    "uv": 167,
+    "first": "00:02:47",
+    "last": "14:19:32"
+   },
+   "hq": {
+    "pv": 71,
+    "uv": 69,
+    "first": "00:01:54",
+    "last": "14:03:53"
+   },
+   "hqr": {
+    "pv": 63,
+    "uv": 62,
+    "first": "00:02:22",
+    "last": "14:04:16"
+   },
+   "price": {
+    "pv": 24,
+    "uv": 24,
+    "first": "00:03:46",
+    "last": "13:26:45"
+   },
+   "pay_click": {
+    "pv": 2,
+    "uv": 2,
+    "first": "09:31:26",
+    "last": "11:08:39"
+   }
+  }
+ },
+ "funnel_by_group": {
+  "A_형준Meta": {
+   "arrive": {
+    "pv": 55,
+    "uv": 51,
+    "first": "00:03:43",
+    "last": "13:50:58"
+   },
+   "hq": {
+    "pv": 31,
+    "uv": 30,
+    "first": "00:01:54",
+    "last": "13:44:14"
+   },
+   "hqr": {
+    "pv": 29,
+    "uv": 28,
+    "first": "00:02:22",
+    "last": "13:44:47"
+   },
+   "price": {
+    "pv": 9,
+    "uv": 9,
+    "first": "00:50:13",
+    "last": "13:26:45"
+   },
+   "pay_click": {
+    "pv": 1,
+    "uv": 1,
+    "first": "09:31:26",
+    "last": "09:31:26"
+   }
+  },
+  "B_클로드Meta": {
+   "arrive": {
+    "pv": 45,
+    "uv": 43,
+    "first": "00:02:47",
+    "last": "11:19:33"
+   },
+   "hq": {
+    "pv": 18,
+    "uv": 18,
+    "first": "00:02:50",
+    "last": "11:07:43"
+   },
+   "hqr": {
+    "pv": 18,
+    "uv": 18,
+    "first": "00:03:11",
+    "last": "11:07:55"
+   },
+   "price": {
+    "pv": 14,
+    "uv": 14,
+    "first": "00:03:46",
+    "last": "11:08:17"
+   },
+   "pay_click": {
+    "pv": 1,
+    "uv": 1,
+    "first": "11:08:39",
+    "last": "11:08:39"
+   }
+  },
+  "L_love_talk_1227": {
+   "arrive": {
+    "pv": 56,
+    "uv": 56,
+    "first": "11:24:28",
+    "last": "14:19:32"
+   },
+   "hq": {
+    "pv": 17,
+    "uv": 17,
+    "first": "11:28:03",
+    "last": "14:03:53"
+   },
+   "hqr": {
+    "pv": 13,
+    "uv": 13,
+    "first": "11:28:25",
+    "last": "14:04:16"
+   },
+   "price": {
+    "pv": 0,
+    "uv": 0,
+    "first": null,
+    "last": null
+   },
+   "pay_click": {
+    "pv": 0,
+    "uv": 0,
+    "first": null,
+    "last": null
+   }
+  },
+  "O_오가닉": {
+   "arrive": {
+    "pv": 19,
+    "uv": 17,
+    "first": "00:23:24",
+    "last": "13:36:30"
+   },
+   "hq": {
+    "pv": 5,
+    "uv": 4,
+    "first": "00:23:41",
+    "last": "13:36:37"
+   },
+   "hqr": {
+    "pv": 3,
+    "uv": 3,
+    "first": "00:23:57",
+    "last": "13:37:18"
+   },
+   "price": {
+    "pv": 1,
+    "uv": 1,
+    "first": "00:24:08",
+    "last": "00:24:08"
+   },
+   "pay_click": {
+    "pv": 0,
+    "uv": 0,
+    "first": null,
+    "last": null
+   }
+  }
+ },
+ "orders_today": [
+  {
+   "id": 17,
+   "product_id": "topic_990",
+   "amount": 990,
+   "status": "paid",
+   "paid_at": "2026-12-27T00:36:33+00:00",
+   "utm_source": "latpeed",
+   "utm_campaign": "topic_990",
+   "entry_channel": "direct"
+  }
+ ],
+ "drafts_now": [
+  {
+   "code": "7KXLXVBH",
+   "product_id": "newyear_990",
+   "created_at": "2026-12-26T05:23:08+00:00",
+   "expires_at": "2026-12-27T05:23:08+00:00",
+   "used": 0,
+   "payload_len": 285
+  },
+  {
+   "code": "4GEH7VDH",
+   "product_id": "newyear_990",
+   "created_at": "2026-12-26T05:23:16+00:00",
+   "expires_at": "2026-12-27T05:23:16+00:00",
+   "used": 0,
+   "payload_len": 285
+  },
+  {
+   "code": "Z2TA6PYM",
+   "product_id": "topic_990",
+   "created_at": "2026-12-27T00:31:26+00:00",
+   "expires_at": "2026-12-28T00:31:26+00:00",
+   "used": 0,
+   "payload_len": 295
+  },
+  {
+   "code": "NPMPV3LB",
+   "product_id": "topic_990",
+   "created_at": "2026-12-27T00:31:51+00:00",
+   "expires_at": "2026-12-28T00:31:51+00:00",
+   "used": 1,
+   "payload_len": 2
+  },
+  {
+   "code": "REFWKVPW",
+   "product_id": "newyear_990",
+   "created_at": "2026-12-27T02:08:39+00:00",
+   "expires_at": "2026-12-28T02:08:39+00:00",
+   "used": 0,
+   "payload_len": 289
+  },
+  {
+   "code": "TMVZ7HWP",
+   "product_id": "topic_990",
+   "created_at": "2026-12-27T05:20:35+00:00",
+   "expires_at": "2026-12-28T05:20:35+00:00",
+   "used": 0,
+   "payload_len": 297
+  }
+ ],
+ "paid_today_count": 1
+}

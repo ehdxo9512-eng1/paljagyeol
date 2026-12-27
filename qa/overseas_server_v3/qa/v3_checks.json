@@ -1,0 +1,229 @@
+{
+ "en_covers": {
+  "count": 10,
+  "covers": {
+   "ilgan_3.jpg": {
+    "day": 1,
+    "src": "https://paljagyeol.com/img/ilgan_3.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_0_390.png",
+    "md5": "92dd7069668663fcad2fda6f447d4cc5",
+    "bytes": 165279
+   },
+   "ilgan_4.jpg": {
+    "day": 2,
+    "src": "https://paljagyeol.com/img/ilgan_4.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_1_390.png",
+    "md5": "c473ac2b03d8db595953092e459bebe7",
+    "bytes": 175068
+   },
+   "ilgan_5.jpg": {
+    "day": 3,
+    "src": "https://paljagyeol.com/img/ilgan_5.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_2_390.png",
+    "md5": "3a584f84c278e8862b06521c935b6b43",
+    "bytes": 218477
+   },
+   "ilgan_6.jpg": {
+    "day": 4,
+    "src": "https://paljagyeol.com/img/ilgan_6.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_3_390.png",
+    "md5": "2c28279d43b679f0d84283e680719fa0",
+    "bytes": 162230
+   },
+   "ilgan_7.jpg": {
+    "day": 5,
+    "src": "https://paljagyeol.com/img/ilgan_7.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_4_390.png",
+    "md5": "19944bc5806cd29ffaa87b50adcc8574",
+    "bytes": 144821
+   },
+   "ilgan_8.jpg": {
+    "day": 6,
+    "src": "https://paljagyeol.com/img/ilgan_8.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_5_390.png",
+    "md5": "5bfed9fcf0fffe74c0c1b3d4ed27b0d5",
+    "bytes": 158471
+   },
+   "ilgan_9.jpg": {
+    "day": 7,
+    "src": "https://paljagyeol.com/img/ilgan_9.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_6_390.png",
+    "md5": "586a2c9adeffa726befed6e2c2ad4229",
+    "bytes": 188800
+   },
+   "ilgan_0.jpg": {
+    "day": 8,
+    "src": "https://paljagyeol.com/img/ilgan_0.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_7_390.png",
+    "md5": "9fbc7480ad8bee28d9c8f721920a6246",
+    "bytes": 208699
+   },
+   "ilgan_1.jpg": {
+    "day": 9,
+    "src": "https://paljagyeol.com/img/ilgan_1.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_8_390.png",
+    "md5": "9619a85412ecb64e248c34f7d1dd45ba",
+    "bytes": 164187
+   },
+   "ilgan_2.jpg": {
+    "day": 10,
+    "src": "https://paljagyeol.com/img/ilgan_2.jpg",
+    "naturalWidth": 1170,
+    "naturalHeight": 780,
+    "png": "qa/captures/en_cover_ilgan_9_390.png",
+    "md5": "ccb445899f624955f285765664e0e874",
+    "bytes": 206719
+   }
+  },
+  "distinct_ilgan_files": [
+   "ilgan_0.jpg",
+   "ilgan_1.jpg",
+   "ilgan_2.jpg",
+   "ilgan_3.jpg",
+   "ilgan_4.jpg",
+   "ilgan_5.jpg",
+   "ilgan_6.jpg",
+   "ilgan_7.jpg",
+   "ilgan_8.jpg",
+   "ilgan_9.jpg"
+  ],
+  "all_10_loaded": true,
+  "page_w": 390,
+  "html_has_ilgan_D": true,
+  "pageerrors": []
+ },
+ "ja_expired_h1": {
+  "text": "保管期間が終了しました",
+  "h1_h": 32,
+  "lineHeight": 32,
+  "line_boxes": 1,
+  "lines_est": 1,
+  "w": 354,
+  "scrollW": 390,
+  "font": "\"Gowun Batang\", \"Noto Serif CJK JP\", \"Noto Serif JP\", \"Noto Serif CJK KR\", serif",
+  "fontSize": "22px",
+  "single_line": true,
+  "png": "qa/captures/ja_expired_h1_390.png",
+  "failed_requests": []
+ },
+ "fonts": {
+  "ja": {
+   "refund": {
+    "body_family": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "h1_family": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+    "p_family": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "body_font": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "fonts_loaded": [
+     "Hahmlet:700",
+     "Hahmlet:700",
+     "Hahmlet:700",
+     "Hahmlet:700",
+     "Hahmlet:700",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:700",
+     "Noto Sans JP:700",
+     "Noto Sans JP:700"
+    ],
+    "has_link": true,
+    "noto_loaded": false
+   },
+   "email": {
+    "body_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "p_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "card_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "has_link": true,
+    "fonts_loaded": [
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:400",
+     "Noto Sans JP:700",
+     "Noto Sans JP:700",
+     "Noto Sans JP:700",
+     "Noto Sans JP:800",
+     "Noto Sans JP:800",
+     "Noto Sans JP:800",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400"
+    ]
+   }
+  },
+  "en": {
+   "refund": {
+    "body_family": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "h1_family": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+    "p_family": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "body_font": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+    "fonts_loaded": [
+     "Hahmlet:700",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:400",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700",
+     "Noto Sans KR:700"
+    ],
+    "has_link": true,
+    "noto_loaded": false
+   },
+   "email": {
+    "body_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "p_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "card_family": "\"Noto Sans KR\", \"Noto Sans JP\", \"Apple SD Gothic Neo\", Arial, sans-serif",
+    "has_link": true,
+    "fonts_loaded": [
+     "Noto Sans KR:400",
+     "Noto Sans KR:700",
+     "Noto Sans KR:800"
+    ]
+   }
+  }
+ }
+}

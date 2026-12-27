@@ -1,0 +1,71 @@
+Binary files base/v2/checkout/__pycache__/__init__.cpython-312.pyc and out/checkout/__pycache__/__init__.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/alerts.cpython-312.pyc and out/checkout/__pycache__/alerts.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/app.cpython-312.pyc and out/checkout/__pycache__/app.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/cities.cpython-312.pyc and out/checkout/__pycache__/cities.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/config.cpython-312.pyc and out/checkout/__pycache__/config.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/db.cpython-312.pyc and out/checkout/__pycache__/db.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/delivery.cpython-312.pyc and out/checkout/__pycache__/delivery.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/kakao_auth.cpython-312.pyc and out/checkout/__pycache__/kakao_auth.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/kakao_schema.cpython-312.pyc and out/checkout/__pycache__/kakao_schema.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/latpeed.cpython-312.pyc and out/checkout/__pycache__/latpeed.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/library_api.cpython-312.pyc and out/checkout/__pycache__/library_api.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/mail_i18n.cpython-312.pyc and out/checkout/__pycache__/mail_i18n.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/mailer.cpython-312.pyc and out/checkout/__pycache__/mailer.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/maintenance.cpython-312.pyc and out/checkout/__pycache__/maintenance.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/pdfgen.cpython-312.pyc and out/checkout/__pycache__/pdfgen.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/portone.cpython-312.pyc and out/checkout/__pycache__/portone.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/reviews_api.cpython-312.pyc and out/checkout/__pycache__/reviews_api.cpython-312.pyc differ
+Binary files base/v2/checkout/__pycache__/stats.cpython-312.pyc and out/checkout/__pycache__/stats.cpython-312.pyc differ
+diff -ru base/v2/checkout/delivery.py out/checkout/delivery.py
+--- base/v2/checkout/delivery.py	2026-12-27 13:42:04.795860724 +0900
++++ out/checkout/delivery.py	2026-12-27 14:12:17.215472643 +0900
+@@ -149,15 +149,20 @@
+     ]) + "\n"
+ 
+     e = html_mod.escape
++    # 2026-12-27 overseas_server_v3 — 결과 화면과 같은 산세리프 폰트 스택(Noto Sans KR/JP + Google Fonts link).
++    # 클라이언트가 body 스타일을 지워도 카드에서 이어받게 card 에도 같은 스택을 둔다.
++    font_stack = "'Noto Sans KR','Noto Sans JP','Apple SD Gothic Neo',Arial,sans-serif"
+     style_wrap = ("margin:0;padding:24px 12px;background:#0b1026;"
+-                  "font-family:'Apple SD Gothic Neo','Noto Sans KR','Noto Sans JP',Arial,sans-serif;color:#f3ead7;")
++                  "font-family:" + font_stack + ";color:#f3ead7;")
+     card = ("max-width:560px;margin:0 auto;background:#141c3d;border:1px solid rgba(231,198,128,.28);"
+-            "border-radius:16px;padding:28px 24px;")
++            "border-radius:16px;padding:28px 24px;font-family:" + font_stack + ";")
+     btn = ("display:inline-block;padding:14px 22px;border-radius:12px;"
+            "background:linear-gradient(135deg,#e7c680,#f4d58a);color:#1a1408;"
+            "font-weight:800;text-decoration:none;font-size:16px;")
++    font_link = ("<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?"
++                 "family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap\">")
+     html = f"""<!DOCTYPE html>
+-<html lang="{e(lang)}"><body style="{style_wrap}">
++<html lang="{e(lang)}"><head><meta charset="utf-8">{font_link}</head><body style="{style_wrap}">
+ <div style="{card}">
+   <div style="font-size:22px;font-weight:800;color:#e7c680;letter-spacing:.04em;">{e(mail_i18n.brand(lang))}</div>
+   <p style="margin:18px 0 6px;font-size:16px;line-height:1.7;">{e(greet)}</p>
+diff -ru base/v2/checkout/i18n/mail_refund_ja_en.json out/checkout/i18n/mail_refund_ja_en.json
+--- base/v2/checkout/i18n/mail_refund_ja_en.json	2026-12-27 13:41:16.455858957 +0900
++++ out/checkout/i18n/mail_refund_ja_en.json	2026-12-27 14:12:02.003472001 +0900
+@@ -19,7 +19,7 @@
+   "email.html.note.days": "リンクは今日から{days}日間開いています。",
+   "email.product_name.newyear_990": "2027年 新年の運勢",
+   "expired.title": "八字結・保管期間が終了しました",
+-  "expired.h1": "保管期間が過ぎたため、削除しました",
++  "expired.h1": "保管期間が終了しました",
+   "expired.p1": "ご注文のリンクは、お支払いの日から{retention_days}日間だけ開きます。",
+   "expired.p1b": "期間が終わると、生年月日などのご入力内容と画面のデータをすみやかに削除します。",
+   "expired.contact": "お問い合わせ：{contact_email}",
+diff -ru base/v2/checkout/templates/refund.html out/checkout/templates/refund.html
+--- base/v2/checkout/templates/refund.html	2026-12-27 13:47:41.979873047 +0900
++++ out/checkout/templates/refund.html	2026-12-27 14:12:08.875472291 +0900
+@@ -4,7 +4,9 @@
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>{{ mi18n(lang, 'refund.title', '') }}</title>
+-<style>:root{color-scheme:dark}body{margin:0;background:#0b1020;color:#f0e4dc;font:17px/1.75 "Gothic A1","Noto Sans JP","Noto Sans KR",sans-serif;word-break:normal;overflow-wrap:break-word;overflow-wrap:break-word}main{max-width:620px;margin:auto;padding:28px 22px 64px}a{color:#f4cd88}main>a{display:inline-block;padding:10px 12px 10px 0}h1{font:700 31px/1.3 Hahmlet,"Noto Serif JP","Noto Serif KR",serif;margin:14px 0 24px}h2{font-size:19px;color:#f4cd88;margin:28px 0 4px}p{margin:0}ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}small{display:block;margin-top:36px;color:#cdbdb4;font-size:15px}.nw{white-space:nowrap}.box,.contact,.biz{word-break:normal;overflow-wrap:break-word;overflow-wrap:break-word}.biz{list-style:none;padding-left:0;margin:4px 0 0}.biz li{margin:2px 0}</style>
++{# 2026-12-27 overseas_server_v3 — 결과 화면(newyear_screen.html)과 같은 산세리프 폰트 스택("Noto Sans KR" + Noto Sans JP, Hahmlet 제목). 폰트를 안 불러오면 기본 명조로 떨어지던 문제 수정. ko 분기는 아래 else — 그대로 #}
++<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
++<style>:root{color-scheme:dark}body{margin:0;background:#0b1020;color:#f0e4dc;font:17px/1.75 "Noto Sans KR","Noto Sans JP",sans-serif;word-break:normal;overflow-wrap:break-word}main{max-width:620px;margin:auto;padding:28px 22px 64px}a{color:#f4cd88}main>a{display:inline-block;padding:10px 12px 10px 0}h1{font:700 31px/1.3 Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif;margin:14px 0 24px}h2{font-size:19px;color:#f4cd88;margin:28px 0 4px}p{margin:0}ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}small{display:block;margin-top:36px;color:#cdbdb4;font-size:15px}.nw{white-space:nowrap}.box,.contact,.biz{word-break:normal;overflow-wrap:break-word;overflow-wrap:break-word}.biz{list-style:none;padding-left:0;margin:4px 0 0}.biz li{margin:2px 0}</style>
+ </head>
+ <body><main>
+ <a href="index.{{ lang }}.html">{{ mi18n(lang, 'refund.back', '') }}</a>

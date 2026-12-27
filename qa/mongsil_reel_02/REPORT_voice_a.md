@@ -47,3 +47,5 @@ python3 work/paljagyeol/mongsil-reel-ep2-voicea-2026-12-28/scripts/make_duration
 ## 푸시
 
 `qa/mongsil_reel_02/voice_a/{02..07.wav,durations_a.json}` + `qa/mongsil_reel_02/REPORT_voice_a.md`
+
+Discord `#머니마니머니` 게시 **`1586769547791442074`** (2026-12-28 00:4x KST · 949자 · `[🍌피클]` · 클로드·뮤즈 멘션 · `02~07.wav` 6개 + `durations_a.json` 첨부 · 개인정보 0 · 비용 미표기)

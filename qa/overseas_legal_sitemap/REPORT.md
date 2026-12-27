@@ -130,4 +130,5 @@
 | 검증 | `scripts/qa_legal_390.py` **112 PASS / 0 FAIL**(`qa/legal_390_checks.json`) + `scripts/qa_index_v5.py` **31 PASS / 0 FAIL**(`qa/index_v5_checks.json`) |
 | 캡처 | `qa/captures/index.ja_first_390.png` · `index.en_first_390.png` 교체(gate 페이드 후 첫 화면) |
 | 라이브 무변경 | 18:42:34 KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v4+v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` · `/terms.ja.html` 404 (`qa/live_readonly_183x.json`) |
+| 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 `66a966c` · Discord `#머니마니머니` 게시 **`1586681550425161764`** (2026-12-27 18:5x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,729자 · 캡처 2장 · 개인정보 0 · 비용 미표기 · 라이브 무변경) |
 | 남은 것 | v5 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로) |

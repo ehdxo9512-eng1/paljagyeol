@@ -1,8 +1,8 @@
 {
- "id": "1586667283017900095",
+ "id": "1586681550425161764",
  "http": 200,
  "get": 200,
- "len": 1752,
+ "len": 1729,
  "content_match": true,
  "mentions": [
   "1583851004976308346",
@@ -10,36 +10,12 @@
  ],
  "attachments": [
   [
-   "refund.ja_390.png",
-   237049
-  ],
-  [
-   "terms.ja_390.png",
-   243690
-  ],
-  [
-   "privacy.ja_390.png",
-   270174
-  ],
-  [
-   "refund.en_390.png",
-   149285
-  ],
-  [
-   "terms.en_390.png",
-   160870
-  ],
-  [
-   "privacy.en_390.png",
-   172574
-  ],
-  [
    "index.ja_first_390.png",
-   133109
+   140015
   ],
   [
    "index.en_first_390.png",
-   133606
+   117603
   ]
  ],
  "jump_url": null,

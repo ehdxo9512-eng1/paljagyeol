@@ -125,4 +125,5 @@
 | 패치 재생성 | `scripts/make_patch_ko_30d.py` 실행 — 바뀐 **8파일** · 동일 **19파일** · 추가·제거 0 · `patch/DIFF_vs_live.patch` **210줄** (md5 `393e7a979a43f5370b6983bd3e30a70e`) |
 | 렌더 diff 입증 | `render_ko_split.py patched` 재실행 → 19종 중 **10종**만 변경(report 8 · `screen::order` · `expired_screen::expired`), 9종 0바이트 동일 · 「처음 받은 날부터」 10회 · 「결제일로부터」 **0** · 문구 되돌리면 19/19 0바이트 동일 |
 | 검증 | `scripts/test_ko_30d_split.py` 재실행 — **64 PASS / 0 FAIL** (`qa/unit_tests.json`) · A2(바뀐 8/동일 19) · A8(screen.html 264·409 2줄) · A11(210줄) · B1/B3/B6 갱신 PASS |
+| 푸시 · Discord | `qa/ko_30d_and_i18n_urls` 푸시 `1d18cdd` · Discord `#머니마니머니` 게시 **`1586681550425161764`** (18:5x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,729자 · 개인정보 0 · 비용 미표기) |
 | 라이브 무변경 | 이 작업은 로컬 사본만 수정 · 라이브 서버·DB·nginx·env 수정 0 (17:13 스냅샷 그대로) |

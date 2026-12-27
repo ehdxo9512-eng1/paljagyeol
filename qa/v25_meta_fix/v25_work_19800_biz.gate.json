@@ -1,0 +1,11 @@
+{
+ "name": "v25_work_19800_biz",
+ "topic": "work",
+ "tier": "topic_19800",
+ "exit": 0,
+ "n_bad": 0,
+ "bad": [],
+ "verdict": "PASS",
+ "stdout": "합격 v25_work_19800_biz.pdf 41쪽 0건 (글자를 못 읽는 그림 쪽 [1, 6, 9, 16, 34, 35, 41]: 사람이 봐요)\n모두 1 권, 걸린 것 0",
+ "stderr": ""
+}

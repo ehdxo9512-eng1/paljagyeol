@@ -1,0 +1,46 @@
+{
+ "name": "v25_work_19800_biz",
+ "topic": "work",
+ "tier": "topic_19800",
+ "person": "정도윤",
+ "status_label": "내 일을 시작하고 싶어요",
+ "worry": "일을 넓혀도 될까요?",
+ "worries": [
+  "일을 넓혀도 될까요?",
+  "가격을 올려도 될까요?",
+  "계속할지 줄일지 고민될 때는"
+ ],
+ "questions": [
+  "일을 넓혀도 될까요?",
+  "가격을 올려도 될까요?",
+  "계속할지 줄일지 고민될 때는"
+ ],
+ "sex": "m",
+ "age": 36,
+ "asks": 3,
+ "html": "/workspace/work/paljagyeol/v25-meta-fix-2026-12-27/build/topic_maker_v2.v25.html",
+ "html_md5": "048fff397aa63f2fabd314b1431ab90e",
+ "latpeed_md5": "35052c46856c29449c52eac636a6ac49",
+ "pdfgen_md5": "9b2fa0016e15a0e696c9cd501d424cf9",
+ "ok": true,
+ "pages": 41,
+ "expected": 41,
+ "dom_pages": 41,
+ "secs": 9.3,
+ "over": [],
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "page_errors": [],
+ "console_errors": [],
+ "trimmed": null,
+ "graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "q_in_pdf": {
+  "일을 넓혀도 될까요?": true,
+  "가격을 올려도 될까요?": true,
+  "계속할지 줄일지 고민될 때는": true
+ },
+ "pdf_md5": "83ac6fb1ab6e624f3e2d56bdf4ad45fe",
+ "bytes": 2832988
+}

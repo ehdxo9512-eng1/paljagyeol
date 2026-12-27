@@ -1,0 +1,46 @@
+{
+ "name": "v25_when_check",
+ "topic": "work",
+ "tier": "topic_19800",
+ "person": "정도윤",
+ "status_label": "내 일을 시작하고 싶어요",
+ "worry": "일을 넓혀도 될까요?",
+ "worries": [
+  "일을 넓혀도 될까요?",
+  "다시 시작하기 좋은 때는 언제인가요?",
+  "쉬어 가기 좋은 때는 언제인가요?"
+ ],
+ "questions": [
+  "일을 넓혀도 될까요?",
+  "다시 시작하기 좋은 때는 언제인가요?",
+  "쉬어 가기 좋은 때는 언제인가요?"
+ ],
+ "sex": "m",
+ "age": 36,
+ "asks": 3,
+ "html": "/workspace/work/paljagyeol/v25-meta-fix-2026-12-27/build/topic_maker_v2.v25.html",
+ "html_md5": "048fff397aa63f2fabd314b1431ab90e",
+ "latpeed_md5": "35052c46856c29449c52eac636a6ac49",
+ "pdfgen_md5": "9b2fa0016e15a0e696c9cd501d424cf9",
+ "ok": true,
+ "pages": 41,
+ "expected": 41,
+ "dom_pages": 41,
+ "secs": 9.5,
+ "over": [],
+ "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+ "page_errors": [],
+ "console_errors": [],
+ "trimmed": null,
+ "graph_keys": [
+  "다섯 해",
+  "열두 달"
+ ],
+ "q_in_pdf": {
+  "일을 넓혀도 될까요?": true,
+  "다시 시작하기 좋은 때는 언제인가요?": true,
+  "쉬어 가기 좋은 때는 언제인가요?": true
+ },
+ "pdf_md5": "386752b0d90bb4ccf7fc3df4ccbcebf4",
+ "bytes": 2833398
+}

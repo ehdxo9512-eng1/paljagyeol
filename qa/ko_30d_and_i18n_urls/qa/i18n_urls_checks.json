@@ -1,0 +1,103 @@
+{
+ "source": "qa/live_snapshot.json (2026-12-27 17:13 KST)",
+ "recommendation": "/index.ja.html · /index.en.html",
+ "checks": [
+  {
+   "id": "U1",
+   "name": "nginx 사이트 server = root /var/www/paljagyeol · index index.html · location / try_files $uri $uri/ $uri.html =404",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U2",
+   "name": "nginx에 /ja/·/en/·index.ja.html 전용 location 없음(0줄) — 1안 /index.ja.html 은 nginx 수정 0 으로 바로 서빙",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U3",
+   "name": "nginx 정적 캐시 정규식은 css|js|jpg|jpeg|png|gif|svg|webp|ico|woff2? 7일 — .html 미포함(진입 HTML은 기본 ETag/Last-Modified 재검증)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U4",
+   "name": "nginx ^~ /api/ · ^~ /report/ · ^~ /static/ 접두 프록시 — /jan/·/en/·/index.ja.html 과 충돌 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U5",
+   "name": "라이브 /var/www/paljagyeol 에 index.html 697f7486 · pages-repo/index.html 같은 md5 · ja/en 파일·폴더 아직 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U6",
+   "name": "라이브 /var/www/paljagyeol 에 done.html(환불 귀환)·robots.txt·sitemap.xml·terms/refund/privacy.html 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U7",
+   "name": "라이브 env SITE_INDEX_PATH=/opt/paljagyeol/pages-repo/index.html · SITE_INDEX_PATH_JA/EN 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U8",
+   "name": "v6 config.py LANG_INDEX_FILE = {\"ja\":\"index.ja.html\",\"en\":\"index.en.html\"} · LANG_INDEX_ENV · site_index_path_for() → ja/en 기본값은 SITE_INDEX_PATH.parent/index.<lang>.html (env 없이도 동작)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U9",
+   "name": "v6 report_hold.html 44행 해외 홈 버튼 = https://paljagyeol.com/index.{{ lang }}.html → /index.ja.html · /index.en.html 안이면 템플릿 수정 0 (ja/en 안이면 이 줄 수정 필요)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U10",
+   "name": "JA/EN 첫 화면 빌드 = v3.2 (ja 3810854e · 1,114,529B / en c7d550a9 · 1,098,864B) — v6 build/ 와 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U11",
+   "name": "JA/EN 빌드는 전부 상대경로(img/·assets/·reviews_section.js·mongsil_library.js·privacy/terms/refund.html · 루트절대 참조 0) → /ja/ 하위 폴더에 그대로 두면 자산 404 · 사이트 루트(/index.ja.html)면 수정 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U12",
+   "name": "JA/EN 빌드 헤드가 아직 한국어 — <html lang=\"ko\"> · KO title/description · canonical https://paljagyeol.com/ · og:url KO · hreflang 0 → 공개 전 헤드 6곳 교체 필요(두 안 공통)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U13",
+   "name": "PayPal return_url 기본값 = https://paljagyeol.com/done.html?paypal=1 (env PAYPAL_RETURN_URL) · done.html 루트 존재(458afbb4) → 언어 경로 구조와 무관 · 필요하면 &lang=ja|en 만 덧붙임",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U14",
+   "name": "라이브 sitemap.xml = KO 4 URL(/·terms·refund·privacy) · hreflang 없음 · robots.txt → sitemap.xml → 공개 시 /index.ja.html · /index.en.html + hreflang 3언어 추가 필요",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U15",
+   "name": "라이브 index.html 헤드 = <html lang=\"ko\"> · canonical https://paljagyeol.com/ · hreflang 0 → KO(head)에 hreflang 3줄 추가 필요",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U16",
+   "name": "라이브 i18n/manifest.json 은 ko live · en·ja file null/status todo — 구 ?lang= 부트는 잠들어 있고 새 정적 파일과 충돌 없음(경로 i18n/ ≠ /ja/·/en/)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true
+}

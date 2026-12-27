@@ -1,0 +1,54 @@
+{
+ "recommended": "A — /index.ja.html · /index.en.html (사이트 루트 파일)",
+ "live_nginx_root": "/var/www/paljagyeol",
+ "live_site_index_path_env": "/opt/paljagyeol/pages-repo/index.html",
+ "rows": [
+  {
+   "lang": "ko",
+   "url": "https://paljagyeol.com/",
+   "www_file": "/var/www/paljagyeol/index.html",
+   "server_file": "/opt/paljagyeol/pages-repo/index.html (SITE_INDEX_PATH)",
+   "md5_live": "697f748651d82f5e81fd44026f973b67",
+   "bytes": 1097347,
+   "nginx": "location / → try_files $uri $uri/ $uri.html =404 · index index.html",
+   "server_config": "SITE_INDEX_PATH 그대로 (변경 0)",
+   "links": "report_hold.html 87행 https://paljagyeol.com/",
+   "paypal_return": "https://paljagyeol.com/done.html?paypal=1"
+  },
+  {
+   "lang": "ja",
+   "url": "https://paljagyeol.com/index.ja.html",
+   "www_file": "/var/www/paljagyeol/index.ja.html",
+   "server_file": "/opt/paljagyeol/pages-repo/index.ja.html (SITE_INDEX_PATH.parent/index.ja.html · env 0)",
+   "md5_build": "3810854ef80fdd6dd70cc7bf4023fdad",
+   "bytes": 1114529,
+   "nginx": "location / → try_files $uri 가 그대로 서빙 (nginx 수정 0)",
+   "server_config": "site_index_path_for(\"ja\") 기본값 = pages-repo/index.ja.html (env 추가 0)",
+   "links": "report_hold.html 44행 https://paljagyeol.com/index.ja.html (이미 일치)",
+   "paypal_return": "https://paljagyeol.com/done.html?paypal=1&lang=ja (또는 기본값 그대로)"
+  },
+  {
+   "lang": "en",
+   "url": "https://paljagyeol.com/index.en.html",
+   "www_file": "/var/www/paljagyeol/index.en.html",
+   "server_file": "/opt/paljagyeol/pages-repo/index.en.html (SITE_INDEX_PATH.parent/index.en.html · env 0)",
+   "md5_build": "c7d550a925e1b1e5e5f56e1fd4f0f8b8",
+   "bytes": 1098864,
+   "nginx": "location / → try_files $uri 가 그대로 서빙 (nginx 수정 0)",
+   "server_config": "site_index_path_for(\"en\") 기본값 = pages-repo/index.en.html (env 추가 0)",
+   "links": "report_hold.html 44행 https://paljagyeol.com/index.en.html (이미 일치)",
+   "paypal_return": "https://paljagyeol.com/done.html?paypal=1&lang=en (또는 기본값 그대로)"
+  }
+ ],
+ "alternative_B": {
+  "url": "https://paljagyeol.com/ja/ · https://paljagyeol.com/en/",
+  "extra_required": [
+   "www·pages-repo 에 ja/index.html · en/index.html (하위 폴더)",
+   "빌드 HTML 에 <base href=\"/\"> 삽입(또는 상대경로 절대화) — 상대 자산 img/·assets/·*.js 가 /ja/ 에서 404",
+   "env SITE_INDEX_PATH_JA/EN 추가 또는 pages-repo 에 index.ja.html 별도 보관",
+   "report_hold.html 44행 링크를 https://paljagyeol.com/{{ lang }}/ 로 수정",
+   "pdfgen file:// 로드에서 base href 영향 확인"
+  ],
+  "seo_gain": "/ja/ 주소가 더 짧고 언어별 하위 페이지(/ja/terms.html)로 확장하기 좋음"
+ }
+}

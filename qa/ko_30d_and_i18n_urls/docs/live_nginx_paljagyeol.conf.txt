@@ -1,0 +1,214 @@
+# 팔자결 — 정적 사이트 + /api·/report 백엔드 리버스 프록시 (HTTP 80)
+# HTTPS: certbot --nginx -d paljagyeol.com -d www.paljagyeol.com -d api.paljagyeol.com
+
+server {
+    server_name paljagyeol.com www.paljagyeol.com 49.247.211.241 _;
+
+    root /var/www/paljagyeol;
+    index index.html;
+    charset utf-8;
+    server_tokens off;
+    client_max_body_size 2m;
+
+    gzip on;
+    gzip_comp_level 5;
+    gzip_min_length 1024;
+    gzip_proxied any;
+    gzip_types text/plain text/css application/json application/javascript application/xml image/svg+xml;
+
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # 백엔드 API (Flask 127.0.0.1:8787)
+    # 래피드 웹훅: 쿼리 시크릿이 접근 로그에 남지 않게 access_log off (앱 로그는 마스킹)
+    location = /api/latpeed/webhook {
+        access_log off;
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+
+    location ^~ /api/ {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+
+    # 재열람 페이지 (/report/:token, /pdf, /screen)
+    location ^~ /report/ {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+
+    # 백엔드 정적 자산 (pj-checkout.js 등)
+    location ^~ /static/ {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # 헬스체크 (별칭 /health → /healthz)
+    location = /health {
+        proxy_pass http://127.0.0.1:8787/healthz;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+    }
+
+    location = /healthz {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # 익명 6단계 전환측정(/ev) — access.log 한 줄만 남기고 204 (손님 콘솔 404 제거)
+    location = /ev {
+        access_log /var/log/nginx/access.log;
+        add_header Cache-Control "no-store" always;
+        return 204;
+    }
+
+    # 숨김 파일 차단 (.git 등)
+    location ~ /\. {
+        deny all;
+    }
+
+    # 이미지·폰트·스크립트 캐시
+    location ~* \.(?:css|js|jpg|jpeg|png|gif|svg|webp|ico|woff2?)$ {
+        try_files $uri =404;
+        expires 7d;
+        add_header Cache-Control "public, max-age=604800";
+        add_header X-Content-Type-Options "nosniff" always;
+    }
+
+    # 동영상 파일 — 검색 제외
+    location ^~ /media/ {
+        try_files $uri =404;
+        add_header X-Robots-Tag "noindex" always;
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header X-Frame-Options "SAMEORIGIN" always;
+        add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    }
+
+    # 정적 사이트
+    location / {
+        try_files $uri $uri/ $uri.html =404;
+    }
+
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/paljagyeol.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/paljagyeol.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+
+# api.paljagyeol.com — 결제/리포트 백엔드 전체 리버스 프록시 (Flask 127.0.0.1:8787)
+server {
+    server_name api.paljagyeol.com;
+
+    server_tokens off;
+    client_max_body_size 2m;
+
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # 숨김 파일 차단
+    location ~ /\. {
+        deny all;
+    }
+
+    # 헬스체크 별칭 (/health → /healthz)
+    location = /health {
+        proxy_pass http://127.0.0.1:8787/healthz;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+    }
+
+    # 래피드 웹훅: 쿼리 시크릿이 접근 로그에 남지 않게 access_log off (앱 로그는 마스킹)
+    location = /api/latpeed/webhook {
+        access_log off;
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+
+    location / {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 60s;
+    }
+
+    listen [::]:443 ssl; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/paljagyeol.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/paljagyeol.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+
+server {
+    if ($host = www.paljagyeol.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    if ($host = paljagyeol.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name paljagyeol.com www.paljagyeol.com 49.247.211.241 _;
+    return 301 https://paljagyeol.com$request_uri;
+
+
+
+
+}
+server {
+    if ($host = api.paljagyeol.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    listen [::]:80;
+    server_name api.paljagyeol.com;
+    return 404; # managed by Certbot
+
+
+}

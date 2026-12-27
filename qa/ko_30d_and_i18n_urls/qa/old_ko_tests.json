@@ -1,0 +1,83 @@
+{
+ "note": "2026-12-23 checkout-server/tests 6개를 라이브 스냅샷(base)과 패치(out)에 각각 실행 — 라이브 원본에서도 같게 실패하는 낡은 테스트 구분",
+ "tests": {
+  "test_delay_alert": {
+   "live": {
+    "rc": 0,
+    "tail": "41/41 passed, 0 failed",
+    "err": "delay alert run: {'alertDelayHours': 1, 'due': 1, 'alerted': 1, 'tokens': ['tok-delay-0016-abcdefghijklmnop']}"
+   },
+   "patched": {
+    "rc": 0,
+    "tail": "41/41 passed, 0 failed",
+    "err": "delay alert run: {'alertDelayHours': 1, 'due': 1, 'alerted': 1, 'tokens': ['tok-delay-0016-abcdefghijklmnop']}"
+   },
+   "same_result": true
+  },
+  "test_draft_codes": {
+   "live": {
+    "rc": 1,
+    "tail": "  PASS 소문자·공백 번호 정규화 인식 → 200 — {'ok': True, 'productId': 'topic_9900', 'status': 'queued'}",
+    "err": "TypeError: can only concatenate str (not \"NoneType\") to str"
+   },
+   "patched": {
+    "rc": 1,
+    "tail": "  PASS 소문자·공백 번호 정규화 인식 → 200 — {'ok': True, 'productId': 'topic_9900', 'status': 'queued'}",
+    "err": "TypeError: can only concatenate str (not \"NoneType\") to str"
+   },
+   "same_result": true
+  },
+  "test_lookup_open": {
+   "live": {
+    "rc": 1,
+    "tail": "  PASS content_first_opened 이벤트는 여전히 1건",
+    "err": "TypeError: 'NoneType' object is not subscriptable"
+   },
+   "patched": {
+    "rc": 1,
+    "tail": "  PASS content_first_opened 이벤트는 여전히 1건",
+    "err": "TypeError: 'NoneType' object is not subscriptable"
+   },
+   "same_result": true
+  },
+  "test_refund_guard": {
+   "live": {
+    "rc": 1,
+    "tail": "== A. canRefund = paid · 열람 전 · 다운로드 전 ==",
+    "err": "KeyError: 'code'"
+   },
+   "patched": {
+    "rc": 1,
+    "tail": "== A. canRefund = paid · 열람 전 · 다운로드 전 ==",
+    "err": "KeyError: 'code'"
+   },
+   "same_result": true
+  },
+  "test_sensitive_consent": {
+   "live": {
+    "rc": 1,
+    "tail": "[14/15] fail=1",
+    "err": ""
+   },
+   "patched": {
+    "rc": 1,
+    "tail": "[14/15] fail=1",
+    "err": ""
+   },
+   "same_result": true
+  },
+  "test_operator_alert_discord": {
+   "live": {
+    "rc": 0,
+    "tail": "37/37 passed, 0 failed",
+    "err": "[operator-alert] {\"event\": \"operator_alert_test\", \"at\": \"2026-12-27T08:22:20+00:00\", \"message\": \"[테스트] 운영 알림 연결 확인 — 실제 주문 아님 (보류/실패 알림 연동 OK)\", \"orderToken\": n"
+   },
+   "patched": {
+    "rc": 0,
+    "tail": "37/37 passed, 0 failed",
+    "err": "[operator-alert] {\"event\": \"operator_alert_test\", \"at\": \"2026-12-27T08:22:21+00:00\", \"message\": \"[테스트] 운영 알림 연결 확인 — 실제 주문 아님 (보류/실패 알림 연동 OK)\", \"orderToken\": n"
+   },
+   "same_result": true
+  }
+ }
+}

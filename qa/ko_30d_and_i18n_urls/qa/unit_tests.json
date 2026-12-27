@@ -1,0 +1,327 @@
+{
+ "passed": 64,
+ "failed": 0,
+ "total": 64,
+ "results": [
+  {
+   "name": "A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 (snapshot_match_live True)",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 7 · 동일 20",
+   "ok": true,
+   "detail": "(27, 7, 20)"
+  },
+  {
+   "name": "A3 해외(JA/EN) 산출물 0 — i18n/ 폴더 · mail_i18n.py · cities.py 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 해외(JA/EN)·PayPal 키워드 0 (코드·템플릿 전체 grep)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A5 report·report_expired 에 ja/en 템플릿 분기 0 (순수 KO 템플릿)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A6 report.html 템플릿 = 112행 1줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터)",
+   "ok": true,
+   "detail": "[(112, '    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>', '    {% if retention_days > 0 %}다시 열어 보는 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>')]"
+  },
+  {
+   "name": "A7 report_expired.html 템플릿 = 21행 1줄만 (줄 수 동일)",
+   "ok": true,
+   "detail": "[(21, '  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>', '  <p>이 주문의 다시 보기 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>')]"
+  },
+  {
+   "name": "A8 screen.html 0바이트 동일(범위 밖) · 「결제일로부터」 2곳(264·409행) 그대로 남음 — 별도 메모",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A9 기준 코드 확인 — RETENTION_BASE_SQL COALESCE(first_delivered_at, paid_at, created_at) · retention_base_iso · app/delivery/library 각각 호출 · list_purgeable f-string SQL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A10 결제 기준 SLA 는 그대로 — list_sla_exceeded·list_delay_exceeded COALESCE(paid_at, created_at) 2곳 유지 · public_order paid_at 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A11 patch/checkout 7파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 190줄",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1 19종 중 바뀐 것 = report 8종 + expired_screen::expired (새 문구 9회) · 나머지 10종 0바이트 동일",
+   "ok": true,
+   "detail": "['expired_screen::expired', 'report::cancelled', 'report::expired', 'report::failed', 'report::opened', 'report::order', 'report::pending', 'report::refunded', 'report::screen_failed']"
+  },
+  {
+   "name": "B2 문구 되돌리면 19/19 0바이트 동일 (다른 변경 0)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B3 남은 「결제일로부터」 = screen::order 1곳뿐(screen.html 범위 밖) · report::*·expired_screen 에는 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B4 상태코드 라이브 = 패치 19/19 동일 (200/410/404/400)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "B5 라이브 렌더 내용 정상 — report::expired 「보관 기간이 지나」 · hold_review 「한 권씩」 · api_order paidAt/orderToken 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B6 report::order 에 「다시 열어 보는 링크는 처음 받은 날부터 <b>30일</b>」 · report::expired 에 「처음 받은 날부터 <b>30일</b>」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B7 2026-12-23 기존 KO 테스트 6개 — 라이브·패치 결과 6/6 동일 (delay_alert 41/41 · operator_alert_discord 37/37 PASS · 나머지 4개는 라이브 원본에서도 똑같이 실패 = 12/23 이후 코드 변경으로 낡은 테스트, 패치 영향 0)",
+   "ok": true,
+   "detail": "{'test_delay_alert': (0, 0), 'test_draft_codes': (1, 1), 'test_lookup_open': (1, 1), 'test_refund_guard': (1, 1), 'test_sensitive_consent': (1, 1), 'test_operator_alert_discord': (0, 0)}"
+  },
+  {
+   "name": "C0a 라이브 스키마 기존 DB 마이그레이션 — first_delivered_at 자동 추가 · 기존 행·값 보존 · 새 컬럼 NULL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C0b init_db 3회 호출 멱등(오류 0) · 테스트 DB 복귀 후 컬럼 존재 · 기존 행은 first_delivered_at NULL(paid_at 폴백)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1a [①] 결제 2일 전 · 발송 전 first_delivered_at NULL · 만료 아님(paid 2일)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1b [①] 발송 성공 → first_delivered_at = 지금(메일 나간 시각) · email_sent_at 과 같음 · paid_at(2일 전)과 다름",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, '2026-12-27T08:22:29+00:00', '2026-12-27T08:22:29+00:00', '2026-12-25T08:22:29+00:00')"
+  },
+  {
+   "name": "C1c [①] 결제 32일 전 · 발송일(29일 22시간 전) 기준 30일 전 → 만료 아님 (paid_at 만 보면 만료일 것)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1d [①] 재열람 /report/<token> 200 · /api/orders/<token> 200 (410 아님)",
+   "ok": true,
+   "detail": "(200, 200)"
+  },
+  {
+   "name": "C1e [①] 파기 대상 조회(list_purgeable)에 없음 · maintenance.purge_expired_orders(NOW) 가 파기하지 않음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1f [①] 발송 30일+1분 경과 → 만료 True · /report 410 · 파기 대상 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1g [①] maintenance 파기 실행 → tokens 포함 · purged_at · purge_reason=retention_expired · birth_json {} · /report 410",
+   "ok": true,
+   "detail": "('2026-12-27T08:22:29+00:00', 'retention_expired')"
+  },
+  {
+   "name": "C1h [①] 경계: 발송 29일 23시간 59분 → 아님 · 정확히 30일 → 만료(>=)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2a [②] 첫 발송 → first_delivered_at 기록 · email_attempts 1 · email_status sent",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, 1)"
+  },
+  {
+   "name": "C2b [②] 재발송 #1 — 실제 재발송(email_attempts 2 · email_sent_at 갱신 · sink +1)",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, 2, 1)"
+  },
+  {
+   "name": "C2c [②] 재발송해도 first_delivered_at = 처음 값 그대로 · 만료일(first+30일) 불변",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2d [②] 재발송 #2 + 재열람(GET report·screen) 후에도 first_delivered_at 불변 · email_attempts 3",
+   "ok": true,
+   "detail": "('2026-11-28T08:22:29+00:00', '2026-11-28T08:22:29+00:00')"
+  },
+  {
+   "name": "C2e [②] 재발송 후 만료 판정도 처음 받은 때 기준 — 지금 아님(29일)·NOW+2일 만료(31일)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2f [②] 재발송해도 지금 파기 대상 아님(list_purgeable 미포함)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[KO30-N3-OLD-31D-00001] 폴백(first=False · paid=True · created=True) → 만료 True · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "C3[KO30-N3-OLD-29D-00001] 폴백(first=False · paid=True · created=True) → 만료 False · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "C3[KO30-N3-CREATED-31-001] 폴백(first=False · paid=False · created=True) → 만료 True · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "C3[KO30-N3-CREATED-29-001] 폴백(first=False · paid=False · created=True) → 만료 False · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "C3[KO30-N3-FIRST-WIN-001] 폴백(first=True · paid=True · created=True) → 만료 False · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "C3[KO30-N3-FIRST-OLD-001] 폴백(first=True · paid=True · created=True) → 만료 True · 앱·배달·보관함·파기 일치",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "C3a [③] 옛 주문(first NULL · paid 31일) = 만료 · /report 410 · paid 29일 = 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3b [③] paid_at 도 없으면 created_at 폴백 (31일 → 만료 · 29일 → 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3c [③] first_delivered_at 이 있으면 paid_at 보다 우선 (paid 40일·처음 5일 → 아님 / paid 5일·처음 31일 → 만료)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C4 [③+파기] purge_expired_orders(NOW) — 만료 3건만 실제 파기 · paid 40일이라도 처음 5일은 보존(200)",
+   "ok": true,
+   "detail": "['KO30-N3-CREATED-31-001', 'KO30-N3-FIRST-OLD-001', 'KO30-N3-OLD-31D-00001']"
+  },
+  {
+   "name": "C5 mock backdate(daysAgo 10) → first_delivered_at·paid_at 함께 10일 전 이동(만료 테스트 호환)",
+   "ok": true,
+   "detail": "(200, 0.0, 0.0)"
+  },
+  {
+   "name": "C6a 발송 실패(not_configured) → first_delivered_at NULL 유지 · email_status not_configured",
+   "ok": true,
+   "detail": "({'sent': False, 'reason': 'not_configured'}, 'not_configured', None)"
+  },
+  {
+   "name": "C6b 키 등록 뒤 재발송 성공 → 그때가 first_delivered_at · email_sent_at 과 같음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 patch_manifest.json — 바뀐 7 · 동일 20 · 제거 0 · 추가 0 · DIFF 190줄 · changed 7파일 모두 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U1] nginx 사이트 server = root /var/www/paljagyeol · index index.html · location / try_files $uri $uri/ $uri.html =404",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U2] nginx에 /ja/·/en/·index.ja.html 전용 location 없음(0줄) — 1안 /index.ja.html 은 nginx 수정 0 으로 바로 서빙",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U3] nginx 정적 캐시 정규식은 css|js|jpg|jpeg|png|gif|svg|webp|ico|woff2? 7일 — .html 미포함(진입 HTML은 기본 ETag/Last-Modified 재검증)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U4] nginx ^~ /api/ · ^~ /report/ · ^~ /static/ 접두 프록시 — /jan/·/en/·/index.ja.html 과 충돌 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U5] 라이브 /var/www/paljagyeol 에 index.html 697f7486 · pages-repo/index.html 같은 md5 · ja/en 파일·폴더 아직 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U6] 라이브 /var/www/paljagyeol 에 done.html(환불 귀환)·robots.txt·sitemap.xml·terms/refund/privacy.html 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U7] 라이브 env SITE_INDEX_PATH=/opt/paljagyeol/pages-repo/index.html · SITE_INDEX_PATH_JA/EN 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U8] v6 config.py LANG_INDEX_FILE = {\"ja\":\"index.ja.html\",\"en\":\"index.en.html\"} · LANG_INDEX_ENV · site_index_path_for() → ja/en 기본값은 SITE_INDEX_PATH.parent/index.<lang>.html (env 없이도 동작)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U9] v6 report_hold.html 44행 해외 홈 버튼 = https://paljagyeol.com/index.{{ lang }}.html → /index.ja.html · /index.en.html 안이면 템플릿 수정 0 (ja/en 안이면 이 줄 수정 필요)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U10] JA/EN 첫 화면 빌드 = v3.2 (ja 3810854e · 1,114,529B / en c7d550a9 · 1,098,864B) — v6 build/ 와 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U11] JA/EN 빌드는 전부 상대경로(img/·assets/·reviews_section.js·mongsil_library.js·privacy/terms/refund.html · 루트절대 참조 0) → /ja/ 하위 폴더에 그대로 두면 자산 404 · 사이트 루트(/index.ja.html)면 수정 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U12] JA/EN 빌드 헤드가 아직 한국어 — <html lang=\"ko\"> · KO title/description · canonical https://paljagyeol.com/ · og:url KO · hreflang 0 → 공개 전 헤드 6곳 교체 필요(두 안 공통)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U13] PayPal return_url 기본값 = https://paljagyeol.com/done.html?paypal=1 (env PAYPAL_RETURN_URL) · done.html 루트 존재(458afbb4) → 언어 경로 구조와 무관 · 필요하면 &lang=ja|en 만 덧붙임",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U14] 라이브 sitemap.xml = KO 4 URL(/·terms·refund·privacy) · hreflang 없음 · robots.txt → sitemap.xml → 공개 시 /index.ja.html · /index.en.html + hreflang 3언어 추가 필요",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U15] 라이브 index.html 헤드 = <html lang=\"ko\"> · canonical https://paljagyeol.com/ · hreflang 0 → KO(head)에 hreflang 3줄 추가 필요",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "U[U16] 라이브 i18n/manifest.json 은 ko live · en·ja file null/status todo — 구 ?lang= 부트는 잠들어 있고 새 정적 파일과 충돌 없음(경로 i18n/ ≠ /ja/·/en/)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

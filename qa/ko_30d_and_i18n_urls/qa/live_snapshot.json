@@ -1,0 +1,160 @@
+{
+ "server_date": "2026-12-27 17:13:46 KST",
+ "checkout_files": [
+  "checkout/__init__.py",
+  "checkout/alerts.py",
+  "checkout/app.py",
+  "checkout/auto_library.py",
+  "checkout/config.py",
+  "checkout/db.py",
+  "checkout/delivery.py",
+  "checkout/kakao_auth.py",
+  "checkout/kakao_schema.py",
+  "checkout/latpeed.py",
+  "checkout/library_api.py",
+  "checkout/mailer.py",
+  "checkout/maintenance.py",
+  "checkout/pdfgen.py",
+  "checkout/portone.py",
+  "checkout/reviews_api.py",
+  "checkout/reviews_schema.sql",
+  "checkout/stats.py",
+  "checkout/templates/checkout_disabled.html",
+  "checkout/templates/newyear_report.html",
+  "checkout/templates/newyear_screen.html",
+  "checkout/templates/report.html",
+  "checkout/templates/report_404.html",
+  "checkout/templates/report_expired.html",
+  "checkout/templates/report_hold.html",
+  "checkout/templates/screen.html",
+  "checkout/worker.py"
+ ],
+ "checkout_md5": "c9ec797125d18ad3499b193cb5238db5  checkout/__init__.py\nd369bf4a5d1e9e42ec7d21c58c1c7499  checkout/alerts.py\n39418ff98272871d1be7f9305e7d488a  checkout/app.py\n4236b117c7a09a8ceba1a3d3c5741ad3  checkout/auto_library.py\n3aa16be5f5572fe116b4fea742b31550  checkout/config.py\nb3d9b8020f55f9be84c1907a31e73a25  checkout/db.py\ne2bef0ba3ae7c1e1e363657f6b2fb21b  checkout/delivery.py\n35a96003f47d403a8c71b72fde766db9  checkout/kakao_auth.py\nc71b53790da1f0d7fd09df593684b02d  checkout/kakao_schema.py\n2cb644359f4c58106505b9d7603610c6  checkout/latpeed.py\nba5fe64de5bddcce46afe01728e29d27  checkout/library_api.py\ncb30cd448d6d95d9e0fb3e611b293f86  checkout/mailer.py\n5f664836ea2d2ddce35251de52a44aa0  checkout/maintenance.py\n9b2fa0016e15a0e696c9cd501d424cf9  checkout/pdfgen.py\ndb2a162765197e0aa18882057fde0a22  checkout/portone.py\nba3203e19d59728051620e5c25ce091e  checkout/reviews_api.py\nedaee7f706cf86e456c02e5dea07834a  checkout/reviews_schema.sql\ne90516134da8e2ed338c54b8960532a1  checkout/stats.py\n3c1146e619c5668b692252f9ab5cfcb5  checkout/templates/checkout_disabled.html\n69ec115336cf93df1512c5b6eb363453  checkout/templates/newyear_report.html\n6f8e84149b9be47327f2d403e702273d  checkout/templates/newyear_screen.html\nde32cf2820ef693a24ecc43877c3cc1b  checkout/templates/report.html\n9f0e6bae20d391529a5173a8e01b47cd  checkout/templates/report_404.html\na49e925f000c16bf99dad235d31d93e9  checkout/templates/report_expired.html\n5f730caef4e4a1fe92ac93515449ec56  checkout/templates/report_hold.html\n54c794dd2357d208e87cbefd2d49faf0  checkout/templates/screen.html\ne9fcb3fc52e5e22cb6b9e4cda276de59  checkout/worker.py",
+ "snapshot_match_live": true,
+ "env_selected": "HOST=127.0.0.1\nPORT=8787\nPUBLIC_BASE_URL=https://api.paljagyeol.com\nSITE_INDEX_PATH=/opt/paljagyeol/pages-repo/index.html\nPORTONE_MODE=mock\nREPORT_RETENTION_DAYS=30\nMAINTENANCE_INTERVAL_SECONDS=3600\nSITE_ORIGIN=https://paljagyeol.com",
+ "env_site_index_ja_en": "(none)",
+ "live_grep_first_delivered_at": "",
+ "live_grep_gyeolje_wording": "/opt/paljagyeol/checkout-server/checkout/templates/report_expired.html:21:  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>\n/opt/paljagyeol/checkout-server/checkout/templates/report.html:112:    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>\n/opt/paljagyeol/checkout-server/checkout/templates/screen.html:264:      다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>\n/opt/paljagyeol/checkout-server/checkout/templates/screen.html:409:    다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>",
+ "live_grep_cheoeum_wording": "",
+ "live_nginx_site_conf_md5": "46774f29412dd38b21375a86764a829f  /etc/nginx/sites-available/paljagyeol",
+ "live_nginx_site_conf": "# 팔자결 — 정적 사이트 + /api·/report 백엔드 리버스 프록시 (HTTP 80)\n# HTTPS: certbot --nginx -d paljagyeol.com -d www.paljagyeol.com -d api.paljagyeol.com\n\nserver {\n    server_name paljagyeol.com www.paljagyeol.com 49.247.211.241 _;\n\n    root /var/www/paljagyeol;\n    index index.html;\n    charset utf-8;\n    server_tokens off;\n    client_max_body_size 2m;\n\n    gzip on;\n    gzip_comp_level 5;\n    gzip_min_length 1024;\n    gzip_proxied any;\n    gzip_types text/plain text/css application/json application/javascript application/xml image/svg+xml;\n\n    add_header X-Content-Type-Options \"nosniff\" always;\n    add_header X-Frame-Options \"SAMEORIGIN\" always;\n    add_header Referrer-Policy \"strict-origin-when-cross-origin\" always;\n\n    # 백엔드 API (Flask 127.0.0.1:8787)\n    # 래피드 웹훅: 쿼리 시크릿이 접근 로그에 남지 않게 access_log off (앱 로그는 마스킹)\n    location = /api/latpeed/webhook {\n        access_log off;\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n        proxy_read_timeout 60s;\n    }\n\n    location ^~ /api/ {\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n        proxy_read_timeout 60s;\n    }\n\n    # 재열람 페이지 (/report/:token, /pdf, /screen)\n    location ^~ /report/ {\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n        proxy_read_timeout 60s;\n    }\n\n    # 백엔드 정적 자산 (pj-checkout.js 등)\n    location ^~ /static/ {\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n    }\n\n    # 헬스체크 (별칭 /health → /healthz)\n    location = /health {\n        proxy_pass http://127.0.0.1:8787/healthz;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n    }\n\n    location = /healthz {\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n    }\n\n    # 익명 6단계 전환측정(/ev) — access.log 한 줄만 남기고 204 (손님 콘솔 404 제거)\n    location = /ev {\n        access_log /var/log/nginx/access.log;\n        add_header Cache-Control \"no-store\" always;\n        return 204;\n    }\n\n    # 숨김 파일 차단 (.git 등)\n    location ~ /\\. {\n        deny all;\n    }\n\n    # 이미지·폰트·스크립트 캐시\n    location ~* \\.(?:css|js|jpg|jpeg|png|gif|svg|webp|ico|woff2?)$ {\n        try_files $uri =404;\n        expires 7d;\n        add_header Cache-Control \"public, max-age=604800\";\n        add_header X-Content-Type-Options \"nosniff\" always;\n    }\n\n    # 동영상 파일 — 검색 제외\n    location ^~ /media/ {\n        try_files $uri =404;\n        add_header X-Robots-Tag \"noindex\" always;\n        add_header X-Content-Type-Options \"nosniff\" always;\n        add_header X-Frame-Options \"SAMEORIGIN\" always;\n        add_header Referrer-Policy \"strict-origin-when-cross-origin\" always;\n    }\n\n    # 정적 사이트\n    location / {\n        try_files $uri $uri/ $uri.html =404;\n    }\n\n    listen [::]:443 ssl ipv6only=on; # managed by Certbot\n    listen 443 ssl; # managed by Certbot\n    ssl_certificate /etc/letsencrypt/live/paljagyeol.com/fullchain.pem; # managed by Certbot\n    ssl_certificate_key /etc/letsencrypt/live/paljagyeol.com/privkey.pem; # managed by Certbot\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\n\n\n}\n\n# api.paljagyeol.com — 결제/리포트 백엔드 전체 리버스 프록시 (Flask 127.0.0.1:8787)\nserver {\n    server_name api.paljagyeol.com;\n\n    server_tokens off;\n    client_max_body_size 2m;\n\n    add_header X-Content-Type-Options \"nosniff\" always;\n    add_header X-Frame-Options \"SAMEORIGIN\" always;\n    add_header Referrer-Policy \"strict-origin-when-cross-origin\" always;\n\n    # 숨김 파일 차단\n    location ~ /\\. {\n        deny all;\n    }\n\n    # 헬스체크 별칭 (/health → /healthz)\n    location = /health {\n        proxy_pass http://127.0.0.1:8787/healthz;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n    }\n\n    # 래피드 웹훅: 쿼리 시크릿이 접근 로그에 남지 않게 access_log off (앱 로그는 마스킹)\n    location = /api/latpeed/webhook {\n        access_log off;\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n        proxy_read_timeout 60s;\n    }\n\n    location / {\n        proxy_pass http://127.0.0.1:8787;\n        proxy_http_version 1.1;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto $scheme;\n        proxy_read_timeout 60s;\n    }\n\n    listen [::]:443 ssl; # managed by Certbot\n    listen 443 ssl; # managed by Certbot\n    ssl_certificate /etc/letsencrypt/live/paljagyeol.com/fullchain.pem; # managed by Certbot\n    ssl_certificate_key /etc/letsencrypt/live/paljagyeol.com/privkey.pem; # managed by Certbot\n    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot\n    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot\n\n}\n\n\nserver {\n    if ($host = www.paljagyeol.com) {\n        return 301 https://$host$request_uri;\n    } # managed by Certbot\n\n\n    if ($host = paljagyeol.com) {\n        return 301 https://$host$request_uri;\n    } # managed by Certbot\n\n\n    listen 80 default_server;\n    listen [::]:80 default_server;\n    server_name paljagyeol.com www.paljagyeol.com 49.247.211.241 _;\n    return 301 https://paljagyeol.com$request_uri;\n\n\n\n\n}\nserver {\n    if ($host = api.paljagyeol.com) {\n        return 301 https://$host$request_uri;\n    } # managed by Certbot\n\n\n    listen 80;\n    listen [::]:80;\n    server_name api.paljagyeol.com;\n    return 404; # managed by Certbot\n\n\n}",
+ "live_site_root_listing": "total 1288\ndrwxr-xr-x 8 root www-data    4096 Dec 27 14:17 .\ndrwxr-xr-x 4 root root        4096 Dec 21 17:19 ..\ndrwxr-xr-x 2 root root        4096 Dec 25 21:37 agency-kit-202612\ndrwxr-xr-x 4 root www-data    4096 Dec 26 10:28 assets\n-rw-r--r-- 1 root root       20465 Dec 26 08:12 done.html\ndrwxr-xr-x 2 root www-data    4096 Dec 26 08:50 fonts\ndrwxr-xr-x 2 root www-data    4096 Dec 22 16:26 i18n\ndrwxr-xr-x 2 root www-data    4096 Dec 26 07:36 img\n-rw-r--r-- 1 root www-data 1097347 Dec 27 14:17 index.html\ndrwxr-xr-x 2 root www-data    4096 Dec 23 18:50 media\n-rw-r--r-- 1 root www-data   29972 Dec 26 10:28 mongsil_library.css\n-rw-r--r-- 1 root www-data   67334 Dec 27 00:16 mongsil_library.js\n-rw-r--r-- 1 root www-data    9294 Dec 26 20:43 privacy.html\n-rw-r--r-- 1 root www-data    4048 Dec 26 10:01 refund.html\n-rw-r--r-- 1 root www-data   12907 Dec 26 22:56 reviews_section.css\n-rw-r--r-- 1 root www-data   16311 Dec 26 20:54 reviews_section.js\n-rw-r--r-- 1 root www-data      67 Dec 19 04:05 robots.txt\n-rw-r--r-- 1 root www-data     322 Dec 19 04:05 sitemap.xml\n-rw-r--r-- 1 root www-data    5474 Dec 26 10:01 terms.html",
+ "live_pages_repo_listing": "total 1260\ndrwxr-xr-x  5 root paljagyeol    4096 Dec 27 14:17 .\ndrwxr-x--- 10 root paljagyeol    4096 Dec 27 14:17 ..\ndrwxr-xr-x  4 root paljagyeol    4096 Dec 26 10:28 assets\n-rw-r--r--  1 root root         20465 Dec 26 08:12 done.html\ndrwxr-xr-x  2 root paljagyeol    4096 Dec 26 08:50 fonts\ndrwxr-xr-x  2 root paljagyeol    4096 Dec 26 07:36 img\n-rw-r--r--  1 root root       1097347 Dec 27 14:17 index.html\n-rw-r--r--  1 root paljagyeol   29972 Dec 26 10:28 mongsil_library.css\n-rw-r--r--  1 root root         67334 Dec 27 00:16 mongsil_library.js\n-rw-r--r--  1 root www-data      9294 Dec 26 20:43 privacy.html\n-rw-r--r--  1 root www-data      4048 Dec 26 10:01 refund.html\n-rw-r--r--  1 root root         12907 Dec 26 22:56 reviews_section.css\n-rw-r--r--  1 root root         16311 Dec 26 20:54 reviews_section.js",
+ "live_site_index_md5": "697f748651d82f5e81fd44026f973b67  /var/www/paljagyeol/index.html\n697f748651d82f5e81fd44026f973b67  /opt/paljagyeol/pages-repo/index.html",
+ "live_site_has_ja_en_files": "ls: cannot access '/var/www/paljagyeol/ja': No such file or directory\nls: cannot access '/var/www/paljagyeol/en': No such file or directory\nls: cannot access '/var/www/paljagyeol/index.ja.html': No such file or directory\nls: cannot access '/var/www/paljagyeol/index.en.html': No such file or directory",
+ "live_robots_txt": "User-agent: *\nAllow: /\nSitemap: https://paljagyeol.com/sitemap.xml",
+ "live_sitemap_xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://paljagyeol.com/</loc></url><url><loc>https://paljagyeol.com/terms.html</loc></url><url><loc>https://paljagyeol.com/refund.html</loc></url><url><loc>https://paljagyeol.com/privacy.html</loc></url></urlset>",
+ "live_index_head": "<!DOCTYPE html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"google-site-verification\" content=\"QG5kCaONBfBMMb0osD9GOUs8pCGtEwJWjMCSPfIpOk0\" />\n<meta name=\"naver-site-verification\" content=\"ed583bfc8d483c45063fe647bdae18bfd3e5924d\" /><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"><title>팔자결, 그림으로 보는 사주의 결</title><meta name=\"description\" content=\"오늘의 운세는 무료, 2027년 내 운이 열리는 달은 언제?\"><link rel=\"canonical\" href=\"https://paljagyeol.com/\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:url\" content=\"https://paljagyeol.com/\"><meta property=\"og:title\" content=\"팔자결, 그림으로 보는 사주의 결\"><meta property=\"og:description\" content=\"오늘의 운세는 무료, 2027년 내 운이 열리는 달은 언제?\"><meta property=\"og:image\" content=\"https://paljagyeol.com/img/guide_cover.jpg\"><meta name=\"twitter:card\" content=\"summary_large_image\"><meta name=\"twitter:title\" content=\"팔자결, 그림으로 보는 사주의 결\"><meta name=\"twitter:description\" content=\"오늘의 운세는 무료, 2027년 내 운이 열리는 달은 언제?\"><meta name=\"twitter:image\" content=\"https://paljagyeol.com/img/guide_cover.jpg\">\n<meta name=\"theme-color\" content=\"#05070f\">\n<script id=\"pj-i18n-boot\">\n/* 팔자결 i18n 뼈대 (2026-12-20): ?lang=ko|en|ja — 기본 ko. ko는 현재 문안 그대로 동작하고,\n   en/ja 는 i18n/manifest.json 에 file 이 등록되면 i18n/<file> 을 PJ_I18N.dict 로 불러옵니다.\n   키 구조: i18n/schema.json / ko.json / en.template.json / ja.template.json */\n(function(){\n  var allow=['ko','en','ja'], lang='ko';\n  try{ var q=new URLSearchParams(location.search).get('lang'); if(q){q=q.toLowerCase(); if(allow.indexOf(q)>=0)lang=q;} }catch(e){}\n  var api={lang:lang,dir:'ltr',dict:null,ready:false,loading:false,source:null,\n    t:function(key,fallback){\n      try{\n        var d=api.dict;\n        if(d){ var p=String(key).split('.'), i=0, v=d; for(;i<p.length&&v!=null;i++)v=v[p[i]]; if(typeof v==='string'&&v!=='')return v; }\n      }catch(e){}\n      return fallback===undefined?key:fallback;\n    },\n    load:function(){",
+ "live_service": "active",
+ "snapshot": {
+  "checkout/__init__.py": {
+   "md5": "c9ec797125d18ad3499b193cb5238db5",
+   "bytes": 90
+  },
+  "checkout/alerts.py": {
+   "md5": "d369bf4a5d1e9e42ec7d21c58c1c7499",
+   "bytes": 6020
+  },
+  "checkout/app.py": {
+   "md5": "39418ff98272871d1be7f9305e7d488a",
+   "bytes": 78187
+  },
+  "checkout/auto_library.py": {
+   "md5": "4236b117c7a09a8ceba1a3d3c5741ad3",
+   "bytes": 7693
+  },
+  "checkout/config.py": {
+   "md5": "3aa16be5f5572fe116b4fea742b31550",
+   "bytes": 14662
+  },
+  "checkout/db.py": {
+   "md5": "b3d9b8020f55f9be84c1907a31e73a25",
+   "bytes": 38282
+  },
+  "checkout/delivery.py": {
+   "md5": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+   "bytes": 9280
+  },
+  "checkout/kakao_auth.py": {
+   "md5": "35a96003f47d403a8c71b72fde766db9",
+   "bytes": 39713
+  },
+  "checkout/kakao_schema.py": {
+   "md5": "c71b53790da1f0d7fd09df593684b02d",
+   "bytes": 7089
+  },
+  "checkout/latpeed.py": {
+   "md5": "2cb644359f4c58106505b9d7603610c6",
+   "bytes": 111739
+  },
+  "checkout/library_api.py": {
+   "md5": "ba5fe64de5bddcce46afe01728e29d27",
+   "bytes": 26558
+  },
+  "checkout/mailer.py": {
+   "md5": "cb30cd448d6d95d9e0fb3e611b293f86",
+   "bytes": 6453
+  },
+  "checkout/maintenance.py": {
+   "md5": "5f664836ea2d2ddce35251de52a44aa0",
+   "bytes": 15271
+  },
+  "checkout/pdfgen.py": {
+   "md5": "9b2fa0016e15a0e696c9cd501d424cf9",
+   "bytes": 79710
+  },
+  "checkout/portone.py": {
+   "md5": "db2a162765197e0aa18882057fde0a22",
+   "bytes": 10428
+  },
+  "checkout/reviews_api.py": {
+   "md5": "ba3203e19d59728051620e5c25ce091e",
+   "bytes": 21724
+  },
+  "checkout/reviews_schema.sql": {
+   "md5": "edaee7f706cf86e456c02e5dea07834a",
+   "bytes": 2944
+  },
+  "checkout/stats.py": {
+   "md5": "e90516134da8e2ed338c54b8960532a1",
+   "bytes": 3374
+  },
+  "checkout/templates/checkout_disabled.html": {
+   "md5": "3c1146e619c5668b692252f9ab5cfcb5",
+   "bytes": 1153
+  },
+  "checkout/templates/newyear_report.html": {
+   "md5": "69ec115336cf93df1512c5b6eb363453",
+   "bytes": 7436
+  },
+  "checkout/templates/newyear_screen.html": {
+   "md5": "6f8e84149b9be47327f2d403e702273d",
+   "bytes": 1529
+  },
+  "checkout/templates/report.html": {
+   "md5": "de32cf2820ef693a24ecc43877c3cc1b",
+   "bytes": 19626
+  },
+  "checkout/templates/report_404.html": {
+   "md5": "9f0e6bae20d391529a5173a8e01b47cd",
+   "bytes": 1209
+  },
+  "checkout/templates/report_expired.html": {
+   "md5": "a49e925f000c16bf99dad235d31d93e9",
+   "bytes": 1882
+  },
+  "checkout/templates/report_hold.html": {
+   "md5": "5f730caef4e4a1fe92ac93515449ec56",
+   "bytes": 2830
+  },
+  "checkout/templates/screen.html": {
+   "md5": "54c794dd2357d208e87cbefd2d49faf0",
+   "bytes": 34661
+  },
+  "checkout/worker.py": {
+   "md5": "e9fcb3fc52e5e22cb6b9e4cda276de59",
+   "bytes": 11487
+  }
+ },
+ "live_i18n_manifest": "{\n  \"default\": \"ko\",\n  \"updated\": \"2026-12-20\",\n  \"locales\": {\n    \"ko\": {\n      \"file\": \"ko.json\",\n      \"status\": \"live\"\n    },\n    \"en\": {\n      \"file\": null,\n      \"template\": \"en.template.json\",\n      \"status\": \"todo\"\n    },\n    \"ja\": {\n      \"file\": null,\n      \"template\": \"ja.template.json\",\n      \"status\": \"todo\"\n    }\n  },\n  \"loader\": \"index.html #pj-i18n-boot -> PJ_I18N.load() : locales[lang].file 이 있을 때만 fetch\",\n  \"note\": \"문장을 채운 뒤 en.template.json -> en.json 으로 저장하고 manifest.json 의 locales.en.file 을 'en.json' 으로 바꾸면 ?lang=en 에서 로드됩니다. (DOM 치환은 다음 단계 연결)\"\n}\n"
+}

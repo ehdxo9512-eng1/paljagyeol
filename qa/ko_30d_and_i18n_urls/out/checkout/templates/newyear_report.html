@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>팔자결 · 2027 신년 결</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #0b1026; color: #f3ead7; }
+  body { font-family: "Noto Sans CJK KR", "Noto Sans KR", "Pretendard", "Gothic A1", sans-serif; font-size: 10.2pt; line-height: 1.72; word-break: keep-all; overflow-wrap: break-word; }
+  h1, h2, h3, .serif { font-family: "Noto Serif CJK KR", "Noto Serif KR", "Gowun Batang", serif; }
+  .page { position: relative; width: 210mm; height: 296.8mm; overflow: hidden; padding: 17mm 16mm 15mm; background: radial-gradient(120% 80% at 80% 0%, #1b2654 0%, #0b1026 55%, #070a18 100%); page-break-after: always; display: flex; flex-direction: column; }
+  .page:last-child { page-break-after: auto; }
+  .page::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3mm; background: linear-gradient(90deg, #c9a24a, #f4d58a 45%, #8f6c25); }
+  .eyebrow { font-size: 9.5pt; letter-spacing: .14em; color: #e7c680; font-weight: 700; margin: 2mm 0 4mm; }
+  .eyebrow small { color: #a9b4d6; font-weight: 500; letter-spacing: 0; margin-left: 5mm; font-size: 9pt; }
+  h1.title { font-size: 25pt; line-height: 1.32; margin: 2mm 0 5mm; color: #fbf3de; font-weight: 800; }
+  .forline { display: inline-block; font-size: 10.5pt; color: #f2d38e; border: 1px solid rgba(231,198,128,.5); border-radius: 3mm; padding: 2mm 4mm; margin-bottom: 6mm; background: rgba(231,198,128,.08); }
+  .card { border: 1px solid rgba(231,198,128,.28); border-radius: 3.2mm; padding: 6mm 6mm 5mm; background: rgba(22,31,66,.72); margin-bottom: 4.5mm; }
+  .card h2 { font-size: 14.5pt; line-height: 1.45; margin: 0 0 3.5mm; color: #fbf3de; font-weight: 700; }
+  .card p { margin: 0 0 2.2mm; color: #e2e6f4; }
+  .care { display: inline-block; margin-top: 1.5mm !important; padding: 1.8mm 3.5mm; border-radius: 2mm; background: rgba(244,213,138,.12); border: 1px solid rgba(244,213,138,.4); color: #f7dc9e !important; font-weight: 700; font-size: 9.8pt; }
+  .best { border: 1px solid rgba(244,213,138,.65); border-radius: 3.2mm; padding: 6mm; background: linear-gradient(135deg, rgba(201,162,74,.22), rgba(22,31,66,.8)); margin-bottom: 4.5mm; }
+  .bestlb { display: inline-block; font-size: 9pt; letter-spacing: .08em; color: #f4d58a; font-weight: 700; margin-bottom: 2mm; }
+  .best b { display: block; font-family: "Noto Serif CJK KR", serif; font-size: 20pt; color: #fff6dc; line-height: 1.25; }
+  .best span { display: block; font-size: 9.6pt; color: #cfd7ee; margin-top: 1mm; }
+  .best p { margin: 3mm 0 0; font-size: 9.8pt; color: #e5e9f5; }
+  .notes { margin-top: auto; padding-top: 4mm; border-top: 1px solid rgba(169,180,214,.25); font-size: 8.6pt; color: #9fa9c8; }
+  .notes p { margin: 0 0 1.2mm; }
+  .brand { display: flex; justify-content: space-between; align-items: center; font-size: 8.5pt; color: #8d97b8; margin-top: 2mm; }
+  .brand b { font-family: "Noto Serif CJK KR", serif; font-size: 11pt; color: #e7c680; letter-spacing: .08em; }
+  .months h2 { font-size: 15pt; margin: 0 0 2mm; color: #fbf3de; }
+  .months .sub { font-size: 9.2pt; color: #a9b4d6; margin: 0 0 4mm; }
+  .row { border: 1px solid rgba(169,180,214,.22); border-radius: 2.6mm; padding: 3.3mm 4.5mm; margin-bottom: 3mm; background: rgba(18,26,56,.66); break-inside: avoid; }
+  .rowh { display: flex; align-items: baseline; gap: 3mm; margin-bottom: 1.1mm; }
+  .rowh b { font-family: "Noto Serif CJK KR", serif; font-size: 11.6pt; color: #fff3d4; }
+  .rowh .gz { font-size: 9pt; color: #c6cfe8; }
+  .rowh .tag { margin-left: auto; font-size: 8.4pt; color: #f4d58a; border: 1px solid rgba(244,213,138,.45); border-radius: 10mm; padding: 0.6mm 2.6mm; white-space: nowrap; }
+  .row p { margin: 0; font-size: 9.5pt; line-height: 1.7; color: #dfe4f3; }
+  .sumgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4mm; margin-top: 4mm; }
+  .sc { border: 1px solid rgba(169,180,214,.22); border-radius: 2.2mm; padding: 2.2mm 3mm; background: rgba(18,26,56,.55); }
+  .sc b { display: block; font-family: "Noto Serif CJK KR", serif; font-size: 10pt; color: #fff3d4; line-height: 1.3; }
+  .sc span { display: block; font-size: 8pt; color: #c6cfe8; margin-top: 0.6mm; line-height: 1.35; }
+  .sc.bestm { border-color: rgba(244,213,138,.65); background: rgba(201,162,74,.16); }
+  .sc.bestm span { color: #f4d58a; }
+  .foot { margin-top: auto; padding-top: 3mm; font-size: 8.2pt; color: #8d97b8; border-top: 1px solid rgba(169,180,214,.2); }
+</style>
+</head>
+<body>
+  <section class="page">
+    <div class="eyebrow">팔자결 · 2027 신년 결 <small>{{ d.sub }}</small></div>
+    <h1 class="title">{% if name %}{{ name }}님의<br>2027년 정미(丁未)년, 한 해 결{% else %}{{ d.title }}{% endif %}</h1>
+    <div class="forline">{{ d.forline }}</div>
+
+    <div class="card">
+      <h2>{{ d.oh3 }}</h2>
+      <p>{{ d.body }}</p>
+      <p class="care">{{ d.care }}</p>
+    </div>
+
+    <div class="best">
+      <span class="bestlb">{{ d.bestlb }}</span>
+      <b>{{ d.bestb }}</b>
+      <span>{{ d.bests }}</span>
+      <p>{{ d.why }}</p>
+    </div>
+
+    <div class="card">
+      <h2>이 PDF 보는 법</h2>
+      <p>한 해의 큰 결은 위 총평에, 달마다의 흐름은 다음 장 열두 달에 담았어요. 비교적 밝게 잡히는 달을 중심에 두고, 나머지 달은 힘의 세기에 따라 “힘이 붙는 달 · 이어 가기 좋은 달 · 잠시 지키는 달 · 쉬어 가는 달”로 나눠 적었어요. 점수나 확률이 아니라 흐름의 근거를 함께 읽어 주세요.</p>
+    </div>
+
+    <div class="notes">
+      <p>{{ d.note }}</p>
+      <p>{{ d.disc }}</p>
+      <div class="brand"><span>주문번호 {{ payment_id }}</span><b>팔자결</b></div>
+    </div>
+  </section>
+
+  <section class="page months">
+    <div class="eyebrow">팔자결 · 2027 신년 결 <small>열두 달 전체</small></div>
+    <h2>2027년 열두 달 — 나머지 열한 달</h2>
+    <p class="sub">비교적 밝게 잡히는 달을 뺀 나머지 달마다의 흐름과 근거예요. 달의 경계는 절입(입춘 무렵 시작) 기준이에요.</p>
+    {% for r in d.rows[:7] %}
+    <div class="row">
+      <div class="rowh"><b>{{ r.h }}</b><span class="gz">{{ r.gz }}</span>{% if r.tag %}<span class="tag">{{ r.tag }}</span>{% endif %}</div>
+      <p>{{ r.p }}</p>
+    </div>
+    {% endfor %}
+    <div class="foot">방향을 살피는 참고용 이야기이며, 풀이 글은 AI로 작성했어요. · 팔자결</div>
+  </section>
+
+  {% if d.rows[7:] %}
+  <section class="page months">
+    <div class="eyebrow">팔자결 · 2027 신년 결 <small>열두 달 전체</small></div>
+    <h2>2027년 열두 달 — 이어서</h2>
+    {% for r in d.rows[7:] %}
+    <div class="row">
+      <div class="rowh"><b>{{ r.h }}</b><span class="gz">{{ r.gz }}</span>{% if r.tag %}<span class="tag">{{ r.tag }}</span>{% endif %}</div>
+      <p>{{ r.p }}</p>
+    </div>
+    {% endfor %}
+    <div class="sumgrid">
+      {% for s in summary %}
+      <div class="sc {% if loop.first %}bestm{% endif %}"><b>{{ s.h }}</b><span>{{ s.tag }}</span></div>
+      {% endfor %}
+    </div>
+    <div class="foot">방향을 살피는 참고용 이야기이며, 풀이 글은 AI로 작성했어요. 건강·법·돈에 관한 결정은 꼭 전문가와 상의해 주세요. · 팔자결</div>
+  </section>
+  {% endif %}
+</body>
+</html>

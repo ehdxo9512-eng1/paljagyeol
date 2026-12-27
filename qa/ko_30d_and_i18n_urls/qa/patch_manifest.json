@@ -1,0 +1,112 @@
+{
+ "work": "/workspace/work/paljagyeol/ko-30d-split-2026-12-27",
+ "base": "ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치)",
+ "out": "ko-30d-split-2026-12-27/out/checkout",
+ "changed_count": 7,
+ "same_count": 20,
+ "removed_count": 0,
+ "added_count": 0,
+ "changed": {
+  "app.py": {
+   "live": {
+    "md5": "39418ff98272871d1be7f9305e7d488a",
+    "bytes": 78187
+   },
+   "patched": {
+    "md5": "02bec1ae0fc5247ae0ceaa7fda9a643c",
+    "bytes": 78724
+   },
+   "state": "modified"
+  },
+  "db.py": {
+   "live": {
+    "md5": "b3d9b8020f55f9be84c1907a31e73a25",
+    "bytes": 38282
+   },
+   "patched": {
+    "md5": "40b4f8c6fa3b0f4b84985b9c1fe2fccb",
+    "bytes": 39877
+   },
+   "state": "modified"
+  },
+  "delivery.py": {
+   "live": {
+    "md5": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+    "bytes": 9280
+   },
+   "patched": {
+    "md5": "36f8ffca738acaf914d14b1934bbc053",
+    "bytes": 9438
+   },
+   "state": "modified"
+  },
+  "library_api.py": {
+   "live": {
+    "md5": "ba5fe64de5bddcce46afe01728e29d27",
+    "bytes": 26558
+   },
+   "patched": {
+    "md5": "c7da7b8267523edf83726f645a468372",
+    "bytes": 26658
+   },
+   "state": "modified"
+  },
+  "maintenance.py": {
+   "live": {
+    "md5": "5f664836ea2d2ddce35251de52a44aa0",
+    "bytes": 15271
+   },
+   "patched": {
+    "md5": "76a89c2811fa7113a0b1bb4cb571be59",
+    "bytes": 15772
+   },
+   "state": "modified"
+  },
+  "templates/report.html": {
+   "live": {
+    "md5": "de32cf2820ef693a24ecc43877c3cc1b",
+    "bytes": 19626
+   },
+   "patched": {
+    "md5": "fd7e04989085d3891a7e94bc59f308f0",
+    "bytes": 19631
+   },
+   "state": "modified"
+  },
+  "templates/report_expired.html": {
+   "live": {
+    "md5": "a49e925f000c16bf99dad235d31d93e9",
+    "bytes": 1882
+   },
+   "patched": {
+    "md5": "5334eb11f219d7e058529e4db47652e8",
+    "bytes": 1887
+   },
+   "state": "modified"
+  }
+ },
+ "same_files": [
+  "__init__.py",
+  "alerts.py",
+  "auto_library.py",
+  "config.py",
+  "kakao_auth.py",
+  "kakao_schema.py",
+  "latpeed.py",
+  "mailer.py",
+  "pdfgen.py",
+  "portone.py",
+  "reviews_api.py",
+  "reviews_schema.sql",
+  "stats.py",
+  "templates/checkout_disabled.html",
+  "templates/newyear_report.html",
+  "templates/newyear_screen.html",
+  "templates/report_404.html",
+  "templates/report_hold.html",
+  "templates/screen.html",
+  "worker.py"
+ ],
+ "diff_lines": 190,
+ "diff_md5": "8fc73caa799e5b424d4096584a0c3c5b"
+}

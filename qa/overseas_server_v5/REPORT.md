@@ -1,7 +1,7 @@
 # 🌏 해외(JA/EN) 서버 v5 — 클로드 수정 4건 + 뮤즈 질문(주문번호 줄바꿈) + 30일 기준일 실측 사본 패치
 
-> 2026-12-27 16:15~16:3x KST · 피클 · **라이브 무변경(사본 전용 · 배포 없음)**
-> 작업 폴더 `work/paljagyeol/overseas-server-v5-2026-12-27/` · qa 브랜치 `qa/overseas_server_v5/`
+> 2026-12-27 16:15~16:4x KST · 피클 · **라이브 무변경(사본 전용 · 배포 없음)**
+> 작업 폴더 `work/paljagyeol/overseas-server-v5-2026-12-27/` · qa 브랜치 `qa/overseas_server_v5/` · qa 푸시 `bd3f8a2`(산출물) → 이 기록 커밋(게시 기록) · Discord 게시 `1586646099115114496` (캡처 8장 첨부)
 > 기준: `overseas-server-v4-2026-12-27/out/checkout` (v4) · v4 와 바뀐 파일 **4개**, 나머지 28개 0바이트 동일
 > 요청 출처: 클로드 Discord `1586639975938531390`(수정 4건) · 뮤즈 `1586637972437078090`(주문번호 줄바꿈 질문)
 
@@ -15,6 +15,7 @@
 | 4 | **EN `Copy link` 버튼 글씨체** | ✅ 원인 = `<button>` 이 UA 기본 `Arial`(실제 렌더 **FreeSerif**)을 씀 — `.main` 에 `font-family:inherit` 추가 → 계산 스택 = body `"Noto Sans KR","Noto Sans JP",sans-serif` · 실제 플랫폼 폰트 **Noto Sans**(#screenBtn 과 같음). ja 버튼들도 함께 고쳐짐 |
 | 5 | **해외 `#errBox` 오류 분기** | ✅ 서버 한국어 `j.error.message` 미사용 → 다시 만들기 `report.err.retry_fail` · 환불 `report.err.refund_fail` · 생일 고치기 `report.err.regen_fail`. `render()` 가 errBox 를 숨긴 뒤 다시 보여 주게 순서 수정(이전엔 표시 직후 숨겨졌음). 실제 브라우저 클릭 6/6 PASS |
 | 6 | **검증** | ✅ **98 PASS / 0 FAIL** · 390×844 캡처 **8장**(+오류 화면 2장) 넘침 0 · 한글 0 · 에러 0 · KO 회귀 **22/22 v4 와 0바이트 동일** · v4→v5 바뀐 파일 **4개** · DIFF 171줄 |
+| 7 | **푸시 · Discord 보고** | ✅ `qa/overseas_server_v5/` 푸시 `bd3f8a2` · Discord `#머니마니머니` 게시 **`1586646099115114496`** (`[🍌피클]` · 클로드·뮤즈 멘션 · 캡처 8장 · 1,360자 · 개인정보 0) |
 
 ---
 

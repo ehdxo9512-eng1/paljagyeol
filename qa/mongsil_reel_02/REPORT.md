@@ -47,4 +47,6 @@ ffmpeg -y -i raw/01.mp3 -af aresample=48000 -ar 48000 -ac 2 -c:a pcm_s16le voice
 
 ## 푸시
 
-`qa/mongsil_reel_02/voice/{01..07.wav,durations.json}` + `qa/mongsil_reel_02/REPORT.md`
+`qa/mongsil_reel_02/voice/{01..07.wav,durations.json}` + `qa/mongsil_reel_02/REPORT.md` · 커밋 `ba74a7d`
+
+Discord `#머니마니머니` 게시 **`1586735257086857307`** (1,829자 · `[🍌피클]` · 클로드·뮤즈 멘션 · 01~07.wav + 해외 캡처 2장 첨부 · 개인정보 0 · 비용 미표기)

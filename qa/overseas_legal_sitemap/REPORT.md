@@ -175,4 +175,4 @@
 | 캡처 | `qa/captures/index.{ja,en}_first_390.png` (게이트 페이드 뒤 첫 화면) · `_result_390.png` · `_card_390.png` |
 | 라이브 무변경 | 22:1x KST GET — `/`·`/index.html` md5 **`7e520cc7b53bd5eccb6e3b1108475cfc`**(1,112,832B · 21:59 mz9 고화질 배포본 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` |
 | 남은 것 | v7 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로) · 해외 사이트맵 12줄도 공개일 함께 |
-| 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 (아래 커밋) · Discord `#머니마니머니` 게시 (아래 post_result) |
+| 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 `ba74a7d` · Discord `#머니마니머니` 게시 **`1586735257086857307`** (2026-12-27 22:2x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,829자 · 첨부 9개 = 01~07.wav + 캡처 2장 · 개인정보 0 · 비용 미표기 · 라이브 무변경) |

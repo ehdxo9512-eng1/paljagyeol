@@ -2,8 +2,8 @@
  "work": "/workspace/work/paljagyeol/ko-30d-split-2026-12-27",
  "base": "ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치)",
  "out": "ko-30d-split-2026-12-27/out/checkout",
- "changed_count": 7,
- "same_count": 20,
+ "changed_count": 8,
+ "same_count": 19,
  "removed_count": 0,
  "added_count": 0,
  "changed": {
@@ -83,6 +83,17 @@
     "bytes": 1887
    },
    "state": "modified"
+  },
+  "templates/screen.html": {
+   "live": {
+    "md5": "54c794dd2357d208e87cbefd2d49faf0",
+    "bytes": 34661
+   },
+   "patched": {
+    "md5": "2751a2b59523b638a4b694cfcd6f21d5",
+    "bytes": 34671
+   },
+   "state": "modified"
   }
  },
  "same_files": [
@@ -104,9 +115,8 @@
   "templates/newyear_screen.html",
   "templates/report_404.html",
   "templates/report_hold.html",
-  "templates/screen.html",
   "worker.py"
  ],
- "diff_lines": 190,
- "diff_md5": "8fc73caa799e5b424d4096584a0c3c5b"
+ "diff_lines": 210,
+ "diff_md5": "393e7a979a43f5370b6983bd3e30a70e"
 }

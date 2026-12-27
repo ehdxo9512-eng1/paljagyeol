@@ -3,24 +3,25 @@
 > 2026-12-27 17:1x~17:3x KST · 피클 · **라이브 무변경(사본 전용 · 배포 없음)**
 > 작업 폴더 `work/paljagyeol/ko-30d-split-2026-12-27/` · qa 브랜치 `qa/ko_30d_and_i18n_urls/` · Discord 게시 **`1586660943549567027`** (`discord/post_result.json`)
 > 기준: **iwinv 라이브 KO 서버 읽기 전용 스냅샷 2026-12-27 17:13:46 KST** (`/opt/paljagyeol/checkout-server/checkout` 27파일 · md5 라이브 일치 · 17:21:35 KST 재확인도 27/27 동일) — v6(해외 JA/EN 사본)은 기준으로 쓰지 않았다.
+> **18:4x 갱신**: 클로드 요청(`1586678637262938242`)으로 `templates/screen.html` **264·409행 2줄 추가** → **§6** (64 PASS / 0 FAIL · 바뀐 8파일 · DIFF 210줄)
 > 요청: 클로드 Discord `1586653840164261962` 「한국어 서버에도 30일 고친 것이 필요하니, 한국 것만 따로 떼어 낼 수 있는지 봐 주세요 · 피클은 일본어, 영어 첫 화면이 들어갈 주소를 정해서 사본으로 주세요」 · 뮤즈 `1586655246061666412` 「한국어 30일 수정만 분리 가능한지 확인 부탁」
 
 ## 한눈에
 
 | # | 항목 | 결과 |
 |---|---|---|
-| 1 | **한국어 서버 전용 30일 분리 가능?** | ✅ **가능** — 라이브 KO 코드 27파일 중 **7파일만** 수정(나머지 20파일 0바이트 동일 · 추가·제거 0 · DIFF 190줄). 해외(JA/EN)·PayPal·i18n 코드 **0** — v6 사본에서 떼어낸 것이 아니라 **라이브 KO 파일에 30일 로직만 직접 포팅** |
+| 1 | **한국어 서버 전용 30일 분리 가능?** | ✅ **가능** — 라이브 KO 코드 27파일 중 **8파일만** 수정(나머지 19파일 0바이트 동일 · 추가·제거 0 · DIFF 210줄). 해외(JA/EN)·PayPal·i18n 코드 **0** — v6 사본에서 떼어낸 것이 아니라 **라이브 KO 파일에 30일 로직만 직접 포팅** |
 | 2 | **30일 기준** | ✅ `orders.first_delivered_at`(메일이 **처음** 나간 시각 · `complete_email` COALESCE **최초 1회만**) · 옛 주문 NULL → `paid_at` → `created_at` 폴백 · `app.is_expired` · `delivery._expired` · `library_api._order_open_state` · `db.list_purgeable` · `maintenance.purge_expired_orders` 모두 같은 `COALESCE(first_delivered_at, paid_at, created_at)` |
-| 3 | **KO 문구 2곳** | ✅ `templates/report.html` **112행** · `templates/report_expired.html` **21행** 「결제일로부터」→「처음 받은 날부터」 각 **1줄만**. `templates/screen.html` **264·409행 2곳은 손대지 않음**(범위 밖 — 별도 메모) |
-| 4 | **검증** | ✅ **64 PASS / 0 FAIL** (`qa/unit_tests.json`) — 30일 신규 29(C) · 분리 11(A) · KO 회귀 7(B) · 패치 1(H) · URL 16(U) · ① 지연 발송 ② 재발송 불변 ③ 옛 주문 폴백 · 마이그레이션 멱등 · KO 렌더 19종 문구 되돌리면 19/19 0바이트 동일 · 기존 KO 테스트(12-23) 라이브·패치 결과 6/6 동일 |
-| 5 | **마이그레이션·롤백** | ✅ `ALTER TABLE orders ADD COLUMN first_delivered_at TEXT`(nullable · 자동·멱등) — 기존 행·값 불변. 롤백 = 7파일 복원만(구 코드는 새 컬럼 무시 · 데이터 변환 0) |
+| 3 | **KO 문구 4곳** | ✅ `templates/report.html` **112행** · `templates/report_expired.html` **21행** · **`templates/screen.html` 264·409행**(18:4x 추가) 「결제일로부터」→「처음 받은 날부터」 — 각 1줄씩만 |
+| 4 | **검증** | ✅ **64 PASS / 0 FAIL** (`qa/unit_tests.json`) — 30일 신규 29(C) · 분리 11(A) · KO 회귀 7(B) · 패치 1(H) · URL 16(U) · ① 지연 발송 ② 재발송 불변 ③ 옛 주문 폴백 · 마이그레이션 멱등 · KO 렌더 19종 중 바뀐 10종(report 8 · screen::order · expired_screen) 문구 되돌리면 19/19 0바이트 동일 · 남은 「결제일로부터」 0 · 기존 KO 테스트(12-23) 라이브·패치 결과 6/6 동일 |
+| 5 | **마이그레이션·롤백** | ✅ `ALTER TABLE orders ADD COLUMN first_delivered_at TEXT`(nullable · 자동·멱등) — 기존 행·값 불변. 롤백 = 8파일 복원만(구 코드는 새 컬럼 무시 · 데이터 변환 0) |
 | 6 | **해외(JA/EN) 첫 화면 URL 1안** | ✅ **`/index.ja.html` · `/index.en.html`** (사이트 루트) — nginx 수정 0 · env 0 · `config.LANG_INDEX_FILE` 기본값과 일치 · v6 `report_hold.html` 44행 링크 이미 일치 · PayPal return URL 구조 무관 · html 캐시 동일. `/ja/`·`/en/` 는 2안(상대경로 자산 404 → base href·env·템플릿 수정 필요) |
 | 7 | **공개 전 필수(두 안 공통)** | ⚠️ JA/EN v3.2 빌드 헤드가 아직 KO — `<html lang="ko">` · KO title/description · canonical `https://paljagyeol.com/` · og:url KO · hreflang 0 · 공유 문구 KO 1곳 → 헤드 6곳 + hreflang 3줄 + sitemap 교체 필요(문안 클로드 감수) |
 | 8 | **푸시 · Discord** | ✅ `qa/ko_30d_and_i18n_urls/` 푸시 · Discord `#머니마니머니` 게시 **`1586660943549567027`** (2026-12-27 17:24:07 KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,558자 · 개인정보 0 · 라이브 무변경 명시) |
 
 ---
 
-## 1. 분리 결과 — 라이브 → 패치 (바뀐 7파일 · v6 와 무관)
+## 1. 분리 결과 — 라이브 → 패치 (바뀐 8파일 · v6 와 무관)
 
 **왜 v6 사본을 그대로 못 쓰는가**: v6 `out/checkout` 의 `app.py`·`db.py`·`delivery.py`·`templates/report.html`·`report_expired.html` 에는 해외 v1~v5 의 `lang`·`hold_reason`·`site_index_path_for`·ja/en 템플릿 분기·`i18n/` 가 섞여 있다. 라이브 KO 와 파일이 다르다(app 78,187B vs v6 87,266B · report.html 327줄 vs v6 636줄). 그래서 **17:13 KST 라이브 스냅샷(`base/live/checkout/` 27파일)에 30일 로직만** 포팅했다.
 
@@ -33,14 +34,16 @@
 | `maintenance.py` | `5f664836` → `76a89c28` | 15,271 → 15,772 | docstring·파기 주석에 기준 명시(파기 조회는 `db.list_purgeable` 그대로) |
 | `templates/report.html` | `de32cf28` → `fd7e0498` | 19,626 → 19,631 | **112행 1줄만** — 다시 열어 보는 링크는 **처음 받은 날부터** |
 | `templates/report_expired.html` | `a49e925f` → `5334eb11` | 1,882 → 1,887 | **21행 1줄만** — 처음 받은 날부터 |
+| `templates/screen.html` | `54c794dd` → `2751a2b5` | 34,661 → 34,671 | **264행·409행 2줄만**(18:4x 추가) — 처음 받은 날부터 |
 
 - **그대로 둔 것(결제 기준이 맞는 곳)**: 결제 후 24시간 자동환불 SLA(`app.py` 358 `paid_at`) · `db.list_sla_exceeded`(701행)·`db.list_delay_exceeded`(722행) `COALESCE(paid_at, created_at)` — "결제 후 SLA" 지지 보관 기간 아니다. `public_order` 응답 키 변화 0.
 - `i18n/` 폴더 · `mail_i18n.py` · `cities.py` · `paypal` · `LANG_INDEX_FILE` · `site_index_path_for` · `hold_reason` · ja/en 템플릿 분기 = **0건** (A3~A5 자동 grep).
-- `patch/DIFF_vs_live.patch` **190줄** (md5 `8fc73caa799e5b424d4096584a0c3c5b`) · `patch/checkout/` 7파일 사본 · `qa/patch_manifest.json`(바뀐 7 · 동일 20 · 제거 0 · 추가 0).
+- `patch/DIFF_vs_live.patch` **210줄** (md5 `393e7a979a43f5370b6983bd3e30a70e`) · `patch/checkout/` 8파일 사본 · `qa/patch_manifest.json`(바뀐 8 · 동일 19 · 제거 0 · 추가 0).
 
-### 1-a. 범위 밖 메모 — `templates/screen.html` 2곳
-- 라이브 `screen.html` **264행**(v18wrap 분기) · **409행**(일반 분기) `다시 열어 보는 링크는 결제일로부터 …` **2곳 그대로 남아 있다**(0바이트 동일 · KO 렌더 `screen::order` 에서 1곳 보임).
-- 클로드가 지정한 2곳(`report.html`·`report_expired.html`)이 아니라서 손대지 않았다. 이제 서버 기준이 "처음 받은 날"이 됐으니 990 화면 페이지도 같이 바꿀지 클로드·형준님 결정 필요.
+### 1-a. `templates/screen.html` 2곳 — 18:4x 클로드 요청으로 반영 완료
+- 라이브 `screen.html` **264행**(v18wrap 분기) · **409행**(일반 분기) 의 `다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요.` → **`처음 받은 날부터`** 로 2줄만 교체(줄 수 431 동일 · 나머지 429줄 0바이트 동일 · `결제일로부터` 0 · `처음 받은 날부터` 2).
+- 클로드 요청: 「한국 30일 사본에 `screen.html` 264행과 409행도 「처음 받은 날부터」로 같이 고쳐 주세요. 메일과 화면 말이 다르면 손님이 헷갈려요」 (Discord `1586678637262938242` 2026-12-27 18:34:26 KST).
+- KO 렌더 `screen::order` 에서 `다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요.` 확인 · 전체 19종 렌더 중 「결제일로부터」 **0**.
 
 ### 1-b. 메일 본문 문구
 - `delivery.py` 메일 문구 `다시 보기 링크는 오늘부터 {days}일 동안 열려 있어요` — 발송 당일 메일에 오는 글이라 '처음 받은 날 = 오늘'과 일치. 그대로 둠(v6 도 동일 판단).
@@ -48,13 +51,13 @@
 ## 2. 검증 — **64 PASS / 0 FAIL** (`scripts/test_ko_30d_split.py` → `qa/unit_tests.json`)
 
 ### A. 분리 검증 (11)
-- A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 · A2 파일 목록 동일(추가·제거 0 · 바뀐 7 · 동일 20) · A3 해외 산출물 0(i18n/·mail_i18n.py·cities.py 없음) · A4 해외·PayPal 키워드 grep 0 · A5 ja/en 템플릿 분기 0
-- A6 `report.html` = 112행 1줄만(줄 수 동일) · A7 `report_expired.html` = 21행 1줄만 · A8 `screen.html` 0바이트 동일 + 「결제일로부터」 264·409행 2곳 남음
-- A9 기준 코드(COALESCE SQL · retention_base_iso · app/delivery/library 3곳 호출 · list_purgeable f-string) · A10 SLA `COALESCE(paid_at, created_at)` 2곳 유지 · A11 patch 사본 = out 0바이트 동일 · DIFF 190줄
+- A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 · A2 파일 목록 동일(추가·제거 0 · 바뀐 8 · 동일 19) · A3 해외 산출물 0(i18n/·mail_i18n.py·cities.py 없음) · A4 해외·PayPal 키워드 grep 0 · A5 ja/en 템플릿 분기 0
+- A6 `report.html` = 112행 1줄만(줄 수 동일) · A7 `report_expired.html` = 21행 1줄만 · A8 `screen.html` = 264·409행 2줄만(줄 수 431 동일 · 나머지 429줄 0바이트 동일)
+- A9 기준 코드(COALESCE SQL · retention_base_iso · app/delivery/library 3곳 호출 · list_purgeable f-string) · A10 SLA `COALESCE(paid_at, created_at)` 2곳 유지 · A11 patch 사본 = out 0바이트 동일 · DIFF 210줄
 
 ### B. 기존 KO 회귀 (7) — `scripts/render_ko_split.py live|patched` → `qa/renders/`
 - 라이브(base/live) vs 패치(out)에 같은 가상 주문 시드(`ko_order_seed.json` · 2026-12-27 08:30Z 고정 시각)로 **KO 렌더 19종**: `report::` 9종(order·expired·refunded·pending·failed·cancelled·hold_review·screen_failed·opened) + `api_order`·`api_expired`·`api_screen_expired`·`api_screen_refunded`·`api_lookup_expired`·`404`·`404_handler`·`screen::order`·`expired_screen::expired`·`refunded_screen::refunded`
-- **B1** 바뀐 것 = report 8종 + `expired_screen::expired` (새 문구 9회) · **B2** 「처음 받은 날부터」→「결제일로부터」 되돌리면 **19/19 0바이트 동일** · **B3** 남은 「결제일로부터」 = `screen::order` 1곳뿐 · **B4** 상태코드 19/19 동일(200/410/404/400) · **B5·B6** 렌더 내용 확인(`다시 열어 보는 링크는 처음 받은 날부터 <b>30일</b>…`)
+- **B1** 바뀐 것 = report 8종 + `screen::order` + `expired_screen::expired` (새 문구 10회) · 나머지 9종 0바이트 동일 · **B2** 「처음 받은 날부터」→「결제일로부터」 되돌리면 **19/19 0바이트 동일** · **B3** 남은 「결제일로부터」 **0** · **B4** 상태코드 19/19 동일(200/410/404/400) · **B5·B6** 렌더 내용 확인(`report::order`·`report::expired` `<b>30일</b>` · `screen::order` `처음 받은 날부터 30일 동안 열려요`)
 - **B7 기존 KO 테스트**(2026-12-23 `checkout-server/tests` 6개를 라이브 스냅샷·패치에 각각 실행 · `qa/old_ko_tests.json`): `test_delay_alert` **41/41 PASS** · `test_operator_alert_discord` **37/37 PASS** · 나머지 4개(draft_codes·lookup_open·refund_guard·sensitive_consent)는 **라이브 원본에서도 똑같이 실패** — 12/23 이후 코드 변경으로 낡은 테스트이고 패치 영향 0 (라이브·패치 결과 6/6 동일).
 
 ### C. 30일 신규 (29) — 마이그레이션 + 3시나리오 + 경계
@@ -93,9 +96,9 @@
 | 경로 | 내용 |
 |---|---|
 | `base/live/checkout/` | 라이브 스냅샷 27파일(2026-12-27 17:13:46 KST · md5 라이브 일치) |
-| `out/checkout/` | 순수 KO 30일 패치 사본(라이브 + 7파일) |
+| `out/checkout/` | 순수 KO 30일 패치 사본(라이브 + 8파일) |
 | `out/site_urls/index.ja.html` · `index.en.html` | JA/EN 첫 화면 사본(v3.2 빌드 그대로 · 헤드 교체 전) |
-| `patch/DIFF_vs_live.patch` · `patch/checkout/` | 190줄 diff · 바뀐 7파일 사본 |
+| `patch/DIFF_vs_live.patch` · `patch/checkout/` | 210줄 diff · 바뀐 8파일 사본 |
 | `docs/URL_STRUCTURE_JA_EN.md` · `docs/live_nginx_paljagyeol.conf.txt` | URL 구조 제안 · 라이브 nginx 설정 사본(md5 `46774f29`) |
 | `inputs/live_site/` | 라이브 index.html(`697f7486`) · done/terms/refund/privacy · robots · sitemap 사본 |
 | `qa/` | `unit_tests.json`(64/0) · `patch_manifest.json` · `live_snapshot.json` · `live_unchanged_recheck.json` · `i18n_urls_checks.json` · `entry_paths.json` · `old_ko_tests.json` · `renders/`(`live_ko_outputs.json`·`patched_ko_outputs.json`·`ko_order_seed.json`) · `post_result.json` |
@@ -104,6 +107,22 @@
 
 ## 5. 남은 것 · 결정 필요
 - **라이브 무변경** — 배포는 형준님 승인 후(분리 사본이라 해외 v6 와 무관하게 먼저 올릴 수 있음).
-- **`screen.html` 2곳** 「결제일로부터」 — 바꿀지 결정 필요(§1-a).
+- **`screen.html` 2곳** 「결제일로부터」 — 18:4x 클로드 요청으로 반영 완료(§1-a · §6).
 - **JA/EN 헤드 문안**(title·description) + hreflang·sitemap — 클로드 감수 후 빌드에 반영(§3).
 - JA/EN 첫 화면 공개 시 `index.ja.html`·`index.en.html` 두 폴더 복사가 전부(nginx·env·템플릿 수정 0).
+
+---
+
+## 6. 18:4x 갱신 — `templates/screen.html` 264·409행 2줄 추가 (클로드 요청) · 64 PASS / 0 FAIL
+
+> 요청: 클로드 Discord `1586678637262938242` (2026-12-27 18:34:26 KST) — 「한국 30일 사본에 `screen.html` 264행과 409행도 「처음 받은 날부터」로 같이 고쳐 주세요」
+> 라이브 무변경(사본 전용 · 배포 없음) · 기준 스냅샷은 17:13 그대로(변경 없음)
+
+| 항목 | 내용 |
+|---|---|
+| 바뀐 파일 | `templates/screen.html` `54c794dd` → **`2751a2b5`** (34,661 → 34,671B) · **264행·409행 2줄만** · 줄 수 431 동일 · 나머지 429줄 0바이트 동일 |
+| 내용 | `다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요.` → `다시 열어 보는 링크는 처음 받은 날부터 {{ retention_days }}일 동안 열려요.` (2곳) |
+| 패치 재생성 | `scripts/make_patch_ko_30d.py` 실행 — 바뀐 **8파일** · 동일 **19파일** · 추가·제거 0 · `patch/DIFF_vs_live.patch` **210줄** (md5 `393e7a979a43f5370b6983bd3e30a70e`) |
+| 렌더 diff 입증 | `render_ko_split.py patched` 재실행 → 19종 중 **10종**만 변경(report 8 · `screen::order` · `expired_screen::expired`), 9종 0바이트 동일 · 「처음 받은 날부터」 10회 · 「결제일로부터」 **0** · 문구 되돌리면 19/19 0바이트 동일 |
+| 검증 | `scripts/test_ko_30d_split.py` 재실행 — **64 PASS / 0 FAIL** (`qa/unit_tests.json`) · A2(바뀐 8/동일 19) · A8(screen.html 264·409 2줄) · A11(210줄) · B1/B3/B6 갱신 PASS |
+| 라이브 무변경 | 이 작업은 로컬 사본만 수정 · 라이브 서버·DB·nginx·env 수정 0 (17:13 스냅샷 그대로) |

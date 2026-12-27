@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """순수 한국어 서버 라이브(base/live/checkout) → out/checkout 30일 분리 패치.
 
-바꾸는 파일 7개(라이브 기준)만:
+바꾸는 파일 8개(라이브 기준)만:
   app.py · db.py · delivery.py · library_api.py · maintenance.py
-  templates/report.html · templates/report_expired.html
+  templates/report.html · templates/report_expired.html · templates/screen.html
+  (screen.html 은 264·409행 「결제일로부터」 → 「처음 받은 날부터」 2줄만 — 2026-12-27 클로드 요청)
 해외(JA/EN)·PayPal 코드·i18n 파일은 한 글자도 넣지 않는다.
 산출물: out/checkout/ · patch/DIFF_vs_live.patch · patch/checkout/ · qa/patch_manifest.json
 """
@@ -193,6 +194,14 @@ edit('templates/report_expired.html', [
     ('  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>\n',
      '  <p>이 주문의 다시 보기 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>\n'),
 ])
+# screen.html — 같은 문장이 264행(v18wrap 분기)·409행(일반 분기) 2곳. 그 2줄의 문구만 바꾼다.
+_scr = OUT / 'templates' / 'screen.html'
+_s = _scr.read_text(encoding='utf-8')
+_old_scr = '다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요.'
+_new_scr = '다시 열어 보는 링크는 처음 받은 날부터 {{ retention_days }}일 동안 열려요.'
+assert _s.count(_old_scr) == 2, _s.count(_old_scr)
+_s = _s.replace(_old_scr, _new_scr)
+_scr.write_text(_s, encoding='utf-8')
 
 # ---------------------------------------------------------------- manifest + diff + patch copies
 def md5(p):

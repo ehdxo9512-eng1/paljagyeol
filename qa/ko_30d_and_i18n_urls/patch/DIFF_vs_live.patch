@@ -188,3 +188,23 @@
       기간이 끝나면 입력값(생년월일·질문 등)과 PDF·화면 데이터를 지체 없이 삭제합니다.</p>
    <p>PDF로 내려받아 저장하셨다면 그 파일은 기간 제한 없이 소장하실 수 있어요.</p>
    <p style="font-size:13.5px">문의: <a href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}" style="color:#f4d58a">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p>
+--- a/checkout/templates/screen.html
++++ b/checkout/templates/screen.html
+@@ -261,7 +261,7 @@
+     </div>
+     <div class="copy-ok" id="copyOk"></div>
+     <div class="foot">
+-      다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
++      다시 열어 보는 링크는 처음 받은 날부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
+       팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+     </div>
+   </div>
+@@ -406,7 +406,7 @@
+   <div class="copy-ok" id="copyOk"></div>
+ 
+   <div class="foot">
+-    다시 열어 보는 링크는 결제일로부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
++    다시 열어 보는 링크는 처음 받은 날부터 {{ retention_days }}일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요.<br>
+     팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.
+   </div>
+ </div>

@@ -108,10 +108,10 @@ check('A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 (snapshot_matc
               for k, v in live_snap['snapshot'].items()),
       len(live_snap['snapshot']))
 pm = json.loads((QA / 'patch_manifest.json').read_text(encoding='utf-8'))
-check('A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 7 · 동일 20',
-      base_files == out_files and pm['changed_count'] == 7 and pm['same_count'] == 20
+check('A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 8 · 동일 19',
+      base_files == out_files and pm['changed_count'] == 8 and pm['same_count'] == 19
       and sorted(pm['changed']) == ['app.py', 'db.py', 'delivery.py', 'library_api.py', 'maintenance.py',
-                                    'templates/report.html', 'templates/report_expired.html'],
+                                    'templates/report.html', 'templates/report_expired.html', 'templates/screen.html'],
       (len(out_files), pm['changed_count'], pm['same_count']))
 check('A3 해외(JA/EN) 산출물 0 — i18n/ 폴더 · mail_i18n.py · cities.py 없음',
       not (OUT / 'checkout' / 'i18n').exists() and not (OUT / 'checkout' / 'mail_i18n.py').exists()
@@ -146,10 +146,15 @@ check('A6 report.html 템플릿 = 112행 1줄만 (줄 수 동일 · 결제일로
 check('A7 report_expired.html 템플릿 = 21행 1줄만 (줄 수 동일)',
       len(b_e) == len(p_e) and len(d_e) == 1 and d_e[0][0] == 21
       and '결제일로부터' in d_e[0][1] and '처음 받은 날부터' in d_e[0][2], d_e)
-screen_now = (OUT / 'checkout' / 'templates' / 'screen.html').read_text(encoding='utf-8')
-check('A8 screen.html 0바이트 동일(범위 밖) · 「결제일로부터」 2곳(264·409행) 그대로 남음 — 별도 메모',
-      (OUT / 'checkout' / 'templates' / 'screen.html').read_bytes() == (BASE / 'checkout' / 'templates' / 'screen.html').read_bytes()
-      and [i + 1 for i, l in enumerate(screen_now.splitlines()) if '결제일로부터' in l] == [264, 409])
+b_s = (BASE / 'checkout' / 'templates' / 'screen.html').read_text(encoding='utf-8').splitlines()
+p_s = (OUT / 'checkout' / 'templates' / 'screen.html').read_text(encoding='utf-8').splitlines()
+d_s = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_s, p_s)) if a != b]
+screen_now = '\n'.join(p_s)
+check('A8 screen.html = 264행·409행 2줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터 · 나머지 429줄 0바이트 동일)',
+      len(b_s) == len(p_s) == 431 and len(d_s) == 2 and [x[0] for x in d_s] == [264, 409]
+      and all('결제일로부터' in x[1] and '처음 받은 날부터' in x[2] for x in d_s)
+      and '결제일로부터' not in screen_now
+      and screen_now.count('처음 받은 날부터') == 2, [x[0] for x in d_s])
 f_app = (OUT / 'checkout' / 'app.py').read_text(encoding='utf-8')
 f_db = (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8')
 f_del = (OUT / 'checkout' / 'delivery.py').read_text(encoding='utf-8')
@@ -166,9 +171,9 @@ check('A10 결제 기준 SLA 는 그대로 — list_sla_exceeded·list_delay_exc
       'public_order paid_at 그대로',
       'AND COALESCE(paid_at, created_at) <= ?' in (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8')
       and (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8').count('AND COALESCE(paid_at, created_at) <= ?') == 2)
-check('A11 patch/checkout 7파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 190줄',
+check('A11 patch/checkout 8파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 210줄 (기존 190 + screen.html 20)',
       all((W / 'patch' / 'checkout' / r).read_bytes() == (OUT / 'checkout' / r).read_bytes() for r in pm['changed'])
-      and len((W / 'patch' / 'DIFF_vs_live.patch').read_text(encoding='utf-8').splitlines()) == 190
+      and len((W / 'patch' / 'DIFF_vs_live.patch').read_text(encoding='utf-8').splitlines()) == 210
       and hashlib.md5((W / 'patch' / 'DIFF_vs_live.patch').read_bytes()).hexdigest() == pm['diff_md5'])
 
 # ---------------------------------------------------------------- B. 기존 KO 회귀 렌더
@@ -184,20 +189,19 @@ for k in keys:
               'live_bytes': len(a.encode('utf-8')), 'patched_bytes': len(b.encode('utf-8')),
               'live_old': a.count(OLD_PHRASE), 'patched_old': b.count(OLD_PHRASE), 'patched_new': b.count(NEW_PHRASE)}
 changed_keys = sorted(k for k, v in cmp.items() if not v['same'])
-check('B1 19종 중 바뀐 것 = report 8종 + expired_screen::expired (새 문구 9회) · 나머지 10종 0바이트 동일',
+check('B1 19종 중 바뀐 것 = report 8종 + screen::order + expired_screen::expired (새 문구 10회) · 나머지 9종 0바이트 동일 · 옛 문구 0',
       changed_keys == sorted(['report::order', 'report::expired', 'report::refunded', 'report::pending',
                               'report::failed', 'report::cancelled', 'report::screen_failed', 'report::opened',
-                              'expired_screen::expired'])
-      and sum(v['patched_new'] for v in cmp.values()) == 9
+                              'screen::order', 'expired_screen::expired'])
+      and sum(v['patched_new'] for v in cmp.values()) == 10
       and sum(v['live_old'] for v in cmp.values()) == 10
-      and sum(v['patched_old'] for v in cmp.values()) == 1, changed_keys)
+      and sum(v['patched_old'] for v in cmp.values()) == 0, changed_keys)
 check('B2 문구 되돌리면 19/19 0바이트 동일 (다른 변경 0)',
       all(v['same_after_reverse'] for v in cmp.values()),
       [k for k, v in cmp.items() if not v['same_after_reverse']])
-check('B3 남은 「결제일로부터」 = screen::order 1곳뿐(screen.html 범위 밖) · report::*·expired_screen 에는 0',
-      cmp['screen::order']['patched_old'] == 1 and cmp['screen::order']['patched_new'] == 0
-      and all(cmp[k]['patched_old'] == 0 and cmp[k]['patched_new'] == 1
-              for k in changed_keys if k != 'screen::order'))
+check('B3 「결제일로부터」 남은 곳 0 (전체 19종) · screen::order 1회 포함 모든 렌더에 「처음 받은 날부터」 1회',
+      all(cmp[k]['patched_old'] == 0 and cmp[k]['patched_new'] == 1 for k in changed_keys)
+      and cmp['screen::order']['patched_new'] == 1 and cmp['screen::order']['same_after_reverse'])
 st_p = json.loads(pat_o['__status__'])
 st_l = json.loads(live_o['__status__'])
 check('B4 상태코드 라이브 = 패치 19/19 동일 (200/410/404/400)',
@@ -206,9 +210,11 @@ check('B5 라이브 렌더 내용 정상 — report::expired 「보관 기간이
       '보관 기간이 지나 삭제되었어요' in pat_o['report::expired']
       and '한 권씩' in pat_o['report::hold_review']
       and 'orderToken' in pat_o['api_order'] and 'paidAt' in pat_o['api_order'])
-check('B6 report::order 에 「다시 열어 보는 링크는 처음 받은 날부터 <b>30일</b>」 · report::expired 에 「처음 받은 날부터 <b>30일</b>」',
+check('B6 report::order·report::expired 「처음 받은 날부터 <b>30일</b>」 · screen::order 「다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요」',
       '다시 열어 보는 링크는 처음 받은 날부터 <b>30일</b> 동안만 열려요' in pat_o['report::order']
-      and '이 주문의 다시 보기 링크는 처음 받은 날부터 <b>30일</b> 동안만 열려요' in pat_o['report::expired'])
+      and '이 주문의 다시 보기 링크는 처음 받은 날부터 <b>30일</b> 동안만 열려요' in pat_o['report::expired']
+      and '다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요' in pat_o['screen::order']
+      and '결제일로부터' not in pat_o['screen::order'])
 
 old = json.loads((QA / 'old_ko_tests.json').read_text(encoding='utf-8'))
 ot = old['tests']
@@ -423,9 +429,9 @@ check('C6b 키 등록 뒤 재발송 성공 → 그때가 first_delivered_at · e
 
 # ---------------------------------------------------------------- H. 패치 매니페스트
 section('H. 패치 매니페스트(patch/) 확인')
-check('H1 patch_manifest.json — 바뀐 7 · 동일 20 · 제거 0 · 추가 0 · DIFF 190줄 · changed 7파일 모두 recorded',
-      pm['changed_count'] == 7 and pm['same_count'] == 20 and pm['removed_count'] == 0 and pm['added_count'] == 0
-      and pm['diff_lines'] == 190
+check('H1 patch_manifest.json — 바뀐 8 · 동일 19 · 제거 0 · 추가 0 · DIFF 210줄 · changed 8파일 모두 recorded',
+      pm['changed_count'] == 8 and pm['same_count'] == 19 and pm['removed_count'] == 0 and pm['added_count'] == 0
+      and pm['diff_lines'] == 210
       and all(v['live']['md5'] and v['patched']['md5'] for v in pm['changed'].values()))
 
 # ---------------------------------------------------------------- U. URL 구조 체크

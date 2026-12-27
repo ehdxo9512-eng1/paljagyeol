@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-import json, pathlib
+import json, os, pathlib
 from harness import serve, H, drive
 OUT=pathlib.Path('/workspace/work/paljagyeol/visual-tone-v1-2026-12-27')
-serve((OUT/'index_tone_v1.html').read_bytes(), overrides={
+serve((OUT/os.environ.get('TONE_HTML','index_tone_v1.html')).read_bytes(), overrides={
  '/reviews_section.css':(OUT/'reviews_section.css').read_bytes(),'/reviews_section.js':(OUT/'reviews_section.js').read_bytes(),
  '/mongsil_library.css':(OUT/'mongsil_library.css').read_bytes(),'/mongsil_library.js':(OUT/'mongsil_library.js').read_bytes()})
 JS="""()=>{const pgs=[...document.querySelectorAll('#strip > .pg')]; const small=[]; const t=document.getElementById('strip').innerText;
@@ -23,4 +23,4 @@ with H.sync_playwright() as pw:
         except Exception as e:
             print('ERR',topic,stk,repr(e)[:200]); res[f'{topic}:{stk}']={'error':repr(e)[:300]}
         S.close()
-json.dump(res, open(OUT/'qa'/'extra_states.json','w'), ensure_ascii=False, indent=1)
+json.dump(res, open(OUT/'qa'/('extra_states%s.json'%os.environ.get('QA_SUFFIX','')),'w'), ensure_ascii=False, indent=1)

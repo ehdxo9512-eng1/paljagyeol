@@ -10,6 +10,7 @@
  + 참고: 데스크톱(fine pointer)에서는 기존처럼 자동 포커스 동작하는지(게이트 확인) · 5주제 결과까지 회귀
 """
 import json
+import os
 import sys
 import time
 import pathlib
@@ -18,7 +19,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from harness import serve, H  # noqa
 
 OUT = pathlib.Path('/workspace/work/paljagyeol/visual-tone-v1-2026-12-27')
-serve((OUT / 'index_tone_v1.html').read_bytes(), overrides={
+HTML_NAME = os.environ.get('TONE_HTML', 'index_tone_v1.html')
+QA_SUFFIX = os.environ.get('QA_SUFFIX', '')
+serve((OUT / HTML_NAME).read_bytes(), overrides={
     '/reviews_section.css': (OUT / 'reviews_section.css').read_bytes(),
     '/reviews_section.js': (OUT / 'reviews_section.js').read_bytes(),
     '/mongsil_library.css': (OUT / 'mongsil_library.css').read_bytes(),
@@ -30,7 +33,7 @@ QA = OUT / 'qa'
 CAP = QA / 'captures_v5_reg'
 CAP.mkdir(parents=True, exist_ok=True)
 RESULT = {'at_kst': time.strftime('%Y-%m-%d %H:%M:%S'), 'viewport': '390x844 (is_mobile=True, has_touch=True → pointer:coarse)',
-          'target': 'index_tone_v1.html (visual-tone-v1 사본) + 4 asset overrides, assets proxied read-only from live',
+          'target': HTML_NAME + ' (visual-tone 사본) + 4 asset overrides, assets proxied read-only from live',
           'base': H.BASE}
 
 # 23 non-etc states across 5 topics
@@ -328,7 +331,7 @@ def main():
     }
     RESULT['all_pass'] = bool(st_pass == len(STATES) and etc_pass == len(TOPICS) and RESULT['chip_click']['pass']
                               and RESULT['back']['pass'] and fl_pass == 5 and not RESULT['summary']['asset_non200'])
-    (QA / 'v5_regression_after.json').write_text(json.dumps(RESULT, ensure_ascii=False, indent=1), encoding='utf-8')
+    (QA / ('v5_regression_after%s.json' % QA_SUFFIX)).write_text(json.dumps(RESULT, ensure_ascii=False, indent=1), encoding='utf-8')
     print('SUMMARY', json.dumps(RESULT['summary'], ensure_ascii=False)[:1500])
     print('ALL_PASS', RESULT['all_pass'])
 

@@ -6,7 +6,8 @@
   - work/paljagyeol/pages-repo/reviews_section.css / reviews_section.js  (md5 18f7d2b0… / a1256d99… = 라이브와 동일)
   - work/paljagyeol/pages-repo/mongsil_library.css / mongsil_library.js  (md5 862265d6… / 0734b9f4… = 라이브와 동일)
 산출:
-  - index_tone_v1.html  (사본 · 라이브 아님)
+  - index_tone_v1.html  (사본 · 라이브 아님 · 1차)
+  - index_tone_v2.html  (사본 · 라이브 아님 · 클로드 육안 검수 수정 4건 반영)
   - reviews_section.css / reviews_section.js / mongsil_library.css / mongsil_library.js (사본용 오버라이드)
   - qa/patch_result.json (적용 건수·해시)
 실행:  python3 work/paljagyeol/visual-tone-v1-2026-12-27/patch.py
@@ -296,6 +297,76 @@ result['html'] = {'bytes': len(html.encode('utf-8')), 'md5': md5(html.encode('ut
 
 
 # ============================================================================
+# 1-B) visual-tone-v2 — 클로드(`1586706473004830823`) 육안 검수 수정 4건 (사본 전용)
+#      index_tone_v1.html(e32422b0) 위에 반영 → index_tone_v2.html
+# ============================================================================
+
+# ---- (v2-1) 12/16(리스트 13쪽) 가린 판 위에 진짜 내 달 숫자 14px 되살리기 ----
+#  v5 14/16에 있던 계산(힘이 붙는 달 = rank1 + tone up / 이어 가기 좋은 달 = keep / 잠시 지키는 달 = rest)을
+#  mz13(열두 달) else 분기에서 같은 pjY·pjVerdict로 다시 계산한다. PB2(임신 중 '앞으로 다섯 해' 장)는 달 그래프가 아니므로 제외.
+OLD_MZPANE_FN = '\n'.join([
+    'function mzPane(n,lines,cap){',
+    " var W=[86,72,92,60,78,54,88,66],h='';",
+    " for(var i=0;i<lines;i++)h+='<i class=\"mz-sk\" style=\"width:'+W[(n+i)%W.length]+'%\"></i>';",
+    " return '<div class=\"mz-pane\" aria-hidden=\"true\">'+'<i class=\"mz-pix\"></i>'+h+(cap?lkCenter(cap):'')+'</div>';",
+    '}',
+])
+MZ_SUM13_FN = (
+    'function mzSum13(){try{if(typeof pjY==="undefined"||!pjY||pjY.length!==12)return "";'
+    'var c={up:0,keep:0,rest:0};'
+    'pjY.forEach(function(m){var V=pjVerdict(m);if(V.rank===1||V.tone==="up")c.up++;else if(V.tone==="rest")c.rest++;else c.keep++;});'
+    'if(c.up+c.keep+c.rest!==12)return "";'
+    'return \'<p class="mz-sum mz-sum13"><span class="mz-sg">힘이 붙는 달 <b>\'+c.up+\'</b>개</span> <span class="mz-sg">· 이어 가기 좋은 달 <b>\'+c.keep+\'</b>개</span> <span class="mz-sg">· 잠시 지키는 달 <b>\'+c.rest+\'</b>개</span></p>\';'
+    '}catch(e){return "";}}'
+)
+html = rep(html, OLD_MZPANE_FN, OLD_MZPANE_FN + '\n' + MZ_SUM13_FN, 1, 'v2-1: mzSum13() 함수 추가 (pjY·pjVerdict 로 12달 개수 계산)')
+MZ13_LINE = ('  X+=\'<section class="pg dk me mz mz13"><div class="glow"></div><div class="mz-wrap"><header><h2>\'+P.p12[0]+\'</h2></header>'
+             '<p class="mz-line">\'+P.p12[1]+\'</p>\'+mzPane(4,8,"9,900원에서 더 보기")+\'</div></section>\';')
+OLD_MZ13_BLOCK = ' if(PB2){\n' + MZ13_LINE + '\n }else{\n' + MZ13_LINE + '\n }'
+NEW_MZ13_LINE = MZ13_LINE.replace("'</p>'+mzPane(4,8", "'</p>'+mzSum13()+mzPane(4,8")
+assert NEW_MZ13_LINE != MZ13_LINE
+NEW_MZ13_BLOCK = ' if(PB2){\n' + MZ13_LINE + '\n }else{\n' + NEW_MZ13_LINE + '\n }'
+html = rep(html, OLD_MZ13_BLOCK, NEW_MZ13_BLOCK, 1, 'v2-1: 12/16(열두 달) 가린 판 위에 mzSum13() 숫자 줄 삽입')
+
+# ---- (v2-2) 2/16(리스트 3쪽) 맨 아래 문구 삭제 ----
+html = rep(html, " +'<p class=\"st-note\">점수·퍼센트가 아닌 다섯 기운 개수와 균형만 보여 드려요</p>'\n", '', 1,
+           'v2-2: 2/16 맨 아래 「점수·퍼센트가 아닌…」 st-note 줄 삭제')
+
+# ---- (v2-3) 정직 문구 교체 2곳 ----
+html = rep(html, '<p class="pj-sub">지금 가장 많이 찾는 풀이예요</p>',
+           '<p class="pj-sub">요즘 이런 이야기를 풀어 드려요</p>', 1, 'v2-3a: 인기 화면 부제 교체')
+html = rep(html, '<span class="pj-cb"><strong>임신·아기</strong><em>아이 기운이 가장 강한 때</em></span>',
+           '<span class="pj-cb"><strong>임신·아기</strong><em>아이 소식이 가까워지는 때</em></span>', 1,
+           'v2-3b: 임신·아기 타일 한 줄 교체')
+
+# ---- (v2-4) 5/16 하단 강조 박스 한자 원형 엠블럼 세로 중앙 + mz13 숫자 줄 CSS ----
+TONE_V2_CSS = r'''
+<style id="tonev2">
+/* ============================================================================
+   2026-12-27 visual-tone-v2 — 클로드 육안 검수 수정 4건 (사본 전용 · 라이브 무변경)
+   ① 12/16 가린 판 위 진짜 내 달 숫자 14px ② 2/16 맨 아래 문구 삭제 ③ 인기·임신 문구 교체
+   ④ 5/16 「나무(木)」 강조 박스 원형 엠블럼 세로 중앙
+   ============================================================================ */
+/* ④ 5/16 하단 강조 박스(.oh-hi) — v5의 옛 `.sm` 규칙(margin-top:14px)이 `.em.sm` 에 걸려 원이 7px 아래로 내려가 있던 것 제거 */
+#strip .pg.p5x .oh-hi .em.sm{display:inline-flex;align-items:center;justify-content:center;margin:0;padding:0;line-height:1;text-align:center;color:rgb(var(--tone,244,205,136));flex:none;transform:translateY(1.4px)}
+#strip .pg.p5x .oh-hi b{display:block;line-height:1.2}
+/* ① 12/16 가린 글 판 위 — 진짜 내 달 숫자(14px) */
+#strip .pg.mz.mz13 .mz-sum.mz-sum13{display:block;margin:14px 0 0;padding:0;border:0;border-radius:0;background:none;font-size:14px;line-height:1.55;font-weight:600;color:#eedcc8;text-align:center;word-break:keep-all;letter-spacing:.005em;text-shadow:0 1px 6px rgba(5,7,15,.8)}
+#strip .pg.mz.mz13 .mz-sum13 .mz-sg{display:inline-block;white-space:nowrap}
+#strip .pg.mz.mz13 .mz-sum13 b{font:800 15px/1 Hahmlet,serif;color:#f4cd88;margin:0 1px;text-shadow:0 0 10px rgba(244,205,136,.28)}
+</style>
+'''
+assert html.count('</body>') == 1
+html_v2 = html.replace('</body>', TONE_V2_CSS + '</body>')
+result['edits'].append({'label': 'v2-4: body 끝 <style id="tonev2"> 주입 (oh-hi 엠블럼 중앙 · mz-sum13 14px)', 'count': 1, 'old': '</body>', 'new': '<style id="tonev2">…</style></body>'})
+
+(OUT / 'index_tone_v2.html').write_text(html_v2, encoding='utf-8')
+result['html_v2'] = {'bytes': len(html_v2.encode('utf-8')), 'md5': md5(html_v2.encode('utf-8')), 'lines': html_v2.count('\n') + 1}
+result['v2_fixes'] = ['v2-1 mz13 가린 판 위 14px 달 숫자(mzSum13)', 'v2-2 stat st-note 삭제',
+                      'v2-3 인기 부제·임신 아기 한 줄', 'v2-4 oh-hi .em.sm 중앙 정렬']
+
+
+# ============================================================================
 # 2) reviews_section.css / .js — 후기 '모양'만 (글·별점·날짜 데이터 무변경)
 # ============================================================================
 rv_css = (ASSET_DIR / 'reviews_section.css').read_text(encoding='utf-8')
@@ -431,5 +502,6 @@ result['assets']['mongsil_library.js'] = {'md5': md5(ml_js.encode('utf-8')), 'by
 (OUT / 'qa' / 'patch_result.json').write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding='utf-8')
 print('OK  edits=%d' % len(result['edits']))
 print('index_tone_v1.html', result['html'])
+print('index_tone_v2.html', result['html_v2'])
 for k, v in result['assets'].items():
     print(' ', k, v['md5'], v['bytes'])

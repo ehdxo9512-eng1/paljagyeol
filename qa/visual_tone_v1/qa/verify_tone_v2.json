@@ -1,0 +1,1323 @@
+{
+ "target": "index_tone_v2.html + 4 asset overrides (사본)",
+ "checks": {
+  "love.v2_pg12_sum13_present": {
+   "pass": true,
+   "detail": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개"
+  },
+  "love.v2_pg12_sum13_14px": {
+   "pass": true,
+   "detail": [
+    "14px",
+    21.7,
+    "block"
+   ]
+  },
+  "love.v2_pg12_sum13_above_pane": {
+   "pass": true,
+   "detail": [
+    true,
+    true,
+    16
+   ]
+  },
+  "love.v2_pg12_sum13_format_total12": {
+   "pass": true,
+   "detail": [
+    3,
+    2,
+    7
+   ]
+  },
+  "love.v2_pg12_sum13_real_counts": {
+   "pass": true,
+   "detail": {
+    "dom": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "expected": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "months": [
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어",
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴"
+    ]
+   }
+  },
+  "love.v2_pg12_no_overflow": {
+   "pass": true,
+   "detail": []
+  },
+  "love.v2_pg02_note_removed": {
+   "pass": true,
+   "detail": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   }
+  },
+  "love.v2_pg05_em_centered": {
+   "pass": true,
+   "detail": [
+    1.4,
+    "0px",
+    "matrix(1, 0, 0, 1, 0, 1.4)",
+    "木",
+    "나무(木)"
+   ]
+  },
+  "love.v1_inherited:참고0": {
+   "pass": true,
+   "detail": []
+  },
+  "love.v1_inherited:small0": {
+   "pass": true,
+   "detail": 0
+  },
+  "love.v1_inherited:errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "love.v1_inherited:structure": {
+   "pass": true,
+   "detail": {
+    "pages": 16,
+    "im16": "veil_love_neutral",
+    "im9": "guide_thread",
+    "exfold": true
+   }
+  },
+  "wealth.v2_pg12_sum13_present": {
+   "pass": true,
+   "detail": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개"
+  },
+  "wealth.v2_pg12_sum13_14px": {
+   "pass": true,
+   "detail": [
+    "14px",
+    21.7,
+    "block"
+   ]
+  },
+  "wealth.v2_pg12_sum13_above_pane": {
+   "pass": true,
+   "detail": [
+    true,
+    true,
+    16
+   ]
+  },
+  "wealth.v2_pg12_sum13_format_total12": {
+   "pass": true,
+   "detail": [
+    3,
+    2,
+    7
+   ]
+  },
+  "wealth.v2_pg12_sum13_real_counts": {
+   "pass": true,
+   "detail": {
+    "dom": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "expected": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "months": [
+     "이어",
+     "지킴",
+     "이어",
+     "힘",
+     "지킴",
+     "지킴",
+     "힘",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴",
+     "힘"
+    ]
+   }
+  },
+  "wealth.v2_pg12_no_overflow": {
+   "pass": true,
+   "detail": []
+  },
+  "wealth.v2_pg02_note_removed": {
+   "pass": true,
+   "detail": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   }
+  },
+  "wealth.v2_pg05_em_centered": {
+   "pass": true,
+   "detail": [
+    1.4,
+    "0px",
+    "matrix(1, 0, 0, 1, 0, 1.4)",
+    "水",
+    "물(水)"
+   ]
+  },
+  "wealth.v1_inherited:참고0": {
+   "pass": true,
+   "detail": []
+  },
+  "wealth.v1_inherited:small0": {
+   "pass": true,
+   "detail": 0
+  },
+  "wealth.v1_inherited:errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "wealth.v1_inherited:structure": {
+   "pass": true,
+   "detail": {
+    "pages": 16,
+    "im16": "veil_love_neutral",
+    "im9": "mz9_wealth",
+    "exfold": true
+   }
+  },
+  "work.v2_pg12_sum13_present": {
+   "pass": true,
+   "detail": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개"
+  },
+  "work.v2_pg12_sum13_14px": {
+   "pass": true,
+   "detail": [
+    "14px",
+    21.7,
+    "block"
+   ]
+  },
+  "work.v2_pg12_sum13_above_pane": {
+   "pass": true,
+   "detail": [
+    true,
+    true,
+    16
+   ]
+  },
+  "work.v2_pg12_sum13_format_total12": {
+   "pass": true,
+   "detail": [
+    3,
+    5,
+    4
+   ]
+  },
+  "work.v2_pg12_sum13_real_counts": {
+   "pass": true,
+   "detail": {
+    "dom": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "expected": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "months": [
+     "지킴",
+     "이어",
+     "이어",
+     "힘",
+     "이어",
+     "힘",
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "이어"
+    ]
+   }
+  },
+  "work.v2_pg12_no_overflow": {
+   "pass": true,
+   "detail": []
+  },
+  "work.v2_pg02_note_removed": {
+   "pass": true,
+   "detail": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   }
+  },
+  "work.v2_pg05_em_centered": {
+   "pass": true,
+   "detail": [
+    1.4,
+    "0px",
+    "matrix(1, 0, 0, 1, 0, 1.4)",
+    "水",
+    "물(水)"
+   ]
+  },
+  "work.v1_inherited:참고0": {
+   "pass": true,
+   "detail": []
+  },
+  "work.v1_inherited:small0": {
+   "pass": true,
+   "detail": 0
+  },
+  "work.v1_inherited:errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "work.v1_inherited:structure": {
+   "pass": true,
+   "detail": {
+    "pages": 16,
+    "im16": "veil_love_neutral",
+    "im9": "mz9_work",
+    "exfold": true
+   }
+  },
+  "baby.v2_pg12_sum13_present": {
+   "pass": true,
+   "detail": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개"
+  },
+  "baby.v2_pg12_sum13_14px": {
+   "pass": true,
+   "detail": [
+    "14px",
+    21.7,
+    "block"
+   ]
+  },
+  "baby.v2_pg12_sum13_above_pane": {
+   "pass": true,
+   "detail": [
+    true,
+    true,
+    16
+   ]
+  },
+  "baby.v2_pg12_sum13_format_total12": {
+   "pass": true,
+   "detail": [
+    3,
+    4,
+    5
+   ]
+  },
+  "baby.v2_pg12_sum13_real_counts": {
+   "pass": true,
+   "detail": {
+    "dom": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개",
+    "expected": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개",
+    "months": [
+     "힘",
+     "이어",
+     "이어",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어"
+    ]
+   }
+  },
+  "baby.v2_pg12_no_overflow": {
+   "pass": true,
+   "detail": []
+  },
+  "baby.v2_pg02_note_removed": {
+   "pass": true,
+   "detail": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   }
+  },
+  "baby.v2_pg05_em_centered": {
+   "pass": true,
+   "detail": [
+    1.4,
+    "0px",
+    "matrix(1, 0, 0, 1, 0, 1.4)",
+    "水",
+    "물(水)"
+   ]
+  },
+  "baby.v1_inherited:참고0": {
+   "pass": true,
+   "detail": []
+  },
+  "baby.v1_inherited:small0": {
+   "pass": true,
+   "detail": 0
+  },
+  "baby.v1_inherited:errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "baby.v1_inherited:structure": {
+   "pass": true,
+   "detail": {
+    "pages": 16,
+    "im16": "veil_love_neutral",
+    "im9": "guide_thread",
+    "exfold": true
+   }
+  },
+  "relation.v2_pg12_sum13_present": {
+   "pass": true,
+   "detail": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개"
+  },
+  "relation.v2_pg12_sum13_14px": {
+   "pass": true,
+   "detail": [
+    "14px",
+    21.7,
+    "block"
+   ]
+  },
+  "relation.v2_pg12_sum13_above_pane": {
+   "pass": true,
+   "detail": [
+    true,
+    true,
+    16
+   ]
+  },
+  "relation.v2_pg12_sum13_format_total12": {
+   "pass": true,
+   "detail": [
+    3,
+    5,
+    4
+   ]
+  },
+  "relation.v2_pg12_sum13_real_counts": {
+   "pass": true,
+   "detail": {
+    "dom": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "expected": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "months": [
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어",
+     "이어",
+     "이어",
+     "이어",
+     "지킴"
+    ]
+   }
+  },
+  "relation.v2_pg12_no_overflow": {
+   "pass": true,
+   "detail": []
+  },
+  "relation.v2_pg02_note_removed": {
+   "pass": true,
+   "detail": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   }
+  },
+  "relation.v2_pg05_em_centered": {
+   "pass": true,
+   "detail": [
+    1.4,
+    "0px",
+    "matrix(1, 0, 0, 1, 0, 1.4)",
+    "水",
+    "물(水)"
+   ]
+  },
+  "relation.v1_inherited:참고0": {
+   "pass": true,
+   "detail": []
+  },
+  "relation.v1_inherited:small0": {
+   "pass": true,
+   "detail": 0
+  },
+  "relation.v1_inherited:errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "relation.v1_inherited:structure": {
+   "pass": true,
+   "detail": {
+    "pages": 16,
+    "im16": "veil_love_neutral",
+    "im9": "guide_thread",
+    "exfold": true
+   }
+  },
+  "popular.sub_new": {
+   "pass": true,
+   "detail": "요즘 이런 이야기를 풀어 드려요"
+  },
+  "popular.baby_tile_new": {
+   "pass": true,
+   "detail": [
+    "아이 소식이 가까워지는 때"
+   ]
+  },
+  "popular.no_old_copy": {
+   "pass": true,
+   "detail": null
+  },
+  "popular.errs0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "pb2.no_sum13_no_regression": {
+   "pass": true,
+   "detail": "앞으로 다섯 해, 아이 기운의 흐름"
+  },
+  "diff.v1_to_v2_only": {
+   "pass": true,
+   "detail": [
+    [
+     "insert",
+     0,
+     1
+    ],
+    [
+     "replace",
+     1,
+     1
+    ],
+    [
+     "delete",
+     1,
+     0
+    ],
+    [
+     "replace",
+     1,
+     1
+    ],
+    [
+     "replace",
+     1,
+     1
+    ],
+    [
+     "insert",
+     0,
+     15
+    ]
+   ]
+  }
+ },
+ "v1_to_v2_diff": {
+  "hunks": 6,
+  "ops": [
+   [
+    "insert",
+    0,
+    1
+   ],
+   [
+    "replace",
+    1,
+    1
+   ],
+   [
+    "delete",
+    1,
+    0
+   ],
+   [
+    "replace",
+    1,
+    1
+   ],
+   [
+    "replace",
+    1,
+    1
+   ],
+   [
+    "insert",
+    0,
+    15
+   ]
+  ],
+  "lines_added": 19,
+  "lines_removed": 4,
+  "md5_v2": "b9d5bc3fc571deec03bc756b036feb0d",
+  "bytes_v2": 1110399
+ },
+ "per_topic": {
+  "love": {
+   "nPages": 16,
+   "small": [],
+   "cham": [],
+   "over": [],
+   "docOverflow": false,
+   "sum13": {
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "textContent": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "fs": "14px",
+    "color": "rgb(238, 220, 200)",
+    "display": "block",
+    "w": 344,
+    "h": 21.7,
+    "abovePane": true,
+    "withinPage": true,
+    "gapToPane": 16
+   },
+   "p12": {
+    "n": "12",
+    "pageH": 693,
+    "paneH": 486,
+    "paneTop": 8806.8,
+    "paneBottom": 9293.2,
+    "scrollOver": false,
+    "heading": "앞으로 열두 달, 인연의 높낮이",
+    "paneCount": 1
+   },
+   "p2": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   },
+   "wholeHasScorePct": false,
+   "wholeHasOldPopular": false,
+   "wholeHasOldBaby": false,
+   "hi": {
+    "hi": {
+     "y": 3483.83,
+     "h": 48,
+     "cy": 3507.83
+    },
+    "em": {
+     "y": 3497.23,
+     "h": 24,
+     "cy": 3509.23
+    },
+    "b": {
+     "y": 3496.73,
+     "h": 22.19,
+     "cy": 3507.83
+    },
+    "emMarginTop": "0px",
+    "emDisplay": "flex",
+    "emTransform": "matrix(1, 0, 0, 1, 0, 1.4)",
+    "emCenterDelta": 1.4,
+    "emText": "木",
+    "bText": "나무(木)"
+   },
+   "exfoldOpen": true,
+   "bars": 0,
+   "mstfoldOpen": false,
+   "mz13pane": 1,
+   "mz13col": 0,
+   "mz14pane": 1,
+   "mz14row": 0,
+   "im16": {
+    "im": "veil_love_neutral",
+    "src": "img/veil_love_neutral.jpg"
+   },
+   "im9": {
+    "im": "guide_thread",
+    "src": "img/guide_thread.jpg"
+   },
+   "hearts": 0,
+   "lockSmall": [
+    "12px",
+    "12px",
+    "12.5px"
+   ],
+   "pd": [
+    13939,
+    13969,
+    14000,
+    14030,
+    14061,
+    14091
+   ],
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "expected": {
+    "ok": true,
+    "c": {
+     "up": 3,
+     "keep": 2,
+     "rest": 7,
+     "total": 12
+    },
+    "len": 12,
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "months": [
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어",
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴"
+    ]
+   }
+  },
+  "wealth": {
+   "nPages": 16,
+   "small": [],
+   "cham": [],
+   "over": [],
+   "docOverflow": false,
+   "sum13": {
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "textContent": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "fs": "14px",
+    "color": "rgb(238, 220, 200)",
+    "display": "block",
+    "w": 344,
+    "h": 21.7,
+    "abovePane": true,
+    "withinPage": true,
+    "gapToPane": 16
+   },
+   "p12": {
+    "n": "12",
+    "pageH": 693,
+    "paneH": 486,
+    "paneTop": 8789.3,
+    "paneBottom": 9275.7,
+    "scrollOver": false,
+    "heading": "앞으로 열두 달, 돈길의 높낮이",
+    "paneCount": 1
+   },
+   "p2": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   },
+   "wholeHasScorePct": false,
+   "wholeHasOldPopular": false,
+   "wholeHasOldBaby": false,
+   "hi": {
+    "hi": {
+     "y": 3509.33,
+     "h": 48,
+     "cy": 3533.33
+    },
+    "em": {
+     "y": 3522.73,
+     "h": 24,
+     "cy": 3534.73
+    },
+    "b": {
+     "y": 3522.23,
+     "h": 22.19,
+     "cy": 3533.33
+    },
+    "emMarginTop": "0px",
+    "emDisplay": "flex",
+    "emTransform": "matrix(1, 0, 0, 1, 0, 1.4)",
+    "emCenterDelta": 1.4,
+    "emText": "水",
+    "bText": "물(水)"
+   },
+   "exfoldOpen": true,
+   "bars": 0,
+   "mstfoldOpen": false,
+   "mz13pane": 1,
+   "mz13col": 0,
+   "mz14pane": 1,
+   "mz14row": 0,
+   "im16": {
+    "im": "veil_love_neutral",
+    "src": "img/veil_love_neutral.jpg"
+   },
+   "im9": {
+    "im": "mz9_wealth",
+    "src": "img/thumb_wealth_350.webp"
+   },
+   "hearts": 0,
+   "lockSmall": [
+    "12px",
+    "12px",
+    "12.5px"
+   ],
+   "pd": [
+    14401,
+    14431,
+    14462,
+    14492,
+    14523
+   ],
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "expected": {
+    "ok": true,
+    "c": {
+     "up": 3,
+     "keep": 2,
+     "rest": 7,
+     "total": 12
+    },
+    "len": 12,
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+    "months": [
+     "이어",
+     "지킴",
+     "이어",
+     "힘",
+     "지킴",
+     "지킴",
+     "힘",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴",
+     "힘"
+    ]
+   }
+  },
+  "work": {
+   "nPages": 16,
+   "small": [],
+   "cham": [],
+   "over": [],
+   "docOverflow": false,
+   "sum13": {
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "textContent": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "fs": "14px",
+    "color": "rgb(238, 220, 200)",
+    "display": "block",
+    "w": 344,
+    "h": 21.7,
+    "abovePane": true,
+    "withinPage": true,
+    "gapToPane": 16
+   },
+   "p12": {
+    "n": "12",
+    "pageH": 693,
+    "paneH": 486,
+    "paneTop": 8789.3,
+    "paneBottom": 9275.7,
+    "scrollOver": false,
+    "heading": "앞으로 열두 달, 일의 높낮이",
+    "paneCount": 1
+   },
+   "p2": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   },
+   "wholeHasScorePct": false,
+   "wholeHasOldPopular": false,
+   "wholeHasOldBaby": false,
+   "hi": {
+    "hi": {
+     "y": 3509.33,
+     "h": 48,
+     "cy": 3533.33
+    },
+    "em": {
+     "y": 3522.73,
+     "h": 24,
+     "cy": 3534.73
+    },
+    "b": {
+     "y": 3522.23,
+     "h": 22.19,
+     "cy": 3533.33
+    },
+    "emMarginTop": "0px",
+    "emDisplay": "flex",
+    "emTransform": "matrix(1, 0, 0, 1, 0, 1.4)",
+    "emCenterDelta": 1.4,
+    "emText": "水",
+    "bText": "물(水)"
+   },
+   "exfoldOpen": true,
+   "bars": 0,
+   "mstfoldOpen": false,
+   "mz13pane": 1,
+   "mz13col": 0,
+   "mz14pane": 1,
+   "mz14row": 0,
+   "im16": {
+    "im": "veil_love_neutral",
+    "src": "img/veil_love_neutral.jpg"
+   },
+   "im9": {
+    "im": "mz9_work",
+    "src": "img/thumb_work_350.webp"
+   },
+   "hearts": 0,
+   "lockSmall": [
+    "12px",
+    "12px",
+    "12.5px"
+   ],
+   "pd": [
+    13880,
+    13910,
+    13941,
+    13971,
+    14002
+   ],
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "expected": {
+    "ok": true,
+    "c": {
+     "up": 3,
+     "keep": 5,
+     "rest": 4,
+     "total": 12
+    },
+    "len": 12,
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "months": [
+     "지킴",
+     "이어",
+     "이어",
+     "힘",
+     "이어",
+     "힘",
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "이어"
+    ]
+   }
+  },
+  "baby": {
+   "nPages": 16,
+   "small": [],
+   "cham": [],
+   "over": [],
+   "docOverflow": false,
+   "sum13": {
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개",
+    "textContent": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개",
+    "fs": "14px",
+    "color": "rgb(238, 220, 200)",
+    "display": "block",
+    "w": 344,
+    "h": 21.7,
+    "abovePane": true,
+    "withinPage": true,
+    "gapToPane": 16
+   },
+   "p12": {
+    "n": "12",
+    "pageH": 693,
+    "paneH": 486,
+    "paneTop": 8763.8,
+    "paneBottom": 9250.2,
+    "scrollOver": false,
+    "heading": "앞으로 열두 달, 아이 소식의 높낮이",
+    "paneCount": 1
+   },
+   "p2": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   },
+   "wholeHasScorePct": false,
+   "wholeHasOldPopular": false,
+   "wholeHasOldBaby": false,
+   "hi": {
+    "hi": {
+     "y": 3483.83,
+     "h": 48,
+     "cy": 3507.83
+    },
+    "em": {
+     "y": 3497.23,
+     "h": 24,
+     "cy": 3509.23
+    },
+    "b": {
+     "y": 3496.73,
+     "h": 22.19,
+     "cy": 3507.83
+    },
+    "emMarginTop": "0px",
+    "emDisplay": "flex",
+    "emTransform": "matrix(1, 0, 0, 1, 0, 1.4)",
+    "emCenterDelta": 1.4,
+    "emText": "水",
+    "bText": "물(水)"
+   },
+   "exfoldOpen": true,
+   "bars": 0,
+   "mstfoldOpen": false,
+   "mz13pane": 1,
+   "mz13col": 0,
+   "mz14pane": 1,
+   "mz14row": 0,
+   "im16": {
+    "im": "veil_love_neutral",
+    "src": "img/veil_love_neutral.jpg"
+   },
+   "im9": {
+    "im": "guide_thread",
+    "src": "img/guide_thread.jpg"
+   },
+   "hearts": 0,
+   "lockSmall": [
+    "12px",
+    "12px",
+    "12.5px"
+   ],
+   "pd": [
+    13876,
+    13906,
+    13937,
+    13967,
+    13998
+   ],
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "expected": {
+    "ok": true,
+    "c": {
+     "up": 3,
+     "keep": 4,
+     "rest": 5,
+     "total": 12
+    },
+    "len": 12,
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 4개 · 잠시 지키는 달 5개",
+    "months": [
+     "힘",
+     "이어",
+     "이어",
+     "이어",
+     "지킴",
+     "지킴",
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어"
+    ]
+   }
+  },
+  "relation": {
+   "nPages": 16,
+   "small": [],
+   "cham": [],
+   "over": [],
+   "docOverflow": false,
+   "sum13": {
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "textContent": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "fs": "14px",
+    "color": "rgb(238, 220, 200)",
+    "display": "block",
+    "w": 344,
+    "h": 21.7,
+    "abovePane": true,
+    "withinPage": true,
+    "gapToPane": 16
+   },
+   "p12": {
+    "n": "12",
+    "pageH": 693,
+    "paneH": 486,
+    "paneTop": 8789.3,
+    "paneBottom": 9275.7,
+    "scrollOver": false,
+    "heading": "앞으로 열두 달, 인연·귀인의 높낮이",
+    "paneCount": 1
+   },
+   "p2": {
+    "stNote": 0,
+    "hasScorePct": false,
+    "tail": " 명식표와 무료 풀이가 이어져요. 달 안의 흐름과 대처법은 유료 풀이에서 열려요. 내 초롱 카드 간직하기 친구에게 초롱 건네기",
+    "bound": 1,
+    "acts": 2
+   },
+   "wholeHasScorePct": false,
+   "wholeHasOldPopular": false,
+   "wholeHasOldBaby": false,
+   "hi": {
+    "hi": {
+     "y": 3509.33,
+     "h": 48,
+     "cy": 3533.33
+    },
+    "em": {
+     "y": 3522.73,
+     "h": 24,
+     "cy": 3534.73
+    },
+    "b": {
+     "y": 3522.23,
+     "h": 22.19,
+     "cy": 3533.33
+    },
+    "emMarginTop": "0px",
+    "emDisplay": "flex",
+    "emTransform": "matrix(1, 0, 0, 1, 0, 1.4)",
+    "emCenterDelta": 1.4,
+    "emText": "水",
+    "bText": "물(水)"
+   },
+   "exfoldOpen": true,
+   "bars": 0,
+   "mstfoldOpen": false,
+   "mz13pane": 1,
+   "mz13col": 0,
+   "mz14pane": 1,
+   "mz14row": 0,
+   "im16": {
+    "im": "veil_love_neutral",
+    "src": "img/veil_love_neutral.jpg"
+   },
+   "im9": {
+    "im": "guide_thread",
+    "src": "img/guide_thread.jpg"
+   },
+   "hearts": 0,
+   "lockSmall": [
+    "12px",
+    "12px",
+    "12.5px"
+   ],
+   "pd": [
+    13857,
+    13888,
+    13918,
+    13949,
+    13979
+   ],
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "expected": {
+    "ok": true,
+    "c": {
+     "up": 3,
+     "keep": 5,
+     "rest": 4,
+     "total": 12
+    },
+    "len": 12,
+    "text": "힘이 붙는 달 3개 · 이어 가기 좋은 달 5개 · 잠시 지키는 달 4개",
+    "months": [
+     "힘",
+     "이어",
+     "지킴",
+     "지킴",
+     "힘",
+     "힘",
+     "지킴",
+     "이어",
+     "이어",
+     "이어",
+     "이어",
+     "지킴"
+    ]
+   }
+  }
+ },
+ "popular": {
+  "hidden": false,
+  "sub": "요즘 이런 이야기를 풀어 드려요",
+  "tiles": [
+   {
+    "k": "2027 신년 결 · 2,990원",
+    "em": "커피 한 잔 값으로 보는 2027 나의 운세 · 열두 달 흐름"
+   },
+   {
+    "k": "연애·결혼",
+    "em": "인연이 오는 달, 마음이 열리는 때"
+   },
+   {
+    "k": "일·이직",
+    "em": "승진·이직·직무 이동, 직장 옮기기 좋은 달"
+   },
+   {
+    "k": "재물·돈길",
+    "em": "돈이 머무는 자리, 모으기 좋은 때"
+   },
+   {
+    "k": "인연·귀인",
+    "em": "사람 사이의 내 결, 귀인이 오는 길"
+   },
+   {
+    "k": "임신·아기",
+    "em": "아이 소식이 가까워지는 때"
+   }
+  ],
+  "bodyHasOldPop": false,
+  "bodyHasOldBaby": false,
+  "bodyHasNewPop": true,
+  "bodyHasNewBaby": true,
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "small": [
+   {
+    "fs": 10.5,
+    "cls": "pj-hero-badge",
+    "txt": "✨ 2027 대표 풀이"
+   },
+   {
+    "fs": 8,
+    "cls": "",
+    "txt": "신년"
+   },
+   {
+    "fs": 11.5,
+    "cls": "",
+    "txt": "2027"
+   },
+   {
+    "fs": 11.5,
+    "cls": "",
+    "txt": "커피 한 잔 값으로 보는 2027 나의 운세 · 열두 달 흐름"
+   },
+   {
+    "fs": 11.5,
+    "cls": "pj-go",
+    "txt": "보러 가기 ›"
+   }
+  ]
+ },
+ "pb2": {
+  "nPages": 16,
+  "sum13": 0,
+  "pane": 1,
+  "heading": "앞으로 다섯 해, 아이 기운의 흐름",
+  "cham": [],
+  "over": [],
+  "errs": {
+   "pageerror": [],
+   "console": [],
+   "console_resource_fail_count": 0,
+   "requestfailed": []
+  },
+  "small": []
+ },
+ "popular_small_known_out_of_scope": [
+  {
+   "fs": 10.5,
+   "cls": "pj-hero-badge",
+   "txt": "✨ 2027 대표 풀이"
+  },
+  {
+   "fs": 8,
+   "cls": "",
+   "txt": "신년"
+  },
+  {
+   "fs": 11.5,
+   "cls": "",
+   "txt": "2027"
+  },
+  {
+   "fs": 11.5,
+   "cls": "",
+   "txt": "커피 한 잔 값으로 보는 2027 나의 운세 · 열두 달 흐름"
+  },
+  {
+   "fs": 11.5,
+   "cls": "pj-go",
+   "txt": "보러 가기 ›"
+  }
+ ],
+ "summary": {
+  "total": 66,
+  "pass": 66,
+  "all_pass": true
+ }
+}

@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """?draft= 회귀 — 사본에서 /api/drafts POST 는 route 목(QATEST01) → 990 nmmWR?draft=QATEST01 · 9900 gm68X?draft=QATEST01."""
-import json, pathlib
+import json, os, pathlib
 from harness import serve, H, drive
 OUT=pathlib.Path('/workspace/work/paljagyeol/visual-tone-v1-2026-12-27')
-serve((OUT/'index_tone_v1.html').read_bytes(), overrides={
+serve((OUT/os.environ.get('TONE_HTML','index_tone_v1.html')).read_bytes(), overrides={
  '/reviews_section.css':(OUT/'reviews_section.css').read_bytes(),'/reviews_section.js':(OUT/'reviews_section.js').read_bytes(),
  '/mongsil_library.css':(OUT/'mongsil_library.css').read_bytes(),'/mongsil_library.js':(OUT/'mongsil_library.js').read_bytes()})
 out={}
@@ -35,5 +35,5 @@ with H.sync_playwright() as pw:
     out['errs']=S.clean_errs()
     out['all_pass']=bool(all(out[k]['pass'] for k in ('990','9900')) and out['drafts_posted']==2 and not out['errs']['pageerror'] and not out['errs']['console'] and not out['errs']['requestfailed'])
     print('ALL_PASS', out['all_pass'])
-    json.dump(out, open(OUT/'qa'/'draft_regression.json','w'), ensure_ascii=False, indent=1)
+    json.dump(out, open(OUT/'qa'/('draft_regression%s.json'%os.environ.get('QA_SUFFIX','')),'w'), ensure_ascii=False, indent=1)
     S.close()

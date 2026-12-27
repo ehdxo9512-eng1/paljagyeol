@@ -1,0 +1,4 @@
+990 {'ok': True, 'code': 'QATEST01', 'opened': ['https://www.latpeed.com/products/nmmWR?draft=QATEST01'], 'expect': 'https://www.latpeed.com/products/nmmWR?draft=QATEST01', 'pass': True}
+9900 {'ok': True, 'code': 'QATEST01', 'opened': ['https://www.latpeed.com/products/gm68X?draft=QATEST01'], 'expect': 'https://www.latpeed.com/products/gm68X?draft=QATEST01', 'pass': True}
+drafts posted 2 ['topic_990', 'topic_9900']
+ALL_PASS True

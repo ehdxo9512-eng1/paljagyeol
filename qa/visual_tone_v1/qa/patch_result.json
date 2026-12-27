@@ -187,6 +187,42 @@
    "new": "<style id=\"tonev1\">…</style></body>"
   },
   {
+   "label": "v2-1: mzSum13() 함수 추가 (pjY·pjVerdict 로 12달 개수 계산)",
+   "count": 1,
+   "old": "function mzPane(n,lines,cap){\n var W=[86,72,92,60,78,54,88,66],h='';\n for(var i=0;i<lines;i++)h+='<i class=\"mz-sk\" style",
+   "new": "function mzPane(n,lines,cap){\n var W=[86,72,92,60,78,54,88,66],h='';\n for(var i=0;i<lines;i++)h+='<i class=\"mz-sk\" style"
+  },
+  {
+   "label": "v2-1: 12/16(열두 달) 가린 판 위에 mzSum13() 숫자 줄 삽입",
+   "count": 1,
+   "old": " if(PB2){\n  X+='<section class=\"pg dk me mz mz13\"><div class=\"glow\"></div><div class=\"mz-wrap\"><header><h2>'+P.p12[0]+'<",
+   "new": " if(PB2){\n  X+='<section class=\"pg dk me mz mz13\"><div class=\"glow\"></div><div class=\"mz-wrap\"><header><h2>'+P.p12[0]+'<"
+  },
+  {
+   "label": "v2-2: 2/16 맨 아래 「점수·퍼센트가 아닌…」 st-note 줄 삭제",
+   "count": 1,
+   "old": " +'<p class=\"st-note\">점수·퍼센트가 아닌 다섯 기운 개수와 균형만 보여 드려요</p>'\n",
+   "new": ""
+  },
+  {
+   "label": "v2-3a: 인기 화면 부제 교체",
+   "count": 1,
+   "old": "<p class=\"pj-sub\">지금 가장 많이 찾는 풀이예요</p>",
+   "new": "<p class=\"pj-sub\">요즘 이런 이야기를 풀어 드려요</p>"
+  },
+  {
+   "label": "v2-3b: 임신·아기 타일 한 줄 교체",
+   "count": 1,
+   "old": "<span class=\"pj-cb\"><strong>임신·아기</strong><em>아이 기운이 가장 강한 때</em></span>",
+   "new": "<span class=\"pj-cb\"><strong>임신·아기</strong><em>아이 소식이 가까워지는 때</em></span>"
+  },
+  {
+   "label": "v2-4: body 끝 <style id=\"tonev2\"> 주입 (oh-hi 엠블럼 중앙 · mz-sum13 14px)",
+   "count": 1,
+   "old": "</body>",
+   "new": "<style id=\"tonev2\">…</style></body>"
+  },
+  {
    "label": "reviews.js: 아바타 → 금박 이니셜",
    "count": 1,
    "old": "    // 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타·띠 이름 제거(개인 특정 방지)\n    var ava = el('span', 'rv-ava', AVI);\n    ava.setAttribute('a",
@@ -233,5 +269,16 @@
   "bytes": 1108455,
   "md5": "e32422b006ceb874e8c69d9b1bf3f523",
   "lines": 8198
- }
+ },
+ "html_v2": {
+  "bytes": 1110399,
+  "md5": "b9d5bc3fc571deec03bc756b036feb0d",
+  "lines": 8213
+ },
+ "v2_fixes": [
+  "v2-1 mz13 가린 판 위 14px 달 숫자(mzSum13)",
+  "v2-2 stat st-note 삭제",
+  "v2-3 인기 부제·임신 아기 한 줄",
+  "v2-4 oh-hi .em.sm 중앙 정렬"
+ ]
 }

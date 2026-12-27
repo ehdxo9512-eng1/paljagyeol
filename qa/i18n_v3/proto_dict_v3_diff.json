@@ -170,6 +170,104 @@
   "reason": "CHANGELOG §3 실제 저장 기준 수정안 — 형준님 승인 (t95 EN)"
  },
  {
+  "ko": "달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+  "field": "en",
+  "before": "Month-by-month flow · favourable days · how to respond · answers to your questions",
+  "after": "Month-by-month flow · favorable days · how to respond · answers to your questions",
+  "reason": "클로드 검수 — EN favourable → favorable (미국식 통일)"
+ },
+ {
+  "ko": "언제, 어떤 사람을",
+  "field": "en",
+  "before": "When and who ",
+  "after": "Who will you meet, ",
+  "reason": "클로드 검수 — EN \"When and who you'll meet?\" (틀린 문장) → \"Who will you meet, and when?\" (앞조각)"
+ },
+ {
+  "ko": "만날까?",
+  "field": "en",
+  "before": "you'll meet?",
+  "after": "and when?",
+  "reason": "클로드 검수 — EN \"When and who you'll meet?\" → \"Who will you meet, and when?\" (뒷조각)"
+ },
+ {
+  "ko": "마이에 직접 저장하는 정보",
+  "field": "ja",
+  "before": "この端末に保存する情報",
+  "after": "マイに保存する情報",
+  "reason": "클로드 검수(225) — 서버 계정 저장 기준으로 정정"
+ },
+ {
+  "ko": "마이에 직접 저장하는 정보",
+  "field": "en",
+  "before": "Saved on this device",
+  "after": "Saved in My",
+  "reason": "클로드 검수(225) — 서버 계정 저장 기준으로 정정"
+ },
+ {
+  "ko": "회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요.",
+  "field": "ja",
+  "before": "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報・ご住所・連絡先リストは受け取りません。",
+  "after": "メールアドレスと、鑑定のためにご入力いただいた内容をお預かりします。プロフィール写真・パスワード・電話番号・決済情報・ご住所・連絡先リストは受け取りません。",
+  "reason": "클로드 검수(224) — 「メールアドレスのみ」는 사실 아님(이름·생년월일도 받음) → 실제 저장 기준으로"
+ },
+ {
+  "ko": "회원번호와 닉네임만 받아요. 프로필 사진·카카오 비밀번호·전화번호·결제 정보·주소·친구 목록은 받지 않아요.",
+  "field": "en",
+  "before": "We keep only the email address you enter — no profile photo, password, phone number, payment details, address or contacts.",
+  "after": "We keep your email and the details you enter for your reading — no profile photo, password, phone number, payment details, address or contacts.",
+  "reason": "클로드 검수(224) — \"only the email\"는 사실 아님 → 실제 저장 기준으로"
+ },
+ {
+  "ko": "카카오에서 받는 건 회원번호·닉네임뿐이에요.",
+  "field": "ja",
+  "before": "お預かりするのはメールアドレスだけです。",
+  "after": "メールアドレスと、鑑定のためにご入力いただいた内容をお預かりします。",
+  "reason": "클로드 검수(234) — 「メールアドレスのみ」 정정"
+ },
+ {
+  "ko": "카카오에서 받는 건 회원번호·닉네임뿐이에요.",
+  "field": "en",
+  "before": "We only keep the email address you enter.",
+  "after": "We keep your email and the details you enter for your reading.",
+  "reason": "클로드 검수(234) — \"only the email\" 정정"
+ },
+ {
+  "ko": "회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+  "field": "ja",
+  "before": "メールアドレスのみをお預かりします。プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+  "after": "メールアドレスと、鑑定のためにご入力いただいた内容をお預かりします。プロフィール写真・パスワード・電話番号・決済情報は受け取りません。",
+  "reason": "클로드 검수(243) — 「メールアドレスのみ」 정정"
+ },
+ {
+  "ko": "회원번호·닉네임만 받아요. 프로필 사진·비밀번호·전화번호·결제 정보는 받지 않아요.",
+  "field": "en",
+  "before": "We keep only the email address you enter — no profile photo, password, phone number or payment details.",
+  "after": "We keep your email and the details you enter for your reading — no profile photo, password, phone number or payment details.",
+  "reason": "클로드 검수(243) — \"only the email\" 정정"
+ },
+ {
+  "ko": "팔자결 보호 안내",
+  "field": "ja",
+  "before": "Paljagyeol 保護のご案内",
+  "after": "個人情報保護のご案内",
+  "reason": "클로드 검수(242) — 「Paljagyeol 保護のご案内」 → 「個人情報保護のご案内」"
+ },
+ {
+  "ko": "결제한 주문 기록과 PDF는 전자상거래법에 따라 5년간 보관돼요. 풀이 번호나 결제 이메일로 계속 열어 볼 수 있어요.",
+  "field": "ja",
+  "before": "決済済みのご注文記録とPDFは、電子商取引法に基づき5年間保管されます。鑑定番号や決済メールで引き続き開けます。",
+  "after": "決済済みのご注文記録とPDFは、電子商取引法に基づき5年間保管されます。鑑定番号やご注文時のメールアドレスで引き続き開けます。",
+  "reason": "클로드 검수(252) — 「決済メールで」 → 「ご注文時のメールアドレスで」"
+ },
+ {
+  "ko": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 직장 안의 일은 고용노동부 1350에서 이야기를 들어 줘요.",
+  "field": "en",
+  "before": "You don't have to carry this alone. In an emergency call 911 (U.S.) or 110 (Japan). For domestic or relationship violence: 1-800-799-7233 (U.S. National DV Hotline) or #8008 (Japan). For workplace issues: 1-800-321-6742 (OSHA, U.S.) or 0120-811-610 (Japan).",
+  "after": "You don't have to carry this alone. In an emergency call 911 (U.S.) or 110 (Japan). For domestic or relationship violence: 1-800-799-7233 (U.S. National DV Hotline) or #8008 (Japan). For workplace issues: 1-800-669-4000 (EEOC, U.S.) or 0120-811-610 (Japan).",
+  "reason": "클로드 검수 — 미국 직장 괴롭힘 OSHA(작업안전) → EEOC 1-800-669-4000 (eeoc.gov 공식 확인: 1-800-669-4000)"
+ },
+ {
   "ko": "990원",
   "field": "ja/en",
   "before": null,

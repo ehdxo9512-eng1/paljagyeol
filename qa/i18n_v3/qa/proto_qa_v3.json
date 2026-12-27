@@ -997,6 +997,22 @@
      "why": "scrollw",
      "tag": "SPAN",
      "cls": "gtxt",
+     "t": "Love & Marriage Who will you meet, and w",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtsub",
+     "t": "Who will you meet, and when?",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtxt",
      "t": "Wealth & Money Where will money come fro",
      "sw": 191,
      "cw": 184
@@ -1050,6 +1066,22 @@
      "t": "New Year",
      "sw": 68,
      "cw": 63
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtxt",
+     "t": "Love & Marriage Who will you meet, and w",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtsub",
+     "t": "Who will you meet, and when?",
+     "sw": 191,
+     "cw": 184
     },
     {
      "why": "scrollw",
@@ -1404,7 +1436,7 @@
   },
   "back_ko": {
    "lang": "ko",
-   "url": "http://127.0.0.1:38849/index.html",
+   "url": "http://127.0.0.1:45379/index.html",
    "h1": "그대가 태어난 날의 여덟 글자, 그 안에 그대의 때가 적혀 있어요",
    "baby_display": "flex",
    "tokushoho_hidden": true
@@ -1492,7 +1524,7 @@
    "v3_t95": true
   },
   "en": {
-   "has_ko_in_body_len": 3512,
+   "has_ko_in_body_len": 3514,
    "texts": {
     "who to keep at a distance": false,
     "Who to keep close,": false,

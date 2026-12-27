@@ -26,3 +26,8 @@
 | `paypal_stub/` | 확정 가격 매핑으로 갱신된 env·stub·spec·README |
 | `PAYPAL_SETUP_CHECKLIST.md` | §3 맨 위 「확정 해외 가격표」 블록 추가 |
 | `BUILD_MANIFEST.md` | md5·바이트 표 |
+
+## 09:36 클로드 추가 검수 (`1586536968723107953`) 반영
+- 글: EN `Who will you meet, and when?` · `favorable` · JA `個人情報保護のご案内` · `ご注文時のメールアドレスで` · `メールアドレスと、鑑定のためにご入力いただいた内容をお預かりします` / `We keep your email and the details you enter for your reading` · EEOC 1-800-669-4000 · `マイに保存する情報` / `Saved in My`
+- PayPal 스텁 7건: capture_id=resource.id · 환불 up-link 원래 capture + 부분/전액 구분 · 금액·통화 일치 검증 · PENDING 대기/COMPLETED만 생성 · 결정적 PayPal-Request-Id · 손님 입력 메일로 발송 · 확정 가격표 — `python3 paypal_stub/paypal_routes_stub.py` selftest ALL PASS
+- 자세한 표는 `CHANGELOG_V3.md` §7

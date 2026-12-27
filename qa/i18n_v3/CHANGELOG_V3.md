@@ -116,3 +116,37 @@ html[lang="ja"] .hcopy .hcta{margin-top:8px}
 | `paypal_stub/*` | 가격 매핑 갱신 (env · stub · spec · README) |
 | `PAYPAL_SETUP_CHECKLIST.md` | §3 맨 위 「확정 해외 가격표」 블록 추가 |
 | `BUILD_MANIFEST.md` | md5 목록 |
+
+---
+
+## 7. 09:36 클로드 추가 검수 (`1586536968723107953`) 반영
+
+### 7.1 글 (사전 v3 diff 59행으로 증가)
+| 위치 | 전 | 후 |
+|---|---|---|
+| EN 연애 주제 카드 (t35+t36) | `When and who ` + `you'll meet?` | `Who will you meet, ` + `and when?` |
+| EN (t13) | `favourable days` | `favorable days` (미국식 통일) |
+| JA (t242) | `Paljagyeol 保護のご案内` | `個人情報保護のご案内` |
+| JA (t252) | `決済メールで引き続き開けます。` | `ご注文時のメールアドレスで引き続き開けます。` |
+| JA (t224·t234·t243) | `メールアドレスのみをお預かりします。` / `お預かりするのはメールアドレスだけです。` | `メールアドレスと、鑑定のためにご入力いただいた内容をお預かりします。` |
+| EN (t224·t234·t243) | `We keep only the email address you enter` / `We only keep the email address you enter.` | `We keep your email and the details you enter for your reading` |
+| EN (t211) 직장 상담 | `1-800-321-6742 (OSHA, U.S.)` | `1-800-669-4000 (EEOC, U.S.)` — eeoc.gov 공식 확인(2026-12-27, `eeoc.gov/4-ways-contact-eeoc`: "Call 1-800-669-4000") |
+| JA/EN (t225) | `この端末に保存する情報` / `Saved on this device` | `マイに保存する情報` / `Saved in My` — 마이 출생정보는 서버 계정(`/api/auth/profile/birth`, `mongsil_library.js`)에 저장됨을 확인. t174 보관함 태그 `이 기기에 저장됨`(비로그인 localStorage)은 정확하므로 그대로 유지 |
+| 임신 잔여 문구 | 3단계 근거 목록 `妊娠・子ども` / `Pregnancy & Baby` 는 §4 에서 이미 정리 (QA 0건) | — |
+
+검수(렌더 DOM · 390×844): EN `Who will you meet,`·`and when?`·`favorable`·`We keep your email and the details…` 표시 ✅ / `When and who`·`you'll meet?`·`favourable`·`OSHA`·`only the email` 0건. JA `個人情報保護のご案内`·`ご注文時のメールアドレスで`·`メールアドレスと、鑑定のために…`·`マイに保存する情報` 표시 ✅ / `Paljagyeol 保護`·`決済メールで`·`メールアドレスのみ`·`この端末に保存する情報` 0건.
+
+**남은 것(형준님 지시 범위 밖 · 다음 작업 후보)**: 클로드가 언급한 「맛보기 그림 세 장이 한국어예요 → JA/EN 그림으로」 는 이미지 제작이 필요해 이번 범위에서 하지 않음.
+
+### 7.2 PayPal 스텁 7건 (`paypal_stub/paypal_routes_stub.py`)
+| # | 클로드 지적 | 수정 |
+|---|---|---|
+| 1 | `capture_id = rid or res["id"]` → 알림 번호가 들어감 | `classify_webhook_event()`: capture id = `resource["id"]`, `event_id`(rid)와 분리 |
+| 2 | 환불은 `resource.id` 가 환불 번호 → 주문 못 찾음, 부분환불도 전액으로 기록 | `capture_id_from_up_link()` — `links[rel=up]` URL(`/v2/payments/captures/{id}`)에서 원래 capture id 추출 · `refund_effect()` — capture.status(`REFUNDED`/`PARTIALLY_REFUNDED`) 또는 금액 비교로 `refunded` vs `partially_refunded` |
+| 3 | 받은 금액·통화가 가격표와 같은지 확인 없음 | `amount_matches_price(product_id, currency, value)` · `can_create_reading()` · `get_order()`/`order_product_id()`(reference_id=product_id) |
+| 4 | `PENDING` 에도 책 생성 | `PAYMENT.CAPTURE.PENDING → pending`, `should_fulfill = (event == COMPLETED and status == COMPLETED)` — PENDING 은 대기 |
+| 5 | `PayPal-Request-Id` 가 호출마다 새 난수 | `create_request_id(draft_code, product_id)` = `create-{draft_code}-{sku}` · `capture_request_id(order_id)` = `capture-{order_id}` (결정적 · `_api(..., request_id=)`) |
+| 6 | 책 발송 메일이 PayPal payer 메일 | `payer_email` 은 참고·30일 파기용만 · 발송은 손님이 입력한 메일(orders.email / draft fields) — docstring·SQL 주석에 명시 |
+| 7 | 가격표 | DEFAULT_PRICES 199/300 · 499/680 · 1299/1800 · 2499/3480 (env 동일) ✅ |
+
+**자체 점검** (`python3 paypal_stub/paypal_routes_stub.py`, 네트워크 없음 → `[selftest] ALL PASS`): idempotent Request-Id · capture_id=resource.id · COMPLETED→생성 가능 / PENDING·금액 불일치→불가 · 환불 up-link→원래 capture+부분/전액 구분 · 8개 가격(¥300/$1.99·¥680/$4.99·¥1,800/$12.99·¥3,480/$24.99) 일치, $19.99 불일치.

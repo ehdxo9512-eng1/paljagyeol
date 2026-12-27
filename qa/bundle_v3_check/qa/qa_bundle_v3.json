@@ -1,0 +1,413 @@
+{
+ "meta": {
+  "input": "/workspace/work/paljagyeol/bundle-v3-check-2026-12-27/inputs/index_bundle_v3.html",
+  "input_md5": "697f748651d82f5e81fd44026f973b67",
+  "sim_index_md5": "697f748651d82f5e81fd44026f973b67",
+  "sim_index_bytes": 1097347
+ },
+ "t1_top": {
+  "vh": 844,
+  "vw": 390,
+  "scrollY": 0,
+  "visCount": 29,
+  "visTop": [
+   "팔자결",
+   "무료로 보기",
+   "한국천문연구원 절기 자료로 계산한 만세력",
+   "그대가 태어난 날의",
+   "여덟 글자,",
+   "그 안에",
+   "그대의",
+   "때가",
+   "적혀 있어요",
+   "내 사주와 타고난 결,",
+   "흐름의 첫머리를 무료로 먼저 보여 드려요.",
+   "무료",
+   "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "유료",
+   "달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+   "무료로 내 사주 펼치기",
+   "오늘 바로 보는 결",
+   "오늘 하루 가볍게",
+   "오늘의 운세",
+   "무료",
+   "오늘 하루 내 결",
+   "신년운세",
+   "2,990원",
+   "2027",
+   "신년 결"
+  ],
+  "cssHits": [],
+  "cssHitCount": 0,
+  "styleOpen": 18,
+  "styleClose": 18,
+  "rawCssTextLines": [],
+  "bodyScrollWidth": 390,
+  "innerWidth": 390,
+  "title": "팔자결, 그림으로 보는 사주의 결",
+  "bg": "rgb(5, 7, 15)",
+  "screenshot": "/workspace/work/paljagyeol/bundle-v3-check-2026-12-27/qa/captures/t1_top_390.png",
+  "first600": "팔자결\n무료로 보기\n\n한국천문연구원 절기 자료로 계산한 만세력\n\n그대가 태어난 날의\n여덟 글자, 그 안에\n그대의 때가 적혀 있어요\n\n내 사주와 타고난 결, 흐름의 첫머리를 무료로 먼저 보여 드려요.\n\n무료\n정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\n유료\n달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답\n무료로 내 사주 펼치기\n오늘 바로 보는 결\n오늘 하루 가볍게\n오늘의 운세\n무료\n오늘 하루 내 결\n생년월일만 넣으면 오늘의 결을 봐요\n신년운세\n2,990원\n2027 신년 결\n커피 한 잔 값으로 보는 2027 나의 운세 ❤️\n알고 싶은 갈래\n어떤 이야기가 궁금하세요?\n연애·결혼\n언제, 어떤 사람을 만날까?\n일·이직\n언제, 어디로 옮기면 좋을까?\n임신·아기\n언제, 어떤 아이로 올까?\n재물·돈길\n돈은 어디로 들어올까?\n인연·귀인\n가까워질 사람, 거리 둘 사람\n태어난 날과 시\n● 표시만 적으면 돼요\n이름\n풀이에서 부를 호칭이에요 · 선택\n생년월일 \n양력\n음력\n년\n월\n일\n태어난 시각\n시계로 고르기\n비워 두면 여섯 글자만 보여요. 시각까지 넣으면 여덟 글자로 더 세밀하게 봐요.\n태어난 시각을 몰라요\n성별\n여성\n남성\n대운과 기운을 읽는 기준",
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ },
+ "t2_draft": {
+  "990": {
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "loadHidden": true,
+    "badHidden": true,
+    "askHidden": true,
+    "global": "ABCD2345",
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.",
+    "title": "풀이 번호가 준비됐어요"
+   },
+   "opened": [
+    "https://www.latpeed.com/products/nmmWR?draft=ABCD2345"
+   ],
+   "req": {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_990\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+   },
+   "expect": "https://www.latpeed.com/products/nmmWR?draft=ABCD2345",
+   "pass": true
+  },
+  "9900": {
+   "ask": {
+    "askHidden": false,
+    "need": 1,
+    "chips": [
+     "새 인연은 언제쯤",
+     "이 사람과 이어질까",
+     "나와 맞는 사람은",
+     "고백하기 좋은 때는",
+     "연락을 먼저 해도 될까"
+    ]
+   },
+   "goDisabledAfterFill": false,
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "loadHidden": true,
+    "badHidden": true,
+    "askHidden": true,
+    "global": "ABCD2345",
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.",
+    "title": "풀이 번호가 준비됐어요"
+   },
+   "opened": [
+    "https://www.latpeed.com/products/gm68X?draft=ABCD2345"
+   ],
+   "req": {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_9900\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+   },
+   "expect": "https://www.latpeed.com/products/gm68X?draft=ABCD2345",
+   "pass": true
+  },
+  "19800": {
+   "ask": {
+    "askHidden": false,
+    "need": 3,
+    "chips": [
+     "새 인연은 언제쯤",
+     "이 사람과 이어질까",
+     "나와 맞는 사람은",
+     "고백하기 좋은 때는",
+     "연락을 먼저 해도 될까"
+    ]
+   },
+   "goDisabledAfterFill": false,
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "loadHidden": true,
+    "badHidden": true,
+    "askHidden": true,
+    "global": "ABCD2345",
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.",
+    "title": "풀이 번호가 준비됐어요"
+   },
+   "opened": [
+    "https://www.latpeed.com/products/3yJN5?draft=ABCD2345"
+   ],
+   "req": {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_19800\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\",\"이 사람과 오래 갈까\",\"이별 후 언제쯤 마음이 편해질까\"]}"
+   },
+   "expect": "https://www.latpeed.com/products/3yJN5?draft=ABCD2345",
+   "pass": true
+  },
+  "newyear2990": {
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "loadHidden": true,
+    "badHidden": true,
+    "askHidden": true,
+    "global": "ABCD2345",
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요.",
+    "title": "풀이 번호가 준비됐어요"
+   },
+   "opened": [
+    "https://www.latpeed.com/products/edFxr?draft=ABCD2345"
+   ],
+   "req": {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"newyear_990\",\"topic\":\"newyear\",\"name\":\"\",\"birth\":{\"y\":1995,\"m\":3,\"d\":14},\"lunar\":false,\"leap\":false,\"time\":\"14:30\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"worries\":[]}"
+   },
+   "expect": "https://www.latpeed.com/products/edFxr?draft=ABCD2345",
+   "pass": true
+  },
+  "requests": [
+   {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_990\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+   },
+   {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_9900\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+   },
+   {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"topic_19800\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1994,\"m\":7,\"d\":21},\"lunar\":false,\"leap\":false,\"time\":\"09:10\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\",\"이 사람과 오래 갈까\",\"이별 후 언제쯤 마음이 편해질까\"]}"
+   },
+   {
+    "url": "https://api.paljagyeol.com/api/drafts",
+    "method": "POST",
+    "body": "{\"productId\":\"newyear_990\",\"topic\":\"newyear\",\"name\":\"\",\"birth\":{\"y\":1995,\"m\":3,\"d\":14},\"lunar\":false,\"leap\":false,\"time\":\"14:30\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"worries\":[]}"
+   }
+  ],
+  "real_external_hits": {
+   "latpeed": [],
+   "aborted_count": 8,
+   "aborted_sample": [
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+   ]
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ },
+ "t3_cards": {
+  "solo": {
+   "t0": "내 연애 사주 핵심 한 장",
+   "t1": "언제, 어떤 사람을 만날까",
+   "t2": "만날 사람부터 마음을 붙잡는 때까지\n추천",
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 분위기 그림",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 분위기 그림",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ]
+  },
+  "date": {
+   "t0": "내 연애 사주 핵심 한 장",
+   "t1": "우리 사이, 언제 더 가까워질까",
+   "t2": "가까워지는 때부터 부딪칠 때까지\n추천",
+   "li990": [
+    "내 연애 사주 한 판",
+    "내게 편한 사람의 모습",
+    "둘이 가 보면 좋은 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "둘이 가 보면 좋은 곳 그림, 방위 지도",
+    "둘이 약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "둘이 편할 때와 부딪칠 때",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "둘이 가 보면 좋은 곳 그림, 방위 지도",
+    "둘이 약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "둘이 편할 때와 부딪칠 때",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ]
+  },
+  "back": {
+   "t0": "내 연애 사주 핵심 한 장",
+   "t1": "이 마음, 언제쯤 편해질까",
+   "t2": "지난 마음부터 다음 걸음까지\n추천",
+   "li990": [
+    "내 연애 사주 한 판",
+    "내게 편한 사람의 모습",
+    "마음을 쉬게 할 곳, 분위기 그림",
+    "나를 위해 비워 둘 날",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "마음을 쉬게 할 곳 그림, 방위 지도",
+    "나를 위해 비워 둘 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "마음을 쉬게 할 곳 그림, 방위 지도",
+    "나를 위해 비워 둘 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ]
+  },
+  "married": {
+   "t0": "내 부부 사주 핵심 한 장",
+   "t1": "우리 부부, 언제 더 편해질까",
+   "t2": "편해지는 때부터 부딪칠 때까지\n추천",
+   "li990": [
+    "내 부부 사주 한 판",
+    "배우자 자리로 보는 곁의 사람",
+    "둘이 가 보면 좋은 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "배우자 자리로 본 분위기 그림",
+    "둘이 가 보면 좋은 곳 그림, 방위 지도",
+    "둘이 약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "둘이 편할 때와 부딪칠 때",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "배우자 자리로 본 분위기 그림",
+    "둘이 가 보면 좋은 곳 그림, 방위 지도",
+    "둘이 약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "둘이 편할 때와 부딪칠 때",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ]
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ }
+}

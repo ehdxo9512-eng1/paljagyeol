@@ -1,0 +1,60 @@
+{
+ "persona": {
+  "name": "하람",
+  "y": 1994,
+  "m": 7,
+  "d": 21,
+  "time": "09:10",
+  "city": "서울",
+  "gender": "female",
+  "status_label": "지금은 혼자예요"
+ },
+ "status_label": "지금은 혼자예요",
+ "product": "topic_990",
+ "amount": 990,
+ "topic": "love",
+ "deliverable": "screen",
+ "note": "가상 인물(솔로) · 990원 8쪽 화면 QA용. 실주문/실결제 아님.",
+ "pages": 8,
+ "heads": [
+  [
+   "",
+   "pg cv2"
+  ],
+  [
+   "내 사주 한 판",
+   "pg dpwrap"
+  ],
+  [
+   "내 배우자 자리",
+   "pg dpwrap"
+  ],
+  [
+   "인연이 있는 곳",
+   "pg ph"
+  ],
+  [
+   "2027년 1월 · 잠시 지키는 달",
+   "pg dpwrap"
+  ],
+  [
+   "이날 약속 잡아요",
+   "pg dpwrap"
+  ],
+  [
+   "연애에서 되풀이되는 일",
+   "pg dpwrap"
+  ],
+  [
+   "이어지는 이야기",
+   "pg t990next"
+  ]
+ ],
+ "hold": false,
+ "layout": "v18",
+ "notice": "화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요.",
+ "screen_json_md5": "eefe5bd9cc957a79e98b43bd82a370e9",
+ "html_md5": "96135612878669ba88bc4f34283e54a1",
+ "html_bytes": 190643,
+ "via": "live pdfgen.py 9b2fa001 + live topic_maker_v2.html 2d7b0c1e + live screen.html template (로컬 사본)"
+}

@@ -1,0 +1,454 @@
+{
+ "city_names_len": 73,
+ "old42_all_ok": true,
+ "new69_matched_true": 1,
+ "new69_fallback_seoul": 68,
+ "new69_matched_map": [
+  [
+   "Osaka",
+   "도쿄"
+  ]
+ ],
+ "new69_fallback": [
+  "Sapporo",
+  "Akita",
+  "Sendai",
+  "Niigata",
+  "Utsunomiya",
+  "Saitama",
+  "Chiba",
+  "Yokohama",
+  "Nagano",
+  "Shizuoka",
+  "Nagoya",
+  "Kanazawa",
+  "Kyoto",
+  "Kobe",
+  "Okayama",
+  "Hiroshima",
+  "Matsue",
+  "Takamatsu",
+  "Matsuyama",
+  "Kochi",
+  "Fukuoka",
+  "Nagasaki",
+  "Kumamoto",
+  "Oita",
+  "Miyazaki",
+  "Kagoshima",
+  "Naha",
+  "Boston",
+  "Washington, D.C.",
+  "Philadelphia",
+  "Atlanta",
+  "Miami",
+  "Detroit",
+  "Houston",
+  "Minneapolis",
+  "New Orleans",
+  "Phoenix",
+  "Salt Lake City",
+  "Seattle",
+  "San Francisco",
+  "San Diego",
+  "Las Vegas",
+  "Anchorage",
+  "Montreal",
+  "Calgary",
+  "Winnipeg",
+  "Halifax",
+  "Manchester",
+  "Edinburgh",
+  "Dublin",
+  "Amsterdam",
+  "Rome",
+  "Stockholm",
+  "Athens",
+  "Melbourne",
+  "Brisbane",
+  "Adelaide",
+  "Perth",
+  "Kuala Lumpur",
+  "Dhaka",
+  "Karachi",
+  "Cairo",
+  "Nairobi",
+  "Cape Town",
+  "Buenos Aires",
+  "Santiago",
+  "Lima",
+  "Bogota"
+ ],
+ "numeric_73_86_141": [
+  [
+   "73",
+   "서울",
+   false
+  ],
+  [
+   "86",
+   "서울",
+   false
+  ],
+  [
+   "141",
+   "서울",
+   false
+  ]
+ ],
+ "draft_osaka": {
+  "city": "도쿄",
+  "time": "02:30"
+ },
+ "draft_osaka_has_lang": false,
+ "draft_washington": "서울",
+ "draft_tokyo_ko": "도쿄",
+ "draft_73": "서울",
+ "new69_table": [
+  {
+   "sent": "Sapporo",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Akita",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Sendai",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Niigata",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Utsunomiya",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Saitama",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Chiba",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Yokohama",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Nagano",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Shizuoka",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Nagoya",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kanazawa",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kyoto",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Osaka",
+   "server_city": "도쿄",
+   "matched": true
+  },
+  {
+   "sent": "Kobe",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Okayama",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Hiroshima",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Matsue",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Takamatsu",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Matsuyama",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kochi",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Fukuoka",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Nagasaki",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kumamoto",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Oita",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Miyazaki",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kagoshima",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Naha",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Boston",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Washington, D.C.",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Philadelphia",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Atlanta",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Miami",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Detroit",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Houston",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Minneapolis",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "New Orleans",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Phoenix",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Salt Lake City",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Seattle",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "San Francisco",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "San Diego",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Las Vegas",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Anchorage",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Montreal",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Calgary",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Winnipeg",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Halifax",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Manchester",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Edinburgh",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Dublin",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Amsterdam",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Rome",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Stockholm",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Athens",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Melbourne",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Brisbane",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Adelaide",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Perth",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Kuala Lumpur",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Dhaka",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Karachi",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Cairo",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Nairobi",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Cape Town",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Buenos Aires",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Santiago",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Lima",
+   "server_city": "서울",
+   "matched": false
+  },
+  {
+   "sent": "Bogota",
+   "server_city": "서울",
+   "matched": false
+  }
+ ]
+}

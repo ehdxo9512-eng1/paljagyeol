@@ -1,0 +1,1641 @@
+{
+ "meta": {
+  "v3_ja": {
+   "md5": "a9588f6c392b2ede90027f937d71aea6",
+   "bytes": 1112317
+  },
+  "v3_en": {
+   "md5": "813051489a6a043165a7ee818e6880cf",
+   "bytes": 1096644
+  },
+  "v31_ja": {
+   "md5": "b4ef7fe4d1b6162f79fce523c0ff3971",
+   "bytes": 1114535
+  },
+  "v31_en": {
+   "md5": "09ff44a956929a180676689b445bc682",
+   "bytes": 1098862
+  }
+ },
+ "langs": {
+  "v3_ja": {
+   "lang": "ja",
+   "ov_open": true,
+   "nyC": {
+    "count": 112,
+    "cities": 111,
+    "vals": [
+     8,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     132,
+     133,
+     134,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     40,
+     41,
+     128,
+     129,
+     130,
+     131,
+     21,
+     28,
+     29,
+     30,
+     31,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141
+    ],
+    "label": "生まれた都市",
+    "sample": [
+     {
+      "v": "",
+      "n": "近い都市を選んでください",
+      "dc": null
+     },
+     {
+      "v": "8",
+      "n": "東京",
+      "dc": null
+     },
+     {
+      "v": "73",
+      "n": "札幌",
+      "dc": null
+     },
+     {
+      "v": "8",
+      "n": "東京",
+      "dc": null
+     },
+     {
+      "v": "86",
+      "n": "大阪",
+      "dc": null
+     },
+     {
+      "v": "32",
+      "n": "ニューヨーク",
+      "dc": null
+     },
+     {
+      "v": "37",
+      "n": "ロサンゼルス",
+      "dc": null
+     },
+     {
+      "v": "102",
+      "n": "ワシントンD.C.",
+      "dc": null
+     },
+     {
+      "v": "141",
+      "n": "ボゴタ",
+      "dc": null
+     }
+    ]
+   },
+   "require_city": {
+    "err": "生まれた時刻を入れた方は、いちばん近い都市も選んでください。",
+    "has_res": false,
+    "text_md5": null,
+    "text_len": 0,
+    "head": ""
+   },
+   "free": {
+    "err": null,
+    "has_res": true,
+    "text_md5": "41a5dec4f2",
+    "text_len": 1567,
+    "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に",
+    "imgs": {
+     "count": 0,
+     "items": [],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 0,
+     "steps": 0,
+     "rows": 1,
+     "flow": 2,
+     "buyBtn": 1,
+     "lock": 1
+    }
+   },
+   "paid": {
+    "imgs": {
+     "count": 2,
+     "items": [
+      {
+       "src": "https://paljagyeol.com/img/guide_cover.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      },
+      {
+       "src": "https://paljagyeol.com/img/lantern_end.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      }
+     ],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "buyBtn": 0,
+     "lock": 0
+    },
+    "cover": {
+     "src": "tps://paljagyeol.com/img/guide_cover.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "caption": "2027年 丁未 わたしの一年 静かに深まる年"
+    },
+    "end": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true
+    }
+   },
+   "boundary": {
+    "1990-06-15 23:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "3ffd36958b",
+      "text_len": 9522,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分け合う年  あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気  2027年 一年のまとめ 踏んばって大きくなる年  責任とプ"
+     },
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     }
+    },
+    "1990-02-04 00:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "3646e52ca0",
+      "text_len": 9607,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     },
+     "뉴욕(32)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "7228b16f27",
+      "text_len": 9585,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     },
+     "LA(37)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "7228b16f27",
+      "text_len": 9585,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     }
+    },
+    "1990-06-15 23:15": {
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     }
+    }
+   },
+   "payload": {
+    "flow_0230_osaka": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "707585459f",
+     "text_len": 1539,
+     "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に"
+    },
+    "sheet": {
+     "ok": false,
+     "bad": true,
+     "code": "",
+     "err": "입력한 정보를 찾지 못했어요. 처음 화면에서 한 번만 다시 적어 주세요."
+    },
+    "draft_req": null,
+    "flow_unknown_nocity": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "707585459f",
+     "text_len": 1539,
+     "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に"
+    },
+    "draft_req2": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": null,
+     "unknownTime": true,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    }
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   },
+   "aborted": [
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR"
+   ]
+  },
+  "v3_en": {
+   "lang": "en",
+   "ov_open": true,
+   "nyC": {
+    "count": 112,
+    "cities": 111,
+    "vals": [
+     116,
+     104,
+     101,
+     118,
+     34,
+     35,
+     36,
+     106,
+     120,
+     39,
+     107,
+     115,
+     37,
+     105,
+     108,
+     117,
+     109,
+     32,
+     103,
+     110,
+     111,
+     114,
+     113,
+     112,
+     33,
+     38,
+     102,
+     119,
+     124,
+     127,
+     24,
+     123,
+     122,
+     23,
+     27,
+     26,
+     121,
+     22,
+     25,
+     125,
+     126,
+     130,
+     41,
+     129,
+     128,
+     131,
+     40,
+     15,
+     9,
+     20,
+     133,
+     13,
+     14,
+     11,
+     18,
+     134,
+     132,
+     16,
+     19,
+     10,
+     17,
+     12,
+     74,
+     79,
+     94,
+     89,
+     99,
+     84,
+     87,
+     93,
+     96,
+     85,
+     90,
+     92,
+     98,
+     81,
+     95,
+     83,
+     100,
+     76,
+     97,
+     88,
+     86,
+     78,
+     73,
+     75,
+     82,
+     91,
+     8,
+     77,
+     80,
+     5,
+     4,
+     2,
+     6,
+     3,
+     1,
+     7,
+     0,
+     141,
+     138,
+     135,
+     137,
+     21,
+     29,
+     28,
+     140,
+     31,
+     136,
+     139,
+     30
+    ],
+    "label": "City of birth",
+    "sample": [
+     {
+      "v": "",
+      "n": "Choose the nearest city",
+      "dc": null
+     },
+     {
+      "v": "116",
+      "n": "Anchorage",
+      "dc": null
+     },
+     {
+      "v": "104",
+      "n": "Atlanta",
+      "dc": null
+     },
+     {
+      "v": "37",
+      "n": "Los Angeles",
+      "dc": null
+     },
+     {
+      "v": "32",
+      "n": "New York",
+      "dc": null
+     },
+     {
+      "v": "102",
+      "n": "Washington, D.C.",
+      "dc": null
+     },
+     {
+      "v": "86",
+      "n": "Osaka",
+      "dc": null
+     },
+     {
+      "v": "8",
+      "n": "Tokyo",
+      "dc": null
+     },
+     {
+      "v": "141",
+      "n": "Bogota",
+      "dc": null
+     }
+    ]
+   },
+   "require_city": {
+    "err": "You entered a birth time, so please choose the nearest city too.",
+    "has_res": false,
+    "text_md5": null,
+    "text_len": 0,
+    "head": ""
+   },
+   "free": {
+    "err": null,
+    "has_res": true,
+    "text_md5": "445198e731",
+    "text_len": 3148,
+    "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a ",
+    "imgs": {
+     "count": 0,
+     "items": [],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 0,
+     "steps": 0,
+     "rows": 1,
+     "flow": 2,
+     "buyBtn": 1,
+     "lock": 1
+    }
+   },
+   "paid": {
+    "imgs": {
+     "count": 1,
+     "items": [
+      {
+       "src": "https://paljagyeol.com/img/lantern_end.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      }
+     ],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "buyBtn": 0,
+     "lock": 0
+    },
+    "cover": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "caption": "2027 · 丁未 (Ding Wei) My year A year of quietly going deeper"
+    },
+    "end": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true
+    }
+   },
+   "boundary": {
+    "1990-06-15 23:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "e4235309fe",
+      "text_len": 19891,
+      "head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of sharing the heavy load  Your Day Master 辛 (Yin "
+     },
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     }
+    },
+    "1990-02-04 00:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1fe05281a7",
+      "text_len": 20378,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     },
+     "뉴욕(32)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1949b94b94",
+      "text_len": 20262,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     },
+     "LA(37)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1949b94b94",
+      "text_len": 20262,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     }
+    },
+    "1990-06-15 23:15": {
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     }
+    }
+   },
+   "payload": {
+    "flow_0230_osaka": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "17c199382f",
+     "text_len": 3075,
+     "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a "
+    },
+    "sheet": {
+     "ok": false,
+     "bad": true,
+     "code": "",
+     "err": "입력한 정보를 찾지 못했어요. 처음 화면에서 한 번만 다시 적어 주세요."
+    },
+    "draft_req": null,
+    "flow_unknown_nocity": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "17c199382f",
+     "text_len": 3075,
+     "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a "
+    },
+    "draft_req2": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": null,
+     "unknownTime": true,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    }
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   },
+   "aborted": [
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR"
+   ]
+  },
+  "v31_ja": {
+   "lang": "ja",
+   "ov_open": true,
+   "nyC": {
+    "count": 112,
+    "cities": 111,
+    "vals": [
+     8,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     132,
+     133,
+     134,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     40,
+     41,
+     128,
+     129,
+     130,
+     131,
+     21,
+     28,
+     29,
+     30,
+     31,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141
+    ],
+    "label": "生まれた都市",
+    "sample": [
+     {
+      "v": "",
+      "n": "近い都市を選んでください",
+      "dc": null
+     },
+     {
+      "v": "8",
+      "n": "東京",
+      "dc": "도쿄"
+     },
+     {
+      "v": "73",
+      "n": "札幌",
+      "dc": "Sapporo"
+     },
+     {
+      "v": "8",
+      "n": "東京",
+      "dc": "도쿄"
+     },
+     {
+      "v": "86",
+      "n": "大阪",
+      "dc": "Osaka"
+     },
+     {
+      "v": "32",
+      "n": "ニューヨーク",
+      "dc": "뉴욕"
+     },
+     {
+      "v": "37",
+      "n": "ロサンゼルス",
+      "dc": "로스앤젤레스"
+     },
+     {
+      "v": "102",
+      "n": "ワシントンD.C.",
+      "dc": "Washington, D.C."
+     },
+     {
+      "v": "141",
+      "n": "ボゴタ",
+      "dc": "Bogota"
+     }
+    ]
+   },
+   "require_city": {
+    "err": "生まれた時刻を入れた方は、いちばん近い都市も選んでください。",
+    "has_res": false,
+    "text_md5": null,
+    "text_len": 0,
+    "head": ""
+   },
+   "free": {
+    "err": null,
+    "has_res": true,
+    "text_md5": "41a5dec4f2",
+    "text_len": 1567,
+    "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に",
+    "imgs": {
+     "count": 0,
+     "items": [],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 0,
+     "steps": 0,
+     "rows": 1,
+     "flow": 2,
+     "buyBtn": 1,
+     "lock": 1
+    }
+   },
+   "paid": {
+    "imgs": {
+     "count": 2,
+     "items": [
+      {
+       "src": "https://paljagyeol.com/img/guide_cover.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      },
+      {
+       "src": "https://paljagyeol.com/img/lantern_end.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      }
+     ],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "buyBtn": 0,
+     "lock": 0
+    },
+    "cover": {
+     "src": "tps://paljagyeol.com/img/guide_cover.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "caption": "2027年 丁未 わたしの一年 静かに深まる年"
+    },
+    "end": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true
+    }
+   },
+   "boundary": {
+    "1990-06-15 23:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "3ffd36958b",
+      "text_len": 9522,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分け合う年  あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気  2027年 一年のまとめ 踏んばって大きくなる年  責任とプ"
+     },
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     }
+    },
+    "1990-02-04 00:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "3646e52ca0",
+      "text_len": 9607,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     },
+     "뉴욕(32)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "7228b16f27",
+      "text_len": 9585,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     },
+     "LA(37)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "7228b16f27",
+      "text_len": 9585,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年  あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気  2027年 一年のまとめ 立場が整う年  秩序と責任"
+     }
+    },
+    "1990-06-15 23:15": {
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "0a83a5e820",
+      "text_len": 9667,
+      "head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年  あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気  2027年 一年のまとめ こつこつ積み上がる年"
+     }
+    }
+   },
+   "payload": {
+    "flow_0230_osaka": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "707585459f",
+     "text_len": 1539,
+     "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に"
+    },
+    "sheet": {
+     "ok": true,
+     "bad": false,
+     "code": "ABCD2345",
+     "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요."
+    },
+    "draft_req": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "02:30",
+     "unknownTime": false,
+     "city": "Osaka",
+     "lang": "ja",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    },
+    "flow_unknown_nocity": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "707585459f",
+     "text_len": 1539,
+     "head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年  あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気  2027年 一年のまとめ 深まる年  ひとりの時間に力が集まる流れです。  力が乗る場面と、少し休む場面が一緒に"
+    },
+    "draft_req2": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": null,
+     "unknownTime": true,
+     "city": "도쿄",
+     "lang": "ja",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    }
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   },
+   "aborted": [
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR"
+   ]
+  },
+  "v31_en": {
+   "lang": "en",
+   "ov_open": true,
+   "nyC": {
+    "count": 112,
+    "cities": 111,
+    "vals": [
+     116,
+     104,
+     101,
+     118,
+     34,
+     35,
+     36,
+     106,
+     120,
+     39,
+     107,
+     115,
+     37,
+     105,
+     108,
+     117,
+     109,
+     32,
+     103,
+     110,
+     111,
+     114,
+     113,
+     112,
+     33,
+     38,
+     102,
+     119,
+     124,
+     127,
+     24,
+     123,
+     122,
+     23,
+     27,
+     26,
+     121,
+     22,
+     25,
+     125,
+     126,
+     130,
+     41,
+     129,
+     128,
+     131,
+     40,
+     15,
+     9,
+     20,
+     133,
+     13,
+     14,
+     11,
+     18,
+     134,
+     132,
+     16,
+     19,
+     10,
+     17,
+     12,
+     74,
+     79,
+     94,
+     89,
+     99,
+     84,
+     87,
+     93,
+     96,
+     85,
+     90,
+     92,
+     98,
+     81,
+     95,
+     83,
+     100,
+     76,
+     97,
+     88,
+     86,
+     78,
+     73,
+     75,
+     82,
+     91,
+     8,
+     77,
+     80,
+     5,
+     4,
+     2,
+     6,
+     3,
+     1,
+     7,
+     0,
+     141,
+     138,
+     135,
+     137,
+     21,
+     29,
+     28,
+     140,
+     31,
+     136,
+     139,
+     30
+    ],
+    "label": "City of birth",
+    "sample": [
+     {
+      "v": "",
+      "n": "Choose the nearest city",
+      "dc": null
+     },
+     {
+      "v": "116",
+      "n": "Anchorage",
+      "dc": "Anchorage"
+     },
+     {
+      "v": "104",
+      "n": "Atlanta",
+      "dc": "Atlanta"
+     },
+     {
+      "v": "37",
+      "n": "Los Angeles",
+      "dc": "로스앤젤레스"
+     },
+     {
+      "v": "32",
+      "n": "New York",
+      "dc": "뉴욕"
+     },
+     {
+      "v": "102",
+      "n": "Washington, D.C.",
+      "dc": "Washington, D.C."
+     },
+     {
+      "v": "86",
+      "n": "Osaka",
+      "dc": "Osaka"
+     },
+     {
+      "v": "8",
+      "n": "Tokyo",
+      "dc": "도쿄"
+     },
+     {
+      "v": "141",
+      "n": "Bogota",
+      "dc": "Bogota"
+     }
+    ]
+   },
+   "require_city": {
+    "err": "You entered a birth time, so please choose the nearest city too.",
+    "has_res": false,
+    "text_md5": null,
+    "text_len": 0,
+    "head": ""
+   },
+   "free": {
+    "err": null,
+    "has_res": true,
+    "text_md5": "445198e731",
+    "text_len": 3148,
+    "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a ",
+    "imgs": {
+     "count": 0,
+     "items": [],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 0,
+     "steps": 0,
+     "rows": 1,
+     "flow": 2,
+     "buyBtn": 1,
+     "lock": 1
+    }
+   },
+   "paid": {
+    "imgs": {
+     "count": 1,
+     "items": [
+      {
+       "src": "https://paljagyeol.com/img/lantern_end.jpg",
+       "complete": true,
+       "nw": 810,
+       "nh": 1440,
+       "cls": "",
+       "w": 320,
+       "h": 400
+      }
+     ],
+     "broken": []
+    },
+    "overflow": [],
+    "round": {
+     "docSw": 390,
+     "docCw": 390
+    },
+    "ko": [],
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "buyBtn": 0,
+     "lock": 0
+    },
+    "cover": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "caption": "2027 · 丁未 (Ding Wei) My year A year of quietly going deeper"
+    },
+    "end": {
+     "src": "tps://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true
+    }
+   },
+   "boundary": {
+    "1990-06-15 23:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "e4235309fe",
+      "text_len": 19891,
+      "head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of sharing the heavy load  Your Day Master 辛 (Yin "
+     },
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     }
+    },
+    "1990-02-04 00:30": {
+     "서울(0)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1fe05281a7",
+      "text_len": 20378,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     },
+     "뉴욕(32)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1949b94b94",
+      "text_len": 20262,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     },
+     "LA(37)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "1949b94b94",
+      "text_len": 20262,
+      "head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of earning trust by keeping promises  Your Day Ma"
+     }
+    },
+    "1990-06-15 23:15": {
+     "도쿄(8)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     },
+     "오사카(86)": {
+      "err": null,
+      "has_res": true,
+      "text_md5": "cf91c210cd",
+      "text_len": 20295,
+      "head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding Wei) My year A year of building up day by day  Your Day Master 壬 (Yan"
+     }
+    }
+   },
+   "payload": {
+    "flow_0230_osaka": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "17c199382f",
+     "text_len": 3075,
+     "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a "
+    },
+    "sheet": {
+     "ok": true,
+     "bad": false,
+     "code": "ABCD2345",
+     "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요."
+    },
+    "draft_req": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "02:30",
+     "unknownTime": false,
+     "city": "Osaka",
+     "lang": "en",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    },
+    "flow_unknown_nocity": {
+     "err": null,
+     "has_res": true,
+     "text_md5": "17c199382f",
+     "text_len": 3075,
+     "head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you  Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) in 2027. That brings you Insight, a "
+    },
+    "draft_req2": {
+     "productId": "newyear_990",
+     "topic": "newyear",
+     "name": "",
+     "birth": {
+      "y": 1995,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": null,
+     "unknownTime": true,
+     "city": "뉴욕",
+     "lang": "en",
+     "gender": "female",
+     "babyStatus": null,
+     "worries": []
+    }
+   },
+   "errors": {
+    "pageerror": [],
+    "console": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   },
+   "aborted": [
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR",
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+    "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR"
+   ]
+  }
+ },
+ "server_extract_sim": {
+  "v3_ja": {
+   "lang": "ja",
+   "name": "v3_ja",
+   "gqnew_btn": true,
+   "extract_exception": "Error: Page.evaluate: Error: 신년 결과를 만들지 못했어요\n    at eval (eval at evaluate (:377:30), <anonymous>:13:69)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
+   "nyErr": "生まれた時刻を入れた方は、いちばん近い都市も選んでください。",
+   "with_city8_check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "with_city8_pass": true,
+   "with_city8_html_len": 30354,
+   "with_city8_html_ko": 0,
+   "nyErr2": null,
+   "with_city86_pass": true,
+   "city8_vs_city86_same_html": true,
+   "pageerrors": []
+  },
+  "v3_en": {
+   "lang": "en",
+   "name": "v3_en",
+   "gqnew_btn": true,
+   "extract_exception": "Error: Page.evaluate: Error: 신년 결과를 만들지 못했어요\n    at eval (eval at evaluate (:377:30), <anonymous>:13:69)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
+   "nyErr": "You entered a birth time, so please choose the nearest city too.",
+   "with_city8_check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "with_city8_pass": true,
+   "with_city8_html_len": 40857,
+   "with_city8_html_ko": 0,
+   "nyErr2": null,
+   "with_city86_pass": true,
+   "city8_vs_city86_same_html": true,
+   "pageerrors": []
+  },
+  "v31_ja": {
+   "lang": "ja",
+   "name": "v31_ja",
+   "gqnew_btn": true,
+   "extract_exception": "Error: Page.evaluate: Error: 신년 결과를 만들지 못했어요\n    at eval (eval at evaluate (:377:30), <anonymous>:13:69)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
+   "nyErr": "生まれた時刻を入れた方は、いちばん近い都市も選んでください。",
+   "with_city8_check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "with_city8_pass": true,
+   "with_city8_html_len": 30354,
+   "with_city8_html_ko": 0,
+   "nyErr2": null,
+   "with_city86_pass": true,
+   "city8_vs_city86_same_html": true,
+   "pageerrors": []
+  },
+  "v31_en": {
+   "lang": "en",
+   "name": "v31_en",
+   "gqnew_btn": true,
+   "extract_exception": "Error: Page.evaluate: Error: 신년 결과를 만들지 못했어요\n    at eval (eval at evaluate (:377:30), <anonymous>:13:69)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
+   "nyErr": "You entered a birth time, so please choose the nearest city too.",
+   "with_city8_check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "with_city8_pass": true,
+   "with_city8_html_len": 40857,
+   "with_city8_html_ko": 0,
+   "nyErr2": null,
+   "with_city86_pass": true,
+   "city8_vs_city86_same_html": true,
+   "pageerrors": []
+  }
+ },
+ "payload": {}
+}

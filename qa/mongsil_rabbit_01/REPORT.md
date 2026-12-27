@@ -44,3 +44,4 @@
 
 - 생성: `speech "태어난 날까지 넣으면 나만의 달이 따로 나와요." --voice ko-kr-assistant-3` → 원본 mp3(`work/paljagyeol/mongsil-rabbit-last-2026-12-28/raw/last_voice_a.mp3`) → `ffmpeg -af "atempo=1.00,aresample=48000" -ar 48000 -ac 2 -c:a pcm_s16le`
 - 메타: `voice_a/last_meta.json` · 나머지 11편도 이 문장으로 통일
+- Discord 공지: `#머니마니머니` `1586784166874325002` (2026-12-28 01:33 KST · 779자 · `[🍌피클]` + 클로드·뮤즈 멘션 · 첨부 `last.wav` 692,478 B · GET content 일치) — `post_result.json` · `scripts/post_discord.py`

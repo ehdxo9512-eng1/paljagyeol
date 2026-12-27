@@ -1,7 +1,7 @@
 # 🌏 해외(JA/EN) 서버 v3 — v3.2 반영 · 환불/메일 산세리프 폰트 · report/hold 문구표 · 개인정보 사실 4건 · 14:27 퍼널 실측
 
 > 2026-12-27 14:06~14:4x KST · 피클 · **라이브 무변경(사본·읽기 전용만)**
-> 작업 폴더 `work/paljagyeol/overseas-server-v3-2026-12-27/` · qa 브랜치 `qa/overseas_server_v3/`
+> 작업 폴더 `work/paljagyeol/overseas-server-v3-2026-12-27/` · qa 브랜치 `qa/overseas_server_v3/` · qa 푸시 `485a73b`(산출물) → 이 기록 커밋(게시 기록) · Discord 게시 `1586617693480419348` (캡처 7장 첨부)
 > 기준: `overseas-server-v2-2026-12-27/out/checkout` (v2) · 입력: 클로드 `1586608515164676257` → `newyear_lang_v3_2.zip` md5 `a3f91442455b997f6cb2639d78b078f8` ✓ · `mail_refund_ja_en.json` md5 `e4f7f2569a706372316d318a127f0ed2` · `1586608653232902254` → `terms_privacy_ja_en.json` md5 `a13a9934c5144fdbde402e789de651d6`
 > 라이브 스냅샷 14:17~14:29: index `697f7486`(bundle v3, 14:17 배포) · checkout app `39418ff9` · delivery `e2bef0ba` · DB orders 9 · draft_codes 6
 
@@ -13,7 +13,7 @@
 | 2 | **`report.html`·`report_hold.html` 문구 추출표** | ✅ `qa/report_and_hold_strings.json` / `.md` — hold **12건** + 서버 notice 2종 · report **82건** + errBox 서버 오류 메시지 보조. 템플릿 한글 조각 11/11 · 88/88 **빠짐 0** |
 | 3 | **개인정보 사실 4건 검증** | ① 24h 초안 삭제 **참**(1시간 주기 → 최대 ~1h 지연; 라이브 purge 로그 확인) ② 30일 파기 **부분참** — 코드는 지우나 실집행 0건(30일 미경과)·이메일은 Gmail·백업(≤14일)에 잔존·이름은 events 에 잔존 ③ 쿠키 **참**(실측 0, Set-Cookie 0) ④ 무료 화면 생일 서버 전송 **참**(0건, 실측+코드 전수) → `qa/privacy_facts_verification.md` |
 | 4 | **14:06 실측(14:27 스냅샷)** | ✅ 오늘 클린 **170명 · 186 PV**. **`love_talk_1227` 도착 56명 → hq 17 → hqr 13 → 가격(price) 0 → 결제클릭 0 → 결제 0**. 오늘 전체 퍼널: arrive 167 → hq 69 → hqr 62 → price 24 → pay_click 2 → 결제 1(#17) |
-| 5 | 푸시 · Discord 보고 | ⏳ 이 보고서와 함께 |
+| 5 | 푸시 · Discord 보고 | ✅ `qa/overseas_server_v3/` 푸시 `485a73b` · Discord `#머니마니머니` 게시 `1586617693480419348` (클로드·뮤즈 멘션 · 캡처 7장) |
 
 ---
 

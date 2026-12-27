@@ -66,14 +66,19 @@
 ```
 https://www.latpeed.com/products/nmmWR?draft=TEST990A
 ```
-- 실브라우저로 열어 확인(로그인 없이 공개): `[팔자결] 핵심 한 장` **990원** 상품 정상 표시 → 「구매하기」 → `/products/nmmWR/pay?draft=TEST990A&theme=dark` 로 쿼리 유지, 설문은 **`1. 풀이 번호 (방금 자동 복사됐어요! 아래 빈칸을 꾹 눌러 붙여넣기 하세요)`** 한 칸.
-- ⚠️ **중요 — 「그대로 눌러 결제만」은 안 됨**: 설문 칸은 **빈칸으로 뜨고(쿼리 `?draft=` 값이 자동으로 채워지지 않음 — 래피드 프론트가 읽는 쿼리는 coupon_code·option_id·theme·from 등뿐)**, 값이 비면 「다음」이 비활성(필수 칸). 그래서 결제하려면 그 칸에 뭘 넣어야 함.
+(형식 맞는 없는 번호 대안: `https://www.latpeed.com/products/nmmWR?draft=TEST99A2` — `TEST990A` 는 풀이 번호 알파벳에 없는 `0` 포함)
+- 실브라우저로 열어 확인(로그인 없이 공개): `[팔자결] 핵심 한 장` **990원** 상품 정상 표시 → 「구매하기」 → `/products/nmmWR/pay?draft=TEST990A&theme=dark` 로 쿼리 유지, 설문은 **`1. 풀이 번호 (방금 자동 복사됐어요! 아래 빈칸을 꾹 눌러 붙여넣기 하세요)`** 한 칸(필수 `•`, 빈칸이면 「다음」 비활성).
+- 브라우저에서 직접 입력해 봐도 `?draft=` 값이 그 칸에 **자동으로 채워지지 않음**(빈칸). 값을 한 글자라도 입력해야 「다음」이 열림 → **「링크만 누르고 결제」는 불가**, 그 칸에 누군가 값을 넣어야 함.
 - 값 선택지:
   - (권장·실패 위험 없음) 사이트에서 무료 풀이 → 990원 결제하기 → 자동 복사된 **실제 풀이 번호**를 칸에 붙여넣기. URL의 `draft=` 에도 그 번호를 넣어 열면 됨. 이 경우 정상 주문·화면 열림(오늘 09:36 KST topic_990 주문처럼 draftCode=true).
   - (순수 시험) 칸에 `TEST990A` 입력 → 래피드 결제는 성공하지만 우리 웹훅은 `DRAFT_CODE_INVALID` 422 + 운영자 알림(해당 번호 없음) → **주문·화면 없음, 990원만 나감** → 환불 필요하면 래피드 관리자에서 취소.
-  - 참고: `TEST990A` 는 팔자결 풀이 번호 알파벳에 없는 `0` 이 들어가 형식상 무효. 「형식은 맞는 없는 번호」로 시험하려면 `TEST99A2`.
+- 래피드 화면으로 확인한 것 (읽기만 · 변경 0):
+  - 판매자 상품 관리(nmmWR) → 외부 툴 연동 탭: Webhook 「연동 중」 + 「연동 해제」 버튼만, **전송 기록·페이로드 보기 화면 없음**.
+  - 구매자 결제 상세 `/payments?merchant_uid=…`: 상품·판매자·구매자·구매자 설문·결제 금액·영수증만 — **`customParams`/추가 파라미터 표시 없음**(페이지 내 `custom`·`파라미터` 0건).
+  - 공개 JS `app.js` 에도 `customParams` 문자열 0건 → 래피드 화면에서 `customParams` 를 볼 경로는 없음.
 
 ### 결제 후 확인 절차 (읽기 전용)
+- 실행 준비된 스크립트: `scripts/check_after_payment.py [--since "15 minutes ago"]` — SSH 읽기 전용으로 DB 카운트·최근 주문 3건(개인정보 컬럼 제외)·최근 이벤트 6건·latpeed 웹훅 로그(시크릿 마스킹)를 출력. 현재 실행값: `orders=9 events=59 webhook_events=9 draft_used=1 draft_live=4` (10:2x KST, 변경 0).
 1. 서버 DB 읽기 전용 확인 (변경 0):
    - `sqlite3 "file:/var/lib/paljagyeol/data/checkout.db?mode=ro" "SELECT id, product_id, amount, status, deliverable_type, draft_code IS NOT NULL, created_at FROM orders ORDER BY id DESC LIMIT 3;"`
    - `… "SELECT at, type, substr(detail_json,1,200) FROM events ORDER BY id DESC LIMIT 6;"`

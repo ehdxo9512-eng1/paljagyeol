@@ -1,7 +1,7 @@
 {
- "passed": 64,
+ "passed": 67,
  "failed": 0,
- "total": 64,
+ "total": 67,
  "results": [
   {
    "name": "A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 (snapshot_match_live True)",
@@ -9,9 +9,9 @@
    "detail": "27"
   },
   {
-   "name": "A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 8 · 동일 19",
+   "name": "A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 10 · 동일 17",
    "ok": true,
-   "detail": "(27, 8, 19)"
+   "detail": "(27, 10, 17)"
   },
   {
    "name": "A3 해외(JA/EN) 산출물 0 — i18n/ 폴더 · mail_i18n.py · cities.py 없음",
@@ -29,9 +29,9 @@
    "detail": "[]"
   },
   {
-   "name": "A6 report.html 템플릿 = 112행 1줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터)",
+   "name": "A6 report.html 템플릿 = 112·115행 2줄만 (줄 수 동일 · 112 결제일로부터→처음 받은 날부터 · 115 참고용 제거)",
    "ok": true,
-   "detail": "[(112, '    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>', '    {% if retention_days > 0 %}다시 열어 보는 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>')]"
+   "detail": "[(112, '    {% if retention_days > 0 %}다시 열어 보는 ', '    {% if retention_days > 0 %}다시 열어 보는 '), (115, '    팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 ', '    팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와')]"
   },
   {
    "name": "A7 report_expired.html 템플릿 = 21행 1줄만 (줄 수 동일)",
@@ -39,9 +39,24 @@
    "detail": "[(21, '  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>', '  <p>이 주문의 다시 보기 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>')]"
   },
   {
-   "name": "A8 screen.html = 264행·409행 2줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터 · 나머지 429줄 0바이트 동일)",
+   "name": "A8 screen.html = 264·265·409·410행 4줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터 2 · 참고용 제거 2 · 나머지 427줄 0바이트 동일)",
    "ok": true,
-   "detail": "[264, 409]"
+   "detail": "[264, 265, 409, 410]"
+  },
+  {
+   "name": "A8b newyear_report.html 90·108행 2줄만(방향을 살피는 참고용 이야기→방향을 살피는 이야기) · newyear_screen.html 9행 1줄만(참고용 풀이예요→풀이예요) · 줄 수 동일",
+   "ok": true,
+   "detail": "([90, 108], [9])"
+  },
+  {
+   "name": "A8c 사본 전체(out/checkout) 「참고용」 0건 — 파일 grep",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A8d 라이브 스냅샷의 「참고용」 6곳 그대로(기준 보존) — report 1 · screen 2 · newyear_report 2 · newyear_screen 1",
+   "ok": true,
+   "detail": "6"
   },
   {
    "name": "A9 기준 코드 확인 — RETENTION_BASE_SQL COALESCE(first_delivered_at, paid_at, created_at) · retention_base_iso · app/delivery/library 각각 호출 · list_purgeable f-string SQL",
@@ -54,22 +69,22 @@
    "detail": ""
   },
   {
-   "name": "A11 patch/checkout 8파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 210줄 (기존 190 + screen.html 20)",
+   "name": "A11 patch/checkout 10파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 246줄 (210 + newyear_report·newyear_screen + report·screen 참고용 4줄 분)",
    "ok": true,
    "detail": ""
   },
   {
-   "name": "B1 19종 중 바뀐 것 = report 8종 + screen::order + expired_screen::expired (새 문구 10회) · 나머지 9종 0바이트 동일 · 옛 문구 0",
+   "name": "B1 19종 중 바뀐 것 = report 8종 + screen::order + expired_screen::expired (새 문구 10회 · 참고용 8→0) · 나머지 9종 0바이트 동일 · 옛 문구 0",
    "ok": true,
    "detail": "['expired_screen::expired', 'report::cancelled', 'report::expired', 'report::failed', 'report::opened', 'report::order', 'report::pending', 'report::refunded', 'report::screen_failed', 'screen::order']"
   },
   {
-   "name": "B2 문구 되돌리면 19/19 0바이트 동일 (다른 변경 0)",
+   "name": "B2 문구 되돌리면 19/19 0바이트 동일 (결제일로부터→처음 받은 날부터 · 참고용 8곳 복원 · 다른 변경 0)",
    "ok": true,
    "detail": "[]"
   },
   {
-   "name": "B3 「결제일로부터」 남은 곳 0 (전체 19종) · screen::order 1회 포함 모든 렌더에 「처음 받은 날부터」 1회",
+   "name": "B3 「결제일로부터」 남은 곳 0 (전체 19종) · screen::order 1회 포함 모든 렌더에 「처음 받은 날부터」 1회 · 「참고용」 0",
    "ok": true,
    "detail": ""
   },
@@ -111,7 +126,7 @@
   {
    "name": "C1b [①] 발송 성공 → first_delivered_at = 지금(메일 나간 시각) · email_sent_at 과 같음 · paid_at(2일 전)과 다름",
    "ok": true,
-   "detail": "({'sent': True, 'provider': 'sink'}, '2026-12-27T09:39:38+00:00', '2026-12-27T09:39:38+00:00', '2026-12-25T09:39:38+00:00')"
+   "detail": "({'sent': True, 'provider': 'sink'}, '2026-12-27T10:09:33+00:00', '2026-12-27T10:09:33+00:00', '2026-12-25T10:09:33+00:00')"
   },
   {
    "name": "C1c [①] 결제 32일 전 · 발송일(29일 22시간 전) 기준 30일 전 → 만료 아님 (paid_at 만 보면 만료일 것)",
@@ -136,7 +151,7 @@
   {
    "name": "C1g [①] maintenance 파기 실행 → tokens 포함 · purged_at · purge_reason=retention_expired · birth_json {} · /report 410",
    "ok": true,
-   "detail": "('2026-12-27T09:39:38+00:00', 'retention_expired')"
+   "detail": "('2026-12-27T10:09:33+00:00', 'retention_expired')"
   },
   {
    "name": "C1h [①] 경계: 발송 29일 23시간 59분 → 아님 · 정확히 30일 → 만료(>=)",
@@ -161,7 +176,7 @@
   {
    "name": "C2d [②] 재발송 #2 + 재열람(GET report·screen) 후에도 first_delivered_at 불변 · email_attempts 3",
    "ok": true,
-   "detail": "('2026-11-28T09:39:38+00:00', '2026-11-28T09:39:38+00:00')"
+   "detail": "('2026-11-28T10:09:33+00:00', '2026-11-28T10:09:33+00:00')"
   },
   {
    "name": "C2e [②] 재발송 후 만료 판정도 처음 받은 때 기준 — 지금 아님(29일)·NOW+2일 만료(31일)",
@@ -239,7 +254,7 @@
    "detail": ""
   },
   {
-   "name": "H1 patch_manifest.json — 바뀐 8 · 동일 19 · 제거 0 · 추가 0 · DIFF 210줄 · changed 8파일 모두 recorded",
+   "name": "H1 patch_manifest.json — 바뀐 10 · 동일 17 · 제거 0 · 추가 0 · DIFF 246줄 · changed 10파일 모두 recorded",
    "ok": true,
    "detail": ""
   },

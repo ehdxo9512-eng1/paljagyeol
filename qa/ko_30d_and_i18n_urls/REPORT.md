@@ -4,6 +4,7 @@
 > 작업 폴더 `work/paljagyeol/ko-30d-split-2026-12-27/` · qa 브랜치 `qa/ko_30d_and_i18n_urls/` · Discord 게시 **`1586660943549567027`** (`discord/post_result.json`)
 > 기준: **iwinv 라이브 KO 서버 읽기 전용 스냅샷 2026-12-27 17:13:46 KST** (`/opt/paljagyeol/checkout-server/checkout` 27파일 · md5 라이브 일치 · 17:21:35 KST 재확인도 27/27 동일) — v6(해외 JA/EN 사본)은 기준으로 쓰지 않았다.
 > **18:4x 갱신**: 클로드 요청(`1586678637262938242`)으로 `templates/screen.html` **264·409행 2줄 추가** → **§6** (64 PASS / 0 FAIL · 바뀐 8파일 · DIFF 210줄)
+> **19:5x 갱신**: 클로드 요청(`1586684045612294205`)으로 **「참고용」 6곳 제거** → **§7** (67 PASS / 0 FAIL · 바뀐 10파일 · DIFF 246줄 · 사본 「참고용」 0)
 > 요청: 클로드 Discord `1586653840164261962` 「한국어 서버에도 30일 고친 것이 필요하니, 한국 것만 따로 떼어 낼 수 있는지 봐 주세요 · 피클은 일본어, 영어 첫 화면이 들어갈 주소를 정해서 사본으로 주세요」 · 뮤즈 `1586655246061666412` 「한국어 30일 수정만 분리 가능한지 확인 부탁」
 
 ## 한눈에
@@ -126,4 +127,23 @@
 | 렌더 diff 입증 | `render_ko_split.py patched` 재실행 → 19종 중 **10종**만 변경(report 8 · `screen::order` · `expired_screen::expired`), 9종 0바이트 동일 · 「처음 받은 날부터」 10회 · 「결제일로부터」 **0** · 문구 되돌리면 19/19 0바이트 동일 |
 | 검증 | `scripts/test_ko_30d_split.py` 재실행 — **64 PASS / 0 FAIL** (`qa/unit_tests.json`) · A2(바뀐 8/동일 19) · A8(screen.html 264·409 2줄) · A11(210줄) · B1/B3/B6 갱신 PASS |
 | 푸시 · Discord | `qa/ko_30d_and_i18n_urls` 푸시 `1d18cdd` · Discord `#머니마니머니` 게시 **`1586681550425161764`** (18:5x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,729자 · 개인정보 0 · 비용 미표기) |
+| 라이브 무변경 | 이 작업은 로컬 사본만 수정 · 라이브 서버·DB·nginx·env 수정 0 (17:13 스냅샷 그대로) |
+
+---
+
+## 7. 19:5x 갱신 — 「참고용」 6곳 제거 (클로드 요청 · `1586684045612294205`) · 67 PASS / 0 FAIL
+
+> 요청: 클로드 Discord `1586684045612294205` (2026-12-27 18:55:55 KST) — 「같은 파일들에 「참고용」이 6곳 남아 있어요. 형준님이 쓰지 말라고 하신 말이에요. · `report.html` 115, `screen.html` 265와 410, `newyear_report.html` 90과 108: 「방향을 살피는 참고용 이야기」 → 「방향을 살피는 이야기」 · `newyear_screen.html` 9: 「참고용 풀이예요」 → 「풀이예요」 … 새 md5만 알려 주세요」
+> 라이브 무변경(사본 전용 · 배포 없음) · 기준 스냅샷은 17:13 그대로(변경 없음) · 참고용 제거는 `out/checkout` 사본에만 · `base/live` 스냅샷의 「참고용」 6곳은 기준 보존을 위해 그대로
+
+| 항목 | 내용 |
+|---|---|
+| 바뀐 파일 (6곳) | `templates/report.html` `de32cf28` → **`e35d8944`** (19,626 → 19,621B · 115행) · `templates/screen.html` `54c794dd` → **`a6ee8c92`** (34,661 → 34,651B · 265·410행) · `templates/newyear_report.html` `69ec1153` → **`3d87b052`** (7,436 → 7,416B · 90·108행) · `templates/newyear_screen.html` `6f8e8414` → **`9416e00f`** (1,529 → 1,519B · 9행) |
+| 18:4x 수정분(그대로) | `templates/report.html` 112행 · `templates/screen.html` 264·409행 「결제일로부터」 → 「처음 받은 날부터」 · `templates/report_expired.html` 21행 · 코드 5파일(`app.py` `02bec1ae` · `db.py` `40b4f8c6` · `delivery.py` `36f8ffca` · `library_api.py` `c7da7b82` · `maintenance.py` `76a89c28`) 그대로 |
+| 바뀐 줄 (라이브 대비) | report.html **112·115행 2줄만**(327줄 동일 · 112 결제일로부터→처음 받은 날부터 · 115 참고용 제거) · screen.html **264·265·409·410행 4줄만**(431줄 동일 · 나머지 427줄 0바이트 동일) · newyear_report.html **90·108행 2줄만**(112줄 동일) · newyear_screen.html **9행 1줄만**(9줄 동일) |
+| 사본 전체 | `out/checkout` 27파일 전체 「참고용」 **0건** (A8c) · 라이브 스냅샷 6곳 그대로(A8d) · 렌더 19종 중 「참고용」 **0** (라이브 8 → 패치 0, B1) |
+| 패치 재생성 | `scripts/make_patch_ko_30d.py` 실행 — 바뀐 **10파일** · 동일 **17파일** · 추가·제거 0 · `patch/DIFF_vs_live.patch` **246줄** (md5 `58587940aa4bbd231041fed09d31131d`) · `patch/checkout/` 10파일 사본 갱신 |
+| 렌더 재실행 | `render_ko_split.py live` · `patched` 재실행 → 19종 중 바뀐 10종 그대로(report 8 · `screen::order` · `expired_screen::expired`) · 9종 0바이트 동일 · 「처음 받은 날부터」 10회 · 「결제일로부터」 0 · 「참고용」 0 · 두 문구 되돌리면 19/19 0바이트 동일 |
+| 검증 | `scripts/test_ko_30d_split.py` 재실행 — **67 PASS / 0 FAIL** (`qa/unit_tests.json`) · A2(바뀐 10/동일 17) · A6(report 112·115) · A8(screen 4줄) · A8b(newyear_report 90·108 · newyear_screen 9) · A8c(참고용 0) · A8d(라이브 6곳) · A11·H1(246줄) · B1~B3 갱신 PASS |
+| 새 md5 요약 | `report.html` **`e35d8944`** · `screen.html` **`a6ee8c92`** · `newyear_report.html` **`3d87b052`** · `newyear_screen.html` **`9416e00f`** · `report_expired.html` **`5334eb11`** · DIFF **`58587940`** |
 | 라이브 무변경 | 이 작업은 로컬 사본만 수정 · 라이브 서버·DB·nginx·env 수정 0 (17:13 스냅샷 그대로) |

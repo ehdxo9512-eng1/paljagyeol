@@ -1,9 +1,9 @@
 {
  "work": "/workspace/work/paljagyeol/ko-30d-split-2026-12-27",
- "base": "ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치)",
+ "base": "ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치 · 참고용 제거 전)",
  "out": "ko-30d-split-2026-12-27/out/checkout",
- "changed_count": 8,
- "same_count": 19,
+ "changed_count": 10,
+ "same_count": 17,
  "removed_count": 0,
  "added_count": 0,
  "changed": {
@@ -62,14 +62,36 @@
    },
    "state": "modified"
   },
+  "templates/newyear_report.html": {
+   "live": {
+    "md5": "69ec115336cf93df1512c5b6eb363453",
+    "bytes": 7436
+   },
+   "patched": {
+    "md5": "3d87b0529be3518d39d3608b4d97ec90",
+    "bytes": 7416
+   },
+   "state": "modified"
+  },
+  "templates/newyear_screen.html": {
+   "live": {
+    "md5": "6f8e84149b9be47327f2d403e702273d",
+    "bytes": 1529
+   },
+   "patched": {
+    "md5": "9416e00f715df20d5e8eb093c0557711",
+    "bytes": 1519
+   },
+   "state": "modified"
+  },
   "templates/report.html": {
    "live": {
     "md5": "de32cf2820ef693a24ecc43877c3cc1b",
     "bytes": 19626
    },
    "patched": {
-    "md5": "fd7e04989085d3891a7e94bc59f308f0",
-    "bytes": 19631
+    "md5": "e35d894455d4edff916a664ed10020e5",
+    "bytes": 19621
    },
    "state": "modified"
   },
@@ -90,8 +112,8 @@
     "bytes": 34661
    },
    "patched": {
-    "md5": "2751a2b59523b638a4b694cfcd6f21d5",
-    "bytes": 34671
+    "md5": "a6ee8c9279978c9b18093eb7a90de0c0",
+    "bytes": 34651
    },
    "state": "modified"
   }
@@ -111,12 +133,10 @@
   "reviews_schema.sql",
   "stats.py",
   "templates/checkout_disabled.html",
-  "templates/newyear_report.html",
-  "templates/newyear_screen.html",
   "templates/report_404.html",
   "templates/report_hold.html",
   "worker.py"
  ],
- "diff_lines": 210,
- "diff_md5": "393e7a979a43f5370b6983bd3e30a70e"
+ "diff_lines": 246,
+ "diff_md5": "58587940aa4bbd231041fed09d31131d"
 }

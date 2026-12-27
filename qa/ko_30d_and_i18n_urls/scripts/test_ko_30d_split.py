@@ -93,7 +93,7 @@ STUB = json.dumps({'type': 'newyear', 'productId': 'newyear_990', 'title': 'stub
                    'data': {'html': '<div>stub</div>', 'css': '', 'check': {}}}, ensure_ascii=False)
 
 # ---------------------------------------------------------------- A. 분리·파일
-section('A. 분리 검증 — 라이브 KO 스냅샷(base/live) 대비 바뀐 7파일 · 해외/PayPal 코드 0')
+section('A. 분리 검증 — 라이브 KO 스냅샷(base/live) 대비 바뀐 10파일 · 해외/PayPal 코드 0')
 live_snap = json.loads((QA / 'live_snapshot.json').read_text(encoding='utf-8'))
 def _pyfiles(root):
     return sorted(p.relative_to(root).as_posix() for p in root.rglob('*')
@@ -108,9 +108,10 @@ check('A1 라이브 스냅샷 27파일 md5 = 라이브 서버 md5 (snapshot_matc
               for k, v in live_snap['snapshot'].items()),
       len(live_snap['snapshot']))
 pm = json.loads((QA / 'patch_manifest.json').read_text(encoding='utf-8'))
-check('A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 8 · 동일 19',
-      base_files == out_files and pm['changed_count'] == 8 and pm['same_count'] == 19
+check('A2 파일 목록 변화 0 (추가·제거 0) · 바뀐 10 · 동일 17',
+      base_files == out_files and pm['changed_count'] == 10 and pm['same_count'] == 17
       and sorted(pm['changed']) == ['app.py', 'db.py', 'delivery.py', 'library_api.py', 'maintenance.py',
+                                    'templates/newyear_report.html', 'templates/newyear_screen.html',
                                     'templates/report.html', 'templates/report_expired.html', 'templates/screen.html'],
       (len(out_files), pm['changed_count'], pm['same_count']))
 check('A3 해외(JA/EN) 산출물 0 — i18n/ 폴더 · mail_i18n.py · cities.py 없음',
@@ -140,9 +141,11 @@ b_e = (BASE / 'checkout' / 'templates' / 'report_expired.html').read_text(encodi
 p_e = (OUT / 'checkout' / 'templates' / 'report_expired.html').read_text(encoding='utf-8').splitlines()
 d_r = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_r, p_r)) if a != b]
 d_e = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_e, p_e)) if a != b]
-check('A6 report.html 템플릿 = 112행 1줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터)',
-      len(b_r) == len(p_r) and len(d_r) == 1 and d_r[0][0] == 112
-      and '결제일로부터' in d_r[0][1] and '처음 받은 날부터' in d_r[0][2], d_r)
+check('A6 report.html 템플릿 = 112·115행 2줄만 (줄 수 동일 · 112 결제일로부터→처음 받은 날부터 · 115 참고용 제거)',
+      len(b_r) == len(p_r) and [x[0] for x in d_r] == [112, 115]
+      and '결제일로부터' in d_r[0][1] and '처음 받은 날부터' in d_r[0][2]
+      and '방향을 살피는 참고용 이야기' in d_r[1][1] and '방향을 살피는 이야기' in d_r[1][2]
+      and '참고용' not in d_r[1][2], [(x[0], x[1][:40], x[2][:40]) for x in d_r])
 check('A7 report_expired.html 템플릿 = 21행 1줄만 (줄 수 동일)',
       len(b_e) == len(p_e) and len(d_e) == 1 and d_e[0][0] == 21
       and '결제일로부터' in d_e[0][1] and '처음 받은 날부터' in d_e[0][2], d_e)
@@ -150,11 +153,34 @@ b_s = (BASE / 'checkout' / 'templates' / 'screen.html').read_text(encoding='utf-
 p_s = (OUT / 'checkout' / 'templates' / 'screen.html').read_text(encoding='utf-8').splitlines()
 d_s = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_s, p_s)) if a != b]
 screen_now = '\n'.join(p_s)
-check('A8 screen.html = 264행·409행 2줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터 · 나머지 429줄 0바이트 동일)',
-      len(b_s) == len(p_s) == 431 and len(d_s) == 2 and [x[0] for x in d_s] == [264, 409]
-      and all('결제일로부터' in x[1] and '처음 받은 날부터' in x[2] for x in d_s)
+check('A8 screen.html = 264·265·409·410행 4줄만 (줄 수 동일 · 결제일로부터→처음 받은 날부터 2 · 참고용 제거 2 · 나머지 427줄 0바이트 동일)',
+      len(b_s) == len(p_s) == 431 and [x[0] for x in d_s] == [264, 265, 409, 410]
+      and all('결제일로부터' in d_s[i][1] and '처음 받은 날부터' in d_s[i][2] for i in (0, 2))
+      and all('방향을 살피는 참고용 이야기' in d_s[i][1] and '방향을 살피는 이야기' in d_s[i][2] for i in (1, 3))
       and '결제일로부터' not in screen_now
-      and screen_now.count('처음 받은 날부터') == 2, [x[0] for x in d_s])
+      and screen_now.count('처음 받은 날부터') == 2 and '참고용' not in screen_now, [x[0] for x in d_s])
+b_nr = (BASE / 'checkout' / 'templates' / 'newyear_report.html').read_text(encoding='utf-8').splitlines()
+p_nr = (OUT / 'checkout' / 'templates' / 'newyear_report.html').read_text(encoding='utf-8').splitlines()
+d_nr = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_nr, p_nr)) if a != b]
+b_ns = (BASE / 'checkout' / 'templates' / 'newyear_screen.html').read_text(encoding='utf-8').splitlines()
+p_ns = (OUT / 'checkout' / 'templates' / 'newyear_screen.html').read_text(encoding='utf-8').splitlines()
+d_ns = [(i + 1, a, b) for i, (a, b) in enumerate(zip(b_ns, p_ns)) if a != b]
+check('A8b newyear_report.html 90·108행 2줄만(방향을 살피는 참고용 이야기→방향을 살피는 이야기) · '
+      'newyear_screen.html 9행 1줄만(참고용 풀이예요→풀이예요) · 줄 수 동일',
+      len(b_nr) == len(p_nr) == 112 and [x[0] for x in d_nr] == [90, 108]
+      and all('방향을 살피는 참고용 이야기' in x[1] and '방향을 살피는 이야기' in x[2] and '참고용' not in x[2] for x in d_nr)
+      and len(b_ns) == len(p_ns) == 9 and [x[0] for x in d_ns] == [9]
+      and '참고용 풀이예요' in d_ns[0][1] and '풀이예요' in d_ns[0][2] and '참고용' not in d_ns[0][2],
+      ([x[0] for x in d_nr], [x[0] for x in d_ns]))
+ref_left = []
+for p in (OUT / 'checkout').rglob('*'):
+    if p.is_file() and '참고용' in p.read_text(encoding='utf-8', errors='ignore'):
+        ref_left.append(p.relative_to(OUT / 'checkout').as_posix())
+check('A8c 사본 전체(out/checkout) 「참고용」 0건 — 파일 grep', not ref_left, ref_left)
+_live_ref_n = sum((BASE / 'checkout' / 'templates' / f).read_text(encoding='utf-8').count('참고용')
+                  for f in ('report.html', 'screen.html', 'newyear_report.html', 'newyear_screen.html'))
+check('A8d 라이브 스냅샷의 「참고용」 6곳 그대로(기준 보존) — report 1 · screen 2 · newyear_report 2 · newyear_screen 1',
+      _live_ref_n == 6, _live_ref_n)
 f_app = (OUT / 'checkout' / 'app.py').read_text(encoding='utf-8')
 f_db = (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8')
 f_del = (OUT / 'checkout' / 'delivery.py').read_text(encoding='utf-8')
@@ -171,9 +197,9 @@ check('A10 결제 기준 SLA 는 그대로 — list_sla_exceeded·list_delay_exc
       'public_order paid_at 그대로',
       'AND COALESCE(paid_at, created_at) <= ?' in (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8')
       and (OUT / 'checkout' / 'db.py').read_text(encoding='utf-8').count('AND COALESCE(paid_at, created_at) <= ?') == 2)
-check('A11 patch/checkout 8파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 210줄 (기존 190 + screen.html 20)',
+check('A11 patch/checkout 10파일 = out 사본과 0바이트 동일 · DIFF_vs_live.patch 246줄 (210 + newyear_report·newyear_screen + report·screen 참고용 4줄 분)',
       all((W / 'patch' / 'checkout' / r).read_bytes() == (OUT / 'checkout' / r).read_bytes() for r in pm['changed'])
-      and len((W / 'patch' / 'DIFF_vs_live.patch').read_text(encoding='utf-8').splitlines()) == 210
+      and len((W / 'patch' / 'DIFF_vs_live.patch').read_text(encoding='utf-8').splitlines()) == 246
       and hashlib.md5((W / 'patch' / 'DIFF_vs_live.patch').read_bytes()).hexdigest() == pm['diff_md5'])
 
 # ---------------------------------------------------------------- B. 기존 KO 회귀 렌더
@@ -182,26 +208,31 @@ live_o = json.loads((REN / 'live_ko_outputs.json').read_text(encoding='utf-8'))
 pat_o = json.loads((REN / 'patched_ko_outputs.json').read_text(encoding='utf-8'))
 keys = [k for k in pat_o if k != '__status__']
 OLD_PHRASE, NEW_PHRASE = '결제일로부터', '처음 받은 날부터'
+REF_OLD, REF_NEW = '방향을 살피는 참고용 이야기', '방향을 살피는 이야기'
 cmp = {}
 for k in keys:
     a, b = live_o.get(k), pat_o[k]
-    cmp[k] = {'same': a == b, 'same_after_reverse': a == b.replace(NEW_PHRASE, OLD_PHRASE),
+    cmp[k] = {'same': a == b, 'same_after_reverse': a == b.replace(NEW_PHRASE, OLD_PHRASE).replace(REF_NEW, REF_OLD),
               'live_bytes': len(a.encode('utf-8')), 'patched_bytes': len(b.encode('utf-8')),
-              'live_old': a.count(OLD_PHRASE), 'patched_old': b.count(OLD_PHRASE), 'patched_new': b.count(NEW_PHRASE)}
+              'live_old': a.count(OLD_PHRASE), 'patched_old': b.count(OLD_PHRASE), 'patched_new': b.count(NEW_PHRASE),
+              'live_ref': a.count(REF_OLD), 'patched_ref': b.count(REF_OLD)}
 changed_keys = sorted(k for k, v in cmp.items() if not v['same'])
-check('B1 19종 중 바뀐 것 = report 8종 + screen::order + expired_screen::expired (새 문구 10회) · 나머지 9종 0바이트 동일 · 옛 문구 0',
+check('B1 19종 중 바뀐 것 = report 8종 + screen::order + expired_screen::expired (새 문구 10회 · 참고용 8→0) · 나머지 9종 0바이트 동일 · 옛 문구 0',
       changed_keys == sorted(['report::order', 'report::expired', 'report::refunded', 'report::pending',
                               'report::failed', 'report::cancelled', 'report::screen_failed', 'report::opened',
                               'screen::order', 'expired_screen::expired'])
       and sum(v['patched_new'] for v in cmp.values()) == 10
       and sum(v['live_old'] for v in cmp.values()) == 10
-      and sum(v['patched_old'] for v in cmp.values()) == 0, changed_keys)
-check('B2 문구 되돌리면 19/19 0바이트 동일 (다른 변경 0)',
+      and sum(v['patched_old'] for v in cmp.values()) == 0
+      and sum(v['live_ref'] for v in cmp.values()) == 8
+      and sum(v['patched_ref'] for v in cmp.values()) == 0, changed_keys)
+check('B2 문구 되돌리면 19/19 0바이트 동일 (결제일로부터→처음 받은 날부터 · 참고용 8곳 복원 · 다른 변경 0)',
       all(v['same_after_reverse'] for v in cmp.values()),
       [k for k, v in cmp.items() if not v['same_after_reverse']])
-check('B3 「결제일로부터」 남은 곳 0 (전체 19종) · screen::order 1회 포함 모든 렌더에 「처음 받은 날부터」 1회',
+check('B3 「결제일로부터」 남은 곳 0 (전체 19종) · screen::order 1회 포함 모든 렌더에 「처음 받은 날부터」 1회 · 「참고용」 0',
       all(cmp[k]['patched_old'] == 0 and cmp[k]['patched_new'] == 1 for k in changed_keys)
-      and cmp['screen::order']['patched_new'] == 1 and cmp['screen::order']['same_after_reverse'])
+      and cmp['screen::order']['patched_new'] == 1 and cmp['screen::order']['same_after_reverse']
+      and all(cmp[k]['patched_ref'] == 0 for k in keys))
 st_p = json.loads(pat_o['__status__'])
 st_l = json.loads(live_o['__status__'])
 check('B4 상태코드 라이브 = 패치 19/19 동일 (200/410/404/400)',
@@ -429,9 +460,9 @@ check('C6b 키 등록 뒤 재발송 성공 → 그때가 first_delivered_at · e
 
 # ---------------------------------------------------------------- H. 패치 매니페스트
 section('H. 패치 매니페스트(patch/) 확인')
-check('H1 patch_manifest.json — 바뀐 8 · 동일 19 · 제거 0 · 추가 0 · DIFF 210줄 · changed 8파일 모두 recorded',
-      pm['changed_count'] == 8 and pm['same_count'] == 19 and pm['removed_count'] == 0 and pm['added_count'] == 0
-      and pm['diff_lines'] == 210
+check('H1 patch_manifest.json — 바뀐 10 · 동일 17 · 제거 0 · 추가 0 · DIFF 246줄 · changed 10파일 모두 recorded',
+      pm['changed_count'] == 10 and pm['same_count'] == 17 and pm['removed_count'] == 0 and pm['added_count'] == 0
+      and pm['diff_lines'] == 246
       and all(v['live']['md5'] and v['patched']['md5'] for v in pm['changed'].values()))
 
 # ---------------------------------------------------------------- U. URL 구조 체크

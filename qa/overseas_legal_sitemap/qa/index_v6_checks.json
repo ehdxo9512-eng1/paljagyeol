@@ -1,0 +1,887 @@
+{
+ "checks": [
+  {
+   "name": "ny_v6_pages.zip md5 a68629eb… · 702,365B (첨부 1586685027150733433)",
+   "ok": true,
+   "detail": {
+    "md5": "a68629eb5614799db2eb5548ed0a9205",
+    "bytes": 702365
+   }
+  },
+  {
+   "name": "zip 구성 = index.ja.html · index.en.html 2개",
+   "ok": true,
+   "detail": [
+    "index.en.html",
+    "index.ja.html"
+   ]
+  },
+  {
+   "name": "index.ja.html = zip 추출본 0바이트 동일 · out/site = inputs/v6_extracted 0바이트 동일 (md5 03b92121bfd10d17a60b9fd9b523da99)",
+   "ok": true,
+   "detail": {
+    "md5": "03b92121bfd10d17a60b9fd9b523da99",
+    "bytes": 1120606,
+    "zip_md5": "03b92121bfd10d17a60b9fd9b523da99",
+    "prev_v5_md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+    "prev_v5_bytes": 1119462,
+    "diff_vs_v5": {
+     "op_count": 2,
+     "old_changed_lines": 1,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR"
+       ],
+       "new": [
+        "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR",
+        "  function NYC1(x){return x+'（'+NYR[x]+'）'}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+       ]
+      }
+     ]
+    },
+    "first_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "foot": [
+      "refund.ja.html",
+      "terms.ja.html",
+      "privacy.ja.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": []
+    },
+    "card_390": {
+     "figExists": true,
+     "figVisible": true,
+     "figText": "あなたの一枚・生まれた日の文字\n丙（ひのえ）　昼の太陽\nまわりを明るく照らす",
+     "figImg": "img/ilgan_2.jpg",
+     "figImgW": 318,
+     "figImgNatural": 1170,
+     "title": "2027年 丁未の年、あなたの一年",
+     "nyBuy": true,
+     "scrollW": 390,
+     "over": [],
+     "hangul": 0,
+     "foot": [
+      "refund.ja.html",
+      "terms.ja.html",
+      "privacy.ja.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.en.html = zip 추출본 0바이트 동일 · out/site = inputs/v6_extracted 0바이트 동일 (md5 b966035b715b09f3fce35938ee9c6745)",
+   "ok": true,
+   "detail": {
+    "md5": "b966035b715b09f3fce35938ee9c6745",
+    "bytes": 1103766,
+    "zip_md5": "b966035b715b09f3fce35938ee9c6745",
+    "prev_v5_md5": "34b4f112839f8e79fb239d29eb934c84",
+    "prev_v5_bytes": 1102644,
+    "diff_vs_v5": {
+     "op_count": 2,
+     "old_changed_lines": 1,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'"
+       ],
+       "new": [
+        "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'",
+        "  function NYC1(x){return x+' ('+NYR[x]+')'}function NYUP(x){return x.charAt(0).toUpperCase()+x.slice(1)}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+       ]
+      }
+     ]
+    },
+    "first_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "foot": [
+      "refund.en.html",
+      "terms.en.html",
+      "privacy.en.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": []
+    },
+    "card_390": {
+     "figExists": true,
+     "figVisible": true,
+     "figText": "Your card · Your day of birth\n丙 (Yang Fire)\nThe midday sun\nIt lights up everything around it.",
+     "figImg": "img/ilgan_2.jpg",
+     "figImgW": 318,
+     "figImgNatural": 1170,
+     "title": "2027 for you",
+     "nyBuy": true,
+     "scrollW": 390,
+     "over": [],
+     "hangul": 0,
+     "foot": [
+      "refund.en.html",
+      "terms.en.html",
+      "privacy.en.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.ja.html md5 = 03b92121… (1,120,606B = 클로드 안내와 일치)",
+   "ok": true,
+   "detail": {
+    "md5": "03b92121bfd10d17a60b9fd9b523da99",
+    "bytes": 1120606,
+    "zip_md5": "03b92121bfd10d17a60b9fd9b523da99",
+    "prev_v5_md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+    "prev_v5_bytes": 1119462,
+    "diff_vs_v5": {
+     "op_count": 2,
+     "old_changed_lines": 1,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR"
+       ],
+       "new": [
+        "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR",
+        "  function NYC1(x){return x+'（'+NYR[x]+'）'}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+       ]
+      }
+     ]
+    },
+    "first_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "foot": [
+      "refund.ja.html",
+      "terms.ja.html",
+      "privacy.ja.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": []
+    },
+    "card_390": {
+     "figExists": true,
+     "figVisible": true,
+     "figText": "あなたの一枚・生まれた日の文字\n丙（ひのえ）　昼の太陽\nまわりを明るく照らす",
+     "figImg": "img/ilgan_2.jpg",
+     "figImgW": 318,
+     "figImgNatural": 1170,
+     "title": "2027年 丁未の年、あなたの一年",
+     "nyBuy": true,
+     "scrollW": 390,
+     "over": [],
+     "hangul": 0,
+     "foot": [
+      "refund.ja.html",
+      "terms.ja.html",
+      "privacy.ja.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.en.html md5 = b966035b… (1,103,766B = 클로드 안내와 일치)",
+   "ok": true,
+   "detail": {
+    "md5": "b966035b715b09f3fce35938ee9c6745",
+    "bytes": 1103766,
+    "zip_md5": "b966035b715b09f3fce35938ee9c6745",
+    "prev_v5_md5": "34b4f112839f8e79fb239d29eb934c84",
+    "prev_v5_bytes": 1102644,
+    "diff_vs_v5": {
+     "op_count": 2,
+     "old_changed_lines": 1,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'"
+       ],
+       "new": [
+        "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'",
+        "  function NYC1(x){return x+' ('+NYR[x]+')'}function NYUP(x){return x.charAt(0).toUpperCase()+x.slice(1)}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+       ]
+      }
+     ]
+    },
+    "first_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "foot": [
+      "refund.en.html",
+      "terms.en.html",
+      "privacy.en.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": []
+    },
+    "card_390": {
+     "figExists": true,
+     "figVisible": true,
+     "figText": "Your card · Your day of birth\n丙 (Yang Fire)\nThe midday sun\nIt lights up everything around it.",
+     "figImg": "img/ilgan_2.jpg",
+     "figImgW": 318,
+     "figImgNatural": 1170,
+     "title": "2027 for you",
+     "nyBuy": true,
+     "scrollW": 390,
+     "over": [],
+     "hangul": 0,
+     "foot": [
+      "refund.en.html",
+      "terms.en.html",
+      "privacy.en.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.ja.html v5 대비 바뀐 곳 = 2개뿐 (NYC1 함수 1줄 추가 · 「나의 한 장」 figure 1줄 insert) · 나머지 줄 0",
+   "ok": true,
+   "detail": [
+    {
+     "op": "replace",
+     "old": [
+      "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR"
+     ],
+     "new": [
+      "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR",
+      "  function NYC1(x){return x+'（'+NYR[x]+'）'}"
+     ]
+    },
+    {
+     "op": "insert",
+     "old": [],
+     "new": [
+      "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "index.ja.html <html lang=\"ja\">",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html canonical = https://paljagyeol.com/index.ja.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html og:url = https://paljagyeol.com/index.ja.html · title 언어별",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html #nyonly CSS에 #paypal-sheet 허용",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html v5 fix5 마커 유지 — pointer:coarse 게이트 2 · hstep setTimeout 1",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html 나의 한 장 figure — ny1c · img/ilgan_<D>.jpg · 문구 「あなたの一枚・生まれた日の文字」 · 무료(nyPaid)일 때만",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html NY1C 10개 그림 문구 · NYC1() 함수 존재",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html 푸터 링크 = ['refund.ja.html', 'terms.ja.html', 'privacy.ja.html'] + mailto",
+   "ok": true,
+   "detail": "<div class=\"ny-foot\"><a href=\"refund.ja.html\">返金について</a><a href=\"terms.ja.html\">利用規約</a><a href=\"privacy.ja.html\">プライバシー</a><br>お問い合わせ <a href=\"mailto:ehdxo9518@gmail.com\">ehdxo9518@gmail.com</a></div"
+  },
+  {
+   "name": "index.ja.html 푸터 링크 대상 파일 실재",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.en.html v5 대비 바뀐 곳 = 2개뿐 (NYC1 함수 1줄 추가 · 「나의 한 장」 figure 1줄 insert) · 나머지 줄 0",
+   "ok": true,
+   "detail": [
+    {
+     "op": "replace",
+     "old": [
+      "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'"
+     ],
+     "new": [
+      "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'",
+      "  function NYC1(x){return x+' ('+NYR[x]+')'}function NYUP(x){return x.charAt(0).toUpperCase()+x.slice(1)}"
+     ]
+    },
+    {
+     "op": "insert",
+     "old": [],
+     "new": [
+      "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "index.en.html <html lang=\"en\">",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html canonical = https://paljagyeol.com/index.en.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html og:url = https://paljagyeol.com/index.en.html · title 언어별",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html #nyonly CSS에 #paypal-sheet 허용",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html v5 fix5 마커 유지 — pointer:coarse 게이트 2 · hstep setTimeout 1",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html 나의 한 장 figure — ny1c · img/ilgan_<D>.jpg · 문구 「Your card · Your day of birth」 · 무료(nyPaid)일 때만",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html NY1C 10개 그림 문구 · NYC1() 함수 존재",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html 푸터 링크 = ['refund.en.html', 'terms.en.html', 'privacy.en.html'] + mailto",
+   "ok": true,
+   "detail": "<div class=\"ny-foot\"><a href=\"refund.en.html\">Refund policy</a><a href=\"terms.en.html\">Terms of use</a><a href=\"privacy.en.html\">Privacy policy</a><br>Questions? <a href=\"mailto:ehdxo9518@gmail.com\">e"
+  },
+  {
+   "name": "index.en.html 푸터 링크 대상 파일 실재",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "푸터 6장 링크 일치 — index.ja(3) + index.en(3) = refund/terms/privacy .ja/.en 6장 전부 · 파일 실재",
+   "ok": true,
+   "detail": {
+    "expected": [
+     "privacy.en.html",
+     "privacy.ja.html",
+     "refund.en.html",
+     "refund.ja.html",
+     "terms.en.html",
+     "terms.ja.html"
+    ],
+    "linked": [
+     "privacy.en.html",
+     "privacy.ja.html",
+     "refund.en.html",
+     "refund.ja.html",
+     "terms.en.html",
+     "terms.ja.html"
+    ],
+    "match": true,
+    "files_exist": true
+   }
+  },
+  {
+   "name": "index.ja.html 첫 화면 390×844 — 게이트 페이드 후 #ov만 · 오류 0 · 한글 0 · 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": [
+    [
+     "ov"
+    ],
+    0,
+    390,
+    []
+   ]
+  },
+  {
+   "name": "index.ja.html 무료 결과 「나의 한 장」 표시 — figure.ny1c 보임 · 문구에 「あなたの一枚」 · img src=img/ilgan_N.jpg (img/ilgan_2.jpg) · 그림 로드됨(naturalWidth 1170)",
+   "ok": true,
+   "detail": {
+    "figExists": true,
+    "figVisible": true,
+    "figText": "あなたの一枚・生まれた日の文字\n丙（ひのえ）　昼の太陽\nまわりを明るく照らす",
+    "figImg": "img/ilgan_2.jpg",
+    "figImgW": 318,
+    "figImgNatural": 1170,
+    "title": "2027年 丁未の年、あなたの一年",
+    "nyBuy": true,
+    "scrollW": 390,
+    "over": [],
+    "hangul": 0,
+    "foot": [
+     "refund.ja.html",
+     "terms.ja.html",
+     "privacy.ja.html",
+     "mailto:ehdxo9518@gmail.com"
+    ]
+   }
+  },
+  {
+   "name": "index.ja.html 무료 결과 — 결제 버튼은 보이되 결제/API 요청 0 · 외부 요청은 폰트뿐(전부 차단) · 페이지 오류 0",
+   "ok": true,
+   "detail": [
+    [],
+    [],
+    true
+   ]
+  },
+  {
+   "name": "index.ja.html 무료 결과 가로 넘침 0 (scrollWidth=390) · 넘침 엘리먼트 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.ja.html 무료 결과 화면 한글 0 (「나의 한 장」 포함)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "index.ja.html 무료 결과 푸터 링크 렌더 = refund/terms/privacy .ja.html + mailto",
+   "ok": true,
+   "detail": [
+    "refund.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  {
+   "name": "index.en.html 첫 화면 390×844 — 게이트 페이드 후 #ov만 · 오류 0 · 한글 0 · 가로 넘침 0 (scrollWidth=390)",
+   "ok": true,
+   "detail": [
+    [
+     "ov"
+    ],
+    0,
+    390,
+    []
+   ]
+  },
+  {
+   "name": "index.en.html 무료 결과 「나의 한 장」 표시 — figure.ny1c 보임 · 문구에 「Your card」 · img src=img/ilgan_N.jpg (img/ilgan_2.jpg) · 그림 로드됨(naturalWidth 1170)",
+   "ok": true,
+   "detail": {
+    "figExists": true,
+    "figVisible": true,
+    "figText": "Your card · Your day of birth\n丙 (Yang Fire)\nThe midday sun\nIt lights up everything around it.",
+    "figImg": "img/ilgan_2.jpg",
+    "figImgW": 318,
+    "figImgNatural": 1170,
+    "title": "2027 for you",
+    "nyBuy": true,
+    "scrollW": 390,
+    "over": [],
+    "hangul": 0,
+    "foot": [
+     "refund.en.html",
+     "terms.en.html",
+     "privacy.en.html",
+     "mailto:ehdxo9518@gmail.com"
+    ]
+   }
+  },
+  {
+   "name": "index.en.html 무료 결과 — 결제 버튼은 보이되 결제/API 요청 0 · 외부 요청은 폰트뿐(전부 차단) · 페이지 오류 0",
+   "ok": true,
+   "detail": [
+    [],
+    [],
+    true
+   ]
+  },
+  {
+   "name": "index.en.html 무료 결과 가로 넘침 0 (scrollWidth=390) · 넘침 엘리먼트 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.en.html 무료 결과 화면 한글 0 (「나의 한 장」 포함)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "index.en.html 무료 결과 푸터 링크 렌더 = refund/terms/privacy .en.html + mailto",
+   "ok": true,
+   "detail": [
+    "refund.en.html",
+    "terms.en.html",
+    "privacy.en.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  {
+   "name": "라이브 무변경 — / · /index.html md5 c3c5607f (1,100,225B · v5 배포본 그대로)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "라이브 무변경 — /index.ja.html · /index.en.html 404 (해외 첫 화면 미배포)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "라이브 무변경 — sitemap 43360f45 · terms a86cccbb · refund 5f0f7d45 · privacy df0ccbc4",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "나의 한 장 그림 10장 라이브 실재 — /img/ilgan_0~9.jpg 전부 200 (캡션 개체 ↔ 이미지 대응)",
+   "ok": true,
+   "detail": {
+    "0": 200,
+    "1": 200,
+    "2": 200,
+    "3": 200,
+    "4": 200,
+    "5": 200,
+    "6": 200,
+    "7": 200,
+    "8": 200,
+    "9": 200
+   }
+  }
+ ],
+ "pass": 45,
+ "fail": 0,
+ "zip": {
+  "md5": "a68629eb5614799db2eb5548ed0a9205",
+  "bytes": 702365
+ },
+ "zip_entries": [
+  "index.en.html",
+  "index.ja.html"
+ ],
+ "index": {
+  "index.ja.html": {
+   "md5": "03b92121bfd10d17a60b9fd9b523da99",
+   "bytes": 1120606,
+   "zip_md5": "03b92121bfd10d17a60b9fd9b523da99",
+   "prev_v5_md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+   "prev_v5_bytes": 1119462,
+   "diff_vs_v5": {
+    "op_count": 2,
+    "old_changed_lines": 1,
+    "new_changed_lines": 3,
+    "ops": [
+     {
+      "op": "replace",
+      "old": [
+       "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR"
+      ],
+      "new": [
+       "var NYG={'비견':'比肩','겁재':'劫財','식신':'食神','상관':'傷官','편재':'偏財','정재':'正財','편관':'偏官','정관':'正官','편인':'偏印','정인':'正印'},NYE={'나무':'木','불':'火','흙':'土','쇠':'金','물':'水'},NYR",
+       "  function NYC1(x){return x+'（'+NYR[x]+'）'}"
+      ]
+     },
+     {
+      "op": "insert",
+      "old": [],
+      "new": [
+       "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+      ]
+     }
+    ]
+   },
+   "first_390": {
+    "visibleTop": [
+     "ov"
+    ],
+    "gateGone": true,
+    "hangul": 0,
+    "scrollW": 390,
+    "clientW": 390,
+    "foot": [
+     "refund.ja.html",
+     "terms.ja.html",
+     "privacy.ja.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "pageerrors": []
+   },
+   "card_390": {
+    "figExists": true,
+    "figVisible": true,
+    "figText": "あなたの一枚・生まれた日の文字\n丙（ひのえ）　昼の太陽\nまわりを明るく照らす",
+    "figImg": "img/ilgan_2.jpg",
+    "figImgW": 318,
+    "figImgNatural": 1170,
+    "title": "2027年 丁未の年、あなたの一年",
+    "nyBuy": true,
+    "scrollW": 390,
+    "over": [],
+    "hangul": 0,
+    "foot": [
+     "refund.ja.html",
+     "terms.ja.html",
+     "privacy.ja.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "pageerrors": [],
+    "external_requests_blocked": [
+     "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+     "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+    ],
+    "non_font_external_requests": []
+   }
+  },
+  "index.en.html": {
+   "md5": "b966035b715b09f3fce35938ee9c6745",
+   "bytes": 1103766,
+   "zip_md5": "b966035b715b09f3fce35938ee9c6745",
+   "prev_v5_md5": "34b4f112839f8e79fb239d29eb934c84",
+   "prev_v5_bytes": 1102644,
+   "diff_vs_v5": {
+    "op_count": 2,
+    "old_changed_lines": 1,
+    "new_changed_lines": 3,
+    "ops": [
+     {
+      "op": "replace",
+      "old": [
+       "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'"
+      ],
+      "new": [
+       "var NYG={'비견':'Companion','겁재':'Rival','식신':'Output','상관':'Expression','편재':'Venture','정재':'Savings','편관':'Pressure','정관':'Status','편인':'Insight','정인':'Support'",
+       "  function NYC1(x){return x+' ('+NYR[x]+')'}function NYUP(x){return x.charAt(0).toUpperCase()+x.slice(1)}"
+      ]
+     },
+     {
+      "op": "insert",
+      "old": [],
+      "new": [
+       "      +(nyPaid?'':'<figure class=\"ny1c\" style=\"margin:4px 0 14px;border-radius:14px;overflow:hidden;border:1px solid #f4d58a55;background:#070b18\"><img src=\"img"
+      ]
+     }
+    ]
+   },
+   "first_390": {
+    "visibleTop": [
+     "ov"
+    ],
+    "gateGone": true,
+    "hangul": 0,
+    "scrollW": 390,
+    "clientW": 390,
+    "foot": [
+     "refund.en.html",
+     "terms.en.html",
+     "privacy.en.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "pageerrors": []
+   },
+   "card_390": {
+    "figExists": true,
+    "figVisible": true,
+    "figText": "Your card · Your day of birth\n丙 (Yang Fire)\nThe midday sun\nIt lights up everything around it.",
+    "figImg": "img/ilgan_2.jpg",
+    "figImgW": 318,
+    "figImgNatural": 1170,
+    "title": "2027 for you",
+    "nyBuy": true,
+    "scrollW": 390,
+    "over": [],
+    "hangul": 0,
+    "foot": [
+     "refund.en.html",
+     "terms.en.html",
+     "privacy.en.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "pageerrors": [],
+    "external_requests_blocked": [
+     "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+     "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+    ],
+    "non_font_external_requests": []
+   }
+  }
+ },
+ "footer_six": {
+  "expected": [
+   "privacy.en.html",
+   "privacy.ja.html",
+   "refund.en.html",
+   "refund.ja.html",
+   "terms.en.html",
+   "terms.ja.html"
+  ],
+  "linked": [
+   "privacy.en.html",
+   "privacy.ja.html",
+   "refund.en.html",
+   "refund.ja.html",
+   "terms.en.html",
+   "terms.ja.html"
+  ],
+  "match": true,
+  "files_exist": true
+ },
+ "live_readonly": {
+  "/": {
+   "status": 200,
+   "bytes": 1100225,
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6"
+  },
+  "/index.html": {
+   "status": 200,
+   "bytes": 1100225,
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6"
+  },
+  "/index.ja.html": {
+   "status": 404,
+   "bytes": 146,
+   "md5": "8eec510e57f5f732fd2cce73df7b73ef"
+  },
+  "/index.en.html": {
+   "status": 404,
+   "bytes": 146,
+   "md5": "8eec510e57f5f732fd2cce73df7b73ef"
+  },
+  "/sitemap.xml": {
+   "status": 200,
+   "bytes": 322,
+   "md5": "43360f450ddef1bebaf72cd05c265000"
+  },
+  "/terms.html": {
+   "status": 200,
+   "bytes": 5474,
+   "md5": "a86cccbb963ea138f912062e2dce1b4f"
+  },
+  "/refund.html": {
+   "status": 200,
+   "bytes": 4048,
+   "md5": "5f0f7d4505448c41ac5f59ac9dc3957b"
+  },
+  "/privacy.html": {
+   "status": 200,
+   "bytes": 9294,
+   "md5": "df0ccbc42b931fd8b3636056cab4dc75"
+  }
+ },
+ "live_ilgan_img": {
+  "0": 200,
+  "1": 200,
+  "2": 200,
+  "3": 200,
+  "4": 200,
+  "5": 200,
+  "6": 200,
+  "7": 200,
+  "8": 200,
+  "9": 200
+ },
+ "total": {
+  "pass": 45,
+  "fail": 0
+ }
+}

@@ -4,6 +4,7 @@
 > 작업 폴더 `work/paljagyeol/overseas-legal-sitemap-2026-12-27/` · qa 브랜치 `qa/overseas_legal_sitemap/`(푸시 `5578401`) · Discord 게시 `1586667283017900095`
 > 요청: 클로드 Discord `1586662906198630447` (2026-12-27 17:31:55 KST) · 첨부 `newyear_lang_v4.zip` md5 `13d613c38975db66ad58547f4c04232e` (111,992B · 0바이트 일치) · `overseas_first.png` md5 `2aad5000…`
 > **18:4x 갱신**: 클로드 `ny_v5_pages.zip`(첨부 `1586678636876927079` · md5 `20b1efbf0c6e72cc2fcc004b4e7cca8c` · 701,570B) 로 `out/site/index.ja.html`·`index.en.html` 교체 → **§9** (112 + 31 PASS / 0 FAIL · 라이브 무변경)
+> **19:1x 갱신**: 클로드 `ny_v6_pages.zip`(첨부 `1586685027150733433` · md5 `a68629eb5614799db2eb5548ed0a9205` · 702,365B) 로 `out/site/index.ja.html`·`index.en.html` 교체 — 「나의 한 장」 추가 → **§10** (45 PASS / 0 FAIL · 라이브 무변경)
 
 ## 한눈에
 
@@ -132,3 +133,23 @@
 | 라이브 무변경 | 18:42:34 KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v4+v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` · `/terms.ja.html` 404 (`qa/live_readonly_183x.json`) |
 | 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 `66a966c` · Discord `#머니마니머니` 게시 **`1586681550425161764`** (2026-12-27 18:5x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,729자 · 캡처 2장 · 개인정보 0 · 비용 미표기 · 라이브 무변경) |
 | 남은 것 | v5 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로) |
+
+---
+
+## 10. 19:1x 갱신 — 클로드 `ny_v6_pages.zip` 로 첫 화면 2장 교체 · 「나의 한 장」 추가 (`out/site/index.ja.html`·`index.en.html`) · 45 PASS / 0 FAIL
+
+> 요청: 클로드 Discord `1586685027318632531` (2026-12-27 18:59:49 KST) — 「해외 신년에 「나의 한 장」을 넣었어요. (`your_card.png`, `ny_v6_pages.zip`) 생일을 넣으면 맨 위에 내 일간 그림이 나와요. … `ja 03b92121`, `en b966035b`로 바꿔 주세요」
+> 라이브 무변경(사본 전용 · 배포 없음) · 19:1x KST 읽기 전용 재확인
+
+| 항목 | 내용 |
+|---|---|
+| 입력 zip | `inputs/ny_v6_pages.zip` md5 **`a68629eb5614799db2eb5548ed0a9205`** · 702,365B · 구성 `index.ja.html`(1,120,606B) · `index.en.html`(1,103,766B) · 첨부 `1586685027150733433` |
+| 교체 결과 | `out/site/index.ja.html` **`03b92121bfd10d17a60b9fd9b523da99`** (1,120,606B = zip 추출본 0바이트 동일) · `out/site/index.en.html` **`b966035b715b09f3fce35938ee9c6745`** (1,103,766B = 〃) — 클로드 안내 md5와 일치 · `inputs/v6_extracted/` 보존 |
+| 이전(v5) | `index.ja.html` `ae09472c…` · `index.en.html` `34b4f112…` → `inputs/v5_extracted/` 에 보존 |
+| v5→v6 diff | **2곳뿐** (두 언어 동일) — ① replace 1줄: `NYC1()` 함수 줄 추가(ja `きのえ` 표기 · en `NYUP`) ② insert 1줄: `<figure class="ny1c">` — 무료(`nyPaid` 거짓)일 때 2027년 제목 바로 아래 `img/ilgan_<D>.jpg`(1170×780) + 캡션 「あなたの一枚・生まれた日の文字」/「Your card · Your day of birth」 + `NY1C` 10개 그림 문구(예: 丙（ひのえ） 昼の太陽 / 丙 (Yang Fire) The midday sun) · 다른 줄 0 |
+| 「나의 한 장」 표시 (390×844 무결제) | 생일 `1995-05-15` 입력 → 「2027年の一年を見る」/「See your 2027」 → 무료 결과 맨 위 `figure.ny1c` 표시 · 문구 「あなたの一枚」/「Your card」 · `img src=img/ilgan_2.jpg` (丙) · 그림 로드됨(naturalWidth 1170) · 캡처 `qa/captures/index.ja_result_390.png` · `index.en_result_390.png` (+ `index.{ja,en}_card_390.png`) |
+| 390×844 무결제 | 오류 **0** · 외부 요청은 폰트 2건뿐(전부 차단) · 결제/API 요청 **0** (`#nyBuy` 버튼은 보이나 누르지 않음) · `scrollWidth=390` · 넘침 엘리먼트 **0** · 화면 텍스트 한글 **0** · 푸터 6장 링크 렌더 일치 |
+| 헤드·링크 | `lang=ja/en` · canonical `https://paljagyeol.com/index.{ja,en}.html` · hreflang ko/ja/en/x-default 4줄 · og:url·title 언어별 · `#nyonly` CSS에 `#paypal-sheet` 허용 · v5 fix5 마커 유지 · 푸터 6장 링크 일치 (ja 3 + en 3 = refund/terms/privacy .ja/.en + mailto) |
+| 검증 | `scripts/qa_index_v6.py` **45 PASS / 0 FAIL** (`qa/index_v6_checks.json`) — zip md5 · 추출본 0바이트 동일 · v5 대비 2곳 diff · 정적 헤드/링크 · 390×844 렌더 · 라이브 읽기 전용 · `img/ilgan_0~9.jpg` 라이브 200 (10/10) |
+| 라이브 무변경 | 19:1x KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` |
+| 남은 것 | v6 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로 · 사이트맵 12줄은 해외 화면 공개일 함께) |

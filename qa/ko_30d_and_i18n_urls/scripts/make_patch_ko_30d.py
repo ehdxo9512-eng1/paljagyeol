@@ -1,10 +1,14 @@
 # -*- coding: utf-8 -*-
 """순수 한국어 서버 라이브(base/live/checkout) → out/checkout 30일 분리 패치.
 
-바꾸는 파일 8개(라이브 기준)만:
+바꾸는 파일 10개(라이브 기준)만:
   app.py · db.py · delivery.py · library_api.py · maintenance.py
   templates/report.html · templates/report_expired.html · templates/screen.html
-  (screen.html 은 264·409행 「결제일로부터」 → 「처음 받은 날부터」 2줄만 — 2026-12-27 클로드 요청)
+  templates/newyear_report.html · templates/newyear_screen.html
+  (screen.html 은 264·409행 「결제일로부터」 → 「처음 받은 날부터」 2줄 — 2026-12-27 클로드 요청)
+  (「참고용」 6곳 제거 — 2026-12-27 19:5x 클로드 요청 1586684045612294205:
+   report.html 115 · screen.html 265·410 · newyear_report.html 90·108 「방향을 살피는 참고용 이야기」 → 「방향을 살피는 이야기」
+   newyear_screen.html 9 「참고용 풀이예요」 → 「풀이예요」)
 해외(JA/EN)·PayPal 코드·i18n 파일은 한 글자도 넣지 않는다.
 산출물: out/checkout/ · patch/DIFF_vs_live.patch · patch/checkout/ · qa/patch_manifest.json
 """
@@ -203,6 +207,25 @@ assert _s.count(_old_scr) == 2, _s.count(_old_scr)
 _s = _s.replace(_old_scr, _new_scr)
 _scr.write_text(_s, encoding='utf-8')
 
+# 「참고용」 6곳 제거 — 2026-12-27 클로드 요청(Discord 1586684045612294205)
+#   report.html 115 · screen.html 265·410 · newyear_report.html 90·108 → 「방향을 살피는 이야기」
+#   newyear_screen.html 9 → 「풀이예요」
+_old_ref = '방향을 살피는 참고용 이야기'
+_new_ref = '방향을 살피는 이야기'
+for _rel, _want in (('templates/report.html', 1), ('templates/screen.html', 2), ('templates/newyear_report.html', 2)):
+    _p = OUT / _rel
+    _t = _p.read_text(encoding='utf-8')
+    assert _t.count(_old_ref) == _want, (_rel, _t.count(_old_ref))
+    _p.write_text(_t.replace(_old_ref, _new_ref), encoding='utf-8')
+_p = OUT / 'templates' / 'newyear_screen.html'
+_t = _p.read_text(encoding='utf-8')
+assert _t.count('참고용 풀이예요') == 1, _t.count('참고용 풀이예요')
+_p.write_text(_t.replace('참고용 풀이예요', '풀이예요'), encoding='utf-8')
+# 사본 전체에 「참고용」 0건
+_left = [(p.relative_to(OUT).as_posix(), p.read_text(encoding='utf-8', errors='ignore').count('참고용'))
+         for p in OUT.rglob('*') if p.is_file() and '참고용' in p.read_text(encoding='utf-8', errors='ignore')]
+assert not _left, _left
+
 # ---------------------------------------------------------------- manifest + diff + patch copies
 def md5(p):
     return hashlib.md5(p.read_bytes()).hexdigest()
@@ -245,7 +268,7 @@ for rel in changed:
 
 manifest = {
     'work': str(W),
-    'base': 'ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치)',
+    'base': 'ko-30d-split-2026-12-27/base/live/checkout (iwinv 라이브 스냅샷 2026-12-27 17:13 KST · 27파일 · md5 라이브 일치 · 참고용 제거 전)',
     'out': 'ko-30d-split-2026-12-27/out/checkout',
     'changed_count': len(changed),
     'same_count': len(same),

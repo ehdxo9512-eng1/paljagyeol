@@ -1,0 +1,466 @@
+{
+ "at_kst": "2026-12-27 23:13:47",
+ "copy_md5": "e933e4aa9e225641ba8c02263634b2dc",
+ "live_md5_untouched_expected": "7e520cc7b53bd5eccb6e3b1108475cfc",
+ "checks": {
+  "src.veil_love_neutral.jpg=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "src.se map lantern_end": {
+   "pass": true,
+   "detail": null
+  },
+  "love.p17.lantern_end_810": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "love.no_broken_img": {
+   "pass": true,
+   "detail": []
+  },
+  "love.no_overflow": {
+   "pass": true,
+   "detail": {
+    "over": [],
+    "docOverflow": false
+   }
+  },
+  "love.veil_src_left=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "love.errors=0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "wealth.p17.lantern_end_810": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "wealth.no_broken_img": {
+   "pass": true,
+   "detail": []
+  },
+  "wealth.no_overflow": {
+   "pass": true,
+   "detail": {
+    "over": [],
+    "docOverflow": false
+   }
+  },
+  "wealth.veil_src_left=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "wealth.errors=0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "work.p17.lantern_end_810": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "work.no_broken_img": {
+   "pass": true,
+   "detail": []
+  },
+  "work.no_overflow": {
+   "pass": true,
+   "detail": {
+    "over": [],
+    "docOverflow": false
+   }
+  },
+  "work.veil_src_left=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "work.errors=0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "baby.p17.lantern_end_810": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요 의학적 진단이나 성별 확인이 아니며 초음파와 검사를 대신하지 않아요. 출혈, 복통 같은 이상이 있으면 산부인과 전문의와 상담하세요."
+    }
+   ]
+  },
+  "baby.no_broken_img": {
+   "pass": true,
+   "detail": []
+  },
+  "baby.no_overflow": {
+   "pass": true,
+   "detail": {
+    "over": [],
+    "docOverflow": false
+   }
+  },
+  "baby.veil_src_left=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "baby.errors=0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "relation.p17.lantern_end_810": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "relation.no_broken_img": {
+   "pass": true,
+   "detail": []
+  },
+  "relation.no_overflow": {
+   "pass": true,
+   "detail": {
+    "over": [],
+    "docOverflow": false
+   }
+  },
+  "relation.veil_src_left=0": {
+   "pass": true,
+   "detail": 0
+  },
+  "relation.errors=0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   }
+  },
+  "asset.lantern_end_200": {
+   "pass": true,
+   "detail": {
+    "count": 5,
+    "statuses": [
+     200
+    ]
+   }
+  },
+  "asset.veil_love_neutral_not_requested": {
+   "pass": true,
+   "detail": 0
+  }
+ },
+ "topics": {
+  "love": {
+   "nPages": 16,
+   "docOverflow": false,
+   "matches": [
+    {
+     "n": "11",
+     "cls": "pg me mz mz15 ",
+     "im": "lantern_end",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "비교적 밝게 잡히는 때 그때 해 보면 좋은 일도 함께 적어 두었어요 990원에서 더 보기"
+    },
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "broken": [],
+   "over": [],
+   "veilLeft": 0,
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "capture": "/workspace/work/paljagyeol/p17-hq-2026-12-27/captures/p17_love_390.png"
+  },
+  "wealth": {
+   "nPages": 16,
+   "docOverflow": false,
+   "matches": [
+    {
+     "n": "11",
+     "cls": "pg me mz mz15 ",
+     "im": "lantern_end",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "비교적 밝게 잡히는 때 그때 해 보면 좋은 일도 함께 적어 두었어요 990원에서 더 보기"
+    },
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "broken": [],
+   "over": [],
+   "veilLeft": 0,
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "capture": "/workspace/work/paljagyeol/p17-hq-2026-12-27/captures/p17_wealth_390.png"
+  },
+  "work": {
+   "nPages": 16,
+   "docOverflow": false,
+   "matches": [
+    {
+     "n": "11",
+     "cls": "pg me mz mz15 ",
+     "im": "lantern_end",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "비교적 밝게 잡히는 때 그때 해 보면 좋은 일도 함께 적어 두었어요 990원에서 더 보기"
+    },
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "broken": [],
+   "over": [],
+   "veilLeft": 0,
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "capture": "/workspace/work/paljagyeol/p17-hq-2026-12-27/captures/p17_work_390.png"
+  },
+  "baby": {
+   "nPages": 16,
+   "docOverflow": false,
+   "matches": [
+    {
+     "n": "11",
+     "cls": "pg me mz mz15 ",
+     "im": "lantern_end",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "비교적 밝게 잡히는 때 그때 해 보면 좋은 일도 함께 적어 두었어요 990원에서 더 보기"
+    },
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요 의학적 진단이나 성별 확인이 아니며 초음파와 검사를 대신하지 않아요. 출혈, 복통 같은 이상이 있으면 산부인과 전문의와 상담하세요."
+    }
+   ],
+   "broken": [],
+   "over": [],
+   "veilLeft": 0,
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "capture": "/workspace/work/paljagyeol/p17-hq-2026-12-27/captures/p17_baby_390.png"
+  },
+  "relation": {
+   "nPages": 16,
+   "docOverflow": false,
+   "matches": [
+    {
+     "n": "11",
+     "cls": "pg me mz mz15 ",
+     "im": "lantern_end",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "비교적 밝게 잡히는 때 그때 해 보면 좋은 일도 함께 적어 두었어요 990원에서 더 보기"
+    },
+    {
+     "n": "16",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "http://127.0.0.1:8791/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440,
+     "boxW": 388,
+     "boxH": 691,
+     "vis": true,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "broken": [],
+   "over": [],
+   "veilLeft": 0,
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "console_resource_fail_count": 0,
+    "requestfailed": []
+   },
+   "capture": "/workspace/work/paljagyeol/p17-hq-2026-12-27/captures/p17_relation_390.png"
+  }
+ },
+ "ok_all": true
+}

@@ -1,0 +1,1388 @@
+{
+ "at_kst": "2026-12-27 23:16:45",
+ "hits": [
+  {
+   "file": "www/index.html",
+   "line": 2754,
+   "terms": [
+    "환불"
+   ],
+   "text": "<nav class=\"flinks2\" aria-label=\"이용약관 및 정책\"><a href=\"terms.html\">이용약관</a><a href=\"privacy.html\">개인정보 처리방침</a><a href=\"refund.html\">환불 규정</a></nav>"
+  },
+  {
+   "file": "www/index.html",
+   "line": 3018,
+   "terms": [
+    "7일"
+   ],
+   "text": "KST 1월1일 0시부터 지난 분을 base36 4자리로. 원자료: 한국천문연구원 24기 입기 시각(1920-2100), 2026년 12월 17일 판. */"
+  },
+  {
+   "file": "www/index.html",
+   "line": 3402,
+   "terms": [
+    "환불"
+   ],
+   "text": "function lockFootHtml(){const baby=\"baby\"===G?\"<p class='fdbaby'><span class='nw'>\"+([2,3,4,5].includes(+m(\"sta\").value)?\"아이에 관한 풀이와 그림은\":\"태몽과 아이 그림은\")+\"</span> <span class='nw'>의학적 판단이 아니며,</span> <span class='nw'>\"+(1===+m(\"sta\").value?\"검사와 시술 날짜는\":\"검사와 출산 날짜는\")+\"</span> <span class='nw'>병원에서 정해요.</span></p>\":\"\";return '<footer class=\"lockfoot\"><div class=\"fdisc\"><p><span class=\"nw\">건강·법·돈에 관한 결정은</span> <span class=\"nw\">꼭 전문가와 상의해 주세요.</span></p>'+baby+'<p>무료 계산은 이 화면 안에서만 해요.</p><p>결제 버튼을 누르"
+  },
+  {
+   "file": "www/index.html",
+   "line": 5892,
+   "terms": [
+    "7일",
+    "열어 보기 전",
+    "환불"
+   ],
+   "text": "+'<ul class=\"ny-4\"><li>한 해 총평과 열두 달을 모두 볼 수 있어요</li><li>결제하면 1~3분 안에 메일로 보는 링크가 와요</li><li>받은 날부터 30일 동안 다시 볼 수 있어요</li><li>열어 보기 전이면 7일 안에 전액 환불돼요</li></ul>'"
+  },
+  {
+   "file": "www/index.html",
+   "line": 6274,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p class=\"pjd-mail\" id=\"pjaHold\" style=\"margin-bottom:14px\" hidden>지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.</p>"
+  },
+  {
+   "file": "www/index.html",
+   "line": 6288,
+   "terms": [
+    "단순변심",
+    "열람",
+    "환불"
+   ],
+   "text": "<p class=\"pjd-mail\" id=\"pjdMail\">결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. (단순변심 환불은 열람·발송 전에만 가능)</p>"
+  },
+  {
+   "file": "www/index.html",
+   "line": 7838,
+   "terms": [
+    "열람"
+   ],
+   "text": "<li><b>풀이에만 써요</b><span>광고 발송이나 글 게시 권한은 없어요. 사주 풀이 생성과 보관함 재열람에만 써요. 결제는 래피드, 메일은 구글을 거쳐요.</span></li>"
+  },
+  {
+   "file": "www/index.html",
+   "line": 7845,
+   "terms": [
+    "환불"
+   ],
+   "text": "<a href=\"refund.html\">환불 규정 <i>보기</i></a>"
+  },
+  {
+   "file": "www/index.html",
+   "line": 7881,
+   "terms": [
+    "열람"
+   ],
+   "text": "<span class=\"pj-chip\">PDF 재열람</span>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 6,
+   "terms": [
+    "환불"
+   ],
+   "text": "<title>팔자결 환불 규정</title>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 11,
+   "terms": [
+    "환불"
+   ],
+   "text": "<h1>환불 규정</h1>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 14,
+   "terms": [
+    "7일",
+    "환불"
+   ],
+   "text": "<p>결제한 뒤 풀이를 열거나 PDF를 받기 전이라면 7일 안에 전액 환불해 드립니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 16,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>바로 제공되는 디지털 상품이라, 풀이를 열거나 PDF를 내려받은 뒤에는 단순한 마음의 변화로는 환불되지 않습니다. 상품 화면에서 이 내용을 안내하고, 무료로 미리 볼 수 있게 했습니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 18,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>결제 후 풀이나 PDF가 만들어지지 않으면 다시 만들어 드리거나 전액 환불해 드립니다. 결제했는데 받지 못하셨거나 오류가 있다면 문의 메일(ehdxo9518@gmail.com)이나 전화(<span class=\"nw\">0508-4804-5681</span>)로 알려 주세요. 확인한 뒤 지체 없이 처리해 드립니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 19,
+   "terms": [
+    "환불"
+   ],
+   "text": "<h2>환불해 드리는 경우</h2>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 20,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>파일이 열리지 않거나 내용이 설명과 다르거나 입력한 정보와 다른 결과가 나왔다면, 받은 날부터 3개월 안, 알게 된 날부터 30일 안에 말씀해 주세요. 다시 만들어 드리거나 환불해 드립니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 24,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>시스템 오류로 잘못 결제됐거나 두 번 결제됐다면 전액 환불해 드립니다. 같은 상품이 두 번 결제된 것을 확인하면 문의가 없어도 한 건을 먼저 취소해 드립니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 26,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>만 19세 미만이 법정대리인 동의 없이 결제한 경우 전액 환불해 드립니다.</p>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 27,
+   "terms": [
+    "환불"
+   ],
+   "text": "<h2>환불 시기와 방법</h2>"
+  },
+  {
+   "file": "www/refund.html",
+   "line": 28,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>환불 요청을 받은 날부터 3영업일 안에 결제한 수단으로 돌려드립니다. 카드·카카오페이·토스페이 모두 결제한 수단으로 취소합니다. 결제 수단에 따라 실제 반영까지 며칠 더 걸릴 수 있습니다. 늦어지면 법이 정한 지연이자를 더해 드립니다. 환불 신청은 아래 문의처로 보내 주세요.</p>"
+  },
+  {
+   "file": "www/terms.html",
+   "line": 17,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>만 14세 미만은 이용할 수 없습니다. 유료 상품은 만 19세 이상만 살 수 있으며, 결제 화면에서 만 19세 이상인지 확인합니다. 그럼에도 만 19세 미만이 결제한 사실이 확인되면 본인이나 법정대리인이 취소할 수 있고 전액 환불해 드립니다.</p>"
+  },
+  {
+   "file": "www/terms.html",
+   "line": 31,
+   "terms": [
+    "열람"
+   ],
+   "text": "<p>결제가 끝나면 바로 만들어 보여 드립니다. PDF와 웹 재열람 링크의 보관 기간은 아래 ‘구매한 파일’에 적어 두었습니다.</p>"
+  },
+  {
+   "file": "www/terms.html",
+   "line": 37,
+   "terms": [
+    "단순 변심",
+    "환불"
+   ],
+   "text": "<p>구매 취소와 환불은 환불 규정을 따릅니다. 디지털 상품은 풀이를 열거나 PDF를 내려받으면 제공이 시작되어 단순 변심 취소가 제한되며, 결제 버튼 위에서 이를 따로 확인받습니다. 무료 미리보기로 내용을 먼저 확인하실 수 있습니다.</p>"
+  },
+  {
+   "file": "www/terms.html",
+   "line": 51,
+   "terms": [
+    "환불"
+   ],
+   "text": "<a href=\"refund.html\">환불 규정</a><a href=\"privacy.html\">개인정보 처리방침</a>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 28,
+   "terms": [
+    "열람"
+   ],
+   "text": "<li>항목: 주문번호, 결제 금액·수단·승인 결과(카드번호는 받지 않음), 풀이에 필요한 이름(별칭 가능)·생년월일·태어난 시각·성별·도시·질문, 임신·아기 풀이는 따로 동의받은 임신·출산 상황(민감정보), 재열람·영수증 안내용 이메일(필수, 풀이 전달용)</li>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 29,
+   "terms": [
+    "열람",
+    "환불"
+   ],
+   "text": "<li>목적: 풀이 PDF 제작·전달·재열람, 결제·환불 처리, 문의 응대</li>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 34,
+   "terms": [
+    "환불"
+   ],
+   "text": "<li>풀이 입력값과 서버의 PDF: 링크가 만료되는 때(제공 후 30일) 지체 없이 삭제. 환불·분쟁 처리 중이면 끝날 때까지 보관.</li>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 35,
+   "terms": [
+    "환불"
+   ],
+   "text": "<li>계약·결제·환불 기록: 5년, 소비자 불만·분쟁 기록: 3년 (전자상거래법)</li>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 57,
+   "terms": [
+    "열람"
+   ],
+   "text": "<p>내 정보 열람·정정·삭제·처리정지를 이메일로 요청할 수 있고, 지체 없이 처리합니다. 마이에서 저장한 출생 정보를 언제든 바로 지울 수 있고, 카카오 연동을 해제하면 계정 정보와 보관함 기록이 즉시 삭제됩니다.</p>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 66,
+   "terms": [
+    "7일"
+   ],
+   "text": "<p>적용일: 2026년 12월 26일 개정 · 유료 상품 조항은 판매 시작일부터 적용. 바뀌면 7일 전에 이 페이지에 알립니다.</p>"
+  },
+  {
+   "file": "www/privacy.html",
+   "line": 75,
+   "terms": [
+    "환불"
+   ],
+   "text": "<a href=\"terms.html\">이용약관</a><a href=\"refund.html\">환불 규정</a>"
+  },
+  {
+   "file": "www/done.html",
+   "line": 109,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p class=\"hold-b\">지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.</p>"
+  },
+  {
+   "file": "www/done.html",
+   "line": 125,
+   "terms": [
+    "단순변심",
+    "열람",
+    "환불"
+   ],
+   "text": "<p class=\"lk-note\">발송·열람이 시작된 맞춤 디지털 콘텐츠는 단순변심 환불이 어려워요. (오류·미발송 시 전액 환불)</p>"
+  },
+  {
+   "file": "www/done.html",
+   "line": 134,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p class=\"refund\">24시간 안에 못 받으셨다면 전액 환불해 드려요.</p>"
+  },
+  {
+   "file": "www/done.html",
+   "line": 138,
+   "terms": [
+    "환불"
+   ],
+   "text": "<nav class=\"flinks2\" aria-label=\"이용약관 및 정책\"><a href=\"terms.html\">이용약관</a><a href=\"privacy.html\">개인정보 처리방침</a><a href=\"refund.html\">환불 규정</a></nav>"
+  },
+  {
+   "file": "www/done.html",
+   "line": 153,
+   "terms": [
+    "환불"
+   ],
+   "text": "var HOLD_MSG=\"지금 한 권씩 확인 중입니다. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.\";"
+  },
+  {
+   "file": "www/done.html",
+   "line": 263,
+   "terms": [
+    "환불"
+   ],
+   "text": "if(st===\"refunded\"||st===\"expired\"){ setState(st); setMsg(j.message||(st===\"refunded\"?\"환불된 주문이에요.\":\"보관 기간이 지난 주문이에요.\"),\"dim\",false); return; }"
+  },
+  {
+   "file": "www/mongsil_library.js",
+   "line": 343,
+   "terms": [
+    "환불"
+   ],
+   "text": "else if (it.reason === 'refunded') s += ' · 환불된 풀이';"
+  },
+  {
+   "file": "www/mongsil_library.js",
+   "line": 349,
+   "terms": [
+    "환불"
+   ],
+   "text": "if (it.reason === 'refunded') return '환불됨';"
+  },
+  {
+   "file": "www/mongsil_library.js",
+   "line": 377,
+   "terms": [
+    "환불"
+   ],
+   "text": "if (it.reason === 'refunded') { toast('환불된 풀이예요.'); return; }"
+  },
+  {
+   "file": "www/mongsil_library.js",
+   "line": 1253,
+   "terms": [
+    "7일"
+   ],
+   "text": "// 결제 막대(#paydock) 첫 등장 → '결제 전' 로그인 시트(7일 1회 · 비로그인만)"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 7,
+   "terms": [
+    "열람"
+   ],
+   "text": "<title>팔자결 · 주문 재열람</title>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 28,
+   "terms": [
+    "열람"
+   ],
+   "text": "/* 큰 주 버튼 2개: 저장/열람 + 링크 복사 */"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 53,
+   "terms": [
+    "열람"
+   ],
+   "text": "<div class=\"sub\">주문 확인 · 유료 리포트 재열람</div>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 68,
+   "terms": [
+    "열람"
+   ],
+   "text": "<a class=\"main gold\" id=\"screenBtn\" href=\"#\" hidden>화면 열람하기</a>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 78,
+   "terms": [
+    "환불"
+   ],
+   "text": "<div class=\"row\" style=\"border:0;padding:0\"><span class=\"k\">환불</span><span class=\"v\" style=\"font-weight:500;font-size:13px\">결과물이 준비되지 않으면 문의 주세요. 바로 전액 환불해 드려요.</span></div>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 80,
+   "terms": [
+    "환불"
+   ],
+   "text": "<summary>환불 요청하기</summary>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 82,
+   "terms": [
+    "단순 변심",
+    "환불"
+   ],
+   "text": "<input id=\"refundReason\" type=\"text\" placeholder=\"환불 사유 (예: 단순 변심)\" value=\"단순 변심\" style=\"flex:1\">"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 83,
+   "terms": [
+    "환불"
+   ],
+   "text": "<button class=\"main ghost\" id=\"refundBtn\" type=\"button\" style=\"width:auto;margin:0;padding:10px 14px;font-size:14px\">환불 요청</button>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 85,
+   "terms": [
+    "열람"
+   ],
+   "text": "<p class=\"hint\">결제를 취소하면 이 재열람 링크의 열람도 함께 닫혀요.</p>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 90,
+   "terms": [
+    "단순 변심",
+    "열람",
+    "환불"
+   ],
+   "text": "<div class=\"row\" style=\"border:0;padding:0\"><span class=\"k\">환불</span><span class=\"v\" style=\"font-weight:500;font-size:13px\">열람·다운로드가 시작된 맞춤 리포트는 단순 변심 환불이 어려워요. (오류·누락 시 <a href=\"mailto:{{ contact_email }}\" style=\"color:var(--gold2)\">{{ contact_email }}</a>)</span></div>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 91,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p class=\"hint\">결과물이 준비되지 않았거나 오류·누락이 있다면 위 메일로 알려 주세요. 확인 후 전액 환불해 드려요.</p>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 112,
+   "terms": [
+    "열람"
+   ],
+   "text": "{% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 202,
+   "terms": [
+    "환불"
+   ],
+   "text": "setTitle('환불이 완료됐어요', '', false);"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 203,
+   "terms": [
+    "환불"
+   ],
+   "text": "$('stMsg').textContent = '환불을 접수했어요. 결제 수단에 따라 실제 반영까지 며칠 걸릴 수 있어요. 환불된 주문의 다시 보기 링크는 더 이상 열 수 없어요.';"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 204,
+   "terms": [
+    "환불"
+   ],
+   "text": "$('metaBox').textContent = '환불 시각 ' + kst(o.refundedAt);"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 211,
+   "terms": [
+    "환불"
+   ],
+   "text": "$('stMsg').textContent = '지금은 리포트를 한 권씩 직접 확인하고 보내 드려요. 결제 뒤 바로 열리지 않고, 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.';"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 228,
+   "terms": [
+    "환불"
+   ],
+   "text": "$('stMsg').textContent = '다시 해도 안 되면 문의 주세요. 바로 전액 환불해 드려요.';"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 254,
+   "terms": [
+    "환불"
+   ],
+   "text": "$('stMsg').textContent = '다시 해도 안 되면 문의 주세요. 바로 전액 환불해 드려요.';"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 293,
+   "terms": [
+    "환불"
+   ],
+   "text": "if (!confirm('환불을 요청할까요? 환불이 완료되면 결과물을 더는 볼 수 없어요.')) return;"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 296,
+   "terms": [
+    "환불"
+   ],
+   "text": "const reason = $('refundReason').value || '고객 환불 요청';"
+  },
+  {
+   "file": "checkout/templates/report.html",
+   "line": 301,
+   "terms": [
+    "환불"
+   ],
+   "text": "} catch (e) { $('errBox').hidden = false; $('errBox').textContent = '환불 요청에 실패했어요.'; }"
+  },
+  {
+   "file": "checkout/templates/report_hold.html",
+   "line": 28,
+   "terms": [
+    "환불"
+   ],
+   "text": "<p>확인이 끝나면 적어 주신 이메일로 보내 드려요. 보내기 전에는 전액 환불하실 수 있어요.</p>"
+  },
+  {
+   "file": "checkout/templates/report_404.html",
+   "line": 4,
+   "terms": [
+    "열람"
+   ],
+   "text": "<body><div class=\"box\"><div class=\"b\">팔자결</div><h1>주문을 찾을 수 없어요</h1><p>재열람 링크가 올바른지 확인해 주세요.<br>{% if checkout_ui %}링크를 잃어버렸다면 <a href=\"/checkout#find\">주문번호·생년월일·결제수단으로 다시 찾기</a><br>{% endif %}문의: <a href=\"mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}\">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p></div></body></html>"
+  },
+  {
+   "file": "checkout/templates/screen.html",
+   "line": 251,
+   "terms": [
+    "열람"
+   ],
+   "text": "<div class=\"sub\">화면 열람 · {{ order.productName }} <span class=\"pill\">PDF 없음</span></div>"
+  },
+  {
+   "file": "checkout/templates/screen.html",
+   "line": 260,
+   "terms": [
+    "열람"
+   ],
+   "text": "<a class=\"btn ghost\" href=\"/report/{{ token }}\">주문 재열람 페이지로</a>"
+  },
+  {
+   "file": "checkout/templates/screen.html",
+   "line": 324,
+   "terms": [
+    "열람"
+   ],
+   "text": "<div class=\"sub\">화면 열람 · {{ order.productName }} <span class=\"pill\">PDF 없음</span></div>"
+  },
+  {
+   "file": "checkout/templates/screen.html",
+   "line": 404,
+   "terms": [
+    "열람"
+   ],
+   "text": "<a class=\"btn ghost\" href=\"/report/{{ token }}\">주문 재열람 페이지로</a>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 122,
+   "terms": [
+    "단순 변심",
+    "환불"
+   ],
+   "text": "<label class=\"ck\"><input id=\"ckRefund\" type=\"checkbox\"> 풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요</label>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 133,
+   "terms": [
+    "열람"
+   ],
+   "text": "<a class=\"btn big\" id=\"doneScreenBtn\" href=\"#\" hidden>화면 열람하기</a>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 138,
+   "terms": [
+    "열람"
+   ],
+   "text": "<a class=\"go\" id=\"doneReportLink\" href=\"#\">재열람 페이지에서 보기 →</a>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 148,
+   "terms": [
+    "열람"
+   ],
+   "text": "<p class=\"hint\" style=\"margin-top:0\">이메일로 링크를 보내지 않아요. <b>주문번호 + 생년월일 + 결제수단</b> 3가지가 모두 맞아야 재열람 링크를 다시 알려 드려요.</p>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 162,
+   "terms": [
+    "열람"
+   ],
+   "text": "<button class=\"btn ghost\" id=\"findBtn\" type=\"button\">재열람 링크 다시 찾기</button>"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 355,
+   "terms": [
+    "열람"
+   ],
+   "text": "$('modeHint').textContent = 'PORTONE_MODE=mock — 내장 모의 PG로 주문→결제검증→결과물 생성→재열람까지 검증합니다. 실제 돈은 나가지 않아요.';"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 386,
+   "terms": [
+    "청약철회"
+   ],
+   "text": "// 2026-12-22 fix58 — 만 19세·청약철회 제한 확인 2개를 모두 체크해야 결제 버튼이 열린다"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 532,
+   "terms": [
+    "단순 변심",
+    "환불"
+   ],
+   "text": "if (!$('ckRefund').checked) return '풀이를 열거나 PDF를 받은 뒤에는 단순 변심으로 환불되지 않아요를 확인해 주세요.';"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 575,
+   "terms": [
+    "열람"
+   ],
+   "text": "if (o.screenStatus === 'ready') { sb.textContent = '화면 열람하기'; sb.classList.remove('ghost'); }"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 576,
+   "terms": [
+    "열람"
+   ],
+   "text": "else { sb.textContent = '재열람 페이지에서 상태 보기'; }"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 577,
+   "terms": [
+    "열람"
+   ],
+   "text": "$('doneStatus').textContent = o.screenStatus === 'failed' ? '재열람 페이지에서 다시 시도해 주세요.' : (o.screenStatus === 'ready' ? '' : '화면 준비 중…');"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 587,
+   "terms": [
+    "열람"
+   ],
+   "text": "else { db.classList.add('ghost'); db.setAttribute('aria-disabled', 'true'); db.textContent = o.pdfStatus === 'failed' ? 'PDF 다시 만들기 (재열람 페이지)' : 'PDF 준비 중…'; }"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 588,
+   "terms": [
+    "열람"
+   ],
+   "text": "$('doneStatus').textContent = ready ? (o.pdfPages ? o.pdfPages + '쪽 · ' + (o.pdfBytes / 1048576).toFixed(2) + 'MB' : '') : (o.pdfStatus === 'failed' ? '재열람 페이지에서 다시 시도해 주세요.' : 'PDF 생성 중…');"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 689,
+   "terms": [
+    "열람"
+   ],
+   "text": "box.innerHTML = '<b>찾았어요!</b> 재열람 링크: <a href=\"' + j.reportUrl + '\">' + j.reportUrl + '</a><br>';"
+  },
+  {
+   "file": "checkout/static/checkout.html",
+   "line": 690,
+   "terms": [
+    "열람"
+   ],
+   "text": "const a = document.createElement('a'); a.className = 'btn ghost'; a.href = j.reportUrl; a.textContent = '재열람 페이지 열기'; a.style.marginTop = '8px';"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 18,
+   "terms": [
+    "환불"
+   ],
+   "text": "POST /api/orders/<token>/refund     환불(취소) 처리"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 19,
+   "terms": [
+    "열람"
+   ],
+   "text": "POST /api/orders/lookup             주문번호+생년월일+결제수단 3요소로 재열람 링크 다시 찾기"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 20,
+   "terms": [
+    "열람"
+   ],
+   "text": "POST /api/latpeed/lookup            풀이 번호(8자리)로 결과 상태·열람 URL 조회 (2026-12-23 fix92, 열람 로그)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 22,
+   "terms": [
+    "열람"
+   ],
+   "text": "GET  /report/<token>                재열람 페이지"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 24,
+   "terms": [
+    "열람"
+   ],
+   "text": "GET  /report/<token>/screen         화면 열람 페이지 (990원 3종)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 219,
+   "terms": [
+    "열람"
+   ],
+   "text": "# 손님에게 PDF·화면을 열어 주지 않는다(메일만 막으면 '콘텐츠 열기'·재열람 링크로 열리므로)."
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 221,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"보내기 전에는 전액 환불돼요.\")"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 224,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"보내기 전에는 전액 환불돼요.\")"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 414,
+   "terms": [
+    "환불"
+   ],
+   "text": "out[\"message\"] = \"환불된 주문이에요.\""
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 425,
+   "terms": [
+    "열람"
+   ],
+   "text": "# 2026-12-24 fin9 — 보류(pending_review) 주문은 PDF·화면 URL을 주지 않는다(열람 기록도 남기지 않음)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 719,
+   "terms": [
+    "환불"
+   ],
+   "text": "return \"rejected\", \"ORDER_CLOSED\", \"이미 취소·환불된 주문입니다.\""
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 753,
+   "terms": [
+    "환불"
+   ],
+   "text": "return _error(\"ORDER_REFUNDED\", \"이미 환불된 주문입니다.\", 409, {\"order\": public_order(order)})"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 956,
+   "terms": [
+    "환불"
+   ],
+   "text": "f\"무료 재생성은 {config.free_regenerations()}회까지 가능합니다. 추가 문의는 환불/고객센터로 부탁드려요.\", 409)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1132,
+   "terms": [
+    "환불"
+   ],
+   "text": "# ---------- 취소 / 환불 ----------"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1141,
+   "terms": [
+    "환불"
+   ],
+   "text": "return _error(\"CANNOT_CANCEL\", \"미결제·실패 주문만 취소할 수 있습니다. 결제 완료 주문은 환불을 이용해 주세요.\", 409,"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1157,
+   "terms": [
+    "환불"
+   ],
+   "text": "return _error(\"NOT_PAID\", \"결제 완료된 주문만 환불할 수 있습니다.\", 409, {\"order\": public_order(order)})"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1158,
+   "terms": [
+    "단순 변심",
+    "열람",
+    "환불"
+   ],
+   "text": "# fix93: 열람·다운로드가 시작된 맞춤 리포트는 단순 변심 환불 불가 (규정·약관과 일치)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1161,
+   "terms": [
+    "단순 변심",
+    "열람"
+   ],
+   "text": "\"이미 열람하거나 내려받은 맞춤 리포트는 단순 변심으로 취소할 수 없어요. 오류·미발송 시 ehdxo9518@gmail.com 으로 알려 주세요.\","
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1164,
+   "terms": [
+    "환불"
+   ],
+   "text": "reason = str(body.get(\"reason\") or \"고객 환불 요청\")[:200]"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1238,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"\"\"테스트 전용: 만료 파기·24시간 자동환불·스냅샷 백업을 지금 실행.\"\"\""
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1245,
+   "terms": [
+    "열람"
+   ],
+   "text": "# ---------- 재열람 페이지 · 화면 · PDF ----------"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1256,
+   "terms": [
+    "열람"
+   ],
+   "text": "# 2026-12-24 fin9 — 보류 주문은 재열람 페이지에서도 PDF를 열어 주지 않고 지연 안내만 보여 준다"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1277,
+   "terms": [
+    "열람",
+    "환불"
+   ],
+   "text": "return _error(\"ORDER_REFUNDED\", \"환불된 주문입니다. 화면 열람이 닫혔어요.\", 410)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1295,
+   "terms": [
+    "열람"
+   ],
+   "text": "db.mark_first_opened(token, via=\"screen_api\")   # fix92: 열람 시각 1회 기록"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1310,
+   "terms": [
+    "열람",
+    "환불"
+   ],
+   "text": "return (\"<h1>환불된 주문입니다</h1><p>환불이 완료되어 화면 열람이 닫혔어요.</p>\", 410, {\"Content-Type\": \"text/html; charset=utf-8\"})"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1317,
+   "terms": [
+    "열람"
+   ],
+   "text": "return (\"<h1>화면을 준비하고 있어요</h1><p>재열람 페이지에서 잠시 뒤 다시 확인해 주세요.</p>\", 409,"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1327,
+   "terms": [
+    "열람"
+   ],
+   "text": "db.mark_first_opened(token, via=\"screen_page\")   # fix92: 열람 시각 1회 기록"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1335,
+   "terms": [
+    "열람"
+   ],
+   "text": "주문 토큰(재열람 링크의 비밀값)을 아는 사람만 · 990원 화면 상품만."
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1344,
+   "terms": [
+    "환불"
+   ],
+   "text": "return _error(\"ORDER_REFUNDED\", \"환불된 주문입니다.\", 410)"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1396,
+   "terms": [
+    "열람"
+   ],
+   "text": "return (f\"<h1>보관 기간이 지나 삭제되었습니다</h1><p>재열람 보관 기간이 끝나 입력값과 PDF가 삭제되었어요. 문의: {config.CONTACT_EMAIL}</p>\", 410,"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1399,
+   "terms": [
+    "열람"
+   ],
+   "text": "return (\"<h1>화면으로 보는 상품입니다</h1><p>990원 상품은 PDF를 만들지 않고 화면으로 보여 드려요. 재열람 페이지에서 확인해 주세요.</p>\", 409,"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1402,
+   "terms": [
+    "환불"
+   ],
+   "text": "return (\"<h1>환불된 주문입니다</h1><p>환불이 완료되어 PDF를 내려받을 수 없어요.</p>\", 410,"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1414,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"failed\": \"PDF 생성에 실패했어요 — 재열람 페이지에서 다시 시도해 주세요\"}.get(o[\"pdf_status\"], \"PDF가 아직 준비되지 않았어요\")"
+  },
+  {
+   "file": "checkout/app.py",
+   "line": 1422,
+   "terms": [
+    "열람"
+   ],
+   "text": "db.mark_first_opened(token, via=\"pdf_download\")   # fix92: 열람 시각 1회 기록"
+  },
+  {
+   "file": "checkout/delivery.py",
+   "line": 91,
+   "terms": [
+    "열람"
+   ],
+   "text": "link_line = f\"• 다시 보기(기간 제한 없음): {report_url}\\n• PDF 내려받기(재열람 {days}일): {download_url}\""
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 39,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"deliverable\": \"screen\",   # screen = 화면 열람 권한/데이터만, PDF 미생성"
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 199,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"\"\"재열람 링크·PDF(화면 데이터) 보관 기간(일). 0 = 무기한."
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 222,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"\"\"PDF 생성 실패 시 전액 환불 기준 시간 (정책: 24시간).\"\"\""
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 232,
+   "terms": [
+    "환불"
+   ],
+   "text": "2026-12-23 형준님 지시로 24시간 → 1시간 단축. 자동 환불 기준(REFUND_SLA_HOURS=24)과"
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 243,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"\"\"24시간 초과 미생성 주문 자동 취소·전액 환불 실행 스위치."
+  },
+  {
+   "file": "checkout/config.py",
+   "line": 293,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"\"\"정리(만료 파기·24시간 자동환불·일일 백업) 주기 실행 간격(초). 기본 3600.\"\"\""
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 2,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"\"\"주기 정리 루틴 (만료 파기 · 1시간 초과 지연 알림 · 24시간 자동환불 · 일일 스냅샷 백업)."
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 10,
+   "terms": [
+    "환불"
+   ],
+   "text": "· AUTO_REFUND_ENABLED=true          → 결제 취소·전액 환불 + 운영자 알림"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 83,
+   "terms": [
+    "환불"
+   ],
+   "text": "# 2) 1시간 초과 생성 실패 → 운영자 알림(1회) / 24시간 초과 → 자동 취소·전액 환불(플래그)"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 86,
+   "terms": [
+    "환불"
+   ],
+   "text": "#    · 자동 환불 기준(REFUND_SLA_HOURS=24)과 AUTO_REFUND_ENABLED 스위치는 그대로 둔다."
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 87,
+   "terms": [
+    "환불"
+   ],
+   "text": "#    · 래피드(lt-) 주문은 기존처럼 자동 환불 대상이 아니다(알림만)."
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 91,
+   "terms": [
+    "환불"
+   ],
+   "text": "hours = config.refund_sla_hours()            # 자동 환불 기준 (기본 24시간) — 유지"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 104,
+   "terms": [
+    "환불"
+   ],
+   "text": "#     (자동 환불 대상이 되는 24시간 경과 건은 아래 (2)의 auto_refunded 알림이 대신한다)"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 114,
+   "terms": [
+    "환불"
+   ],
+   "text": "msg = f\"래피드 주문 결과물 생성 실패 후 {alert_hours}시간 초과 — 래피드 관리자에서 직접 취소·환불 필요\""
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 116,
+   "terms": [
+    "환불"
+   ],
+   "text": "msg = f\"결과물 생성 실패 후 {alert_hours}시간 초과 — AUTO_REFUND_ENABLED=false 라 자동 환불 보류(승인 대기)\""
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 118,
+   "terms": [
+    "환불"
+   ],
+   "text": "msg = f\"결과물 생성 실패 후 {alert_hours}시간 초과 — {hours}시간 경과 시 자동 환불 예정\""
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 130,
+   "terms": [
+    "환불"
+   ],
+   "text": "# (2) 자동 환불 기준 시간(기본 24시간) 경과 + AUTO_REFUND_ENABLED=true → 취소·전액 환불"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 134,
+   "terms": [
+    "환불"
+   ],
+   "text": "# 래피드(lt-) 주문은 포트원 취소 API 대상이 아니다 — 자동 환불하지 않는다."
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 137,
+   "terms": [
+    "환불"
+   ],
+   "text": "reason = f\"생성 실패 {hours}시간 초과 자동 취소·전액 환불\""
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 141,
+   "terms": [
+    "환불"
+   ],
+   "text": "alerts.notify_operator(\"auto_refund_failed\", o, f\"자동 환불 실패: {e.code} · {e.message}\", {\"code\": e.code})"
+  },
+  {
+   "file": "checkout/maintenance.py",
+   "line": 177,
+   "terms": [
+    "환불"
+   ],
+   "text": "#    자동 환불 기준(REFUND_SLA_HOURS=24)과는 무관하다. 중복 방지: orders.delay_alerted_at"
+  },
+  {
+   "file": "checkout/alerts.py",
+   "line": 4,
+   "terms": [
+    "환불"
+   ],
+   "text": "PDF/화면 생성 실패, 1시간 초과 생성 실패·전달 지연(2026-12-23 단축), 자동환불, 메일 발송 실패,"
+  },
+  {
+   "file": "checkout/alerts.py",
+   "line": 36,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"auto_refund_failed\": \"자동 환불 실패\","
+  },
+  {
+   "file": "checkout/alerts.py",
+   "line": 37,
+   "terms": [
+    "환불"
+   ],
+   "text": "\"auto_refunded\": \"자동 환불 완료\","
+  },
+  {
+   "file": "checkout/alerts.py",
+   "line": 66,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"\"\"알림에 싣는 주문 짧은 코드. 재열람 링크 토큰(orderToken) 원문은 절대 싣지 않는다.\"\"\""
+  },
+  {
+   "file": "checkout/pdfgen.py",
+   "line": 1509,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"message\": \"꿈해석 심화 화면 열람이 열렸어요. 적어 주신 꿈과 사주 정보로 심화 풀이를 이 화면에서 보여 드려요.\","
+  },
+  {
+   "file": "checkout/pdfgen.py",
+   "line": 1515,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"\"\"990원 3종(신년운세·꿈해석 심화·핵심 한 장)의 화면 열람 데이터(screen 타입). PDF 미생성.\"\"\""
+  },
+  {
+   "file": "checkout/worker.py",
+   "line": 5,
+   "terms": [
+    "열람"
+   ],
+   "text": "- 화면 상품(990원 3종): PDF 없이 화면 열람 데이터(screen_json)만 만든다."
+  },
+  {
+   "file": "checkout/db.py",
+   "line": 43,
+   "terms": [
+    "열람",
+    "환불"
+   ],
+   "text": "first_opened_at TEXT,                           -- 고객이 결과물(화면·PDF)을 처음 연 시각(2026-12-23 fix92 — 열람 로그·환불 분쟁 증거)"
+  },
+  {
+   "file": "checkout/library_api.py",
+   "line": 309,
+   "terms": [
+    "열람"
+   ],
+   "text": "\"\"\"주문번호(orderId=payment_id) 또는 주문 토큰(재열람 링크의 token)으로 찾기.\"\"\""
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 1913,
+   "terms": [
+    "7일"
+   ],
+   "text": "pick:function(){return '고른 하나는 달력에 7일 동안 표시해요.'}},"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 2052,
+   "terms": [
+    "7일"
+   ],
+   "text": "KST 1월1일 0시부터 지난 분을 base36 4자리로. 원자료: 한국천문연구원 24기 입기 시각(1920-2100), 2026년 12월 17일 판. */"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 8298,
+   "terms": [
+    "7일"
+   ],
+   "text": "pick:function(){return '고른 하나는 달력에 7일 동안 표시해요.'}},"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 10241,
+   "terms": [
+    "7일"
+   ],
+   "text": "pick:function(){return '고른 하나는 달력에 7일 동안 표시해요.'}},"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 12097,
+   "terms": [
+    "7일"
+   ],
+   "text": "pick:function(){return '고른 하나는 달력에 7일 동안 표시해요.'}},"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 14949,
+   "terms": [
+    "7일"
+   ],
+   "text": "var __code=\"(function(){\\n/* 고민 읽기와 답 확인. 홈페이지와 PDF 생성기가 같은 파일을 쓴다.\\n   WQ.read(글)          -> {type, out, say, tip, keys}\\n   WQ.check(글, 답 첫 줄, 답 전체) -> {ok, why:[...]}  ok가 false면 자동으로 보내지 않는다 */\\nvar WQ=(function(){\\n  /* 사주로 답하면 안 되는 고민. 앞에 있는 것부터 본다 */\\n  var OUT=[\\n    ['help',/죽고\\\\s*(싶|만\\\\s*싶)|죽을래|살기\\\\s*싫(다|단|은)(는)?\\\\s*(생각|마음)|살고\\\\s*싶지\\\\s*않(다|단|은)(는)?\\\\s*(생각|마음)|사라져\\\\s*버리고\\\\s*싶|(내가|제가|나만|저만|그냥)\\\\s*(사라졌|없었|없어졌)으면|태어나지\\\\s*(말았|않았)|(영원히|평생)\\\\s*(잠들|자)고\\\\s*싶|잠에서\\\\s*깨(고|어나고)\\\\s*싶지\\\\s*않|(^|이대로|영"
+  },
+  {
+   "file": "topic_maker_v2.html",
+   "line": 18328,
+   "terms": [
+    "7일"
+   ],
+   "text": "var WB={비겁:'내 편 드는 힘이 센 사주예요',식상:'꺼내는 힘이 센 사주예요',재성:'벌이는 힘이 센 사주예요',관성:'책임지는 힘이 센 사주예요',인성:'생각하는 힘이 센 사주예요'},SD={寅:'2월 4일',卯:'3월 6일',辰:'4월 5일',巳:'5월 6일',午:'6월 6일',未:'7월 7일',申:'8월 8일',酉:'9월 8일',戌:'10월 8일',亥:'11월 8일',子:'12월 7일',丑:'1월 6일'};"
+  }
+ ],
+ "per_file": {
+  "www/index.html": 9,
+  "www/refund.html": 11,
+  "www/terms.html": 4,
+  "www/privacy.html": 7,
+  "www/done.html": 6,
+  "www/mongsil_library.js": 4,
+  "www/mongsil_library.css": 0,
+  "www/reviews_section.js": 0,
+  "www/reviews_section.css": 0,
+  "checkout/templates/report.html": 21,
+  "checkout/templates/report_hold.html": 1,
+  "checkout/templates/report_expired.html": 0,
+  "checkout/templates/report_404.html": 1,
+  "checkout/templates/checkout_disabled.html": 0,
+  "checkout/templates/newyear_report.html": 0,
+  "checkout/templates/newyear_screen.html": 0,
+  "checkout/templates/screen.html": 4,
+  "checkout/static/checkout.html": 15,
+  "checkout/app.py": 34,
+  "checkout/delivery.py": 1,
+  "checkout/mailer.py": 0,
+  "checkout/latpeed.py": 0,
+  "checkout/config.py": 6,
+  "checkout/maintenance.py": 15,
+  "checkout/alerts.py": 4,
+  "checkout/pdfgen.py": 2,
+  "checkout/worker.py": 1,
+  "checkout/db.py": 1,
+  "checkout/library_api.py": 1,
+  "checkout/kakao_auth.py": 0,
+  "checkout/reviews_api.py": 0,
+  "checkout/auto_library.py": 0,
+  "topic_maker_v2.html": 7
+ },
+ "latpeed": {
+  "nmmWR": [
+   {
+    "line": 13,
+    "terms": [
+     "환불"
+    ],
+    "text": "[7] ↩️ 환불"
+   },
+   {
+    "line": 15,
+    "terms": [
+     "7일",
+     "열기 전",
+     "환불"
+    ],
+    "text": "[8] 풀이를 열기 전이면 7일 안에 전액 환불"
+   },
+   {
+    "line": 17,
+    "terms": [
+     "환불"
+    ],
+    "text": "[9] 24시간 안에 못 받아도 전액 환불"
+   }
+  ],
+  "gm68X": [
+   {
+    "line": 29,
+    "terms": [
+     "환불"
+    ],
+    "text": "[15] 🔁 환불"
+   },
+   {
+    "line": 31,
+    "terms": [
+     "7일",
+     "열람",
+     "환불"
+    ],
+    "text": "[16] PDF 열람·발송 전 7일 안 전액 환불 · 발송 지연 시 전액 환불"
+   }
+  ],
+  "3yJN5": [
+   {
+    "line": 31,
+    "terms": [
+     "환불"
+    ],
+    "text": "[16] 🔁 환불"
+   },
+   {
+    "line": 33,
+    "terms": [
+     "7일",
+     "열람",
+     "환불"
+    ],
+    "text": "[17] PDF 열람·발송 전 7일 안 전액 환불 · 발송 지연 시 전액 환불"
+   }
+  ],
+  "edFxr": [
+   {
+    "line": 18,
+    "terms": [
+     "환불"
+    ],
+    "text": "[8] ↩️ 환불"
+   },
+   {
+    "line": 20,
+    "terms": [
+     "7일",
+     "열기 전",
+     "환불"
+    ],
+    "text": "[9] 풀이를 열기 전이면 7일 안에 전액 환불"
+   },
+   {
+    "line": 22,
+    "terms": [
+     "환불"
+    ],
+    "text": "[10] 24시간 안에 못 받아도 전액 환불"
+   }
+  ]
+ }
+}

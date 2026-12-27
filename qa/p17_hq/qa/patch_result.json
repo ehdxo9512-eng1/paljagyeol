@@ -1,0 +1,17 @@
+{
+ "live_md5": "7e520cc7b53bd5eccb6e3b1108475cfc",
+ "live_bytes": 1112832,
+ "copy": "/workspace/work/paljagyeol/p17-hq-2026-12-27/index_p17_hq.html",
+ "copy_md5": "e933e4aa9e225641ba8c02263634b2dc",
+ "copy_bytes": 1112826,
+ "byte_delta": -6,
+ "diff_lines": 1,
+ "diff_line_numbers": [
+  3401
+ ],
+ "old": "veil_love_neutral:\"img/veil_love_neutral.jpg\"",
+ "new": "veil_love_neutral:\"img/lantern_end.jpg\"",
+ "old_occurrences_before": 1,
+ "veil_love_neutral_jpg_after": 0,
+ "lantern_end_in_se_map": true
+}

@@ -1,0 +1,12 @@
+{
+ "ja": {
+  "report_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/ja_report.html",
+  "hold_city_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/ja_report_hold_city.html",
+  "hold_review_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/ja_report_hold_review.html"
+ },
+ "en": {
+  "report_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/en_report.html",
+  "hold_city_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/en_report_hold_city.html",
+  "hold_review_html": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27/qa/renders/en_report_hold_review.html"
+ }
+}

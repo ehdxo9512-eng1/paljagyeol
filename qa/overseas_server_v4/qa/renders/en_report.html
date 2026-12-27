@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Paljagyeol: your order</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+<style>
+  :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; --bad:#ff9c9c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(120% 80% at 80% 0%, #1b2654 0%, #0b1026 55%, #070a18 100%); min-height:100vh; color:var(--ink); font:16px/1.7 "Noto Sans KR","Noto Sans JP",sans-serif; word-break:normal; overflow-wrap:break-word; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 28px 16px 60px; }
+  .brand { font-family:Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif; font-weight:800; font-size:24px; color:var(--gold); letter-spacing:.04em; margin-bottom:4px; }
+  .sub { color:var(--mut); font-size:14px; margin-bottom:20px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin-bottom:14px; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px dashed rgba(169,180,214,.16); font-size:14.5px; }
+  .row:last-child { border-bottom:0; }
+  .row .k { color:var(--mut); flex:0 0 auto; }
+  .row .v { text-align:right; font-weight:600; }
+  h1 { font-family:Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif; font-size:22px; margin:0 0 8px; line-height:1.4; }
+  .status-title { display:flex; align-items:center; gap:8px; font-weight:800; font-size:18px; margin-bottom:6px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--gold2); flex:0 0 auto; }
+  .dot.ok { background:var(--ok); } .dot.bad { background:var(--bad); }
+  .spin { width:16px; height:16px; border-radius:50%; border:2px solid rgba(244,213,138,.3); border-top-color:var(--gold2); animation:sp .9s linear infinite; flex:0 0 auto; }
+  @keyframes sp { to { transform: rotate(360deg); } }
+  .msg { color:#dfe4f3; font-size:15px; margin:4px 0 0; }
+  .hint { color:var(--mut); font-size:13px; margin-top:8px; }
+  /* two main buttons: open + copy link */
+  .actions { display:grid; gap:10px; margin-top:14px; }
+  .main { display:block; width:100%; text-align:center; padding:17px 16px; border-radius:14px; border:0; cursor:pointer; font-weight:800; font-size:18px; text-decoration:none; letter-spacing:.01em; }
+  .main.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; box-shadow:0 6px 18px rgba(231,198,128,.18); }
+  .main.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+  .main.ghost.solid { background:rgba(244,213,138,.16); font-size:16px; padding:14px 16px; }
+  .main[hidden] { display:none; }
+  .main:disabled { opacity:.5; cursor:not-allowed; }
+  .copy-ok { color:var(--ok); font-size:13.5px; margin-top:8px; min-height:1.2em; text-align:center; }
+  .err { color:var(--bad); font-size:13.5px; margin-top:8px; white-space:pre-wrap; }
+  .meta { color:var(--mut); font-size:12.5px; margin-top:10px; line-height:1.6; }
+  details { margin-top:10px; }
+  summary { cursor:pointer; color:var(--gold2); font-size:14px; font-weight:700; }
+  .fixgrid { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin-top:10px; }
+  label.f { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); }
+  input, select { font:inherit; font-size:14px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:0; }
+  input[type=checkbox] { width:auto; }
+  .ck { display:flex; align-items:center; gap:6px; margin-top:10px; font-size:13.5px; color:var(--mut); }
+  .foot { color:#8d97b8; font-size:12px; margin-top:18px; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">Paljagyeol</div>
+  <div class="sub">Your order and your reading</div>
+
+  <div class="card">
+    <h1 id="pname">2027 New Year reading</h1>
+    <div class="row"><span class="k">Amount</span><span class="v">$4.99</span></div>
+    <div class="row"><span class="k">Order number</span><span class="v" style="font-size:12.5px;word-break:break-all">PAY-VRTEN20261227REPORT000001</span></div>
+    <div class="row"><span class="k">Payment method</span><span class="v" id="paymethod">card</span></div>
+    <div class="row"><span class="k">Ordered on</span><span class="v" style="font-size:13px" id="createdat">2026-12-27T06:44:25+00:00</span></div>
+  </div>
+
+  <div class="card" id="statusCard">
+    <div class="status-title" id="stTitle"><span class="spin"></span> Checking your order</div>
+    <p class="msg" id="stMsg"></p>
+    <div class="actions">
+      <a class="main gold" id="screenBtn" href="#" hidden>Open my reading</a>
+      <button class="main ghost solid" id="copyBtn" type="button" hidden>Copy link</button>
+    </div>
+    <div class="copy-ok" id="copyOk"></div>
+    <button class="main ghost" id="retryBtn" type="button" hidden style="margin-top:10px">Try again</button>
+    <div class="err" id="errBox" hidden></div>
+    <div class="meta" id="metaBox"></div>
+  </div>
+
+  <div class="card" id="refundCard" hidden>
+    <div class="row" style="border:0;padding:0"><span class="k">Refund</span><span class="v" style="font-weight:500;font-size:13px">If your reading never becomes ready, write to us and we will refund you in full right away.</span></div>
+    <details id="refundDetails">
+      <summary>Ask for a refund</summary>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <input id="refundReason" type="text" placeholder="Reason (for example, changed my mind)" value="Changed my mind" style="flex:1">
+        <button class="main ghost" id="refundBtn" type="button" style="width:auto;margin:0;padding:10px 14px;font-size:14px">Ask for a refund</button>
+      </div>
+      <p class="hint">If your payment is refunded, this link will close too.</p>
+    </details>
+  </div>
+
+  <div class="card" id="refundClosedCard" hidden>
+    <div class="row" style="border:0;padding:0"><span class="k">Refund</span><span class="v" style="font-weight:500;font-size:13px">Once a reading has been opened, we cannot refund a change of mind. (Something wrong or missing? <a href="mailto:ehdxo9518@gmail.com" style="color:#f4d58a">ehdxo9518@gmail.com</a>)</span></div>
+    <p class="hint">If your reading was not created, or something is wrong or missing, write to the address above. Once we confirm it, we will refund you in full.</p>
+  </div>
+
+  <div class="card" id="regenCard" hidden>
+    <details id="regenDetails">
+      <summary>Entered the wrong birth date? We can remake it for free <span id="regenLeft"></span></summary>
+      <p class="hint">If your reading has not been delivered yet, or you <b>mistyped</b> the name, birth date or time, we will remake it <b>once for free</b>. For another person, please place a new order.</p>
+      <div class="fixgrid">
+        <label class="f">Year <input id="fixY" type="number" min="1921" max="2026" inputmode="numeric"></label>
+        <label class="f">Month <input id="fixM" type="number" min="1" max="12" inputmode="numeric"></label>
+        <label class="f">Day <input id="fixD" type="number" min="1" max="31" inputmode="numeric"></label>
+      </div>
+      <label class="f" style="margin-top:8px">Time of birth <input id="fixT" type="time"></label>
+      <label class="ck"><input id="fixUnknown" type="checkbox"> I don’t know my time of birth</label>
+      <button class="main ghost" id="regenBtn" type="button">Remake it for free with the right details</button>
+      <div class="err" id="regenErr" hidden></div>
+    </details>
+  </div>
+
+  <div class="foot">
+    <b style="color:var(--gold2)">Before you go</b> Use <b>Copy link</b> to save the address of this page. We also email you the same link.<br>
+    This link stays open for <b>30 days</b> from the day of payment. After that, your details and your reading are deleted.<br>
+    Paljagyeol. For decisions about health, law or money, please consult a qualified professional.
+  </div>
+</div>
+
+<script>
+const TOKEN = "VRTEN20261227REPORT000001";
+const CONTACT = "ehdxo9518@gmail.com";
+const RETENTION_DAYS = 30;
+const CHECKOUT_UI = false;
+const LANG = "en";
+const LOCALE = "en-US";
+let state = {"alertDelayHours": 1, "amount": 499, "autoRefundDue": false, "autoRefundEnabled": false, "autoRefundedAt": null, "canRefund": true, "canRegenerate": true, "canRetry": false, "cancelledAt": null, "cityHold": false, "createdAt": "2026-12-27T06:44:25+00:00", "currency": "USD", "customerName": "Test", "delayAlertedAt": null, "deliverableType": "screen", "downloadCount": 0, "downloadUrl": null, "expired": false, "failCode": null, "failReason": null, "firstOpenedAt": null, "freeRegenerations": 1, "generationFailedOverSla": false, "lang": "en", "merchantUid": "PAY-VRTEN20261227REPORT000001", "orderId": "PAY-VRTEN20261227REPORT000001", "orderToken": "VRTEN20261227REPORT000001", "paidAt": "2026-12-27T06:44:25+00:00", "paidMethod": "card", "payMethod": "card", "paymentId": "PAY-VRTEN20261227REPORT000001", "pdfAttempts": 0, "pdfBytes": null, "pdfError": null, "pdfGenMs": null, "pdfIncluded": false, "pdfPages": null, "pdfStatus": "none", "pendingReview": false, "productId": "newyear_990", "productName": "2027 New Year reading", "purgedAt": null, "questions": [], "refundReason": null, "refundSlaHours": 24, "refundedAt": null, "regenCount": 0, "regenRemaining": 1, "reportUrl": "https://api.paljagyeol.com/report/VRTEN20261227REPORT000001", "retentionDays": 30, "screenAttempts": 0, "screenError": null, "screenReady": true, "screenStatus": "ready", "screenUrl": "https://api.paljagyeol.com/report/VRTEN20261227REPORT000001/screen", "slaAlertedAt": null, "status": "paid", "topic": "newyear", "updatedAt": "2026-12-27T06:44:25+00:00"};
+const T = {"email.html.btn.screen": "Open my reading", "email.html.label.amount": "Amount", "email.html.label.product": "Item", "email.html.note.days": "This link stays open for {days} days from today.", "email.label.newyear": "2027 New Year reading", "email.product_name.newyear_990": "2027 New Year reading", "email.subject.newyear_990": "Your 2027 New Year reading is ready | Paljagyeol", "email.text.amount": "Amount: ${amount}", "email.text.body_kind.screen": "How to read: on screen", "email.text.footer.contact": "Questions? {contact} | Paljagyeol", "email.text.footer.disclaimer": "For decisions about health, law or money, please consult a qualified professional.", "email.text.greet": "Hi {name}, this is Paljagyeol.", "email.text.greet.noname": "Hello, this is Paljagyeol.", "email.text.lead.screen": "Thank you for your order. Your {label} is ready, and you can open it with the link below.", "email.text.link.now": "Read it now: {screen_url}", "email.text.product": "Item: {product_name}", "email.text.screen.bullet1": "The link stays open for {days} days from today.", "email.text.screen.bullet2": "Please save or screenshot anything you want to keep before then.", "expired.api.ORDER_REFUNDED": "This order was refunded, so the reading is closed.", "expired.api.ORDER_REFUNDED_2": "This order was refunded.", "expired.api.REPORT_EXPIRED": "This order has expired and was deleted.", "expired.api.REPORT_EXPIRED_alt": "This order has expired.", "expired.btn.order": "Start a new order", "expired.contact": "Questions? {contact_email}", "expired.h1": "This reading has been deleted", "expired.html.refunded.screen": "\u003ch1\u003eThis order was refunded\u003c/h1\u003e\u003cp\u003eYour refund is complete, so the reading is closed.\u003c/p\u003e", "expired.p1": "Links stay open for {retention_days} days from the day of payment.", "expired.p1b": "After that, we promptly delete your birth details and the reading itself.", "expired.title": "Paljagyeol | This link has expired", "hold.brand": "Paljagyeol", "hold.btn.home": "Go to the home page", "hold.contact": "Questions? {contact_email}", "hold.h1": "We are checking your order by hand", "hold.meta.amount": "Amount: {amount_text}", "hold.meta.order_id": "Order number: {order.orderId}", "hold.meta.product": "Item: {order.productName}", "hold.notice.city_hold": "We could not find your city in our list, so we are checking it by hand. We will email you when it is ready. You can get a full refund any time before we send it.", "hold.notice.pending_review": "We check each reading by hand before sending it, so it does not open right after payment. We will email you when it is ready. You can get a full refund any time before we send it.", "hold.p1": "We will email it to you as soon as the check is done. You can get a full refund any time before we send it.", "hold.title": "Paljagyeol: checking your order", "ny_screen.footer2": "You can come back to this page with your link for {retention_days} days.", "ny_screen.h": "2027 New Year reading", "ny_screen.name_suffix": "{name}", "ny_screen.title": "2027 New Year reading | Paljagyeol", "refund.back": "Back to Paljagyeol", "refund.h1": "Refund policy", "refund.link.privacy": "Privacy policy", "refund.link.terms": "Terms of use", "refund.s1.h2": "Before you open it", "refund.s1.p1": "If you have not opened your reading, you can get a full refund within 7 days of payment.", "refund.s10.h2": "Business information", "refund.s2.h2": "After you open it", "refund.s2.p1": "This is a digital item delivered right away, so once you open it we cannot refund a change of mind. We say so on the product screen and let you preview part of it for free.", "refund.s3.h2": "If we fail to deliver", "refund.s3.p1": "If your reading is not created after payment, we will make it again or refund you in full. If it has not arrived or something is wrong, write to {contact}. We will check and act without delay.", "refund.s4.h2": "When you can ask for a refund", "refund.s4.p1": "If it will not open, does not match the description, or does not match the details you entered, tell us within 3 months of receiving it and within 30 days of noticing. We will remake it or refund you.", "refund.s5.h2": "If you entered the wrong birth details", "refund.s5.p1": "Before delivery, we can fix it right away. After delivery, we will remake it once for free if the birth date, time or gender was wrong. Changing it to another person counts as a new order.", "refund.s6.h2": "Errors and double payments", "refund.s6.p1": "We refund in full any payment made by a system error or made twice. If we see that you paid twice for the same item, we will cancel one even if you do not write to us.", "refund.s7.h2": "Payments by minors", "refund.s7.p1": "If someone under 19 paid without a parent or guardian’s consent, we refund in full.", "refund.s8.h2": "When and how we refund", "refund.s8.p1": "We refund to your original payment method within 3 business days of your request. It may take a few more days to show up. If we are late, we add the late interest set by law.", "refund.s9.h2": "Contact", "refund.title": "Paljagyeol refund policy", "report.brand": "Paljagyeol", "report.btn.copy": "Copy link", "report.btn.retry": "Try again", "report.btn.screen": "Open my reading", "report.confirm.refund": "Ask for a refund? Once it is complete, you will not be able to see your reading.", "report.copy.fail": "We could not copy it automatically. Please copy the address from your browser.", "report.copy.ok": "Link copied. Paste it somewhere safe.", "report.err.refund_fail": "We could not send your refund request.", "report.err.regen_birth_required": "Please enter the correct birth date.", "report.err.regen_fail": "We could not send your remake request.", "report.err.retry_fail": "That did not work. Please try again in a moment.", "report.foot.disclaimer": "Paljagyeol. For decisions about health, law or money, please consult a qualified professional.", "report.foot.lead": "Use \u003cb\u003eCopy link\u003c/b\u003e to save the address of this page. We also email you the same link.", "report.foot.lead_bold": "Before you go", "report.foot.retention": "This link stays open for \u003cb\u003e{retention_days} days\u003c/b\u003e from the day of payment. After that, your details and your reading are deleted.", "report.meta.contact": "Questions? {contact_email}", "report.paylabel.card": "Card", "report.paylabel.paypal": "PayPal", "report.refund.btn": "Ask for a refund", "report.refund.hint": "If your payment is refunded, this link will close too.", "report.refund.label": "Refund", "report.refund.ready_hint": "If your reading never becomes ready, write to us and we will refund you in full right away.", "report.refund.reason_default": "Changed my mind", "report.refund.reason_placeholder": "Reason (for example, changed my mind)", "report.refund.summary": "Ask for a refund", "report.refund_closed.hint": "If your reading was not created, or something is wrong or missing, write to the address above. Once we confirm it, we will refund you in full.", "report.refund_closed.label": "Refund", "report.refund_closed.msg": "Once a reading has been opened, we cannot refund a change of mind. (Something wrong or missing? {contact_email})", "report.regen.btn": "Remake it for free with the right details", "report.regen.hint": "If your reading has not been delivered yet, or you \u003cb\u003emistyped\u003c/b\u003e the name, birth date or time, we will remake it \u003cb\u003eonce for free\u003c/b\u003e. For another person, please place a new order.", "report.regen.label.day": "Day", "report.regen.label.month": "Month", "report.regen.label.time": "Time of birth", "report.regen.label.year": "Year", "report.regen.left": "({n} left)", "report.regen.summary": "Entered the wrong birth date? We can remake it for free {regenLeft}", "report.regen.unknown_time": "I don’t know my time of birth", "report.regen.used": "(used)", "report.row.amount_label": "Amount", "report.row.amount_value": "{amount_text}", "report.row.createdat_label": "Ordered on", "report.row.order_id_label": "Order number", "report.row.paymethod_label": "Payment method", "report.status.cancelled.msg": "This order was canceled. Please place a new one.", "report.status.cancelled.title": "This order was canceled", "report.status.failed.btn": "Try paying again", "report.status.failed.msg": "The payment was not completed, so no reading was made. Please try paying again.", "report.status.failed.title": "The payment did not go through", "report.status.loading": "Checking your order", "report.status.pending.btn": "Back to payment", "report.status.pending.msg": "Your reading will appear here by itself once the payment goes through.", "report.status.pending.title": "Waiting for your payment", "report.status.pending_review.msg": "We check each reading by hand before sending it. We will email you when it is ready. You can get a full refund any time before we send it.", "report.status.pending_review.title": "We are checking your order by hand", "report.status.refunded.meta": "Refunded on {refundedAt}", "report.status.refunded.msg": "We have processed your refund. It may take a few days to show up. The link for this order no longer opens.", "report.status.refunded.title": "Your refund is complete", "report.status.retry_msg_fail": "If trying again does not help, write to us and we will refund you in full right away.", "report.status.screen_failed.title": "We could not make your reading", "report.status.screen_processing.msg": "This usually takes about 15 seconds. The page refreshes by itself.", "report.status.screen_processing.title": "Your reading is on its way", "report.status.screen_ready.meta": "Read on screen. No PDF", "report.status.screen_ready.msg": "Open it with the button below. There is no PDF for this item. Copy the link and you can come back as often as you like while it is open.", "report.status.screen_ready.title": "Your reading is ready", "report.sub": "Your order and your reading", "report.title": "Paljagyeol: your order", "report_404.1": "We could not find this order", "report_404.2": "Please check that your link is complete. Questions? {contact}", "report_404.title": "Paljagyeol | Not found"};
+const $ = (id) => document.getElementById(id);
+const PAYLABEL = { card: T['report.paylabel.card'], paypal: T['report.paylabel.paypal'] };
+const fmt = (key, vals) => String(T[key] || '').replace(/\{([a-zA-Z0-9_]+)\}/g, (m, k) => (vals && k in vals && vals[k] != null) ? String(vals[k]) : m);
+const kst = (s) => { if (!s) return '-'; try { return new Date(s).toLocaleString(LOCALE, { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return s; } };
+let timer = null;
+
+function setTitle(text, cls, spin) {
+  const el = $('stTitle');
+  el.innerHTML = '';
+  if (spin) { const s = document.createElement('span'); s.className = 'spin'; el.appendChild(s); }
+  else { const d = document.createElement('span'); d.className = 'dot ' + (cls || ''); el.appendChild(d); }
+  el.appendChild(document.createTextNode(text));
+}
+
+function checkoutBtn(label) {
+  const a = document.createElement('a');
+  a.className = 'main gold'; a.href = '/checkout?lang=' + encodeURIComponent(LANG); a.textContent = label;
+  if (!$('goCheckout')) { a.id = 'goCheckout'; $('statusCard').appendChild(a); } else { $('goCheckout').hidden = false; $('goCheckout').textContent = label; }
+}
+
+async function copyLink() {
+  const url = state.reportUrl || location.origin + '/report/' + TOKEN;
+  let ok = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(url); ok = true; }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  $('copyOk').textContent = ok ? T['report.copy.ok'] : T['report.copy.fail'];
+  setTimeout(() => { $('copyOk').textContent = ''; }, 4000);
+}
+
+function render() {
+  const o = state;
+  $('pname').textContent = o.productName;
+  $('paymethod').textContent = PAYLABEL[o.payMethod] || o.payMethod || '-';
+  $('createdat').textContent = kst(o.createdAt);
+  $('screenBtn').hidden = true;
+  $('copyBtn').hidden = true;
+  $('retryBtn').hidden = true;
+  $('errBox').hidden = true;
+  $('metaBox').textContent = '';
+  $('refundCard').hidden = !o.canRefund;
+  $('refundClosedCard').hidden = !(o.status === 'paid' && !o.canRefund);
+  $('regenCard').hidden = !(o.status === 'paid' && o.regenRemaining > 0);
+  $('regenLeft').textContent = o.regenRemaining > 0 ? fmt('report.regen.left', { n: o.regenRemaining }) : T['report.regen.used'];
+
+  if (o.status === 'pending') {
+    setTitle(T['report.status.pending.title'], '', false);
+    $('stMsg').textContent = T['report.status.pending.msg'];
+    if (CHECKOUT_UI) checkoutBtn(T['report.status.pending.btn']);
+    schedulePoll(4000);
+    return;
+  }
+  if ($('goCheckout')) $('goCheckout').hidden = true;
+
+  if (o.status === 'failed') {
+    setTitle(T['report.status.failed.title'], 'bad', false);
+    $('stMsg').textContent = T['report.status.failed.msg'];
+    if (CHECKOUT_UI) checkoutBtn(T['report.status.failed.btn']);
+    return;
+  }
+  if (o.status === 'cancelled') {
+    setTitle(T['report.status.cancelled.title'], '', false);
+    $('stMsg').textContent = T['report.status.cancelled.msg'];
+    return;
+  }
+  if (o.status === 'refunded') {
+    setTitle(T['report.status.refunded.title'], '', false);
+    $('stMsg').textContent = T['report.status.refunded.msg'];
+    $('metaBox').textContent = fmt('report.status.refunded.meta', { refundedAt: kst(o.refundedAt) });
+    return;
+  }
+
+  // pending_review: hide open buttons until checked (same rule as ko)
+  if (o.pendingReview) {
+    setTitle(T['report.status.pending_review.title'], '', false);
+    $('stMsg').textContent = T['report.status.pending_review.msg'];
+    $('metaBox').textContent = fmt('report.meta.contact', { contact_email: CONTACT });
+    return;
+  }
+
+  // paid — overseas: screen product only (no PDF)
+  if (o.screenStatus === 'ready') {
+    setTitle(T['report.status.screen_ready.title'], 'ok', false);
+    $('stMsg').textContent = T['report.status.screen_ready.msg'];
+    const s = $('screenBtn'); s.href = '/report/' + encodeURIComponent(TOKEN) + '/screen'; s.hidden = false;
+    $('copyBtn').hidden = false;
+    $('metaBox').textContent = T['report.status.screen_ready.meta'];
+    return;
+  }
+  if (o.screenStatus === 'failed') {
+    setTitle(T['report.status.screen_failed.title'], 'bad', false);
+    $('stMsg').textContent = T['report.status.retry_msg_fail'];
+    $('retryBtn').hidden = false;
+    $('metaBox').textContent = fmt('report.meta.contact', { contact_email: CONTACT });
+    return;
+  }
+  setTitle(T['report.status.screen_processing.title'], '', true);
+  $('stMsg').textContent = T['report.status.screen_processing.msg'];
+  $('metaBox').textContent = '';
+  schedulePoll(1500);
+}
+
+function schedulePoll(ms) {
+  clearTimeout(timer);
+  timer = setTimeout(poll, ms);
+}
+
+async function poll() {
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN), { cache: 'no-store' });
+    if (r.ok) { const j = await r.json(); if (j.order) { state = j.order; } }
+  } catch (e) { /* network hiccup → try again on the next poll */ }
+  render();
+}
+
+$('copyBtn').addEventListener('click', copyLink);
+
+$('retryBtn').addEventListener('click', async () => {
+  $('retryBtn').disabled = true;
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/retry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = T['report.err.retry_fail']; }
+  $('retryBtn').disabled = false;
+  render();
+});
+
+$('refundBtn').addEventListener('click', async () => {
+  if (!confirm(T['report.confirm.refund'])) return;
+  $('refundBtn').disabled = true;
+  try {
+    const reason = $('refundReason').value || T['report.refund.reason_default'];
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/refund', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ reason }) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = T['report.err.refund_fail']; }
+  $('refundBtn').disabled = false;
+  render();
+});
+
+$('fixUnknown').addEventListener('change', () => { $('fixT').disabled = $('fixUnknown').checked; });
+$('regenBtn').addEventListener('click', async () => {
+  $('regenErr').hidden = true;
+  const y = $('fixY').value, m = $('fixM').value, d = $('fixD').value;
+  if (!y || !m || !d) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_birth_required']; return; }
+  $('regenBtn').disabled = true;
+  try {
+    const body = { reason: T['report.regen.btn'], corrected: { birth: { calendar: 'solar', y: Number(y), m: Number(m), d: Number(d), time: $('fixUnknown').checked ? null : ($('fixT').value || null), unknownTime: $('fixUnknown').checked } } };
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/regenerate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok) { $('regenErr').hidden = false; $('regenErr').textContent = (j.error && j.error.message) || T['report.err.regen_fail']; }
+  } catch (e) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_fail']; }
+  $('regenBtn').disabled = false;
+  render();
+});
+
+render();
+if (state.status === 'paid' && ['none', 'queued', 'processing'].includes(state.screenStatus)) schedulePoll(1500);
+</script>
+</body>
+</html>

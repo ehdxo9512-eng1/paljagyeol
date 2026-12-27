@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "work": "/workspace/work/paljagyeol/overseas-server-v4-2026-12-27",
+  "retention_days": 30,
+  "virtual": true
+ },
+ "langs": {
+  "ja": {
+   "tokens": {
+    "report": "VRTJA20261227REPORT000001",
+    "hold_city": "VRTJA20261227HOLDCITY0001",
+    "hold_review": "VRTJA20261227HOLDREV00001"
+   },
+   "product_name": "2027年 新年の運勢",
+   "amount_text": "¥680",
+   "report_status": 200,
+   "report_bytes": 24270,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 2491,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 2505,
+   "hold_review_hangul": 0,
+   "hold_city_notice": "ご入力の都市が一覧に見つからなかったため、確認しています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+   "hold_review_notice": "ただいま、一冊ずつ人の目で確認してからお送りしています。お支払いのあとすぐには開かず、確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。"
+  },
+  "en": {
+   "tokens": {
+    "report": "VRTEN20261227REPORT000001",
+    "hold_city": "VRTEN20261227HOLDCITY0001",
+    "hold_review": "VRTEN20261227HOLDREV00001"
+   },
+   "product_name": "2027 New Year reading",
+   "amount_text": "$4.99",
+   "report_status": 200,
+   "report_bytes": 28232,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 2724,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 2742,
+   "hold_review_hangul": 0,
+   "hold_city_notice": "We could not find your city in our list, so we are checking it by hand. We will email you when it is ready. You can get a full refund any time before we send it.",
+   "hold_review_notice": "We check each reading by hand before sending it, so it does not open right after payment. We will email you when it is ready. You can get a full refund any time before we send it."
+  }
+ },
+ "ko": {
+  "compare": {
+   "report::order": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20781,
+    "v4_bytes": 20734
+   },
+   "report::expired": {
+    "same": true,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 0,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 1715,
+    "v4_bytes": 1715
+   },
+   "report::refunded": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20775,
+    "v4_bytes": 20728
+   },
+   "report::pending": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20706,
+    "v4_bytes": 20659
+   },
+   "report::failed": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20750,
+    "v4_bytes": 20703
+   },
+   "report::cancelled": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20731,
+    "v4_bytes": 20684
+   },
+   "report::hold_review": {
+    "same": true,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 0,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 2948,
+    "v4_bytes": 2948
+   },
+   "report::hold_city": {
+    "same": true,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 0,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 2940,
+    "v4_bytes": 2940
+   },
+   "report::screen_failed": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20725,
+    "v4_bytes": 20678
+   },
+   "report::review_flag": {
+    "same": true,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 0,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 2948,
+    "v4_bytes": 2948
+   },
+   "report::opened": {
+    "same": false,
+    "same_except_disclaimer": true,
+    "disclaimer_new_count": 1,
+    "disclaimer_old_count": 0,
+    "v3_bytes": 20805,
+    "v4_bytes": 20758
+   },
+   "api_order": {
+    "same": true,
+    "v3_bytes": 1457,
+    "v4_bytes": 1457
+   },
+   "api_expired": {
+    "same": true,
+    "v3_bytes": 172,
+    "v4_bytes": 172
+   },
+   "api_screen_expired": {
+    "same": true,
+    "v3_bytes": 99,
+    "v4_bytes": 99
+   },
+   "api_screen_refunded": {
+    "same": true,
+    "v3_bytes": 106,
+    "v4_bytes": 106
+   },
+   "api_lookup_expired": {
+    "same": true,
+    "v3_bytes": 143,
+    "v4_bytes": 143
+   },
+   "404": {
+    "same": true,
+    "v3_bytes": 993,
+    "v4_bytes": 993
+   },
+   "404_handler": {
+    "same": true,
+    "v3_bytes": 993,
+    "v4_bytes": 993
+   },
+   "refund_ko": {
+    "same": true,
+    "v3_bytes": 4048,
+    "v4_bytes": 4048
+   },
+   "screen::order": {
+    "same": true,
+    "v3_bytes": 22823,
+    "v4_bytes": 22823
+   },
+   "expired_screen::expired": {
+    "same": true,
+    "v3_bytes": 1715,
+    "v4_bytes": 1715
+   },
+   "refunded_screen::refunded": {
+    "same": true,
+    "v3_bytes": 94,
+    "v4_bytes": 94
+   }
+  },
+  "report_disclaimer_only_ok": true,
+  "others_identical": true,
+  "changed_report_keys": [
+   "report::order",
+   "report::refunded",
+   "report::pending",
+   "report::failed",
+   "report::cancelled",
+   "report::screen_failed",
+   "report::opened"
+  ],
+  "report_total": 11,
+  "report_diff_1line_only": true
+ }
+}

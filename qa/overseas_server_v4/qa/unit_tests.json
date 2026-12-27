@@ -1,0 +1,407 @@
+{
+ "passed": 80,
+ "failed": 0,
+ "total": 80,
+ "results": [
+  {
+   "name": "A1 report_hold_ja_en.json md5 = 58a3a3d708887b0c828d2b902455db71 (Discord 1586629146623352943 첨부 그대로)",
+   "ok": true,
+   "detail": "58a3a3d708887b0c828d2b902455db71"
+  },
+  {
+   "name": "A2 top 키 ja/en 두 벌 · 각 77키 · 두 벌 키 집합 완전 일치",
+   "ok": true,
+   "detail": "(['en', 'ja'], 77, 77)"
+  },
+  {
+   "name": "A3 ja/en 값에 한글 0 · JSON 문자열에 참고용/参考用 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 자리표시자 ja/en 동일 · report.row.amount_value = {amount_text} · hold.meta.amount 에 {amount_text}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A5 report.paylabel.paypal 있음(PayPal) · report.paylabel.card 있음",
+   "ok": true,
+   "detail": "('PayPal', 'PayPal')"
+  },
+  {
+   "name": "A6 PDF·카카오페이·토스페이·링크 다시 찾기 키 없음(해외 분기 미노출 — JSON 에서 빠진 17키)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A7 하단 고지(report.foot.disclaimer) ja/en — 参考用 없음 · 전문가 상의 문장",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A8 hold.notice.pending_review / hold.notice.city_hold 둘 다 있고 서로 다름",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A9 hold.* 12항목 중 hold.notice·hold.foot.biz1/biz2 만 JSON 에 없음(예상대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A10 템플릿·JS·app.py 가 쓰는 report_hold 키 = JSON 77키 전부 · 빠짐 0 · 안 쓰는 키 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B1 mail_refund_ja_en.json 은 v3 그대로(md5 e4f7f2569a706372316d318a127f0ed2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B2 두 파일 키 겹침 0 · 합친 사전은 언어당 136키",
+   "ok": true,
+   "detail": "136"
+  },
+  {
+   "name": "B3 mail_i18n.t 로 기존 메일 키 + 새 report 키 둘 다 읽힘",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B4 korean_leaks ja/en = [] (합친 사전 전체) · ko/default 는 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[ja] 도시 보류 200 · lang=ja · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[ja] notice = hold.notice.city_hold · p1 · 문의 mailto 링크(주소는 링크 안에)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[ja] 메타 = 주문 상품 · 금액(¥680) · 주문번호 · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C4[ja] reference/참고용/参考用 0 · 원(₩·원) 단위 없음 · 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C5[ja] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C6[ja] 두 보류 notice 가 서로 바뀌지 않음(city≠review)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[en] 도시 보류 200 · lang=en · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[en] notice = hold.notice.city_hold · p1 · 문의 mailto 링크(주소는 링크 안에)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[en] 메타 = 주문 상품 · 금액($4.99) · 주문번호 · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C4[en] reference/참고용/参考用 0 · 원(₩·원) 단위 없음 · 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C5[en] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C6[en] 두 보류 notice 가 서로 바뀌지 않음(city≠review)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[ja] 200 · lang=ja · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[ja] 주문 카드 = 라벨 4개 · 금액 ¥680 · 주문번호 · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[ja] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[ja] <b> 들어간 문구는 굵게 그대로 · retention 30일 문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D5[ja] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[ja] PDF 버튼·다운로드·링크 다시 찾기 미노출 (downloadBtn 없음 · /checkout#find 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[ja] 한글 0 · 참고용/参考用 0 · ¥680 있음 · 원 단위 없음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[ja] JS 사전 T 내장(136키) · lang/locale 상수 · 状態を確認しています",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[ja] regenLeft 자리표시자 안 남음 · report.regen.summary 뒤 span#regenLeft",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[en] 200 · lang=en · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[en] 주문 카드 = 라벨 4개 · 금액 $4.99 · 주문번호 · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[en] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[en] <b> 들어간 문구는 굵게 그대로 · retention 30일 문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D5[en] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[en] PDF 버튼·다운로드·링크 다시 찾기 미노출 (downloadBtn 없음 · /checkout#find 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[en] 한글 0 · 참고용/参考用 0 · $4.99 있음 · 원 단위 없음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[en] JS 사전 T 내장(136키) · lang/locale 상수 · Checking your order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[en] regenLeft 자리표시자 안 남음 · report.regen.summary 뒤 span#regenLeft",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E1 ko 재열람 하단 고지 = 새 문장 1곳 · 옛 문장 0 · 참고용 0",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "E2 ko 재열람 나머지 = 기존 한국어 그대로(제목·버튼·환불·PDF·다시 찾기 없음/있음은 checkout_ui 그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E3 KO 재열람 7상태 = v3 대비 disclaimer 1곳만(새 문장→옛 문장 되돌리면 0바이트 동일)",
+   "ok": true,
+   "detail": "['report::order', 'report::refunded', 'report::pending', 'report::failed', 'report::cancelled', 'report::screen_failed', 'report::opened']"
+  },
+  {
+   "name": "E4 KO 멈춤(보류·도시)·만료·404·화면·API·환불 = v3 와 0바이트 동일 (무변경)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E5 report::hold_review = v3 와 0바이트 동일(disclaimer 없음)",
+   "ok": true,
+   "detail": "{'same': True, 'same_except_disclaimer': True, 'disclaimer_new_count': 0, 'disclaimer_old_count': 0, 'v3_bytes': 2948, 'v4_bytes': 2948}"
+  },
+  {
+   "name": "E5 report::hold_city = v3 와 0바이트 동일(disclaimer 없음)",
+   "ok": true,
+   "detail": "{'same': True, 'same_except_disclaimer': True, 'disclaimer_new_count': 0, 'disclaimer_old_count': 0, 'v3_bytes': 2940, 'v4_bytes': 2940}"
+  },
+  {
+   "name": "E5 report::review_flag = v3 와 0바이트 동일(disclaimer 없음)",
+   "ok": true,
+   "detail": "{'same': True, 'same_except_disclaimer': True, 'disclaimer_new_count': 0, 'disclaimer_old_count': 0, 'v3_bytes': 2948, 'v4_bytes': 2948}"
+  },
+  {
+   "name": "E5 report::expired = v3 와 0바이트 동일(disclaimer 없음)",
+   "ok": true,
+   "detail": "{'same': True, 'same_except_disclaimer': True, 'disclaimer_new_count': 0, 'disclaimer_old_count': 0, 'v3_bytes': 1715, 'v4_bytes': 1715}"
+  },
+  {
+   "name": "E6 ko 재열람은 바이트 수가 다르다(문장이 짧아짐) — 멈춤은 같은 바이트 수",
+   "ok": true,
+   "detail": "(20781, 20734)"
+  },
+  {
+   "name": "E7 report.html ko 분기 소스 — v3 와 다른 줄 정확히 1줄(disclaimer) · 줄 수 같음",
+   "ok": true,
+   "detail": "[('    팔자결 · 방향을 살피는 참고용 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요.', '    팔자결 · 건강·법·돈 결정은 전문가와 상의해 주세요.')]"
+  },
+  {
+   "name": "E8 report_hold.html ko 분기 소스 = v3 원문 그대로(0줄 차이·줄 수 같음)",
+   "ok": true,
+   "detail": "(39, 39)"
+  },
+  {
+   "name": "E9 v3 → v4 바뀐 파일 = app.py · mail_i18n.py · templates/report.html · templates/report_hold.html · i18n/report_hold_ja_en.json 5개뿐",
+   "ok": true,
+   "detail": "(['app.py', 'i18n/report_hold_ja_en.json', 'mail_i18n.py', 'templates/report.html', 'templates/report_hold.html'], 27)"
+  },
+  {
+   "name": "F1 캡처 6장 존재 · page_w 390 · 가로 넘침 0",
+   "ok": true,
+   "detail": "[('ja_report', 390, False), ('ja_report_hold_city', 390, False), ('ja_report_hold_review', 390, False), ('en_report', 390, False), ('en_report_hold_city', 390, False), ('en_report_hold_review', 390, False)]"
+  },
+  {
+   "name": "F2 한글 0(innerText) · 콘솔 에러 0 · 페이지 에러 0 · 실패 요청 0",
+   "ok": true,
+   "detail": "[('ja_report', 0, [], [], []), ('ja_report_hold_city', 0, [], [], []), ('ja_report_hold_review', 0, [], [], []), ('en_report', 0, [], [], []), ('en_report_hold_city', 0, [], [], []), ('en_report_hold_review', 0, [], [], [])]"
+  },
+  {
+   "name": "F3[ja_report] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[ja_report_hold_city] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[ja_report_hold_review] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report_hold_city] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report_hold_review] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet(산세리프 fallback) · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F4[ja] report.html JS 10상태(pending·failed·cancelled·refunded·pending_review·screen 3·refund_closed·regen_used) 한글 0 · 문구 키 전부 표시",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "F5[ja] 상태별 버튼 표시 — ready: screen+copy · failed: retry · 그 외: 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F4[en] report.html JS 10상태(pending·failed·cancelled·refunded·pending_review·screen 3·refund_closed·regen_used) 한글 0 · 문구 키 전부 표시",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "F5[en] 상태별 버튼 표시 — ready: screen+copy · failed: retry · 그 외: 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[ja] report · hold_city · hold_review 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0)"
+  },
+  {
+   "name": "G2[ja] 금액 ¥680 = report · hold 둘 다 · 3파일 모두 status 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[ja] hold notice = JSON 값 그대로(city·review 각각)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[en] report · hold_city · hold_review 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0)"
+  },
+  {
+   "name": "G2[en] 금액 $4.99 = report · hold 둘 다 · 3파일 모두 status 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[en] hold notice = JSON 값 그대로(city·review 각각)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 바뀐 5파일 md5·크기 기록 · DIFF_vs_v3.patch 존재",
+   "ok": true,
+   "detail": "['app.py', 'i18n/report_hold_ja_en.json', 'mail_i18n.py', 'templates/report.html', 'templates/report_hold.html']"
+  },
+  {
+   "name": "H2[app.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[i18n/report_hold_ja_en.json] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[mail_i18n.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report_hold.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

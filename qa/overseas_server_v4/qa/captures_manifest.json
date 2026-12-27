@@ -1,0 +1,631 @@
+{
+ "ja_report": {
+  "png": "qa/captures/ja_report_390.png",
+  "md5": "ce5326d227d83a60661bc36af27fa98b",
+  "bytes": 183185,
+  "page_w": 390,
+  "page_h": 1163,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "summary": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans JP:400",
+    "Noto Sans JP:600",
+    "Noto Sans JP:700",
+    "Noto Sans JP:800",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans JP",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  },
+  "states": {
+   "pending": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.pending.title": true,
+     "report.status.pending.msg": true
+    },
+    "title": "お支払いを待っています",
+    "msg": "お支払いが終わると、この画面に結果が自動で表示されます。",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "failed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.failed.title": true,
+     "report.status.failed.msg": true
+    },
+    "title": "お支払いができませんでした",
+    "msg": "お支払いが完了しなかったため、結果は作られていません。もう一度お支払いください。",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "cancelled": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.cancelled.title": true,
+     "report.status.cancelled.msg": true
+    },
+    "title": "取り消されたご注文です",
+    "msg": "このご注文は取り消されました。新しくご注文ください。",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "refunded": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.refunded.title": true,
+     "report.status.refunded.msg": true
+    },
+    "title": "返金が完了しました",
+    "msg": "返金を受け付けました。実際に反映されるまで、数日かかることがあります。返金したご注文のリンクは、もう開けません。",
+    "meta": "返金の日時 2026/12/27 14:00",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "pending_review": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.pending_review.title": true,
+     "report.status.pending_review.msg": true
+    },
+    "title": "ただいま一冊ずつ確認しています",
+    "msg": "ただいま、一冊ずつ人の目で確認してからお送りしています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+    "meta": "お問い合わせ：ehdxo9518@gmail.com",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "screen_failed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_failed.title": true,
+     "report.status.retry_msg_fail": true
+    },
+    "title": "結果を作れませんでした",
+    "msg": "もう一度試してもできないときは、お問い合わせください。すぐに全額返金いたします。",
+    "meta": "お問い合わせ：ehdxo9518@gmail.com",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": true
+    }
+   },
+   "screen_processing": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_processing.title": true,
+     "report.status.screen_processing.msg": true
+    },
+    "title": "結果を準備しています",
+    "msg": "ふつう15秒ほどで終わります。この画面は自動で更新されます。",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "screen_ready": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_ready.title": true,
+     "report.status.screen_ready.msg": true
+    },
+    "title": "結果ができあがりました",
+    "msg": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。",
+    "meta": "画面で読む商品・PDFなし",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   },
+   "refund_closed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.refund_closed.msg": true,
+     "report.refund_closed.hint": true
+    },
+    "title": "結果ができあがりました",
+    "msg": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。",
+    "meta": "画面で読む商品・PDFなし",
+    "cards": {
+     "refund": false,
+     "refund_closed": true,
+     "regen": true
+    },
+    "regenLeft": "（あと1回）",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   },
+   "regen_used": {
+    "hangul": 0,
+    "keys_present": {
+     "report.regen.used": true
+    },
+    "title": "結果ができあがりました",
+    "msg": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。",
+    "meta": "画面で読む商品・PDFなし",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "（使用済み）",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   }
+  }
+ },
+ "ja_report_hold_city": {
+  "png": "qa/captures/ja_report_hold_city_390.png",
+  "md5": "df70c2f852461f537a9f1a6d60543d6b",
+  "bytes": 155052,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": null,
+   "summary": null,
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans JP:400",
+    "Noto Sans JP:600",
+    "Noto Sans JP:700",
+    "Noto Sans JP:800",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans JP",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  }
+ },
+ "ja_report_hold_review": {
+  "png": "qa/captures/ja_report_hold_review_390.png",
+  "md5": "082bd115eadfa500b68423a4a871afd5",
+  "bytes": 158761,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": null,
+   "summary": null,
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans JP:400",
+    "Noto Sans JP:600",
+    "Noto Sans JP:700",
+    "Noto Sans JP:800",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans JP",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  }
+ },
+ "en_report": {
+  "png": "qa/captures/en_report_390.png",
+  "md5": "509f2b68392f967d129ff4394bf5455f",
+  "bytes": 159406,
+  "page_w": 390,
+  "page_h": 1203,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "summary": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  },
+  "states": {
+   "pending": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.pending.title": true,
+     "report.status.pending.msg": true
+    },
+    "title": "Waiting for your payment",
+    "msg": "Your reading will appear here by itself once the payment goes through.",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "failed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.failed.title": true,
+     "report.status.failed.msg": true
+    },
+    "title": "The payment did not go through",
+    "msg": "The payment was not completed, so no reading was made. Please try paying again.",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "cancelled": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.cancelled.title": true,
+     "report.status.cancelled.msg": true
+    },
+    "title": "This order was canceled",
+    "msg": "This order was canceled. Please place a new one.",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "refunded": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.refunded.title": true,
+     "report.status.refunded.msg": true
+    },
+    "title": "Your refund is complete",
+    "msg": "We have processed your refund. It may take a few days to show up. The link for this order no longer opens.",
+    "meta": "Refunded on 12/27/2026, 02:00 PM",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "pending_review": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.pending_review.title": true,
+     "report.status.pending_review.msg": true
+    },
+    "title": "We are checking your order by hand",
+    "msg": "We check each reading by hand before sending it. We will email you when it is ready. You can get a full refund any time before we send it.",
+    "meta": "Questions? ehdxo9518@gmail.com",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "screen_failed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_failed.title": true,
+     "report.status.retry_msg_fail": true
+    },
+    "title": "We could not make your reading",
+    "msg": "If trying again does not help, write to us and we will refund you in full right away.",
+    "meta": "Questions? ehdxo9518@gmail.com",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": true
+    }
+   },
+   "screen_processing": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_processing.title": true,
+     "report.status.screen_processing.msg": true
+    },
+    "title": "Your reading is on its way",
+    "msg": "This usually takes about 15 seconds. The page refreshes by itself.",
+    "meta": "",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": false,
+     "copy": false,
+     "retry": false
+    }
+   },
+   "screen_ready": {
+    "hangul": 0,
+    "keys_present": {
+     "report.status.screen_ready.title": true,
+     "report.status.screen_ready.msg": true
+    },
+    "title": "Your reading is ready",
+    "msg": "Open it with the button below. There is no PDF for this item. Copy the link and you can come back as often as you like while it is open.",
+    "meta": "Read on screen. No PDF",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": true
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   },
+   "refund_closed": {
+    "hangul": 0,
+    "keys_present": {
+     "report.refund_closed.msg": true,
+     "report.refund_closed.hint": true
+    },
+    "title": "Your reading is ready",
+    "msg": "Open it with the button below. There is no PDF for this item. Copy the link and you can come back as often as you like while it is open.",
+    "meta": "Read on screen. No PDF",
+    "cards": {
+     "refund": false,
+     "refund_closed": true,
+     "regen": true
+    },
+    "regenLeft": "(1 left)",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   },
+   "regen_used": {
+    "hangul": 0,
+    "keys_present": {
+     "report.regen.used": true
+    },
+    "title": "Your reading is ready",
+    "msg": "Open it with the button below. There is no PDF for this item. Copy the link and you can come back as often as you like while it is open.",
+    "meta": "Read on screen. No PDF",
+    "cards": {
+     "refund": true,
+     "refund_closed": false,
+     "regen": false
+    },
+    "regenLeft": "(used)",
+    "buttons": {
+     "screen": true,
+     "copy": true,
+     "retry": false
+    }
+   }
+  }
+ },
+ "en_report_hold_city": {
+  "png": "qa/captures/en_report_hold_city_390.png",
+  "md5": "b5db3529efe115f6d4ed674b1aeba21e",
+  "bytes": 151537,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": null,
+   "summary": null,
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  }
+ },
+ "en_report_hold_review": {
+  "png": "qa/captures/en_report_hold_review_390.png",
+  "md5": "1563a4034b76a0200861f2a884bf02e1",
+  "bytes": 154208,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "hangul_text": 0,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "fonts": {
+   "body": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "p": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "h1": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "brand": "Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif",
+   "status_title": null,
+   "summary": null,
+   "fonts_loaded": [
+    "Hahmlet:700",
+    "Noto Sans KR:400",
+    "Noto Sans KR:600",
+    "Noto Sans KR:700",
+    "Noto Sans KR:800"
+   ],
+   "loaded_families": [
+    "Hahmlet",
+    "Noto Sans KR"
+   ],
+   "has_google_link": true
+  }
+ }
+}

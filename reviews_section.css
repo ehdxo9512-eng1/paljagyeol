@@ -230,3 +230,24 @@ body:has(#rvSheet:not([hidden])) #pjTabbar{display:none}
 @media (prefers-reduced-motion:reduce){
   .rv-sec *,#rvSheet *{transition:none!important;animation:none!important}
 }
+
+/* ============================================================================
+   2026-12-27 visual-tone-v1 — 후기 '모양'만 개선 (글·별점·날짜 데이터 무변경)
+   ① 아바타: 회색 ✦ → 먹색 원 + 금박 이니셜 ② 날짜·별점 하단 메타 행 분리(날짜 명도↑)
+   ③ '후기 3 개' → '후기 3개' 금박 소제목 ④ 짧은 후기 높이 축소 · 본문 크기/행간↑ ⑤ 12px 바닥
+   ============================================================================ */
+.rv-sum.rv-sum-only{display:inline-block;margin:6px 0 0;font:700 16px/1.45 "Hahmlet","PjGowun","Noto Serif KR",serif;color:#f4cd88;letter-spacing:.02em;text-shadow:0 0 12px rgba(242,207,126,.22)}
+.rv-sum-only b{color:#ffe1a0;font-weight:800;font-size:17px;margin:0;font-variant-numeric:tabular-nums}
+.rv-ava{background:radial-gradient(circle at 50% 30%,#232b44 0%,#0a0d18 76%);color:#f4cd88;border:1px solid rgba(244,205,136,.62);font:700 19px/1 "Hahmlet","PjGowun","Noto Serif KR",serif;letter-spacing:0;text-shadow:0 0 10px rgba(244,205,136,.35);box-shadow:inset 0 0 0 1px rgba(244,205,136,.12),0 0 14px rgba(244,205,136,.16),0 0 0 3px rgba(244,205,136,.07)}
+.rv-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 0;padding-top:9px;border-top:1px solid rgba(242,207,126,.16)}
+.rv-meta .rv-date{font-size:12.5px;color:#cdbfb4;letter-spacing:.02em}
+.rv-meta .rv-score{font-size:14.5px}
+.rv-list{gap:12px}
+.rv-card{padding:16px 17px 14px}
+.rv-text{margin:11px 0 0;font-size:15.5px;line-height:1.72;color:#f3e9e1}
+.rv-name{font-size:16px}
+.rv-chip{font-size:12px}
+.rv-date{font-size:12.5px}
+.rv-hint,.rv-len,.rv-opt,.rv-eyebrow{font-size:12px}
+.rv-err{font-size:12.5px}
+.rv-empty-ic{font-size:16px}

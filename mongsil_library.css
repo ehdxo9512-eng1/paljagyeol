@@ -357,3 +357,39 @@ body.pj-sheet-open{overflow:hidden}
 .pj-btn.danger.solid{border-color:#ff9aa666;background:#ff9aa61a;color:#ffb3bd;font-weight:800}
 .pj-btn.danger.solid:disabled{opacity:.5;cursor:default}
 @media (prefers-reduced-motion:reduce){#pjUnlinkModal .pj-dim,#pjUnlinkModal .pj-umodal{transition:none}}
+
+/* ============================================================================
+   2026-12-27 visual-tone-v1 — 보관함(비로그인) 비주얼·톤
+   · 카카오 「카카오로 시작하기」 노랑(#FEE500)은 브랜드 규정상 그대로 둔다.
+   · 금박 톤으로 분리한 것은 「무료로 내 사주 보기」(.pj-freebtn) 하나.
+   ============================================================================ */
+.pj-who{border:1px solid #ffffff1f;background:#ffffff08;color:#cbbdb2;font-size:12px;letter-spacing:.02em;padding:5px 10px}
+.pj-chips button{font-size:13px;color:#d3c5bb;border-color:#ffffff24;background:#ffffff0a}
+.pj-chips button[aria-pressed="true"]{color:#1a1408;border-color:#f4cd88c4}
+.pj-sub{color:#d2c4ba;font-size:13.5px}
+.pj-seclabel{color:#d6c8be;font-size:12.5px}
+.pj-seclabel i{color:#c3b5ab;font-size:12.5px}
+.pj-emptyhint{color:#c9bbb1;font-size:12.5px}
+.pj-loginbar span{color:#cfc1b7;font-size:12.5px}
+.pj-keep{font-size:12.5px;color:#e2d5cc}
+.pj-empty{padding:13px 14px 15px}
+.pj-empty p{margin:0 0 10px;font-size:13.5px;line-height:1.55;color:#cdbfb5}
+.pj-freebtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 20px;border:1px solid #f4cd8899;border-radius:12px;background:linear-gradient(180deg,#f7d99b 0%,#dfb968 100%);color:#1c1402;font-family:"PjRound",sans-serif;font-size:14.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;box-shadow:0 8px 20px #0006,inset 0 1px 0 #ffffff66;-webkit-tap-highlight-color:transparent}
+.pj-nextcard{border:1px solid #f4cd8866;background:linear-gradient(180deg,#f4cd8814,#f4cd8808)}
+.pj-nextcard .pj-tg{font-size:12px;color:#f4cd88}
+.pj-nextcard strong{font-size:15px}
+.pj-go{font-size:13.5px;color:#ffe3a6;gap:3px}
+.pj-go svg{width:16px;height:16px}
+.pj-tg{font-size:12px}
+.pj-cb em{font-size:12.5px}
+.pj-claim{padding:14px 14px 15px;background:#0b1224;border-color:#e5bf8740}
+.pj-claim .pj-cdesc{font-size:12.5px;line-height:1.6;color:#cdbfb5}
+.pj-claim label{font-size:12.5px;color:#e2d5cb}
+.pj-claim input{background:#0e1528;border-color:#e5bf8738;color:#fff8f0}
+.pj-claim input::placeholder{color:#9f95a8}
+.pj-claim input:focus{border-color:#f4cd8899;outline:none}
+.pj-claim .pj-cbtn{background:#141c36;border-color:#e5bf8755;color:#f4cd88}
+.pj-claim .pj-cbtn:disabled{opacity:1;background:#121a32;border-color:#e5bf8840;color:#d6bf8d}
+.pj-claim .pj-cmsg{font-size:12.5px;color:#c4b6ac}
+.pj-claim .pj-or{font-size:12.5px;color:#b6a79d}
+#pjTabbar a{font-size:12px}

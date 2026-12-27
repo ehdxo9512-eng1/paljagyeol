@@ -116,8 +116,8 @@
     var li = el('li', 'rv-card');
     var head = el('div', 'rv-head');
 
-    // 단색 별 아이콘 아바타 — 20:06 검수: 띠 아바타·띠 이름 제거(개인 특정 방지)
-    var ava = el('span', 'rv-ava', AVI);
+    // visual-tone-v1: 먹색 원 + 금박 이니셜 (닉네임 첫 글자 · 회색 ✦ 플레이스홀더 제거)
+    var ava = el('span', 'rv-ava', (String(r.nickname || '').trim().charAt(0) || '結'));
     ava.setAttribute('aria-hidden', 'true');
 
     var who = el('div', 'rv-who');
@@ -130,21 +130,22 @@
     if (topicLabel && r.topic !== 'baby') chips.appendChild(el('span', 'rv-chip topic', topicLabel));  // 예: 2027 신년
     if (chips.childNodes.length) who.appendChild(chips);
 
-    var rate = el('div', 'rv-rate');
+    // visual-tone-v1: 날짜·별점은 하단 메타 행으로 분리 (값 자체는 그대로)
     var score = el('span', 'rv-score');
     score.setAttribute('role', 'img');
     var rating = Number(r.rating || 0);
     score.setAttribute('aria-label', '별점 ' + rating.toFixed(1) + '점');
     score.appendChild(el('i', 'rv-st', '★'));
     score.appendChild(document.createTextNode(rating.toFixed(1)));
-    rate.appendChild(score);
-    rate.appendChild(el('span', 'rv-date', r.date || ''));
 
     head.appendChild(ava);
     head.appendChild(who);
-    head.appendChild(rate);
     li.appendChild(head);
     li.appendChild(el('p', 'rv-text', r.body || ''));
+    var meta = el('div', 'rv-meta');
+    meta.appendChild(el('span', 'rv-date', r.date || ''));
+    meta.appendChild(score);
+    li.appendChild(meta);
     return li;
   }
 

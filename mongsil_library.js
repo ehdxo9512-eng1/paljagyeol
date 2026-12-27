@@ -415,7 +415,8 @@
       var btns = chips.querySelectorAll('button[data-pjfilter]');
       for (var i = 0; i < btns.length; i++) {
         var f = btns[i].getAttribute('data-pjfilter');
-        btns[i].textContent = (f === 'all' ? '전체' : f === 'screen' ? '화면' : f === 'pdf' ? 'PDF' : '무료') + ' ' + (counts[f] || 0);
+        var cN = counts[f] || 0;
+        btns[i].textContent = (f === 'all' ? '전체' : f === 'screen' ? '화면' : f === 'pdf' ? 'PDF' : '무료') + (cN > 0 ? ' ' + cN : '');
         btns[i].setAttribute('aria-pressed', f === state.filter ? 'true' : 'false');
       }
     }
@@ -430,7 +431,7 @@
           ? (state.items === null ? '보관함을 불러오는 중이에요…' : '아직 보관함에 담긴 풀이가 없어요. 무료 풀이를 보거나 예전 주문을 연결해 보세요.')
           : '아직 이 기기에 담긴 풀이가 없어요. 무료 풀이를 보면 여기에 모여요.';
         box.appendChild(el('p', null, msg));
-        var go = el('button', 'pj-kakao sm', '무료로 내 사주 보기');
+        var go = el('button', 'pj-freebtn', '무료로 내 사주 보기');
         go.type = 'button';
         go.addEventListener('click', function () { setTab('home'); var g = $('heroGo2') || $('heroGo'); if (g) { try { g.click(); } catch (e) { } } });
         box.appendChild(go);

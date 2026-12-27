@@ -1,0 +1,177 @@
+{
+ "question": "서버가 재열람 링크·보관 30일을 세는 기준 시각은? (클로드 Discord 1586639975938531390 · 뮤즈 1586637972437078090 확인)",
+ "answer": "결제 완료 시각 paid_at 에서 +30일. paid_at 이 없으면 created_at. 발송·받은 시각(sent_at/delivered_at/email_sent_at)·첫 열람(first_opened_at)은 쓰지 않는다.",
+ "formula": "(now_utc - base) >= timedelta(days=days) · days = REPORT_RETENTION_DAYS (30) · base = paid_at or created_at",
+ "v4_v5_local_code": {
+  "app.py · is_expired": [
+   {
+    "line": 248,
+    "text": "def is_expired(o: dict, now: datetime = None) -> bool:"
+   },
+   {
+    "line": 252,
+    "text": "days = config.report_retention_days()"
+   },
+   {
+    "line": 255,
+    "text": "base = _dt(o.get(\"paid_at\")) or _dt(o.get(\"created_at\"))"
+   },
+   {
+    "line": 259,
+    "text": "return (now - base) >= timedelta(days=days)"
+   }
+  ],
+  "delivery.py · _expired": [
+   {
+    "line": 42,
+    "text": "def _expired(order: dict) -> bool:"
+   },
+   {
+    "line": 47,
+    "text": "base = datetime.fromisoformat(order.get(\"paid_at\") or order.get(\"created_at\"))"
+   },
+   {
+    "line": 52,
+    "text": "return (datetime.now(timezone.utc) - base) >= timedelta(days=days)"
+   }
+  ],
+  "db.py · list_purgeable(파기 대상)": [
+   {
+    "line": 639,
+    "text": "def list_purgeable(cutoff_iso: str):"
+   },
+   {
+    "line": 645,
+    "text": "\"AND COALESCE(paid_at, created_at) <= ? ORDER BY id\", (cutoff_iso,),"
+   }
+  ],
+  "maintenance.py · purge_expired_orders": [
+   {
+    "line": 58,
+    "text": "def purge_expired_orders(now: datetime = None) -> dict:"
+   },
+   {
+    "line": 63,
+    "text": "cutoff = _iso(now - timedelta(days=days))"
+   },
+   {
+    "line": 69,
+    "text": "db.mark_purged(token, db.now_iso(), \"retention_expired\")"
+   },
+   {
+    "line": 294,
+    "text": "self.interval = int(interval_seconds or config.maintenance_interval_seconds())"
+   }
+  ],
+  "config.py · report_retention_days / interval": [
+   {
+    "line": 214,
+    "text": "def report_retention_days() -> int:"
+   },
+   {
+    "line": 220,
+    "text": "return max(0, int(env(\"REPORT_RETENTION_DAYS\", \"30\") or \"30\"))"
+   },
+   {
+    "line": 308,
+    "text": "def maintenance_interval_seconds() -> int:"
+   },
+   {
+    "line": 311,
+    "text": "return max(1, int(env(\"MAINTENANCE_INTERVAL_SECONDS\", \"3600\") or \"3600\"))"
+   }
+  ],
+  "app.py · paid_at 기록(결제 검증 시)": [
+   {
+    "line": 802,
+    "text": "db.update_order(order[\"order_token\"], status=\"paid\", paid_at=now, paid_method=paid_method,"
+   },
+   {
+    "line": 805,
+    "text": "db.update_order(order[\"order_token\"], status=\"paid\", paid_at=now, paid_method=paid_method,"
+   }
+  ],
+  "latpeed.py · 웹훅 주문 생성 paid_at=now": [
+   {
+    "line": 1682,
+    "text": "payment_id = \"lt-\" + h[:16]"
+   }
+  ],
+  "library_api.py · 보관함 만료": [
+   {
+    "line": 175,
+    "text": "base = _dt(order.get(\"paid_at\")) or _dt(order.get(\"created_at\"))"
+   }
+  ],
+  "report.html (ko) 문구": [
+   {
+    "line": 421,
+    "text": "{% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>"
+   }
+  ],
+  "report.html (ja/en) 문구 키": [
+   {
+    "line": 119,
+    "text": "{% if retention_days > 0 %}{{ mi18n_fmt(lang, 'report.foot.retention', '', retention_days=retention_days) | safe }}<br>{% endif %}"
+   }
+  ]
+ },
+ "live_server_readonly_2026-12-27_16_2x_KST": {
+  "path": "/opt/paljagyeol/checkout-server/checkout/",
+  "app.py is_expired": {
+   "def_line": 200,
+   "days_line": 204,
+   "base_line": 207,
+   "return_line": 211
+  },
+  "config.py report_retention_days": {
+   "def_line": 198,
+   "env_line": 204
+  },
+  "env": {
+   "file": "/etc/paljagyeol/checkout-server.env",
+   "REPORT_RETENTION_DAYS": 30,
+   "MAINTENANCE_INTERVAL_SECONDS": 3600
+  },
+  "maintenance.py purge_expired_orders": {
+   "def_line": 58,
+   "cutoff_line": 63,
+   "mark_line": 69
+  },
+  "db.py list_purgeable": {
+   "def_line": 633,
+   "COALESCE_line": 639
+  },
+  "delivery.py _expired": {
+   "def_line": 42,
+   "base_line": 47
+  },
+  "app.py paid_at 기록": [
+   722,
+   725
+  ],
+  "latpeed.py paid_at=now": [
+   2090
+  ],
+  "live_orders_aggregate": {
+   "count": 9,
+   "payment_id_len_all": 19,
+   "prefix_all": "lt-",
+   "all_have_paid_at": true,
+   "paid_at_minus_created_at_sec": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0
+   }
+  }
+ },
+ "reset_on_resend_or_delay": "아니다 — base 는 paid_at 하나로 고정. 메일 재발송(ops/resend_email 등) · pending_review/city hold 로 발송이 늦어져도 · first_opened_at 이 생겨도 +30일 기준은 바뀌지 않는다. 파기는 maintenance 스레드가 3600초마다 돌 때 COALESCE(paid_at, created_at) <= now-30d 인 주문을 mark_purged(입력값·화면데이터·메일주소 포함 삭제).",
+ "wording_conflict_for_claude": {
+  "report.html (ko) 113행 · ja/en report.foot.retention": "결제일부터 / お支払いの日から / from the day of payment ← 서버 로직(paid_at)과 일치",
+  "mail_refund_ja_en.json refund.s4.p1": "「届いた日から3か月以内」(받은 날부터 3개월) — 링크 30일 보관이 아니라 하자·불일치 환불 청구 기한 문구(≠ 보관 30일)",
+  "terms_privacy_ja_en.json privacy 保管する期間": "「お届けから30日後にリンクが閉じる」(받은 날부터 30일) ← 서버 로직(paid_at)과 불일치 → 「お支払いの日から30日」로 고칠 쪽",
+  "expired.p1": "お支払いの日から{retention_days}日間 / from the day of payment ← 일치",
+  "email.html.note.days": "リンクは今日から{days}日間 / This link stays open for {days} days from today ← 메일 발송일 기준 표현(발송 지연 시 paid_at 과 다를 수 있음 → 결제일 기준으로 고칠지 클로드 판단)"
+ },
+ "measured_at": "2026-12-27 16:20 KST (Asia/Seoul)"
+}

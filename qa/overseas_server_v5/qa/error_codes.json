@@ -1,0 +1,112 @@
+{
+ "note": "클로드 1586639975938531390 「번호가 따로 있는 오류를 나누고 싶으면 표로 주세요」 — v5 out/checkout/app.py 라우트에서 읽은 오류 코드. 현재 해외 화면은 모두 report.err.*_fail 하나로 표시(v5). 번호별 문구가 필요하면 이 코드로 키를 나누면 됨.",
+ "retry": {
+  "route": "POST /api/orders/<token>/retry",
+  "app_py_line": 995,
+  "codes": [
+   {
+    "http": 404,
+    "code": "ORDER_NOT_FOUND",
+    "ko": "주문을 찾을 수 없습니다."
+   },
+   {
+    "http": 409,
+    "code": "ORDER_NOT_PAID",
+    "ko": "결제 완료된 주문만 다시 만들 수 있습니다."
+   },
+   {
+    "http": 410,
+    "code": "REPORT_EXPIRED",
+    "ko": "expired.api.REPORT_EXPIRED (주문 언어 번역됨)"
+   },
+   {
+    "http": 409,
+    "code": "CITY_HOLD",
+    "ko": "CITY_HOLD_MSG (한국어 상수)"
+   },
+   {
+    "http": 409,
+    "code": "ALREADY_READY",
+    "ko": "화면이 이미 준비되어 있습니다. / PDF가 이미 준비되어 있습니다."
+   }
+  ],
+  "ok": "202 alreadyQueued 또는 order 반환"
+ },
+ "refund": {
+  "route": "POST /api/orders/<token>/refund",
+  "app_py_line": 1233,
+  "codes": [
+   {
+    "http": 404,
+    "code": "ORDER_NOT_FOUND",
+    "ko": "주문을 찾을 수 없습니다."
+   },
+   {
+    "http": 409,
+    "code": "NOT_PAID",
+    "ko": "결제 완료된 주문만 환불할 수 있습니다."
+   },
+   {
+    "http": 409,
+    "code": "ALREADY_OPENED",
+    "ko": "이미 열람하거나 내려받은 맞춤 리포트는 단순 변심으로 취소할 수 없어요. 오류·미발송 시 ehdxo9518@gmail.com 으로 알려 주세요."
+   },
+   {
+    "http": "PortOneError.http_status",
+    "code": "PortOneError.code",
+    "ko": "PortOneError.message"
+   }
+  ],
+  "ok": "order 반환(alreadyRefunded 포함)"
+ },
+ "regenerate": {
+  "route": "POST /api/orders/<token>/regenerate",
+  "app_py_line": 1028,
+  "codes": [
+   {
+    "http": 404,
+    "code": "ORDER_NOT_FOUND",
+    "ko": "주문을 찾을 수 없습니다."
+   },
+   {
+    "http": 409,
+    "code": "ORDER_NOT_PAID",
+    "ko": "결제 완료된 주문만 재생성할 수 있습니다."
+   },
+   {
+    "http": 410,
+    "code": "REPORT_EXPIRED",
+    "ko": "expired.api.REPORT_EXPIRED"
+   },
+   {
+    "http": 409,
+    "code": "CITY_HOLD",
+    "ko": "CITY_HOLD_MSG"
+   },
+   {
+    "http": 409,
+    "code": "FREE_REGENERATION_EXHAUSTED",
+    "ko": "무료 재생성은 1회까지 가능합니다. 추가 문의는 환불/고객센터로 부탁드려요."
+   },
+   {
+    "http": 400,
+    "code": "INVALID_INPUT",
+    "ko": "corrected 값이 올바르지 않습니다. / 생년월일 검증 메시지"
+   },
+   {
+    "http": 403,
+    "code": "REGENERATION_NOT_ALLOWED",
+    "ko": "무료 재생성은 토픽을 바꿀 수 없어요. / 받기 전이거나 이름·생년월일·시각의 단순 오타 수준 정정만 가능해요."
+   }
+  ],
+  "ok": "202 order 반환"
+ },
+ "client_side": [
+  {
+   "where": "generate 빈 값",
+   "key": "report.err.regen_birth_required",
+   "text_ja": "正しい生年月日を入力してください。",
+   "text_en": "Please enter the correct birth date."
+  }
+ ]
+}

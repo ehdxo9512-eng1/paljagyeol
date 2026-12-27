@@ -1,0 +1,27 @@
+{
+ "copy": {
+  "fontFamily": "Arial",
+  "fontSize": "16px",
+  "fontWeight": "800",
+  "text": "Copy link"
+ },
+ "screen": {
+  "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+  "fontSize": "18px",
+  "fontWeight": "800"
+ },
+ "platform_fonts": {
+  "copyBtn": [
+   {
+    "family": "FreeSerif",
+    "glyphs": 9
+   }
+  ],
+  "screenBtn": [
+   {
+    "family": "Noto Sans KR Thin",
+    "glyphs": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "question": "EN report.html 390px 주문번호 두 줄 꺾임 — 가상 번호(PAY-…) 때문인지, 실제 orders.order_id(payment_id) 최대 길이에서도 꺾이는지",
+ "display_field": "report.html 주문번호 = order.orderId = public_order(o)[\"orderId\"] = orders.payment_id (app.py 288행 / public_order 344행 부근)",
+ "real_formats": {
+  "latpeed(해외 포함 실제 주문 전부)": {
+   "formula": "\"lt-\" + sha256(primary)[:16]  (latpeed.py v4 1682·1974행 / 라이브 1695·1981행)",
+   "length": 19,
+   "chars": "lt- + 16 hex",
+   "live_orders": "라이브 checkout.db 9건 전부 19자 · lt- 접두 · 모두 paid_at 있음 (2026-12-27 16:2x KST 조회)"
+  },
+  "pj mock/portone 경로": {
+   "formula": "\"pj-\" + uuid4().hex[:24]  (app.py v5 702행 / 라이브 622행)",
+   "length": 27,
+   "chars": "pj- + 24 hex",
+   "live_orders": 0
+  }
+ },
+ "v4_virtual_id": {
+  "value_pattern": "\"PAY-\" + order_token (예: PAY-VRTEN20261227REPORT000001)",
+  "length": 29,
+  "note": "v4 캡처·렌더가 만든 가상 번호가 29자 — 실제 형식이 아님"
+ },
+ "measure_390px_v4_en_report": {
+  "viewport": "390x844",
+  "row_width": 320,
+  "label_Order_number_width": 97,
+  "gap": 12,
+  "value_avail": 211,
+  "v4_css": "font-size:12.5px; word-break:break-all; no white-space:nowrap",
+  "PAY_29chars": {
+   "width_px": 211,
+   "lines": 2,
+   "result": "두 줄로 꺾임 (208px + 7px)"
+  },
+  "lt_19chars": {
+   "width_px": 124,
+   "lines": 1,
+   "result": "한 줄"
+  },
+  "pj_27chars": {
+   "width_px": 184,
+   "lines": 1,
+   "result": "한 줄"
+  },
+  "conclusion": "두 줄 꺾임은 가상 번호 29자(PAY-…) 때문. 실제 최대 27자(pj-…)까지 390px 에서도 한 줄 — 실제 주문번호는 꺾이지 않는다."
+ },
+ "v5_fix_applied": {
+  "css": ".row .v.oid { font-size:12px; white-space:nowrap; word-break:normal; overflow-wrap:normal; }  (report.html ja/en 분기만 · ko 무변경)",
+  "markup": "<span class=\"v oid\">{{ order.orderId }}</span> (인라인 font-size:12.5px;word-break:break-all 제거)",
+  "measure_after_390px": {
+   "lt_19chars": {
+    "width_px": 123,
+    "avail": 211,
+    "lines": 1
+   },
+   "pj_27chars": {
+    "width_px": 180,
+    "avail": 211,
+    "lines": 1
+   },
+   "PAY_29chars": {
+    "width_px": 208,
+    "avail": 211,
+    "lines": 1,
+    "note": "v4 가상 29자도 12px 에서 한 줄·문서 넘침 0"
+   }
+  },
+  "js_measurement_file": "qa/order_id_wrap.json · qa/captures/en_report_390.png · en_report_oid27_390.png · ja_report_390.png · ja_report_oid27_390.png"
+ },
+ "measured_at": "2026-12-27 16:20 KST (Asia/Seoul)"
+}

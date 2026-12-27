@@ -1,0 +1,497 @@
+{
+ "passed": 98,
+ "failed": 0,
+ "total": 98,
+ "results": [
+  {
+   "name": "A1 report_hold_ja_en.json md5 = 58a3a3d708887b0c828d2b902455db71 (v4 그대로)",
+   "ok": true,
+   "detail": "58a3a3d708887b0c828d2b902455db71"
+  },
+  {
+   "name": "A2 mail_refund_ja_en.json md5 = e4f7f2569a706372316d318a127f0ed2 (v4 그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A3 77키 × ja/en · 겹침 0 · 합친 사전 136키/언어 · korean_leaks []",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1[ja] refund_business_rows 6행 그대로(환불 화면 무변경) · no_hangul = 2행 · 모든 값 한글 0",
+   "ok": true,
+   "detail": "([('事業者名', '八字結'), ('代表者', '인형준'), ('事業者登録番号', '244-05-03811'), ('所在地', '경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)'), ('通信販売業届出番号', '제2026-용인기흥-02112호'), ('ホスティング', 'iwinv(스마일서브)')], [('事業者名', '八字結'), ('事業者登録番号', '244-05-03811')])"
+  },
+  {
+   "name": "B2[ja] no_hangul = (事業者名/Business name, 事業者登録番号/Business registration no.)",
+   "ok": true,
+   "detail": "[('事業者名', '八字結'), ('事業者登録番号', '244-05-03811')]"
+  },
+  {
+   "name": "B1[en] refund_business_rows 6행 그대로(환불 화면 무변경) · no_hangul = 2행 · 모든 값 한글 0",
+   "ok": true,
+   "detail": "([('Business name', 'Paljagyeol'), ('Representative', '인형준'), ('Business registration no.', '244-05-03811'), ('Address', '경기도 용인시 기흥구 기흥역로58번길 56, 306동 3704호(구갈동, 기흥역 파크푸르지오)'), ('Mail-order business report no.', '제2026-용인기흥-02112호'), ('Hosting', 'iwinv(스마일서브)')], [('Business name', 'Paljagyeol'), ('Business registration no.', '244-05-03811')])"
+  },
+  {
+   "name": "B2[en] no_hangul = (事業者名/Business name, 事業者登録番号/Business registration no.)",
+   "ok": true,
+   "detail": "[('Business name', 'Paljagyeol'), ('Business registration no.', '244-05-03811')]"
+  },
+  {
+   "name": "B3 ko → [] (해외 전용) · t(ko, ...) default 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[ja] 도시 보류 200 · lang=ja · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[ja] notice = hold.notice.city_hold · 문의 mailto · hold.p1 없음(중복 제거)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[ja] 「보내기 전 전액 환불」 문구 1회만(notice 안) — 이전 2회 → 1회",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "C4[ja] 메타 = 상품 · 금액(¥680) · 주문번호(19자 lt-) · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5[ja] 하단 사업자 정보 = 환불 화면 이름표 그대로(사업자정보 + 2행) · 값 = 八字結/Paljagyeol · 244-05-03811",
+   "ok": true,
+   "detail": "('事業者情報', [('事業者名', '八字結'), ('事業者登録番号', '244-05-03811')])"
+  },
+  {
+   "name": "C6[ja] 한글 값 4행(대표자·주소·통신판매업·호스팅)은 빠짐(한글 0 기준) — 인형준·경기도·스마일서브 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C7[ja] reference/참고용/参考用 0 · 원 단위 없음 · 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C8[ja] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · p1 없음 · 한글 0 · 전액환불 1회",
+   "ok": true,
+   "detail": "(1, 0)"
+  },
+  {
+   "name": "C9[ja] 두 보류 notice 가 서로 바뀌지 않음(city≠review) · 사업자 정보 양쪽 다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[en] 도시 보류 200 · lang=en · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[en] notice = hold.notice.city_hold · 문의 mailto · hold.p1 없음(중복 제거)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[en] 「보내기 전 전액 환불」 문구 1회만(notice 안) — 이전 2회 → 1회",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "C4[en] 메타 = 상품 · 금액($4.99) · 주문번호(19자 lt-) · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5[en] 하단 사업자 정보 = 환불 화면 이름표 그대로(사업자정보 + 2행) · 값 = 八字結/Paljagyeol · 244-05-03811",
+   "ok": true,
+   "detail": "('Business information', [('Business name', 'Paljagyeol'), ('Business registration no.', '244-05-03811')])"
+  },
+  {
+   "name": "C6[en] 한글 값 4행(대표자·주소·통신판매업·호스팅)은 빠짐(한글 0 기준) — 인형준·경기도·스마일서브 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C7[en] reference/참고용/参考用 0 · 원 단위 없음 · 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C8[en] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · p1 없음 · 한글 0 · 전액환불 1회",
+   "ok": true,
+   "detail": "(1, 0)"
+  },
+  {
+   "name": "C9[en] 두 보류 notice 가 서로 바뀌지 않음(city≠review) · 사업자 정보 양쪽 다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[ja] 200 · lang=ja · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[ja] 주문 카드 = 라벨 4개 · 금액 ¥680 · 주문번호(19자 lt-) · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[ja] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[ja] <b> 문구 그대로 · retention 30일 문구 · 문의 mailto",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D5[ja] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[ja] PDF 버튼·다운로드·링크 다시 찾기 미노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[ja] 한글 0 · 참고용/参考用 0 · ¥680 있음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[ja] JS 사전 T 내장(136키) · lang/locale 상수 · 状態を確認しています",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[ja] regenLeft 자리표시자 안 남음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D10[ja] .main 에 font-family:inherit — <button> Copy link 도 body 산세리프 상속",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D11[ja] 주문번호 = .v.oid (12px · white-space:nowrap · word-break:normal) · 인라인 break-all 제거",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D12[ja] #errBox/regenErr 서버 한국어 j.error.message 미사용 → T.report.err.retry_fail/refund_fail/regen_fail",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D13[ja] 오류 표시는 render() 뒤에 errBox 노출(render 가 hidden=true 로 지운 뒤 다시 표시)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[en] 200 · lang=en · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[en] 주문 카드 = 라벨 4개 · 금액 $4.99 · 주문번호(19자 lt-) · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[en] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[en] <b> 문구 그대로 · retention 30일 문구 · 문의 mailto",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D5[en] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[en] PDF 버튼·다운로드·링크 다시 찾기 미노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[en] 한글 0 · 참고용/参考用 0 · $4.99 있음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[en] JS 사전 T 내장(136키) · lang/locale 상수 · Checking your order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[en] regenLeft 자리표시자 안 남음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D10[en] .main 에 font-family:inherit — <button> Copy link 도 body 산세리프 상속",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D11[en] 주문번호 = .v.oid (12px · white-space:nowrap · word-break:normal) · 인라인 break-all 제거",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D12[en] #errBox/regenErr 서버 한국어 j.error.message 미사용 → T.report.err.retry_fail/refund_fail/regen_fail",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D13[en] 오류 표시는 render() 뒤에 errBox 노출(render 가 hidden=true 로 지운 뒤 다시 표시)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D14 report.html ja/en 분기에서만 변경 — ko 분기는 v4 와 0줄 차이 · 줄 수 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D15 report_hold.html ko 분기도 v4 와 0줄 차이(그대로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E1 KO 렌더 22종(v4 base) — 전부 v4 와 0바이트 동일 · 바뀐 키 0",
+   "ok": true,
+   "detail": "(22, [])"
+  },
+  {
+   "name": "E2 KO 재열람 11상태 모두 동일 · 재열람 7 + 멈춤·만료 등 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E3 v4 → v5 바뀐 파일 = app.py · mail_i18n.py · templates/report.html · templates/report_hold.html 4개뿐",
+   "ok": true,
+   "detail": "(['app.py', 'mail_i18n.py', 'templates/report.html', 'templates/report_hold.html'], 28)"
+  },
+  {
+   "name": "E4 30일 기준일 실측 코드 위치 — app.py is_expired: base = paid_at or created_at · timedelta(days=days)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F1 캡처 8장(6 + 최대길이 27자 2) 존재 · page_w 390 · 가로 넘침 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "F2 한글 0(innerText) · 콘솔 에러 0 · 페이지 에러 0 · 실패 요청 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "F3[ja_report] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[ja_report_hold_city] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[ja_report_hold_review] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[ja_report_oid27] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans JP', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report_hold_city] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report_hold_review] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F3[en_report_oid27] 산세리프 폰트 일치 — body Noto Sans KR/JP · h1/brand Hahmlet · 실제 로드",
+   "ok": true,
+   "detail": "('\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'Hahmlet, \"Noto Sans JP\", \"Noto Sans KR\", sans-serif', ['Hahmlet', 'Noto Sans KR'])"
+  },
+  {
+   "name": "F4[ja] report.html JS 10상태 전부 한글 0 · 문구 키 표시",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "F5[ja] 상태별 버튼 표시 — ready: screen+copy · failed: retry · 그 외: 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F4[en] report.html JS 10상태 전부 한글 0 · 문구 키 표시",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "F5[en] 상태별 버튼 표시 — ready: screen+copy · failed: retry · 그 외: 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F6[ja_report] Copy link 버튼(#copyBtn) — 계산 font-family = body · #screenBtn 과 같음 · 플랫폼 폰트 Noto Sans(serif 아님)",
+   "ok": true,
+   "detail": "({'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '16px', 'fontWeight': '800', 'letterSpacing': '0.16px', 'text': 'リンクをコピー', 'visible': True}, {'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '18px', 'fontWeight': '800', 'letterSpacing': '0.18px', 'text': '画面で読む', 'visible': True}, ['Noto Sans KR Thin'], ['Noto Sans JP Thin', 'Noto Sans KR Thin'])"
+  },
+  {
+   "name": "F6[en_report] Copy link 버튼(#copyBtn) — 계산 font-family = body · #screenBtn 과 같음 · 플랫폼 폰트 Noto Sans(serif 아님)",
+   "ok": true,
+   "detail": "({'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '16px', 'fontWeight': '800', 'letterSpacing': '0.16px', 'text': 'Copy link', 'visible': True}, {'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '18px', 'fontWeight': '800', 'letterSpacing': '0.18px', 'text': 'Open my reading', 'visible': True}, ['Noto Sans KR Thin'], ['Noto Sans KR Thin'])"
+  },
+  {
+   "name": "F6[ja_report_oid27] Copy link 버튼(#copyBtn) — 계산 font-family = body · #screenBtn 과 같음 · 플랫폼 폰트 Noto Sans(serif 아님)",
+   "ok": true,
+   "detail": "({'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '16px', 'fontWeight': '800', 'letterSpacing': '0.16px', 'text': 'リンクをコピー', 'visible': True}, {'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '18px', 'fontWeight': '800', 'letterSpacing': '0.18px', 'text': '画面で読む', 'visible': True}, ['Noto Sans KR Thin'], ['Noto Sans JP Thin', 'Noto Sans KR Thin'])"
+  },
+  {
+   "name": "F6[en_report_oid27] Copy link 버튼(#copyBtn) — 계산 font-family = body · #screenBtn 과 같음 · 플랫폼 폰트 Noto Sans(serif 아님)",
+   "ok": true,
+   "detail": "({'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '16px', 'fontWeight': '800', 'letterSpacing': '0.16px', 'text': 'Copy link', 'visible': True}, {'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '18px', 'fontWeight': '800', 'letterSpacing': '0.18px', 'text': 'Open my reading', 'visible': True}, ['Noto Sans KR Thin'], ['Noto Sans KR Thin'])"
+  },
+  {
+   "name": "F6b v4(수정 전) EN Copy link = font-family Arial · 플랫폼 FreeSerif → v5 는 body 스택 · Noto Sans 로 교체",
+   "ok": true,
+   "detail": "{'copy': {'fontFamily': 'Arial', 'fontSize': '16px', 'fontWeight': '800', 'text': 'Copy link'}, 'screen': {'fontFamily': '\"Noto Sans KR\", \"Noto Sans JP\", sans-serif', 'fontSize': '18px', 'fontWeight': '800'}, 'platform_fonts': {'copyBtn': [{'family': 'FreeSerif', 'glyphs': 9}], 'screenBtn': [{'family': 'Noto Sans KR Thin', 'glyphs': 15}]}}"
+  },
+  {
+   "name": "F7[ja_report] 주문번호 19자 — 한 줄(1줄) · 12px nowrap · vWidth ≤ avail · 넘침 0",
+   "ok": true,
+   "detail": "{'text': 'lt-3f9a1c7e5b2d4806', 'len': 19, 'vWidth': 122, 'vHeight': 24.6, 'lines': 1, 'lineWidths': [122], 'fontSize': '12px', 'whiteSpace': 'nowrap', 'wordBreak': 'normal', 'rowWidth': 320, 'avail': 248, 'docScrollW': 390, 'docClientW': 390}"
+  },
+  {
+   "name": "F7[en_report] 주문번호 19자 — 한 줄(1줄) · 12px nowrap · vWidth ≤ avail · 넘침 0",
+   "ok": true,
+   "detail": "{'text': 'lt-8c4d2e6f0a1b3579', 'len': 19, 'vWidth': 123, 'vHeight': 24.6, 'lines': 1, 'lineWidths': [123], 'fontSize': '12px', 'whiteSpace': 'nowrap', 'wordBreak': 'normal', 'rowWidth': 320, 'avail': 211, 'docScrollW': 390, 'docClientW': 390}"
+  },
+  {
+   "name": "F7[ja_report_oid27] 주문번호 27자 — 한 줄(1줄) · 12px nowrap · vWidth ≤ avail · 넘침 0",
+   "ok": true,
+   "detail": "{'text': 'pj-2ddff1a4927852b5973240be', 'len': 27, 'vWidth': 182, 'vHeight': 24.6, 'lines': 1, 'lineWidths': [182], 'fontSize': '12px', 'whiteSpace': 'nowrap', 'wordBreak': 'normal', 'rowWidth': 320, 'avail': 248, 'docScrollW': 390, 'docClientW': 390}"
+  },
+  {
+   "name": "F7[en_report_oid27] 주문번호 27자 — 한 줄(1줄) · 12px nowrap · vWidth ≤ avail · 넘침 0",
+   "ok": true,
+   "detail": "{'text': 'pj-a3a7067a8c72e92b133f9601', 'len': 27, 'vWidth': 180, 'vHeight': 24.6, 'lines': 1, 'lineWidths': [180], 'fontSize': '12px', 'whiteSpace': 'nowrap', 'wordBreak': 'normal', 'rowWidth': 320, 'avail': 211, 'docScrollW': 390, 'docClientW': 390}"
+  },
+  {
+   "name": "G1[ja] report · hold_city · hold_review 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0)"
+  },
+  {
+   "name": "G2[ja] 금액 ¥680 · 3파일 200 · 주문번호 19자 lt- · hold p1 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[ja] hold notice = JSON 값 그대로 · 사업자 정보 머리/행 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[en] report · hold_city · hold_review 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0)"
+  },
+  {
+   "name": "G2[en] 금액 $4.99 · 3파일 200 · 주문번호 19자 lt- · hold p1 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[en] hold notice = JSON 값 그대로 · 사업자 정보 머리/행 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G4[ja] 다시 만들기·환불·생일 고치기 — 가짜 서버 응답(error.message 한국어)에도 표시 문구 = T.report.err.* · 보임 · 한글 0 · 서버 원문 미노출",
+   "ok": true,
+   "detail": "{'retry': (True, 'うまくいきませんでした。しばらくしてから、もう一度お試しください。'), 'refund': (True, '返金の申し込みができませんでした。'), 'regen': (True, '作り直しの申し込みができませんでした。')}"
+  },
+  {
+   "name": "G4[en] 다시 만들기·환불·생일 고치기 — 가짜 서버 응답(error.message 한국어)에도 표시 문구 = T.report.err.* · 보임 · 한글 0 · 서버 원문 미노출",
+   "ok": true,
+   "detail": "{'retry': (True, 'That did not work. Please try again in a moment.'), 'refund': (True, 'We could not send your refund request.'), 'regen': (True, 'We could not send your remake request.')}"
+  },
+  {
+   "name": "I1 30일 기준일 = paid_at (없으면 created_at) +30일 · 발송·받은 날·첫 열람 아님 · 라이브·v4/v5 코드 줄 번호 기록",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I2 재발송·지연 시 기준 불변(리셋 없음) · 발송 지연(pending_review·city hold)에도 paid_at 고정",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I3 주문번호 실제 형식 19자(lt-+16hex · 라이브 9건 전부) · 코드상 최대 27자(pj-+24hex) — v4 가상 29자만 두 줄",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I4 v5 조정 반영 = 12px · white-space:nowrap (19·27·29자 모두 390px 한 줄 · 넘침 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 바뀐 4파일 md5·크기 기록 · DIFF_vs_v4.patch 존재",
+   "ok": true,
+   "detail": "['app.py', 'mail_i18n.py', 'templates/report.html', 'templates/report_hold.html']"
+  },
+  {
+   "name": "H2[app.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[mail_i18n.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report_hold.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

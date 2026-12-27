@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "work": "/workspace/work/paljagyeol/overseas-server-v5-2026-12-27",
+  "retention_days": 30,
+  "virtual": true,
+  "payment_id_format": "lt- + 16 hex (19 chars) — latpeed.py 1682/1974"
+ },
+ "langs": {
+  "ja": {
+   "tokens": {
+    "report": "VRTJA20261227REPORT000001",
+    "hold_city": "VRTJA20261227HOLDCITY0001",
+    "hold_review": "VRTJA20261227HOLDREV00001",
+    "oid27": "VRTJA20261227ID27CHARS00001"
+   },
+   "report_payment_id": "lt-3f9a1c7e5b2d4806",
+   "product_name": "2027年 新年の運勢",
+   "amount_text": "¥680",
+   "report_status": 200,
+   "report_bytes": 24283,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 2853,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 2867,
+   "hold_review_hangul": 0,
+   "hold_city_notice": "ご入力の都市が一覧に見つからなかったため、確認しています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+   "hold_review_notice": "ただいま、一冊ずつ人の目で確認してからお送りしています。お支払いのあとすぐには開かず、確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+   "hold_city_has_p1": false,
+   "hold_review_has_p1": false,
+   "biz_head": "事業者情報",
+   "biz_rows": [
+    [
+     "事業者名",
+     "八字結"
+    ],
+    [
+     "事業者登録番号",
+     "244-05-03811"
+    ]
+   ]
+  },
+  "en": {
+   "tokens": {
+    "report": "VRTEN20261227REPORT000001",
+    "hold_city": "VRTEN20261227HOLDCITY0001",
+    "hold_review": "VRTEN20261227HOLDREV00001",
+    "oid27": "VRTEN20261227ID27CHARS00001"
+   },
+   "report_payment_id": "lt-8c4d2e6f0a1b3579",
+   "product_name": "2027 New Year reading",
+   "amount_text": "$4.99",
+   "report_status": 200,
+   "report_bytes": 28245,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 3077,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 3095,
+   "hold_review_hangul": 0,
+   "hold_city_notice": "We could not find your city in our list, so we are checking it by hand. We will email you when it is ready. You can get a full refund any time before we send it.",
+   "hold_review_notice": "We check each reading by hand before sending it, so it does not open right after payment. We will email you when it is ready. You can get a full refund any time before we send it.",
+   "hold_city_has_p1": false,
+   "hold_review_has_p1": false,
+   "biz_head": "Business information",
+   "biz_rows": [
+    [
+     "Business name",
+     "Paljagyeol"
+    ],
+    [
+     "Business registration no.",
+     "244-05-03811"
+    ]
+   ]
+  }
+ },
+ "ko": {
+  "compare": {
+   "report::order": {
+    "same": true,
+    "v4_bytes": 20734,
+    "v5_bytes": 20734
+   },
+   "report::expired": {
+    "same": true,
+    "v4_bytes": 1715,
+    "v5_bytes": 1715
+   },
+   "report::refunded": {
+    "same": true,
+    "v4_bytes": 20728,
+    "v5_bytes": 20728
+   },
+   "report::pending": {
+    "same": true,
+    "v4_bytes": 20659,
+    "v5_bytes": 20659
+   },
+   "report::failed": {
+    "same": true,
+    "v4_bytes": 20703,
+    "v5_bytes": 20703
+   },
+   "report::cancelled": {
+    "same": true,
+    "v4_bytes": 20684,
+    "v5_bytes": 20684
+   },
+   "report::hold_review": {
+    "same": true,
+    "v4_bytes": 2948,
+    "v5_bytes": 2948
+   },
+   "report::hold_city": {
+    "same": true,
+    "v4_bytes": 2940,
+    "v5_bytes": 2940
+   },
+   "report::screen_failed": {
+    "same": true,
+    "v4_bytes": 20678,
+    "v5_bytes": 20678
+   },
+   "report::review_flag": {
+    "same": true,
+    "v4_bytes": 2948,
+    "v5_bytes": 2948
+   },
+   "report::opened": {
+    "same": true,
+    "v4_bytes": 20758,
+    "v5_bytes": 20758
+   },
+   "api_order": {
+    "same": true,
+    "v4_bytes": 1457,
+    "v5_bytes": 1457
+   },
+   "api_expired": {
+    "same": true,
+    "v4_bytes": 172,
+    "v5_bytes": 172
+   },
+   "api_screen_expired": {
+    "same": true,
+    "v4_bytes": 99,
+    "v5_bytes": 99
+   },
+   "api_screen_refunded": {
+    "same": true,
+    "v4_bytes": 106,
+    "v5_bytes": 106
+   },
+   "api_lookup_expired": {
+    "same": true,
+    "v4_bytes": 143,
+    "v5_bytes": 143
+   },
+   "404": {
+    "same": true,
+    "v4_bytes": 993,
+    "v5_bytes": 993
+   },
+   "404_handler": {
+    "same": true,
+    "v4_bytes": 993,
+    "v5_bytes": 993
+   },
+   "refund_ko": {
+    "same": true,
+    "v4_bytes": 4048,
+    "v5_bytes": 4048
+   },
+   "screen::order": {
+    "same": true,
+    "v4_bytes": 22823,
+    "v5_bytes": 22823
+   },
+   "expired_screen::expired": {
+    "same": true,
+    "v4_bytes": 1715,
+    "v5_bytes": 1715
+   },
+   "refunded_screen::refunded": {
+    "same": true,
+    "v4_bytes": 94,
+    "v5_bytes": 94
+   }
+  },
+  "all_identical": true,
+  "changed_keys": [],
+  "total": 22,
+  "report_total": 11
+ },
+ "order_id_probe": {
+  "ja_oid27": {
+   "status": 200,
+   "payment_id": "pj-2ddff1a4927852b5973240be",
+   "len": 27,
+   "bytes": 24323
+  },
+  "en_oid27": {
+   "status": 200,
+   "payment_id": "pj-a3a7067a8c72e92b133f9601",
+   "len": 27,
+   "bytes": 28285
+  }
+ }
+}

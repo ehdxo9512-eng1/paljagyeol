@@ -1,0 +1,178 @@
+{
+ "ja_report": {
+  "copyBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "800",
+   "letterSpacing": "0.16px",
+   "text": "リンクをコピー",
+   "visible": true
+  },
+  "screenBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "18px",
+   "fontWeight": "800",
+   "letterSpacing": "0.18px",
+   "text": "画面で読む",
+   "visible": true
+  },
+  "stMsg": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "15px",
+   "fontWeight": "400",
+   "letterSpacing": "normal",
+   "text": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。",
+   "visible": true
+  },
+  "copyFontMatchesBody": true,
+  "copyFontMatchesScreenBtn": true,
+  "platform_fonts": {
+   "copyBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 7
+    }
+   ],
+   "screenBtn": [
+    {
+     "family": "Noto Sans JP Thin",
+     "glyphs": 2
+    },
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 3
+    }
+   ]
+  }
+ },
+ "ja_report_oid27": {
+  "copyBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "800",
+   "letterSpacing": "0.16px",
+   "text": "リンクをコピー",
+   "visible": true
+  },
+  "screenBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "18px",
+   "fontWeight": "800",
+   "letterSpacing": "0.18px",
+   "text": "画面で読む",
+   "visible": true
+  },
+  "stMsg": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "15px",
+   "fontWeight": "400",
+   "letterSpacing": "normal",
+   "text": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。",
+   "visible": true
+  },
+  "copyFontMatchesBody": true,
+  "copyFontMatchesScreenBtn": true,
+  "platform_fonts": {
+   "copyBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 7
+    }
+   ],
+   "screenBtn": [
+    {
+     "family": "Noto Sans JP Thin",
+     "glyphs": 2
+    },
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 3
+    }
+   ]
+  }
+ },
+ "en_report": {
+  "copyBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "800",
+   "letterSpacing": "0.16px",
+   "text": "Copy link",
+   "visible": true
+  },
+  "screenBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "18px",
+   "fontWeight": "800",
+   "letterSpacing": "0.18px",
+   "text": "Open my reading",
+   "visible": true
+  },
+  "stMsg": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "15px",
+   "fontWeight": "400",
+   "letterSpacing": "normal",
+   "text": "Open it with the button below. There is no PDF for this item",
+   "visible": true
+  },
+  "copyFontMatchesBody": true,
+  "copyFontMatchesScreenBtn": true,
+  "platform_fonts": {
+   "copyBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 9
+    }
+   ],
+   "screenBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 15
+    }
+   ]
+  }
+ },
+ "en_report_oid27": {
+  "copyBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "16px",
+   "fontWeight": "800",
+   "letterSpacing": "0.16px",
+   "text": "Copy link",
+   "visible": true
+  },
+  "screenBtn": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "18px",
+   "fontWeight": "800",
+   "letterSpacing": "0.18px",
+   "text": "Open my reading",
+   "visible": true
+  },
+  "stMsg": {
+   "fontFamily": "\"Noto Sans KR\", \"Noto Sans JP\", sans-serif",
+   "fontSize": "15px",
+   "fontWeight": "400",
+   "letterSpacing": "normal",
+   "text": "Open it with the button below. There is no PDF for this item",
+   "visible": true
+  },
+  "copyFontMatchesBody": true,
+  "copyFontMatchesScreenBtn": true,
+  "platform_fonts": {
+   "copyBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 9
+    }
+   ],
+   "screenBtn": [
+    {
+     "family": "Noto Sans KR Thin",
+     "glyphs": 15
+    }
+   ]
+  }
+ }
+}

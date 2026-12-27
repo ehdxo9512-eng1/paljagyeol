@@ -1,0 +1,171 @@
+--- a/checkout/app.py
++++ b/checkout/app.py
+@@ -556,6 +556,8 @@
+     app.jinja_env.globals["mi18n_contact_html"] = mail_i18n.contact_html
+     app.jinja_env.globals["mi18n_brand"] = mail_i18n.brand
+     app.jinja_env.globals["mi18n_business_rows"] = mail_i18n.refund_business_rows
++    # 2026-12-27 overseas_server_v5 — report_hold.html ja/en 하단 사업자 정보: 환불 화면 s10 이름표 중 값이 한글 없는 행만(한글 0 기준)
++    app.jinja_env.globals["mi18n_business_rows_no_hangul"] = mail_i18n.business_rows_no_hangul
+     app.json.ensure_ascii = False
+     app.config["MAX_CONTENT_LENGTH"] = 1024 * 1024
+     app.json.sort_keys = False
+--- a/checkout/mail_i18n.py
++++ b/checkout/mail_i18n.py
+@@ -152,6 +152,18 @@
+             for i, v in enumerate(REFUND_BUSINESS_VALUES)]
+ 
+ 
++_HANGUL_RE = re.compile(r"[가-힣]")
++
++
++def business_rows_no_hangul(lang) -> list:
++    """report_hold.html 하단 사업자 정보 — 환불 화면 s10 과 같은 이름표(refund_business_rows) 중
++    값에 한글이 없는 행만 돌려준다(2026-12-27 overseas_server_v5 · 해외 멈춤 화면 한글 0 기준).
++
++    값이 한국어인 행(대표자·주소·통신판매업 신고번호·호스팅)은 형준님이 영/일 표기를 정할 때까지 뺀다.
++    """
++    return [(lbl, val) for lbl, val in refund_business_rows(lang) if not _HANGUL_RE.search(val)]
++
++
+ def contact_html(lang, key, default, contact, placeholder="contact") -> str:
+     """{contact}/{contact_email} 자리를 mailto 링크로 바꾼 HTML 조각(나머지는 escape).
+ 
+--- a/checkout/templates/report.html
++++ b/checkout/templates/report.html
+@@ -5,10 +5,13 @@
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="robots" content="noindex,nofollow">
+ <title>{{ mi18n(lang, 'report.title', '') }}</title>
+-{# 2026-12-27 overseas_server_v4 — 재열람 report.html ja/en 분기. 글은 i18n/report_hold_ja_en.json 의 report.* 키 그대로(JS 쪽은 const T = report_i18n).
++{# 2026-12-27 overseas_server_v4 → v5 — 재열람 report.html ja/en 분기. 글은 i18n/report_hold_ja_en.json 의 report.* 키 그대로(JS 쪽은 const T = report_i18n).
+    해외에는 PDF·카카오페이·토스페이·링크 다시 찾기가 없어 그 버튼·문구는 그리지 않는다. 결제수단 라벨은 card + paypal(report.paylabel.paypal).
+    금액은 {amount_text} 하나(ja ¥680 · en $4.99). 폰트는 v3.2 환불·결과 화면과 같은 산세리프 스택("Noto Sans KR" + Noto Sans JP, Hahmlet 제목).
+-   ko 분기는 아래 else — report.foot.disclaimer 하단 고지 1곳만 새 문장으로 바꾸고 나머지는 그대로 #}
++   v5: .main 에 font-family:inherit (EN Copy link 버튼만 UA 기본 글씨체로 보이던 원인 — <button> 은 font-family 를 상속하지 않는다).
++   v5: 주문번호 .row .v.oid = 12px · white-space:nowrap (실제 payment_id lt-+16hex=19자 · pj-+24hex=27자가 390px 에서 한 줄).
++   v5: #errBox/regenErr 는 서버 한국어 메시지 대신 T.report.err.retry_fail / refund_fail / regen_fail — render() 뒤에 보여 줘서 바로 숨지 않게.
++   ko 분기는 아래 else — v4 와 0줄 차이(v3 에서 report.foot.disclaimer 1줄만 바뀐 것 그대로) #}
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+ <style>
+   :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; --bad:#ff9c9c; }
+@@ -22,6 +25,7 @@
+   .row:last-child { border-bottom:0; }
+   .row .k { color:var(--mut); flex:0 0 auto; }
+   .row .v { text-align:right; font-weight:600; }
++  .row .v.oid { font-size:12px; white-space:nowrap; word-break:normal; overflow-wrap:normal; }
+   h1 { font-family:Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif; font-size:22px; margin:0 0 8px; line-height:1.4; }
+   .status-title { display:flex; align-items:center; gap:8px; font-weight:800; font-size:18px; margin-bottom:6px; }
+   .dot { width:10px; height:10px; border-radius:50%; background:var(--gold2); flex:0 0 auto; }
+@@ -32,7 +36,7 @@
+   .hint { color:var(--mut); font-size:13px; margin-top:8px; }
+   /* two main buttons: open + copy link */
+   .actions { display:grid; gap:10px; margin-top:14px; }
+-  .main { display:block; width:100%; text-align:center; padding:17px 16px; border-radius:14px; border:0; cursor:pointer; font-weight:800; font-size:18px; text-decoration:none; letter-spacing:.01em; }
++  .main { display:block; width:100%; text-align:center; padding:17px 16px; border-radius:14px; border:0; cursor:pointer; font-family:inherit; font-weight:800; font-size:18px; text-decoration:none; letter-spacing:.01em; }
+   .main.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; box-shadow:0 6px 18px rgba(231,198,128,.18); }
+   .main.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+   .main.ghost.solid { background:rgba(244,213,138,.16); font-size:16px; padding:14px 16px; }
+@@ -59,7 +63,7 @@
+   <div class="card">
+     <h1 id="pname">{{ order.productName }}</h1>
+     <div class="row"><span class="k">{{ mi18n(lang, 'report.row.amount_label', '') }}</span><span class="v">{{ mi18n_fmt(lang, 'report.row.amount_value', '', amount_text=amount_text) }}</span></div>
+-    <div class="row"><span class="k">{{ mi18n(lang, 'report.row.order_id_label', '') }}</span><span class="v" style="font-size:12.5px;word-break:break-all">{{ order.orderId }}</span></div>
++    <div class="row"><span class="k">{{ mi18n(lang, 'report.row.order_id_label', '') }}</span><span class="v oid">{{ order.orderId }}</span></div>
+     <div class="row"><span class="k">{{ mi18n(lang, 'report.row.paymethod_label', '') }}</span><span class="v" id="paymethod">{{ order.payMethod }}</span></div>
+     <div class="row"><span class="k">{{ mi18n(lang, 'report.row.createdat_label', '') }}</span><span class="v" style="font-size:13px" id="createdat">{{ order.createdAt }}</span></div>
+   </div>
+@@ -254,28 +258,32 @@
+ 
+ $('retryBtn').addEventListener('click', async () => {
+   $('retryBtn').disabled = true;
++  let errMsg = '';
+   try {
+     const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/retry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+     const j = await r.json();
+     if (j.order) state = j.order;
+-    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+-  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = T['report.err.retry_fail']; }
++    if (!r.ok) errMsg = T['report.err.retry_fail'];
++  } catch (e) { errMsg = T['report.err.retry_fail']; }
+   $('retryBtn').disabled = false;
+   render();
++  if (errMsg) { $('errBox').hidden = false; $('errBox').textContent = errMsg; }
+ });
+ 
+ $('refundBtn').addEventListener('click', async () => {
+   if (!confirm(T['report.confirm.refund'])) return;
+   $('refundBtn').disabled = true;
++  let errMsg = '';
+   try {
+     const reason = $('refundReason').value || T['report.refund.reason_default'];
+     const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/refund', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ reason }) });
+     const j = await r.json();
+     if (j.order) state = j.order;
+-    if (!r.ok && j.error) { $('errBox').hidden = false; $('errBox').textContent = j.error.message; }
+-  } catch (e) { $('errBox').hidden = false; $('errBox').textContent = T['report.err.refund_fail']; }
++    if (!r.ok) errMsg = T['report.err.refund_fail'];
++  } catch (e) { errMsg = T['report.err.refund_fail']; }
+   $('refundBtn').disabled = false;
+   render();
++  if (errMsg) { $('errBox').hidden = false; $('errBox').textContent = errMsg; }
+ });
+ 
+ $('fixUnknown').addEventListener('change', () => { $('fixT').disabled = $('fixUnknown').checked; });
+@@ -289,7 +297,7 @@
+     const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/regenerate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+     const j = await r.json();
+     if (j.order) state = j.order;
+-    if (!r.ok) { $('regenErr').hidden = false; $('regenErr').textContent = (j.error && j.error.message) || T['report.err.regen_fail']; }
++    if (!r.ok) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_fail']; }
+   } catch (e) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_fail']; }
+   $('regenBtn').disabled = false;
+   render();
+--- a/checkout/templates/report_hold.html
++++ b/checkout/templates/report_hold.html
+@@ -6,9 +6,13 @@
+ <meta name="robots" content="noindex,nofollow">
+ <meta name="theme-color" content="#05070f">
+ <title>{{ mi18n(lang, 'hold.title', '') }}</title>
+-{# 2026-12-27 overseas_server_v4 — 멈춤 화면(한 권씩 확인 중 · 도시 보류) ja/en 분기. 글은 i18n/report_hold_ja_en.json 의 hold.* 키 그대로.
++{# 2026-12-27 overseas_server_v4 → v5 — 멈춤 화면(한 권씩 확인 중 · 도시 보류) ja/en 분기. 글은 i18n/report_hold_ja_en.json 의 hold.* 키 그대로.
+    폰트는 v3.2 환불·결과 화면과 같은 산세리프 스택("Noto Sans KR" + Noto Sans JP, Hahmlet 제목) — 기본 명조로 떨어지지 않게 link 를 넣는다.
+-   금액은 {amount_text} 하나(ja ¥680 · en $4.99). 한국어 사업자 정보 줄(hold.foot.biz1/biz2)은 JSON 에 키가 없어 ja/en 에서는 그리지 않는다. ko 분기는 아래 else — 그대로 #}
++   금액은 {amount_text} 하나(ja ¥680 · en $4.99).
++   v5: hold.p1 제거(notice 안의 「보내기 전이면 전액 환불」과 중복 — 보내기 전 전액 환불 2회 노출 해소).
++   v5: 하단에 환불 화면(refund.html) s10 사업자 정보와 같은 이름표(事業者情報 / Business information + refund_business_rows 이름표)를 붙인다.
++       값에 한글이 남는 행(대표자·주소·통신판매업 번호·호스팅)은 한글 0 기준 때문에 빼고, 값이 한글 없는 행만 그린다(mi18n_business_rows_no_hangul).
++   ko 분기는 아래 else — 그대로 #}
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+ <style>
+   body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:#f3ead7; font:16px/1.75 "Noto Sans KR","Noto Sans JP",sans-serif; word-break:normal; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+@@ -21,6 +25,9 @@
+   a.mail { color:#f4d58a; text-decoration:underline; text-underline-offset:2px; }
+   a.btn { display:inline-block; margin-top:16px; padding:13px 22px; border-radius:12px; background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; font-weight:800; text-decoration:none; font-size:15px; }
+   .foot { margin-top:24px; font-size:11.5px; color:#6f655f; line-height:1.7; }
++  .biz { margin-top:22px; padding-top:14px; border-top:1px dashed rgba(169,180,214,.22); font-size:11.5px; color:#8d97b8; line-height:1.7; }
++  .biz .biz-t { font-size:11.5px; font-weight:700; color:#a9b4d6; margin-bottom:2px; }
++  .biz .biz-row { margin:0; }
+ </style>
+ </head>
+ <body>
+@@ -28,7 +35,6 @@
+   <div class="brand">{{ mi18n(lang, 'hold.brand', '') }}</div>
+   <h1>{{ mi18n(lang, 'hold.h1', '') }}</h1>
+   <div class="notice">{{ notice }}</div>
+-  <p>{{ mi18n(lang, 'hold.p1', '') }}</p>
+   <p>{{ mi18n_contact_html(lang, 'hold.contact', '', contact_email) | safe }}</p>
+   <div class="meta">
+     {{ mi18n(lang, 'hold.meta.product', '') | replace('{order.productName}', order.productName) }}<br>
+@@ -36,6 +42,12 @@
+     {{ mi18n(lang, 'hold.meta.order_id', '') | replace('{order.orderId}', order.orderId) }}
+   </div>
+   <a class="btn" href="https://paljagyeol.com/index.{{ lang }}.html">{{ mi18n(lang, 'hold.btn.home', '') }}</a>
++  <div class="biz">
++    <div class="biz-t">{{ mi18n(lang, 'refund.s10.h2', '') }}</div>
++    {% for label, value in mi18n_business_rows_no_hangul(lang) %}
++    <div class="biz-row">{{ label }}{{ '：' if lang == 'ja' else ': ' }}{{ value }}</div>
++    {% endfor %}
++  </div>
+ </div>
+ </body>
+ </html>{% else %}<!DOCTYPE html>

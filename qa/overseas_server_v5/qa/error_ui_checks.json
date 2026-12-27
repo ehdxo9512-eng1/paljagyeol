@@ -1,0 +1,54 @@
+{
+ "ja": {
+  "retry": {
+   "hidden": false,
+   "visible": true,
+   "text": "うまくいきませんでした。しばらくしてから、もう一度お試しください。",
+   "bodyHasServerMsg": false,
+   "expected": "うまくいきませんでした。しばらくしてから、もう一度お試しください。",
+   "ok": true
+  },
+  "refund": {
+   "hidden": false,
+   "visible": true,
+   "text": "返金の申し込みができませんでした。",
+   "bodyHasServerMsg": false,
+   "expected": "返金の申し込みができませんでした。",
+   "ok": true
+  },
+  "regen": {
+   "hidden": false,
+   "visible": true,
+   "text": "作り直しの申し込みができませんでした。",
+   "bodyHasServerMsg": false,
+   "expected": "作り直しの申し込みができませんでした。",
+   "ok": true
+  }
+ },
+ "en": {
+  "retry": {
+   "hidden": false,
+   "visible": true,
+   "text": "That did not work. Please try again in a moment.",
+   "bodyHasServerMsg": false,
+   "expected": "That did not work. Please try again in a moment.",
+   "ok": true
+  },
+  "refund": {
+   "hidden": false,
+   "visible": true,
+   "text": "We could not send your refund request.",
+   "bodyHasServerMsg": false,
+   "expected": "We could not send your refund request.",
+   "ok": true
+  },
+  "regen": {
+   "hidden": false,
+   "visible": true,
+   "text": "We could not send your remake request.",
+   "bodyHasServerMsg": false,
+   "expected": "We could not send your remake request.",
+   "ok": true
+  }
+ }
+}

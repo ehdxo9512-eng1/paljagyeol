@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>八字結・ご注文の確認</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+<style>
+  :root { --navy:#0b1026; --navy2:#141c3d; --gold:#e7c680; --gold2:#f4d58a; --ink:#f3ead7; --mut:#a9b4d6; --line:rgba(231,198,128,.28); --ok:#7fe0b0; --bad:#ff9c9c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(120% 80% at 80% 0%, #1b2654 0%, #0b1026 55%, #070a18 100%); min-height:100vh; color:var(--ink); font:16px/1.7 "Noto Sans KR","Noto Sans JP",sans-serif; word-break:normal; overflow-wrap:break-word; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 28px 16px 60px; }
+  .brand { font-family:Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif; font-weight:800; font-size:24px; color:var(--gold); letter-spacing:.04em; margin-bottom:4px; }
+  .sub { color:var(--mut); font-size:14px; margin-bottom:20px; }
+  .card { background:rgba(20,28,61,.78); border:1px solid var(--line); border-radius:16px; padding:20px 18px; margin-bottom:14px; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px dashed rgba(169,180,214,.16); font-size:14.5px; }
+  .row:last-child { border-bottom:0; }
+  .row .k { color:var(--mut); flex:0 0 auto; }
+  .row .v { text-align:right; font-weight:600; }
+  .row .v.oid { font-size:12px; white-space:nowrap; word-break:normal; overflow-wrap:normal; }
+  h1 { font-family:Hahmlet,"Noto Sans JP","Noto Sans KR",sans-serif; font-size:22px; margin:0 0 8px; line-height:1.4; }
+  .status-title { display:flex; align-items:center; gap:8px; font-weight:800; font-size:18px; margin-bottom:6px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--gold2); flex:0 0 auto; }
+  .dot.ok { background:var(--ok); } .dot.bad { background:var(--bad); }
+  .spin { width:16px; height:16px; border-radius:50%; border:2px solid rgba(244,213,138,.3); border-top-color:var(--gold2); animation:sp .9s linear infinite; flex:0 0 auto; }
+  @keyframes sp { to { transform: rotate(360deg); } }
+  .msg { color:#dfe4f3; font-size:15px; margin:4px 0 0; }
+  .hint { color:var(--mut); font-size:13px; margin-top:8px; }
+  /* two main buttons: open + copy link */
+  .actions { display:grid; gap:10px; margin-top:14px; }
+  .main { display:block; width:100%; text-align:center; padding:17px 16px; border-radius:14px; border:0; cursor:pointer; font-family:inherit; font-weight:800; font-size:18px; text-decoration:none; letter-spacing:.01em; }
+  .main.gold { background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; box-shadow:0 6px 18px rgba(231,198,128,.18); }
+  .main.ghost { background:rgba(244,213,138,.1); color:var(--gold2); border:1px solid var(--line); }
+  .main.ghost.solid { background:rgba(244,213,138,.16); font-size:16px; padding:14px 16px; }
+  .main[hidden] { display:none; }
+  .main:disabled { opacity:.5; cursor:not-allowed; }
+  .copy-ok { color:var(--ok); font-size:13.5px; margin-top:8px; min-height:1.2em; text-align:center; }
+  .err { color:var(--bad); font-size:13.5px; margin-top:8px; white-space:pre-wrap; }
+  .meta { color:var(--mut); font-size:12.5px; margin-top:10px; line-height:1.6; }
+  details { margin-top:10px; }
+  summary { cursor:pointer; color:var(--gold2); font-size:14px; font-weight:700; }
+  .fixgrid { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin-top:10px; }
+  label.f { display:flex; flex-direction:column; gap:4px; font-size:12.5px; color:var(--mut); }
+  input, select { font:inherit; font-size:14px; color:var(--ink); background:rgba(7,10,24,.6); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:0; }
+  input[type=checkbox] { width:auto; }
+  .ck { display:flex; align-items:center; gap:6px; margin-top:10px; font-size:13.5px; color:var(--mut); }
+  .foot { color:#8d97b8; font-size:12px; margin-top:18px; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">八字結</div>
+  <div class="sub">ご注文の確認・結果をもう一度見る</div>
+
+  <div class="card">
+    <h1 id="pname">2027年 新年の運勢</h1>
+    <div class="row"><span class="k">お支払い金額</span><span class="v">¥680</span></div>
+    <div class="row"><span class="k">注文番号</span><span class="v oid">lt-3f9a1c7e5b2d4806</span></div>
+    <div class="row"><span class="k">お支払い方法</span><span class="v" id="paymethod">card</span></div>
+    <div class="row"><span class="k">ご注文の日時</span><span class="v" style="font-size:13px" id="createdat">2026-12-27T07:20:06+00:00</span></div>
+  </div>
+
+  <div class="card" id="statusCard">
+    <div class="status-title" id="stTitle"><span class="spin"></span> 状態を確認しています</div>
+    <p class="msg" id="stMsg"></p>
+    <div class="actions">
+      <a class="main gold" id="screenBtn" href="#" hidden>画面で読む</a>
+      <button class="main ghost solid" id="copyBtn" type="button" hidden>リンクをコピー</button>
+    </div>
+    <div class="copy-ok" id="copyOk"></div>
+    <button class="main ghost" id="retryBtn" type="button" hidden style="margin-top:10px">もう一度作る</button>
+    <div class="err" id="errBox" hidden></div>
+    <div class="meta" id="metaBox"></div>
+  </div>
+
+  <div class="card" id="refundCard" hidden>
+    <div class="row" style="border:0;padding:0"><span class="k">返金</span><span class="v" style="font-weight:500;font-size:13px">結果が届かないときは、お問い合わせください。すぐに全額返金いたします。</span></div>
+    <details id="refundDetails">
+      <summary>返金を申し込む</summary>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <input id="refundReason" type="text" placeholder="返金の理由（例：気が変わった）" value="気が変わった" style="flex:1">
+        <button class="main ghost" id="refundBtn" type="button" style="width:auto;margin:0;padding:10px 14px;font-size:14px">返金を申し込む</button>
+      </div>
+      <p class="hint">お支払いを取り消すと、このリンクも開けなくなります。</p>
+    </details>
+  </div>
+
+  <div class="card" id="refundClosedCard" hidden>
+    <div class="row" style="border:0;padding:0"><span class="k">返金</span><span class="v" style="font-weight:500;font-size:13px">開いたあとの商品は、お客様のご都合による返金ができません。（不具合や抜けがある場合：<a href="mailto:ehdxo9518@gmail.com" style="color:#f4d58a">ehdxo9518@gmail.com</a>）</span></div>
+    <p class="hint">結果が作られていないときや、不具合、抜けがあるときは、上のメールでお知らせください。確認のうえ、全額返金いたします。</p>
+  </div>
+
+  <div class="card" id="regenCard" hidden>
+    <details id="regenDetails">
+      <summary>生年月日をまちがえましたか？無料で作り直します <span id="regenLeft"></span></summary>
+      <p class="hint">お届けの前や、お名前・生年月日・時刻の<b>入力まちがい</b>のときは、<b>1回だけ無料</b>で作り直します。別の方の鑑定は、新しくご注文ください。</p>
+      <div class="fixgrid">
+        <label class="f">年 <input id="fixY" type="number" min="1921" max="2026" inputmode="numeric"></label>
+        <label class="f">月 <input id="fixM" type="number" min="1" max="12" inputmode="numeric"></label>
+        <label class="f">日 <input id="fixD" type="number" min="1" max="31" inputmode="numeric"></label>
+      </div>
+      <label class="f" style="margin-top:8px">生まれた時刻 <input id="fixT" type="time"></label>
+      <label class="ck"><input id="fixUnknown" type="checkbox"> 生まれた時刻がわかりません</label>
+      <button class="main ghost" id="regenBtn" type="button">直した内容で無料で作り直す</button>
+      <div class="err" id="regenErr" hidden></div>
+    </details>
+  </div>
+
+  <div class="foot">
+    <b style="color:var(--gold2)">ご確認ください</b> <b>リンクをコピー</b>して、このページのアドレスを保存しておいてください。同じリンクをメールでもお送りします。<br>
+    リンクは、お支払いの日から<b>30日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。<br>
+    八字結・健康、法律、お金に関する決めごとは、必ず専門家にご相談ください。
+  </div>
+</div>
+
+<script>
+const TOKEN = "VRTJA20261227REPORT000001";
+const CONTACT = "ehdxo9518@gmail.com";
+const RETENTION_DAYS = 30;
+const CHECKOUT_UI = false;
+const LANG = "ja";
+const LOCALE = "ja-JP";
+let state = {"alertDelayHours": 1, "amount": 680, "autoRefundDue": false, "autoRefundEnabled": false, "autoRefundedAt": null, "canRefund": true, "canRegenerate": true, "canRetry": false, "cancelledAt": null, "cityHold": false, "createdAt": "2026-12-27T07:20:06+00:00", "currency": "JPY", "customerName": "テスト", "delayAlertedAt": null, "deliverableType": "screen", "downloadCount": 0, "downloadUrl": null, "expired": false, "failCode": null, "failReason": null, "firstOpenedAt": null, "freeRegenerations": 1, "generationFailedOverSla": false, "lang": "ja", "merchantUid": "lt-3f9a1c7e5b2d4806", "orderId": "lt-3f9a1c7e5b2d4806", "orderToken": "VRTJA20261227REPORT000001", "paidAt": "2026-12-27T07:20:06+00:00", "paidMethod": "card", "payMethod": "card", "paymentId": "lt-3f9a1c7e5b2d4806", "pdfAttempts": 0, "pdfBytes": null, "pdfError": null, "pdfGenMs": null, "pdfIncluded": false, "pdfPages": null, "pdfStatus": "none", "pendingReview": false, "productId": "newyear_990", "productName": "2027年 新年の運勢", "purgedAt": null, "questions": [], "refundReason": null, "refundSlaHours": 24, "refundedAt": null, "regenCount": 0, "regenRemaining": 1, "reportUrl": "https://api.paljagyeol.com/report/VRTJA20261227REPORT000001", "retentionDays": 30, "screenAttempts": 0, "screenError": null, "screenReady": true, "screenStatus": "ready", "screenUrl": "https://api.paljagyeol.com/report/VRTJA20261227REPORT000001/screen", "slaAlertedAt": null, "status": "paid", "topic": "newyear", "updatedAt": "2026-12-27T07:20:06+00:00"};
+const T = {"email.html.btn.screen": "結果を見る", "email.html.label.amount": "金額", "email.html.label.product": "商品", "email.html.note.days": "リンクは今日から{days}日間開いています。", "email.label.newyear": "2027年 新年の運勢", "email.product_name.newyear_990": "2027年 新年の運勢", "email.subject.newyear_990": "2027年 新年の運勢ができあがりました｜八字結", "email.text.amount": "■ 金額：¥{amount}", "email.text.body_kind.screen": "■ ご覧になる方法：画面で読む", "email.text.footer.contact": "お問い合わせ：{contact}・八字結", "email.text.footer.disclaimer": "健康・法律・お金に関する決めごとは、必ず専門家にご相談ください。", "email.text.greet": "{name}様、八字結です。", "email.text.greet.noname": "八字結です。", "email.text.lead.screen": "お支払いいただいた{label}ができあがりました。下のリンクからすぐにご覧いただけます。", "email.text.link.now": "・今すぐ読む：{screen_url}", "email.text.product": "■ 商品：{product_name}", "email.text.screen.bullet1": "・リンクは今日から{days}日間開いています。", "email.text.screen.bullet2": "・期間のうちに、画面を保存しておくことをおすすめします。", "expired.api.ORDER_REFUNDED": "返金済みのご注文です。画面は閉じられました。", "expired.api.ORDER_REFUNDED_2": "返金済みのご注文です。", "expired.api.REPORT_EXPIRED": "保管期間が過ぎたため、削除されたご注文です。", "expired.api.REPORT_EXPIRED_alt": "保管期間が過ぎたご注文です。", "expired.btn.order": "新しく注文する", "expired.contact": "お問い合わせ：{contact_email}", "expired.h1": "保管期間が終了しました", "expired.html.refunded.screen": "\u003ch1\u003e返金済みのご注文です\u003c/h1\u003e\u003cp\u003e返金が完了したため、画面は閉じられました。\u003c/p\u003e", "expired.p1": "ご注文のリンクは、お支払いの日から{retention_days}日間だけ開きます。", "expired.p1b": "期間が終わると、生年月日などのご入力内容と画面のデータをすみやかに削除します。", "expired.title": "八字結・保管期間が終了しました", "hold.brand": "八字結", "hold.btn.home": "トップページへ", "hold.contact": "お問い合わせ：{contact_email}", "hold.h1": "ただいま一冊ずつ確認しています", "hold.meta.amount": "お支払い金額：{amount_text}", "hold.meta.order_id": "注文番号：{order.orderId}", "hold.meta.product": "ご注文の商品：{order.productName}", "hold.notice.city_hold": "ご入力の都市が一覧に見つからなかったため、確認しています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。", "hold.notice.pending_review": "ただいま、一冊ずつ人の目で確認してからお送りしています。お支払いのあとすぐには開かず、確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。", "hold.p1": "確認が終わりしだい、ご入力のメールアドレスにお送りします。お送りする前なら、全額返金できます。", "hold.title": "八字結・一冊ずつ確認しています", "ny_screen.footer2": "この画面は、届いたリンクから{retention_days}日間、何度でも読めます。", "ny_screen.h": "2027年 新年の運勢", "ny_screen.name_suffix": "{name}様", "ny_screen.title": "2027年 新年の運勢・八字結", "refund.back": "八字結にもどる", "refund.h1": "返金について", "refund.link.privacy": "プライバシーポリシー", "refund.link.terms": "利用規約", "refund.s1.h2": "お読みになる前", "refund.s1.p1": "お支払いのあと、まだ開いていない場合は、7日以内であれば全額返金いたします。", "refund.s10.h2": "事業者情報", "refund.s2.h2": "お読みになったあと", "refund.s2.p1": "すぐにお届けするデジタル商品のため、開いたあとは、お客様のご都合による返金はできません。このことは商品の画面でもご案内し、無料で先に試せるようにしています。", "refund.s3.h2": "お届けできなかった場合", "refund.s3.p1": "お支払いのあとに結果が作られなかった場合は、作り直すか、全額返金いたします。届かないときや不具合があるときは、{contact} までお知らせください。確認のうえ、すみやかに対応します。", "refund.s4.h2": "返金の対象となる場合", "refund.s4.p1": "開けない、説明と内容が違う、ご入力と違う結果が出たという場合は、届いた日から3か月以内、かつ気づいた日から30日以内にお知らせください。作り直すか、返金いたします。", "refund.s5.h2": "生年月日をまちがえた場合", "refund.s5.p1": "お届けの前なら、すぐに直せます。お届けのあとでも、生年月日・時刻・性別をまちがえた場合は、一度だけ無料で作り直します。別の方の鑑定に変えることは、新しいご注文となります。", "refund.s6.h2": "不具合や二重のお支払い", "refund.s6.p1": "不具合による誤ったお支払いや、二重のお支払いは、全額返金いたします。同じ商品の二重払いを確認した場合は、ご連絡がなくても一件を取り消します。", "refund.s7.h2": "未成年の方のお支払い", "refund.s7.p1": "19歳未満の方が、保護者の同意なくお支払いされた場合は、全額返金いたします。", "refund.s8.h2": "返金の時期と方法", "refund.s8.p1": "ご連絡をいただいた日から3営業日以内に、お支払いと同じ方法で返金します。実際に反映されるまで、さらに数日かかることがあります。当方の対応が遅れた場合は、法律で定められた遅延利息を加えます。", "refund.s9.h2": "お問い合わせ", "refund.title": "八字結 返金について", "report.brand": "八字結", "report.btn.copy": "リンクをコピー", "report.btn.retry": "もう一度作る", "report.btn.screen": "画面で読む", "report.confirm.refund": "返金を申し込みますか？返金が完了すると、結果は見られなくなります。", "report.copy.fail": "自動でコピーできませんでした。アドレス欄からコピーしてください。", "report.copy.ok": "リンクをコピーしました。メモなどに貼り付けておいてください。", "report.err.refund_fail": "返金の申し込みができませんでした。", "report.err.regen_birth_required": "正しい生年月日を入力してください。", "report.err.regen_fail": "作り直しの申し込みができませんでした。", "report.err.retry_fail": "うまくいきませんでした。しばらくしてから、もう一度お試しください。", "report.foot.disclaimer": "八字結・健康、法律、お金に関する決めごとは、必ず専門家にご相談ください。", "report.foot.lead": "\u003cb\u003eリンクをコピー\u003c/b\u003eして、このページのアドレスを保存しておいてください。同じリンクをメールでもお送りします。", "report.foot.lead_bold": "ご確認ください", "report.foot.retention": "リンクは、お支払いの日から\u003cb\u003e{retention_days}日間\u003c/b\u003eだけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。", "report.meta.contact": "お問い合わせ：{contact_email}", "report.paylabel.card": "カード", "report.paylabel.paypal": "PayPal", "report.refund.btn": "返金を申し込む", "report.refund.hint": "お支払いを取り消すと、このリンクも開けなくなります。", "report.refund.label": "返金", "report.refund.ready_hint": "結果が届かないときは、お問い合わせください。すぐに全額返金いたします。", "report.refund.reason_default": "気が変わった", "report.refund.reason_placeholder": "返金の理由（例：気が変わった）", "report.refund.summary": "返金を申し込む", "report.refund_closed.hint": "結果が作られていないときや、不具合、抜けがあるときは、上のメールでお知らせください。確認のうえ、全額返金いたします。", "report.refund_closed.label": "返金", "report.refund_closed.msg": "開いたあとの商品は、お客様のご都合による返金ができません。（不具合や抜けがある場合：{contact_email}）", "report.regen.btn": "直した内容で無料で作り直す", "report.regen.hint": "お届けの前や、お名前・生年月日・時刻の\u003cb\u003e入力まちがい\u003c/b\u003eのときは、\u003cb\u003e1回だけ無料\u003c/b\u003eで作り直します。別の方の鑑定は、新しくご注文ください。", "report.regen.label.day": "日", "report.regen.label.month": "月", "report.regen.label.time": "生まれた時刻", "report.regen.label.year": "年", "report.regen.left": "（あと{n}回）", "report.regen.summary": "生年月日をまちがえましたか？無料で作り直します {regenLeft}", "report.regen.unknown_time": "生まれた時刻がわかりません", "report.regen.used": "（使用済み）", "report.row.amount_label": "お支払い金額", "report.row.amount_value": "{amount_text}", "report.row.createdat_label": "ご注文の日時", "report.row.order_id_label": "注文番号", "report.row.paymethod_label": "お支払い方法", "report.status.cancelled.msg": "このご注文は取り消されました。新しくご注文ください。", "report.status.cancelled.title": "取り消されたご注文です", "report.status.failed.btn": "もう一度支払う", "report.status.failed.msg": "お支払いが完了しなかったため、結果は作られていません。もう一度お支払いください。", "report.status.failed.title": "お支払いができませんでした", "report.status.loading": "状態を確認しています", "report.status.pending.btn": "お支払い画面にもどる", "report.status.pending.msg": "お支払いが終わると、この画面に結果が自動で表示されます。", "report.status.pending.title": "お支払いを待っています", "report.status.pending_review.msg": "ただいま、一冊ずつ人の目で確認してからお送りしています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。", "report.status.pending_review.title": "ただいま一冊ずつ確認しています", "report.status.refunded.meta": "返金の日時 {refundedAt}", "report.status.refunded.msg": "返金を受け付けました。実際に反映されるまで、数日かかることがあります。返金したご注文のリンクは、もう開けません。", "report.status.refunded.title": "返金が完了しました", "report.status.retry_msg_fail": "もう一度試してもできないときは、お問い合わせください。すぐに全額返金いたします。", "report.status.screen_failed.title": "結果を作れませんでした", "report.status.screen_processing.msg": "ふつう15秒ほどで終わります。この画面は自動で更新されます。", "report.status.screen_processing.title": "結果を準備しています", "report.status.screen_ready.meta": "画面で読む商品・PDFなし", "report.status.screen_ready.msg": "下のボタンから開いてください。この商品にPDFはありません。リンクをコピーしておくと、期間のうちは何度でも読めます。", "report.status.screen_ready.title": "結果ができあがりました", "report.sub": "ご注文の確認・結果をもう一度見る", "report.title": "八字結・ご注文の確認", "report_404.1": "ご注文が見つかりません", "report_404.2": "リンクが正しいかご確認ください。お問い合わせ：{contact}", "report_404.title": "八字結・ページが見つかりません"};
+const $ = (id) => document.getElementById(id);
+const PAYLABEL = { card: T['report.paylabel.card'], paypal: T['report.paylabel.paypal'] };
+const fmt = (key, vals) => String(T[key] || '').replace(/\{([a-zA-Z0-9_]+)\}/g, (m, k) => (vals && k in vals && vals[k] != null) ? String(vals[k]) : m);
+const kst = (s) => { if (!s) return '-'; try { return new Date(s).toLocaleString(LOCALE, { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return s; } };
+let timer = null;
+
+function setTitle(text, cls, spin) {
+  const el = $('stTitle');
+  el.innerHTML = '';
+  if (spin) { const s = document.createElement('span'); s.className = 'spin'; el.appendChild(s); }
+  else { const d = document.createElement('span'); d.className = 'dot ' + (cls || ''); el.appendChild(d); }
+  el.appendChild(document.createTextNode(text));
+}
+
+function checkoutBtn(label) {
+  const a = document.createElement('a');
+  a.className = 'main gold'; a.href = '/checkout?lang=' + encodeURIComponent(LANG); a.textContent = label;
+  if (!$('goCheckout')) { a.id = 'goCheckout'; $('statusCard').appendChild(a); } else { $('goCheckout').hidden = false; $('goCheckout').textContent = label; }
+}
+
+async function copyLink() {
+  const url = state.reportUrl || location.origin + '/report/' + TOKEN;
+  let ok = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(url); ok = true; }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+  }
+  $('copyOk').textContent = ok ? T['report.copy.ok'] : T['report.copy.fail'];
+  setTimeout(() => { $('copyOk').textContent = ''; }, 4000);
+}
+
+function render() {
+  const o = state;
+  $('pname').textContent = o.productName;
+  $('paymethod').textContent = PAYLABEL[o.payMethod] || o.payMethod || '-';
+  $('createdat').textContent = kst(o.createdAt);
+  $('screenBtn').hidden = true;
+  $('copyBtn').hidden = true;
+  $('retryBtn').hidden = true;
+  $('errBox').hidden = true;
+  $('metaBox').textContent = '';
+  $('refundCard').hidden = !o.canRefund;
+  $('refundClosedCard').hidden = !(o.status === 'paid' && !o.canRefund);
+  $('regenCard').hidden = !(o.status === 'paid' && o.regenRemaining > 0);
+  $('regenLeft').textContent = o.regenRemaining > 0 ? fmt('report.regen.left', { n: o.regenRemaining }) : T['report.regen.used'];
+
+  if (o.status === 'pending') {
+    setTitle(T['report.status.pending.title'], '', false);
+    $('stMsg').textContent = T['report.status.pending.msg'];
+    if (CHECKOUT_UI) checkoutBtn(T['report.status.pending.btn']);
+    schedulePoll(4000);
+    return;
+  }
+  if ($('goCheckout')) $('goCheckout').hidden = true;
+
+  if (o.status === 'failed') {
+    setTitle(T['report.status.failed.title'], 'bad', false);
+    $('stMsg').textContent = T['report.status.failed.msg'];
+    if (CHECKOUT_UI) checkoutBtn(T['report.status.failed.btn']);
+    return;
+  }
+  if (o.status === 'cancelled') {
+    setTitle(T['report.status.cancelled.title'], '', false);
+    $('stMsg').textContent = T['report.status.cancelled.msg'];
+    return;
+  }
+  if (o.status === 'refunded') {
+    setTitle(T['report.status.refunded.title'], '', false);
+    $('stMsg').textContent = T['report.status.refunded.msg'];
+    $('metaBox').textContent = fmt('report.status.refunded.meta', { refundedAt: kst(o.refundedAt) });
+    return;
+  }
+
+  // pending_review: hide open buttons until checked (same rule as ko)
+  if (o.pendingReview) {
+    setTitle(T['report.status.pending_review.title'], '', false);
+    $('stMsg').textContent = T['report.status.pending_review.msg'];
+    $('metaBox').textContent = fmt('report.meta.contact', { contact_email: CONTACT });
+    return;
+  }
+
+  // paid — overseas: screen product only (no PDF)
+  if (o.screenStatus === 'ready') {
+    setTitle(T['report.status.screen_ready.title'], 'ok', false);
+    $('stMsg').textContent = T['report.status.screen_ready.msg'];
+    const s = $('screenBtn'); s.href = '/report/' + encodeURIComponent(TOKEN) + '/screen'; s.hidden = false;
+    $('copyBtn').hidden = false;
+    $('metaBox').textContent = T['report.status.screen_ready.meta'];
+    return;
+  }
+  if (o.screenStatus === 'failed') {
+    setTitle(T['report.status.screen_failed.title'], 'bad', false);
+    $('stMsg').textContent = T['report.status.retry_msg_fail'];
+    $('retryBtn').hidden = false;
+    $('metaBox').textContent = fmt('report.meta.contact', { contact_email: CONTACT });
+    return;
+  }
+  setTitle(T['report.status.screen_processing.title'], '', true);
+  $('stMsg').textContent = T['report.status.screen_processing.msg'];
+  $('metaBox').textContent = '';
+  schedulePoll(1500);
+}
+
+function schedulePoll(ms) {
+  clearTimeout(timer);
+  timer = setTimeout(poll, ms);
+}
+
+async function poll() {
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN), { cache: 'no-store' });
+    if (r.ok) { const j = await r.json(); if (j.order) { state = j.order; } }
+  } catch (e) { /* network hiccup → try again on the next poll */ }
+  render();
+}
+
+$('copyBtn').addEventListener('click', copyLink);
+
+$('retryBtn').addEventListener('click', async () => {
+  $('retryBtn').disabled = true;
+  let errMsg = '';
+  try {
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/retry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok) errMsg = T['report.err.retry_fail'];
+  } catch (e) { errMsg = T['report.err.retry_fail']; }
+  $('retryBtn').disabled = false;
+  render();
+  if (errMsg) { $('errBox').hidden = false; $('errBox').textContent = errMsg; }
+});
+
+$('refundBtn').addEventListener('click', async () => {
+  if (!confirm(T['report.confirm.refund'])) return;
+  $('refundBtn').disabled = true;
+  let errMsg = '';
+  try {
+    const reason = $('refundReason').value || T['report.refund.reason_default'];
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/refund', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ reason }) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok) errMsg = T['report.err.refund_fail'];
+  } catch (e) { errMsg = T['report.err.refund_fail']; }
+  $('refundBtn').disabled = false;
+  render();
+  if (errMsg) { $('errBox').hidden = false; $('errBox').textContent = errMsg; }
+});
+
+$('fixUnknown').addEventListener('change', () => { $('fixT').disabled = $('fixUnknown').checked; });
+$('regenBtn').addEventListener('click', async () => {
+  $('regenErr').hidden = true;
+  const y = $('fixY').value, m = $('fixM').value, d = $('fixD').value;
+  if (!y || !m || !d) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_birth_required']; return; }
+  $('regenBtn').disabled = true;
+  try {
+    const body = { reason: T['report.regen.btn'], corrected: { birth: { calendar: 'solar', y: Number(y), m: Number(m), d: Number(d), time: $('fixUnknown').checked ? null : ($('fixT').value || null), unknownTime: $('fixUnknown').checked } } };
+    const r = await fetch('/api/orders/' + encodeURIComponent(TOKEN) + '/regenerate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json();
+    if (j.order) state = j.order;
+    if (!r.ok) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_fail']; }
+  } catch (e) { $('regenErr').hidden = false; $('regenErr').textContent = T['report.err.regen_fail']; }
+  $('regenBtn').disabled = false;
+  render();
+});
+
+render();
+if (state.status === 'paid' && ['none', 'queued', 'processing'].includes(state.screenStatus)) schedulePoll(1500);
+</script>
+</body>
+</html>

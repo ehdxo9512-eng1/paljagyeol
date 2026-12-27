@@ -1,0 +1,10 @@
+<!doctype html><html lang="{{ LANG }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{% if INTL %}{{ mi18n(LANG, 'ny_screen.title', '') }}{% else %}2027 신년 결 · 팔자결{% endif %}</title>
+{# 2026-12-24 fix97 — [2026-12-27 overseas_server_v2: LANG(ko|ja|en)·INTL 은 screen.html 에서 넘어온다. ja/en: ny_screen.* 키, footer1 은 빈 문자열이면 <br>·빈 줄 자리 자체를 그리지 않는다. ko: 아래 글자 그대로(회귀 0)] fin4.zip newyear_screen.html. newyear_extract.js 가 준 CSS·HTML을 그대로 쓴다(홈 유료 결과와 같은 모습).
+   {{ HTML }}/{{ CSS }}는 index.html 이 계산한 화면(신뢰)이라 safe, {{ NAME }}은 손님이 적은 이름이라 자동 이스케이프. #}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=Noto+Sans+KR:wght@400;600;700;800&display=swap">{% if INTL %}<style>/* overseas_server_v2: ja/en line-break inside 390px (no .ny-wrap in extracted html) */
+.scr,.scr *{word-break:auto-phrase !important;overflow-wrap:anywhere}</style>{% endif %}
+<style>{{ CSS | safe }}
+html{background:#070b18}body{margin:0;padding:22px 14px 40px;background:#070b18;color:#f0e4dc;font-family:"Noto Sans KR",sans-serif}
+.scr{max-width:520px;margin:0 auto;word-break:keep-all}.scr h2,.scr h3,.scr p{word-break:keep-all;text-wrap:pretty}.scr-h{text-align:center;margin:0 0 16px}.scr-h b{display:block;font:700 22px/1.4 Hahmlet,serif;color:#f4cd88}.scr-h span{font-size:14px;color:#cbbfb4}
+.scr-f{margin:22px 0 0;text-align:center;font-size:12.5px;line-height:1.6;color:#a99d94;word-break:keep-all}</style></head>
+<body><main class="scr"><p class="scr-h"><b>{% if INTL %}{{ mi18n(LANG, 'ny_screen.h', '') }}{% else %}2027 신년 결{% endif %}</b><span>{{ NAME }}</span></p>{{ HTML | safe }}{% if INTL %}<p class="scr-f">{% set f1 = mi18n_ny_footer1(LANG) %}{% if f1 %}{{ f1 }}<br>{% endif %}{{ mi18n_fmt(LANG, 'ny_screen.footer2', '', retention_days=retention_days) }}</p>{% else %}<p class="scr-f">사주를 바탕으로 한 참고용 풀이예요. 풀이 글은 AI로 만들었어요.<br>이 화면은 받은 링크로 {{ retention_days }}일 동안 다시 볼 수 있어요.</p>{% endif %}</main></body></html>

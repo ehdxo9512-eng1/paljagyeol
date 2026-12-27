@@ -1,0 +1,54 @@
+{
+ "base": "overseas-server-v4-2026-12-27/out/checkout",
+ "out": "overseas-server-v5-2026-12-27/out/checkout",
+ "changed": {
+  "app.py": {
+   "v4": {
+    "md5": "4b3331fb25ea5f87e14bd296563c39af",
+    "bytes": 86457
+   },
+   "v5": {
+    "md5": "5da097c382bf53f878440c1d30f84cd4",
+    "bytes": 86717
+   },
+   "state": "modified"
+  },
+  "mail_i18n.py": {
+   "v4": {
+    "md5": "f2a2ae137a2e42f1a9d9430aa5761607",
+    "bytes": 8745
+   },
+   "v5": {
+    "md5": "53f663157b3944554998919f6d52b358",
+    "bytes": 9320
+   },
+   "state": "modified"
+  },
+  "templates/report.html": {
+   "v4": {
+    "md5": "99aa904af1adf280eac10692c0ce9385",
+    "bytes": 37327
+   },
+   "v5": {
+    "md5": "1b3fc18a99becd9c1d761ba674047e55",
+    "bytes": 37843
+   },
+   "state": "modified"
+  },
+  "templates/report_hold.html": {
+   "v4": {
+    "md5": "a8f2bd920e181c0a88b55ad6ffcd0ddc",
+    "bytes": 6155
+   },
+   "v5": {
+    "md5": "73fbeb67fa4b5ba88aa34cd9330cca6a",
+    "bytes": 7044
+   },
+   "state": "modified"
+  }
+ },
+ "removed": [],
+ "unchanged_count": 28,
+ "diff_lines": 171,
+ "diff_md5": "86de9c2721e7f0e2889dd5d6668713a3"
+}

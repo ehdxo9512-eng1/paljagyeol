@@ -1,0 +1,70 @@
+{
+ "ja_report": {
+  "text": "lt-3f9a1c7e5b2d4806",
+  "len": 19,
+  "vWidth": 122,
+  "vHeight": 24.6,
+  "lines": 1,
+  "lineWidths": [
+   122
+  ],
+  "fontSize": "12px",
+  "whiteSpace": "nowrap",
+  "wordBreak": "normal",
+  "rowWidth": 320,
+  "avail": 248,
+  "docScrollW": 390,
+  "docClientW": 390
+ },
+ "ja_report_oid27": {
+  "text": "pj-2ddff1a4927852b5973240be",
+  "len": 27,
+  "vWidth": 182,
+  "vHeight": 24.6,
+  "lines": 1,
+  "lineWidths": [
+   182
+  ],
+  "fontSize": "12px",
+  "whiteSpace": "nowrap",
+  "wordBreak": "normal",
+  "rowWidth": 320,
+  "avail": 248,
+  "docScrollW": 390,
+  "docClientW": 390
+ },
+ "en_report": {
+  "text": "lt-8c4d2e6f0a1b3579",
+  "len": 19,
+  "vWidth": 123,
+  "vHeight": 24.6,
+  "lines": 1,
+  "lineWidths": [
+   123
+  ],
+  "fontSize": "12px",
+  "whiteSpace": "nowrap",
+  "wordBreak": "normal",
+  "rowWidth": 320,
+  "avail": 211,
+  "docScrollW": 390,
+  "docClientW": 390
+ },
+ "en_report_oid27": {
+  "text": "pj-a3a7067a8c72e92b133f9601",
+  "len": 27,
+  "vWidth": 180,
+  "vHeight": 24.6,
+  "lines": 1,
+  "lineWidths": [
+   180
+  ],
+  "fontSize": "12px",
+  "whiteSpace": "nowrap",
+  "wordBreak": "normal",
+  "rowWidth": 320,
+  "avail": 211,
+  "docScrollW": 390,
+  "docClientW": 390
+ }
+}

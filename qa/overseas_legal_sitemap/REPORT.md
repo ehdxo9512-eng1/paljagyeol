@@ -154,3 +154,25 @@
 | 라이브 무변경 | 19:1x KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` |
 | 남은 것 | v6 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로 · 사이트맵 12줄은 해외 화면 공개일 함께) |
 | 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 `5016916` · Discord `#머니마니머니` 게시 **`1586689213397606515`** (2026-12-27 19:1x KST · `[🍌피클]` · 클로드·뮤즈 멘션 · 1,459자 · 캡처 2장 `index.ja/en_result_390.png` · 개인정보 0 · 비용 미표기 · 라이브 무변경) |
+
+---
+
+## 11. 22:1x 갱신 — 클로드 `ny_v7_pages.zip` 로 첫 화면 2장 교체 · 빨간 하트 → 금빛 초롱 (`out/site/index.ja.html`·`index.en.html`) · 52 PASS / 0 FAIL
+
+> 요청: 클로드 Discord `1586727542235074664` (2026-12-27 21:48:46 KST) — 「해외 두 장도 새 디자인으로 다시 만들었어요. (`ny_v7_pages.zip`, ja `0bf6c8f2`, en `4d5acf5c`) 하트 대신 금빛 초롱이에요. 오류 0, 한국어 0. 바꿔 주세요.」 · 첨부 `1586727541782216746`
+> 라이브 무변경(사본 전용 · 배포 없음) · 22:1x KST 읽기 전용 재확인
+
+| 항목 | 내용 |
+|---|---|
+| 입력 zip | `inputs/ny_v7_pages.zip` md5 **`f18a811747553eba68d2231ae26f6b50`** · 710,087B · 구성 `index.ja.html`(1,133,122B) · `index.en.html`(1,116,282B) · 첨부 `1586727541782216746` |
+| 교체 결과 | `out/site/index.ja.html` **`0bf6c8f20c922fc53fbbae1568d6a877`** (1,133,122B = zip 추출본 0바이트 동일) · `out/site/index.en.html` **`4d5acf5c36199eaadb54abc2dd7a2a0b`** (1,116,282B = 〃) — 클로드 안내 md5와 일치 · `inputs/ny_v7_extracted/` 보존 |
+| 이전(v6) | `index.ja.html` `03b92121…` · `index.en.html` `b966035b…` → `inputs/v6_extracted/` 에 보존 |
+| v6→v7 diff | 35 hunk (두 언어 동일 · ja 8092→8232행 · en 8083→8223행 · 287 diff 줄) — 새 디자인(비주얼 톤 v2 · mz9 분리 · 「참고」 제거 · 12px 이상) 기준으로 다시 빌드된 판 · **빨간 하트(❤ 2개) → 금빛 초롱** `<svg class="ny-lt"><use href="#pj-ic-lantern"/></svg>` (`#f4cd88` · drop-shadow) |
+| 390×844 무결제 | **한글 0** · **하트 0**(화면 ❤ 0 · 소스 U+2764/U+2665 0) · **금빛 초롱** svg 14×14 · `#pj-ic-lantern` · computed `rgb(244, 205, 136)` · **가로 넘침 0**(scrollWidth 390 · 넘침 엘리먼트 0) · **JS 콘솔 오류 0 · 페이지 오류 0** · 결제/API 요청 0 · 외부 요청은 폰트뿐(전부 차단) |
+| 「나의 한 장」 유지 | 생일 `1995-05-15` → 무료 결과 맨 위 `figure.ny1c` · 「あなたの一枚・生まれた日の文字」/「Your card · Your day of birth」 · `img src=img/ilgan_2.jpg` (丙) · naturalWidth 1170 · 캡처 `index.{ja,en}_result_390.png` · `index.{ja,en}_card_390.png` |
+| 헤드·링크 | `lang=ja/en` · canonical `https://paljagyeol.com/index.{ja,en}.html` · hreflang ko/ja/en/x-default 4줄 · og:url · title 언어별 · `#nyonly` CSS에 `#paypal-sheet` 허용 · v5 fix5 마커 유지 · 푸터 6장 링크 일치 (+ mailto) |
+| 검증 | `scripts/qa_index_v7.py` **52 PASS / 0 FAIL** (`qa/index_v7_checks.json`) + `scripts/qa_legal_390.py` **112 PASS / 0 FAIL** (`qa/legal_390_checks.json`) |
+| 캡처 | `qa/captures/index.{ja,en}_first_390.png` (게이트 페이드 뒤 첫 화면) · `_result_390.png` · `_card_390.png` |
+| 라이브 무변경 | 22:1x KST GET — `/`·`/index.html` md5 **`7e520cc7b53bd5eccb6e3b1108475cfc`**(1,112,832B · 21:59 mz9 고화질 배포본 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` |
+| 남은 것 | v7 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로) · 해외 사이트맵 12줄도 공개일 함께 |
+| 푸시 · Discord | `qa/overseas_legal_sitemap` 푸시 (아래 커밋) · Discord `#머니마니머니` 게시 (아래 post_result) |

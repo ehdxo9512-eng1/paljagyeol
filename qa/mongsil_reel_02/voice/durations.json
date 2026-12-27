@@ -1,0 +1,89 @@
+{
+  "voice": "ko-kr-assistant-5",
+  "atempo": 1.0,
+  "note": "atempo 1.0 원본 유지(속도 변형 0) · 48kHz/16-bit/stereo PCM wav 변환만",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bit_depth": 16,
+  "count": 7,
+  "total_s": 23.1,
+  "items": [
+    {
+      "id": "01",
+      "file": "01.wav",
+      "text": "2027년, 사람 사이가 풀리는 달이 있어요.",
+      "duration_s": 3.43,
+      "duration_exact_s": 3.43,
+      "bytes": 658638,
+      "md5": "7de06c45826100cd34d0f26f368557f6",
+      "mean_dbfs": -26.5,
+      "max_dbfs": -8.9
+    },
+    {
+      "id": "02",
+      "file": "02.wav",
+      "text": "마음 졸이느라 지치셨죠.",
+      "duration_s": 2.18,
+      "duration_exact_s": 2.18,
+      "bytes": 418638,
+      "md5": "42730f3c9cdaf5d9427886f9a53cf028",
+      "mean_dbfs": -20.4,
+      "max_dbfs": -5.4
+    },
+    {
+      "id": "03",
+      "file": "03.wav",
+      "text": "3월. 먼저 온 연락에 답해 보는 달이에요.",
+      "duration_s": 2.98,
+      "duration_exact_s": 2.98,
+      "bytes": 572238,
+      "md5": "a9bd3eb2ba816138480a1b2994274ecd",
+      "mean_dbfs": -25.6,
+      "max_dbfs": -6.7
+    },
+    {
+      "id": "04",
+      "file": "04.wav",
+      "text": "6월. 미뤄 둔 약속을 잡는 달이에요.",
+      "duration_s": 2.71,
+      "duration_exact_s": 2.71,
+      "bytes": 520398,
+      "md5": "a8cbdc14ea1a74078f2349f8ff3a3996",
+      "mean_dbfs": -21.0,
+      "max_dbfs": -5.2
+    },
+    {
+      "id": "05",
+      "file": "05.wav",
+      "text": "11월. 고마웠던 사람을 다시 만나는 달이에요.",
+      "duration_s": 3.77,
+      "duration_exact_s": 3.77,
+      "bytes": 723918,
+      "md5": "d0602ef8c7b93cdfc332a606d9c4a760",
+      "mean_dbfs": -20.2,
+      "max_dbfs": -5.1
+    },
+    {
+      "id": "06",
+      "file": "06.wav",
+      "text": "세 달 모두 2027년의 양과 손잡는 달이거든요.",
+      "duration_s": 3.48,
+      "duration_exact_s": 3.48,
+      "bytes": 668238,
+      "md5": "16898ab6a1617d44b6e2f741687f11ba",
+      "mean_dbfs": -21.3,
+      "max_dbfs": -4.9
+    },
+    {
+      "id": "07",
+      "file": "07.wav",
+      "text": "내 달은 태어난 날마다 달라요. 태어난 달을 댓글에 적어 주세요.",
+      "duration_s": 4.55,
+      "duration_exact_s": 4.55,
+      "bytes": 873678,
+      "md5": "56f85f41ebd7e8aa9c9b1a2e0473c758",
+      "mean_dbfs": -21.8,
+      "max_dbfs": -5.2
+    }
+  ]
+}

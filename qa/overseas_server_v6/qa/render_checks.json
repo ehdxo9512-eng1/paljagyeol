@@ -1,0 +1,349 @@
+{
+ "meta": {
+  "work": "/workspace/work/paljagyeol/overseas-server-v6-2026-12-27",
+  "retention_days": 30,
+  "virtual": true,
+  "payment_id_format": "lt- + 16 hex (19 chars) — latpeed.py 1682/1974",
+  "retention_base": "COALESCE(first_delivered_at, paid_at, created_at)"
+ },
+ "langs": {
+  "ja": {
+   "tokens": {
+    "report": "VRTJA20261227REPORT000001",
+    "hold_city": "VRTJA20261227HOLDCITY0001",
+    "hold_review": "VRTJA20261227HOLDREV00001",
+    "expired": "VRTJA20261227EXPIRED00001",
+    "delayed": "VRTJA20261227DELAYED00001"
+   },
+   "report_payment_id": "lt-3f9a1c7e5b2d4806",
+   "product_name": "2027年 新年の運勢",
+   "amount_text": "¥680",
+   "report_status": 200,
+   "report_bytes": 24221,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 2853,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 2867,
+   "hold_review_hangul": 0,
+   "expired_status": 410,
+   "expired_bytes": 1540,
+   "expired_hangul": 0,
+   "delayed_status": 200,
+   "delayed_bytes": 24221,
+   "delayed_hangul": 0,
+   "pdf_expired_status": 410,
+   "pdf_expired_bytes": 88,
+   "pdf_expired_hangul": 0,
+   "expired_p1_rendered": "ご注文のリンクは、お届けした日から30",
+   "expired_phrase_in_page": true,
+   "expired_phrase_in_pdf": true,
+   "foot_retention_rendered": "リンクは、お届けした日から<b>30日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。",
+   "foot_phrase_in_report": true,
+   "foot_phrase_in_delayed": true,
+   "old_wording_in_report": false,
+   "old_wording_in_expired": false,
+   "old_wording_in_pdf_expired": false,
+   "hold_city_notice": "ご入力の都市が一覧に見つからなかったため、確認しています。確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+   "hold_review_notice": "ただいま、一冊ずつ人の目で確認してからお送りしています。お支払いのあとすぐには開かず、確認が終わるとメールでお送りします。お送りする前なら、全額返金いたします。",
+   "hold_has_p1_key": false,
+   "biz_head": "事業者情報",
+   "biz_rows": [
+    [
+     "事業者名",
+     "八字結"
+    ],
+    [
+     "事業者登録番号",
+     "244-05-03811"
+    ]
+   ]
+  },
+  "en": {
+   "tokens": {
+    "report": "VRTEN20261227REPORT000001",
+    "hold_city": "VRTEN20261227HOLDCITY0001",
+    "hold_review": "VRTEN20261227HOLDREV00001",
+    "expired": "VRTEN20261227EXPIRED00001",
+    "delayed": "VRTEN20261227DELAYED00001"
+   },
+   "report_payment_id": "lt-8c4d2e6f0a1b3579",
+   "product_name": "2027 New Year reading",
+   "amount_text": "$4.99",
+   "report_status": 200,
+   "report_bytes": 28162,
+   "report_hangul": 0,
+   "hold_city_status": 200,
+   "hold_city_bytes": 3077,
+   "hold_city_hangul": 0,
+   "hold_review_status": 200,
+   "hold_review_bytes": 3095,
+   "hold_review_hangul": 0,
+   "expired_status": 410,
+   "expired_bytes": 1659,
+   "expired_hangul": 0,
+   "delayed_status": 200,
+   "delayed_bytes": 28162,
+   "delayed_hangul": 0,
+   "pdf_expired_status": 410,
+   "pdf_expired_bytes": 147,
+   "pdf_expired_hangul": 0,
+   "expired_p1_rendered": "Links stay open for 30",
+   "expired_phrase_in_page": true,
+   "expired_phrase_in_pdf": true,
+   "foot_retention_rendered": "This link stays open for <b>30 days</b> from the day we deliver your reading. After that, your details and your reading are deleted.",
+   "foot_phrase_in_report": true,
+   "foot_phrase_in_delayed": true,
+   "old_wording_in_report": false,
+   "old_wording_in_expired": false,
+   "old_wording_in_pdf_expired": false,
+   "hold_city_notice": "We could not find your city in our list, so we are checking it by hand. We will email you when it is ready. You can get a full refund any time before we send it.",
+   "hold_review_notice": "We check each reading by hand before sending it, so it does not open right after payment. We will email you when it is ready. You can get a full refund any time before we send it.",
+   "hold_has_p1_key": false,
+   "biz_head": "Business information",
+   "biz_rows": [
+    [
+     "Business name",
+     "Paljagyeol"
+    ],
+    [
+     "Business registration no.",
+     "244-05-03811"
+    ]
+   ]
+  }
+ },
+ "ko": {
+  "compare": {
+   "report::order": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20734,
+    "v6_bytes": 20739,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::expired": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 1715,
+    "v6_bytes": 1720,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::refunded": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20728,
+    "v6_bytes": 20733,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::pending": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20659,
+    "v6_bytes": 20664,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::failed": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20703,
+    "v6_bytes": 20708,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::cancelled": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20684,
+    "v6_bytes": 20689,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::hold_review": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 2948,
+    "v6_bytes": 2948,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "report::hold_city": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 2940,
+    "v6_bytes": 2940,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "report::screen_failed": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20678,
+    "v6_bytes": 20683,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "report::review_flag": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 2948,
+    "v6_bytes": 2948,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "report::opened": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 20758,
+    "v6_bytes": 20763,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "api_order": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 1457,
+    "v6_bytes": 1457,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "api_expired": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 172,
+    "v6_bytes": 172,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "api_screen_expired": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 99,
+    "v6_bytes": 99,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "api_screen_refunded": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 106,
+    "v6_bytes": 106,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "api_lookup_expired": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 143,
+    "v6_bytes": 143,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "404": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 993,
+    "v6_bytes": 993,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "404_handler": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 993,
+    "v6_bytes": 993,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "refund_ko": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 4048,
+    "v6_bytes": 4048,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   },
+   "screen::order": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 22823,
+    "v6_bytes": 22823,
+    "old_count_v5": 1,
+    "new_count_v6": 0,
+    "old_count_v6": 1
+   },
+   "expired_screen::expired": {
+    "same": false,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 1715,
+    "v6_bytes": 1720,
+    "old_count_v5": 1,
+    "new_count_v6": 1,
+    "old_count_v6": 0
+   },
+   "refunded_screen::refunded": {
+    "same": true,
+    "same_after_phrase_reverse": true,
+    "v5_bytes": 94,
+    "v6_bytes": 94,
+    "old_count_v5": 0,
+    "new_count_v6": 0,
+    "old_count_v6": 0
+   }
+  },
+  "total": 22,
+  "report_total": 11,
+  "identical_after_reverse": true,
+  "changed_keys": [
+   "report::order",
+   "report::expired",
+   "report::refunded",
+   "report::pending",
+   "report::failed",
+   "report::cancelled",
+   "report::screen_failed",
+   "report::opened",
+   "expired_screen::expired"
+  ],
+  "phrase_only_changed": [
+   "expired_screen::expired",
+   "report::cancelled",
+   "report::expired",
+   "report::failed",
+   "report::opened",
+   "report::order",
+   "report::pending",
+   "report::refunded",
+   "report::screen_failed"
+  ],
+  "old_left_v6": [
+   "screen::order"
+  ],
+  "new_phrase_total_v6": 9,
+  "new_phrase_total_v5": 10
+ }
+}

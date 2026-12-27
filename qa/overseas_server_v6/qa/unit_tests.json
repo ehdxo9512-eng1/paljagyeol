@@ -1,0 +1,592 @@
+{
+ "passed": 117,
+ "failed": 0,
+ "total": 117,
+ "results": [
+  {
+   "name": "A1 report_hold_ja_en.json = 첨부 그대로(md5 a28e0472… · 12,650B · 76키×ja/en)",
+   "ok": true,
+   "detail": "a28e0472f39effcdc4542e7b0f170b48"
+  },
+  {
+   "name": "A2 mail_refund_ja_en.json = 첨부 그대로(md5 ad63a11e… · 9,958B · 59키×ja/en)",
+   "ok": true,
+   "detail": "ad63a11ee315654e968e3621bd240c55"
+  },
+  {
+   "name": "A3 겹침 0 · 합친 사전 135키/언어 · korean_leaks [] (ja/en)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A4 「お届けした日から」/「from the day we deliver」 통일 — expired.p1 · report.foot.retention 4곳",
+   "ok": true,
+   "detail": "('ご注文のリンクは、お届けした日から{retention_days}日間だけ開きます。', 'Links stay open for {retention_days} days from the day we deliver your reading.', 'リンクは、お届けした日から<b>{retention_days}日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。', 'This link stays open for <b>{retention_days} days</b> from the day we deliver your reading. After that, your details and your reading are deleted.')"
+  },
+  {
+   "name": "A5 옛 문구 0 — 「お支払いの日から」·「day of payment」 잔존 없음(합친 135키 × 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A5b 메일 본문 「今日から」/「from today」 4키는 그대로(발송 당일 메일에 오는 글 — 처음 받은 날 = 오늘 이라 어긋나지 않음 · 클로드 미변경)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A6[ja] v5→v6 키 차이 = report_hold: 제거 hold.p1 · 변경 report.foot.retention · mail_refund: 변경 expired.p1 (그 외 0)",
+   "ok": true,
+   "detail": "(['hold.p1'], [], ['report.foot.retention'], [], [], ['expired.p1'])"
+  },
+  {
+   "name": "A6[en] v5→v6 키 차이 = report_hold: 제거 hold.p1 · 변경 report.foot.retention · mail_refund: 변경 expired.p1 (그 외 0)",
+   "ok": true,
+   "detail": "(['hold.p1'], [], ['report.foot.retention'], [], [], ['expired.p1'])"
+  },
+  {
+   "name": "A7 자리표시자 {retention_days} 유지 · hold.p1 키 제거(두 언어) · 보관일수 외 자리표시자 변화 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1[ja] refund_business_rows 6행 · no_hangul = 2행 · 모든 값 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B2[ja] no_hangul = (事業者名/Business name, 事業者登録番号/Business registration no.)",
+   "ok": true,
+   "detail": "[('事業者名', '八字結'), ('事業者登録番号', '244-05-03811')]"
+  },
+  {
+   "name": "B1[en] refund_business_rows 6행 · no_hangul = 2행 · 모든 값 한글 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B2[en] no_hangul = (事業者名/Business name, 事業者登録番号/Business registration no.)",
+   "ok": true,
+   "detail": "[('Business name', 'Paljagyeol'), ('Business registration no.', '244-05-03811')]"
+  },
+  {
+   "name": "B3 ko → [] · t(ko, ...) default 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[ja] 도시 보류 200 · lang=ja · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[ja] notice = hold.notice.city_hold · 문의 mailto · hold.p1 없음(제거 유지)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[ja] 「보내기 전 전액 환불」 문구 1회만(notice 안)",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "C4[ja] 메타 = 상품 · 금액(¥680) · 주문번호(19자 lt-) · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5[ja] 하단 사업자 정보 = 환불 화면 이름표 그대로(사업자정보 + 2행)",
+   "ok": true,
+   "detail": "('事業者情報', [('事業者名', '八字結'), ('事業者登録番号', '244-05-03811')])"
+  },
+  {
+   "name": "C6[ja] 한글 값 4행(대표자·주소·통신판매업·호스팅)은 빠짐(한글 0 기준)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C7[ja] 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C8[ja] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · p1 없음 · 한글 0 · 전액환불 1회",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C9[ja] 두 보류 notice 가 서로 바뀌지 않음(city≠review) · 사업자 정보 양쪽 다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C1[en] 도시 보류 200 · lang=en · title/brand/h1 = JSON 키",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C2[en] notice = hold.notice.city_hold · 문의 mailto · hold.p1 없음(제거 유지)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3[en] 「보내기 전 전액 환불」 문구 1회만(notice 안)",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "C4[en] 메타 = 상품 · 금액($4.99) · 주문번호(19자 lt-) · 홈 버튼 · 한글 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5[en] 하단 사업자 정보 = 환불 화면 이름표 그대로(사업자정보 + 2행)",
+   "ok": true,
+   "detail": "('Business information', [('Business name', 'Paljagyeol'), ('Business registration no.', '244-05-03811')])"
+  },
+  {
+   "name": "C6[en] 한글 값 4행(대표자·주소·통신판매업·호스팅)은 빠짐(한글 0 기준)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C7[en] 산세리프 스택 + Google Fonts link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C8[en] 한 권씩 확인 중 보류 200 · notice = hold.notice.pending_review · p1 없음 · 한글 0 · 전액환불 1회",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C9[en] 두 보류 notice 가 서로 바뀌지 않음(city≠review) · 사업자 정보 양쪽 다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[ja] 200 · lang=ja · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[ja] 주문 카드 = 라벨 4개 · 금액 ¥680 · 주문번호(19자 lt-) · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[ja] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[ja] retention 30일 문구 = 새 번역 그대로 · 「お届けした日から」/「from the day we deliver」 · 옛 문구 0",
+   "ok": true,
+   "detail": "リンクは、お届けした日から<b>30日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。"
+  },
+  {
+   "name": "D5[ja] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[ja] PDF 버튼·다운로드·링크 다시 찾기 미노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[ja] 한글 0 · 참고용/参考用 0 · ¥680 있음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[ja] JS 사전 T 내장(135키) · lang/locale 상수 · 状態を確認しています",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[ja] regenLeft 자리표시자 안 남음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D10[ja] v5 유지: .main font-family:inherit · .v.oid 12px nowrap · #errBox report.err.* · render() 뒤 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1[en] 200 · lang=en · title/brand/sub = JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2[en] 주문 카드 = 라벨 4개 · 금액 $4.99 · 주문번호(19자 lt-) · 상품명",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3[en] 정적 버튼·환불·재생성·하단 고지 = JSON 키 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4[en] retention 30일 문구 = 새 번역 그대로 · 「お届けした日から」/「from the day we deliver」 · 옛 문구 0",
+   "ok": true,
+   "detail": "This link stays open for <b>30 days</b> from the day we deliver your reading. After that, your details and your reading are deleted."
+  },
+  {
+   "name": "D5[en] 결제수단 라벨 = card + PayPal (카카오페이·토스페이 없음)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6[en] PDF 버튼·다운로드·링크 다시 찾기 미노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D7[en] 한글 0 · 참고용/参考用 0 · $4.99 있음",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "D8[en] JS 사전 T 내장(135키) · lang/locale 상수 · Checking your order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D9[en] regenLeft 자리표시자 안 남음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D10[en] v5 유지: .main font-family:inherit · .v.oid 12px nowrap · #errBox report.err.* · render() 뒤 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D11 report.html ja/en 분기 = v5 와 0줄 차이(해외 화면 무변경 — 번역 JSON 으로만 문구 변경)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D12 report.html KO 분기 = 딱 1줄(결제일로부터 → 처음 받은 날부터) · 줄 수 동일 · 그 외 0",
+   "ok": true,
+   "detail": "[(112, '    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> ', '    {% if retention_days > 0 %}다시 열어 보는 링크는 처음 받은 날부터 <b>{{ retention_days }}일</')]"
+  },
+  {
+   "name": "D13 report_expired.html ja/en 분기 = v5 와 0줄 차이(expired.p1 문구는 JSON 으로 바뀜)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D14 report_expired.html KO 분기 = 딱 1줄(결제일로부터 → 처음 받은 날부터) · 줄 수 동일 · 그 외 0",
+   "ok": true,
+   "detail": "[(21, '  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>', '  <p>이 주문의 다시 보기 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>')]"
+  },
+  {
+   "name": "D15 report_hold.html = v5 와 0바이트 동일(무변경) · screen.html 도 0바이트 동일(범위 밖 — 결제일로부터 문구 잔존 기록)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E1 KO 렌더 22종(v5 base 대조) — 문구 되돌리면 22/22 0바이트 동일 · 바뀐 키 = report.html 8 + report_expired 1",
+   "ok": true,
+   "detail": "{'compare': {'report::order': {'same': False, 'same_after_phrase_reverse': True, 'v5_bytes': 20734, 'v6_bytes': 20739, 'old_count_v5': 1, 'new_count_v6': 1, 'old_count_v6': 0}, 'report::expired': {'same': False, 'same_after_phrase_reverse': True, 'v5_bytes': 1715, 'v6_bytes': 1720, 'old_count_v5': 1, 'new_count_v6': 1, 'old_count_v6': 0}, 'report::refunded': {'same': False, 'same_after_phrase_reve"
+  },
+  {
+   "name": "E2 v5 → v6 바뀐 파일 = 딱 9개(나머지 23개 0바이트 동일 · 제거 0)",
+   "ok": true,
+   "detail": "(['app.py', 'db.py', 'delivery.py', 'i18n/mail_refund_ja_en.json', 'i18n/report_hold_ja_en.json', 'library_api.py', 'maintenance.py', 'templates/report.html', 'templates/report_expired.html'], 23)"
+  },
+  {
+   "name": "E3 app.is_expired = db.retention_base_iso (first_delivered_at → paid_at → created_at) · 옛 paid_at 기준 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E4 db: SCHEMA·_MIGRATE_COLUMNS 에 first_delivered_at · RETENTION_BASE_SQL = COALESCE(first_delivered_at, paid_at, created_at) · list_purgeable 이 그 SQL 사용",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E5 db.complete_email = first_delivered_at=COALESCE(first_delivered_at, ?) — 최초 1회만 기록(재발송 불변)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 delivery._expired · library_api._order_open_state = db.retention_base_iso (같은 기준)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E7 maintenance.purge_expired_orders = db.list_purgeable(cutoff) 그대로 · 같은 기준 주석 · 다른 파기 조회 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E8 결제 SLA(paid_at 기준)는 그대로 — list_sla_exceeded · list_delay_exceeded · app over_sla 는 COALESCE(paid_at, created_at)/paid_at 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E9 mock backdate 도 first_delivered_at 을 같이 돌린다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E10 public_order 키 변화 0 (KO 렌더 bytes 영향 없음) — public_order 에 firstDeliveredAt 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[ja] report · hold_city · hold_review · expired · delayed · pdf_expired 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0, 0, 0)"
+  },
+  {
+   "name": "G2[ja] 금액 ¥680 · report/delayed 200 · expired 410 · pdf_expired 410 · 주문번호 19자 lt-",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[ja] 렌더 문구: report/delayed foot = 「お届けした日から」/「from the day we deliver」 · expired/PDF 만료도 동일 · 옛 문구 0",
+   "ok": true,
+   "detail": "('リンクは、お届けした日から<b>30日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。', 'ご注文のリンクは、お届けした日から30日間だけ開きます。')"
+  },
+  {
+   "name": "G4[ja] hold notice = JSON 값 그대로 · 사업자 정보 2행 · hold.p1 키 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G5[ja] 지연 발송(결제 40일 전 · 처음 받은 때 10일 전) = 200 재열람(만료 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G1[en] report · hold_city · hold_review · expired · delayed · pdf_expired 한글 0",
+   "ok": true,
+   "detail": "(0, 0, 0, 0, 0)"
+  },
+  {
+   "name": "G2[en] 금액 $4.99 · report/delayed 200 · expired 410 · pdf_expired 410 · 주문번호 19자 lt-",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G3[en] 렌더 문구: report/delayed foot = 「お届けした日から」/「from the day we deliver」 · expired/PDF 만료도 동일 · 옛 문구 0",
+   "ok": true,
+   "detail": "('This link stays open for <b>30 days</b> from the day we deliver your reading. After that, your details and your reading are deleted.', 'Links stay open for 30 days from the day we deliver your reading.')"
+  },
+  {
+   "name": "G4[en] hold notice = JSON 값 그대로 · 사업자 정보 2행 · hold.p1 키 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "G5[en] 지연 발송(결제 40일 전 · 처음 받은 때 10일 전) = 200 재열람(만료 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N0a v5 스키마 기존 DB 마이그레이션 — first_delivered_at 컬럼 자동 추가 · 기존 행·값 보존 · 새 컬럼 NULL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N0b init_db 두 번 호출 멱등(오류 0) · 테스트 DB 복귀 후에도 컬럼 존재 · 기존(v5) 데이터는 first_delivered_at NULL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1a [①] 결제 2일 전 주문 · 발송 전 first_delivered_at NULL · 만료 아님(paid 2일)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1b [①] 발송 성공 → first_delivered_at = 지금(메일 나간 시각) 기록 · email_sent_at 과 같음 · paid_at(2일 전)과 다름",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, '2026-12-27T07:45:09+00:00', '2026-12-27T07:45:09+00:00', '2026-12-25T07:45:09+00:00')"
+  },
+  {
+   "name": "N1c [①] 결제 32일 전 · 발송일(29일 22시간 전) 기준 30일 전 → 만료 아님 (paid_at 만 보면 만료일 것)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1d [①] 재열람 /report/<token> 200 · /api/orders/<token> 200 (410 아님)",
+   "ok": true,
+   "detail": "(200, 200)"
+  },
+  {
+   "name": "N1e [①] 파기 대상 조회(list_purgeable)에 없음 · maintenance.purge_expired_orders(NOW) 가 파기하지 않음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1f [①] 발송 30일+1분 경과 → 만료 True · /report 410 · 파기 대상에 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1g [①] maintenance 파기 실행 → tokens 포함 · purged_at 기록 · birth_json {} · /report 410",
+   "ok": true,
+   "detail": "('2026-12-27T07:45:09+00:00', 'retention_expired')"
+  },
+  {
+   "name": "N1h [①] 발송 29일 23시간 59분 경과 = 아직 만료 아님 · 발송 30일 0분 정확히 = 만료(>=)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2a [②] 첫 발송 → first_delivered_at 기록 · email_attempts 1",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, 1)"
+  },
+  {
+   "name": "N2b [②] 재발송 #1 — 실제로 다시 나감(email_attempts 2 · email_sent_at 갱신 · sink +1)",
+   "ok": true,
+   "detail": "({'sent': True, 'provider': 'sink'}, 2, 1)"
+  },
+  {
+   "name": "N2c [②] 재발송해도 first_delivered_at = 처음 값 그대로 · 만료일(first+30일) 불변",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2d [②] 재발송 #2 + 재열람(GET report·screen) 후에도 first_delivered_at 불변 · email_attempts 3",
+   "ok": true,
+   "detail": "('2026-11-28T07:45:09+00:00', '2026-11-28T07:45:09+00:00')"
+  },
+  {
+   "name": "N2e [②] 재발송 후 만료 판정도 처음 받은 때 기준 — 지금은 아님(29일)·NOW+2일엔 만료(31일) (재발송 시각으로 늘어났다면 False)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2f [②] 재발송해도 지금 파기 대상 아님(list_purgeable 미포함)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3[V6-N3-OLD-31D-00001] 폴백(first=False · paid=True · created=2026-11-26T07:45:09+00:00) → 만료 True · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "N3[V6-N3-OLD-29D-00001] 폴백(first=False · paid=True · created=2026-11-28T07:45:09+00:00) → 만료 False · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "N3[V6-N3-CREATED-31-001] 폴백(first=False · paid=False · created=2026-11-26T07:45:09+00:00) → 만료 True · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "N3[V6-N3-CREATED-29-001] 폴백(first=False · paid=False · created=2026-11-28T07:45:09+00:00) → 만료 False · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "N3[V6-N3-FIRST-WIN-001] 폴백(first=True · paid=True · created=2026-11-17T07:45:09+00:00) → 만료 False · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': False, 'app': False, 'deliv': False, 'lib_reason': None, 'openable': True, 'purge': False}"
+  },
+  {
+   "name": "N3[V6-N3-FIRST-OLD-001] 폴백(first=True · paid=True · created=2026-12-22T07:45:09+00:00) → 만료 True · 앱·배달·보관함·파기 모두 같은 판정",
+   "ok": true,
+   "detail": "{'want': True, 'app': True, 'deliv': True, 'lib_reason': 'expired', 'openable': False, 'purge': True}"
+  },
+  {
+   "name": "N3a [③] 옛 주문(first NULL · paid 31일) = 만료 · /report 410 · paid 29일 = 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3b [③] paid_at 도 없으면 created_at 폴백 (created 31일 → 만료 · 29일 → 아님)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3c [③] first_delivered_at 이 있으면 paid_at 보다 우선 (paid 40일·처음 5일 → 아님 / paid 5일·처음 31일 → 만료)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N4 [③+파기] purge_expired_orders(NOW) — 만료(paid31·created31·first31)만 실제 파기 · paid 40일이라도 처음 5일은 보존(200)",
+   "ok": true,
+   "detail": "['V6-N3-CREATED-31-001', 'V6-N3-FIRST-OLD-001', 'V6-N3-OLD-31D-00001']"
+  },
+  {
+   "name": "N5 mock backdate(daysAgo 10) → first_delivered_at·paid_at 함께 10일 전으로 이동(만료 테스트 호환)",
+   "ok": true,
+   "detail": "(200, 0.0, 0.0)"
+  },
+  {
+   "name": "N6a 발송 실패(not_configured) → first_delivered_at NULL 유지 · email_status not_configured",
+   "ok": true,
+   "detail": "({'sent': False, 'reason': 'not_configured'}, 'not_configured', None)"
+  },
+  {
+   "name": "N6b 키 등록 뒤 재발송 성공 → 그때가 first_delivered_at(처음 받은 때) · email_sent_at 과 같음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H1 바뀐 9파일 md5·크기 기록 · DIFF_vs_v5.patch 존재 · 제거 0 · 동일 23",
+   "ok": true,
+   "detail": "['app.py', 'db.py', 'delivery.py', 'i18n/mail_refund_ja_en.json', 'i18n/report_hold_ja_en.json', 'library_api.py', 'maintenance.py', 'templates/report.html', 'templates/report_expired.html']"
+  },
+  {
+   "name": "H2[app.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[db.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[delivery.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[i18n/mail_refund_ja_en.json] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[i18n/report_hold_ja_en.json] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[library_api.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[maintenance.py] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H2[templates/report_expired.html] 패치 사본 = out 사본과 0바이트 동일",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "H3 inputs_meta = 새 첨부 2파일 md5·sha256·Discord 메시지 id 1586648328089632869",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

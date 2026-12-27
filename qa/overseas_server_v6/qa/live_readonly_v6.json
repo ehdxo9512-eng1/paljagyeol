@@ -1,0 +1,28 @@
+{
+ "server_date": "2026-12-27 16:46:11 KST",
+ "live_grep_first_delivered_at": "",
+ "live_app_is_expired_base_line": "207:    base = _dt(o.get(\"paid_at\")) or _dt(o.get(\"created_at\"))\n324:        \"paidAt\": o[\"paid_at\"],\n353:        paid_at = _dt(o.get(\"paid_at\")) or _dt(o.get(\"created_at\"))\n354:        if paid_at:\n355:            age_h = (datetime.now(timezone.utc) - paid_at).total_seconds() / 3600.0",
+ "live_db_list_purgeable_line": "639:            \"AND COALESCE(paid_at, created_at) <= ? ORDER BY id\", (cutoff_iso,),\n676:            \"AND COALESCE(paid_at, created_at) <= ? \"\n697:            \"AND delay_alerted_at IS NULL AND COALESCE(paid_at, created_at) <= ? \"",
+ "live_env_retention": "REPORT_RETENTION_DAYS=30\nMAINTENANCE_INTERVAL_SECONDS=3600",
+ "live_files_md5": "39418ff98272871d1be7f9305e7d488a  /opt/paljagyeol/checkout-server/checkout/app.py\nb3d9b8020f55f9be84c1907a31e73a25  /opt/paljagyeol/checkout-server/checkout/db.py\ne2bef0ba3ae7c1e1e363657f6b2fb21b  /opt/paljagyeol/checkout-server/checkout/delivery.py\nba5fe64de5bddcce46afe01728e29d27  /opt/paljagyeol/checkout-server/checkout/library_api.py\n5f664836ea2d2ddce35251de52a44aa0  /opt/paljagyeol/checkout-server/checkout/maintenance.py\nde32cf2820ef693a24ecc43877c3cc1b  /opt/paljagyeol/checkout-server/checkout/templates/report.html\na49e925f000c16bf99dad235d31d93e9  /opt/paljagyeol/checkout-server/checkout/templates/report_expired.html",
+ "live_db_candidates": "/var/lib/paljagyeol/data/checkout.db\n/var/lib/paljagyeol/checkout.db",
+ "live_db_aggregate": {
+  "db": "/var/lib/paljagyeol/data/checkout.db",
+  "orders": 9,
+  "has_first_delivered_at": false,
+  "has_email_sent_at": true,
+  "email_sent_not_null": 9,
+  "email_status_sent": 9,
+  "paid_at_not_null": 9,
+  "purged": 0,
+  "first_paid_at": "2026-12-23T07:04:50+00:00",
+  "last_paid_at": "2026-12-27T00:36:33+00:00",
+  "max_email_sent_at": "2026-12-27T00:36:48+00:00",
+  "first_delivered_at_like_cols": [
+   "deliverable_type"
+  ],
+  "email_sent_minus_paid_sec_min": 6.000007688999176,
+  "max": 24.999985098838806,
+  "first_purge_est_kst": "2027-01-22 16:04 KST (first paid_at 2026-12-23T07:04:50Z + 30일)"
+ }
+}

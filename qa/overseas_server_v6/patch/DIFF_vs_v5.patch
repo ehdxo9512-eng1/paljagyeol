@@ -1,0 +1,246 @@
+--- a/checkout/app.py
++++ b/checkout/app.py
+@@ -246,13 +246,18 @@
+ 
+ 
+ def is_expired(o: dict, now: datetime = None) -> bool:
+-    """보관 기간 만료 또는 파기됨 → 410 대상."""
++    """보관 기간 만료 또는 파기됨 → 410 대상.
++
++    2026-12-27 overseas_server_v6 — 30일 기준 = 처음 받은 때(first_delivered_at, 메일이 처음 나간 시각).
++    옛 주문·메일 없는 주문은 first_delivered_at 이 NULL → paid_at → created_at 로 폴백(db.retention_base_iso).
++    db.list_purgeable(파기 대상)도 같은 COALESCE(first_delivered_at, paid_at, created_at) 를 쓴다.
++    """
+     if o.get("purged_at"):
+         return True
+     days = config.report_retention_days()
+     if days <= 0:
+         return False
+-    base = _dt(o.get("paid_at")) or _dt(o.get("created_at"))
++    base = _dt(db.retention_base_iso(o))
+     if not base:
+         return False
+     now = now or datetime.now(timezone.utc)
+@@ -1313,6 +1318,8 @@
+         fields = {"created_at": shift(order["created_at"])}
+         if order.get("paid_at"):
+             fields["paid_at"] = shift(order["paid_at"])
++        if order.get("first_delivered_at"):   # 2026-12-27 overseas_server_v6 — 30일 기준 시각도 같이 돌린다
++            fields["first_delivered_at"] = shift(order["first_delivered_at"])
+         db.update_order(token, **fields)
+         db.add_event(token, "mock_backdated", {"daysAgo": float(body.get("daysAgo") or 0), "hoursAgo": float(body.get("hoursAgo") or 0)})
+         return jsonify({"ok": True, "order": public_order(db.get_by_token(token))})
+--- a/checkout/db.py
++++ b/checkout/db.py
+@@ -74,6 +74,7 @@
+     email_attempts INTEGER NOT NULL DEFAULT 0,
+     email_error TEXT,
+     email_sent_at TEXT,
++    first_delivered_at TEXT,                        -- 풀이가 준비되어 메일이 처음 나간 시각 = 30일 보관 기준(2026-12-27 overseas_server_v6 · 재발송·재열람 시 갱신 금지)
+     email_provider_id TEXT,
+     created_at TEXT NOT NULL,
+     updated_at TEXT NOT NULL,
+@@ -204,6 +205,7 @@
+         "email_attempts": "INTEGER NOT NULL DEFAULT 0",
+         "email_error": "TEXT",
+         "email_sent_at": "TEXT",
++        "first_delivered_at": "TEXT",     # 2026-12-27 overseas_server_v6 — 30일 기준 = 처음 받은 때(메일 최초 발송)
+         "email_provider_id": "TEXT",
+     },
+ }
+@@ -585,15 +587,20 @@
+ 
+ 
+ def complete_email(token: str, attempt: int, provider: str = "", provider_id=None) -> bool:
++    """메일 발송 성공 기록. 2026-12-27 overseas_server_v6 — first_delivered_at 은 COALESCE 로 **최초 1회만** 기록한다.
++
++    재발송으로 complete_email 이 다시 불려도 이미 값이 있으면 그대로 둔다(30일 기준·만료일 불변).
++    """
+     with _LOCK:
+         c = _conn()
+         try:
+             now = now_iso()
+             cur = c.execute(
+                 "UPDATE orders SET email_status='sent', email_error=NULL, email_sent_at=?,"
++                " first_delivered_at=COALESCE(first_delivered_at, ?),"
+                 " email_provider_id=?, updated_at=? WHERE order_token=? AND email_status='sending'"
+                 " AND email_attempts=?",
+-                (now, (str(provider_id)[:200] if provider_id else None), now, token, attempt),
++                (now, now, (str(provider_id)[:200] if provider_id else None), now, token, attempt),
+             )
+             c.commit()
+             return cur.rowcount == 1
+@@ -634,15 +641,33 @@
+ 
+ 
+ # ---------------------------------------------------------------------------
++# 30일 보관 기준 시각 — 2026-12-27 overseas_server_v6
++#   처음 받은 때(메일 최초 발송 first_delivered_at) → 없으면 결제 시각(paid_at) → 주문 생성(created_at)
++#   app.py is_expired · delivery.py _expired · library_api.py _order_open_state 와
++#   아래 list_purgeable SQL 이 모두 같은 순서를 쓴다.
++# ---------------------------------------------------------------------------
++RETENTION_BASE_SQL = "COALESCE(first_delivered_at, paid_at, created_at)"
++
++
++def retention_base_iso(order: dict):
++    """30일 보관 기준 시각(ISO 문자열 또는 None) — first_delivered_at → paid_at → created_at."""
++    o = order or {}
++    return o.get("first_delivered_at") or o.get("paid_at") or o.get("created_at")
++
++
++# ---------------------------------------------------------------------------
+ # 정리(만료 파기) · 24시간 SLA 대상 조회
+ # ---------------------------------------------------------------------------
+ def list_purgeable(cutoff_iso: str):
+-    """보관 기간이 지났고 아직 파기하지 않은 주문(상태 무관 — 입력값이 남은 주문 모두)."""
++    """보관 기간이 지났고 아직 파기하지 않은 주문(상태 무관 — 입력값이 남은 주문 모두).
++
++    2026-12-27 overseas_server_v6 — 30일 기준 = COALESCE(first_delivered_at, paid_at, created_at).
++    """
+     c = _conn()
+     try:
+         rows = c.execute(
+             "SELECT * FROM orders WHERE purged_at IS NULL "
+-            "AND COALESCE(paid_at, created_at) <= ? ORDER BY id", (cutoff_iso,),
++            f"AND {RETENTION_BASE_SQL} <= ? ORDER BY id", (cutoff_iso,),
+         ).fetchall()
+         return [dict(r) for r in rows]
+     finally:
+--- a/checkout/delivery.py
++++ b/checkout/delivery.py
+@@ -40,11 +40,15 @@
+ 
+ 
+ def _expired(order: dict) -> bool:
++    """2026-12-27 overseas_server_v6 — app.is_expired 와 같은 30일 기준(db.retention_base_iso).
++
++    first_delivered_at(처음 받은 때) → paid_at → created_at.
++    """
+     days = config.report_retention_days()
+     if days <= 0:
+         return False
+     try:
+-        base = datetime.fromisoformat(order.get("paid_at") or order.get("created_at"))
++        base = datetime.fromisoformat(db.retention_base_iso(order))
+     except Exception:
+         return False
+     if base.tzinfo is None:
+--- a/checkout/i18n/mail_refund_ja_en.json
++++ b/checkout/i18n/mail_refund_ja_en.json
+@@ -20,7 +20,7 @@
+   "email.product_name.newyear_990": "2027年 新年の運勢",
+   "expired.title": "八字結・保管期間が終了しました",
+   "expired.h1": "保管期間が終了しました",
+-  "expired.p1": "ご注文のリンクは、お支払いの日から{retention_days}日間だけ開きます。",
++  "expired.p1": "ご注文のリンクは、お届けした日から{retention_days}日間だけ開きます。",
+   "expired.p1b": "期間が終わると、生年月日などのご入力内容と画面のデータをすみやかに削除します。",
+   "expired.contact": "お問い合わせ：{contact_email}",
+   "expired.btn.order": "新しく注文する",
+@@ -81,7 +81,7 @@
+   "email.product_name.newyear_990": "2027 New Year reading",
+   "expired.title": "Paljagyeol | This link has expired",
+   "expired.h1": "This reading has been deleted",
+-  "expired.p1": "Links stay open for {retention_days} days from the day of payment.",
++  "expired.p1": "Links stay open for {retention_days} days from the day we deliver your reading.",
+   "expired.p1b": "After that, we promptly delete your birth details and the reading itself.",
+   "expired.contact": "Questions? {contact_email}",
+   "expired.btn.order": "Start a new order",
+--- a/checkout/i18n/report_hold_ja_en.json
++++ b/checkout/i18n/report_hold_ja_en.json
+@@ -3,7 +3,6 @@
+   "hold.title": "八字結・一冊ずつ確認しています",
+   "hold.brand": "八字結",
+   "hold.h1": "ただいま一冊ずつ確認しています",
+-  "hold.p1": "確認が終わりしだい、ご入力のメールアドレスにお送りします。お送りする前なら、全額返金できます。",
+   "hold.contact": "お問い合わせ：{contact_email}",
+   "hold.meta.product": "ご注文の商品：{order.productName}",
+   "hold.meta.amount": "お支払い金額：{amount_text}",
+@@ -43,7 +42,7 @@
+   "report.regen.btn": "直した内容で無料で作り直す",
+   "report.foot.lead_bold": "ご確認ください",
+   "report.foot.lead": "<b>リンクをコピー</b>して、このページのアドレスを保存しておいてください。同じリンクをメールでもお送りします。",
+-  "report.foot.retention": "リンクは、お支払いの日から<b>{retention_days}日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。",
++  "report.foot.retention": "リンクは、お届けした日から<b>{retention_days}日間</b>だけ開きます。期間が過ぎると、ご入力内容と結果は削除されます。",
+   "report.foot.disclaimer": "八字結・健康、法律、お金に関する決めごとは、必ず専門家にご相談ください。",
+   "report.paylabel.card": "カード",
+   "report.paylabel.paypal": "PayPal",
+@@ -82,7 +81,6 @@
+   "hold.title": "Paljagyeol: checking your order",
+   "hold.brand": "Paljagyeol",
+   "hold.h1": "We are checking your order by hand",
+-  "hold.p1": "We will email it to you as soon as the check is done. You can get a full refund any time before we send it.",
+   "hold.contact": "Questions? {contact_email}",
+   "hold.meta.product": "Item: {order.productName}",
+   "hold.meta.amount": "Amount: {amount_text}",
+@@ -122,7 +120,7 @@
+   "report.regen.btn": "Remake it for free with the right details",
+   "report.foot.lead_bold": "Before you go",
+   "report.foot.lead": "Use <b>Copy link</b> to save the address of this page. We also email you the same link.",
+-  "report.foot.retention": "This link stays open for <b>{retention_days} days</b> from the day of payment. After that, your details and your reading are deleted.",
++  "report.foot.retention": "This link stays open for <b>{retention_days} days</b> from the day we deliver your reading. After that, your details and your reading are deleted.",
+   "report.foot.disclaimer": "Paljagyeol. For decisions about health, law or money, please consult a qualified professional.",
+   "report.paylabel.card": "Card",
+   "report.paylabel.paypal": "PayPal",
+--- a/checkout/library_api.py
++++ b/checkout/library_api.py
+@@ -166,13 +166,16 @@
+ 
+ 
+ def _order_open_state(order):
+-    """(openable, reason, openPath, pdfPath) — 기존 is_expired 와 같은 기준(30일·파기)."""
++    """(openable, reason, openPath, pdfPath) — 기존 is_expired 와 같은 기준(30일·파기).
++
++    2026-12-27 overseas_server_v6 — 기준 시각 = db.retention_base_iso(first_delivered_at → paid_at → created_at).
++    """
+     if order is None:
+         return False, "expired", None, None
+     if order.get("purged_at"):
+         return False, "expired", None, None
+     days = config.report_retention_days()
+-    base = _dt(order.get("paid_at")) or _dt(order.get("created_at"))
++    base = _dt(db.retention_base_iso(order))
+     if days > 0 and base and (datetime.now(timezone.utc) - base) >= timedelta(days=days):
+         return False, "expired", None, None
+     token = order["order_token"]
+--- a/checkout/maintenance.py
++++ b/checkout/maintenance.py
+@@ -2,6 +2,8 @@
+ """주기 정리 루틴 (만료 파기 · 1시간 초과 지연 알림 · 24시간 자동환불 · 일일 스냅샷 백업).
+ 
+ - REPORT_RETENTION_DAYS(기본 30일)가 지난 주문은 링크 410 + 저장된 입력값·PDF 파일을 실제 삭제.
++  2026-12-27 overseas_server_v6 — 30일 기준은 **처음 받은 때(first_delivered_at · 메일 최초 발송)** → 없으면 paid_at → created_at.
++  파기 대상 조회(db.list_purgeable)가 app.is_expired 와 같은 COALESCE(first_delivered_at, paid_at, created_at) 를 쓴다.
+ - 결제 후 ALERT_DELAY_HOURS(기본 1시간)가 지나도 전달되지 않은 주문(생성 중/미발송)은
+   운영자 알림 delivery_delay_1h 1회(delay_alerted_at).
+ - 결제 후 REFUND_SLA_HOURS(기본 24시간)가 지나도 결과물이 failed 인 주문:
+@@ -61,6 +63,8 @@
+         return {"retentionDays": 0, "purged": 0, "pdfFilesDeleted": 0, "tokens": []}
+     now = now or datetime.now(timezone.utc)
+     cutoff = _iso(now - timedelta(days=days))
++    # 2026-12-27 overseas_server_v6 — 파기 대상도 같은 30일 기준: db.list_purgeable 이
++    #   COALESCE(first_delivered_at, paid_at, created_at) <= cutoff 로 고른다(처음 받은 때 → 결제 → 생성).
+     rows = db.list_purgeable(cutoff)
+     purged, pdf_deleted, tokens = 0, 0, []
+     for o in rows:
+--- a/checkout/templates/report.html
++++ b/checkout/templates/report.html
+@@ -418,7 +418,7 @@
+ 
+   <div class="foot">
+     <b style="color:var(--gold2)">잠깐!</b> 결제 완료 화면에서 <b>링크 복사</b>로 이 주소를 꼭 저장해 두세요. 이메일로도 같은 링크를 보내 드려요.<br>
+-    {% if retention_days > 0 %}다시 열어 보는 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>
++    {% if retention_days > 0 %}다시 열어 보는 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요. 기간이 지나면 입력값과 PDF가 삭제돼요.{% else %}재열람 보관: 주문이 유지되는 동안 무기한.{% endif %}<br>
+     PDF로 내려받아 저장하면 기간 제한 없이 소장할 수 있어요. (990원·2,990원 화면 상품은 화면으로만 보여 드리고 PDF는 없어요.)<br>
+     {% if checkout_ui %}링크를 잃어버렸다면 주문번호·생년월일·결제수단 3가지로 <a href="/checkout#find" style="color:var(--gold2)">다시 찾기</a>를 이용해 주세요.<br>{% endif %}
+     팔자결 · 건강·법·돈 결정은 전문가와 상의해 주세요.
+--- a/checkout/templates/report_expired.html
++++ b/checkout/templates/report_expired.html
+@@ -44,7 +44,7 @@
+ <div class="wrap">
+   <div class="brand">팔자결</div>
+   <h1>보관 기간이 지나 삭제되었어요</h1>
+-  <p>이 주문의 다시 보기 링크는 결제일로부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>
++  <p>이 주문의 다시 보기 링크는 처음 받은 날부터 <b>{{ retention_days }}일</b> 동안만 열려요.<br>
+      기간이 끝나면 입력값(생년월일·질문 등)과 PDF·화면 데이터를 지체 없이 삭제합니다.</p>
+   <p>PDF로 내려받아 저장하셨다면 그 파일은 기간 제한 없이 소장하실 수 있어요.</p>
+   <p style="font-size:13.5px">문의: <a href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}" style="color:#f4d58a">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p>

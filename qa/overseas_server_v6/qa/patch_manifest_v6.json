@@ -1,0 +1,109 @@
+{
+ "base": "overseas-server-v5-2026-12-27/out/checkout",
+ "out": "overseas-server-v6-2026-12-27/out/checkout",
+ "changed": {
+  "app.py": {
+   "v5": {
+    "md5": "5da097c382bf53f878440c1d30f84cd4",
+    "bytes": 86717
+   },
+   "v6": {
+    "md5": "d2585c6ae25af9b18cf14f1dafd8ccf5",
+    "bytes": 87266
+   },
+   "state": "modified"
+  },
+  "db.py": {
+   "v5": {
+    "md5": "5e61b638d76d59b7ad6c4b651e077394",
+    "bytes": 39006
+   },
+   "v6": {
+    "md5": "73cdde1b2c01eb938fb4960f56307d61",
+    "bytes": 40631
+   },
+   "state": "modified"
+  },
+  "delivery.py": {
+   "v5": {
+    "md5": "84c445f3caf127659fc288f982de1a78",
+    "bytes": 15630
+   },
+   "v6": {
+    "md5": "91fb5f15426bec187c8b7a9f1b0ee7bf",
+    "bytes": 15794
+   },
+   "state": "modified"
+  },
+  "i18n/mail_refund_ja_en.json": {
+   "v5": {
+    "md5": "e4f7f2569a706372316d318a127f0ed2",
+    "bytes": 9945
+   },
+   "v6": {
+    "md5": "ad63a11ee315654e968e3621bd240c55",
+    "bytes": 9958
+   },
+   "state": "modified"
+  },
+  "i18n/report_hold_ja_en.json": {
+   "v5": {
+    "md5": "58a3a3d708887b0c828d2b902455db71",
+    "bytes": 12919
+   },
+   "v6": {
+    "md5": "a28e0472f39effcdc4542e7b0f170b48",
+    "bytes": 12650
+   },
+   "state": "modified"
+  },
+  "library_api.py": {
+   "v5": {
+    "md5": "ba5fe64de5bddcce46afe01728e29d27",
+    "bytes": 26558
+   },
+   "v6": {
+    "md5": "f9b0c13c1e2a48533baaac2145361cb5",
+    "bytes": 26664
+   },
+   "state": "modified"
+  },
+  "maintenance.py": {
+   "v5": {
+    "md5": "5f664836ea2d2ddce35251de52a44aa0",
+    "bytes": 15271
+   },
+   "v6": {
+    "md5": "36d2becf9b054e1adc710cc108b0e410",
+    "bytes": 15784
+   },
+   "state": "modified"
+  },
+  "templates/report.html": {
+   "v5": {
+    "md5": "1b3fc18a99becd9c1d761ba674047e55",
+    "bytes": 37843
+   },
+   "v6": {
+    "md5": "48740fa850d26d3eaada5b101cb9c011",
+    "bytes": 37848
+   },
+   "state": "modified"
+  },
+  "templates/report_expired.html": {
+   "v5": {
+    "md5": "44444e8a0377262c7f37b59ab2428ab4",
+    "bytes": 3695
+   },
+   "v6": {
+    "md5": "2ff09b8018505689017eae1fcce91f49",
+    "bytes": 3700
+   },
+   "state": "modified"
+  }
+ },
+ "removed": [],
+ "unchanged_count": 23,
+ "diff_lines": 246,
+ "diff_md5": "c2363a189a10013343948a04664547a3"
+}

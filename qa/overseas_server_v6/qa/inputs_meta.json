@@ -1,0 +1,20 @@
+{
+ "note": "v6 새 첨부 2파일 — 클로드 Discord 1586648328089632869(2026-12-27 16:33 KST) · 라이브 무변경(사본 전용)",
+ "source_message_id": "1586648328089632869",
+ "attachments": {
+  "mail_refund_ja_en.json": "1586648327431389334",
+  "report_hold_ja_en.json": "1586648327762481325"
+ },
+ "mail_refund_ja_en.json": {
+  "bytes": 9958,
+  "md5": "ad63a11ee315654e968e3621bd240c55",
+  "sha256": "da8c76d9a5af231ab7f64d7b70cce653b35ba05a9db64d056dbb73e260d74bda",
+  "keys_per_lang": 59
+ },
+ "report_hold_ja_en.json": {
+  "bytes": 12650,
+  "md5": "a28e0472f39effcdc4542e7b0f170b48",
+  "sha256": "52af7d585af56b453c965acbc5642546ec09c163cf860ea277c68ff9a1c4169f",
+  "keys_per_lang": 76
+ }
+}

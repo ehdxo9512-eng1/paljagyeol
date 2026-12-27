@@ -1,0 +1,28 @@
+--- /workspace/work/paljagyeol/v5-quick-pick-2026-12-27/inputs/index_v4_answer_first.html	2026-12-27 18:09:05.656380534 +0900
++++ /workspace/work/paljagyeol/v5-quick-pick-2026-12-27/inputs/index_v5_quick_pick.html	2026-12-27 18:08:48.928379828 +0900
+@@ -3657,7 +3657,7 @@
+    showEr("");
+    syncExtras();
+    try{scrollTo(0,0)}catch(err){}
+-   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}
++   if(n===2&&!matchMedia("(pointer:coarse)").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}
+   };
+   window.__hqBack=()=>{if(hstep===2){setStep(1);return true}return false};
+   const xn8=document.createElement("p");xn8.id="xwn";xn8.setAttribute("role","status");xn8.setAttribute("aria-live","polite");xw.insertAdjacentElement("afterend",xn8);
+@@ -3682,6 +3682,7 @@
+    showEr("");
+    if(G==="baby"&&on&&o.k==="preg"){const wk=m("xwk");if(wk)setTimeout(()=>{try{wk.focus()}catch(err){}},120)}
+    upd();
++   if(on&&o.k!=="etc")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);
+   };
+   const hn=m("hnext1");if(hn)hn.onclick=()=>{
+    if(je.s&&je.stk==="etc"){const vv=((m("xetc")&&m("xetc").value)||"").trim();if(!vv){showEr("지금 상황을 한 줄로 적어 주세요.");try{m("xetc").focus()}catch(err){}return}}
+@@ -3690,7 +3691,7 @@
+   const bindXq=()=>{if(!xq)return;Array.from(xq.querySelectorAll("button")).forEach(b=>b.onclick=()=>{
+    xw.value=b.dataset.c||"";
+    for(const c of xq.querySelectorAll("button"))c.setAttribute("aria-pressed",c===b);
+-   xw.classList.add("etc-on");sync();try{xw.focus()}catch(err){}
++   xw.classList.add("etc-on");sync();if(!matchMedia("(pointer:coarse)").matches){try{xw.focus()}catch(err){}}
+   });};
+   const drawChips=(lab)=>{if(!xq)return;xq.innerHTML=chipsByTopic(G,lab||"").map(c=>`<button type="button" data-c="${v(c)}">${v(c)}</button>`).join("");bindXq();};
+   drawChips(je.s&&je.stk?((T.st.find(z=>z.k===je.stk)||{}).t||""):"");

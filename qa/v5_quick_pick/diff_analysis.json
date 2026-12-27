@@ -1,0 +1,258 @@
+{
+ "files": {
+  "v4_answer_first": {
+   "md5": "504b80be1e83bfd0d189ce311ee71b6e",
+   "size": 1100050,
+   "source": "기존 v4 합격본 (work/paljagyeol/v4-answer-first-2026-12-27/inputs/index_v4_answer_first.html)"
+  },
+  "v5_quick_pick": {
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6",
+   "size": 1100225,
+   "source": "Discord 1586665626376863896 첨부 index_v5_quick_pick.html (attachment 1586665625592397954)"
+  },
+  "fix5_py": {
+   "md5": "b2e79a1917ef5c6503c7ccf2e24e2719",
+   "size": 730,
+   "source": "Discord 1586665626376863896 첨부 fix5.py (attachment 1586665625915494420)"
+  },
+  "rerun_fix5_on_v4": {
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6",
+   "size": 1100225
+  }
+ },
+ "md5_expected_v5": "c3c5607f9d6560d09bbc4926cd2477b6",
+ "md5_expected_v4": "504b80be1e83bfd0d189ce311ee71b6e",
+ "v5_md5_match": true,
+ "v4_md5_match": true,
+ "rerun_fix5_reproduces_v5_bytes": true,
+ "size_delta_bytes": 175,
+ "v4_lines": 8108,
+ "v5_lines": 8109,
+ "hunk_count": 3,
+ "hunks_raw": [
+  {
+   "old_start": 3657,
+   "old_len": 7,
+   "new_start": 3657,
+   "new_len": 7,
+   "removed": 1,
+   "added": 1,
+   "old_first100": "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}",
+   "new_first100": "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:tr"
+  },
+  {
+   "old_start": 3682,
+   "old_len": 6,
+   "new_start": 3682,
+   "new_len": 7,
+   "removed": 0,
+   "added": 1,
+   "old_first100": "",
+   "new_first100": "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+  },
+  {
+   "old_start": 3690,
+   "old_len": 7,
+   "new_start": 3691,
+   "new_len": 7,
+   "removed": 1,
+   "added": 1,
+   "old_first100": "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}",
+   "new_first100": "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catc"
+  }
+ ],
+ "context": {
+  "v4_3660_v5_3660": {
+   "v4_prev": "   try{scrollTo(0,0)}catch(err){}",
+   "v4_line": "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}",
+   "v5_line": "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}",
+   "v5_next": "  };"
+  },
+  "v4_None_v5_3685": {
+   "v4_prev": null,
+   "v4_line": null,
+   "v5_line": "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);",
+   "v5_next": "  };"
+  },
+  "v4_3693_v5_3694": {
+   "v4_prev": "   for(const c of xq.querySelectorAll(\"button\"))c.setAttribute(\"aria-pressed\",c===b);",
+   "v4_line": "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}",
+   "v5_line": "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}",
+   "v5_next": "  });};"
+  }
+ },
+ "changes": [
+  {
+   "kind": "replace",
+   "class": "① 2단계 자동 포커스: coarse pointer(모바일)에서는 안 잡음",
+   "old_snippet": "",
+   "new_snippet": "&&!matchMedia(\"(pointer:coarse)\").matches",
+   "old_chars": 0,
+   "new_chars": 41,
+   "old_line_no": 3660,
+   "new_line_no": 3660
+  },
+  {
+   "kind": "add_lines",
+   "class": "② 상태 탭(기타 제외) → 260ms 뒤 자동 2단계 이동",
+   "old_snippet": "(added line)",
+   "new_snippet": "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);",
+   "old_chars": 0,
+   "new_chars": 88,
+   "old_line_no": null,
+   "new_line_no": 3685
+  },
+  {
+   "kind": "replace",
+   "class": "③ 고민 예시 클릭 시 포커스: coarse pointer(모바일)에서는 안 잡음",
+   "old_snippet": "try{xw.focus()}catch(err){",
+   "new_snippet": "if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}",
+   "old_chars": 26,
+   "new_chars": 71,
+   "old_line_no": 3693,
+   "new_line_no": 3694
+  }
+ ],
+ "unclassified_count": 0,
+ "sensitive_checks": {
+  "latpeed_urls_identical": true,
+  "latpeed_urls": [
+   "https://www.latpeed.com/products/3yJN5",
+   "https://www.latpeed.com/products/edFxr",
+   "https://www.latpeed.com/products/gm68X",
+   "https://www.latpeed.com/products/nmmWR"
+  ],
+  "latpeed_url_occurrences_v4_v5": [
+   4,
+   4
+  ],
+  "prU_identical": true,
+  "prU": "prU=[\"https://www.latpeed.com/products/nmmWR\",\"https://www.latpeed.com/products/gm68X\",\"https://www.latpeed.com/products/3yJN5\"]",
+  "draft_mentions_v4_v5": [
+   5,
+   5
+  ],
+  "draft_param_regex_identical": true,
+  "pjDraftJoin_identical": true,
+  "pjDraftJoin_md5": "2525ff58477f7c4e2e0cbb37a3decd00",
+  "payGo_identical": true,
+  "nypay_style_identical": true,
+  "nypay_style_md5": "5fef187a2a8857ed65b647419c7983e1",
+  "ny_token_counts_v4_v5": [
+   243,
+   243
+  ],
+  "nyBuy_identical": true,
+  "reviews_markers_identical": true,
+  "evjs_block_identical": true,
+  "evjs_md5": "c9335a5ed085dbc0edead5342ad33163",
+  "price_string_counts_v4_v5": {
+   "9,900": [
+    20,
+    20
+   ],
+   "990원": [
+    31,
+    31
+   ],
+   "9,900원": [
+    15,
+    15
+   ],
+   "2,990": [
+    10,
+    10
+   ],
+   "19,800": [
+    19,
+    19
+   ],
+   "1,990": [
+    0,
+    0
+   ]
+  },
+  "price_counts_identical": true,
+  "price_regex_identical": true,
+  "privacy_string_counts_v4_v5": {
+   "개인정보": [
+    8,
+    8
+   ],
+   "privacy.html": [
+    7,
+    7
+   ],
+   "이용약관": [
+    6,
+    6
+   ],
+   "terms.html": [
+    5,
+    5
+   ],
+   "생년월일": [
+    29,
+    29
+   ],
+   "동의": [
+    9,
+    9
+   ]
+  },
+  "privacy_counts_identical": true,
+  "external_url_sets_identical": true,
+  "external_urls_added": [],
+  "external_urls_removed": [],
+  "count_<script src=": [
+   2,
+   2
+  ],
+  "count_<link rel=\"stylesheet\"": [
+   4,
+   4
+  ],
+  "script_src_sets_identical": true,
+  "link_href_sets_identical": true,
+  "style_tag_counts_v4_v5": [
+   19,
+   19
+  ],
+  "ids_added": [],
+  "ids_removed": [],
+  "new_code_scan": {
+   "http://": 0,
+   "https://": 0,
+   "fetch(": 0,
+   "XMLHttpRequest": 0,
+   "sendBeacon": 0,
+   "navigator.": 0,
+   "document.cookie": 0,
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "/ev": 0,
+   "draft": 0,
+   "eval(": 0,
+   "new Function": 0,
+   "@import": 0,
+   "url(": 0,
+   "latpeed": 0,
+   "location.": 0,
+   "window.open": 0
+  },
+  "new_code_chars": [
+   [
+    0,
+    0,
+    26
+   ],
+   [
+    41,
+    88,
+    71
+   ]
+  ]
+ },
+ "all_sensitive_unchanged": true,
+ "unintended_changes": 0
+}

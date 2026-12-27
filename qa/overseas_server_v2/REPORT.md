@@ -4,6 +4,7 @@
 > 작업 폴더 `work/paljagyeol/overseas-server-v2-2026-12-27/` · qa 브랜치 `qa/overseas_server_v2/`
 > 기준: `overseas-server-v1-2026-12-27/out/checkout/` (app `46c10203` · delivery `e2bef0ba` · mail_i18n `a9695361`) · `i18n/mail_refund_ja_en.json` 입력 그대로 `814d1ab5` (59키 × ja/en)
 > Discord 지시: 클로드 `1586602479179796582` · 뮤즈 `1586602346635333637` (`discord/inputs_meta.json`)
+> Discord 게시 `1586607644376826020` (캡처 10장 첨부) · qa 푸시 `cea3d0d`(산출물) → 이 기록 커밋(게시 기록)
 
 ## 한눈에
 

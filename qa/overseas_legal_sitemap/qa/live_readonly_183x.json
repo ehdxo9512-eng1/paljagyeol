@@ -1,0 +1,59 @@
+{
+ "checked_at_kst": "2026-12-27T18:42:34+09:00",
+ "probe": {
+  "/": {
+   "status": 200,
+   "bytes": 1100225,
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6",
+   "len_hdr": null
+  },
+  "/index.html": {
+   "status": 200,
+   "bytes": 1100225,
+   "md5": "c3c5607f9d6560d09bbc4926cd2477b6",
+   "len_hdr": null
+  },
+  "/index.ja.html": {
+   "status": 404,
+   "bytes": 146,
+   "md5": null,
+   "len_hdr": "146"
+  },
+  "/index.en.html": {
+   "status": 404,
+   "bytes": 146,
+   "md5": null,
+   "len_hdr": "146"
+  },
+  "/sitemap.xml": {
+   "status": 200,
+   "bytes": 322,
+   "md5": "43360f450ddef1bebaf72cd05c265000",
+   "len_hdr": "322"
+  },
+  "/terms.html": {
+   "status": 200,
+   "bytes": 5474,
+   "md5": "a86cccbb963ea138f912062e2dce1b4f",
+   "len_hdr": null
+  },
+  "/refund.html": {
+   "status": 200,
+   "bytes": 4048,
+   "md5": "5f0f7d4505448c41ac5f59ac9dc3957b",
+   "len_hdr": null
+  },
+  "/privacy.html": {
+   "status": 200,
+   "bytes": 9294,
+   "md5": "df0ccbc42b931fd8b3636056cab4dc75",
+   "len_hdr": null
+  },
+  "/terms.ja.html": {
+   "status": 404,
+   "bytes": 146,
+   "md5": null,
+   "len_hdr": "146"
+  }
+ }
+}

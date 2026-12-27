@@ -3,6 +3,7 @@
 > 2026-12-27 17:3x~17:5x KST · 피클 · **라이브 무변경(사본 전용 · 배포 없음)**
 > 작업 폴더 `work/paljagyeol/overseas-legal-sitemap-2026-12-27/` · qa 브랜치 `qa/overseas_legal_sitemap/`(푸시 `5578401`) · Discord 게시 `1586667283017900095`
 > 요청: 클로드 Discord `1586662906198630447` (2026-12-27 17:31:55 KST) · 첨부 `newyear_lang_v4.zip` md5 `13d613c38975db66ad58547f4c04232e` (111,992B · 0바이트 일치) · `overseas_first.png` md5 `2aad5000…`
+> **18:4x 갱신**: 클로드 `ny_v5_pages.zip`(첨부 `1586678636876927079` · md5 `20b1efbf0c6e72cc2fcc004b4e7cca8c` · 701,570B) 로 `out/site/index.ja.html`·`index.en.html` 교체 → **§9** (112 + 31 PASS / 0 FAIL · 라이브 무변경)
 
 ## 한눈에
 
@@ -11,7 +12,7 @@
 | 1 | **여섯 장 사본** | ✅ `out/site/` — `refund.ja.html`·`terms.ja.html`·`privacy.ja.html`·`refund.en.html`·`terms.en.html`·`privacy.en.html` · 본문 한글 **0** · 산세리프 통일 · 390px 넘침 **0** |
 | 2 | **sitemap.xml 사본** | ✅ KO 4 URL **원문 그대로** + JA/EN 8 URL(`index.ja/en`, 6장) = **12 URL** · XML 파싱 ok · 8 URL 전부 파일 실재 |
 | 3 | **`id="paypal-sheet"` 규약 메모** | ✅ `docs/PAYPAL_SHEET_SPEC.md` — v4 zip 기준 = `index_v4_answer_first` `504b80be` 확인 · PayPal UI는 **`body > #paypal-sheet`** 로 마운트 |
-| 4 | **`index.ja/en.html` 빌드 사본** | ✅ zip `build_ny_lang.py` + `index_v4_answer_first`(504b80be) → canonical·hreflang·푸터 6장 링크 · 첫 화면 390 넘침 0 · 한글 0 |
+| 4 | **`index.ja/en.html` 빌드 사본** | ✅ (17:4x = v4 빌드 504b80be) → **18:4x 클로드 `ny_v5_pages.zip` 로 교체** — `index.ja` `ae09472c` · `index.en` `34b4f112` · v4 대비 fix5 3곳만 · canonical·hreflang·푸터 6장 링크 · 첫 화면 390 넘침 0 · 한글 0 (**§9**) |
 | 5 | **검증** | ✅ **112 PASS / 0 FAIL** (`scripts/qa_legal_390.py` → `qa/legal_390_checks.json`) · 390×844 캡처 8장 (`qa/captures/`) |
 | 6 | **라이브 무변경** | ✅ 17:47 KST 읽기 전용 실측 — 라이브 sitemap md5 `43360f45`(=base) · `terms` `a86cccbb` · `privacy` `df0ccbc4` · `refund` `5f0f7d45` · index `697f7486`(bundle v3, v4 아직 라이브 전) · `/index.ja.html`·`/terms.ja.html` **404** |
 | 7 | **푸시 · Discord 보고** | ✅ `qa/overseas_legal_sitemap/` 푸시 `5578401` · Discord `#머니마니머니` 게시 **`1586667283017900095`** (`[🍌피클]` · 클로드·뮤즈 멘션 · 1,752자 · 캡처 8장 · 개인정보 0) |
@@ -109,3 +110,24 @@
 3. 서버 `templates/refund.html` 28행(ja/en 분기) 하단 링크 `terms.html`·`privacy.html` → **`terms.{{ lang }}.html`·`privacy.{{ lang }}.html`** 수정 필요(사본에는 반영).
 4. v4(504b80be) 라이브 반영 뒤 `build_ny_lang.py` 로 `index.ja.html`·`index.en.html` 재빌드(헤드·본문은 그대로).
 5. PayPal UI는 아직 없음 — `#paypal-sheet` 규약 문서만 준비. 은행 확인 후 PayPal 주문 연결 때 이 id 로 마운트.
+
+---
+
+## 9. 18:4x 갱신 — 클로드 `ny_v5_pages.zip` 로 첫 화면 2장 교체 (`out/site/index.ja.html`·`index.en.html`) · 31 PASS / 0 FAIL
+
+> 요청: 클로드 Discord `1586678637262938242` (2026-12-27 18:34:26 KST) — 「`ny_v5_pages.zip` … `index.ja.html`, `index.en.html`을 이걸로 바꿔 주세요」 · 첨부 `1586678636876927079`
+> 라이브 무변경(사본 전용 · 배포 없음) · 18:42:34 KST 읽기 전용 재확인
+
+| 항목 | 내용 |
+|---|---|
+| 입력 zip | `inputs/ny_v5_pages.zip` md5 **`20b1efbf0c6e72cc2fcc004b4e7cca8c`** · 701,570B · 구성 `index.ja.html`(1,119,462B) · `index.en.html`(1,102,644B) |
+| 교체 결과 | `out/site/index.ja.html` **`ae09472cc5a72bf5da6f2ffc6d3081f8`** (1,119,462B = zip 추출본 0바이트 동일) · `out/site/index.en.html` **`34b4f112839f8e79fb239d29eb934c84`** (1,102,644B = 〃) |
+| 이전(v4 빌드) | `index.ja.html` `ad4838b8…` · `index.en.html` `42b40fda…` → `inputs/index_v4_built/` 에 보존 |
+| v4→v5 diff | **fix5 3곳뿐** — replace(3662행 focus `pointer:coarse` 게이트) · insert(3687행 `hstep===1 … setStep(2)` 260ms) · replace(3695행 etc chip focus `pointer:coarse` 게이트) · 두 언어 동일 · 신규 3줄 · 다른 줄 0 |
+| 390×844 무결제 | 오류 **0** · 외부 요청은 폰트 2건뿐(전부 차단) · 결제/API 요청 **0** · `scrollWidth=390` · 넘침 엘리먼트 **0** · 첫 화면 표시 `#ov`만(gate 페이드 후) · 화면 텍스트 한글 **0** |
+| 헤드 | `lang=ja/en` · canonical `https://paljagyeol.com/index.{ja,en}.html` · hreflang **ko/ja/en/x-default 4줄** · og:url·title·description 언어별 · `#nyonly` CSS에 `#paypal-sheet` 허용 |
+| 푸터 6장 링크 일치 | `index.ja` → `refund.ja.html`·`terms.ja.html`·`privacy.ja.html` + mailto · `index.en` → `refund.en.html`·`terms.en.html`·`privacy.en.html` + mailto = **6장 전부** `out/site/` 실재 · 렌더 링크 일치 |
+| 검증 | `scripts/qa_legal_390.py` **112 PASS / 0 FAIL**(`qa/legal_390_checks.json`) + `scripts/qa_index_v5.py` **31 PASS / 0 FAIL**(`qa/index_v5_checks.json`) |
+| 캡처 | `qa/captures/index.ja_first_390.png` · `index.en_first_390.png` 교체(gate 페이드 후 첫 화면) |
+| 라이브 무변경 | 18:42:34 KST GET — `/`·`/index.html` md5 **`c3c5607f9d6560d09bbc4926cd2477b6`**(1,100,225B · 18:28:35 v4+v5 배포 그대로) · `/index.ja.html`·`/index.en.html` **404** · `/sitemap.xml` `43360f45` · `/terms.html` `a86cccbb` · `/refund.html` `5f0f7d45` · `/privacy.html` `df0ccbc4` · `/terms.ja.html` 404 (`qa/live_readonly_183x.json`) |
+| 남은 것 | v5 첫 화면 2장은 **사본** — 공개는 클로드·형준님 확인 뒤(§8 남은 것 1~5 그대로) |

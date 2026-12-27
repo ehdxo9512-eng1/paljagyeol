@@ -107,5 +107,21 @@
    "https://paljagyeol.com/refund.en.html",
    "https://paljagyeol.com/privacy.en.html"
   ]
+ },
+ "index": {
+  "index.ja.html": {
+   "md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+   "bytes": 1119462,
+   "origin": "Discord ny_v5_pages.zip (1586678636876927079 · md5 20b1efbf0c6e72cc2fcc004b4e7cca8c) · v4 빌드(504b80be) + v5 fix5 3곳",
+   "prev_v4_md5": "ad4838b823d1f321b748717be1c56333",
+   "prev_v4_bytes": 1119287
+  },
+  "index.en.html": {
+   "md5": "34b4f112839f8e79fb239d29eb934c84",
+   "bytes": 1102644,
+   "origin": "Discord ny_v5_pages.zip (1586678636876927079 · md5 20b1efbf0c6e72cc2fcc004b4e7cca8c) · v4 빌드(504b80be) + v5 fix5 3곳",
+   "prev_v4_md5": "42b40fda451eb8b2938fda6379d42621",
+   "prev_v4_bytes": 1102469
+  }
  }
 }

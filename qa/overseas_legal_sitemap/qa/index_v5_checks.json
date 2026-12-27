@@ -1,0 +1,554 @@
+{
+ "checks": [
+  {
+   "name": "ny_v5_pages.zip md5 20b1efbf… · 701,570B",
+   "ok": true,
+   "detail": {
+    "md5": "20b1efbf0c6e72cc2fcc004b4e7cca8c",
+    "bytes": 701570
+   }
+  },
+  {
+   "name": "zip 구성 = index.ja.html · index.en.html 2개",
+   "ok": true,
+   "detail": [
+    "index.en.html",
+    "index.ja.html"
+   ]
+  },
+  {
+   "name": "index.ja.html = zip 추출본 0바이트 동일 (md5 ae09472cc5a72bf5da6f2ffc6d3081f8)",
+   "ok": true,
+   "detail": {
+    "md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+    "bytes": 1119462,
+    "zip_md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+    "prev_v4_md5": "ad4838b823d1f321b748717be1c56333",
+    "prev_v4_bytes": 1119287,
+    "diff_vs_v4": {
+     "op_count": 3,
+     "old_changed_lines": 2,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+       ],
+       "new": [
+        "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+       ]
+      },
+      {
+       "op": "replace",
+       "old": [
+        "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+       ],
+       "new": [
+        "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+       ]
+      }
+     ]
+    },
+    "render_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "scrollH": 844,
+     "over": [],
+     "foot": [
+      "refund.ja.html",
+      "terms.ja.html",
+      "privacy.ja.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "nyBuy": false,
+     "paypalSheet": 0,
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.ja.html v4 빌드 대비 바뀐 것 = fix5 3곳뿐 (replace 1 · insert 1 · replace 1) · 신규 4줄·3줄",
+   "ok": true,
+   "detail": [
+    {
+     "op": "replace",
+     "old": [
+      "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+     ],
+     "new": [
+      "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+     ]
+    },
+    {
+     "op": "insert",
+     "old": [],
+     "new": [
+      "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+     ]
+    },
+    {
+     "op": "replace",
+     "old": [
+      "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+     ],
+     "new": [
+      "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "index.ja.html <html lang=\"ja\">",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html canonical = https://paljagyeol.com/index.ja.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html og:url = https://paljagyeol.com/index.ja.html · title/description 언어별",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html #nyonly CSS에 #paypal-sheet 허용",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html v5 fix5 마커 — pointer:coarse 게이트 2 · hstep setTimeout 1",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.ja.html 푸터 링크 = ['refund.ja.html', 'terms.ja.html', 'privacy.ja.html'] + mailto",
+   "ok": true,
+   "detail": "<div class=\"ny-foot\"><a href=\"refund.ja.html\">返金について</a><a href=\"terms.ja.html\">利用規約</a><a href=\"privacy.ja.html\">プライバシー</a><br>お問い合わせ <a href=\"mailto:ehdxo9518@gmail.com\">ehdxo9518@gmail.com</a></div"
+  },
+  {
+   "name": "index.ja.html 푸터 링크 대상 파일 실재",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.en.html = zip 추출본 0바이트 동일 (md5 34b4f112839f8e79fb239d29eb934c84)",
+   "ok": true,
+   "detail": {
+    "md5": "34b4f112839f8e79fb239d29eb934c84",
+    "bytes": 1102644,
+    "zip_md5": "34b4f112839f8e79fb239d29eb934c84",
+    "prev_v4_md5": "42b40fda451eb8b2938fda6379d42621",
+    "prev_v4_bytes": 1102469,
+    "diff_vs_v4": {
+     "op_count": 3,
+     "old_changed_lines": 2,
+     "new_changed_lines": 3,
+     "ops": [
+      {
+       "op": "replace",
+       "old": [
+        "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+       ],
+       "new": [
+        "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+       ]
+      },
+      {
+       "op": "insert",
+       "old": [],
+       "new": [
+        "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+       ]
+      },
+      {
+       "op": "replace",
+       "old": [
+        "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+       ],
+       "new": [
+        "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+       ]
+      }
+     ]
+    },
+    "render_390": {
+     "visibleTop": [
+      "ov"
+     ],
+     "gateGone": true,
+     "hangul": 0,
+     "scrollW": 390,
+     "clientW": 390,
+     "scrollH": 844,
+     "over": [],
+     "foot": [
+      "refund.en.html",
+      "terms.en.html",
+      "privacy.en.html",
+      "mailto:ehdxo9518@gmail.com"
+     ],
+     "nyBuy": false,
+     "paypalSheet": 0,
+     "pageerrors": [],
+     "external_requests_blocked": [
+      "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+     ],
+     "non_font_external_requests": []
+    }
+   }
+  },
+  {
+   "name": "index.en.html v4 빌드 대비 바뀐 것 = fix5 3곳뿐 (replace 1 · insert 1 · replace 1) · 신규 4줄·3줄",
+   "ok": true,
+   "detail": [
+    {
+     "op": "replace",
+     "old": [
+      "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+     ],
+     "new": [
+      "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+     ]
+    },
+    {
+     "op": "insert",
+     "old": [],
+     "new": [
+      "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+     ]
+    },
+    {
+     "op": "replace",
+     "old": [
+      "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+     ],
+     "new": [
+      "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "index.en.html <html lang=\"en\">",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html canonical = https://paljagyeol.com/index.en.html",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html hreflang ko/ja/en/x-default 4줄",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html og:url = https://paljagyeol.com/index.en.html · title/description 언어별",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html #nyonly CSS에 #paypal-sheet 허용",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html v5 fix5 마커 — pointer:coarse 게이트 2 · hstep setTimeout 1",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "index.en.html 푸터 링크 = ['refund.en.html', 'terms.en.html', 'privacy.en.html'] + mailto",
+   "ok": true,
+   "detail": "<div class=\"ny-foot\"><a href=\"refund.en.html\">Refund policy</a><a href=\"terms.en.html\">Terms of use</a><a href=\"privacy.en.html\">Privacy policy</a><br>Questions? <a href=\"mailto:ehdxo9518@gmail.com\">e"
+  },
+  {
+   "name": "index.en.html 푸터 링크 대상 파일 실재",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "푸터 6장 링크 일치 — index.ja(3) + index.en(3) = refund/terms/privacy .ja/.en 6장 전부 · 파일 실재",
+   "ok": true,
+   "detail": {
+    "expected": [
+     "privacy.en.html",
+     "privacy.ja.html",
+     "refund.en.html",
+     "refund.ja.html",
+     "terms.en.html",
+     "terms.ja.html"
+    ],
+    "linked": [
+     "privacy.en.html",
+     "privacy.ja.html",
+     "refund.en.html",
+     "refund.ja.html",
+     "terms.en.html",
+     "terms.ja.html"
+    ],
+    "match": true,
+    "files_exist": true
+   }
+  },
+  {
+   "name": "index.ja.html 390×844 페이지 오류 0 · 외부 요청은 폰트뿐(전부 차단) · 결제/API 요청 0",
+   "ok": true,
+   "detail": [
+    [],
+    [],
+    true
+   ]
+  },
+  {
+   "name": "index.ja.html 가로 넘침 0 (scrollWidth=390) · 넘침 엘리먼트 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.ja.html 첫 화면 표시 = #ov/#gate만 · 화면 텍스트 한글 0",
+   "ok": true,
+   "detail": [
+    [
+     "ov"
+    ],
+    0
+   ]
+  },
+  {
+   "name": "index.ja.html 푸터 링크 렌더 = refund/terms/privacy .ja.html + mailto",
+   "ok": true,
+   "detail": [
+    "refund.ja.html",
+    "terms.ja.html",
+    "privacy.ja.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  },
+  {
+   "name": "index.en.html 390×844 페이지 오류 0 · 외부 요청은 폰트뿐(전부 차단) · 결제/API 요청 0",
+   "ok": true,
+   "detail": [
+    [],
+    [],
+    true
+   ]
+  },
+  {
+   "name": "index.en.html 가로 넘침 0 (scrollWidth=390) · 넘침 엘리먼트 0",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "index.en.html 첫 화면 표시 = #ov/#gate만 · 화면 텍스트 한글 0",
+   "ok": true,
+   "detail": [
+    [
+     "ov"
+    ],
+    0
+   ]
+  },
+  {
+   "name": "index.en.html 푸터 링크 렌더 = refund/terms/privacy .en.html + mailto",
+   "ok": true,
+   "detail": [
+    "refund.en.html",
+    "terms.en.html",
+    "privacy.en.html",
+    "mailto:ehdxo9518@gmail.com"
+   ]
+  }
+ ],
+ "pass": 31,
+ "fail": 0,
+ "zip": {
+  "md5": "20b1efbf0c6e72cc2fcc004b4e7cca8c",
+  "bytes": 701570
+ },
+ "zip_entries": [
+  "index.en.html",
+  "index.ja.html"
+ ],
+ "index": {
+  "index.ja.html": {
+   "md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+   "bytes": 1119462,
+   "zip_md5": "ae09472cc5a72bf5da6f2ffc6d3081f8",
+   "prev_v4_md5": "ad4838b823d1f321b748717be1c56333",
+   "prev_v4_bytes": 1119287,
+   "diff_vs_v4": {
+    "op_count": 3,
+    "old_changed_lines": 2,
+    "new_changed_lines": 3,
+    "ops": [
+     {
+      "op": "replace",
+      "old": [
+       "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+      ],
+      "new": [
+       "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+      ]
+     },
+     {
+      "op": "insert",
+      "old": [],
+      "new": [
+       "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+      ]
+     },
+     {
+      "op": "replace",
+      "old": [
+       "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+      ],
+      "new": [
+       "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+      ]
+     }
+    ]
+   },
+   "render_390": {
+    "visibleTop": [
+     "ov"
+    ],
+    "gateGone": true,
+    "hangul": 0,
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 844,
+    "over": [],
+    "foot": [
+     "refund.ja.html",
+     "terms.ja.html",
+     "privacy.ja.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "nyBuy": false,
+    "paypalSheet": 0,
+    "pageerrors": [],
+    "external_requests_blocked": [
+     "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+     "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+    ],
+    "non_font_external_requests": []
+   }
+  },
+  "index.en.html": {
+   "md5": "34b4f112839f8e79fb239d29eb934c84",
+   "bytes": 1102644,
+   "zip_md5": "34b4f112839f8e79fb239d29eb934c84",
+   "prev_v4_md5": "42b40fda451eb8b2938fda6379d42621",
+   "prev_v4_bytes": 1102469,
+   "diff_vs_v4": {
+    "op_count": 3,
+    "old_changed_lines": 2,
+    "new_changed_lines": 3,
+    "ops": [
+     {
+      "op": "replace",
+      "old": [
+       "   if(n===2){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+      ],
+      "new": [
+       "   if(n===2&&!matchMedia(\"(pointer:coarse)\").matches){setTimeout(()=>{try{xw.focus({preventScroll:true})}catch(err){}},60)}"
+      ]
+     },
+     {
+      "op": "insert",
+      "old": [],
+      "new": [
+       "   if(on&&o.k!==\"etc\")setTimeout(()=>{if(hstep===1&&je.s&&je.stk===o.k)setStep(2)},260);"
+      ]
+     },
+     {
+      "op": "replace",
+      "old": [
+       "   xw.classList.add(\"etc-on\");sync();try{xw.focus()}catch(err){}"
+      ],
+      "new": [
+       "   xw.classList.add(\"etc-on\");sync();if(!matchMedia(\"(pointer:coarse)\").matches){try{xw.focus()}catch(err){}}"
+      ]
+     }
+    ]
+   },
+   "render_390": {
+    "visibleTop": [
+     "ov"
+    ],
+    "gateGone": true,
+    "hangul": 0,
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 844,
+    "over": [],
+    "foot": [
+     "refund.en.html",
+     "terms.en.html",
+     "privacy.en.html",
+     "mailto:ehdxo9518@gmail.com"
+    ],
+    "nyBuy": false,
+    "paypalSheet": 0,
+    "pageerrors": [],
+    "external_requests_blocked": [
+     "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+     "https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Gothic+A1:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+    ],
+    "non_font_external_requests": []
+   }
+  }
+ },
+ "footer_six": {
+  "expected": [
+   "privacy.en.html",
+   "privacy.ja.html",
+   "refund.en.html",
+   "refund.ja.html",
+   "terms.en.html",
+   "terms.ja.html"
+  ],
+  "linked": [
+   "privacy.en.html",
+   "privacy.ja.html",
+   "refund.en.html",
+   "refund.ja.html",
+   "terms.en.html",
+   "terms.ja.html"
+  ],
+  "match": true,
+  "files_exist": true
+ },
+ "total": {
+  "pass": 31,
+  "fail": 0
+ }
+}

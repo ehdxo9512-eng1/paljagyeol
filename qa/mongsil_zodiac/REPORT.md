@@ -37,3 +37,4 @@
 - **교체 전**: 6.256s · 1,201,326 B · md5 `7f3a887323c4c6200a82e2da184059a4` (백업: `work/paljagyeol/mongsil-dog-retake-2026-12-28/raw/dog_old_6wol.wav`)
 - **상세 메타**: `dog_meta.json` · `zodiac_durations.json` 개띠 항목 갱신(합계 72.42s)
 - **변경 범위**: `dog.wav` 1개만. 나머지 10띠 10개 파일·뒤 세 문장·라이브 서버 무변경. 개띠 영상 재렌더는 클로드 담당.
+- **Discord 공지**: `#머니마니머니` 메시지 `1586890440047599747` (08:36:03 KST · 981자 · http 200 · GET content_match true) · `[🍌피클]` + `<@1583938120553074852>` 클로드 · `<@1583851004976308346>` 뮤즈 멘션 · 첨부 `dog.wav` 1,218,926 B (`audio/wav`) · 글·스크립트 `post_result.json` · `scripts/post_discord_dog_retake.py`

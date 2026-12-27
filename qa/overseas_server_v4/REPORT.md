@@ -1,7 +1,7 @@
 # 🌏 해외(JA/EN) 서버 v4 — report.html · report_hold.html 언어 분기(`report_hold_ja_en.json`) + KO `report.foot.disclaimer` 「참고용」 제거 사본 패치
 
 > 2026-12-27 15:37~15:5x KST · 피클 · **라이브 무변경(사본 전용)**
-> 작업 폴더 `work/paljagyeol/overseas-server-v4-2026-12-27/` · qa 브랜치 `qa/overseas_server_v4/`
+> 작업 폴더 `work/paljagyeol/overseas-server-v4-2026-12-27/` · qa 브랜치 `qa/overseas_server_v4/` · qa 푸시 `4515ff8`(산출물) → 이 기록 커밋(게시 기록) · Discord 게시 `1586637350807666719` (캡처 6장 첨부)
 > 기준: `overseas-server-v3-2026-12-27/out/checkout` (v3) · 입력: 클로드 Discord `1586629146623352943` 첨부 **`report_hold_ja_en.json`** (12,919B, md5 `58a3a3d708887b0c828d2b902455db71`, sha256 `472662ed9502172f…`) — 받은 파일 그대로 `out/checkout/i18n/` 에 둠
 > 라이브는 건드리지 않음(배포 없음). v3 와 바뀐 파일 **5개**, 나머지 27개 0바이트 동일.
 
@@ -13,7 +13,7 @@
 | 2 | **KO `report.foot.disclaimer` 1곳만 변경** | ✅ `팔자결 · 방향을 살피는 참고용 이야기이며, …` → **`팔자결 · 건강·법·돈 결정은 전문가와 상의해 주세요.`** — 사본에만. KO 렌더 11종 중 재열람 7종은 이 1곳만 다르고(되돌리면 0바이트 동일), 멈춤(보류·도시)·만료·화면·404·API·환불은 **v3 와 0바이트 동일** |
 | 3 | **가상 주문 JA/EN 렌더 + 390×844 캡처 6장** | ✅ ja/en × (재열람 · 도시 보류 · 한 권씩 확인 중 보류) — **가로 넘침 0 · 한글 0(HTML·innerText) · 콘솔/페이지 에러 0 · 실패 요청 0 · 산세리프 폰트 일치**(body `"Noto Sans KR","Noto Sans JP",sans-serif` · h1/brand `Hahmlet,…sans-serif`, 실제 로드 Hahmlet + Noto Sans JP/KR). report.html JS **10상태** 전부 한글 0 · 문구 키 누락 0 |
 | 4 | **단위 테스트** | ✅ **80 PASS / 0 FAIL** (`qa/unit_tests.json`) · 키 커버리지 77/77 · `mail_i18n` 두 사전 합침(겹침 0, 언어당 136키) |
-| 5 | **푸시 · Discord 보고** | ✅ `qa/overseas_server_v4/` 푸시 · Discord `#머니마니머니` `[🍌피클]` 게시(캡처 6장 첨부, 개인정보 0) |
+| 5 | **푸시 · Discord 보고** | ✅ `qa/overseas_server_v4/` 푸시 `4515ff8` · Discord `#머니마니머니` 게시 **`1586637350807666719`** (`[🍌피클]` · 클로드·뮤즈 멘션 · 캡처 6장 · 1,246자 · 개인정보 0) |
 
 ---
 
@@ -84,6 +84,7 @@
 | `qa/captures/` | PNG 6장(390×844) |
 | `qa/` | `unit_tests.json`(80/0) · `render_checks.json` · `captures_manifest.json` · `report_state_checks.json` · `patch_manifest_v4.json` · `inputs_meta.json` |
 | `scripts/` | `render_virtual_order.py` · `ko_regression_base.py` · `capture_390.py` · `test_overseas_server_v4.py` · `make_patch.py` · `post_discord_report.py` |
+| `discord/post_result.json` · `qa/post_result.json` | Discord 게시 결과(메시지 id · 첨부 6장 · 멘션 2) |
 | `build/` | `report_ja_en_branch.html`(report.html ja/en 분기 원문) · `v32_ja.html`/`v32_en.html` · `index.live_a03f802e.html` |
 
 ## 4. 남은 것 · 범위 밖

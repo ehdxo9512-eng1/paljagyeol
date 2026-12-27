@@ -1,0 +1,108 @@
+{
+ "live_checked_at": "2026-12-27 10:55:33 KST (iwinv read-only)",
+ "live_index_md5": "a03f802ea66ab59f02abb7bdccf7c2d3",
+ "inputs": {
+  "v1": {
+   "zip": "newyear_lang.zip",
+   "zip_md5": "858dd3f1c9dc49983e54af80d7c521b2",
+   "zip_bytes": 98902,
+   "files": {
+    "build_ny_lang.py": "73cb2142a3be3a1f054fd9d332652952",
+    "ny_ja.py": "aaaea26f009265639a018b2f017d16ed",
+    "ny_en.py": "c63cbf168322d60d6e4432a380685aa8",
+    "newyear_ja.json": "6012bd541c94fb63eb3db1d7a946e9d4",
+    "newyear_en.json": "eb4e2ee8402c17ab502c03a9770c9964",
+    "test.py": "ee087571c3bbcb2299a5b894092fdc2e"
+   }
+  },
+  "v2": {
+   "zip": "newyear_lang_v2.zip",
+   "zip_md5": "d97d6009ba16db5f63bd6884e6ef1dd1",
+   "zip_bytes": 98974,
+   "files": {
+    "build_ny_lang.py": "73cb2142a3be3a1f054fd9d332652952",
+    "ny_ja.py": "278d03542a1a6c0cf0b373f21c68a702",
+    "ny_en.py": "74b8388ff6290ce4dd5ec15bf0f1f612",
+    "newyear_ja.json": "8ac13c4c44f45d25fe1613890708bcd4",
+    "newyear_en.json": "c052e9090b53d0aee8c50127df822e96",
+    "test.py": "ee087571c3bbcb2299a5b894092fdc2e"
+   }
+  }
+ },
+ "builds": {
+  "index.v1_en.html": {
+   "md5": "f4c69649e5cf4a24954ae1acc3e65135",
+   "bytes": 1055118
+  },
+  "index.v1_ja.html": {
+   "md5": "3725c2e04f255ba3bf58e21aa7ce3890",
+   "bytes": 1069919
+  },
+  "index.v2_en.html": {
+   "md5": "ddb32a4bdf804b28480c3aafc2f3291b",
+   "bytes": 1055131
+  },
+  "index.v2_en_coverfix.html": {
+   "md5": "e74e88093410b25eac45cd846f4cb0e4",
+   "bytes": 1055131
+  },
+  "index.v2_ja.html": {
+   "md5": "f8811e0856ffebc559345b1512ec9307",
+   "bytes": 1069937
+  }
+ },
+ "test": {
+  "v1": [
+   {
+    "lang": "ja",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "pass": true
+   },
+   {
+    "lang": "en",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "pass": true
+   }
+  ],
+  "v2": [
+   {
+    "lang": "ja",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "pass": true
+   },
+   {
+    "lang": "en",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "pass": true
+   }
+  ]
+ }
+}

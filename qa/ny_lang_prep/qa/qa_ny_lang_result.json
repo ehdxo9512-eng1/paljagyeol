@@ -1,0 +1,1087 @@
+{
+ "v2_ja": {
+  "lang": "ja",
+  "ver": "v2",
+  "tz": "Asia/Seoul",
+  "birth": {
+   "y": 1995,
+   "m": 9,
+   "d": 5
+  },
+  "ovT": "2027 신년 결",
+  "ov_open": true,
+  "city_state": {
+   "cityVal": "0",
+   "cityText": "서울",
+   "xpVal": "",
+   "hasXp": true,
+   "nyCityInput": false
+  },
+  "free": {
+   "err": null,
+   "has_res": true,
+   "ovT": "2027 신년 결",
+   "res_title": "2027年 丁未の年、あなたの一年",
+   "text_len": 844,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気 2027年 一年のまとめ 深まる年 ひとりの時間に力が集まる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、分野ごとに一行ずつ お金 学びに使うお金を見直します 仕事",
+   "imgs": {
+    "count": 0,
+    "items": [],
+    "broken": []
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   }
+  },
+  "paid": {
+   "has_res": true,
+   "text_len": 9569,
+   "imgs": {
+    "count": 2,
+    "items": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ],
+    "broken": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ]
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "cover": {
+    "imgSrc": "https://paljagyeol.com/img/guide_cover.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false,
+    "rect": {
+     "w": 320,
+     "h": 400
+    },
+    "caption": "2027年 丁未 わたしの一年 静かに深まる年"
+   },
+   "end": {
+    "imgSrc": "https://paljagyeol.com/img/lantern_end.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false
+   },
+   "chart_labels": [
+    "2",
+    "月",
+    "3",
+    "4",
+    "5",
+    "学び",
+    "6",
+    "洞察",
+    "7",
+    "8",
+    "9",
+    "10",
+    "休み",
+    "11",
+    "12",
+    "1"
+   ],
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "best": 1,
+    "buyBtn": 0,
+    "lock": 0
+   },
+   "text_all": "2027年 新年の運勢\n丁未の年・あなたの日干 己（つちのと） をもとに\n2027年 丁未の年、あなたの一年\n2027年 丁未\nわたしの一年\n静かに深まる年\n\nあなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気\n\n2027年 一年のまとめ\n深まる年\n\nひとりの時間に力が集まる流れです。\n勉強、研究、資格の準備など、深く掘り下げることが合い、直感もよく働きます。\n考えごとが増えて気持ちが重くなることもあるので、軽い散歩とおしゃべりをそばに置いてください。\n\n2027年に気をつけたいこと：心配をひとりで抱えない\n\n十二か月の力\n2\n月\n3\n月\n4\n月\n5\n月\n学び\n6\n月\n洞察\n7\n月\n8\n月\n9\n月\n10\n月\n休み\n11\n月\n休み\n12\n月\n休み\n1\n月\n\n力がつく月\nふつうの月\n休む月\n\n四柱推命の新年は立春（2月4日ごろ）に始まるので、2月から描きました。\n\nいちばん明るい月\n2027年7月\n丁未月・7月7日〜8月7日\n\n理由 学びと直感が育つ力が入ります。\n\n丁 偏印、深く掘り下げる気\n助ける火の気\n四柱に力を足す（三合）\n\nいちばん力が乗る月なので、下の「しっかり進めたいこと」もこの月に合わせました。\n\n五つの面から見る2027年\n財\nお金\n学びに使うお金を見直します\n\n講座や本、定額サービスがたまりやすくなります。\n\nこうしてみましょう一つ終えてから次のものを買います。\n\n業\n仕事と勉強\n深く掘る勉強が光ります\n\nひとりで集中するときに答えが出る年です。\n\nこうしてみましょう同じ時間に一日30分ずつ続けます。\n\n友\n人\n少ない人と深く付き合います\n\nにぎやかな場より、静かな出会いが合います。\n\nこうしてみましょう心の通うふたりに先に連絡します。\n\n情\n恋と家族\n考えは言葉にしてこそ通じます\n\n心の中だけで整理して、誤解が生まれます。\n\nこうしてみましょう今日思ったことを一つ、夜に話して聞かせます。\n\n休\n心と体\n考えを止める時が必要です\n\n心配が次々に続きやすくなります。\n\nこうしてみましょう日の光を浴びて一日20分歩きます。\n\n2027年、この二つだけ覚えておきましょう\n\n👊\nしっかり進めたいこと\n2027年7月7日〜8月7日\n深く掘り下げる勉強\n\nなぜこの月に進めるのでしょう？\n\n丁\nこの月の気\n学びと直感が育つ力\n\n7月の丁（ひのと）はあなたにとって偏印、深く掘り下げる気です。\n\n火\n自分にくれる力\n負担より元手になります\n\nあなたの四柱に足すとよい火の気が入ります。\n\n亥未\n自分の四柱との関係\n散っていた力が一か所に集まります\n\nあなたの四柱の亥（い）とこの月の未（ひつじ）はお互いに力を足します（三合の二文字）。\n\nこの月のよい日 三日\n\n庚寅\n日\n7月10日（土）\n言葉に力が乗る日\n\n庚（かのえ）はあなたにとって傷官です。\n寅（とら）があなたの四柱の亥（い）と対になります。\n\n提案と発表をこの日に合わせます\n\n癸卯\n日\n7月23日（金）\n外の仕事がひらける日\n\n癸（みずのと）はあなたにとって偏財です。\n卯（う）があなたの四柱の亥（い）と力を合わせます。\n\n新しく会う人に先に連絡します\n\n甲寅\n日\n8月3日（火）\n名前と立場が認められる日\n\n甲（きのえ）はあなたにとって正官です。\n寅（とら）があなたの四柱の亥（い）と対になります。\n\n応募と契約をこの日にします\n\n✋\n気をつけたい月と避けたいこと\n2027年12月7日〜1月5日\n行きすぎた節約と心配\n\nなぜこの月に気をつけるのでしょう？\n\n壬\nこの月の気\nていねいさが結果になる力\n\n12月の壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\n\n水\nこの月に気をつけたいこと\n心配のしすぎに傾きやすくなります\n\n多すぎると負担になる水の気が入ります。\n\n子\n下の文字の力\n追いかけて疲れる月です\n\nこの月の子（ね）はあなたにとって偏財です。\nお金と約束を追いかけさせる文字です。\n\nこれだけは避けましょう\n\n本当に必要なものまで先延ばしにする\nこの月に入る正財の力が行きすぎたときに出るくせです\n\n大きなことはこの日を外しましょう\n\n己巳\n日\n12月16日（木）\n\n巳（み）があなたの四柱の亥（い）とぶつかります（冲）。\n己（つちのと）はあなたにとって比肩です。\n\nひとりでできることだけをします\n\n辛巳\n日\n12月28日（火）\n\n巳（み）があなたの四柱の亥（い）とぶつかります（冲）。\n辛（かのと）はあなたにとって食神です。\n\nおいしいものを食べて休みます\n\n四つの季節の過ごし方\n春 · 2月〜4月\n一つずつ植えていく春\n\n木の気の季節です。あなたには官星、立場と責任の力になります。\n\nこうしてみましょう応募と契約をこの時にします\n\n夏 · 5月〜7月\nいちばん明るく伸びる夏\n\n火の気の季節です。あなたには印星、学びと助けの力になります。\n\nこうしてみましょう資格と勉強をこの時に仕上げます\n\n秋 · 8月〜10月\n少しずつ収める秋\n\n金の気の季節です。あなたには食傷、作って表に出す力になります。\n\nこうしてみましょう作ったものと考えをこの時に出します\n\n冬 · 11月〜1月\nゆっくり休んで満たす冬\n\n水の気の季節です。あなたには財星、お金と結果の力になります。\n\nこうしてみましょう大きな支払いは次の季節に回します\n\n2027年の十二か月\n\n四柱推命の新年は1月1日ではなく、立春（2月4日ごろ）に始まります。そのため、2027年2月から2028年1月までが丁未の年の十二か月です。\n\n2027年2月\n続けていくのによい月\n壬寅月・2月4日〜3月5日\n\nこつこつ積む月です\n\n流れ\nがんばった分だけ積み上がる時期です。\n給料、精算、貯金など、決まったお金をととのえるのに向いています。\n理由\n壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の寅（とら）はあなたの四柱の亥（い）とよく合います（六合）。\nお金\n壬 正財\nきちんと積み上がるお金が見えます\n\n給料、精算、家賃収入など、決まったお金が決まった日に入ります。もれるお金もよく見えて、減らしやすい月です。\n\n仕事\n寅 正官\n組織の中で場所が決まります\n\n報告と手順がよく合い、上の人が自分の名前を覚えます。応募書類や面接にも似合う気です。\n\n人\n壬 正財\n信頼できる人がしぼられます\n\n約束を守る人と口だけの人の違いが見えます。長く付き合いたい人に時間を使うようになる月です。\n\n恋\n寅 正官\n責任のある言葉をかわす時期です\n\n約束、呼び方、これからの話が自然です。相手の家族や友人に紹介されやすくなります。\n\nこんなことが起きやすい月です\n\n会議で座る席が前のほうに変わります。スーツを出して着る日があります。\n\n👍 おすすめ\n\n自動の積み立てを増やす\n\n✋ 控えたいこと\n\n少し残ったからと大きな買い物をする\n\n2027年3月\n続けていくのによい月\n癸卯月・3月6日〜4月4日\n\n外に出て広げる月です\n\n流れ\n会う人と行き来するお金が一緒に増えます。\n新しい取引や紹介が来たら、まず条件を落ち着いて見てください。\n理由\n癸（みずのと）はあなたにとって偏財、広く行き来するお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の卯（う）はあなたの四柱の亥（い）とお互いに力を足します（三合の二文字）。\nお金\n卯 偏官\n気がせかされる出費があります\n\n期限の決まったお金が重なります。プレッシャーの中で仕事をこなして受け取るお金もあり、出入りがどちらも大きくなります。\n\n仕事\n癸 偏財\n外から仕事が入ってきます\n\n出張、取引先、営業、新しい企画など、動く仕事が多くなります。一度にいくつも来て、締めくくりが弱くなります。\n\n人\n卯 偏官\n気をつかうことが多い時期です\n\n上の人の機嫌に一日が左右されます。こらえた分だけ、家に帰ると口数が減ったり、いらいらしたりします。\n\n恋\n癸 偏財\n新しい人に目が向く月です\n\n集まり、出張、旅行など、動く場で言葉をかわす人が増えます。軽く始まる出会いが多く、盛り上がるのも早い時期です。\n\nこんなことが起きやすい月です\n\n週末に呼び出されることがあります。避けていた人と同じ組になることもあります。\n\n👍 おすすめ\n\n終える日から決める\n\n✋ 控えたいこと\n\n来る仕事を全部受ける\n\n2027年4月\n続けていくのによい月\n甲辰月・4月5日〜5月5日\n\n約束と順序が光る月です\n\n流れ\n任されたことをきちんとやりとげた姿が目にとまる時期です。\n試験、評価、契約など、あらたまったことに向いています。\n理由\n甲（きのえ）はあなたにとって正官、自分をまっすぐ立てる気です。\nこの月の辰（たつ）は晩春の文字なので、広げたものを整理するようになります。\nお金\n甲 正官\n名前と書類がお金を守ります\n\n肩書、契約、公的な支援など、手続きのあるお金がうまく進みます。決まりどおりにすれば損が少なく、破るとすぐに表に出ます。\n\n仕事\n辰 劫財\n場所の取り合いが気になります\n\n人が変わったり、受け持ちが分かれたりして、けん制が生まれます。急いで引き受けた仕事は、やり直しになります。\n\n人\n甲 正官\n礼儀が仲を守ってくれる月です\n\n冠婚葬祭、あいさつ、公式の集まりなど、あらたまった場が多くなります。言葉と行いのきちんとした人に見えて、紹介や推薦を受けます。\n\n恋\n辰 劫財\nやきもちが顔を出します\n\n相手の一日が気になり、だれといるのか聞いてしまいます。一緒に使うお金も、ふだんより多くなります。\n\nこんなことが起きやすい月です\n\nカップルの写真や結婚の知らせに心が揺れます。友人と同じ人をいいと思うこともあります。\n\n👍 おすすめ\n\nあいさつする先をもれなく書き出す\n\n✋ 控えたいこと\n\n体面のために本音を隠す\n\n2027年5月\n続けていくのによい月\n乙巳月・5月6日〜6月5日\n\n重い仕事で名前が立つ月です\n\n流れ\n責任が大きくなる分、評価もついてきます。\n先延ばしにした難しいことを始めると、思ったより早くほどけます。\n理由\n乙（きのと）はあなたにとって偏官、自分を押してくる気です。\nこの月の巳（み）はあなたの四柱の亥（い）とぶつかります（冲）。\nお金\n巳 正印\n家と書類にお金が集まります\n\n不動産、保険、学費など、長く続くところにお金が入ります。親や上の人が足してくれることもあります。\n\n仕事\n乙 偏官\n重い仕事を任されやすい月です\n\n急な締め切り、問題の後始末、上の人の指示が重なります。手に余っても、こういう時に見せた姿で立場が変わります。\n\n人\n巳 正印\n家の年上の人と近づきます\n\n母、祖母、昔の先生と話すことが多くなります。世話をしてもらい、自分もだれかの世話をします。\n\n恋\n乙 偏官\n強い人にあっという間にひかれます\n\n存在感があり、ぐいぐい進む人が現れて、速さを引っぱっていきます。ときめく分だけ緊張も大きく、会ってくると力が抜けます。\n\nこんなことが起きやすい月です\n\n家を見に行ったり、書類を取ったりします。学びに使ったお金は惜しくありません。\n\n👍 おすすめ\n\n三回会ってから気持ちを決める\n\n✋ 控えたいこと\n\n無理な頼みにすぐ応じる\n\n2027年6月\n力が大きくつく月\n丙午月・6月6日〜7月6日\n\n助けと学びに恵まれる月です\n\n流れ\n助けてくれる人とよい知らせが入りやすい時期です。\n学び、書類、申請など、準備のいることに向いています。\n理由\n丙（ひのえ）はあなたにとって正印、自分を助けてくれる気です。\nちょうどあなたの助けになる火の気です。\nこの月の午（うま）は真夏の文字なので、気持ちが熱く表情にすべて出ます。\nお金\n丙 正印\n書類と助けが近い月です\n\n家、住まいの申し込み、資格、親の助けなど、名前が書かれる財産と近づきます。今すぐの現金より、後に残るお金です。\n\n仕事\n午 偏印\n一つのことに深くはまります\n\nじゃまされない時間に、いちばん多くこなします。そのかわり、連絡と報告が遅れて誤解されます。\n\n人\n丙 正印\n年上の人の助けが近い月です\n\n先輩、先生、親など、自分を気にかけてくれる人と近づきます。頼むと、思ったより簡単に聞いてくれます。\n\n恋\n午 偏印\n気持ちを隠す日が多くなります\n\n好きなのに知らないふりをしたり、さびしいのに大丈夫だと言ったりします。ひとりの時間があってこそ、またやさしくなれます。\n\nこんなことが起きやすい月です\n\nイヤホンをつけて仕事をします。帰ってから学ぶことのほうが、もっと楽しくなります。\n\n👍 おすすめ\n\n先延ばしにした書類を終える\n\n✋ 控えたいこと\n\n人の話だけを聞いて署名する\n\n2027年7月\n明るい月\n丁未月・7月7日〜8月7日\n\n一つのことに深くはまる月です\n\n流れ\nひとりで深く掘るほど答えが見える時期です。\n勉強、調べもの、文章を書くことに時間を使ってみてください。\n理由\n前の「しっかり進めたいこと」に、三つの理由とよい日を書きました。\nお金\n未 比肩\n近い人とお金がからみます\n\n友人、きょうだい、同僚と、一緒に払い一緒に受け取ることが多くなります。計算をあいまいにすると、自分が多く払う側になります。\n\n仕事\n丁 偏印\nひとりで掘り下げる仕事が合います\n\n研究、企画、試験の準備など、深く見る仕事がよく進みます。大勢の会議では言葉があまり出てきません。\n\n人\n未 比肩\nきょうだいや友人のことで忙しくなります\n\n同年代の頼みや悩みを聞くことが多くなります。自分の話は、できないまま帰ってきます。\n\n恋\n丁 偏印\n口数の少ない人が心に残ります\n\n見た目より、考えていることが気になる人に会います。ひとりでいたい気持ちも一緒に大きくなり、好きなのに連絡が遅れる月です。\n\nこんなことが起きやすい月です\n\n似た服や品物を買って笑い合います。\n\n👍 おすすめ\n\n見つけたものを紙一枚にまとめる\n\n✋ 控えたいこと\n\n決めることを来月に回す\n\n2027年8月\n続けていくのによい月\n戊申月・8月8日〜9月7日\n\n一緒に走り、一緒に分け合う月です\n\n流れ\n人が集まり、ことが大きくなる時期です。\n一緒ならひとりより遠くまで行けますが、取り分は先に決めておくと楽です。\n理由\n戊（つちのえ）はあなたにとって劫財、自分と似ていて競い合う気です。\nこの月の申（さる）は初秋の文字なので、残すものと手放すものを選び分けます。\nお金\n戊 劫財\n入ったお金が早く出ていきます\n\n貸してほしいという話、保証人、急なご祝儀や香典が重なりやすい気です。人が買ったものを見てつられて買うお金も大きくなります。\n\n仕事\n申 傷官\nやり方を変えたくなります\n\n古い手順を直そうと言うようになります。才能は認められますが、話し方で点を落としやすい時期です。\n\n人\n戊 劫財\n人が集まり、話も集まります\n\n集まりが大きくなり、知り合いの知り合いまで混ざります。お金やうわさがからむと、近い仲が気まずくなりやすい時期です。\n\n恋\n申 傷官\n気持ちを表すことが増える時期です\n\nほめ言葉も甘えた文句も、ふだんの二倍です。おもしろい人として覚えられますが、比べる言葉は長く残ります。\n\nこんなことが起きやすい月です\n\n写真をたくさん載せて、反応をのぞきます。言い合いのあと、先に冗談をかけるのは自分です。\n\n👍 おすすめ\n\n集まりを一つ選んで集中する\n\n✋ 控えたいこと\n\n大勢の前で人の話をする\n\n2027年9月\n続けていくのによい月\n己酉月・9月8日〜10月7日\n\n自分の力で進めていく月です\n\n流れ\n考えがはっきりして、ひとりで決めたことが早く進みます。\n似た立場の人に会うと、お互いの力になります。\n理由\n己（つちのと）はあなたにとって比肩、自分と同じ気です。\nこの月の酉（とり）は秋まんなかの文字なので、結果がはっきり表れます。\nお金\n酉 食神\n食べていくお金が楽になります\n\n仕事が途切れず、食費と生活費にゆとりが出ます。急に増やすより、続けてきたことを続ける力です。\n\n仕事\n己 比肩\n一緒に走る人が力になります\n\n似た仕事をする同僚と息が合います。そのかわり、だれの成果なのかがあいまいになりやすい月です。\n\n人\n酉 食神\n家に人が集まります\n\n家族や友人と食べて休む時間が多くなります。子どもや後輩など、面倒を見る相手がついてきます。\n\n恋\n己 比肩\n友人のように気楽なご縁が近づきます\n\nサークル、同窓生、同僚など、立場の似た人と話がはずみます。ときめきは弱くても、冗談の通じる相手です。\n\nこんなことが起きやすい月です\n\n常連のお客さんが別のお客さんを連れてきます。冷蔵庫がいっぱいになる月です。\n\n👍 おすすめ\n\n大勢で会う場に最後まで残る\n\n✋ 控えたいこと\n\n意地を張って返事を遅らせる\n\n2027年10月\n続けていくのによい月\n庚戌月・10月8日〜11月7日\n\n新しい考えが飛び出す月です\n\n流れ\n新しい考えが浮かびやすく、言葉に力が乗ります。\n提案書、紹介文、発表など、自分を見せることに向いています。\n理由\n庚（かのえ）はあなたにとって傷官、型を破って表に出す気です。\nこの月の戌（いぬ）は晩秋の文字なので、収めたものを守りたい気持ちが大きくなります。\nお金\n庚 傷官\n新しい方法で稼ぐ道が見えます\n\nアイデア、宣伝、ネット販売など、表に出すことがお金とつながります。そのかわり、上の人や役所とぶつかると、罰金や違約金になって返ってきます。\n\n仕事\n庚 傷官\nとびぬけた考えが目にとまります\n\n企画、発表、宣伝で光ります。古いやり方がもどかしくて、上の人の言葉に口をはさみたくなる月でもあります。\n\n人\n庚 傷官\n言うべきことを言う月です\n\nこらえてきた言葉が口から出ます。機転で笑わせるときは人気がありますが、上の人への正論は長く残ります。\n\n恋\n庚 傷官\nひと言でひきつけ、ひと言でけんかになります\n\n表情と話し方が生き生きして、目にとまる月です。告白も早く、いやなことを言うのも早いので、よい雰囲気が冗談一つで冷めることがあります。\n\nこんなことが起きやすい月です\n\n会議で自分の意見が通り、その場で気まずくなった人もひとり出てきます。\n\n👍 おすすめ\n\n一つだけ選んで小さく売ってみる\n\n✋ 控えたいこと\n\n勢いで取引をやめる\n\n2027年11月\nしばらく守る月\n辛亥月・11月8日〜12月6日\n\n作って、食べて、笑う月です\n\n流れ\n楽なほうへ傾いて、やることがたまりやすくなります。\n一日に一つ終えるだけでも流れはくずれません。\n理由\n辛（かのと）はあなたにとって食神、自分が生み出す気です。\nこの月の亥（い）はあなたの四柱と同じ文字なので、自分らしいやり方がはっきりします。\nお金\n亥 正財\n暮らしがしっかりします\n\n家賃、貯金、生活費が落ち着く場所におさまります。一円単位で合わせることが苦にならない月です。\n\n仕事\n辛 食神\n手になじんだ仕事がすらすら進みます\n\n作る、教える、まとめる仕事で成果が出ます。急がなくても量がたまっていく月です。\n\n人\n亥 正財\n暮らしをともにする仲がよくなります\n\n配偶者や家族と息が合います。言葉より、してあげたことで気持ちを伝えるようになります。\n\n恋\n辛 食神\n食べて笑う場で情がわきます\n\n緊張がほどけて話し方がやわらかくなり、人が気軽に近づいてきます。華やかな場より、食堂、カフェ、散歩が似合います。\n\nこんなことが起きやすい月です\n\nこわれたものを直して、ありがとうと言われます。\n\n👍 おすすめ\n\nいちばん簡単なことを一つ、朝のうちに終えてください。\n\n✋ 控えたいこと\n\n楽な仕事だけを選ぶ\n\n2027年12月\n休む月\n壬子月・12月7日〜1月5日\n\n一年の暮らしを合わせてみる月です\n\n流れ\nお金の心配が大きくなり、必要なものまで先延ばしにしやすくなります。\n必要なものと欲しいものを分けて書いてみてください。\n理由\n壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の子（ね）は真冬の文字なので、外は静かでも中は忙しくなります。\nお金\n子 偏財\nお金の動きが大きくなります\n\n売り買いと移動が多く、口座の数字がよく変わります。残るお金は、最後の週に決まります。\n\n仕事\n子 偏財\n動いた分だけ仕事が大きくなります\n\n取引先と現場を行き来しながら、機会をつかみます。机に座っていると、かえって仕事が進みません。\n\n人\n子 偏財\n外の約束が家のことを押しやります\n\n会う人が多く、家族と過ごす時間が減ります。父や年上の親せきのことで用事ができることもあります。\n\n恋\n子 偏財\n外に出ると、ご縁がつきます\n\n旅先、行事の会場、新しい町で、話しかけることが多くなります。思いつきで決めた約束のほうが楽しめます。\n\nこんなことが起きやすい月です\n\n予定になかったドライブや深夜の映画ができます。デートの費用も一緒に大きくなります。\n\n👍 おすすめ\n\n大きなことは来月に回し、続けてきたことから終えてください。\n\n✋ 控えたいこと\n\n損得だけで人を切る\n\n2028年1月\nしばらく守る月\n癸丑月・1月6日〜2月3日\n\n広げたことを収める月です\n\n流れ\n手を広げて、お金と時間が散りやすくなります。\n新しく始めるより、続けてきたことから区切りをつけてください。\n理由\n癸（みずのと）はあなたにとって偏財、広く行き来するお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の丑（うし）は冬の終わりの文字なので、急がず準備する力があります。\nお金\n癸 偏財\n大きなお金が出入りする月です\n\n取引、ボーナス、品物の販売など、ふだんより大きな単位のお金が動きます。稼ぐのも早く、使うのも早い月です。\n\n仕事\n丑 比肩\n自分のやり方でしたくなります\n\n口出しがいやで、ひとりで受け持って終えたい時期です。同僚と分けた仕事は、順番がよくこんがらがります。\n\n人\n癸 偏財\n知り合いがぐんと増えます\n\n行事、出張、紹介など、外で会う人が多くなります。広く知り合う時期なので、深い話はあまり出ません。\n\n恋\n丑 比肩\n見慣れた人に目が向きます\n\n長くそばにいた人と、ふたりきりになることがあります。同じ趣味や同じ町が、ふたりをつなぐ力です。\n\nこんなことが起きやすい月です\n\n投資や事業の誘いを何度か聞きます。車、家電、旅行など、大きな支払いが浮かぶ時期です。\n\n👍 おすすめ\n\n約束を一つ減らして、その夜はゆっくり休んでください。\n\n✋ 控えたいこと\n\n同時に何人もの気持ちをためす\n\n今年のわたしとの約束\n静かに深まる年\n画面を保存して、つらい日に開いてみてください\n\n新しい年の流れを軽く読んだお話です。健康・法律・お金に関する決めごとは、必ず専門家にご相談ください。"
+  },
+  "pageerrors": [],
+  "requestfailed": [
+   [
+    "http://127.0.0.1:37845/mongsil_library.css?v=20270102b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.css?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.js?v=20270102d",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.js?v=20261226b",
+    "net::ERR_ABORTED"
+   ]
+  ],
+  "console_errors": [
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  ]
+ },
+ "v2_en": {
+  "lang": "en",
+  "ver": "v2",
+  "tz": "Asia/Seoul",
+  "birth": {
+   "y": 1995,
+   "m": 9,
+   "d": 5
+  },
+  "ovT": "2027 신년 결",
+  "ov_open": true,
+  "city_state": {
+   "cityVal": "0",
+   "cityText": "서울",
+   "xpVal": "",
+   "hasXp": true,
+   "nyCityInput": false
+  },
+  "free": {
+   "err": null,
+   "has_res": true,
+   "ovT": "2027 신년 결",
+   "res_title": "2027 for you",
+   "text_len": 1546,
+   "text_head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) of 2027 = Insight, energy that digs deep Your 2027 at a glance A year of going deeper Energy gathers in the time you spend alone. There a",
+   "imgs": {
+    "count": 0,
+    "items": [],
+    "broken": []
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   }
+  },
+  "paid": {
+   "has_res": true,
+   "text_len": 20233,
+   "imgs": {
+    "count": 2,
+    "items": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ],
+    "broken": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ]
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "cover": {
+    "imgSrc": "https://paljagyeol.com/img/guide_cover.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false,
+    "rect": {
+     "w": 320,
+     "h": 400
+    },
+    "caption": "2027 · 丁未 My year A year of quietly going deeper"
+   },
+   "end": {
+    "imgSrc": "https://paljagyeol.com/img/lantern_end.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false
+   },
+   "chart_labels": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "Help",
+    "6",
+    "Focus",
+    "7",
+    "8",
+    "9",
+    "10",
+    "rest",
+    "11",
+    "12",
+    "1"
+   ],
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "best": 1,
+    "buyBtn": 0,
+    "lock": 0
+   },
+   "text_all": "2027 New Year reading\nBased on your Day Master 己 (Yin Earth)\n2027 for you\n2027 · 丁未\nMy year\nA year of quietly going deeper\n\nYour Day Master 己 (Yin Earth) meets 丁 (Yin Fire) of 2027 = Insight, energy that digs deep\n\nYour 2027 at a glance\nA year of going deeper\n\nEnergy gathers in the time you spend alone.\nStudy, research and preparing for a certificate suit you, and your intuition is clear.\nToo much thinking can weigh you down, so keep light walks and good talks close by.\n\nWhat to watch for in 2027: Don't hold your worries alone\n\nThe strength of each month\n2\n3\n4\n5\nHelp\n6\nFocus\n7\n8\n9\n10\nrest\n11\nrest\n12\nrest\n1\n\nStrong month\nSteady month\nRest month\n\nIn the Four Pillars calendar the new year begins around February 4, so the chart starts in February.\n\nYour brightest month\nJuly 2027\n丁未 · Jul 7 to Aug 7, 2027\n\nWhy This month brings study and intuition growing.\n\n丁 Insight, energy that digs deep\nHelpful Fire\nAdds strength to your chart\n\nThis month carries the most strength, so “Push ahead with this” below is set for it too.\n\n2027 in five areas\n財\nMoney\nWatch what you spend on learning\n\nCourses, books and subscriptions can pile up.\n\nTry this Buy the next one after you finish this one.\n\n業\nWork & study\nDeep study shines\n\nAnswers come when you focus alone.\n\nTry this Keep up 30 minutes a day at the same time.\n\n友\nPeople\nFew people, deep ties\n\nQuiet meetings suit you better than loud ones.\n\nTry this Reach out first to two people who understand you.\n\n情\nLove & family\nThoughts need words to get across\n\nSorting it out only in your head causes misunderstandings.\n\nTry this Share one thought from today in the evening.\n\n休\nMind & body\nYou need moments to stop thinking\n\nOne worry can lead to another.\n\nTry this Walk 20 minutes a day in the sun.\n\nTwo things to remember for 2027\n\n👊\nPush ahead with this\nJul 7 to Aug 7, 2027\nStudy that goes deep\n\nWhy push ahead this month?\n\n丁\nThe energy of this month\nStudy and intuition growing\n\nFor you, 丁 (Yin Fire) is Insight, energy that digs deep.\n\n火\nWhat it gives you\nIt becomes a resource, not a burden\n\nFire energy, which is good for your chart, comes in.\n\n亥未\nHow it meets your chart\nScattered strength gathers in one place\n\nYour chart has 亥 (Pig) and this month has 未 (Goat).\nThey add strength to each other.\n\nThree good days this month\n\n庚寅\nday\nSat, Jul 10\nA day your words carry weight\n\nFor you, 庚 (Yang Metal) is Expression energy.\n寅 (Tiger) pairs with 亥 (Pig) in your chart.\n\nSet proposals and talks for this day\n\n癸卯\nday\nFri, Jul 23\nA day work opens up outside\n\nFor you, 癸 (Yin Water) is Venture energy.\n卯 (Rabbit) joins forces with 亥 (Pig) in your chart.\n\nReach out first to someone new\n\n甲寅\nday\nTue, Aug 3\nA day your name and place stand firm\n\nFor you, 甲 (Yang Wood) is Status energy.\n寅 (Tiger) pairs with 亥 (Pig) in your chart.\n\nSend applications and sign contracts on this day\n\n✋\nA month to be careful\nDec 7 to Jan 5, 2028\nToo much thrift and worry\n\nWhy be careful this month?\n\n壬\nThe energy of this month\nCarefulness turning into results\n\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\n\n水\nWhat to watch for\nYou may lean toward too much worry\n\nWater energy, which weighs on you when there is too much, comes in.\n\n子\nThe lower character\nA month that tires you with chasing\n\nFor you, 子 (Rat) is Venture energy.\nIt has you running after money and plans.\n\nAvoid just this\n\nPutting off even what you truly need\nA habit that shows up when Savings energy goes too far\n\nSkip these days for big things\n\n己巳\nday\nThu, Dec 16\n\n巳 (Snake) clashes with 亥 (Pig) in your chart.\nFor you, 己 (Yin Earth) is Companion energy.\n\nDo only what you can do alone\n\n辛巳\nday\nTue, Dec 28\n\n巳 (Snake) clashes with 亥 (Pig) in your chart.\nFor you, 辛 (Yin Metal) is Output energy.\n\nEat something good and rest\n\nHow to spend each season\nSpring · Feb to Apr\nA spring to plant one by one\n\nThis is the season of Wood. For you it brings the strength of position and responsibility.\n\nTry this Send applications and sign contracts in this season.\n\nSummer · May to Jul\nA summer that stretches out at its brightest\n\nThis is the season of Fire. For you it brings the strength of learning and help.\n\nTry this Finish studying and get certified in this season.\n\nFall · Aug to Oct\nA fall to gather little by little\n\nThis is the season of Metal. For you it brings the strength to make things and show them.\n\nTry this Share your work and ideas in this season.\n\nWinter · Nov to Jan\nA winter to rest deeply and refill\n\nThis is the season of Water. For you it brings the strength of money and results.\n\nTry this Leave big payments for the next season.\n\nAll twelve months of 2027\n\nIn the Four Pillars calendar, the new year begins around February 4, not on January 1. So the twelve months of this year run from February 2027 to January 2028.\n\nFebruary 2027\nGood month to keep going\n壬寅 · Feb 4 to Mar 5\n\nA month to build up steadily\n\nFlow\nWhat you work for stays with you.\nIt's a good time to look after steady money like pay, invoices and savings.\nWhy\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\nYou already have plenty of Water, so use it without letting it overflow.\nThis month has 寅 (Tiger) and your chart has 亥 (Pig).\nThey match well.\nMoney\n壬 Savings\nYou see money that adds up on time\n\nSet income like pay, invoices or rent arrives on the day. Leaks are easy to spot, so they're easy to cut.\n\nWork\n寅 Status\nYour place in the organization is set\n\nReports and procedures go well, and people above you remember your name. It suits applications and interviews too.\n\nPeople\n壬 Savings\nYou find out who you can trust\n\nYou can tell who keeps promises and who only talks. This month you spend time on people you want to keep.\n\nLove\n寅 Status\nSerious words are exchanged\n\nTalk of promises, what to call each other and the future feels natural. You may be introduced to their family or friends.\n\nThings like this may happen\n\nYour seat in meetings moves closer to the front. There's a day you take out your best suit.\n\n👍 Do this\n\nRaise your automatic savings\n\n✋ Skip this\n\nBuying something big because a little is left\n\nMarch 2027\nGood month to keep going\n癸卯 · Mar 6 to Apr 4\n\nA month to go out and widen your world\n\nFlow\nYou'll meet more people and more money will move.\nIf a new deal or introduction comes, look calmly at the terms first.\nWhy\nFor you, 癸 (Yin Water) is Venture, money energy that moves widely.\nYou already have plenty of Water, so use it without letting it overflow.\nThis month has 卯 (Rabbit) and your chart has 亥 (Pig).\nThey add strength to each other.\nMoney\n卯 Pressure\nSome spending makes you feel rushed\n\nPayments with deadlines overlap. You may also be paid for work done under pressure, so both sides are large.\n\nWork\n癸 Venture\nWork comes in from outside\n\nThere's more work on the move, like trips, clients, sales and new projects. Several arrive at once and the endings get weak.\n\nPeople\n卯 Pressure\nYou often have to read the room\n\nYour boss's mood decides your day. The more you hold in, the quieter or grumpier you are at home.\n\nLove\n癸 Venture\nYour eyes turn to someone new\n\nYou chat with more people on the move, at gatherings, on trips, while traveling. Many meetings start lightly and warm up fast.\n\nThings like this may happen\n\nYou may be called out on a weekend. You could be paired with someone you've been avoiding.\n\n👍 Do this\n\nSet the finish date first\n\n✋ Skip this\n\nTaking every job that comes in\n\nApril 2027\nGood month to keep going\n甲辰 · Apr 5 to May 5\n\nA month when promises and order shine\n\nFlow\nPeople notice that you did your job well.\nIt's good for formal things like exams, reviews and contracts.\nWhy\nFor you, 甲 (Yang Wood) is Status, energy that sets you straight.\n辰 (Dragon) belongs to late spring, when you tidy up what you started.\nMoney\n甲 Status\nNames and papers protect your money\n\nMoney with a procedure goes well, such as a title, a contract or public support. Follow the rules and you lose little. Break them and it shows at once.\n\nWork\n辰 Rival\nJostling for position bothers you\n\nPeople change or duties are split, and others start keeping you in check. Work you jump into in a hurry has to be redone.\n\nPeople\n甲 Status\nGood manners protect your ties this month\n\nThere are more formal occasions, such as ceremonies, greetings and official gatherings. You come across as proper, and that brings introductions and referrals.\n\nLove\n辰 Rival\nJealousy raises its head\n\nYou wonder about their day and ask who they're with. You also spend more together than usual.\n\nThings like this may happen\n\nCouple photos or wedding news shake you. You and a friend may like the same person.\n\n👍 Do this\n\nGreet everyone you should, leaving no one out\n\n✋ Skip this\n\nHiding how you feel to save face\n\nMay 2027\nGood month to keep going\n乙巳 · May 6 to Jun 5\n\nA month when heavy work makes your name\n\nFlow\nAs responsibility grows, recognition follows.\nStart the hard thing you've put off and it may come loose faster than you think.\nWhy\nFor you, 乙 (Yin Wood) is Pressure, energy that pushes you.\nThis month has 巳 (Snake) and your chart has 亥 (Pig).\nThey clash.\nMoney\n巳 Support\nMoney gathers in homes and papers\n\nMoney goes to lasting things like property, insurance or tuition. Parents or someone above you may add some.\n\nWork\n乙 Pressure\nA month when heavy work may land on you\n\nUrgent deadlines, problems to fix and orders from above pile up. It may feel like too much, but how you act now changes your place.\n\nPeople\n巳 Support\nYou grow closer to the elders in your family\n\nYou talk more with your mother, your grandmother or an old teacher. You're cared for, and you care for someone too.\n\nLove\n乙 Pressure\nYou're suddenly drawn to someone strong\n\nSomeone with presence and drive appears and sets the pace. The thrill brings tension too, so you come home drained.\n\nThings like this may happen\n\nYou go to see a home or request papers. Money spent on learning doesn't feel wasted.\n\n👍 Do this\n\nDecide after you've met three times\n\n✋ Skip this\n\nSaying yes at once to an unreasonable request\n\nJune 2027\nVery strong month\n丙午 · Jun 6 to Jul 6\n\nA month when help and learning come in\n\nFlow\nHelpers and good news come easily.\nIt's good for things that need preparing, such as learning, papers and applications.\nWhy\nFor you, 丙 (Yang Fire) is Support, energy that helps you.\nIt is Fire energy, just what helps you.\n午 (Horse) belongs to midsummer, when feelings run hot and show on your face.\nMoney\n丙 Support\nPaperwork and helpers are close at hand\n\nYou get closer to property that carries a name, like a home, a certificate or help from parents. It's money that lasts later, not cash today.\n\nWork\n午 Insight\nYou get absorbed in one thing\n\nYou get the most done when no one interrupts. But your replies and reports come late and cause misunderstandings.\n\nPeople\n丙 Support\nHelp from someone older is close\n\nYou grow closer to people who look after you, like a mentor, a teacher or your parents. Ask, and they say yes more easily than you'd think.\n\nLove\n午 Insight\nYou often hide how you feel\n\nYou like them but pretend not to, or feel hurt but say you're fine. You need time alone to be warm again.\n\nThings like this may happen\n\nYou work with your earphones in. What you study after work is more fun.\n\n👍 Do this\n\nFinish the paperwork you've put off\n\n✋ Skip this\n\nSigning on someone's word alone\n\nJuly 2027\nYour brightest month\n丁未 · Jul 7 to Aug 7\n\nA month to go deep into one thing\n\nFlow\nThe deeper you dig alone, the clearer the answer.\nSpend time on study, research and writing.\nWhy\nSee the three reasons and the good days above, under “Push ahead with this.”\nMoney\n未 Companion\nMoney gets tangled with people close to you\n\nYou often pay and receive together with friends, siblings or colleagues. If the math is vague, you end up paying more.\n\nWork\n丁 Insight\nDigging in alone suits you\n\nDeep work goes well, like research, planning or exam prep. In big meetings, words don't come easily.\n\nPeople\n未 Companion\nYou're busy with siblings and friends\n\nYou often listen to requests and worries from people your age. You come home without having told your own story.\n\nLove\n丁 Insight\nA quiet person stays on your mind\n\nYou meet someone whose thoughts interest you more than their looks. You also want to be alone, so you like them but reply late.\n\nThings like this may happen\n\nYou buy similar clothes or things and laugh about it.\n\n👍 Do this\n\nCut what you found down to one page\n\n✋ Skip this\n\nPushing the decision to next month\n\nAugust 2027\nGood month to keep going\n戊申 · Aug 8 to Sep 7\n\nA month to run together and share together\n\nFlow\nPeople gather and things grow.\nTogether you go farther than alone, but it stays comfortable only if you agree on shares first.\nWhy\nFor you, 戊 (Yang Earth) is Rival, energy that resembles you but competes with you.\n申 (Monkey) belongs to early fall, when you sort what to keep and what to let go.\nMoney\n戊 Rival\nMoney that came in leaves quickly\n\nRequests for loans, co-signing and sudden family events tend to gather. You may also spend a lot copying what others bought.\n\nWork\n申 Expression\nYou want to change how things are done\n\nYou end up saying that old procedures should be fixed. Your talent is recognized, but your tone can cost you points.\n\nPeople\n戊 Rival\nPeople gather, and so does talk\n\nGatherings grow until friends of friends join in. If money or gossip gets involved, close ties can turn awkward.\n\nLove\n申 Expression\nYou express yourself more\n\nCompliments and complaints both double. You're remembered as fun, but comparisons stay for a long time.\n\nThings like this may happen\n\nYou post more photos and watch the reactions. After an argument, you're the one who jokes first.\n\n👍 Do this\n\nPick one group and focus on it\n\n✋ Skip this\n\nTalking about someone in front of others\n\nSeptember 2027\nGood month to keep going\n己酉 · Sep 8 to Oct 7\n\nA month to push ahead on your own strength\n\nFlow\nYour thinking is clear, so what you decide alone moves fast.\nMeeting people in a similar spot gives strength to you both.\nWhy\nFor you, 己 (Yin Earth) is Companion, energy like your own.\n酉 (Rooster) belongs to mid-fall, when results show clearly.\nMoney\n酉 Output\nMoney for daily life is comfortable\n\nWork keeps coming and there's enough for food and living costs. The strength here is in continuing, not in growing fast.\n\nWork\n己 Companion\nPeople who run with you give you strength\n\nYou work in step with colleagues in similar jobs. But it's easy to lose track of whose result it is.\n\nPeople\n酉 Output\nPeople gather at your home\n\nYou spend more time eating and resting with family or friends. Someone who needs your care, like a child or a junior, follows you around.\n\nLove\n己 Companion\nSomeone as easy as a friend comes near\n\nTalk flows with people in a similar spot, from a club, school or work. The spark is mild, but they get your jokes.\n\nThings like this may happen\n\nA regular customer brings another one. Your fridge stays full this month.\n\n👍 Do this\n\nStay to the end when a group gets together\n\n✋ Skip this\n\nHolding back a reply out of pride\n\nOctober 2027\nGood month to keep going\n庚戌 · Oct 8 to Nov 7\n\nA month when new ideas leap out\n\nFlow\nNew ideas come easily and your words carry weight.\nIt's good for anything that shows who you are, like a proposal, a profile or a talk.\nWhy\nFor you, 庚 (Yang Metal) is Expression, energy that breaks the frame and shows itself.\n戌 (Dog) belongs to late fall, when you want to protect what you gathered.\nMoney\n庚 Expression\nYou see a new way to earn\n\nIdeas, promotion and online sales connect to money. But clash with a boss or an office and it comes back as a fine or a penalty.\n\nWork\n庚 Expression\nYour unusual ideas stand out\n\nYou shine in planning, presenting and promoting. Old ways feel stuffy, so you may talk back to someone above you.\n\nPeople\n庚 Expression\nA month when you say what needs saying\n\nWords you've held back come out. You're popular when you're witty, but blunt truths told to someone above you are remembered for a long time.\n\nLove\n庚 Expression\nOne word draws them in, one word starts a fight\n\nYour face and your words come alive and you stand out. You confess quickly and complain quickly too, so one joke can cool a good mood.\n\nThings like this may happen\n\nYour idea is chosen in a meeting, and one person there is left feeling awkward.\n\n👍 Do this\n\nPick just one and sell it small\n\n✋ Skip this\n\nEnding a deal in anger\n\nNovember 2027\nMonth to hold steady\n辛亥 · Nov 8 to Dec 6\n\nA month to make, eat and laugh\n\nFlow\nYou may lean toward comfort and let tasks pile up.\nFinish just one a day and the flow won't break.\nWhy\nFor you, 辛 (Yin Metal) is Output, the energy you create.\nThis month has 亥 (Pig), the same as your chart, so your own way becomes clearer.\nMoney\n亥 Savings\nYour household gets steadier\n\nRent, savings and living costs settle into place. You don't mind matching every last cent this month.\n\nWork\n辛 Output\nFamiliar work goes smoothly\n\nMaking, teaching and organizing bring results. The work adds up this month even without rushing.\n\nPeople\n亥 Savings\nYou get along better with those you live with\n\nYou and your partner or family work in step. You show your heart by what you do more than what you say.\n\nLove\n辛 Output\nYou grow fond over food and laughter\n\nYou relax and speak more softly, so people come up to you easily. A diner, a café or a walk suits you better than a fancy place.\n\nThings like this may happen\n\nYou fix something broken and hear a thank you.\n\n👍 Do this\n\nFinish your single easiest task in the morning.\n\n✋ Skip this\n\nChoosing only the easy work\n\nDecember 2027\nMonth to rest\n壬子 · Dec 7 to Jan 5\n\nA month to balance the year's budget\n\nFlow\nMoney worries may grow until you put off even what you need.\nWrite needs and wants in separate lists.\nWhy\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\nYou already have plenty of Water, so use it without letting it overflow.\n子 (Rat) belongs to midwinter, quiet outside and busy inside.\nMoney\n子 Venture\nYour money moves in bigger amounts\n\nWith more buying, selling and moving, your balance changes often. What remains is decided in the last week.\n\nWork\n子 Venture\nWork grows as much as you move\n\nYou catch chances going between clients and the field. Sitting at a desk actually slows you down.\n\nPeople\n子 Venture\nOutside plans push home aside\n\nWith many people to meet, family time shrinks. Something may come up with your father or an older relative.\n\nLove\n子 Venture\nGo out and connections follow\n\nThere are many chances to start talking, on a trip, at an event, in a new neighborhood. Spontaneous plans are more fun.\n\nThings like this may happen\n\nAn unplanned drive or a late movie happens. The cost of dates grows too.\n\n👍 Do this\n\nLeave big things for next month and finish what you're doing first.\n\n✋ Skip this\n\nCutting people off over gain and loss\n\nJanuary 2028\nMonth to hold steady\n癸丑 · Jan 6 to Feb 3\n\nA month to gather in what you started\n\nFlow\nYou may take on too much and scatter your money and time.\nTie up what you're doing before you start something new.\nWhy\nFor you, 癸 (Yin Water) is Venture, money energy that moves widely.\nYou already have plenty of Water, so use it without letting it overflow.\n丑 (Ox) belongs to the end of winter, with strength to prepare without rushing.\nMoney\n癸 Venture\nBig money comes and goes this month\n\nLarger sums than usual move through deals, bonuses or sales. You earn fast and you spend fast.\n\nWork\n丑 Companion\nYou want to do it your way\n\nYou dislike interference and want to finish things alone. The order of shared work often gets mixed up.\n\nPeople\n癸 Venture\nYour circle suddenly grows\n\nYou meet more people outside, through events, trips and introductions. You're meeting widely, so deep talks are rare.\n\nLove\n丑 Companion\nSomeone familiar catches your eye\n\nYou end up alone with someone who has been around for a long time. A shared hobby or neighborhood is what connects you.\n\nThings like this may happen\n\nYou hear more than two investment or business offers. A big purchase like a car, an appliance or a trip comes to mind.\n\n👍 Do this\n\nDrop one plan and rest well that evening.\n\n✋ Skip this\n\nTesting several people at once\n\nMy promise to myself this year\nA year of quietly going deeper\nSave this screen and open it on a hard day\n\nThis is a light reading of the new year. For decisions about health, law or money, please consult a qualified professional."
+  },
+  "pageerrors": [],
+  "requestfailed": [
+   [
+    "http://127.0.0.1:37845/mongsil_library.css?v=20270102b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.css?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.js?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.js?v=20270102d",
+    "net::ERR_ABORTED"
+   ]
+  ],
+  "console_errors": [
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  ]
+ },
+ "v1_ja": {
+  "lang": "ja",
+  "ver": "v1",
+  "free": {
+   "err": null,
+   "has_res": true,
+   "ovT": "2027 신년 결",
+   "res_title": "2027年 丁未の年、あなたの一年",
+   "text_len": 842,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 己（つちのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気 2027年 一年のまとめ 深まる年 ひとりの時間に力が集まる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、わたしに一行ずつ お金 学びに使うお金を見直します 仕事 ",
+   "imgs": {
+    "count": 0,
+    "items": [],
+    "broken": []
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   }
+  },
+  "paid": {
+   "has_res": true,
+   "text_len": 9565,
+   "imgs": {
+    "count": 2,
+    "items": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ],
+    "broken": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ]
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "cover": {
+    "imgSrc": "https://paljagyeol.com/img/guide_cover.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false,
+    "rect": {
+     "w": 320,
+     "h": 400
+    },
+    "caption": "2027年 丁未 わたしの一年 静かに深まる年"
+   },
+   "end": {
+    "imgSrc": "https://paljagyeol.com/img/lantern_end.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false
+   },
+   "chart_labels": [
+    "2",
+    "月",
+    "3",
+    "4",
+    "5",
+    "学び",
+    "6",
+    "洞察",
+    "7",
+    "8",
+    "9",
+    "10",
+    "休み",
+    "11",
+    "12",
+    "1"
+   ],
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "best": 1,
+    "buyBtn": 0,
+    "lock": 0
+   },
+   "text_all": "2027年 新年の運勢\n丁未の年・あなたの日干 己（つちのと） をもとに\n2027年 丁未の年、あなたの一年\n2027年 丁未\nわたしの一年\n静かに深まる年\n\nあなたの日干 己（つちのと） × 2027年の天干 丁（ひのと） = 偏印、深く掘り下げる気\n\n2027年 一年のまとめ\n深まる年\n\nひとりの時間に力が集まる流れです。\n勉強、研究、資格の準備など、深く掘り下げることが合い、直感もよく働きます。\n考えごとが増えて気持ちが重くなることもあるので、軽い散歩とおしゃべりをそばに置いてください。\n\n2027年に気をつけたいこと：心配をひとりで抱えない\n\n十二か月の力\n2\n月\n3\n月\n4\n月\n5\n月\n学び\n6\n月\n洞察\n7\n月\n8\n月\n9\n月\n10\n月\n休み\n11\n月\n休み\n12\n月\n休み\n1\n月\n\n力がつく月\nふつうの月\n休む月\n\n四柱推命の新年は立春（2月4日ごろ）に始まるので、2月から描きました。\n\n比較的明るい月\n2027年7月\n丁未月・7月7日〜8月7日\n\n理由 学びと直感が育つ力が入ります。\n\n丁 偏印、深く掘り下げる気\n助ける火の気\n四柱に力を足す（三合）\n\nいちばん力が乗る月なので、下の「しっかり進めたいこと」もこの月に合わせました。\n\n五つの面から見る2027年\n財\nお金\n学びに使うお金を見直します\n\n講座や本、定額サービスがたまりやすくなります。\n\nこうしてみましょう一つ終えてから次のものを買います。\n\n業\n仕事と勉強\n深く掘る勉強が光ります\n\nひとりで集中するときに答えが出る年です。\n\nこうしてみましょう同じ時間に一日30分ずつ続けます。\n\n友\n人\n少ない人と深く付き合います\n\nにぎやかな場より、静かな出会いが合います。\n\nこうしてみましょう心の通うふたりに先に連絡します。\n\n情\n恋と家族\n考えは言葉にしてこそ通じます\n\n心の中だけで整理して、誤解が生まれます。\n\nこうしてみましょう今日思ったことを一つ、夜に話して聞かせます。\n\n休\n心と体\n考えを止める時が必要です\n\n心配が次々に続きやすくなります。\n\nこうしてみましょう日の光を浴びて一日20分歩きます。\n\n2027年、この二つだけ覚えておきましょう\n\n👊\nしっかり進めたいこと\n2027年7月7日〜8月7日\n深く掘り下げる勉強\n\nなぜこの月に進めるのでしょう？\n\n丁\nこの月の気\n学びと直感が育つ力\n\n7月の丁（ひのと）はあなたにとって偏印、深く掘り下げる気です。\n\n火\n自分にくれる力\n負担より元手になります\n\nあなたの四柱に足すとよい火の気が入ります。\n\n亥未\n自分の四柱との関係\n散っていた力が一か所に集まります\n\nあなたの四柱の亥（い）とこの月の未（ひつじ）はお互いに力を足します（三合の二文字）。\n\nこの月のよい日 三日\n\n庚寅\n日\n7月10日（土）\n言葉に力が乗る日\n\n庚（かのえ）はあなたにとって傷官です。\n寅（とら）があなたの四柱の亥（い）と対になります。\n\n提案と発表をこの日に合わせます\n\n癸卯\n日\n7月23日（金）\n外の仕事がひらける日\n\n癸（みずのと）はあなたにとって偏財です。\n卯（う）があなたの四柱の亥（い）と力を合わせます。\n\n新しく会う人に先に連絡します\n\n甲寅\n日\n8月3日（火）\n名前と立場が立つ日\n\n甲（きのえ）はあなたにとって正官です。\n寅（とら）があなたの四柱の亥（い）と対になります。\n\n応募と契約をこの日にします\n\n✋\n気をつけたい月と避けたいこと\n2027年12月7日〜1月5日\n行きすぎた節約と心配\n\nなぜこの月に気をつけるのでしょう？\n\n壬\nこの月の気\nていねいさが結果になる力\n\n12月の壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\n\n水\nこの月に気をつけたいこと\n心配のしすぎに傾きやすくなります\n\n多すぎると負担になる水の気が入ります。\n\n子\n下の文字の力\n追いかけて疲れる月です\n\nこの月の子（ね）はあなたにとって偏財です。\nお金と約束を追いかけさせる文字です。\n\nこれだけは避けましょう\n\n本当に必要なものまで先延ばしにする\nこの月に入る正財の力が行きすぎたときに出るくせです\n\n大きなことはこの日を外しましょう\n\n己巳\n日\n12月16日（木）\n\n巳（み）があなたの四柱の亥（い）とぶつかります（冲）。\n己（つちのと）はあなたにとって比肩です。\n\nひとりでできることだけをします\n\n辛巳\n日\n12月28日（火）\n\n巳（み）があなたの四柱の亥（い）とぶつかります（冲）。\n辛（かのと）はあなたにとって食神です。\n\nおいしいものを食べて休みます\n\n四つの季節の過ごし方\n春 · 2月〜4月\n一つずつ植えていく春\n\n木の気の季節です。あなたには官星、立場と責任の力になります。\n\nこうしてみましょう応募と契約をこの時にします\n\n夏 · 5月〜7月\nいちばん明るく伸びる夏\n\n火の気の季節です。あなたには印星、学びと助けの力になります。\n\nこうしてみましょう資格と勉強をこの時に終えます\n\n秋 · 8月〜10月\n少しずつ収める秋\n\n金の気の季節です。あなたには食傷、作って表に出す力になります。\n\nこうしてみましょう作ったものと考えをこの時に出します\n\n冬 · 11月〜1月\nゆっくり休んで満たす冬\n\n水の気の季節です。あなたには財星、お金と結果の力になります。\n\nこうしてみましょう大きな支払いは次の季節に回します\n\n2027年の十二か月\n\n四柱推命の新年は1月1日ではなく、立春（2月4日ごろ）に始まります。そのため、2027年2月から2028年1月までが丁未の年の十二か月です。\n\n2027年2月\n続けていくのによい月\n壬寅月・2月4日〜3月5日\n\nこつこつ積む月です\n\n流れ\nがんばった分だけ積み上がる時期です。\n給料、精算、貯金など、決まったお金をととのえるのに向いています。\n理由\n壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の寅（とら）はあなたの四柱の亥（い）とよく合います（六合）。\nお金\n壬 正財\nきちんと積み上がるお金が見えます\n\n給料、精算、家賃収入など、決まったお金が決まった日に入ります。もれるお金もよく見えて、減らしやすい月です。\n\n仕事\n寅 正官\n組織の中で場所が決まります\n\n報告と手順がよく合い、上の人が自分の名前を覚えます。応募書類や面接にも似合う気です。\n\n人\n壬 正財\n信頼できる人がしぼられます\n\n約束を守る人と口だけの人の違いが見えます。長く付き合いたい人に時間を使うようになる月です。\n\n恋\n寅 正官\n責任のある言葉をかわす時期です\n\n約束、呼び方、これからの話が自然です。相手の家族や友人に紹介されやすくなります。\n\nこんなことが起きやすい月です\n\n会議で座る席が前のほうに変わります。スーツを出して着る日があります。\n\n👍 おすすめ\n\n自動の積み立てを増やす\n\n✋ 控えたいこと\n\n少し残ったからと大きな買い物をする\n\n2027年3月\n続けていくのによい月\n癸卯月・3月6日〜4月4日\n\n外に出て広げる月です\n\n流れ\n会う人と行き来するお金が一緒に増えます。\n新しい取引や紹介が来たら、まず条件を落ち着いて見てください。\n理由\n癸（みずのと）はあなたにとって偏財、広く行き来するお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の卯（う）はあなたの四柱の亥（い）とお互いに力を足します（三合の二文字）。\nお金\n卯 偏官\n気がせかされる出費があります\n\n期限の決まったお金が重なります。プレッシャーの中で仕事をこなして受け取るお金もあり、出入りがどちらも大きくなります。\n\n仕事\n癸 偏財\n外から仕事が入ってきます\n\n出張、取引先、営業、新しい企画など、動く仕事が多くなります。一度にいくつも来て、締めくくりが弱くなります。\n\n人\n卯 偏官\n気をつかうことが多い時期です\n\n上の人の機嫌に一日が左右されます。こらえた分だけ、家に帰ると口数が減ったり、いらいらしたりします。\n\n恋\n癸 偏財\n新しい人に目が向く月です\n\n集まり、出張、旅行など、動く場で言葉をかわす人が増えます。軽く始まる出会いが多く、盛り上がるのも早い時期です。\n\nこんなことが起きやすい月です\n\n週末に呼び出されることがあります。避けていた人と同じ組になることもあります。\n\n👍 おすすめ\n\n終える日から決める\n\n✋ 控えたいこと\n\n来る仕事を全部受ける\n\n2027年4月\n続けていくのによい月\n甲辰月・4月5日〜5月5日\n\n約束と順序が光る月です\n\n流れ\n任されたことをきちんとやりとげた姿が目にとまる時期です。\n試験、評価、契約など、あらたまったことに向いています。\n理由\n甲（きのえ）はあなたにとって正官、自分をまっすぐ立てる気です。\nこの月の辰（たつ）は晩春の文字なので、広げたものを整理するようになります。\nお金\n甲 正官\n名前と書類がお金を守ります\n\n肩書、契約、公的な支援など、手続きのあるお金がうまく進みます。決まりどおりにすれば損が少なく、破るとすぐに表に出ます。\n\n仕事\n辰 劫財\n場所の取り合いが気になります\n\n人が変わったり、受け持ちが分かれたりして、けん制が生まれます。急いで引き受けた仕事は、やり直しになります。\n\n人\n甲 正官\n礼儀が仲を守ってくれる月です\n\n冠婚葬祭、あいさつ、公式の集まりなど、あらたまった場が多くなります。言葉と行いのきちんとした人に見えて、紹介や推薦を受けます。\n\n恋\n辰 劫財\nやきもちが顔を出します\n\n相手の一日が気になり、だれといるのか聞いてしまいます。一緒に使うお金も、ふだんより多くなります。\n\nこんなことが起きやすい月です\n\nカップルの写真や結婚の知らせに心が揺れます。友人と同じ人をいいと思うこともあります。\n\n👍 おすすめ\n\nあいさつする先をもれなく書き出す\n\n✋ 控えたいこと\n\n体面のために本音を隠す\n\n2027年5月\n続けていくのによい月\n乙巳月・5月6日〜6月5日\n\n重い仕事で名前が立つ月です\n\n流れ\n責任が大きくなる分、評価もついてきます。\n先延ばしにした難しいことを始めると、思ったより早くほどけます。\n理由\n乙（きのと）はあなたにとって偏官、自分を押してくる気です。\nこの月の巳（み）はあなたの四柱の亥（い）とぶつかります（冲）。\nお金\n巳 正印\n家と書類にお金が集まります\n\n不動産、保険、学費など、長く続くところにお金が入ります。親や上の人が足してくれることもあります。\n\n仕事\n乙 偏官\n重い仕事を任されやすい月です\n\n急な締め切り、問題の後始末、上の人の指示が重なります。手に余っても、こういう時に見せた姿で立場が変わります。\n\n人\n巳 正印\n家の年上の人と近づきます\n\n母、祖母、昔の先生と話すことが多くなります。世話をしてもらい、自分もだれかの世話をします。\n\n恋\n乙 偏官\n強い人にあっという間にひかれます\n\n存在感があり、ぐいぐい進む人が現れて、速さを引っぱっていきます。ときめく分だけ緊張も大きく、会ってくると力が抜けます。\n\nこんなことが起きやすい月です\n\n家を見に行ったり、書類を取ったりします。学びに使ったお金は惜しくありません。\n\n👍 おすすめ\n\n三回会ってから気持ちを決める\n\n✋ 控えたいこと\n\n無理な頼みにすぐ応じる\n\n2027年6月\n力が大きくつく月\n丙午月・6月6日〜7月6日\n\n助けと学びが入ってくる月です\n\n流れ\n助けてくれる人とよい知らせが入りやすい時期です。\n学び、書類、申請など、準備のいることに向いています。\n理由\n丙（ひのえ）はあなたにとって正印、自分を助けてくれる気です。\nちょうどあなたの助けになる火の気です。\nこの月の午（うま）は真夏の文字なので、気持ちが熱く表情にすべて出ます。\nお金\n丙 正印\n書類と助けが近い月です\n\n家、住まいの申し込み、資格、親の助けなど、名前が書かれる財産と近づきます。今すぐの現金より、後に残るお金です。\n\n仕事\n午 偏印\n一つのことに深くはまります\n\nじゃまされない時間に、いちばん多くこなします。そのかわり、連絡と報告が遅れて誤解されます。\n\n人\n丙 正印\n年上の人の助けが近い月です\n\n先輩、先生、親など、自分を気にかけてくれる人と近づきます。頼むと、思ったより簡単に聞いてくれます。\n\n恋\n午 偏印\n気持ちを隠す日が多くなります\n\n好きなのに知らないふりをしたり、さびしいのに大丈夫だと言ったりします。ひとりの時間があってこそ、またやさしくなれます。\n\nこんなことが起きやすい月です\n\nイヤホンをつけて仕事をします。帰ってから学ぶことのほうが、もっと楽しくなります。\n\n👍 おすすめ\n\n先延ばしにした書類を終える\n\n✋ 控えたいこと\n\n人の話だけを聞いて署名する\n\n2027年7月\n明るい月\n丁未月・7月7日〜8月7日\n\n一つのことに深くはまる月です\n\n流れ\nひとりで深く掘るほど答えが見える時期です。\n勉強、調べもの、文章を書くことに時間を使ってみてください。\n理由\n前の「しっかり進めたいこと」に、三つの理由とよい日を書きました。\nお金\n未 比肩\n近い人とお金がからみます\n\n友人、きょうだい、同僚と、一緒に払い一緒に受け取ることが多くなります。計算をあいまいにすると、自分が多く払う側になります。\n\n仕事\n丁 偏印\nひとりで掘り下げる仕事が合います\n\n研究、企画、試験の準備など、深く見る仕事がよく進みます。大勢の会議では言葉があまり出てきません。\n\n人\n未 比肩\nきょうだいや友人のことで忙しくなります\n\n同年代の頼みや悩みを聞くことが多くなります。自分の話は、できないまま帰ってきます。\n\n恋\n丁 偏印\n口数の少ない人が心に残ります\n\n見た目より、考えていることが気になる人に会います。ひとりでいたい気持ちも一緒に大きくなり、好きなのに連絡が遅れる月です。\n\nこんなことが起きやすい月です\n\n似た服や品物を買って笑い合います。\n\n👍 おすすめ\n\n見つけたものを紙一枚にまとめる\n\n✋ 控えたいこと\n\n決めることを来月に回す\n\n2027年8月\n続けていくのによい月\n戊申月・8月8日〜9月7日\n\n一緒に走り、一緒に分け合う月です\n\n流れ\n人が集まり、ことが大きくなる時期です。\n一緒ならひとりより遠くまで行けますが、取り分は先に決めておくと楽です。\n理由\n戊（つちのえ）はあなたにとって劫財、自分と似ていて競い合う気です。\nこの月の申（さる）は初秋の文字なので、残すものと手放すものを選び分けます。\nお金\n戊 劫財\n入ったお金が早く出ていきます\n\n貸してほしいという話、保証人、急なご祝儀や香典が重なりやすい気です。人が買ったものを見てつられて買うお金も大きくなります。\n\n仕事\n申 傷官\nやり方を変えたくなります\n\n古い手順を直そうと言うようになります。才能は認められますが、話し方で点を落としやすい時期です。\n\n人\n戊 劫財\n人が集まり、話も集まります\n\n集まりが大きくなり、知り合いの知り合いまで混ざります。お金やうわさがからむと、近い仲が気まずくなりやすい時期です。\n\n恋\n申 傷官\n気持ちを表すことが増える時期です\n\nほめ言葉も甘えた文句も、ふだんの二倍です。おもしろい人として覚えられますが、比べる言葉は長く残ります。\n\nこんなことが起きやすい月です\n\n写真をたくさん載せて、反応をのぞきます。言い合いのあと、先に冗談をかけるのは自分です。\n\n👍 おすすめ\n\n集まりを一つ選んで集中する\n\n✋ 控えたいこと\n\n大勢の前で人の話をする\n\n2027年9月\n続けていくのによい月\n己酉月・9月8日〜10月7日\n\n自分の力で進めていく月です\n\n流れ\n考えがはっきりして、ひとりで決めたことが早く進みます。\n似た立場の人に会うと、お互いの力になります。\n理由\n己（つちのと）はあなたにとって比肩、自分と同じ気です。\nこの月の酉（とり）は秋まんなかの文字なので、結果がはっきり表れます。\nお金\n酉 食神\n食べていくお金が楽になります\n\n仕事が途切れず、食費と生活費にゆとりが出ます。急に増やすより、続けてきたことを続ける力です。\n\n仕事\n己 比肩\n一緒に走る人が力になります\n\n似た仕事をする同僚と息が合います。そのかわり、だれの成果なのかがあいまいになりやすい月です。\n\n人\n酉 食神\n家に人が集まります\n\n家族や友人と食べて休む時間が多くなります。子どもや後輩など、面倒を見る相手がついてきます。\n\n恋\n己 比肩\n友人のように気楽なご縁が近づきます\n\nサークル、同窓生、同僚など、立場の似た人と話がはずみます。ときめきは弱くても、冗談の通じる相手です。\n\nこんなことが起きやすい月です\n\n常連のお客さんが別のお客さんを連れてきます。冷蔵庫がいっぱいになる月です。\n\n👍 おすすめ\n\n大勢で会う場に最後まで残る\n\n✋ 控えたいこと\n\n意地を張って返事を遅らせる\n\n2027年10月\n続けていくのによい月\n庚戌月・10月8日〜11月7日\n\n新しい考えが飛び出す月です\n\n流れ\n新しい考えが浮かびやすく、言葉に力が乗ります。\n提案書、紹介文、発表など、自分を見せることに向いています。\n理由\n庚（かのえ）はあなたにとって傷官、型を破って表に出す気です。\nこの月の戌（いぬ）は晩秋の文字なので、収めたものを守りたい気持ちが大きくなります。\nお金\n庚 傷官\n新しい方法で稼ぐ道が見えます\n\nアイデア、宣伝、ネット販売など、表に出すことがお金とつながります。そのかわり、上の人や役所とぶつかると、罰金や違約金になって返ってきます。\n\n仕事\n庚 傷官\nとびぬけた考えが目にとまります\n\n企画、発表、宣伝で光ります。古いやり方がもどかしくて、上の人の言葉に口をはさみたくなる月でもあります。\n\n人\n庚 傷官\n言うべきことを言う月です\n\nこらえてきた言葉が口から出ます。機転で笑わせるときは人気がありますが、上の人への正論は長く残ります。\n\n恋\n庚 傷官\nひと言でひきつけ、ひと言でけんかになります\n\n表情と話し方が生き生きして、目にとまる月です。告白も早く、いやなことを言うのも早いので、よい雰囲気が冗談一つで冷めることがあります。\n\nこんなことが起きやすい月です\n\n会議で自分の意見が通り、その場で気まずくなった人もひとり出てきます。\n\n👍 おすすめ\n\n一つだけ選んで小さく売ってみる\n\n✋ 控えたいこと\n\n勢いで取引をやめる\n\n2027年11月\nしばらく守る月\n辛亥月・11月8日〜12月6日\n\n作って、食べて、笑う月です\n\n流れ\n楽なほうへ傾いて、やることがたまりやすくなります。\n一日に一つ終えるだけでも流れはくずれません。\n理由\n辛（かのと）はあなたにとって食神、自分が生み出す気です。\nこの月の亥（い）はあなたの四柱と同じ文字なので、自分らしいやり方がはっきりします。\nお金\n亥 正財\n暮らしがしっかりします\n\n家賃、貯金、生活費が落ち着く場所におさまります。一円単位で合わせることが苦にならない月です。\n\n仕事\n辛 食神\n手になじんだ仕事がすらすら進みます\n\n作る、教える、まとめる仕事で成果が出ます。急がなくても量がたまっていく月です。\n\n人\n亥 正財\n暮らしをともにする仲がよくなります\n\n配偶者や家族と息が合います。言葉より、してあげたことで気持ちを伝えるようになります。\n\n恋\n辛 食神\n食べて笑う場で情がわきます\n\n緊張がほどけて話し方がやわらかくなり、人が気軽に近づいてきます。華やかな場より、食堂、カフェ、散歩が似合います。\n\nこんなことが起きやすい月です\n\nこわれたものを直して、ありがとうと言われます。\n\n👍 おすすめ\n\nいちばん簡単なことを一つ、朝のうちに終えてください。\n\n✋ 控えたいこと\n\n楽な仕事だけを選ぶ\n\n2027年12月\n休む月\n壬子月・12月7日〜1月5日\n\n一年の暮らしを合わせてみる月です\n\n流れ\nお金の心配が大きくなり、必要なものまで先延ばしにしやすくなります。\n必要なものと欲しいものを分けて書いてみてください。\n理由\n壬（みずのえ）はあなたにとって正財、こつこつ積み上げるお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の子（ね）は真冬の文字なので、外は静かでも中は忙しくなります。\nお金\n子 偏財\nお金の動きが大きくなります\n\n売り買いと移動が多く、口座の数字がよく変わります。残るお金は、最後の週に決まります。\n\n仕事\n子 偏財\n動いた分だけ仕事が大きくなります\n\n取引先と現場を行き来しながら、機会をつかみます。机に座っていると、かえって仕事が進みません。\n\n人\n子 偏財\n外の約束が家のことを押しやります\n\n会う人が多く、家族と過ごす時間が減ります。父や年上の親せきのことで用事ができることもあります。\n\n恋\n子 偏財\n外に出ると、ご縁がつきます\n\n旅先、行事の会場、新しい町で、話しかけることが多くなります。思いつきで決めた約束のほうが楽しめます。\n\nこんなことが起きやすい月です\n\n予定になかったドライブや深夜の映画ができます。デートの費用も一緒に大きくなります。\n\n👍 おすすめ\n\n大きなことは来月に回し、続けてきたことから終えてください。\n\n✋ 控えたいこと\n\n損得だけで人を切る\n\n2028年1月\nしばらく守る月\n癸丑月・1月6日〜2月3日\n\n広げたことを収める月です\n\n流れ\n手を広げて、お金と時間が散りやすくなります。\n新しく始めるより、続けてきたことから区切りをつけてください。\n理由\n癸（みずのと）はあなたにとって偏財、広く行き来するお金の気です。\nすでに十分ある水の気なので、あふれないように使います。\nこの月の丑（うし）は冬の終わりの文字なので、急がず準備する力があります。\nお金\n癸 偏財\n大きなお金が出入りする月です\n\n取引、ボーナス、品物の販売など、ふだんより大きな単位のお金が動きます。稼ぐのも早く、使うのも早い月です。\n\n仕事\n丑 比肩\n自分のやり方でしたくなります\n\n口出しがいやで、ひとりで受け持って終えたい時期です。同僚と分けた仕事は、順番がよくこんがらがります。\n\n人\n癸 偏財\n知り合いがぐんと増えます\n\n行事、出張、紹介など、外で会う人が多くなります。広く知り合う時期なので、深い話はあまり出ません。\n\n恋\n丑 比肩\n見慣れた人に目が向きます\n\n長くそばにいた人と、ふたりきりになることがあります。同じ趣味や同じ町が、ふたりをつなぐ力です。\n\nこんなことが起きやすい月です\n\n投資や事業の誘いを何度か聞きます。車、家電、旅行など、大きな支払いが浮かぶ時期です。\n\n👍 おすすめ\n\n約束を一つ減らして、その夜はゆっくり休んでください。\n\n✋ 控えたいこと\n\n同時に何人もの気持ちをためす\n\n今年のわたしとの約束\n静かに深まる年\n画面を保存して、つらい日に開いてみてください\n\n新しい年の流れを軽く読んだお話です。健康・法律・お金に関する決めごとは、必ず専門家にご相談ください。"
+  },
+  "pageerrors": [],
+  "console_errors": [
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  ],
+  "requestfailed": [
+   [
+    "http://127.0.0.1:37845/reviews_section.css?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.css?v=20270102b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.js?v=20270102d",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.js?v=20261226b",
+    "net::ERR_ABORTED"
+   ]
+  ],
+  "ovT": "2027 신년 결"
+ },
+ "v1_en": {
+  "lang": "en",
+  "ver": "v1",
+  "free": {
+   "err": null,
+   "has_res": true,
+   "ovT": "2027 신년 결",
+   "res_title": "2027 for you",
+   "text_len": 1544,
+   "text_head": "2027 New Year reading Based on your Day Master 己 (Yin Earth) 2027 for you Your Day Master 己 (Yin Earth) meets 丁 (Yin Fire) of 2027 = Insight, energy that digs deep Your 2027 at a glance A year of going deeper Energy gathers in the time you spend alone. There a",
+   "imgs": {
+    "count": 0,
+    "items": [],
+    "broken": []
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   }
+  },
+  "paid": {
+   "has_res": true,
+   "text_len": 20222,
+   "imgs": {
+    "count": 2,
+    "items": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ],
+    "broken": [
+     {
+      "src": "https://paljagyeol.com/img/guide_cover.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     },
+     {
+      "src": "https://paljagyeol.com/img/lantern_end.jpg",
+      "complete": false,
+      "nw": 810,
+      "nh": 1440,
+      "alt": "",
+      "cls": "",
+      "w": 320,
+      "h": 400
+     }
+    ]
+   },
+   "overflow": [],
+   "roundup": {
+    "docSw": 390,
+    "docCw": 390,
+    "ovBodySw": 390,
+    "ovBodyCw": 390
+   },
+   "ko_left": [
+    "ov-brand :: 팔자결",
+    "ovT :: 2027 신년 결",
+    "BUTTON :: 오전",
+    "BUTTON :: 오후",
+    "nyTOut :: 오후 2:30",
+    "clk-cap :: 시",
+    "clk-cap :: 분",
+    "clk-stp :: 1분 빼기",
+    "clk-stp :: 1분 더하기"
+   ],
+   "cover": {
+    "imgSrc": "https://paljagyeol.com/img/guide_cover.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false,
+    "rect": {
+     "w": 320,
+     "h": 400
+    },
+    "caption": "2027 · 丁未 My year A year of quietly going deeper"
+   },
+   "end": {
+    "imgSrc": "https://paljagyeol.com/img/lantern_end.jpg",
+    "nw": 810,
+    "nh": 1440,
+    "complete": false
+   },
+   "chart_labels": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "learn",
+    "6",
+    "see",
+    "7",
+    "8",
+    "9",
+    "10",
+    "rest",
+    "11",
+    "12",
+    "1"
+   ],
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "best": 1,
+    "buyBtn": 0,
+    "lock": 0
+   },
+   "text_all": "2027 New Year reading\nBased on your Day Master 己 (Yin Earth)\n2027 for you\n2027 · 丁未\nMy year\nA year of quietly going deeper\n\nYour Day Master 己 (Yin Earth) meets 丁 (Yin Fire) of 2027 = Insight, energy that digs deep\n\nYour 2027 at a glance\nA year of going deeper\n\nEnergy gathers in the time you spend alone.\nStudy, research and preparing for a certificate suit you, and your intuition is clear.\nToo much thinking can weigh you down, so keep light walks and good talks close by.\n\nWhat to watch for in 2027: Don't hold your worries alone\n\nThe strength of each month\n2\n3\n4\n5\nlearn\n6\nsee\n7\n8\n9\n10\nrest\n11\nrest\n12\nrest\n1\n\nStrong month\nSteady month\nRest month\n\nIn the Four Pillars calendar the new year begins around February 4, so the chart starts in February.\n\nYour brighter month\nJuly 2027\n丁未 · Jul 7 to Aug 7, 2027\n\nWhy This month brings study and intuition growing.\n\n丁 Insight, energy that digs deep\nHelpful Fire\nAdds strength to your chart\n\nThis month carries the most strength, so “Push ahead with this” below is set for it too.\n\n2027 in five areas\n財\nMoney\nWatch what you spend on learning\n\nCourses, books and subscriptions can pile up.\n\nTry this Buy the next one after you finish this one.\n\n業\nWork & study\nDeep study shines\n\nAnswers come when you focus alone.\n\nTry this Keep up 30 minutes a day at the same time.\n\n友\nPeople\nFew people, deep ties\n\nQuiet meetings suit you better than loud ones.\n\nTry this Reach out first to two people who understand you.\n\n情\nLove & family\nThoughts need words to get across\n\nSorting it out only in your head causes misunderstandings.\n\nTry this Share one thought from today in the evening.\n\n休\nMind & body\nYou need moments to stop thinking\n\nOne worry can lead to another.\n\nTry this Walk 20 minutes a day in the sun.\n\nTwo things to remember for 2027\n\n👊\nPush ahead with this\nJul 7 to Aug 7, 2027\nStudy that goes deep\n\nWhy push ahead in this month?\n\n丁\nThe energy of this month\nStudy and intuition growing\n\nFor you, 丁 (Yin Fire) is Insight, energy that digs deep.\n\n火\nWhat it gives you\nIt becomes a resource, not a burden\n\nFire energy, which is good for your chart, comes in.\n\n亥未\nHow it meets your chart\nScattered strength gathers in one place\n\nYour chart has 亥 (Pig) and this month has 未 (Goat).\nThey add strength to each other.\n\nThree good days this month\n\n庚寅\nday\nSat, Jul 10\nA day your words carry weight\n\nFor you, 庚 (Yang Metal) is Expression energy.\n寅 (Tiger) pairs with 亥 (Pig) in your chart.\n\nSet proposals and talks for this day\n\n癸卯\nday\nFri, Jul 23\nA day work opens up outside\n\nFor you, 癸 (Yin Water) is Venture energy.\n卯 (Rabbit) joins forces with 亥 (Pig) in your chart.\n\nReach out first to someone new\n\n甲寅\nday\nTue, Aug 3\nA day your name and place stand firm\n\nFor you, 甲 (Yang Wood) is Status energy.\n寅 (Tiger) pairs with 亥 (Pig) in your chart.\n\nSend applications and sign contracts on this day\n\n✋\nA month to take care\nDec 7 to Jan 5, 2028\nToo much thrift and worry\n\nWhy take care in this month?\n\n壬\nThe energy of this month\nCarefulness turning into results\n\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\n\n水\nWhat to watch for\nYou may lean toward too much worry\n\nWater energy, which weighs on you when there is too much, comes in.\n\n子\nThe lower character\nA month that tires you with chasing\n\nFor you, 子 (Rat) is Venture energy.\nIt has you running after money and plans.\n\nAvoid just this\n\nPutting off even what you truly need\nA habit that shows up when Savings energy goes too far\n\nSkip these days for big things\n\n己巳\nday\nThu, Dec 16\n\n巳 (Snake) clashes with 亥 (Pig) in your chart.\nFor you, 己 (Yin Earth) is Companion energy.\n\nDo only what you can do alone\n\n辛巳\nday\nTue, Dec 28\n\n巳 (Snake) clashes with 亥 (Pig) in your chart.\nFor you, 辛 (Yin Metal) is Output energy.\n\nEat something good and rest\n\nHow to spend each season\nSpring · Feb to Apr\nA spring to plant one by one\n\nThis is the season of Wood. For you it brings the strength of position and responsibility.\n\nTry this Send applications and sign contracts in this season.\n\nSummer · May to Jul\nA summer that stretches out at its brightest\n\nThis is the season of Fire. For you it brings the strength of learning and help.\n\nTry this Finish certificates and study in this season.\n\nFall · Aug to Oct\nA fall to gather little by little\n\nThis is the season of Metal. For you it brings the strength to make things and show them.\n\nTry this Put out what you made and thought in this season.\n\nWinter · Nov to Jan\nA winter to rest deeply and refill\n\nThis is the season of Water. For you it brings the strength of money and results.\n\nTry this Leave big payments for the next season.\n\nAll twelve months of 2027\n\nIn the Four Pillars calendar, the new year begins around February 4, not on January 1. So the twelve months of this year run from February 2027 to January 2028.\n\nFebruary 2027\nGood month to carry on\n壬寅 · Feb 4 to Mar 5\n\nA month to build up steadily\n\nFlow\nWhat you work for stays with you.\nIt's a good time to look after steady money like pay, invoices and savings.\nWhy\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\nYou already have plenty of Water, so use it without letting it overflow.\nThis month has 寅 (Tiger) and your chart has 亥 (Pig).\nThey match well.\nMoney\n壬 Savings\nYou see money that adds up on time\n\nSet income like pay, invoices or rent arrives on the day. Leaks are easy to spot, so they're easy to cut.\n\nWork\n寅 Status\nYour place in the organization is set\n\nReports and procedures go well, and people above you remember your name. It suits applications and interviews too.\n\nPeople\n壬 Savings\nYou find out who you can trust\n\nYou can tell who keeps promises and who only talks. This month you spend time on people you want to keep.\n\nLove\n寅 Status\nSerious words are exchanged\n\nTalk of promises, what to call each other and the future feels natural. You may be introduced to their family or friends.\n\nThings like this may happen\n\nYour seat in meetings moves closer to the front. There's a day you take out your best suit.\n\n👍 Do this\n\nRaise your automatic savings\n\n✋ Skip this\n\nBuying something big because a little is left\n\nMarch 2027\nGood month to carry on\n癸卯 · Mar 6 to Apr 4\n\nA month to go out and widen your world\n\nFlow\nYou'll meet more people and more money will move.\nIf a new deal or introduction comes, look calmly at the terms first.\nWhy\nFor you, 癸 (Yin Water) is Venture, money energy that moves widely.\nYou already have plenty of Water, so use it without letting it overflow.\nThis month has 卯 (Rabbit) and your chart has 亥 (Pig).\nThey add strength to each other.\nMoney\n卯 Pressure\nSome spending makes you feel rushed\n\nPayments with deadlines overlap. You may also be paid for work done under pressure, so both sides are large.\n\nWork\n癸 Venture\nWork comes in from outside\n\nThere's more work on the move, like trips, clients, sales and new projects. Several arrive at once and the endings get weak.\n\nPeople\n卯 Pressure\nYou often have to read the room\n\nYour boss's mood decides your day. The more you hold in, the quieter or grumpier you are at home.\n\nLove\n癸 Venture\nYour eyes turn to someone new\n\nYou chat with more people on the move, at gatherings, on trips, while traveling. Many meetings start lightly and warm up fast.\n\nThings like this may happen\n\nYou may be called out on a weekend. You could be paired with someone you've been avoiding.\n\n👍 Do this\n\nSet the finish date first\n\n✋ Skip this\n\nTaking every job that comes in\n\nApril 2027\nGood month to carry on\n甲辰 · Apr 5 to May 5\n\nA month when promises and order shine\n\nFlow\nPeople notice that you did your job well.\nIt's good for formal things like exams, reviews and contracts.\nWhy\nFor you, 甲 (Yang Wood) is Status, energy that sets you straight.\n辰 (Dragon) belongs to late spring, when you tidy up what you started.\nMoney\n甲 Status\nNames and papers protect your money\n\nMoney with a procedure goes well, such as a title, a contract or public support. Follow the rules and you lose little. Break them and it shows at once.\n\nWork\n辰 Rival\nJostling for position bothers you\n\nPeople change or duties are split, and others start keeping you in check. Work you jump into in a hurry has to be redone.\n\nPeople\n甲 Status\nGood manners protect your ties this month\n\nThere are more formal occasions, such as ceremonies, greetings and official gatherings. You come across as proper, and that brings introductions and referrals.\n\nLove\n辰 Rival\nJealousy raises its head\n\nYou wonder about their day and ask who they're with. You also spend more together than usual.\n\nThings like this may happen\n\nCouple photos or wedding news shake you. You and a friend may like the same person.\n\n👍 Do this\n\nGreet everyone you should, leaving no one out\n\n✋ Skip this\n\nHiding how you feel to save face\n\nMay 2027\nGood month to carry on\n乙巳 · May 6 to Jun 5\n\nA month when heavy work makes your name\n\nFlow\nAs responsibility grows, recognition follows.\nStart the hard thing you've put off and it may come loose faster than you think.\nWhy\nFor you, 乙 (Yin Wood) is Pressure, energy that pushes you.\nThis month has 巳 (Snake) and your chart has 亥 (Pig).\nThey clash.\nMoney\n巳 Support\nMoney gathers in homes and papers\n\nMoney goes to lasting things like property, insurance or tuition. Parents or someone above you may add some.\n\nWork\n乙 Pressure\nA month when heavy work may land on you\n\nUrgent deadlines, problems to fix and orders from above pile up. It may feel like too much, but how you act now changes your place.\n\nPeople\n巳 Support\nYou grow closer to the elders in your family\n\nYou talk more with your mother, your grandmother or an old teacher. You're cared for, and you care for someone too.\n\nLove\n乙 Pressure\nYou're suddenly drawn to someone strong\n\nSomeone with presence and drive appears and sets the pace. The thrill brings tension too, so you come home drained.\n\nThings like this may happen\n\nYou go to see a home or request papers. Money spent on learning doesn't feel wasted.\n\n👍 Do this\n\nDecide after you've met three times\n\n✋ Skip this\n\nSaying yes at once to an unreasonable request\n\nJune 2027\nVery strong month\n丙午 · Jun 6 to Jul 6\n\nA month when help and learning come in\n\nFlow\nHelpers and good news come easily.\nIt's good for things that need preparing, such as learning, papers and applications.\nWhy\nFor you, 丙 (Yang Fire) is Support, energy that helps you.\nIt is Fire energy, just what helps you.\n午 (Horse) belongs to midsummer, when feelings run hot and show on your face.\nMoney\n丙 Support\nPapers and help are close this month\n\nYou get closer to property that carries a name, like a home, a certificate or help from parents. It's money that lasts later, not cash today.\n\nWork\n午 Insight\nYou sink deep into one thing\n\nYou get the most done when no one interrupts. But your replies and reports come late and cause misunderstandings.\n\nPeople\n丙 Support\nHelp from someone older is close\n\nYou grow closer to people who look after you, like a mentor, a teacher or your parents. Ask, and they say yes more easily than you'd think.\n\nLove\n午 Insight\nYou often hide how you feel\n\nYou like them but pretend not to, or feel hurt but say you're fine. You need time alone to be warm again.\n\nThings like this may happen\n\nYou work with your earphones in. What you study after work is more fun.\n\n👍 Do this\n\nFinish the paperwork you've put off\n\n✋ Skip this\n\nSigning on someone's word alone\n\nJuly 2027\nYour brighter month\n丁未 · Jul 7 to Aug 7\n\nA month to sink deep into one thing\n\nFlow\nThe deeper you dig alone, the clearer the answer.\nSpend time on study, research and writing.\nWhy\nSee the three reasons and the good days above, under “Push ahead with this.”\nMoney\n未 Companion\nMoney gets tangled with people close to you\n\nYou often pay and receive together with friends, siblings or colleagues. If the math is vague, you end up paying more.\n\nWork\n丁 Insight\nDigging in alone suits you\n\nDeep work goes well, like research, planning or exam prep. In big meetings, words don't come easily.\n\nPeople\n未 Companion\nYou're busy with siblings and friends\n\nYou often listen to requests and worries from people your age. You come home without having told your own story.\n\nLove\n丁 Insight\nA quiet person stays on your mind\n\nYou meet someone whose thoughts interest you more than their looks. You also want to be alone, so you like them but reply late.\n\nThings like this may happen\n\nYou buy similar clothes or things and laugh about it.\n\n👍 Do this\n\nCut what you found down to one page\n\n✋ Skip this\n\nPushing the decision to next month\n\nAugust 2027\nGood month to carry on\n戊申 · Aug 8 to Sep 7\n\nA month to run together and share together\n\nFlow\nPeople gather and things grow.\nTogether you go farther than alone, but it stays comfortable only if you agree on shares first.\nWhy\nFor you, 戊 (Yang Earth) is Rival, energy that resembles you but competes with you.\n申 (Monkey) belongs to early fall, when you sort what to keep and what to let go.\nMoney\n戊 Rival\nMoney that came in leaves quickly\n\nRequests for loans, co-signing and sudden family events tend to gather. You may also spend a lot copying what others bought.\n\nWork\n申 Expression\nYou want to change how things are done\n\nYou end up saying that old procedures should be fixed. Your talent is recognized, but your tone can cost you points.\n\nPeople\n戊 Rival\nPeople gather, and so does talk\n\nGatherings grow until friends of friends join in. If money or gossip gets involved, close ties can turn awkward.\n\nLove\n申 Expression\nYou express yourself more\n\nCompliments and complaints both double. You're remembered as fun, but comparisons stay for a long time.\n\nThings like this may happen\n\nYou post more photos and watch the reactions. After an argument, you're the one who jokes first.\n\n👍 Do this\n\nPick one group and focus on it\n\n✋ Skip this\n\nTalking about someone in front of others\n\nSeptember 2027\nGood month to carry on\n己酉 · Sep 8 to Oct 7\n\nA month to push ahead on your own strength\n\nFlow\nYour thinking is clear, so what you decide alone moves fast.\nMeeting people in a similar spot gives strength to you both.\nWhy\nFor you, 己 (Yin Earth) is Companion, energy like your own.\n酉 (Rooster) belongs to mid-fall, when results show clearly.\nMoney\n酉 Output\nMoney for daily life is comfortable\n\nWork keeps coming and there's enough for food and living costs. The strength here is in continuing, not in growing fast.\n\nWork\n己 Companion\nPeople who run with you give you strength\n\nYou work in step with colleagues in similar jobs. But it's easy to lose track of whose result it is.\n\nPeople\n酉 Output\nPeople gather at your home\n\nYou spend more time eating and resting with family or friends. Someone who needs your care, like a child or a junior, follows you around.\n\nLove\n己 Companion\nSomeone as easy as a friend comes near\n\nTalk flows with people in a similar spot, from a club, school or work. The spark is mild, but they get your jokes.\n\nThings like this may happen\n\nA regular customer brings another one. Your fridge stays full this month.\n\n👍 Do this\n\nStay to the end when a group gets together\n\n✋ Skip this\n\nHolding back a reply out of pride\n\nOctober 2027\nGood month to carry on\n庚戌 · Oct 8 to Nov 7\n\nA month when new ideas leap out\n\nFlow\nNew ideas come easily and your words carry weight.\nIt's good for anything that shows who you are, like a proposal, a profile or a talk.\nWhy\nFor you, 庚 (Yang Metal) is Expression, energy that breaks the frame and shows itself.\n戌 (Dog) belongs to late fall, when you want to protect what you gathered.\nMoney\n庚 Expression\nYou see a new way to earn\n\nIdeas, promotion and online sales connect to money. But clash with a boss or an office and it comes back as a fine or a penalty.\n\nWork\n庚 Expression\nYour unusual ideas stand out\n\nYou shine in planning, presenting and promoting. Old ways feel stuffy, so you may talk back to someone above you.\n\nPeople\n庚 Expression\nA month when you say what needs saying\n\nWords you've held back come out. You're popular when you're witty, but blunt truths told to someone above you are remembered for a long time.\n\nLove\n庚 Expression\nOne word draws them in, one word starts a fight\n\nYour face and your words come alive and you stand out. You confess quickly and complain quickly too, so one joke can cool a good mood.\n\nThings like this may happen\n\nYour idea is chosen in a meeting, and one person there is left feeling awkward.\n\n👍 Do this\n\nPick just one and sell it small\n\n✋ Skip this\n\nEnding a deal in anger\n\nNovember 2027\nMonth to hold steady\n辛亥 · Nov 8 to Dec 6\n\nA month to make, eat and laugh\n\nFlow\nYou may lean toward comfort and let tasks pile up.\nFinish just one a day and the flow won't break.\nWhy\nFor you, 辛 (Yin Metal) is Output, the energy you create.\nThis month has 亥 (Pig), the same as your chart, so your own way becomes clearer.\nMoney\n亥 Savings\nYour household gets steadier\n\nRent, savings and living costs settle into place. You don't mind matching every last cent this month.\n\nWork\n辛 Output\nFamiliar work goes smoothly\n\nMaking, teaching and organizing bring results. The work adds up this month even without rushing.\n\nPeople\n亥 Savings\nYou get along better with those you live with\n\nYou and your partner or family work in step. You show your heart by what you do more than what you say.\n\nLove\n辛 Output\nYou grow fond over food and laughter\n\nYou relax and speak more softly, so people come up to you easily. A diner, a café or a walk suits you better than a fancy place.\n\nThings like this may happen\n\nYou fix something broken and hear a thank you.\n\n👍 Do this\n\nFinish your single easiest task in the morning.\n\n✋ Skip this\n\nChoosing only the easy work\n\nDecember 2027\nMonth to rest\n壬子 · Dec 7 to Jan 5\n\nA month to balance the year's budget\n\nFlow\nMoney worries may grow until you put off even what you need.\nWrite needs and wants in separate lists.\nWhy\nFor you, 壬 (Yang Water) is Savings, money energy that builds up steadily.\nYou already have plenty of Water, so use it without letting it overflow.\n子 (Rat) belongs to midwinter, quiet outside and busy inside.\nMoney\n子 Venture\nYour money moves in bigger amounts\n\nWith more buying, selling and moving, your balance changes often. What remains is decided in the last week.\n\nWork\n子 Venture\nWork grows as much as you move\n\nYou catch chances going between clients and the field. Sitting at a desk actually slows you down.\n\nPeople\n子 Venture\nOutside plans push home aside\n\nWith many people to meet, family time shrinks. Something may come up with your father or an older relative.\n\nLove\n子 Venture\nGo out and connections follow\n\nThere are many chances to start talking, on a trip, at an event, in a new neighborhood. Spontaneous plans are more fun.\n\nThings like this may happen\n\nAn unplanned drive or a late movie happens. The cost of dates grows too.\n\n👍 Do this\n\nLeave big things for next month and finish what you're doing first.\n\n✋ Skip this\n\nCutting people off over gain and loss\n\nJanuary 2028\nMonth to hold steady\n癸丑 · Jan 6 to Feb 3\n\nA month to gather in what you started\n\nFlow\nYou may take on too much and scatter your money and time.\nTie up what you're doing before you start something new.\nWhy\nFor you, 癸 (Yin Water) is Venture, money energy that moves widely.\nYou already have plenty of Water, so use it without letting it overflow.\n丑 (Ox) belongs to the end of winter, with strength to prepare without rushing.\nMoney\n癸 Venture\nBig money comes and goes this month\n\nLarger sums than usual move through deals, bonuses or sales. You earn fast and you spend fast.\n\nWork\n丑 Companion\nYou want to do it your way\n\nYou dislike interference and want to finish things alone. The order of shared work often gets mixed up.\n\nPeople\n癸 Venture\nYour circle suddenly grows\n\nYou meet more people outside, through events, trips and introductions. You're meeting widely, so deep talks are rare.\n\nLove\n丑 Companion\nSomeone familiar catches your eye\n\nYou end up alone with someone who has been around for a long time. A shared hobby or neighborhood is what connects you.\n\nThings like this may happen\n\nYou hear more than two investment or business offers. A big purchase like a car, an appliance or a trip comes to mind.\n\n👍 Do this\n\nDrop one plan and rest well that evening.\n\n✋ Skip this\n\nTesting several people at once\n\nMy promise to myself this year\nA year of quietly going deeper\nSave this screen and open it on a hard day\n\nThis is a light reading of the new year. For decisions about health, law or money, please consult a qualified professional."
+  },
+  "pageerrors": [],
+  "console_errors": [
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ],
+   [
+    "error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  ],
+  "requestfailed": [
+   [
+    "http://127.0.0.1:37845/reviews_section.css?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.css?v=20270102b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/reviews_section.js?v=20261226b",
+    "net::ERR_ABORTED"
+   ],
+   [
+    "http://127.0.0.1:37845/mongsil_library.js?v=20270102d",
+    "net::ERR_ABORTED"
+   ]
+  ],
+  "ovT": "2027 신년 결"
+ },
+ "server_extract_sim": {
+  "v1_ja": {
+   "ver": "v1",
+   "lang": "ja",
+   "gqnew_btn": true,
+   "nyY_present": true,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "expect": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "check_pass": true,
+   "html_len": 30321,
+   "css_len": 17798,
+   "html_has_ko": 0,
+   "html_has_undefined": false,
+   "html_head": "   2027年 新年の運勢  丁未の年・あなたの日干 辛（かのと） をもとに   2027年  丁未の年、 あなたの一年     2027年 丁未  わたしの一年  重い荷物を分けて持つ年    あなたの日干  辛（かのと）  × 2027年の天干  丁（ひのと）  =  偏官 、自分を押してくる気   2027年 一年のまとめ 踏んばって大きくなる年    責任とプレッシャーが一緒に入ってくる流れです。  手に余ることも起きやすいですが、一つ越えるたびに実力と立場がしっかりしていきます。  体が出す合図を見過ごさず、休む日を先にカレンダーに書いておいてください。    2027年に気をつけたいこと：無理な予定を入れない     十二か月の力           2  月    3  月    4  月    休み  5  月    6  月    達成  7  月    学び  8  ",
+   "err_screen": null,
+   "pageerrors": []
+  },
+  "v1_en": {
+   "ver": "v1",
+   "lang": "en",
+   "gqnew_btn": true,
+   "nyY_present": true,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "expect": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "check_pass": true,
+   "html_len": 40883,
+   "css_len": 18223,
+   "html_has_ko": 0,
+   "html_has_undefined": false,
+   "html_head": "   2027 New Year reading  Based on your Day Master 辛 (Yin Metal)   2027  for you      2027 · 丁未  My year  A year of sharing the heavy load    Your Day Master  辛 (Yin Metal)  meets  丁 (Yin Fire)  of 2027 =  Pressure , energy that pushes you   Your 2027 at a glance A year you grow by holding on    Responsibility and pressure arrive together.  Some things may feel like too much, but each one you get ",
+   "err_screen": null,
+   "pageerrors": []
+  },
+  "v2_ja": {
+   "ver": "v2",
+   "lang": "ja",
+   "gqnew_btn": true,
+   "nyY_present": true,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "expect": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "check_pass": true,
+   "html_len": 30321,
+   "css_len": 17798,
+   "html_has_ko": 0,
+   "html_has_undefined": false,
+   "html_head": "   2027年 新年の運勢  丁未の年・あなたの日干 辛（かのと） をもとに   2027年  丁未の年、 あなたの一年     2027年 丁未  わたしの一年  重い荷物を分けて持つ年    あなたの日干  辛（かのと）  × 2027年の天干  丁（ひのと）  =  偏官 、自分を押してくる気   2027年 一年のまとめ 踏んばって大きくなる年    責任とプレッシャーが一緒に入ってくる流れです。  手に余ることも起きやすいですが、一つ越えるたびに実力と立場がしっかりしていきます。  体が出す合図を見過ごさず、休む日を先にカレンダーに書いておいてください。    2027年に気をつけたいこと：無理な予定を入れない     十二か月の力           2  月    3  月    4  月    休み  5  月    6  月    達成  7  月    学び  8  ",
+   "err_screen": null,
+   "pageerrors": []
+  },
+  "v2_en": {
+   "ver": "v2",
+   "lang": "en",
+   "gqnew_btn": true,
+   "nyY_present": true,
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "expect": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "check_pass": true,
+   "html_len": 40885,
+   "css_len": 18223,
+   "html_has_ko": 0,
+   "html_has_undefined": false,
+   "html_head": "   2027 New Year reading  Based on your Day Master 辛 (Yin Metal)   2027  for you      2027 · 丁未  My year  A year of sharing the heavy load    Your Day Master  辛 (Yin Metal)  meets  丁 (Yin Fire)  of 2027 =  Pressure , energy that pushes you   Your 2027 at a glance A year you grow by holding on    Responsibility and pressure arrive together.  Some things may feel like too much, but each one you get ",
+   "err_screen": null,
+   "pageerrors": []
+  }
+ },
+ "tz_matrix_v2_ja": [
+  {
+   "tz": "Asia/Seoul",
+   "err": null,
+   "text_len": 864,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、分野ごとに一行ずつ お金 急に出て",
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   },
+   "paid_text_len": 9502,
+   "ovT": "2027 신년 결",
+   "city_state": {
+    "cityVal": "0",
+    "cityText": "서울",
+    "xpVal": "",
+    "hasXp": true,
+    "nyCityInput": false
+   }
+  },
+  {
+   "tz": "Asia/Tokyo",
+   "err": null,
+   "text_len": 864,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、分野ごとに一行ずつ お金 急に出て",
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   },
+   "paid_text_len": 9502,
+   "ovT": "2027 신년 결",
+   "city_state": {
+    "cityVal": "0",
+    "cityText": "서울",
+    "xpVal": "",
+    "hasXp": true,
+    "nyCityInput": false
+   }
+  },
+  {
+   "tz": "America/New_York",
+   "err": null,
+   "text_len": 864,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、分野ごとに一行ずつ お金 急に出て",
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   },
+   "paid_text_len": 9502,
+   "ovT": "2027 신년 결",
+   "city_state": {
+    "cityVal": "0",
+    "cityText": "서울",
+    "xpVal": "",
+    "hasXp": true,
+    "nyCityInput": false
+   }
+  },
+  {
+   "tz": "Europe/London",
+   "err": null,
+   "text_len": 864,
+   "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な予定は、一日おくほうがよいでしょう。 つづきは、このあとのお話にあります 2027年、分野ごとに一行ずつ お金 急に出て",
+   "check": {
+    "two": 2,
+    "why": 0,
+    "steps": 0,
+    "rows": 0,
+    "flow": 0,
+    "buyBtn": 1,
+    "lock": 1
+   },
+   "paid_text_len": 9502,
+   "ovT": "2027 신년 결",
+   "city_state": {
+    "cityVal": "0",
+    "cityText": "서울",
+    "xpVal": "",
+    "hasXp": true,
+    "nyCityInput": false
+   }
+  }
+ ],
+ "city_override_test": {
+  "initial_state": {
+   "cityVal": "0",
+   "cityText": "서울",
+   "xpVal": "",
+   "xpText": "도시 선택",
+   "xpOptCount": 74
+  },
+  "ny_option": {
+   "v": "32",
+   "t": "뉴욕"
+  },
+  "changed": true,
+  "seoul_len": 845,
+  "ny_len": 9219,
+  "same_title": false,
+  "ny_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 手に余ることも起きやすいですが、一つ越えるた",
+  "seoul_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な"
+ }
+}

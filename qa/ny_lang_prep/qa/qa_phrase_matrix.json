@@ -1,0 +1,524 @@
+{
+ "v1_ja": {
+  "free_len": 823,
+  "paid_len": 9282,
+  "counts_free_paid": {
+   "分野ごとに一行ずつ": [
+    0,
+    0
+   ],
+   "わたしに一行ずつ": [
+    1,
+    0
+   ],
+   "やってみるとよいことまで": [
+    0,
+    0
+   ],
+   "やってみたいことまで": [
+    1,
+    0
+   ],
+   "閲覧用リンク": [
+    0,
+    0
+   ],
+   "見るためのリンク": [
+    1,
+    0
+   ],
+   "人の話だけを聞いて署名する": [
+    0,
+    1
+   ],
+   "人の話だけで聞いて署名する": [
+    0,
+    0
+   ],
+   "名前と立場が認められる日": [
+    0,
+    0
+   ],
+   "名前と立場が立つ日": [
+    0,
+    1
+   ],
+   "いちばん明るい月": [
+    0,
+    0
+   ],
+   "比較的明るい月": [
+    1,
+    1
+   ],
+   "資格と勉強をこの時に仕上げます": [
+    0,
+    0
+   ],
+   "資格と勉強をこの時に終えます": [
+    0,
+    1
+   ],
+   "助けと学びに恵まれる月": [
+    0,
+    0
+   ],
+   "助けと学びが入ってくる月": [
+    0,
+    1
+   ]
+  },
+  "svg_labels": [
+   "2",
+   "月",
+   "3",
+   "4",
+   "5",
+   "学び",
+   "6",
+   "洞察",
+   "7",
+   "8",
+   "9",
+   "10",
+   "休み",
+   "11",
+   "12",
+   "1"
+  ],
+  "svg_texts_sample": [
+   "2",
+   "月",
+   "3",
+   "月",
+   "4",
+   "月",
+   "5",
+   "月",
+   "学び",
+   "6",
+   "月",
+   "洞察",
+   "7",
+   "月",
+   "8",
+   "月",
+   "9",
+   "月",
+   "10",
+   "月",
+   "休み",
+   "11",
+   "月",
+   "休み",
+   "12",
+   "月",
+   "休み",
+   "1",
+   "月"
+  ]
+ },
+ "v1_en": {
+  "free_len": 1525,
+  "paid_len": 19939,
+  "counts_free_paid": {
+   "A month to be careful": [
+    0,
+    0
+   ],
+   "Why be careful this month?": [
+    0,
+    0
+   ],
+   "A month to take care": [
+    1,
+    1
+   ],
+   "Why take care in this month?": [
+    0,
+    1
+   ],
+   "slow you down": [
+    0,
+    0
+   ],
+   "turn into slack": [
+    0,
+    0
+   ],
+   "turn into delay": [
+    0,
+    0
+   ],
+   "Don't let comfort": [
+    0,
+    0
+   ],
+   "Don't let leaning": [
+    0,
+    0
+   ],
+   "brighter month": [
+    1,
+    2
+   ],
+   "brightest month": [
+    0,
+    0
+   ],
+   "A month to go deep into one thing": [
+    0,
+    0
+   ],
+   "A month to sink deep into one thing": [
+    0,
+    1
+   ],
+   "Good month to keep going": [
+    0,
+    0
+   ],
+   "Good month to carry on": [
+    0,
+    7
+   ],
+   "Paperwork and helpers are close at hand": [
+    0,
+    0
+   ],
+   "Papers and help are close this month": [
+    0,
+    1
+   ],
+   "Steady work leaves something to show": [
+    0,
+    0
+   ],
+   "What you make steadily remains as results": [
+    0,
+    0
+   ],
+   "Lean on others, but don't put things off": [
+    0,
+    0
+   ],
+   "You get absorbed in one thing": [
+    0,
+    0
+   ],
+   "Small and often suits you better than big and rare": [
+    0,
+    0
+   ]
+  },
+  "svg_labels": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "learn",
+   "6",
+   "see",
+   "7",
+   "8",
+   "9",
+   "10",
+   "rest",
+   "11",
+   "12",
+   "1"
+  ],
+  "svg_texts_sample": [
+   "2",
+   "",
+   "3",
+   "",
+   "4",
+   "",
+   "5",
+   "",
+   "learn",
+   "6",
+   "",
+   "see",
+   "7",
+   "",
+   "8",
+   "",
+   "9",
+   "",
+   "10",
+   "",
+   "rest",
+   "11",
+   "",
+   "rest",
+   "12",
+   "",
+   "rest",
+   "1",
+   ""
+  ]
+ },
+ "v2_ja": {
+  "free_len": 825,
+  "paid_len": 9286,
+  "counts_free_paid": {
+   "分野ごとに一行ずつ": [
+    1,
+    0
+   ],
+   "わたしに一行ずつ": [
+    0,
+    0
+   ],
+   "やってみるとよいことまで": [
+    1,
+    0
+   ],
+   "やってみたいことまで": [
+    0,
+    0
+   ],
+   "閲覧用リンク": [
+    1,
+    0
+   ],
+   "見るためのリンク": [
+    0,
+    0
+   ],
+   "人の話だけを聞いて署名する": [
+    0,
+    1
+   ],
+   "人の話だけで聞いて署名する": [
+    0,
+    0
+   ],
+   "名前と立場が認められる日": [
+    0,
+    1
+   ],
+   "名前と立場が立つ日": [
+    0,
+    0
+   ],
+   "いちばん明るい月": [
+    1,
+    1
+   ],
+   "比較的明るい月": [
+    0,
+    0
+   ],
+   "資格と勉強をこの時に仕上げます": [
+    0,
+    1
+   ],
+   "資格と勉強をこの時に終えます": [
+    0,
+    0
+   ],
+   "助けと学びに恵まれる月": [
+    0,
+    1
+   ],
+   "助けと学びが入ってくる月": [
+    0,
+    0
+   ]
+  },
+  "svg_labels": [
+   "2",
+   "月",
+   "3",
+   "4",
+   "5",
+   "学び",
+   "6",
+   "洞察",
+   "7",
+   "8",
+   "9",
+   "10",
+   "休み",
+   "11",
+   "12",
+   "1"
+  ],
+  "svg_texts_sample": [
+   "2",
+   "月",
+   "3",
+   "月",
+   "4",
+   "月",
+   "5",
+   "月",
+   "学び",
+   "6",
+   "月",
+   "洞察",
+   "7",
+   "月",
+   "8",
+   "月",
+   "9",
+   "月",
+   "10",
+   "月",
+   "休み",
+   "11",
+   "月",
+   "休み",
+   "12",
+   "月",
+   "休み",
+   "1",
+   "月"
+  ]
+ },
+ "v2_en": {
+  "free_len": 1527,
+  "paid_len": 19950,
+  "counts_free_paid": {
+   "A month to be careful": [
+    1,
+    1
+   ],
+   "Why be careful this month?": [
+    0,
+    1
+   ],
+   "A month to take care": [
+    0,
+    0
+   ],
+   "Why take care in this month?": [
+    0,
+    0
+   ],
+   "slow you down": [
+    0,
+    0
+   ],
+   "turn into slack": [
+    0,
+    0
+   ],
+   "turn into delay": [
+    0,
+    0
+   ],
+   "Don't let comfort": [
+    0,
+    0
+   ],
+   "Don't let leaning": [
+    0,
+    0
+   ],
+   "brighter month": [
+    0,
+    0
+   ],
+   "brightest month": [
+    1,
+    2
+   ],
+   "A month to go deep into one thing": [
+    0,
+    1
+   ],
+   "A month to sink deep into one thing": [
+    0,
+    0
+   ],
+   "Good month to keep going": [
+    0,
+    7
+   ],
+   "Good month to carry on": [
+    0,
+    0
+   ],
+   "Paperwork and helpers are close at hand": [
+    0,
+    1
+   ],
+   "Papers and help are close this month": [
+    0,
+    0
+   ],
+   "Steady work leaves something to show": [
+    0,
+    0
+   ],
+   "What you make steadily remains as results": [
+    0,
+    0
+   ],
+   "Lean on others, but don't put things off": [
+    0,
+    0
+   ],
+   "You get absorbed in one thing": [
+    0,
+    1
+   ],
+   "Small and often suits you better than big and rare": [
+    0,
+    0
+   ]
+  },
+  "svg_labels": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "Help",
+   "6",
+   "Focus",
+   "7",
+   "8",
+   "9",
+   "10",
+   "rest",
+   "11",
+   "12",
+   "1"
+  ],
+  "svg_texts_sample": [
+   "2",
+   "",
+   "3",
+   "",
+   "4",
+   "",
+   "5",
+   "",
+   "Help",
+   "6",
+   "",
+   "Focus",
+   "7",
+   "",
+   "8",
+   "",
+   "9",
+   "",
+   "10",
+   "",
+   "rest",
+   "11",
+   "",
+   "rest",
+   "12",
+   "",
+   "rest",
+   "1",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+== ja ovT= 2027 신년 결 | free err= None len= 844 paid len= 9569
+   free imgs 0 broken 0 | paid imgs 2 broken 2
+   cover {'imgSrc': 'https://paljagyeol.com/img/guide_cover.jpg', 'nw': 810, 'nh': 1440, 'complete': False, 'rect': {'w': 320, 'h': 400}, 'caption': '2027年 丁未 わたしの一年 静かに深まる年'}
+   end {'imgSrc': 'https://paljagyeol.com/img/lantern_end.jpg', 'nw': 810, 'nh': 1440, 'complete': False}
+   overflow free 0 paid 0 []
+   ko_left free ['ov-brand :: 팔자결', 'ovT :: 2027 신년 결', 'BUTTON :: 오전', 'BUTTON :: 오후', 'nyTOut :: 오후 2:30', 'clk-cap :: 시']
+   ko_left paid ['ov-brand :: 팔자결', 'ovT :: 2027 신년 결', 'BUTTON :: 오전', 'BUTTON :: 오후', 'nyTOut :: 오후 2:30', 'clk-cap :: 시', 'clk-cap :: 분', 'clk-stp :: 1분 빼기']
+   check free {'two': 2, 'why': 0, 'steps': 0, 'rows': 0, 'flow': 0, 'buyBtn': 1, 'lock': 1} paid {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'best': 1, 'buyBtn': 0, 'lock': 0}
+   chart labels ['2', '月', '3', '4', '5', '学び', '6', '洞察', '7', '8', '9', '10', '休み', '11', '12', '1']
+   errs [] [('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)')] [('http://127.0.0.1:37845/mongsil_library.css?v=20270102b', 'net::ERR_ABORTED'), ('http://127.0.0.1:37845/reviews_section.css?v=20261226b', 'net::ERR_ABORTED'), ('http://127.0.0.1:37845/mongsil_library.js?v=20270102d', 'net::ERR_ABORTED')]
+== en ovT= 2027 신년 결 | free err= None len= 1546 paid len= 20233
+   free imgs 0 broken 0 | paid imgs 2 broken 2
+   cover {'imgSrc': 'https://paljagyeol.com/img/guide_cover.jpg', 'nw': 810, 'nh': 1440, 'complete': False, 'rect': {'w': 320, 'h': 400}, 'caption': '2027 · 丁未 My year A year of quietly going deeper'}
+   end {'imgSrc': 'https://paljagyeol.com/img/lantern_end.jpg', 'nw': 810, 'nh': 1440, 'complete': False}
+   overflow free 0 paid 0 []
+   ko_left free ['ov-brand :: 팔자결', 'ovT :: 2027 신년 결', 'BUTTON :: 오전', 'BUTTON :: 오후', 'nyTOut :: 오후 2:30', 'clk-cap :: 시']
+   ko_left paid ['ov-brand :: 팔자결', 'ovT :: 2027 신년 결', 'BUTTON :: 오전', 'BUTTON :: 오후', 'nyTOut :: 오후 2:30', 'clk-cap :: 시', 'clk-cap :: 분', 'clk-stp :: 1분 빼기']
+   check free {'two': 2, 'why': 0, 'steps': 0, 'rows': 0, 'flow': 0, 'buyBtn': 1, 'lock': 1} paid {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'best': 1, 'buyBtn': 0, 'lock': 0}
+   chart labels ['2', '3', '4', '5', 'Help', '6', 'Focus', '7', '8', '9', '10', 'rest', '11', '12', '1']
+   errs [] [('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)'), ('error', 'Failed to load resource: the server responded with a status of 404 (File not found)')] [('http://127.0.0.1:37845/mongsil_library.css?v=20270102b', 'net::ERR_ABORTED'), ('http://127.0.0.1:37845/reviews_section.css?v=20261226b', 'net::ERR_ABORTED'), ('http://127.0.0.1:37845/reviews_section.js?v=20261226b', 'net::ERR_ABORTED')]
+sim v1 ja btn True check_pass True {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'bad': False} ko_chars 0 err None None
+sim v1 en btn True check_pass True {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'bad': False} ko_chars 0 err None None
+sim v2 ja btn True check_pass True {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'bad': False} ko_chars 0 err None None
+sim v2 en btn True check_pass True {'two': 2, 'why': 6, 'steps': 0, 'rows': 12, 'flow': 24, 'bad': False} ko_chars 0 err None None
+tz Asia/Seoul len 864 paid 9502 err None head 2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁
+tz Asia/Tokyo len 864 paid 9502 err None head 2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁
+tz America/New_York len 864 paid 9502 err None head 2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁
+tz Europe/London len 864 paid 9502 err None head 2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁
+city override: {"initial_state": {"cityVal": "0", "cityText": "서울", "xpVal": "", "xpText": "도시 선택", "xpOptCount": 74}, "ny_option": {"v": "32", "t": "뉴욕"}, "changed": true, "seoul_len": 845, "ny_len": 9219, "same_title": false, "ny_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 手に余ることも起きやすいですが、一つ越えるた", "seoul_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッシャーが一緒に入ってくる流れです。 力が乗る場面と、少し休む場面が一緒に見えます。 2027年に気をつけたいこと：急いだ決めごとと無理な"}
+wrote /workspace/work/paljagyeol/ny-lang-2026-12-27/qa/qa_ny_lang_result.json

@@ -1,0 +1,4 @@
+v1 ja {'この時に終えます': (0, 1)}
+v1 en {'turn into slack': (1, 1), 'turn into delay': (0, 1), "Don't let comfort": (1, 2), 'What you make steadily remains as results': (1, 1), 'A month to sink deep into one thing': (0, 1), 'Good month to carry on': (0, 4)}
+v2 ja {'この時に仕上げます': (0, 1)}
+v2 en {'slow you down': (1, 2), "Don't let comfort": (1, 2), 'Steady work leaves something to show': (1, 1), 'You get absorbed in one thing': (0, 1), 'A month to go deep into one thing': (0, 1), 'Good month to keep going': (0, 4)}

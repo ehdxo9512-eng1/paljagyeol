@@ -1,0 +1,11 @@
+shots ja {"imgs_after_wait": [{"src": "https://paljagyeol.com/img/guide_cover.jpg", "complete": true, "nw": 810, "nh": 1440}, {"src": "https://paljagyeol.com/img/lantern_end.jpg", "complete": true, "nw": 810, "nh": 1440}], "cover": {"src": "https://paljagyeol.com/img/guide_cover.jpg", "complete": true, "nw": 810, "nh": 1440, "alt": "", "caption": "2027年 丁未 わたしの一年 静かに深まる年"}, "all_broken": 0, "overflow": []}
+shots en {"imgs_after_wait": [{"src": "https://paljagyeol.com/img/guide_cover.jpg", "complete": true, "nw": 810, "nh": 1440}, {"src": "https://paljagyeol.com/img/lantern_end.jpg", "complete": true, "nw": 810, "nh": 1440}], "cover": {"src": "https://paljagyeol.com/img/guide_cover.jpg", "complete": true, "nw": 810, "nh": 1440, "alt": "", "caption": "2027 · 丁未 My year A year of quietly going deeper"}, "all_broken": 0, "overflow": []}
+city ja normal free_len 845 845 845 | same head seoul-ny True seoul-tokyo True
+city ja newyear_eve free_len 861 861 861 | same head seoul-ny True seoul-tokyo True
+city ja lichun_edge free_len 841 841 841 | same head seoul-ny True seoul-tokyo True
+city ja tokyo_late free_len 845 845 853 | same head seoul-ny True seoul-tokyo False
+city en normal free_len 1553 1553 1553 | same head seoul-ny True seoul-tokyo True
+city en newyear_eve free_len 1636 1636 1636 | same head seoul-ny True seoul-tokyo True
+city en lichun_edge free_len 1616 1616 1616 | same head seoul-ny True seoul-tokyo True
+city en tokyo_late free_len 1553 1553 1573 | same head seoul-ny True seoul-tokyo False
+wrote /workspace/work/paljagyeol/ny-lang-2026-12-27/qa/qa_ny_paid_shots.json

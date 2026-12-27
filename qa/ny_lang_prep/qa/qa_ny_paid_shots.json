@@ -1,0 +1,236 @@
+{
+ "paid_shots": {
+  "ja_nx_count": 3,
+  "ja": {
+   "imgs_after_wait": [
+    {
+     "src": "https://paljagyeol.com/img/guide_cover.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440
+    },
+    {
+     "src": "https://paljagyeol.com/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440
+    }
+   ],
+   "cover": {
+    "src": "https://paljagyeol.com/img/guide_cover.jpg",
+    "complete": true,
+    "nw": 810,
+    "nh": 1440,
+    "alt": "",
+    "caption": "2027年 丁未 わたしの一年 静かに深まる年"
+   },
+   "all_broken": 0,
+   "overflow": []
+  },
+  "en_nx_count": 3,
+  "en": {
+   "imgs_after_wait": [
+    {
+     "src": "https://paljagyeol.com/img/guide_cover.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440
+    },
+    {
+     "src": "https://paljagyeol.com/img/lantern_end.jpg",
+     "complete": true,
+     "nw": 810,
+     "nh": 1440
+    }
+   ],
+   "cover": {
+    "src": "https://paljagyeol.com/img/guide_cover.jpg",
+    "complete": true,
+    "nw": 810,
+    "nh": 1440,
+    "alt": "",
+    "caption": "2027 · 丁未 My year A year of quietly going deeper"
+   },
+   "all_broken": 0,
+   "overflow": []
+  }
+ },
+ "city_tests": {
+  "ja_normal": {
+   "default_seoul": {
+    "free_len": 845,
+    "paid_len": 9219,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッ"
+   },
+   "ny": {
+    "free_len": 845,
+    "paid_len": 9219,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッ"
+   },
+   "tokyo": {
+    "free_len": 845,
+    "paid_len": 9219,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッ"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "ja_newyear_eve": {
+   "default_seoul": {
+    "free_len": 861,
+    "paid_len": 9410,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 比べずに自分のものを守る年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合いの中で強くなる年 "
+   },
+   "ny": {
+    "free_len": 861,
+    "paid_len": 9410,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 比べずに自分のものを守る年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合いの中で強くなる年 "
+   },
+   "tokyo": {
+    "free_len": 861,
+    "paid_len": 9410,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 丙（ひのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 比べずに自分のものを守る年 あなたの日干 丙（ひのえ） × 2027年の天干 丁（ひのと） = 劫財、自分と似ていて競い合う気 2027年 一年のまとめ 競い合いの中で強くなる年 "
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "ja_lichun_edge": {
+   "default_seoul": {
+    "free_len": 841,
+    "paid_len": 9298,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整う年 秩序と責任感が生"
+   },
+   "ny": {
+    "free_len": 841,
+    "paid_len": 9278,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整う年 秩序と責任感が生"
+   },
+   "tokyo": {
+    "free_len": 841,
+    "paid_len": 9298,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干 庚（かのえ） × 2027年の天干 丁（ひのと） = 正官、自分をまっすぐ立てる気 2027年 一年のまとめ 立場が整う年 秩序と責任感が生"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "ja_tokyo_late": {
+   "default_seoul": {
+    "free_len": 845,
+    "paid_len": 9219,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッ"
+   },
+   "ny": {
+    "free_len": 845,
+    "paid_len": 9219,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 重い荷物を分けて持つ年 あなたの日干 辛（かのと） × 2027年の天干 丁（ひのと） = 偏官、自分を押してくる気 2027年 一年のまとめ 踏んばって大きくなる年 責任とプレッ"
+   },
+   "tokyo": {
+    "free_len": 853,
+    "paid_len": 9359,
+    "free_head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気 2027年 一年のまとめ ",
+    "paid_head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年 あなたの日干 壬（みずのえ） × 2027年の天干 丁（ひのと） = 正財、こつこつ積み上げるお金の気 2027年 一年のまとめ こつこつ積み上がる年 て"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": false
+  },
+  "en_normal": {
+   "default_seoul": {
+    "free_len": 1553,
+    "paid_len": 19649,
+    "free_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you Your Day Master 辛 (Yin Metal) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 My year A year of sharing the heavy load Your Day Master 辛 (Yin Metal) meets"
+   },
+   "ny": {
+    "free_len": 1553,
+    "paid_len": 19649,
+    "free_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you Your Day Master 辛 (Yin Metal) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 My year A year of sharing the heavy load Your Day Master 辛 (Yin Metal) meets"
+   },
+   "tokyo": {
+    "free_len": 1553,
+    "paid_len": 19649,
+    "free_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you Your Day Master 辛 (Yin Metal) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 My year A year of sharing the heavy load Your Day Master 辛 (Yin Metal) meets"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "en_newyear_eve": {
+   "default_seoul": {
+    "free_len": 1636,
+    "paid_len": 20384,
+    "free_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you Your Day Master 丙 (Yang Fire) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you 2027 · 丁未 My year A year of keeping what's mine without comparing Your Day Master 丙 (Y"
+   },
+   "ny": {
+    "free_len": 1636,
+    "paid_len": 20384,
+    "free_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you Your Day Master 丙 (Yang Fire) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you 2027 · 丁未 My year A year of keeping what's mine without comparing Your Day Master 丙 (Y"
+   },
+   "tokyo": {
+    "free_len": 1636,
+    "paid_len": 20384,
+    "free_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you Your Day Master 丙 (Yang Fire) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 丙 (Yang Fire) 2027 for you 2027 · 丁未 My year A year of keeping what's mine without comparing Your Day Master 丙 (Y"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "en_lichun_edge": {
+   "default_seoul": {
+    "free_len": 1616,
+    "paid_len": 20116,
+    "free_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you Your Day Master 庚 (Yang Metal) meets 丁 (Yin F",
+    "paid_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 My year A year of earning trust by keeping promises Your Day Master 庚 (Yang"
+   },
+   "ny": {
+    "free_len": 1616,
+    "paid_len": 20026,
+    "free_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you Your Day Master 庚 (Yang Metal) meets 丁 (Yin F",
+    "paid_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 My year A year of earning trust by keeping promises Your Day Master 庚 (Yang"
+   },
+   "tokyo": {
+    "free_len": 1616,
+    "paid_len": 20116,
+    "free_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you Your Day Master 庚 (Yang Metal) meets 丁 (Yin F",
+    "paid_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 My year A year of earning trust by keeping promises Your Day Master 庚 (Yang"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": true
+  },
+  "en_tokyo_late": {
+   "default_seoul": {
+    "free_len": 1553,
+    "paid_len": 19649,
+    "free_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you Your Day Master 辛 (Yin Metal) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 My year A year of sharing the heavy load Your Day Master 辛 (Yin Metal) meets"
+   },
+   "ny": {
+    "free_len": 1553,
+    "paid_len": 19649,
+    "free_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you Your Day Master 辛 (Yin Metal) meets 丁 (Yin Fir",
+    "paid_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 My year A year of sharing the heavy load Your Day Master 辛 (Yin Metal) meets"
+   },
+   "tokyo": {
+    "free_len": 1573,
+    "paid_len": 20054,
+    "free_head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you Your Day Master 壬 (Yang Water) meets 丁 (Yin F",
+    "paid_head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 My year A year of building up day by day Your Day Master 壬 (Yang Water) mee"
+   },
+   "default_vs_ny_same_head": true,
+   "default_vs_tokyo_same_head": false
+  }
+ }
+}

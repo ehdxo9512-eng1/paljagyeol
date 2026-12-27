@@ -1,0 +1,37 @@
+v1 ja free 823 paid 9282
+   labels: ['2', '月', '3', '4', '5', '学び', '6', '洞察', '7', '8', '9', '10', '休み', '11', '12', '1']
+   'わたしに一行ずつ' free=1 paid=0
+   'やってみたいことまで' free=1 paid=0
+   '見るためのリンク' free=1 paid=0
+   '人の話だけを聞いて署名する' free=0 paid=1
+   '名前と立場が立つ日' free=0 paid=1
+   '比較的明るい月' free=1 paid=1
+   '資格と勉強をこの時に終えます' free=0 paid=1
+   '助けと学びが入ってくる月' free=0 paid=1
+v1 en free 1525 paid 19939
+   labels: ['2', '3', '4', '5', 'learn', '6', 'see', '7', '8', '9', '10', 'rest', '11', '12', '1']
+   'A month to take care' free=1 paid=1
+   'Why take care in this month?' free=0 paid=1
+   'brighter month' free=1 paid=2
+   'A month to sink deep into one thing' free=0 paid=1
+   'Good month to carry on' free=0 paid=7
+   'Papers and help are close this month' free=0 paid=1
+v2 ja free 825 paid 9286
+   labels: ['2', '月', '3', '4', '5', '学び', '6', '洞察', '7', '8', '9', '10', '休み', '11', '12', '1']
+   '分野ごとに一行ずつ' free=1 paid=0
+   'やってみるとよいことまで' free=1 paid=0
+   '閲覧用リンク' free=1 paid=0
+   '人の話だけを聞いて署名する' free=0 paid=1
+   '名前と立場が認められる日' free=0 paid=1
+   'いちばん明るい月' free=1 paid=1
+   '資格と勉強をこの時に仕上げます' free=0 paid=1
+   '助けと学びに恵まれる月' free=0 paid=1
+v2 en free 1527 paid 19950
+   labels: ['2', '3', '4', '5', 'Help', '6', 'Focus', '7', '8', '9', '10', 'rest', '11', '12', '1']
+   'A month to be careful' free=1 paid=1
+   'Why be careful this month?' free=0 paid=1
+   'brightest month' free=1 paid=2
+   'A month to go deep into one thing' free=0 paid=1
+   'Good month to keep going' free=0 paid=7
+   'Paperwork and helpers are close at hand' free=0 paid=1
+   'You get absorbed in one thing' free=0 paid=1

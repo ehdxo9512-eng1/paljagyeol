@@ -3,13 +3,13 @@
  "voice_id": "voice_a",
  "voice_desc": "여성 · 밝고 어린 톤 (bright)",
  "atempo": 1.0,
- "note": "atempo 1.0 원본 유지 · 48kHz/16-bit/stereo PCM wav 변환만 · 띠별 12편 앞 두 문장만(뒤 세 문장은 토끼띠 기존 것 재사용)",
+ "note": "atempo 1.0 원본 유지 · 48kHz/16-bit/stereo PCM wav 변환만 · 띠별 12편 앞 두 문장만(뒤 세 문장은 토끼띠 기존 것 재사용) / dog.wav만 08:34 KST 유월 발음 교정 재녹음(나머지 10띠·뒤 세 문장 변경 없음)",
  "sample_rate": 48000,
  "channels": 2,
  "bit_depth": 16,
  "count": 11,
- "total_s": 72.32,
- "updated_at_kst": "2026-12-28 07:49",
+ "total_s": 72.42,
+ "updated_at_kst": "2026-12-28 08:35",
  "items": [
   {
    "id": "rat",
@@ -123,13 +123,14 @@
    "id": "dog",
    "file": "dog.wav",
    "korean": "개띠",
-   "text": "개띠는 2027년에 손잡는 달이 세 번 있어요. 2월, 3월, 6월이에요.",
-   "months": "2월, 3월, 6월",
-   "duration_s": 6.256,
-   "bytes": 1201326,
-   "md5": "7f3a887323c4c6200a82e2da184059a4",
-   "mean_dbfs": -21.4,
-   "max_dbfs": -5.1
+   "text": "개띠는 2027년에 손잡는 달이 세 번 있어요. 이월, 삼월, 유월이에요.",
+   "months": "이월, 삼월, 유월",
+   "duration_s": 6.348,
+   "bytes": 1218926,
+   "md5": "83ea1fc40b09e8f26cbda1571d0ada46",
+   "mean_dbfs": -21.1,
+   "max_dbfs": -5.2,
+   "note": "2026-12-28 08:34 KST 재녹음: 6월→유월 발음 교정(이월, 삼월, 유월) · 클로드 요청 1586887467829690442"
   },
   {
    "id": "pig",

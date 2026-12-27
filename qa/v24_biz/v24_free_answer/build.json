@@ -1,0 +1,42 @@
+{
+ "base": {
+  "file": "topic_maker_v2.live.html",
+  "md5": "2d7b0c1e8376f42cdbbaa7a5efdd6a51",
+  "size": 8254935
+ },
+ "answer": {
+  "md5": "99b12f29b88fa0fda73d727f1a696e93",
+  "size": 280932,
+  "lines": 564,
+  "sha256": "0cbab31c9c61e18e0b3a4042fd662a5630f06dc754c865ade0250e6082bda8b0"
+ },
+ "old_answer_marker": "d7d0dd20e8d8d2ee1bb019a519d386ef",
+ "block": {
+  "a0_char": 6823520,
+  "a1_char": 6952854,
+  "old_bytes": 279243,
+  "new_bytes": 281047,
+  "old_lines": 566,
+  "new_lines": 566
+ },
+ "dst": {
+  "file": "topic_maker_v2.v24.html",
+  "md5": "6c238e3fd8a6f08e946ac49bcaa78930",
+  "size": 8256739
+ },
+ "outside_block": {
+  "prefix_bytes_equal": true,
+  "suffix_bytes_equal": true,
+  "prefix_sha256": "b2ce0ecde76c5529c05313c7d4928150e9009f899f28b665d3c0bf8f32da906c",
+  "suffix_sha256": "fe93cfe3c94334e2ad6d236a93170cbc35f3370f4964deb02e36da42a6e021e2",
+  "outside_lines_changed": 0,
+  "diff_changed_lines_total": 4,
+  "answer_js_changed_lines": 2
+ },
+ "checks": {
+  "old_marker_d7d0dd20_left": 0,
+  "new_marker_99b12f29": 1,
+  "fffd_in_answer": 0,
+  "fffd_in_html": 0
+ }
+}

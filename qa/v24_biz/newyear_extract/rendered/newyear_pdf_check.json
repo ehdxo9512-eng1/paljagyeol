@@ -1,0 +1,26 @@
+{
+ "render": {
+  "pages": 3,
+  "dom_pages": 3,
+  "bytes": 761599,
+  "ms": 4888,
+  "timings": {
+   "launch_ms": 1343,
+   "build_ms": 2818,
+   "pdf_ms": 212,
+   "total_ms": 4888
+  },
+  "page_errors": [
+   "Cannot read properties of null (reading 'classList')"
+  ],
+  "console_errors": []
+ },
+ "pages": 3,
+ "images_per_page": [
+  0,
+  0,
+  0
+ ],
+ "total_images": 0,
+ "md5": "e4daa4929c9e9bc96f43cd8ea2d75537"
+}

@@ -1,0 +1,92 @@
+{
+  "voice": "ko-kr-assistant-3",
+  "voice_id": "voice_a",
+  "voice_desc": "여성 · 밝고 어린 톤 (bright)",
+  "atempo": 1.0,
+  "note": "atempo 1.0 원본 유지(속도 변형 0) · 48kHz/16-bit/stereo PCM wav 변환만 · 형준님 선택 가(voice_a)",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bit_depth": 16,
+  "count": 7,
+  "total_s": 25.06,
+  "updated_at_kst": "2026-12-28 00:34:06",
+  "items": [
+    {
+      "id": "01",
+      "file": "01.wav",
+      "text": "2027년, 사람 사이가 풀리는 달이 있어요.",
+      "duration_s": 3.58,
+      "duration_exact_s": 3.58,
+      "bytes": 687438,
+      "md5": "d2e59c855bf3a36a13319b78d6325314",
+      "mean_dbfs": -22.0,
+      "max_dbfs": -5.7
+    },
+    {
+      "id": "02",
+      "file": "02.wav",
+      "text": "마음 졸이느라 지치셨죠.",
+      "duration_s": 2.1,
+      "duration_exact_s": 2.1,
+      "bytes": 403278,
+      "md5": "c2e0c9c0c0cc3fdd1165e9a43c92fcfa",
+      "mean_dbfs": -21.7,
+      "max_dbfs": -6.8
+    },
+    {
+      "id": "03",
+      "file": "03.wav",
+      "text": "3월. 먼저 온 연락에 답해 보는 달이에요.",
+      "duration_s": 3.07,
+      "duration_exact_s": 3.07,
+      "bytes": 589518,
+      "md5": "dd88afe3a6ed72a5e36e0ad6c2f32031",
+      "mean_dbfs": -24.4,
+      "max_dbfs": -6.1
+    },
+    {
+      "id": "04",
+      "file": "04.wav",
+      "text": "6월. 미뤄 둔 약속을 잡는 달이에요.",
+      "duration_s": 3.0,
+      "duration_exact_s": 3.0,
+      "bytes": 576078,
+      "md5": "e2bf028b1ebd0dc65a47f00aace6e433",
+      "mean_dbfs": -21.5,
+      "max_dbfs": -4.4
+    },
+    {
+      "id": "05",
+      "file": "05.wav",
+      "text": "11월. 고마웠던 사람을 다시 만나는 달이에요.",
+      "duration_s": 4.05,
+      "duration_exact_s": 4.05,
+      "bytes": 777678,
+      "md5": "137212f77a126dfba7eb989ab7f27fc4",
+      "mean_dbfs": -20.2,
+      "max_dbfs": -3.9
+    },
+    {
+      "id": "06",
+      "file": "06.wav",
+      "text": "세 달 모두 2027년의 양과 손잡는 달이거든요.",
+      "duration_s": 4.01,
+      "duration_exact_s": 4.01,
+      "bytes": 769998,
+      "md5": "038b9005142f655bf298676fd4551e54",
+      "mean_dbfs": -18.3,
+      "max_dbfs": -4.7
+    },
+    {
+      "id": "07",
+      "file": "07.wav",
+      "text": "내 달은 태어난 날마다 달라요. 태어난 달을 댓글에 적어 주세요.",
+      "duration_s": 5.25,
+      "duration_exact_s": 5.25,
+      "bytes": 1008078,
+      "md5": "245b78689de52f1fd6a548a35f7d0193",
+      "mean_dbfs": -22.9,
+      "max_dbfs": -5.2
+    }
+  ]
+}

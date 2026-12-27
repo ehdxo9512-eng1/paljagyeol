@@ -1,0 +1,304 @@
+{
+ "total": 11,
+ "pass": 11,
+ "core4": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "results": [
+  {
+   "case": "1_typed_only",
+   "ok": true,
+   "created": true,
+   "orderId": 1,
+   "draft_code": "D2ZU7GN4",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": false,
+    "hasDraftKey": false,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=False hasDraftKey=False"
+   ],
+   "pass": true
+  },
+  {
+   "case": "2_custom_only",
+   "ok": true,
+   "created": true,
+   "orderId": 2,
+   "draft_code": "SRVXZ9TQ",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true
+  },
+  {
+   "case": "2b_custom_only_top_level",
+   "ok": true,
+   "created": true,
+   "orderId": 3,
+   "draft_code": "R3UEQDGQ",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 0,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true
+  },
+  {
+   "case": "3_both_differ",
+   "ok": true,
+   "created": true,
+   "orderId": 4,
+   "draft_code": "NJY9X5AR",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true,
+   "other_draft_still_unused": true
+  },
+  {
+   "case": "3c_typed_blank_custom",
+   "ok": true,
+   "created": true,
+   "orderId": 5,
+   "draft_code": "Z49RNPSH",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true
+  },
+  {
+   "case": "3d_typed_wrong_custom",
+   "ok": true,
+   "created": true,
+   "orderId": 6,
+   "draft_code": "NVEUAR5U",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true
+  },
+  {
+   "case": "3e_typed_used_custom",
+   "ok": true,
+   "created": true,
+   "orderId": 8,
+   "draft_code": "93SBDXW7",
+   "topic": "love",
+   "amount": 990,
+   "status_label": "지금은 혼자예요",
+   "product_id": "topic_990",
+   "event_detail": {
+    "hasCustomParams": true,
+    "hasDraftKey": true,
+    "draftCode": true,
+    "formsCount": 1,
+    "amount": 990,
+    "productId": "topic_990"
+   },
+   "event_detail_raw_keys": [
+    "amount",
+    "draftCode",
+    "emailProvided",
+    "formsCount",
+    "hasCustomParams",
+    "hasDraftKey",
+    "payMethod",
+    "productId",
+    "type",
+    "unknownQuestionCount",
+    "warnings"
+   ],
+   "detail_has_code_or_pii": false,
+   "log_lines": [
+    "[latpeed] webhook received: hasCustomParams=True hasDraftKey=True"
+   ],
+   "pass": true
+  },
+  {
+   "case": "4a_labeled_blank_no_custom",
+   "ok": false,
+   "error": "DRAFT_CODE_INVALID",
+   "http": 422,
+   "log_lines": [],
+   "pass": true
+  },
+  {
+   "case": "4b_no_form_no_custom",
+   "ok": false,
+   "error": "TOPIC_MISSING",
+   "http": 422,
+   "log_lines": [],
+   "pass": true
+  },
+  {
+   "case": "5_custom_bad_format",
+   "ok": false,
+   "error": "DRAFT_CODE_INVALID",
+   "http": 422,
+   "log_lines": [],
+   "pass": true
+  },
+  {
+   "case": "6_amount_mismatch",
+   "ok": false,
+   "error": "PRODUCT_OR_AMOUNT_MISMATCH",
+   "http": 422,
+   "log_lines": [],
+   "pass": true
+  }
+ ]
+}

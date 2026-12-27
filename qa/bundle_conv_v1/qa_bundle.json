@@ -1,0 +1,882 @@
+{
+ "t1_newyear": {
+  "case0_1995-3-14": {
+   "locked": {
+    "paid": false,
+    "openCount": 1,
+    "openHead": "첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월",
+    "firstLabel": "2027년 2월",
+    "firstText": "2027년 2월 잠시 지키는 달 임인월 · 2월 4일~3월 5일 한 가지에 깊이 빠지는 달이에요 흐름 생각이 꼬리를 물어 결정이 늦어지기 쉬워요. 혼자 짐작하지 말고 가까운 사람에게 물어보세요. 근거 壬(임)은 내게 편인, 깊이 파고드는 기운이에요. 이미 넉넉한 물 기운이라 넘치지 않게 써요. 이달의 寅(인)은 이른 봄의 글자라 시작하려는 마음이 앞서요. 돈 壬 편인 남들이 지나친 정보가 돈이 돼요 혼자 찾아보고 비교하는 힘이 좋아져요. 다만 생각만 하다가 때를 넘기거나, 쓰지 않을 강의와 구독에 돈이 나가요. 일 寅 비견 내 방식대로 하고 싶어져요 간섭이 싫고 혼자 맡아 끝내고 싶은 때예요. 동료와 나눈 일은 순서가 자주 꼬여요. 사람 壬 편인 혼자 있고 싶은 달이에요 사람보다 책, 취미, 생각에 마음이 가요. 약속을 줄여도 괜찮지만 이유를 말하지 않으면 멀어진 줄 알아요. 사랑 寅 비견 익숙한 사람에게 눈이 가요 곁에 오래 있던 사람과 단둘이 있을 일이 생겨요. 같은 취미나 같은 동네가 이어 주는 힘이에요. 이런 일이 생기기 쉬워요 재택이나 외근이 더 잘 맞아요. 같은 일을 하는 사람들과 정보를 나눠요. 👍 꼭 해 보세요 생각이 길어지면 밖에 나가 10분 걸으세요. ✋ 이건 멈추세요 비밀이라는 투자 이야기 믿기",
+    "firstCls": "ny-row full rest",
+    "fullRowsAll": 0,
+    "fullRowsInLock": 0,
+    "lockMo": 11,
+    "lockBlur": 11,
+    "lockMoLabels": [
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "four": [
+     "한 해 총평과 열두 달을 모두 볼 수 있어요",
+     "결제하면 1~3분 안에 메일로 보는 링크가 와요",
+     "받은 날부터 30일 동안 다시 볼 수 있어요",
+     "열어 보기 전이면 7일 안에 전액 환불돼요"
+    ],
+    "fourN": 1,
+    "buyTxt": "2,990원으로 열두 달 펼쳐 보기",
+    "noPdf": "화면으로 보는 상품이고 PDF는 없어요",
+    "msgKids": [
+     "SPAN.ny-lockic",
+     "B.",
+     "P.",
+     "UL.ny-4",
+     "BUTTON.main",
+     "P.ny-nopdf",
+     "P.ny-pn"
+    ],
+    "lockHd": "나머지 열한 달",
+    "twoFace": false,
+    "hasTopInOpen": false,
+    "openHasPhrase": false,
+    "allTextLen": 1796
+   },
+   "unlocked": {
+    "n": 12,
+    "labels": [
+     "2027년 2월",
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "firstText": "2027년 2월 잠시 지키는 달 임인월 · 2월 4일~3월 5일 한 가지에 깊이 빠지는 달이에요 흐름 생각이 꼬리를 물어 결정이 늦어지기 쉬워요. 혼자 짐작하지 말고 가까운 사람에게 물어보세요. 근거 壬(임)은 내게 편인, 깊이 파고드는 기운이에요. 이미 넉넉한 물 기운이라 넘치지 않게 써요. 이달의 寅(인)은 이른 봄의 글자라 시작하려는 마음이 앞서요. 돈 壬 편인 남들이 지나친 정보가 돈이 돼요 혼자 찾아보고 비교하는 힘이 좋아져요. 다만 생각만 하다가 때를 넘기거나, 쓰지 않을 강의와 구독에 돈이 나가요. 일 寅 비견 내 방식대로 하고 싶어져요 간섭이 싫고 혼자 맡아 끝내고 싶은 때예요. 동료와 나눈 일은 순서가 자주 꼬여요. 사람 壬 편인 혼자 있고 싶은 달이에요 사람보다 책, 취미, 생각에 마음이 가요. 약속을 줄여도 괜찮지만 이유를 말하지 않으면 멀어진 줄 알아요. 사랑 寅 비견 익숙한 사람에게 눈이 가요 곁에 오래 있던 사람과 단둘이 있을 일이 생겨요. 같은 취미나 같은 동네가 이어 주는 힘이에요. 이런 일이 생기기 쉬워요 재택이나 외근이 더 잘 맞아요. 같은 일을 하는 사람들과 정보를 나눠요. 👍 꼭 해 보세요 생각이 길어지면 밖에 나가 10분 걸으세요. ✋ 이건 멈추세요 비밀이라는 투자 이야기 믿기",
+    "firstCls": "ny-row full rest",
+    "topIdx": 4,
+    "firstTag": "잠시 지키는 달",
+    "diff": "SAME"
+   }
+  },
+  "case1_1990-11-3": {
+   "locked": {
+    "paid": false,
+    "openCount": 1,
+    "openHead": "첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월",
+    "firstLabel": "2027년 2월",
+    "firstText": "2027년 2월 잠시 지키는 달 임인월 · 2월 4일~3월 5일 내 힘으로 밀고 가는 달이에요 흐름 내 뜻이 강해져서 의견이 부딪히기 쉬워요. 맞고 틀림을 가리기보다 서로 다른 점만 확인해도 충분해요. 근거 壬(임)은 내게 비견, 나와 같은 기운이에요. 이달의 寅(인)은 내 사주의 申(신)과 서로 부딪쳐요(충). 돈 壬 비견 나눠 쓰는 돈이 많은 달이에요 함께 사고 함께 내는 돈이 늘어요. 같은 일을 하는 사람과 정보를 주고받기 좋지만, 벌이도 나눠 갖는 모양이에요. 일 寅 식신 결과물이 차곡차곡 쌓여요 글, 물건, 자료처럼 손에 잡히는 것이 나와요. 몸은 바빠도 마음은 편한 때예요. 사람 壬 비견 나와 닮은 사람이 곁에 와요 비슷한 일을 하는 사람, 같은 나이, 같은 고민을 가진 사람과 금방 가까워져요. 편한 대신 고집도 닮아서 서로 양보를 안 해요. 사랑 寅 식신 느긋한 데이트가 어울려요 집에서 해 먹고 동네를 걷는 시간이 가장 즐거워요. 상대가 내 앞에서 긴장을 풀어요. 이런 일이 생기기 쉬워요 점심시간이 즐거운 달이에요. 가르쳐 준 후배가 제 몫을 해내요. 👍 꼭 해 보세요 고집이 세지는 날에는 한 사람에게 먼저 물어보세요. ✋ 이건 멈추세요 돈 이야기 뒤로 미루기",
+    "firstCls": "ny-row full rest",
+    "fullRowsAll": 0,
+    "fullRowsInLock": 0,
+    "lockMo": 11,
+    "lockBlur": 11,
+    "lockMoLabels": [
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "four": [
+     "한 해 총평과 열두 달을 모두 볼 수 있어요",
+     "결제하면 1~3분 안에 메일로 보는 링크가 와요",
+     "받은 날부터 30일 동안 다시 볼 수 있어요",
+     "열어 보기 전이면 7일 안에 전액 환불돼요"
+    ],
+    "fourN": 1,
+    "buyTxt": "2,990원으로 열두 달 펼쳐 보기",
+    "noPdf": "화면으로 보는 상품이고 PDF는 없어요",
+    "msgKids": [
+     "SPAN.ny-lockic",
+     "B.",
+     "P.",
+     "UL.ny-4",
+     "BUTTON.main",
+     "P.ny-nopdf",
+     "P.ny-pn"
+    ],
+    "lockHd": "나머지 열한 달",
+    "twoFace": false,
+    "hasTopInOpen": false,
+    "openHasPhrase": false,
+    "allTextLen": 1745
+   },
+   "unlocked": {
+    "n": 12,
+    "labels": [
+     "2027년 2월",
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "firstText": "2027년 2월 잠시 지키는 달 임인월 · 2월 4일~3월 5일 내 힘으로 밀고 가는 달이에요 흐름 내 뜻이 강해져서 의견이 부딪히기 쉬워요. 맞고 틀림을 가리기보다 서로 다른 점만 확인해도 충분해요. 근거 壬(임)은 내게 비견, 나와 같은 기운이에요. 이달의 寅(인)은 내 사주의 申(신)과 서로 부딪쳐요(충). 돈 壬 비견 나눠 쓰는 돈이 많은 달이에요 함께 사고 함께 내는 돈이 늘어요. 같은 일을 하는 사람과 정보를 주고받기 좋지만, 벌이도 나눠 갖는 모양이에요. 일 寅 식신 결과물이 차곡차곡 쌓여요 글, 물건, 자료처럼 손에 잡히는 것이 나와요. 몸은 바빠도 마음은 편한 때예요. 사람 壬 비견 나와 닮은 사람이 곁에 와요 비슷한 일을 하는 사람, 같은 나이, 같은 고민을 가진 사람과 금방 가까워져요. 편한 대신 고집도 닮아서 서로 양보를 안 해요. 사랑 寅 식신 느긋한 데이트가 어울려요 집에서 해 먹고 동네를 걷는 시간이 가장 즐거워요. 상대가 내 앞에서 긴장을 풀어요. 이런 일이 생기기 쉬워요 점심시간이 즐거운 달이에요. 가르쳐 준 후배가 제 몫을 해내요. 👍 꼭 해 보세요 고집이 세지는 날에는 한 사람에게 먼저 물어보세요. ✋ 이건 멈추세요 돈 이야기 뒤로 미루기",
+    "firstCls": "ny-row full rest",
+    "topIdx": 2,
+    "firstTag": "잠시 지키는 달",
+    "diff": "SAME"
+   }
+  },
+  "case2_1988-8-8": {
+   "locked": {
+    "paid": false,
+    "openCount": 1,
+    "openHead": "첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월",
+    "firstLabel": "2027년 2월",
+    "firstText": "2027년 2월 힘이 붙는 달 임인월 · 2월 4일~3월 5일 도움과 배움이 들어오는 달이에요 흐름 도와주는 사람과 좋은 소식이 들어오기 쉬워요. 배움, 문서, 신청처럼 준비가 필요한 일에 좋아요. 근거 壬(임)은 내게 정인, 나를 도와주는 기운이에요. 마침 내게 도움이 되는 물 기운이에요. 이달의 寅(인)은 이른 봄의 글자라 시작하려는 마음이 앞서요. 돈 壬 정인 문서와 도움이 가까운 달이에요 집, 청약, 자격, 부모님 도움처럼 이름이 적히는 재산과 가까워져요. 당장의 현금보다 나중에 남는 돈이에요. 일 寅 겁재 자리 다툼이 신경 쓰여요 사람이 바뀌거나 맡은 일이 나뉘면서 견제가 생겨요. 급하게 나선 일은 다시 하게 돼요. 사람 壬 정인 어른의 도움이 가까운 달이에요 선배, 선생님, 부모님처럼 나를 챙기는 사람과 가까워져요. 부탁하면 생각보다 쉽게 들어줘요. 사랑 寅 겁재 샘나는 마음이 고개를 들어요 상대의 하루가 궁금하고 누구와 있는지 묻게 돼요. 함께 쓰는 돈도 평소보다 많아져요. 이런 일이 생기기 쉬워요 내가 하던 일이 다른 사람에게 넘어간다는 말을 들어요. 👍 꼭 해 보세요 미뤄 둔 서류 끝내기 ✋ 이건 멈추세요 남의 말만 듣고 서명하기",
+    "firstCls": "ny-row full",
+    "fullRowsAll": 0,
+    "fullRowsInLock": 0,
+    "lockMo": 11,
+    "lockBlur": 11,
+    "lockMoLabels": [
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "four": [
+     "한 해 총평과 열두 달을 모두 볼 수 있어요",
+     "결제하면 1~3분 안에 메일로 보는 링크가 와요",
+     "받은 날부터 30일 동안 다시 볼 수 있어요",
+     "열어 보기 전이면 7일 안에 전액 환불돼요"
+    ],
+    "fourN": 1,
+    "buyTxt": "2,990원으로 열두 달 펼쳐 보기",
+    "noPdf": "화면으로 보는 상품이고 PDF는 없어요",
+    "msgKids": [
+     "SPAN.ny-lockic",
+     "B.",
+     "P.",
+     "UL.ny-4",
+     "BUTTON.main",
+     "P.ny-nopdf",
+     "P.ny-pn"
+    ],
+    "lockHd": "나머지 열한 달",
+    "twoFace": false,
+    "hasTopInOpen": false,
+    "openHasPhrase": false,
+    "allTextLen": 1749
+   },
+   "unlocked": {
+    "n": 12,
+    "labels": [
+     "2027년 2월",
+     "2027년 3월",
+     "2027년 4월",
+     "2027년 5월",
+     "2027년 6월",
+     "2027년 7월",
+     "2027년 8월",
+     "2027년 9월",
+     "2027년 10월",
+     "2027년 11월",
+     "2027년 12월",
+     "2028년 1월"
+    ],
+    "firstText": "2027년 2월 힘이 붙는 달 임인월 · 2월 4일~3월 5일 도움과 배움이 들어오는 달이에요 흐름 도와주는 사람과 좋은 소식이 들어오기 쉬워요. 배움, 문서, 신청처럼 준비가 필요한 일에 좋아요. 근거 壬(임)은 내게 정인, 나를 도와주는 기운이에요. 마침 내게 도움이 되는 물 기운이에요. 이달의 寅(인)은 이른 봄의 글자라 시작하려는 마음이 앞서요. 돈 壬 정인 문서와 도움이 가까운 달이에요 집, 청약, 자격, 부모님 도움처럼 이름이 적히는 재산과 가까워져요. 당장의 현금보다 나중에 남는 돈이에요. 일 寅 겁재 자리 다툼이 신경 쓰여요 사람이 바뀌거나 맡은 일이 나뉘면서 견제가 생겨요. 급하게 나선 일은 다시 하게 돼요. 사람 壬 정인 어른의 도움이 가까운 달이에요 선배, 선생님, 부모님처럼 나를 챙기는 사람과 가까워져요. 부탁하면 생각보다 쉽게 들어줘요. 사랑 寅 겁재 샘나는 마음이 고개를 들어요 상대의 하루가 궁금하고 누구와 있는지 묻게 돼요. 함께 쓰는 돈도 평소보다 많아져요. 이런 일이 생기기 쉬워요 내가 하던 일이 다른 사람에게 넘어간다는 말을 들어요. 👍 꼭 해 보세요 미뤄 둔 서류 끝내기 ✋ 이건 멈추세요 남의 말만 듣고 서명하기",
+    "firstCls": "ny-row full",
+    "topIdx": 1,
+    "firstTag": "힘이 붙는 달",
+    "diff": "SAME"
+   }
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+   ]
+  }
+ },
+ "t2_love_names": {
+  "solo": {
+   "je": {
+    "stk": "solo",
+    "stl": "솔로·썸",
+    "sti": 0
+   },
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 분위기 그림",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 분위기 그림",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "twoFace": false
+  },
+  "date": {
+   "je": {
+    "stk": "date",
+    "stl": "연애 중",
+    "sti": 2
+   },
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "twoFace": false
+  },
+  "back": {
+   "je": {
+    "stk": "back",
+    "stl": "이별·재회",
+    "sti": 3
+   },
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내게 편한 사람의 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "twoFace": false
+  },
+  "married": {
+   "je": {
+    "stk": "married",
+    "stl": "기혼",
+    "sti": 7
+   },
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ],
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "배우자 자리로 본 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "배우자 자리로 본 분위기 그림",
+    "함께 가면 좋은 곳 그림, 방위 지도",
+    "둘이 시간 내기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "twoFace": false
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ },
+ "t3_free_answer": {
+  "solo_chip": {
+   "q": "새 인연은 언제쯤",
+   "n_js": 3,
+   "ans_expected": "앞으로 열두 달 가운데 사람 쪽으로 힘이 붙는 달이 3달 있어요. 그때는 새 자리에 한 번 더 나가 보세요. 가만히 기다리는 것보다 만남이 늘어요.",
+   "in_page": true,
+   "wqans_bundle": [],
+   "old_tpl_present": false,
+   "mzsum": "힘이 붙는 달 3개 · 이어 가기 좋은 달 2개 · 잠시 지키는 달 7개",
+   "has_n_left": false
+  },
+  "custom_text_fallback": {
+   "in_free_ans": false,
+   "len": 6221,
+   "has_undefined": false
+  },
+  "date_chip_and_row2": {
+   "chip_ans_in_page": true,
+   "row2_in_page": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "old_solo_row2_in_page": false,
+   "cards_je": {
+    "stk": "date",
+    "stl": "연애 중"
+   }
+  },
+  "base_solo_chip": {
+   "old_tpl_present": false,
+   "v2_in_page": false,
+   "wqans_base": []
+  },
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ },
+ "t4_draft": {
+  "love990": {
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "global": "ABCD2345",
+    "loadHidden": true,
+    "badHidden": true,
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요."
+   },
+   "opened": [
+    "https://www.latpeed.com/products/nmmWR?draft=ABCD2345"
+   ]
+  },
+  "newyear2990": {
+   "sheet": {
+    "code": "ABCD2345",
+    "okHidden": false,
+    "global": "ABCD2345",
+    "badHidden": true,
+    "err": "지금 풀이 번호를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요."
+   },
+   "opened": [
+    "https://www.latpeed.com/products/edFxr?draft=ABCD2345"
+   ]
+  },
+  "note": "pjDraftJoin·payGo 는 IIFE 내부 함수라 page.evaluate 로 직접 못 부름 — 결제 시트의 래피드 열기(window.__opened)로만 검증",
+  "errors": {
+   "pageerror": [],
+   "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  }
+ },
+ "regression": {
+  "newyear_base_locked": {
+   "paid": false,
+   "openCount": 0,
+   "openHead": null,
+   "firstLabel": null,
+   "firstText": null,
+   "firstCls": null,
+   "fullRowsAll": 0,
+   "fullRowsInLock": 0,
+   "lockMo": 12,
+   "lockBlur": 12,
+   "lockMoLabels": [
+    "2027년 2월",
+    "2027년 3월",
+    "2027년 4월",
+    "2027년 5월",
+    "2027년 6월",
+    "2027년 7월",
+    "2027년 8월",
+    "2027년 9월",
+    "2027년 10월",
+    "2027년 11월",
+    "2027년 12월",
+    "2028년 1월"
+   ],
+   "four": [],
+   "fourN": 0,
+   "buyTxt": "2,990원으로 열두 달 펼쳐 보기",
+   "noPdf": null,
+   "msgKids": [
+    "SPAN.ny-lockic",
+    "B.",
+    "P.",
+    "BUTTON.main",
+    "P.ny-pn"
+   ],
+   "lockHd": null,
+   "twoFace": false,
+   "hasTopInOpen": false,
+   "openHasPhrase": false,
+   "allTextLen": 986
+  },
+  "newyear_base_paid": {
+   "n": 12,
+   "labels": [
+    "2027년 2월",
+    "2027년 3월",
+    "2027년 4월",
+    "2027년 5월",
+    "2027년 6월",
+    "2027년 7월",
+    "2027년 8월",
+    "2027년 9월",
+    "2027년 10월",
+    "2027년 11월",
+    "2027년 12월",
+    "2028년 1월"
+   ],
+   "topIdx": 4,
+   "firstText": "2027년 2월 잠시 지키는 달 임인월 · 2월 4일~3월 5일 한 가지에 깊이 빠지는 달이에요 흐름 생각이 꼬리를 물어 결정이 늦어지기 쉬워요. 혼자 짐작하지 말고 가까운 사람에게 물어보세요. 근거 壬(임)은 내게 편인, 깊이 파고드는 기운이에요. 이미 넉넉한 물 기운이라 넘치지 않게 써요. 이달의 寅(인)은 이른 봄의 글자라 시작하려는 마음이 앞서요. 돈 壬 편인 남들이 지나친 정보가 돈이 돼요 혼자 찾아보고 비교하는 힘이 좋아져요. 다만 생각만 하다가 때를 넘기거나, 쓰지 않을 강의와 구독에 돈이 나가요. 일 寅 비견 내 방식대로 하고 싶어져요 간섭이 싫고 혼자 맡아 끝내고 싶은 때예요. 동료와 나눈 일은 순서가 자주 꼬여요. 사람 壬 편인 혼자 있고 싶은 달이에요 사람보다 책, 취미, 생각에 마음이 가요. 약속을 줄여도 괜찮지만 이유를 말하지 않으면 멀어진 줄 알아요. 사랑 寅 비견 익숙한 사람에게 눈이 가요 곁에 오래 있던 사람과 단둘이 있을 일이 생겨요. 같은 취미나 같은 동네가 이어 주는 힘이에요. 이런 일이 생기기 쉬워요 재택이나 외근이 더 잘 맞아요. 같은 일을 하는 사람들과 정보를 나눠요. 👍 꼭 해 보세요 생각이 길어지면 밖에 나가 10분 걸으세요. ✋ 이건 멈추세요 비밀이라는 투자 이야기 믿기",
+   "firstCls": "ny-row full rest"
+  },
+  "love_base_solo": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ]
+  },
+  "love_base_date": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ]
+  },
+  "love_base_back": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ]
+  },
+  "love_base_married": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "PDF 약 33쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 인연의 얼굴 그림과 분위기",
+    "둘이 만날 장소 그림, 방위 지도",
+    "약속 잡기 좋은 날 5일 달력",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 연애",
+    "되는 인연과 안 되는 인연",
+    "내가 가진 매력의 별",
+    "배우자 자리의 합과 충",
+    "흔들리기 쉬운 때와 조심할 장면 그림",
+    "지금 지나는 십 년",
+    "PDF 약 41쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 연애 사주 한 판",
+    "끌리는 사람의 특징",
+    "인연을 만날 곳, 분위기 그림",
+    "이날 약속 잡아요",
+    "되풀이하는 버릇과 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ],
+   "t": [
+    "990원 / 내 인연의 얼굴 맛보기",
+    "9,900원 / 언제, 어떤 사람을 만날까",
+    "19,800원 / 만날 사람부터 마음을 붙잡는 때까지\n추천"
+   ]
+  },
+  "wealth_bundle": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 돈의 그릇 그림과 풀이",
+    "돈이 들어오는 길, 새는 길과 막는 법",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 돈",
+    "되는 돈과 안 되는 돈",
+    "PDF 약 38쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 돈의 그릇 그림과 풀이",
+    "돈이 들어오는 길, 새는 길과 막는 법",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 돈",
+    "되는 돈과 안 되는 돈",
+    "집 안의 돈, 함께 쓰는 살림",
+    "나이 들수록 남는 돈",
+    "흔들리기 쉬운 때와 지킬 것 세 가지",
+    "지금 지나는 십 년",
+    "PDF 약 43~45쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 재물 사주 한 판",
+    "돈의 별 풀이",
+    "열두 달 돈의 흐름",
+    "돈이 새는 이유와 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ]
+  },
+  "wealth_base": {
+   "li9900": [
+    "고민 1개에 답해 드려요",
+    "내 돈의 그릇 그림과 풀이",
+    "돈이 들어오는 길, 새는 길과 막는 법",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 돈",
+    "되는 돈과 안 되는 돈",
+    "PDF 약 38쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li19800": [
+    "고민 3개에 하나씩 따로 답해 드려요",
+    "내 돈의 그릇 그림과 풀이",
+    "돈이 들어오는 길, 새는 길과 막는 법",
+    "열두 달 전부, 달마다 할 일과 피할 일",
+    "앞으로 다섯 해와 2027년의 돈",
+    "되는 돈과 안 되는 돈",
+    "집 안의 돈, 함께 쓰는 살림",
+    "나이 들수록 남는 돈",
+    "흔들리기 쉬운 때와 지킬 것 세 가지",
+    "지금 지나는 십 년",
+    "PDF 약 43~45쪽, 내려받아 계속 볼 수 있어요"
+   ],
+   "li990": [
+    "내 재물 사주 한 판",
+    "돈의 별 풀이",
+    "열두 달 돈의 흐름",
+    "돈이 새는 이유와 조심할 것",
+    "이메일로 받은 링크에서 바로 보기"
+   ]
+  },
+  "wealth_same": true
+ }
+}

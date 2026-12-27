@@ -1,0 +1,338 @@
+{
+ "checks": {
+  "pycompile.app.py": {
+   "pass": true,
+   "detail": 78752
+  },
+  "pycompile.db.py": {
+   "pass": true,
+   "detail": 39877
+  },
+  "pycompile.delivery.py": {
+   "pass": true,
+   "detail": 9438
+  },
+  "pycompile.library_api.py": {
+   "pass": true,
+   "detail": 26658
+  },
+  "pycompile.maintenance.py": {
+   "pass": true,
+   "detail": 15772
+  },
+  "old0.www/index.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.www/refund.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.www/terms.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.www/done.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout/app.py": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout/db.py": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout/delivery.py": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout/library_api.py": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout/maintenance.py": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.templates/report.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.templates/report_expired.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.templates/screen.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.templates/newyear_report.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.templates/newyear_screen.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "old0.checkout-static/checkout.html": {
+   "pass": true,
+   "detail": {}
+  },
+  "index.p17_lantern": {
+   "pass": true,
+   "detail": null
+  },
+  "index.ny4_new": {
+   "pass": true,
+   "detail": null
+  },
+  "index.pjdMail_new": {
+   "pass": true,
+   "detail": null
+  },
+  "index.payrf_new": {
+   "pass": true,
+   "detail": null
+  },
+  "index.unrelated_unchanged_a": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:보내 드린 뒤에는 환불되지 않아요": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:이럴 때는 환불해 드려요": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:받은 날부터 3개월 안, 안 날부터 ": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:만 19세 미만": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:두 번 결제된 경우": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:메일을 보내기 전에 취소를 말씀하신 ": {
+   "pass": true,
+   "detail": null
+  },
+  "refund.has:2026년 12월 28일 개정": {
+   "pass": true,
+   "detail": null
+  },
+  "terms.new37": {
+   "pass": true,
+   "detail": null
+  },
+  "done.new125": {
+   "pass": true,
+   "detail": null
+  },
+  "report.new90": {
+   "pass": true,
+   "detail": null
+  },
+  "report.reason_empty": {
+   "pass": true,
+   "detail": null
+  },
+  "report.ko30_112": {
+   "pass": true,
+   "detail": null
+  },
+  "report.ko30_115_nochamgo": {
+   "pass": true,
+   "detail": null
+  },
+  "app.new1166": {
+   "pass": true,
+   "detail": null
+  },
+  "app.ko30_code": {
+   "pass": true,
+   "detail": null
+  },
+  "checkoutstatic.new_x2": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.app.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.app.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.app.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.db.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.db.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.db.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.delivery.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.delivery.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.delivery.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.library_api.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.library_api.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.library_api.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.maintenance.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.maintenance.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.maintenance.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.report_expired.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.report_expired.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.report_expired.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.newyear_report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.newyear_report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.newyear_report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_overseas.newyear_screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_chamgo.newyear_screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.no_gyeoljeil.newyear_screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.db.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.delivery.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.library_api.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.maintenance.py": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.templates/report_expired.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.templates/screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.templates/newyear_report.html": {
+   "pass": true,
+   "detail": null
+  },
+  "ko30.same_as_approved.templates/newyear_screen.html": {
+   "pass": true,
+   "detail": null
+  },
+  "index.lines_same_count": {
+   "pass": true,
+   "detail": {
+    "live": 8249,
+    "built": 8249
+   }
+  },
+  "index.changed_lines": {
+   "pass": true,
+   "detail": [
+    3401,
+    3757,
+    5892,
+    6288
+   ]
+  }
+ },
+ "n": 81,
+ "fail": []
+}

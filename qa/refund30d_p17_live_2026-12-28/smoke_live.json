@@ -1,0 +1,792 @@
+{
+ "at_kst": "2026-12-28 07:56:31",
+ "url": "https://paljagyeol.com/?qa=1",
+ "checks": {
+  "http/.200_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "49fbd859d3101f352501ae4cff490a21",
+    "size": 1113196,
+    "ctype": "text/html; charset=utf-8",
+    "etag": "\"6b319623-10fc6c\"",
+    "lastmod": "Sun, 27 Dec 2026 22:50:11 GMT"
+   }
+  },
+  "http/refund.html.200_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "529186d1d45ef0164ae4850f0b1bbc15",
+    "size": 4645,
+    "ctype": "text/html; charset=utf-8",
+    "etag": "\"6b319624-1225\"",
+    "lastmod": "Sun, 27 Dec 2026 22:50:12 GMT"
+   }
+  },
+  "http/terms.html.200_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "c70305f22cc60498bc1caf6393e6768f",
+    "size": 5850,
+    "ctype": "text/html; charset=utf-8",
+    "etag": "\"6b319625-16da\"",
+    "lastmod": "Sun, 27 Dec 2026 22:50:13 GMT"
+   }
+  },
+  "http/done.html.200_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "7d6b280178cc3ed592a3c7642839c78f",
+    "size": 20441,
+    "ctype": "text/html; charset=utf-8",
+    "etag": "\"6b319626-4fd9\"",
+    "lastmod": "Sun, 27 Dec 2026 22:50:14 GMT"
+   }
+  },
+  "http/?draft=QATEST01.200_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "49fbd859d3101f352501ae4cff490a21",
+    "size": 1113196
+   }
+  },
+  "http_text/": {
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "forbidden_hits": []
+   }
+  },
+  "http_text/refund.html": {
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "forbidden_hits": []
+   }
+  },
+  "http_text/terms.html": {
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "forbidden_hits": []
+   }
+  },
+  "http_text/done.html": {
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "forbidden_hits": []
+   }
+  },
+  "browser.home": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "home": {
+     "docOverflow": false,
+     "sheets": 26,
+     "title": "팔자결, 그림으로 보는 사주의 결"
+    },
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "love.p17_810x1440": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "love.no_veil_src": {
+   "pass": true,
+   "detail": {
+    "veilLeft": 0,
+    "broken": 0
+   }
+  },
+  "love.payrf_above_buy": {
+   "pass": true,
+   "detail": {
+    "payrf": {
+     "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+     "rect": {
+      "top": 15789,
+      "bottom": 15827,
+      "w": 336,
+      "h": 37
+     },
+     "vis": true
+    },
+    "buy": {
+     "text": "상품을 고르면 결제할 수 있어요",
+     "rect": {
+      "top": 15837,
+      "bottom": 15889,
+      "w": 340,
+      "h": 52
+     },
+     "disabled": true
+    }
+   }
+  },
+  "love.no_overflow_errs": {
+   "pass": true,
+   "detail": {
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "draft.sheet_pjdMail_new": {
+   "pass": true,
+   "detail": {
+    "okShown": true,
+    "code": "QATEST01",
+    "mail": "결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. 결제하면 바로 만들어 보내 드려서, 보내 드린 뒤에는 환불되지 않아요.",
+    "buyUrl": "https://www.latpeed.com/products/nmmWR"
+   }
+  },
+  "draft.draft_param_attached": {
+   "pass": true,
+   "detail": {
+    "opened": [
+     "https://www.latpeed.com/products/nmmWR?draft=QATEST01"
+    ],
+    "drafts_posted": 1
+   }
+  },
+  "wealth.p17_810x1440": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "wealth.no_veil_src": {
+   "pass": true,
+   "detail": {
+    "veilLeft": 0,
+    "broken": 0
+   }
+  },
+  "wealth.payrf_above_buy": {
+   "pass": true,
+   "detail": {
+    "payrf": {
+     "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+     "rect": {
+      "top": 16156,
+      "bottom": 16193,
+      "w": 336,
+      "h": 37
+     },
+     "vis": true
+    },
+    "buy": {
+     "text": "상품을 고르면 결제할 수 있어요",
+     "rect": {
+      "top": 16203,
+      "bottom": 16255,
+      "w": 340,
+      "h": 52
+     },
+     "disabled": true
+    }
+   }
+  },
+  "wealth.no_overflow_errs": {
+   "pass": true,
+   "detail": {
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "work.p17_810x1440": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "work.no_veil_src": {
+   "pass": true,
+   "detail": {
+    "veilLeft": 0,
+    "broken": 0
+   }
+  },
+  "work.payrf_above_buy": {
+   "pass": true,
+   "detail": {
+    "payrf": {
+     "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+     "rect": {
+      "top": 15729,
+      "bottom": 15766,
+      "w": 336,
+      "h": 37
+     },
+     "vis": true
+    },
+    "buy": {
+     "text": "상품을 고르면 결제할 수 있어요",
+     "rect": {
+      "top": 15776,
+      "bottom": 15828,
+      "w": 340,
+      "h": 52
+     },
+     "disabled": true
+    }
+   }
+  },
+  "work.no_overflow_errs": {
+   "pass": true,
+   "detail": {
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "baby.p17_810x1440": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요 의학적 진단이나 성별 확인이 아니며 초음파와 검사를 대신하지 않아요. 출혈, 복통 같은 이상이 있으면 산부인과 전문의"
+    }
+   ]
+  },
+  "baby.no_veil_src": {
+   "pass": true,
+   "detail": {
+    "veilLeft": 0,
+    "broken": 0
+   }
+  },
+  "baby.payrf_above_buy": {
+   "pass": true,
+   "detail": {
+    "payrf": {
+     "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+     "rect": {
+      "top": 15627,
+      "bottom": 15665,
+      "w": 336,
+      "h": 37
+     },
+     "vis": true
+    },
+    "buy": {
+     "text": "상품을 고르면 결제할 수 있어요",
+     "rect": {
+      "top": 15675,
+      "bottom": 15727,
+      "w": 340,
+      "h": 52
+     },
+     "disabled": true
+    }
+   }
+  },
+  "baby.no_overflow_errs": {
+   "pass": true,
+   "detail": {
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "relation.p17_810x1440": {
+   "pass": true,
+   "detail": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ]
+  },
+  "relation.no_veil_src": {
+   "pass": true,
+   "detail": {
+    "veilLeft": 0,
+    "broken": 0
+   }
+  },
+  "relation.payrf_above_buy": {
+   "pass": true,
+   "detail": {
+    "payrf": {
+     "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+     "rect": {
+      "top": 15648,
+      "bottom": 15686,
+      "w": 336,
+      "h": 37
+     },
+     "vis": true
+    },
+    "buy": {
+     "text": "상품을 고르면 결제할 수 있어요",
+     "rect": {
+      "top": 15696,
+      "bottom": 15748,
+      "w": 340,
+      "h": 52
+     },
+     "disabled": true
+    }
+   }
+  },
+  "relation.no_overflow_errs": {
+   "pass": true,
+   "detail": {
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "newyear.ny4_new": {
+   "pass": true,
+   "detail": [
+    "한 해 총평과 열두 달을 모두 볼 수 있어요",
+    "결제하면 1~3분 안에 메일로 보는 링크가 와요",
+    "받은 날부터 30일 동안 다시 볼 수 있어요",
+    "보내 드린 뒤에는 환불되지 않아요 (오류·미발송 시 전액 환불)"
+   ]
+  },
+  "newyear.nyBuy_and_errs": {
+   "pass": true,
+   "detail": {
+    "nyBuy": {
+     "text": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "docOverflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "browser/refund.html": {
+   "pass": true,
+   "detail": {
+    "overflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "browser/terms.html": {
+   "pass": true,
+   "detail": {
+    "overflow": false,
+    "errs": {
+     "pageerror": [],
+     "console": [],
+     "requestfailed": []
+    }
+   }
+  },
+  "asset.lantern_end_200": {
+   "pass": true,
+   "detail": {
+    "n": 7
+   }
+  },
+  "asset.veil_not_requested": {
+   "pass": true,
+   "detail": {
+    "n": 0
+   }
+  },
+  "api.blocked_0": {
+   "pass": true,
+   "detail": {
+    "blocked": [],
+    "drafts_posted": 1
+   }
+  }
+ },
+ "http": {
+  "/": {
+   "status": 200,
+   "md5": "49fbd859d3101f352501ae4cff490a21",
+   "size": 1113196,
+   "ctype": "text/html; charset=utf-8",
+   "etag": "\"6b319623-10fc6c\"",
+   "lastmod": "Sun, 27 Dec 2026 22:50:11 GMT"
+  },
+  "/refund.html": {
+   "status": 200,
+   "md5": "529186d1d45ef0164ae4850f0b1bbc15",
+   "size": 4645,
+   "ctype": "text/html; charset=utf-8",
+   "etag": "\"6b319624-1225\"",
+   "lastmod": "Sun, 27 Dec 2026 22:50:12 GMT"
+  },
+  "/terms.html": {
+   "status": 200,
+   "md5": "c70305f22cc60498bc1caf6393e6768f",
+   "size": 5850,
+   "ctype": "text/html; charset=utf-8",
+   "etag": "\"6b319625-16da\"",
+   "lastmod": "Sun, 27 Dec 2026 22:50:13 GMT"
+  },
+  "/done.html": {
+   "status": 200,
+   "md5": "7d6b280178cc3ed592a3c7642839c78f",
+   "size": 20441,
+   "ctype": "text/html; charset=utf-8",
+   "etag": "\"6b319626-4fd9\"",
+   "lastmod": "Sun, 27 Dec 2026 22:50:14 GMT"
+  }
+ },
+ "topics": {
+  "love": {
+   "nPages": 17,
+   "m": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "payrf": {
+    "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+    "rect": {
+     "top": 15789,
+     "bottom": 15827,
+     "w": 336,
+     "h": 37
+    },
+    "vis": true
+   },
+   "buy": {
+    "text": "상품을 고르면 결제할 수 있어요",
+    "rect": {
+     "top": 15837,
+     "bottom": 15889,
+     "w": 340,
+     "h": 52
+    },
+    "disabled": true
+   },
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "requestfailed": []
+   }
+  },
+  "wealth": {
+   "nPages": 17,
+   "m": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "payrf": {
+    "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+    "rect": {
+     "top": 16156,
+     "bottom": 16193,
+     "w": 336,
+     "h": 37
+    },
+    "vis": true
+   },
+   "buy": {
+    "text": "상품을 고르면 결제할 수 있어요",
+    "rect": {
+     "top": 16203,
+     "bottom": 16255,
+     "w": 340,
+     "h": 52
+    },
+    "disabled": true
+   },
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "requestfailed": []
+   }
+  },
+  "work": {
+   "nPages": 17,
+   "m": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "payrf": {
+    "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+    "rect": {
+     "top": 15729,
+     "bottom": 15766,
+     "w": 336,
+     "h": 37
+    },
+    "vis": true
+   },
+   "buy": {
+    "text": "상품을 고르면 결제할 수 있어요",
+    "rect": {
+     "top": 15776,
+     "bottom": 15828,
+     "w": 340,
+     "h": 52
+    },
+    "disabled": true
+   },
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "requestfailed": []
+   }
+  },
+  "baby": {
+   "nPages": 17,
+   "m": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요 의학적 진단이나 성별 확인이 아니며 초음파와 검사를 대신하지 않아요. 출혈, 복통 같은 이상이 있으면 산부인과 전문의"
+    }
+   ],
+   "payrf": {
+    "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+    "rect": {
+     "top": 15627,
+     "bottom": 15665,
+     "w": 336,
+     "h": 37
+    },
+    "vis": true
+   },
+   "buy": {
+    "text": "상품을 고르면 결제할 수 있어요",
+    "rect": {
+     "top": 15675,
+     "bottom": 15727,
+     "w": 340,
+     "h": 52
+    },
+    "disabled": true
+   },
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "requestfailed": []
+   }
+  },
+  "relation": {
+   "nPages": 17,
+   "m": [
+    {
+     "n": "17",
+     "total": "17",
+     "cls": "pg key veil mz mz16",
+     "im": "veil_love_neutral",
+     "src": "img/lantern_end.jpg",
+     "cur": "https://paljagyeol.com/img/lantern_end.jpg",
+     "nw": 810,
+     "nh": 1440,
+     "complete": true,
+     "boxW": 388,
+     "boxH": 691,
+     "text": "이어지는 장은 여기서 열 수 있어요 필요한 만큼만 골라 보세요"
+    }
+   ],
+   "payrf": {
+    "text": "결제하면 만들어 메일로 보내 드려요. 보내 드린 뒤에는 환불되지 않아요. 환불 규정",
+    "rect": {
+     "top": 15648,
+     "bottom": 15686,
+     "w": 336,
+     "h": 37
+    },
+    "vis": true
+   },
+   "buy": {
+    "text": "상품을 고르면 결제할 수 있어요",
+    "rect": {
+     "top": 15696,
+     "bottom": 15748,
+     "w": 340,
+     "h": 52
+    },
+    "disabled": true
+   },
+   "errs": {
+    "pageerror": [],
+    "console": [],
+    "requestfailed": []
+   }
+  }
+ },
+ "asset_log_sample": [
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/img/lantern_end.jpg",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/refund.html?qa=1",
+   "status": 200
+  },
+  {
+   "url": "https://paljagyeol.com/terms.html?qa=1",
+   "status": 200
+  }
+ ],
+ "ok_all": true,
+ "fail": []
+}

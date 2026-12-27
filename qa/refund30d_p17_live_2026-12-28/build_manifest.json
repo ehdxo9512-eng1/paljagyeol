@@ -1,0 +1,102 @@
+{
+ "at": "2026-12-28 07:47:39",
+ "files": {
+  "www/index.html": {
+   "md5": "49fbd859d3101f352501ae4cff490a21",
+   "size": 1113196,
+   "old": "7e520cc7b53bd5eccb6e3b1108475cfc"
+  },
+  "www/refund.html": {
+   "md5": "529186d1d45ef0164ae4850f0b1bbc15",
+   "size": 4645,
+   "old": "5f0f7d4505448c41ac5f59ac9dc3957b"
+  },
+  "www/terms.html": {
+   "md5": "c70305f22cc60498bc1caf6393e6768f",
+   "size": 5850,
+   "old": "a86cccbb963ea138f912062e2dce1b4f"
+  },
+  "www/done.html": {
+   "md5": "7d6b280178cc3ed592a3c7642839c78f",
+   "size": 20441,
+   "old": "458afbb4b54582fea01460652f2dcde9"
+  },
+  "checkout/app.py": {
+   "md5": "4c640a052299fb855eaedc8714a1160f",
+   "size": 78752,
+   "old": "39418ff98272871d1be7f9305e7d488a",
+   "ko30": true,
+   "refund_edit": true
+  },
+  "checkout/db.py": {
+   "md5": "40b4f8c6fa3b0f4b84985b9c1fe2fccb",
+   "size": 39877,
+   "old": "b3d9b8020f55f9be84c1907a31e73a25",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/delivery.py": {
+   "md5": "36f8ffca738acaf914d14b1934bbc053",
+   "size": 9438,
+   "old": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/library_api.py": {
+   "md5": "c7da7b8267523edf83726f645a468372",
+   "size": 26658,
+   "old": "ba5fe64de5bddcce46afe01728e29d27",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/maintenance.py": {
+   "md5": "76a89c2811fa7113a0b1bb4cb571be59",
+   "size": 15772,
+   "old": "5f664836ea2d2ddce35251de52a44aa0",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/templates/report.html": {
+   "md5": "35bd9a7d9e43b3695755e6fc2d0187c3",
+   "size": 19600,
+   "old": "de32cf2820ef693a24ecc43877c3cc1b",
+   "ko30": true,
+   "refund_edit": true
+  },
+  "checkout/templates/report_expired.html": {
+   "md5": "5334eb11f219d7e058529e4db47652e8",
+   "size": 1887,
+   "old": "a49e925f000c16bf99dad235d31d93e9",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/templates/screen.html": {
+   "md5": "a6ee8c9279978c9b18093eb7a90de0c0",
+   "size": 34651,
+   "old": "54c794dd2357d208e87cbefd2d49faf0",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/templates/newyear_report.html": {
+   "md5": "3d87b0529be3518d39d3608b4d97ec90",
+   "size": 7416,
+   "old": "69ec115336cf93df1512c5b6eb363453",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout/templates/newyear_screen.html": {
+   "md5": "9416e00f715df20d5e8eb093c0557711",
+   "size": 1519,
+   "old": "6f8e84149b9be47327f2d403e702273d",
+   "ko30": true,
+   "refund_edit": false
+  },
+  "checkout-server/static/checkout.html": {
+   "md5": "8cc1fdf3623d4389fc9a2732ac237079",
+   "size": 40746,
+   "old": "ffbd4f289124edb76530a98c007fa281",
+   "ko30": false,
+   "refund_edit": true
+  }
+ }
+}

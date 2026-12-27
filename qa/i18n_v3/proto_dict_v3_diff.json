@@ -1,0 +1,382 @@
+[
+ {
+  "ko": "2,990원",
+  "field": "ja",
+  "before": "¥450",
+  "after": "¥680",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 2,990원 → ¥680"
+ },
+ {
+  "ko": "2,990원",
+  "field": "en",
+  "before": "$2.99",
+  "after": "$4.99",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 2,990원 → $4.99"
+ },
+ {
+  "ko": "9,900원·19,800원 프리미엄 리포트에 수록",
+  "field": "ja",
+  "before": "¥1,500・¥2,900のプレミアムレポートに収録",
+  "after": "¥1,800・¥3,480のプレミアムレポートに収録",
+  "reason": "형준님 확정 해외 가격표 — 9,900원 → ¥1,800 · 19,800원 → ¥3,480"
+ },
+ {
+  "ko": "9,900원·19,800원 프리미엄 리포트에 수록",
+  "field": "en",
+  "before": "Included in the $9.99 and $19.99 premium reports",
+  "after": "Included in the $12.99 and $24.99 premium reports",
+  "reason": "형준님 확정 해외 가격표 — 9,900원 → $12.99 · 19,800원 → $24.99"
+ },
+ {
+  "ko": "2027 신년 결 · 2,990원",
+  "field": "ja",
+  "before": "2027 新年の運勢・¥450",
+  "after": "2027 新年の運勢・¥680",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 ¥680"
+ },
+ {
+  "ko": "2027 신년 결 · 2,990원",
+  "field": "ja",
+  "where": "ATTRS",
+  "before": "2027 新年の運勢・¥450",
+  "after": "2027 新年の運勢・¥680",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 ¥680"
+ },
+ {
+  "ko": "2027 신년 결 · 2,990원",
+  "field": "en",
+  "before": "2027 New Year reading · $2.99",
+  "after": "2027 New Year reading · $4.99",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 $4.99"
+ },
+ {
+  "ko": "2027 신년 결 · 2,990원",
+  "field": "en",
+  "where": "ATTRS",
+  "before": "2027 New Year reading · $2.99",
+  "after": "2027 New Year reading · $4.99",
+  "reason": "형준님 확정 해외 가격표 — 2027 신년 $4.99"
+ },
+ {
+  "ko": "연애·결혼, 일·이직, 재물·돈길, 인연·귀인,",
+  "field": "ja",
+  "before": "恋愛・結婚、仕事・転職、財運・お金の道、ご縁・貴人、",
+  "after": "恋愛・結婚、仕事・転職、財運・お金の道、ご縁・貴人",
+  "reason": "형준님 승인 #30405 — 근거 3항목 목록에서 임신·아기 span을 해외에서 숨김 → 뒤따르는 。와 이어지게 쉼표 제거"
+ },
+ {
+  "ko": "연애·결혼, 일·이직, 재물·돈길, 인연·귀인,",
+  "field": "en",
+  "before": "Love & marriage, work & career, wealth, connections,",
+  "after": "Love & marriage, work & career, wealth, connections",
+  "reason": "형준님 승인 #30405 — 근거 3항목 목록에서 임신·아기 span을 해외에서 숨김 → 뒤따르는 — 와 이어지게 쉼표 제거"
+ },
+ {
+  "ko": "인연과 아이 상상화",
+  "field": "ja",
+  "before": "ご縁と子どもの絵",
+  "after": "ご縁の想像画",
+  "reason": "형준님 승인 #30405 — 임신·아기 주제 해외 첫 판 완전 제외 (t110 아이 문구 제거)"
+ },
+ {
+  "ko": "인연과 아이 상상화",
+  "field": "en",
+  "before": "Your person & child",
+  "after": "The person from your reading",
+  "reason": "형준님 승인 #30405 — 임신·아기 주제 해외 첫 판 완전 제외 (t110 아이 문구 제거)"
+ },
+ {
+  "ko": "연애 풀이의 인연 그림 · 임신·아기 풀이의 아이 그림 · 사주 기운으로 그린 상상화",
+  "field": "ja",
+  "before": "恋愛鑑定のご縁の絵・妊娠・子どもの鑑定の子どもの絵・四柱の気から描いた想像画",
+  "after": "恋愛鑑定のご縁の絵・四柱の気から描いた想像画",
+  "reason": "형준님 승인 #30405 — t111 임신·아기 풀이 문구 제거"
+ },
+ {
+  "ko": "연애 풀이의 인연 그림 · 임신·아기 풀이의 아이 그림 · 사주 기운으로 그린 상상화",
+  "field": "en",
+  "before": "The person from your love reading · the child from your pregnancy reading · illustrations drawn from your chart",
+  "after": "The person from your love reading · illustrations drawn from your chart's energy",
+  "reason": "형준님 승인 #30405 — t111 임신·아기 풀이 문구 제거"
+ },
+ {
+  "ko": "임신·태몽 풀이는 의학적 진단이나",
+  "field": "ja",
+  "before": "妊娠・胎夢の鑑定は医学的診断や",
+  "after": "この鑑定は医学的診断ではなく",
+  "reason": "형준님 승인 #30405 — t136 임신·태몽 문구 제거 (1/3)"
+ },
+ {
+  "ko": "임신·태몽 풀이는 의학적 진단이나",
+  "field": "en",
+  "before": "Pregnancy and dream readings are not medical diagnoses",
+  "after": "This reading is not a medical diagnosis",
+  "reason": "형준님 승인 #30405 — t136 임신·태몽 문구 제거 (1/3)"
+ },
+ {
+  "ko": "성별 확인이 아니며",
+  "field": "ja",
+  "before": "性別の確認ではなく",
+  "after": "、専門家の診断の代わりにはなりません",
+  "reason": "형준님 승인 #30405 — t136 성별 확인 문구 제거 (2/3)"
+ },
+ {
+  "ko": "성별 확인이 아니며",
+  "field": "en",
+  "before": "or sex determination,",
+  "after": "and is not a substitute for",
+  "reason": "형준님 승인 #30405 — t136 성별 확인 문구 제거 (2/3)"
+ },
+ {
+  "ko": "병원 검사·진료를 대신하지 않아요.",
+  "field": "ja",
+  "before": "病院の検査・診療の代わりになりません。",
+  "after": "。",
+  "reason": "형준님 승인 #30405 — t136 문장 마무리 (3/3)"
+ },
+ {
+  "ko": "병원 검사·진료를 대신하지 않아요.",
+  "field": "en",
+  "before": "and do not replace hospital tests or care.",
+  "after": "a hospital test or care.",
+  "reason": "형준님 승인 #30405 — t136 문장 마무리 (3/3)"
+ },
+ {
+  "ko": "한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.",
+  "field": "ja",
+  "before": "一度保存すると、財運・ご縁・恋愛・仕事・妊娠・新年の鑑定で、生年月日・時刻・性別・地域を自動で入力します。",
+  "after": "一度保存すると、財運・ご縁・恋愛・仕事・新年の鑑定で、生年月日・時刻・性別・地域を自動で入力します。",
+  "reason": "형준님 승인 #30405 — t188 임신 문구 제거"
+ },
+ {
+  "ko": "한 번 저장하면 재물·인연·연애·일·임신·신년 풀이에서 생년월일·시간·성별·지역을 자동으로 채워 드려요.",
+  "field": "en",
+  "before": "Save once and we'll fill in your birth date, time, gender and city for wealth, connections, love, work, pregnancy and New Year readings.",
+  "after": "Save once and we'll fill in your birth date, time, gender and city for wealth, connections, love, work and New Year readings.",
+  "reason": "형준님 승인 #30405 — t188 임신 문구 제거"
+ },
+ {
+  "ko": "무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.",
+  "field": "ja",
+  "before": "無料の鑑定はこの端末の中だけで計算し、画面を閉じると消えます。",
+  "after": "無料の鑑定はこの端末の中で計算し、ご入力の内容は鑑定番号を作るときだけ使います。画面を閉じると表示は消えますが、保管庫に入れた鑑定はこの端末に残ります。",
+  "reason": "CHANGELOG §3 실제 저장 기준 수정안 — 형준님 승인 (t95 JA)"
+ },
+ {
+  "ko": "무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.",
+  "field": "en",
+  "before": "The free reading is calculated on this device only and clears when you close the window.",
+  "after": "The free reading is calculated on this device, and what you enter is used only to create your reading number. Closing the window clears the screen, but readings you kept in your library stay on this device.",
+  "reason": "CHANGELOG §3 실제 저장 기준 수정안 — 형준님 승인 (t95 EN)"
+ },
+ {
+  "ko": "990원",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥300",
+   "$1.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 맛보기 ¥300 / $1.99"
+ },
+ {
+  "ko": "9,900원",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800",
+   "$12.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 상세 ¥1,800 / $12.99"
+ },
+ {
+  "ko": "19,800원",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥3,480",
+   "$24.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 풀버전 ¥3,480 / $24.99"
+ },
+ {
+  "ko": "990원 맛보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥300 お試し",
+   "$1.99 Taster"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 맛보기 카드"
+ },
+ {
+  "ko": "9,900원 고민 1개 리포트",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800 お悩み1つレポート",
+   "$12.99 one-question report"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 상세 카드"
+ },
+ {
+  "ko": "19,800원 고민 3개 리포트",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥3,480 お悩み3つレポート",
+   "$24.99 three-question report"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 풀버전 카드"
+ },
+ {
+  "ko": "990원에서 더 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥300で続きを読む",
+   "See more for $1.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 잠금 안내"
+ },
+ {
+  "ko": "990원으로 이어 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥300で続きを読む",
+   "Continue for $1.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 잠금 안내"
+ },
+ {
+  "ko": "9,900원에서 더 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800で続きを読む",
+   "See more for $12.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 잠금 안내"
+ },
+ {
+  "ko": "19,800원에서 더 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥3,480で続きを読む",
+   "See more for $24.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 잠금 안내"
+ },
+ {
+  "ko": "9,900원으로 이어서 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800で続きを読む",
+   "Continue for $12.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 이어 보기"
+ },
+ {
+  "ko": "990원 · 맛보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥300・お試し",
+   "$1.99 · Taster"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 목차 가격"
+ },
+ {
+  "ko": "9,900원·19,800원 프리미엄 리포트 예시",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800・¥3,480のプレミアムレポート例",
+   "$12.99 · $24.99 premium report examples"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 리포트 예시"
+ },
+ {
+  "ko": "2027 신년운세 2,990원 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "2027年新年運勢 ¥680 を見る",
+   "See the 2027 New Year reading — $4.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 신년 버튼"
+ },
+ {
+  "ko": "2,990원으로 열두 달 펼쳐 보기",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥680で十二か月を開く",
+   "Open all twelve months for $4.99"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 신년 버튼"
+ },
+ {
+  "ko": "9,900원부터는 PDF로 받아 계속 볼 수 있어요",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "¥1,800からはPDFで受け取って続けて読めます",
+   "From $12.99 you can receive it as a PDF and keep reading"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 안내"
+ },
+ {
+  "ko": "예시로 고른 상상화예요. 9,900원과 19,800원 리포트에 내 풀이에 맞는 그림으로 들어가요.",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "例として選んだ想像画です。¥1,800と¥3,480のレポートには、あなたの鑑定に合わせた絵が入ります。",
+   "This is a sample illustration. The $12.99 and $24.99 reports include artwork made for your reading."
+  ],
+  "reason": "형준님 확정 해외 가격표 — 예시 안내"
+ },
+ {
+  "ko": "금색 줄은 19,800원에만 있는 내용이에요",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "金色の行は¥3,480のお悩み3つレポートだけの内容です",
+   "The gold lines are only in the $24.99 report"
+  ],
+  "reason": "형준님 확정 해외 가격표 — 가격 안내"
+ },
+ {
+  "ko": "한 해 총평과 열두 달 전체는 2,990원으로 펼쳐져요.",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "一年の総評と十二か月すべては¥680で開けます。",
+   "The year overview and all twelve months open for $4.99."
+  ],
+  "reason": "형준님 확정 해외 가격표 — 신년 안내"
+ },
+ {
+  "ko": "무료 풀이는 이 기기에서 계산하고, 적어 주신 내용은 풀이 번호를 만들 때만 써요. 창을 닫으면 화면은 사라지지만, 보관함에 담은 풀이는 이 기기에 남아요.",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "無料の鑑定はこの端末の中で計算し、ご入力の内容は鑑定番号を作るときだけ使います。画面を閉じると表示は消えますが、保管庫に入れた鑑定はこの端末に残ります。",
+   "The free reading is calculated on this device, and what you enter is used only to create your reading number. Closing the window clears the screen, but readings you kept in your library stay on this device."
+  ],
+  "reason": "CHANGELOG §3 t95 수정안 — KO 수정안 → JA/EN"
+ },
+ {
+  "ko": "적어 주신 정보는 사주를 읽는 데만 써요. 무료 풀이는 이 기기에서 계산하고, 적어 주신 내용은 풀이 번호를 만들 때만 써요. 창을 닫으면 화면은 사라지지만, 보관함에 담은 풀이는 이 기기에 남아요.",
+  "field": "ja/en",
+  "before": null,
+  "after": [
+   "ご入力いただいた情報は四柱を読むためだけに使います。無料の鑑定はこの端末の中で計算し、ご入力の内容は鑑定番号を作るときだけ使います。画面を閉じると表示は消えますが、保管庫に入れた鑑定はこの端末に残ります。",
+   "What you enter is used only to read your chart. The free reading is calculated on this device, and what you enter is used only to create your reading number. Closing the window clears the screen, but readings you kept in your library stay on this device."
+  ],
+  "reason": "CHANGELOG §3 t95 수정안 — 오늘의 운세·신년 오버레이 안내(같은 문장) JA/EN"
+ }
+]

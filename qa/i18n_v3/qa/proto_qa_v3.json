@@ -1,0 +1,1551 @@
+{
+ "baseline_overflow_keys": {
+  "360": [
+   [
+    "scrollw",
+    "FIGURE",
+    ""
+   ],
+   [
+    "scrollw",
+    "FIGURE",
+    "samp-sun"
+   ]
+  ],
+  "390": [
+   [
+    "scrollw",
+    "FIGURE",
+    ""
+   ],
+   [
+    "scrollw",
+    "FIGURE",
+    "samp-sun"
+   ]
+  ],
+  "430": [
+   [
+    "scrollw",
+    "FIGURE",
+    ""
+   ],
+   [
+    "scrollw",
+    "FIGURE",
+    "samp-sun"
+   ]
+  ]
+ },
+ "ko": {
+  "lang": "ko",
+  "width": 390,
+  "height": 844,
+  "html_lang": "ko",
+  "title": "팔자결, 그림으로 보는 사주의 결",
+  "boxes": {
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "heroGo": {
+    "x": 284,
+    "y": 14,
+    "w": 86,
+    "h": 44,
+    "top": 14,
+    "bottom": 58,
+    "left": 284,
+    "right": 370
+   },
+   "lang": {
+    "x": 20,
+    "y": 70,
+    "w": 232.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 252.6
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 350,
+    "h": 269.3,
+    "top": 464.4,
+    "bottom": 733.7,
+    "left": 20,
+    "right": 370
+   },
+   "tabbar": {
+    "x": 0,
+    "y": 777.8,
+    "w": 390,
+    "h": 66.2,
+    "top": 777.8,
+    "bottom": 844,
+    "left": 0,
+    "right": 390
+   },
+   "h1": {
+    "x": 20,
+    "y": 488.5,
+    "w": 350,
+    "h": 103.6,
+    "top": 488.5,
+    "bottom": 592.1,
+    "left": 20,
+    "right": 370
+   },
+   "hsub": {
+    "x": 20,
+    "y": 598.1,
+    "w": 350,
+    "h": 19.6,
+    "top": 598.1,
+    "bottom": 617.7,
+    "left": 20,
+    "right": 370
+   },
+   "hval": {
+    "x": 20,
+    "y": 629.7,
+    "w": 350,
+    "h": 42,
+    "top": 629.7,
+    "bottom": 671.7,
+    "left": 20,
+    "right": 370
+   },
+   "cta": {
+    "x": 20,
+    "y": 685.7,
+    "w": 193,
+    "h": 48,
+    "top": 685.7,
+    "bottom": 733.7,
+    "left": 20,
+    "right": 213
+   },
+   "hero": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 759.7,
+    "top": 0,
+    "bottom": 759.7,
+    "left": 0,
+    "right": 390
+   },
+   "stepPanel": {
+    "x": 14,
+    "y": 759.7,
+    "w": 362,
+    "h": 1797.6,
+    "top": 759.7,
+    "bottom": 2557.3,
+    "left": 14,
+    "right": 376
+   },
+   "pressed": [
+    {
+     "t": "한국어",
+     "p": "true"
+    },
+    {
+     "t": "日本語",
+     "p": "false"
+    },
+    {
+     "t": "English",
+     "p": "false"
+    }
+   ]
+  },
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "bodyH": 4513
+  },
+  "overflow_els": [
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "2쪽 · 초롱 카드 여덟 글자와 다섯 기운",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "samp-sun",
+    "t": "3쪽 · 타고난 나는 타고난 성격과 강점",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "유료 · 궁금한 얼굴 인연과 아이 상상화",
+    "sw": 119,
+    "cw": 111
+   }
+  ],
+  "ko_left": [
+   "B:팔자결",
+   "heroGo:무료로 보기",
+   "P:한국천문연구원 절기 자료로 계산한 만세력",
+   "H1:그대가 태어난 날의",
+   "H1:여덟 글자,",
+   "H1:그 안에",
+   "H1:그대의",
+   "EM:때가",
+   "H1:적혀 있어요",
+   "SPAN:내 사주와 타고난 결,",
+   "SPAN:흐름의 첫머리를 무료로 먼저 보여 드려요.",
+   "B:무료",
+   "SPAN:정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "B:유료",
+   "SPAN:달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+   "heroGo2:무료로 내 사주 펼치기",
+   "LI:한국천문연구원 24절기 입기 시각과 평균태양시로 절입을 계산해요",
+   "LI:내 여덟 글자 표를 처음부터 끝까지 무료로 보여 드려요",
+   "SPAN:오늘 바로 보는 결",
+   "SPAN:오늘 하루 가볍게",
+   "SPAN:오늘의 운세",
+   "EM:무료",
+   "B:오늘 하루 내 결",
+   "SPAN:생년월일만 넣으면 오늘의 결을 봐요",
+   "SPAN:신년운세",
+   "EM:2,990원",
+   "B:신년 결",
+   "SPAN:커피 한 잔 값으로 보는 2027 나의 운세 ❤️",
+   "SPAN:알고 싶은 갈래",
+   "SPAN:어떤 이야기가 궁금하세요?",
+   "B:연애·결혼",
+   "SPAN:언제, 어떤 사람을",
+   "SPAN:만날까?",
+   "B:일·이직",
+   "SPAN:언제, 어디로",
+   "SPAN:옮기면 좋을까?",
+   "B:임신·아기",
+   "SPAN:언제, 어떤 아이로",
+   "SPAN:올까?",
+   "B:재물·돈길",
+   "SPAN:돈은 어디로",
+   "SPAN:들어올까?",
+   "B:인연·귀인",
+   "SPAN:가까워질 사람,",
+   "SPAN:거리 둘 사람",
+   "SPAN:태어난 날과 시",
+   "SPAN:표시만 적으면 돼요",
+   "LABEL:이름",
+   "SPAN:풀이에서 부를 호칭이에요 · 선택",
+   "SPAN:생년월일",
+   "BUTTON:양력",
+   "BUTTON:음력",
+   "LABEL:년",
+   "LABEL:월",
+   "LABEL:일",
+   "LABEL:태어난 시각",
+   "BUTTON:시계로 고르기",
+   "BUTTON:오전",
+   "BUTTON:오후",
+   "xtOut:오전·오후를 먼저 골라 주세요"
+  ],
+  "pageerrors": [],
+  "console_errors": [],
+  "requestfailed": [],
+  "geom": {
+   "logo_bottom_to_lang_top": 23,
+   "lang_bottom_to_hcopy_top": 364.0,
+   "lang_bottom_to_h1_top": 388.1,
+   "overlap_logo_lang": false,
+   "overlap_heroGo_lang": false,
+   "overlap_hcopy_lang": false,
+   "lang_left_vs_logo_left": 0,
+   "lang_right_le_vw": true,
+   "cta_bottom": 733.7,
+   "tabbar_top": 777.8,
+   "cta_above_tabbar": true
+  },
+  "overflow_els_new": []
+ },
+ "ja": {
+  "lang": "ja",
+  "width": 390,
+  "height": 844,
+  "html_lang": "ja",
+  "title": "Paljagyeol（팔자결）｜八つの文字で読む四柱推命",
+  "boxes": {
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "heroGo": {
+    "x": 277,
+    "y": 14,
+    "w": 93,
+    "h": 44,
+    "top": 14,
+    "bottom": 58,
+    "left": 277,
+    "right": 370
+   },
+   "lang": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 444.4,
+    "w": 350,
+    "h": 283.8,
+    "top": 444.4,
+    "bottom": 728.2,
+    "left": 20,
+    "right": 370
+   },
+   "tabbar": {
+    "x": 0,
+    "y": 777.8,
+    "w": 390,
+    "h": 66.2,
+    "top": 777.8,
+    "bottom": 844,
+    "left": 0,
+    "right": 390
+   },
+   "h1": {
+    "x": 20,
+    "y": 464.5,
+    "w": 350,
+    "h": 82.5,
+    "top": 464.5,
+    "bottom": 547,
+    "left": 20,
+    "right": 370
+   },
+   "hsub": {
+    "x": 20,
+    "y": 552,
+    "w": 350,
+    "h": 39.2,
+    "top": 552,
+    "bottom": 591.2,
+    "left": 20,
+    "right": 370
+   },
+   "hval": {
+    "x": 20,
+    "y": 597.2,
+    "w": 350,
+    "h": 75,
+    "top": 597.2,
+    "bottom": 672.2,
+    "left": 20,
+    "right": 370
+   },
+   "cta": {
+    "x": 20,
+    "y": 680.2,
+    "w": 211,
+    "h": 48,
+    "top": 680.2,
+    "bottom": 728.2,
+    "left": 20,
+    "right": 231
+   },
+   "hero": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 754.2,
+    "top": 0,
+    "bottom": 754.2,
+    "left": 0,
+    "right": 390
+   },
+   "stepPanel": {
+    "x": 14,
+    "y": 754.2,
+    "w": 362,
+    "h": 1812.2,
+    "top": 754.2,
+    "bottom": 2566.4,
+    "left": 14,
+    "right": 376
+   },
+   "pressed": [
+    {
+     "t": "한국어",
+     "p": "false"
+    },
+    {
+     "t": "日本語",
+     "p": "true"
+    },
+    {
+     "t": "English",
+     "p": "false"
+    }
+   ]
+  },
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "bodyH": 5306
+  },
+  "overflow_els": [
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "2ページ・灯籠カード 八文字と五つの気",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "samp-sun",
+    "t": "3ページ・生まれ持ったわたし 生まれ持った強み",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "有料・気になる顔 ご縁の想像画",
+    "sw": 119,
+    "cw": 111
+   }
+  ],
+  "ko_left": [
+   "B:팔자결",
+   "DIV:팔자결",
+   "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+   "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+   "DD:Paljagyeol（팔자결）／代表 인형준（インヒョンジュン）",
+   "P:팔자결. All rights reserved."
+  ],
+  "pageerrors": [],
+  "console_errors": [],
+  "requestfailed": [],
+  "geom": {
+   "logo_bottom_to_lang_top": 23,
+   "lang_bottom_to_hcopy_top": 344.0,
+   "lang_bottom_to_h1_top": 364.1,
+   "overlap_logo_lang": false,
+   "overlap_heroGo_lang": false,
+   "overlap_hcopy_lang": false,
+   "lang_left_vs_logo_left": 0,
+   "lang_right_le_vw": true,
+   "cta_bottom": 728.2,
+   "tabbar_top": 777.8,
+   "cta_above_tabbar": true
+  },
+  "overflow_els_new": []
+ },
+ "en": {
+  "lang": "en",
+  "width": 390,
+  "height": 844,
+  "html_lang": "en",
+  "title": "Paljagyeol — Four Pillars (BaZi) readings in your own words",
+  "boxes": {
+   "logo": {
+    "x": 20,
+    "y": 24,
+    "w": 67.5,
+    "h": 24,
+    "top": 24,
+    "bottom": 48,
+    "left": 20,
+    "right": 87.5
+   },
+   "heroGo": {
+    "x": 280,
+    "y": 14,
+    "w": 90,
+    "h": 44,
+    "top": 14,
+    "bottom": 58,
+    "left": 280,
+    "right": 370
+   },
+   "lang": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 350,
+    "h": 309.2,
+    "top": 464.4,
+    "bottom": 773.6,
+    "left": 20,
+    "right": 370
+   },
+   "tabbar": {
+    "x": 0,
+    "y": 777.8,
+    "w": 390,
+    "h": 66.2,
+    "top": 777.8,
+    "bottom": 844,
+    "left": 0,
+    "right": 390
+   },
+   "h1": {
+    "x": 20,
+    "y": 484.8,
+    "w": 350,
+    "h": 100.1,
+    "top": 484.8,
+    "bottom": 584.9,
+    "left": 20,
+    "right": 370
+   },
+   "hsub": {
+    "x": 20,
+    "y": 590.9,
+    "w": 350,
+    "h": 39.2,
+    "top": 590.9,
+    "bottom": 630.1,
+    "left": 20,
+    "right": 370
+   },
+   "hval": {
+    "x": 20,
+    "y": 638.1,
+    "w": 350,
+    "h": 77.5,
+    "top": 638.1,
+    "bottom": 715.6,
+    "left": 20,
+    "right": 370
+   },
+   "cta": {
+    "x": 20,
+    "y": 725.6,
+    "w": 217.3,
+    "h": 48,
+    "top": 725.6,
+    "bottom": 773.6,
+    "left": 20,
+    "right": 237.3
+   },
+   "hero": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 799.6,
+    "top": 0,
+    "bottom": 799.6,
+    "left": 0,
+    "right": 390
+   },
+   "stepPanel": {
+    "x": 14,
+    "y": 799.6,
+    "w": 362,
+    "h": 1773.3,
+    "top": 799.6,
+    "bottom": 2572.9,
+    "left": 14,
+    "right": 376
+   },
+   "pressed": [
+    {
+     "t": "한국어",
+     "p": "false"
+    },
+    {
+     "t": "日本語",
+     "p": "false"
+    },
+    {
+     "t": "English",
+     "p": "true"
+    }
+   ]
+  },
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "bodyH": 4709
+  },
+  "overflow_els": [
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "Page 2 · Lantern 8 characters · 5 energi",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "samp-sun",
+    "t": "Page 3 · Innate you Innate strengths",
+    "sw": 119,
+    "cw": 111
+   },
+   {
+    "why": "scrollw",
+    "tag": "FIGURE",
+    "cls": "",
+    "t": "Paid · The face The person from your rea",
+    "sw": 119,
+    "cw": 111
+   }
+  ],
+  "ko_left": [
+   "B:팔자결",
+   "DIV:팔자결",
+   "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+   "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+   "P:팔자결. All rights reserved."
+  ],
+  "pageerrors": [],
+  "console_errors": [],
+  "requestfailed": [],
+  "geom": {
+   "logo_bottom_to_lang_top": 22,
+   "lang_bottom_to_hcopy_top": 364.0,
+   "lang_bottom_to_h1_top": 384.4,
+   "overlap_logo_lang": false,
+   "overlap_heroGo_lang": false,
+   "overlap_hcopy_lang": false,
+   "lang_left_vs_logo_left": 0,
+   "lang_right_le_vw": true,
+   "cta_bottom": 773.6,
+   "tabbar_top": 777.8,
+   "cta_above_tabbar": true
+  },
+  "overflow_els_new": []
+ },
+ "ko_t95": {
+  "count_new": 1,
+  "old_left": 0
+ },
+ "layout_360_430": {
+  "360_ko": {
+   "geom": {
+    "logo_bottom_to_lang_top": 23,
+    "lang_bottom_to_hcopy_top": 364.0,
+    "lang_bottom_to_h1_top": 388.1,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 770.6,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 360,
+    "cw": 360,
+    "bodyH": 4546
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "2쪽 · 초롱 카드 여덟 글자와 다섯 기운",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "3쪽 · 타고난 나는 타고난 성격과 강점",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "유료 · 궁금한 얼굴 인연과 아이 상상화",
+     "sw": 108,
+     "cw": 101
+    }
+   ],
+   "overflow_els_new": [],
+   "ko_left": [
+    "B:팔자결",
+    "heroGo:무료로 보기",
+    "P:한국천문연구원 절기 자료로 계산한 만세력",
+    "H1:그대가 태어난 날의",
+    "H1:여덟 글자,",
+    "H1:그 안에",
+    "H1:그대의",
+    "EM:때가"
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 232.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 252.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 320,
+    "h": 306.2,
+    "top": 464.4,
+    "bottom": 770.6,
+    "left": 20,
+    "right": 340
+   }
+  },
+  "360_ja": {
+   "geom": {
+    "logo_bottom_to_lang_top": 23,
+    "lang_bottom_to_hcopy_top": 344.0,
+    "lang_bottom_to_h1_top": 380.2,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 771.8,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 360,
+    "cw": 360,
+    "bodyH": 5477
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "DIV",
+     "cls": "hcopy",
+     "t": "韓国天文研究院（KASI）の節気データで計算した万年暦 生まれた日の 八つの文字",
+     "sw": 324,
+     "cw": 320
+    },
+    {
+     "why": "scrollw",
+     "tag": "P",
+     "cls": "hsub",
+     "t": "あなたの四柱と生まれ持った質、 運の流れのはじまりを、無料で先にお見せします。",
+     "sw": 324,
+     "cw": 320
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqs",
+     "t": "生年月日を入れるだけ。今日の運勢が見られます",
+     "sw": 132,
+     "cw": 123
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqs",
+     "t": "コーヒー一杯分で見る、2027年のわたしの運勢 ❤️",
+     "sw": 132,
+     "cw": 123
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtitle",
+     "t": "知りたいテーマ",
+     "sw": 126,
+     "cw": 122
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtitle",
+     "t": "生まれた日と時刻",
+     "sw": 144,
+     "cw": 139
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "2ページ・灯籠カード 八文字と五つの気",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "s1",
+     "t": "八文字と五つの気",
+     "sw": 96,
+     "cw": 87
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "3ページ・生まれ持ったわたし 生まれ持った強み",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "B",
+     "cls": "",
+     "t": "3ページ・生まれ持ったわたし",
+     "sw": 92,
+     "cw": 87
+    }
+   ],
+   "overflow_els_new": [
+    {
+     "why": "scrollw",
+     "tag": "DIV",
+     "cls": "hcopy",
+     "t": "韓国天文研究院（KASI）の節気データで計算した万年暦 生まれた日の 八つの文字",
+     "sw": 324,
+     "cw": 320
+    },
+    {
+     "why": "scrollw",
+     "tag": "P",
+     "cls": "hsub",
+     "t": "あなたの四柱と生まれ持った質、 運の流れのはじまりを、無料で先にお見せします。",
+     "sw": 324,
+     "cw": 320
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqs",
+     "t": "生年月日を入れるだけ。今日の運勢が見られます",
+     "sw": 132,
+     "cw": 123
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqs",
+     "t": "コーヒー一杯分で見る、2027年のわたしの運勢 ❤️",
+     "sw": 132,
+     "cw": 123
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtitle",
+     "t": "知りたいテーマ",
+     "sw": 126,
+     "cw": 122
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtitle",
+     "t": "生まれた日と時刻",
+     "sw": 144,
+     "cw": 139
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "s1",
+     "t": "八文字と五つの気",
+     "sw": 96,
+     "cw": 87
+    },
+    {
+     "why": "scrollw",
+     "tag": "B",
+     "cls": "",
+     "t": "3ページ・生まれ持ったわたし",
+     "sw": 92,
+     "cw": 87
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "s1",
+     "t": "生まれ持った強み",
+     "sw": 96,
+     "cw": 87
+    }
+   ],
+   "ko_left": [
+    "B:팔자결",
+    "DIV:팔자결",
+    "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+    "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+    "DD:Paljagyeol（팔자결）／代表 인형준（インヒョンジュン）",
+    "P:팔자결. All rights reserved."
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 444.4,
+    "w": 320,
+    "h": 327.4,
+    "top": 444.4,
+    "bottom": 771.8,
+    "left": 20,
+    "right": 340
+   }
+  },
+  "360_en": {
+   "geom": {
+    "logo_bottom_to_lang_top": 22,
+    "lang_bottom_to_hcopy_top": 364.0,
+    "lang_bottom_to_h1_top": 384.4,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 773.6,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 360,
+    "cw": 360,
+    "bodyH": 4853
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqic",
+     "t": "New Year",
+     "sw": 68,
+     "cw": 63
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtxt",
+     "t": "Wealth & Money Where will money come fro",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtsub",
+     "t": "Where will money come from?",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "BUTTON",
+     "cls": "",
+     "t": "Gwangju",
+     "sw": 70,
+     "cw": 67
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "Page 2 · Lantern 8 characters · 5 energi",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "Page 3 · Innate you Innate strengths",
+     "sw": 108,
+     "cw": 101
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "Paid · The face The person from your rea",
+     "sw": 108,
+     "cw": 101
+    }
+   ],
+   "overflow_els_new": [
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gqic",
+     "t": "New Year",
+     "sw": 68,
+     "cw": 63
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtxt",
+     "t": "Wealth & Money Where will money come fro",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "SPAN",
+     "cls": "gtsub",
+     "t": "Where will money come from?",
+     "sw": 191,
+     "cw": 184
+    },
+    {
+     "why": "scrollw",
+     "tag": "BUTTON",
+     "cls": "",
+     "t": "Gwangju",
+     "sw": 70,
+     "cw": 67
+    }
+   ],
+   "ko_left": [
+    "B:팔자결",
+    "DIV:팔자결",
+    "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+    "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+    "P:팔자결. All rights reserved."
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 24,
+    "w": 67.5,
+    "h": 24,
+    "top": 24,
+    "bottom": 48,
+    "left": 20,
+    "right": 87.5
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 320,
+    "h": 309.2,
+    "top": 464.4,
+    "bottom": 773.6,
+    "left": 20,
+    "right": 340
+   }
+  },
+  "430_ko": {
+   "geom": {
+    "logo_bottom_to_lang_top": 23,
+    "lang_bottom_to_hcopy_top": 364.0,
+    "lang_bottom_to_h1_top": 388.1,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 733.7,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 430,
+    "cw": 430,
+    "bodyH": 4532
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "2쪽 · 초롱 카드 여덟 글자와 다섯 기운",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "3쪽 · 타고난 나는 타고난 성격과 강점",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "유료 · 궁금한 얼굴 인연과 아이 상상화",
+     "sw": 133,
+     "cw": 124
+    }
+   ],
+   "overflow_els_new": [],
+   "ko_left": [
+    "B:팔자결",
+    "heroGo:무료로 보기",
+    "P:한국천문연구원 절기 자료로 계산한 만세력",
+    "H1:그대가 태어난 날의",
+    "H1:여덟 글자,",
+    "H1:그 안에",
+    "H1:그대의",
+    "EM:때가"
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 232.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 252.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 390,
+    "h": 269.3,
+    "top": 464.4,
+    "bottom": 733.7,
+    "left": 20,
+    "right": 410
+   }
+  },
+  "430_ja": {
+   "geom": {
+    "logo_bottom_to_lang_top": 23,
+    "lang_bottom_to_hcopy_top": 344.0,
+    "lang_bottom_to_h1_top": 364.1,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 711.2,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 430,
+    "cw": 430,
+    "bodyH": 5110
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "2ページ・灯籠カード 八文字と五つの気",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "3ページ・生まれ持ったわたし 生まれ持った強み",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "有料・気になる顔 ご縁の想像画",
+     "sw": 133,
+     "cw": 124
+    }
+   ],
+   "overflow_els_new": [],
+   "ko_left": [
+    "B:팔자결",
+    "DIV:팔자결",
+    "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+    "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+    "DD:Paljagyeol（팔자결）／代表 인형준（インヒョンジュン）",
+    "P:팔자결. All rights reserved."
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 25,
+    "w": 61.3,
+    "h": 22,
+    "top": 25,
+    "bottom": 47,
+    "left": 20,
+    "right": 81.3
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 444.4,
+    "w": 390,
+    "h": 266.8,
+    "top": 444.4,
+    "bottom": 711.2,
+    "left": 20,
+    "right": 410
+   }
+  },
+  "430_en": {
+   "geom": {
+    "logo_bottom_to_lang_top": 22,
+    "lang_bottom_to_hcopy_top": 364.0,
+    "lang_bottom_to_h1_top": 384.4,
+    "overlap_logo_lang": false,
+    "overlap_heroGo_lang": false,
+    "overlap_hcopy_lang": false,
+    "lang_left_vs_logo_left": 0,
+    "lang_right_le_vw": true,
+    "cta_bottom": 773.6,
+    "tabbar_top": 777.8,
+    "cta_above_tabbar": true
+   },
+   "overflow": {
+    "sw": 430,
+    "cw": 430,
+    "bodyH": 4646
+   },
+   "overflow_els": [
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "Page 2 · Lantern 8 characters · 5 energi",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "samp-sun",
+     "t": "Page 3 · Innate you Innate strengths",
+     "sw": 133,
+     "cw": 124
+    },
+    {
+     "why": "scrollw",
+     "tag": "FIGURE",
+     "cls": "",
+     "t": "Paid · The face The person from your rea",
+     "sw": 133,
+     "cw": 124
+    }
+   ],
+   "overflow_els_new": [],
+   "ko_left": [
+    "B:팔자결",
+    "DIV:팔자결",
+    "P:팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811",
+    "P:통신판매업 신고번호 제2026-용인기흥-02112호 · 경기도 용인시 기흥구 기흥역로58번길 56, 306동",
+    "P:팔자결. All rights reserved."
+   ],
+   "errs": [],
+   "lang_box": {
+    "x": 20,
+    "y": 70,
+    "w": 236.6,
+    "h": 30.4,
+    "top": 70,
+    "bottom": 100.4,
+    "left": 20,
+    "right": 256.6
+   },
+   "logo": {
+    "x": 20,
+    "y": 24,
+    "w": 67.5,
+    "h": 24,
+    "top": 24,
+    "bottom": 48,
+    "left": 20,
+    "right": 87.5
+   },
+   "hcopy": {
+    "x": 20,
+    "y": 464.4,
+    "w": 390,
+    "h": 309.2,
+    "top": 464.4,
+    "bottom": 773.6,
+    "left": 20,
+    "right": 410
+   }
+  }
+ },
+ "ko_vs_live": {
+  "live_texts": 999,
+  "proto_texts": 999,
+  "text_diff": [
+   "-SPAN|무료 풀이는 이 기기 안에서만 계산하고, 창을 닫으면 지워져요.",
+   "+SPAN|무료 풀이는 이 기기에서 계산하고, 적어 주신 내용은 풀이 번호를 만들 때만 써요. 창을 닫으면 화면은 사라지지만, 보관함에 담은 풀이는 이 기기에 남아요."
+  ],
+  "live_attrs": 125,
+  "proto_attrs": 125,
+  "attr_diff": [],
+  "title_same": true
+ },
+ "switch": {
+  "to_ja": {
+   "lang": "ja",
+   "url": "lang=ja",
+   "h1": "生まれた日の 八つの文字、 その中に あなたの 「時」が 記されています",
+   "overseas": "ja",
+   "baby_display": "none",
+   "tokushoho_hidden": false
+  },
+  "to_en": {
+   "lang": "en",
+   "h1": "The eight characters of your birth, and in them your timing is written.",
+   "baby_display": "none",
+   "tokushoho_hidden": true
+  },
+  "back_ko": {
+   "lang": "ko",
+   "url": "http://127.0.0.1:38849/index.html",
+   "h1": "그대가 태어난 날의 여덟 글자, 그 안에 그대의 때가 적혀 있어요",
+   "baby_display": "flex",
+   "tokushoho_hidden": true
+  },
+  "errs": [],
+  "ja_after_work_click": {
+   "gtitle": "今日すぐ見る運勢",
+   "work_card": "仕事・転職\nいつ、どこへ 移るのがいい？",
+   "cta": "無料で自分の四柱を開く"
+  }
+ },
+ "fixes": {
+  "ja": {
+   "has_ko_in_body_len": 2263,
+   "texts": {
+    "貴人": true,
+    "ご縁・貴人": true,
+    "時（時期・タイミング）": true,
+    "ページ": true,
+    "わたし": true,
+    "出生情報": false,
+    "夏時間": true,
+    "メールで受け取る": false,
+    "who to keep at a distance": false,
+    "Who to keep close,": false,
+    "reading number": false,
+    "in plain words": false,
+    "Your timing, read in eight characters.": false,
+    "timing": false,
+    "including the daylight saving": false,
+    "Get it by email": false
+   },
+   "forbidden": {
+    "恩人": false,
+    "、テーマごとに": false,
+    "2頁": false,
+    "3頁": false,
+    "生まれた情報（": false,
+    "（参考）": false,
+    "or far away": false,
+    "order number": false,
+    "in texture": false,
+    "「時」を読む": false,
+    "「時」を読み解きます": false
+   },
+   "tokushoho_visible": true,
+   "tokushoho_text": "特定商取引法に基づく表記（草案） 販売事業者 Paljagyeol（팔자결）／代表 인형준（インヒョンジュン） 所在地 大韓民国 京畿道 龍仁市 器興区 器興駅路58番ギル 56, 306棟 3704号（駆駕洞、器興駅パークプルジオ） 連絡先 メール ehdxo9518@gmail.com ／ 電話 +82-508-4804-5681 販売価格 各商品ページに表示する価格（税込） お支払い方法 P",
+   "baby_xtp_display": "none",
+   "baby_pop_display": "none",
+   "visible_themes": [
+    "love",
+    "work",
+    "wealth",
+    "relation"
+   ],
+   "crisis_sim": [
+    "今、とてもつらい思いをされているのですね。鑑定より先に、話を聞いてくれる人が必要なように見えます。日本では いのちの電話 0120-783-556／#いのちSOS 0120-061-338、緊急時は 110（警察）・119（救急）へ。",
+    "ひとりで抱え込まないでください。緊急時は 110（警察）・119（救急）。家庭や恋人のことは DV相談ナビ #8008、職場のことは 労働条件相談ほっとライン 0120-811-610 に相談できます。",
+    "心がとても痛まれたでしょう。このことは四柱で読み解きません。そばにいる方や、専門の相談員とゆっくりお話ししてみてください。"
+   ],
+   "crisis_has_local_numbers": true,
+   "v3_prices": {
+    "¥680": true,
+    "$4.99": false,
+    "¥1,800": false,
+    "$12.99": false,
+    "¥3,480": false,
+    "$24.99": false,
+    "¥300": false,
+    "$1.99": false
+   },
+   "v3_old_prices_gone": {
+    "¥450": false,
+    "$2.99": false,
+    "¥1,500": false,
+    "$9.99": false,
+    "¥2,900": false,
+    "$19.99": false
+   },
+   "v3_banned": {
+    "妊娠": false,
+    "胎夢": false,
+    "妊娠・子ども": false
+   },
+   "v3_t95": true
+  },
+  "en": {
+   "has_ko_in_body_len": 3512,
+   "texts": {
+    "who to keep at a distance": false,
+    "Who to keep close,": false,
+    "reading number": true,
+    "in plain words": true,
+    "Your timing, read in eight characters.": true,
+    "including the daylight saving": true,
+    "Get it by email": false,
+    "No sign-in": false,
+    "timing": true
+   },
+   "forbidden": {
+    "or far away": false,
+    "order number": false,
+    "in texture": false,
+    "moment": false,
+    "Eight characters, and the timing of your life": false,
+    " (reference)": false
+   },
+   "tokushoho_visible": false,
+   "tokushoho_text": null,
+   "baby_xtp_display": "none",
+   "baby_pop_display": "none",
+   "visible_themes": [
+    "love",
+    "work",
+    "wealth",
+    "relation"
+   ],
+   "crisis_sim": [
+    "It sounds like you're carrying a lot right now. Before any reading, it seems you need someone to talk to. In the U.S., c",
+    "You don't have to carry this alone. In an emergency call 911 (U.S.) or 110 (Japan). For domestic or relationship violenc",
+    "I'm so sorry — this is a lot to carry. We won't read this through your chart. Please talk it over slowly with someone cl"
+   ],
+   "crisis_has_local_numbers": true,
+   "v3_prices": {
+    "$4.99": true,
+    "$12.99": false,
+    "$24.99": false,
+    "$1.99": false,
+    "¥680": false,
+    "¥1,800": false
+   },
+   "v3_old_prices_gone": {
+    "$2.99": false,
+    "$9.99": false,
+    "$19.99": false
+   },
+   "v3_banned": {
+    "Pregnancy": false,
+    "pregnancy": false
+   },
+   "v3_t95": true
+  }
+ }
+}

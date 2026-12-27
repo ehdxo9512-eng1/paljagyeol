@@ -1,0 +1,1280 @@
+[
+ {
+  "id": 0,
+  "name": "서울",
+  "en": "Seoul",
+  "ja": "ソウル",
+  "tz": "Asia/Seoul",
+  "lon": 126.98,
+  "in_nyC": true
+ },
+ {
+  "id": 1,
+  "name": "인천",
+  "en": "Incheon",
+  "ja": "仁川",
+  "tz": "Asia/Seoul",
+  "lon": 126.7,
+  "in_nyC": true
+ },
+ {
+  "id": 2,
+  "name": "대전",
+  "en": "Daejeon",
+  "ja": "大田",
+  "tz": "Asia/Seoul",
+  "lon": 127.38,
+  "in_nyC": true
+ },
+ {
+  "id": 3,
+  "name": "광주",
+  "en": "Gwangju",
+  "ja": "光州",
+  "tz": "Asia/Seoul",
+  "lon": 126.85,
+  "in_nyC": true
+ },
+ {
+  "id": 4,
+  "name": "대구",
+  "en": "Daegu",
+  "ja": "大邱",
+  "tz": "Asia/Seoul",
+  "lon": 128.6,
+  "in_nyC": true
+ },
+ {
+  "id": 5,
+  "name": "부산",
+  "en": "Busan",
+  "ja": "釜山",
+  "tz": "Asia/Seoul",
+  "lon": 129.08,
+  "in_nyC": true
+ },
+ {
+  "id": 6,
+  "name": "강릉",
+  "en": "Gangneung",
+  "ja": "江陵",
+  "tz": "Asia/Seoul",
+  "lon": 128.9,
+  "in_nyC": true
+ },
+ {
+  "id": 7,
+  "name": "제주",
+  "en": "Jeju",
+  "ja": "済州",
+  "tz": "Asia/Seoul",
+  "lon": 126.53,
+  "in_nyC": true
+ },
+ {
+  "id": 8,
+  "name": "도쿄",
+  "en": "Tokyo",
+  "ja": "東京",
+  "tz": "Asia/Tokyo",
+  "lon": 139.69,
+  "in_nyC": true
+ },
+ {
+  "id": 9,
+  "name": "베이징",
+  "en": "Beijing",
+  "ja": "北京",
+  "tz": "Asia/Shanghai",
+  "lon": 116.4,
+  "in_nyC": true
+ },
+ {
+  "id": 10,
+  "name": "상하이",
+  "en": "Shanghai",
+  "ja": "上海",
+  "tz": "Asia/Shanghai",
+  "lon": 121.47,
+  "in_nyC": true
+ },
+ {
+  "id": 11,
+  "name": "홍콩",
+  "en": "Hong Kong",
+  "ja": "香港",
+  "tz": "Asia/Hong_Kong",
+  "lon": 114.17,
+  "in_nyC": true
+ },
+ {
+  "id": 12,
+  "name": "타이베이",
+  "en": "Taipei",
+  "ja": "台北",
+  "tz": "Asia/Taipei",
+  "lon": 121.56,
+  "in_nyC": true
+ },
+ {
+  "id": 13,
+  "name": "하노이",
+  "en": "Hanoi",
+  "ja": "ハノイ",
+  "tz": "Asia/Bangkok",
+  "lon": 105.85,
+  "in_nyC": true
+ },
+ {
+  "id": 14,
+  "name": "호찌민",
+  "en": "Ho Chi Minh City",
+  "ja": "ホーチミン",
+  "tz": "Asia/Ho_Chi_Minh",
+  "lon": 106.7,
+  "in_nyC": true
+ },
+ {
+  "id": 15,
+  "name": "방콕",
+  "en": "Bangkok",
+  "ja": "バンコク",
+  "tz": "Asia/Bangkok",
+  "lon": 100.5,
+  "in_nyC": true
+ },
+ {
+  "id": 16,
+  "name": "마닐라",
+  "en": "Manila",
+  "ja": "マニラ",
+  "tz": "Asia/Manila",
+  "lon": 120.98,
+  "in_nyC": true
+ },
+ {
+  "id": 17,
+  "name": "싱가포르",
+  "en": "Singapore",
+  "ja": "シンガポール",
+  "tz": "Asia/Singapore",
+  "lon": 103.82,
+  "in_nyC": true
+ },
+ {
+  "id": 18,
+  "name": "자카르타",
+  "en": "Jakarta",
+  "ja": "ジャカルタ",
+  "tz": "Asia/Jakarta",
+  "lon": 106.85,
+  "in_nyC": true
+ },
+ {
+  "id": 19,
+  "name": "뭄바이",
+  "en": "Mumbai",
+  "ja": "ムンバイ",
+  "tz": "Asia/Kolkata",
+  "lon": 72.88,
+  "in_nyC": true
+ },
+ {
+  "id": 20,
+  "name": "델리",
+  "en": "Delhi",
+  "ja": "デリー",
+  "tz": "Asia/Kolkata",
+  "lon": 77.21,
+  "in_nyC": true
+ },
+ {
+  "id": 21,
+  "name": "두바이",
+  "en": "Dubai",
+  "ja": "ドバイ",
+  "tz": "Asia/Dubai",
+  "lon": 55.27,
+  "in_nyC": true
+ },
+ {
+  "id": 22,
+  "name": "모스크바",
+  "en": "Moscow",
+  "ja": "モスクワ",
+  "tz": "Europe/Moscow",
+  "lon": 37.62,
+  "in_nyC": true
+ },
+ {
+  "id": 23,
+  "name": "이스탄불",
+  "en": "Istanbul",
+  "ja": "イスタンブール",
+  "tz": "Europe/Istanbul",
+  "lon": 28.98,
+  "in_nyC": true
+ },
+ {
+  "id": 24,
+  "name": "베를린",
+  "en": "Berlin",
+  "ja": "ベルリン",
+  "tz": "Europe/Berlin",
+  "lon": 13.4,
+  "in_nyC": true
+ },
+ {
+  "id": 25,
+  "name": "파리",
+  "en": "Paris",
+  "ja": "パリ",
+  "tz": "Europe/Paris",
+  "lon": 2.35,
+  "in_nyC": true
+ },
+ {
+  "id": 26,
+  "name": "마드리드",
+  "en": "Madrid",
+  "ja": "マドリード",
+  "tz": "Europe/Madrid",
+  "lon": -3.7,
+  "in_nyC": true
+ },
+ {
+  "id": 27,
+  "name": "런던",
+  "en": "London",
+  "ja": "ロンドン",
+  "tz": "Europe/London",
+  "lon": -0.13,
+  "in_nyC": true
+ },
+ {
+  "id": 28,
+  "name": "라고스",
+  "en": "Lagos",
+  "ja": "ラゴス",
+  "tz": "Africa/Lagos",
+  "lon": 3.38,
+  "in_nyC": true
+ },
+ {
+  "id": 29,
+  "name": "요하네스버그",
+  "en": "Johannesburg",
+  "ja": "ヨハネスブルグ",
+  "tz": "Africa/Johannesburg",
+  "lon": 28.05,
+  "in_nyC": true
+ },
+ {
+  "id": 30,
+  "name": "상파울루",
+  "en": "Sao Paulo",
+  "ja": "サンパウロ",
+  "tz": "America/Sao_Paulo",
+  "lon": -46.63,
+  "in_nyC": true
+ },
+ {
+  "id": 31,
+  "name": "멕시코시티",
+  "en": "Mexico City",
+  "ja": "メキシコシティ",
+  "tz": "America/Mexico_City",
+  "lon": -99.13,
+  "in_nyC": true
+ },
+ {
+  "id": 32,
+  "name": "뉴욕",
+  "en": "New York",
+  "ja": "ニューヨーク",
+  "tz": "America/New_York",
+  "lon": -74.0,
+  "in_nyC": true
+ },
+ {
+  "id": 33,
+  "name": "토론토",
+  "en": "Toronto",
+  "ja": "トロント",
+  "tz": "America/Toronto",
+  "lon": -79.38,
+  "in_nyC": true
+ },
+ {
+  "id": 34,
+  "name": "시카고",
+  "en": "Chicago",
+  "ja": "シカゴ",
+  "tz": "America/Chicago",
+  "lon": -87.63,
+  "in_nyC": true
+ },
+ {
+  "id": 35,
+  "name": "댈러스",
+  "en": "Dallas",
+  "ja": "ダラス",
+  "tz": "America/Chicago",
+  "lon": -96.8,
+  "in_nyC": true
+ },
+ {
+  "id": 36,
+  "name": "덴버",
+  "en": "Denver",
+  "ja": "デンバー",
+  "tz": "America/Denver",
+  "lon": -104.99,
+  "in_nyC": true
+ },
+ {
+  "id": 37,
+  "name": "로스앤젤레스",
+  "en": "Los Angeles",
+  "ja": "ロサンゼルス",
+  "tz": "America/Los_Angeles",
+  "lon": -118.24,
+  "in_nyC": true
+ },
+ {
+  "id": 38,
+  "name": "밴쿠버",
+  "en": "Vancouver",
+  "ja": "バンクーバー",
+  "tz": "America/Vancouver",
+  "lon": -123.12,
+  "in_nyC": true
+ },
+ {
+  "id": 39,
+  "name": "호놀룰루",
+  "en": "Honolulu",
+  "ja": "ホノルル",
+  "tz": "Pacific/Honolulu",
+  "lon": -157.86,
+  "in_nyC": true
+ },
+ {
+  "id": 40,
+  "name": "시드니",
+  "en": "Sydney",
+  "ja": "シドニー",
+  "tz": "Australia/Sydney",
+  "lon": 151.21,
+  "in_nyC": true
+ },
+ {
+  "id": 41,
+  "name": "오클랜드",
+  "en": "Auckland",
+  "ja": "オークランド",
+  "tz": "Pacific/Auckland",
+  "lon": 174.76,
+  "in_nyC": true
+ },
+ {
+  "id": 42,
+  "name": "수원",
+  "en": "수원",
+  "ja": "수원",
+  "tz": "Asia/Seoul",
+  "lon": 127.03,
+  "in_nyC": false
+ },
+ {
+  "id": 43,
+  "name": "성남",
+  "en": "성남",
+  "ja": "성남",
+  "tz": "Asia/Seoul",
+  "lon": 127.14,
+  "in_nyC": false
+ },
+ {
+  "id": 44,
+  "name": "고양",
+  "en": "고양",
+  "ja": "고양",
+  "tz": "Asia/Seoul",
+  "lon": 126.83,
+  "in_nyC": false
+ },
+ {
+  "id": 45,
+  "name": "파주",
+  "en": "파주",
+  "ja": "파주",
+  "tz": "Asia/Seoul",
+  "lon": 126.78,
+  "in_nyC": false
+ },
+ {
+  "id": 46,
+  "name": "의정부",
+  "en": "의정부",
+  "ja": "의정부",
+  "tz": "Asia/Seoul",
+  "lon": 127.05,
+  "in_nyC": false
+ },
+ {
+  "id": 47,
+  "name": "남양주",
+  "en": "남양주",
+  "ja": "남양주",
+  "tz": "Asia/Seoul",
+  "lon": 127.22,
+  "in_nyC": false
+ },
+ {
+  "id": 48,
+  "name": "부천",
+  "en": "부천",
+  "ja": "부천",
+  "tz": "Asia/Seoul",
+  "lon": 126.77,
+  "in_nyC": false
+ },
+ {
+  "id": 49,
+  "name": "용인",
+  "en": "용인",
+  "ja": "용인",
+  "tz": "Asia/Seoul",
+  "lon": 127.18,
+  "in_nyC": false
+ },
+ {
+  "id": 50,
+  "name": "안산",
+  "en": "안산",
+  "ja": "안산",
+  "tz": "Asia/Seoul",
+  "lon": 126.83,
+  "in_nyC": false
+ },
+ {
+  "id": 51,
+  "name": "평택",
+  "en": "평택",
+  "ja": "평택",
+  "tz": "Asia/Seoul",
+  "lon": 127.11,
+  "in_nyC": false
+ },
+ {
+  "id": 52,
+  "name": "춘천",
+  "en": "춘천",
+  "ja": "춘천",
+  "tz": "Asia/Seoul",
+  "lon": 127.73,
+  "in_nyC": false
+ },
+ {
+  "id": 53,
+  "name": "원주",
+  "en": "원주",
+  "ja": "원주",
+  "tz": "Asia/Seoul",
+  "lon": 127.92,
+  "in_nyC": false
+ },
+ {
+  "id": 54,
+  "name": "속초",
+  "en": "속초",
+  "ja": "속초",
+  "tz": "Asia/Seoul",
+  "lon": 128.59,
+  "in_nyC": false
+ },
+ {
+  "id": 55,
+  "name": "청주",
+  "en": "청주",
+  "ja": "청주",
+  "tz": "Asia/Seoul",
+  "lon": 127.49,
+  "in_nyC": false
+ },
+ {
+  "id": 56,
+  "name": "충주",
+  "en": "충주",
+  "ja": "충주",
+  "tz": "Asia/Seoul",
+  "lon": 127.93,
+  "in_nyC": false
+ },
+ {
+  "id": 57,
+  "name": "천안",
+  "en": "천안",
+  "ja": "천안",
+  "tz": "Asia/Seoul",
+  "lon": 127.15,
+  "in_nyC": false
+ },
+ {
+  "id": 58,
+  "name": "서산",
+  "en": "서산",
+  "ja": "서산",
+  "tz": "Asia/Seoul",
+  "lon": 126.45,
+  "in_nyC": false
+ },
+ {
+  "id": 59,
+  "name": "세종",
+  "en": "세종",
+  "ja": "세종",
+  "tz": "Asia/Seoul",
+  "lon": 127.29,
+  "in_nyC": false
+ },
+ {
+  "id": 60,
+  "name": "전주",
+  "en": "전주",
+  "ja": "전주",
+  "tz": "Asia/Seoul",
+  "lon": 127.15,
+  "in_nyC": false
+ },
+ {
+  "id": 61,
+  "name": "군산",
+  "en": "군산",
+  "ja": "군산",
+  "tz": "Asia/Seoul",
+  "lon": 126.74,
+  "in_nyC": false
+ },
+ {
+  "id": 62,
+  "name": "목포",
+  "en": "목포",
+  "ja": "목포",
+  "tz": "Asia/Seoul",
+  "lon": 126.39,
+  "in_nyC": false
+ },
+ {
+  "id": 63,
+  "name": "여수",
+  "en": "여수",
+  "ja": "여수",
+  "tz": "Asia/Seoul",
+  "lon": 127.66,
+  "in_nyC": false
+ },
+ {
+  "id": 64,
+  "name": "순천",
+  "en": "순천",
+  "ja": "순천",
+  "tz": "Asia/Seoul",
+  "lon": 127.49,
+  "in_nyC": false
+ },
+ {
+  "id": 65,
+  "name": "구미",
+  "en": "구미",
+  "ja": "구미",
+  "tz": "Asia/Seoul",
+  "lon": 128.34,
+  "in_nyC": false
+ },
+ {
+  "id": 66,
+  "name": "안동",
+  "en": "안동",
+  "ja": "안동",
+  "tz": "Asia/Seoul",
+  "lon": 128.73,
+  "in_nyC": false
+ },
+ {
+  "id": 67,
+  "name": "포항",
+  "en": "포항",
+  "ja": "포항",
+  "tz": "Asia/Seoul",
+  "lon": 129.36,
+  "in_nyC": false
+ },
+ {
+  "id": 68,
+  "name": "경주",
+  "en": "경주",
+  "ja": "경주",
+  "tz": "Asia/Seoul",
+  "lon": 129.22,
+  "in_nyC": false
+ },
+ {
+  "id": 69,
+  "name": "울산",
+  "en": "울산",
+  "ja": "울산",
+  "tz": "Asia/Seoul",
+  "lon": 129.31,
+  "in_nyC": false
+ },
+ {
+  "id": 70,
+  "name": "창원",
+  "en": "창원",
+  "ja": "창원",
+  "tz": "Asia/Seoul",
+  "lon": 128.68,
+  "in_nyC": false
+ },
+ {
+  "id": 71,
+  "name": "진주",
+  "en": "진주",
+  "ja": "진주",
+  "tz": "Asia/Seoul",
+  "lon": 128.11,
+  "in_nyC": false
+ },
+ {
+  "id": 72,
+  "name": "거제",
+  "en": "거제",
+  "ja": "거제",
+  "tz": "Asia/Seoul",
+  "lon": 128.62,
+  "in_nyC": false
+ },
+ {
+  "id": 73,
+  "name": "Sapporo",
+  "en": "Sapporo",
+  "ja": "札幌",
+  "tz": "Asia/Tokyo",
+  "lon": 141.35,
+  "in_nyC": true
+ },
+ {
+  "id": 74,
+  "name": "Akita",
+  "en": "Akita",
+  "ja": "秋田",
+  "tz": "Asia/Tokyo",
+  "lon": 140.1,
+  "in_nyC": true
+ },
+ {
+  "id": 75,
+  "name": "Sendai",
+  "en": "Sendai",
+  "ja": "仙台",
+  "tz": "Asia/Tokyo",
+  "lon": 140.87,
+  "in_nyC": true
+ },
+ {
+  "id": 76,
+  "name": "Niigata",
+  "en": "Niigata",
+  "ja": "新潟",
+  "tz": "Asia/Tokyo",
+  "lon": 139.02,
+  "in_nyC": true
+ },
+ {
+  "id": 77,
+  "name": "Utsunomiya",
+  "en": "Utsunomiya",
+  "ja": "宇都宮",
+  "tz": "Asia/Tokyo",
+  "lon": 139.88,
+  "in_nyC": true
+ },
+ {
+  "id": 78,
+  "name": "Saitama",
+  "en": "Saitama",
+  "ja": "さいたま",
+  "tz": "Asia/Tokyo",
+  "lon": 139.65,
+  "in_nyC": true
+ },
+ {
+  "id": 79,
+  "name": "Chiba",
+  "en": "Chiba",
+  "ja": "千葉",
+  "tz": "Asia/Tokyo",
+  "lon": 140.11,
+  "in_nyC": true
+ },
+ {
+  "id": 80,
+  "name": "Yokohama",
+  "en": "Yokohama",
+  "ja": "横浜",
+  "tz": "Asia/Tokyo",
+  "lon": 139.64,
+  "in_nyC": true
+ },
+ {
+  "id": 81,
+  "name": "Nagano",
+  "en": "Nagano",
+  "ja": "長野",
+  "tz": "Asia/Tokyo",
+  "lon": 138.18,
+  "in_nyC": true
+ },
+ {
+  "id": 82,
+  "name": "Shizuoka",
+  "en": "Shizuoka",
+  "ja": "静岡",
+  "tz": "Asia/Tokyo",
+  "lon": 138.38,
+  "in_nyC": true
+ },
+ {
+  "id": 83,
+  "name": "Nagoya",
+  "en": "Nagoya",
+  "ja": "名古屋",
+  "tz": "Asia/Tokyo",
+  "lon": 136.91,
+  "in_nyC": true
+ },
+ {
+  "id": 84,
+  "name": "Kanazawa",
+  "en": "Kanazawa",
+  "ja": "金沢",
+  "tz": "Asia/Tokyo",
+  "lon": 136.66,
+  "in_nyC": true
+ },
+ {
+  "id": 85,
+  "name": "Kyoto",
+  "en": "Kyoto",
+  "ja": "京都",
+  "tz": "Asia/Tokyo",
+  "lon": 135.77,
+  "in_nyC": true
+ },
+ {
+  "id": 86,
+  "name": "Osaka",
+  "en": "Osaka",
+  "ja": "大阪",
+  "tz": "Asia/Tokyo",
+  "lon": 135.5,
+  "in_nyC": true
+ },
+ {
+  "id": 87,
+  "name": "Kobe",
+  "en": "Kobe",
+  "ja": "神戸",
+  "tz": "Asia/Tokyo",
+  "lon": 135.2,
+  "in_nyC": true
+ },
+ {
+  "id": 88,
+  "name": "Okayama",
+  "en": "Okayama",
+  "ja": "岡山",
+  "tz": "Asia/Tokyo",
+  "lon": 133.93,
+  "in_nyC": true
+ },
+ {
+  "id": 89,
+  "name": "Hiroshima",
+  "en": "Hiroshima",
+  "ja": "広島",
+  "tz": "Asia/Tokyo",
+  "lon": 132.46,
+  "in_nyC": true
+ },
+ {
+  "id": 90,
+  "name": "Matsue",
+  "en": "Matsue",
+  "ja": "松江",
+  "tz": "Asia/Tokyo",
+  "lon": 133.05,
+  "in_nyC": true
+ },
+ {
+  "id": 91,
+  "name": "Takamatsu",
+  "en": "Takamatsu",
+  "ja": "高松",
+  "tz": "Asia/Tokyo",
+  "lon": 134.04,
+  "in_nyC": true
+ },
+ {
+  "id": 92,
+  "name": "Matsuyama",
+  "en": "Matsuyama",
+  "ja": "松山",
+  "tz": "Asia/Tokyo",
+  "lon": 132.77,
+  "in_nyC": true
+ },
+ {
+  "id": 93,
+  "name": "Kochi",
+  "en": "Kochi",
+  "ja": "高知",
+  "tz": "Asia/Tokyo",
+  "lon": 133.53,
+  "in_nyC": true
+ },
+ {
+  "id": 94,
+  "name": "Fukuoka",
+  "en": "Fukuoka",
+  "ja": "福岡",
+  "tz": "Asia/Tokyo",
+  "lon": 130.4,
+  "in_nyC": true
+ },
+ {
+  "id": 95,
+  "name": "Nagasaki",
+  "en": "Nagasaki",
+  "ja": "長崎",
+  "tz": "Asia/Tokyo",
+  "lon": 129.87,
+  "in_nyC": true
+ },
+ {
+  "id": 96,
+  "name": "Kumamoto",
+  "en": "Kumamoto",
+  "ja": "熊本",
+  "tz": "Asia/Tokyo",
+  "lon": 130.71,
+  "in_nyC": true
+ },
+ {
+  "id": 97,
+  "name": "Oita",
+  "en": "Oita",
+  "ja": "大分",
+  "tz": "Asia/Tokyo",
+  "lon": 131.61,
+  "in_nyC": true
+ },
+ {
+  "id": 98,
+  "name": "Miyazaki",
+  "en": "Miyazaki",
+  "ja": "宮崎",
+  "tz": "Asia/Tokyo",
+  "lon": 131.42,
+  "in_nyC": true
+ },
+ {
+  "id": 99,
+  "name": "Kagoshima",
+  "en": "Kagoshima",
+  "ja": "鹿児島",
+  "tz": "Asia/Tokyo",
+  "lon": 130.56,
+  "in_nyC": true
+ },
+ {
+  "id": 100,
+  "name": "Naha",
+  "en": "Naha",
+  "ja": "那覇",
+  "tz": "Asia/Tokyo",
+  "lon": 127.68,
+  "in_nyC": true
+ },
+ {
+  "id": 101,
+  "name": "Boston",
+  "en": "Boston",
+  "ja": "ボストン",
+  "tz": "America/New_York",
+  "lon": -71.06,
+  "in_nyC": true
+ },
+ {
+  "id": 102,
+  "name": "Washington, D.C.",
+  "en": "Washington, D.C.",
+  "ja": "ワシントンD.C.",
+  "tz": "America/New_York",
+  "lon": -77.04,
+  "in_nyC": true
+ },
+ {
+  "id": 103,
+  "name": "Philadelphia",
+  "en": "Philadelphia",
+  "ja": "フィラデルフィア",
+  "tz": "America/New_York",
+  "lon": -75.17,
+  "in_nyC": true
+ },
+ {
+  "id": 104,
+  "name": "Atlanta",
+  "en": "Atlanta",
+  "ja": "アトランタ",
+  "tz": "America/New_York",
+  "lon": -84.39,
+  "in_nyC": true
+ },
+ {
+  "id": 105,
+  "name": "Miami",
+  "en": "Miami",
+  "ja": "マイアミ",
+  "tz": "America/New_York",
+  "lon": -80.19,
+  "in_nyC": true
+ },
+ {
+  "id": 106,
+  "name": "Detroit",
+  "en": "Detroit",
+  "ja": "デトロイト",
+  "tz": "America/Detroit",
+  "lon": -83.05,
+  "in_nyC": true
+ },
+ {
+  "id": 107,
+  "name": "Houston",
+  "en": "Houston",
+  "ja": "ヒューストン",
+  "tz": "America/Chicago",
+  "lon": -95.37,
+  "in_nyC": true
+ },
+ {
+  "id": 108,
+  "name": "Minneapolis",
+  "en": "Minneapolis",
+  "ja": "ミネアポリス",
+  "tz": "America/Chicago",
+  "lon": -93.27,
+  "in_nyC": true
+ },
+ {
+  "id": 109,
+  "name": "New Orleans",
+  "en": "New Orleans",
+  "ja": "ニューオーリンズ",
+  "tz": "America/Chicago",
+  "lon": -90.07,
+  "in_nyC": true
+ },
+ {
+  "id": 110,
+  "name": "Phoenix",
+  "en": "Phoenix",
+  "ja": "フェニックス",
+  "tz": "America/Phoenix",
+  "lon": -112.07,
+  "in_nyC": true
+ },
+ {
+  "id": 111,
+  "name": "Salt Lake City",
+  "en": "Salt Lake City",
+  "ja": "ソルトレイクシティ",
+  "tz": "America/Denver",
+  "lon": -111.89,
+  "in_nyC": true
+ },
+ {
+  "id": 112,
+  "name": "Seattle",
+  "en": "Seattle",
+  "ja": "シアトル",
+  "tz": "America/Los_Angeles",
+  "lon": -122.33,
+  "in_nyC": true
+ },
+ {
+  "id": 113,
+  "name": "San Francisco",
+  "en": "San Francisco",
+  "ja": "サンフランシスコ",
+  "tz": "America/Los_Angeles",
+  "lon": -122.42,
+  "in_nyC": true
+ },
+ {
+  "id": 114,
+  "name": "San Diego",
+  "en": "San Diego",
+  "ja": "サンディエゴ",
+  "tz": "America/Los_Angeles",
+  "lon": -117.16,
+  "in_nyC": true
+ },
+ {
+  "id": 115,
+  "name": "Las Vegas",
+  "en": "Las Vegas",
+  "ja": "ラスベガス",
+  "tz": "America/Los_Angeles",
+  "lon": -115.14,
+  "in_nyC": true
+ },
+ {
+  "id": 116,
+  "name": "Anchorage",
+  "en": "Anchorage",
+  "ja": "アンカレッジ",
+  "tz": "America/Anchorage",
+  "lon": -149.9,
+  "in_nyC": true
+ },
+ {
+  "id": 117,
+  "name": "Montreal",
+  "en": "Montreal",
+  "ja": "モントリオール",
+  "tz": "America/Toronto",
+  "lon": -73.57,
+  "in_nyC": true
+ },
+ {
+  "id": 118,
+  "name": "Calgary",
+  "en": "Calgary",
+  "ja": "カルガリー",
+  "tz": "America/Edmonton",
+  "lon": -114.07,
+  "in_nyC": true
+ },
+ {
+  "id": 119,
+  "name": "Winnipeg",
+  "en": "Winnipeg",
+  "ja": "ウィニペグ",
+  "tz": "America/Winnipeg",
+  "lon": -97.14,
+  "in_nyC": true
+ },
+ {
+  "id": 120,
+  "name": "Halifax",
+  "en": "Halifax",
+  "ja": "ハリファックス",
+  "tz": "America/Halifax",
+  "lon": -63.57,
+  "in_nyC": true
+ },
+ {
+  "id": 121,
+  "name": "Manchester",
+  "en": "Manchester",
+  "ja": "マンチェスター",
+  "tz": "Europe/London",
+  "lon": -2.24,
+  "in_nyC": true
+ },
+ {
+  "id": 122,
+  "name": "Edinburgh",
+  "en": "Edinburgh",
+  "ja": "エディンバラ",
+  "tz": "Europe/London",
+  "lon": -3.19,
+  "in_nyC": true
+ },
+ {
+  "id": 123,
+  "name": "Dublin",
+  "en": "Dublin",
+  "ja": "ダブリン",
+  "tz": "Europe/Dublin",
+  "lon": -6.26,
+  "in_nyC": true
+ },
+ {
+  "id": 124,
+  "name": "Amsterdam",
+  "en": "Amsterdam",
+  "ja": "アムステルダム",
+  "tz": "Europe/Amsterdam",
+  "lon": 4.9,
+  "in_nyC": true
+ },
+ {
+  "id": 125,
+  "name": "Rome",
+  "en": "Rome",
+  "ja": "ローマ",
+  "tz": "Europe/Rome",
+  "lon": 12.5,
+  "in_nyC": true
+ },
+ {
+  "id": 126,
+  "name": "Stockholm",
+  "en": "Stockholm",
+  "ja": "ストックホルム",
+  "tz": "Europe/Stockholm",
+  "lon": 18.07,
+  "in_nyC": true
+ },
+ {
+  "id": 127,
+  "name": "Athens",
+  "en": "Athens",
+  "ja": "アテネ",
+  "tz": "Europe/Athens",
+  "lon": 23.73,
+  "in_nyC": true
+ },
+ {
+  "id": 128,
+  "name": "Melbourne",
+  "en": "Melbourne",
+  "ja": "メルボルン",
+  "tz": "Australia/Melbourne",
+  "lon": 144.96,
+  "in_nyC": true
+ },
+ {
+  "id": 129,
+  "name": "Brisbane",
+  "en": "Brisbane",
+  "ja": "ブリスベン",
+  "tz": "Australia/Brisbane",
+  "lon": 153.03,
+  "in_nyC": true
+ },
+ {
+  "id": 130,
+  "name": "Adelaide",
+  "en": "Adelaide",
+  "ja": "アデレード",
+  "tz": "Australia/Adelaide",
+  "lon": 138.6,
+  "in_nyC": true
+ },
+ {
+  "id": 131,
+  "name": "Perth",
+  "en": "Perth",
+  "ja": "パース",
+  "tz": "Australia/Perth",
+  "lon": 115.86,
+  "in_nyC": true
+ },
+ {
+  "id": 132,
+  "name": "Kuala Lumpur",
+  "en": "Kuala Lumpur",
+  "ja": "クアラルンプール",
+  "tz": "Asia/Kuala_Lumpur",
+  "lon": 101.69,
+  "in_nyC": true
+ },
+ {
+  "id": 133,
+  "name": "Dhaka",
+  "en": "Dhaka",
+  "ja": "ダッカ",
+  "tz": "Asia/Dhaka",
+  "lon": 90.41,
+  "in_nyC": true
+ },
+ {
+  "id": 134,
+  "name": "Karachi",
+  "en": "Karachi",
+  "ja": "カラチ",
+  "tz": "Asia/Karachi",
+  "lon": 67.01,
+  "in_nyC": true
+ },
+ {
+  "id": 135,
+  "name": "Cairo",
+  "en": "Cairo",
+  "ja": "カイロ",
+  "tz": "Africa/Cairo",
+  "lon": 31.24,
+  "in_nyC": true
+ },
+ {
+  "id": 136,
+  "name": "Nairobi",
+  "en": "Nairobi",
+  "ja": "ナイロビ",
+  "tz": "Africa/Nairobi",
+  "lon": 36.82,
+  "in_nyC": true
+ },
+ {
+  "id": 137,
+  "name": "Cape Town",
+  "en": "Cape Town",
+  "ja": "ケープタウン",
+  "tz": "Africa/Johannesburg",
+  "lon": 18.42,
+  "in_nyC": true
+ },
+ {
+  "id": 138,
+  "name": "Buenos Aires",
+  "en": "Buenos Aires",
+  "ja": "ブエノスアイレス",
+  "tz": "America/Argentina/Buenos_Aires",
+  "lon": -58.38,
+  "in_nyC": true
+ },
+ {
+  "id": 139,
+  "name": "Santiago",
+  "en": "Santiago",
+  "ja": "サンティアゴ",
+  "tz": "America/Santiago",
+  "lon": -70.67,
+  "in_nyC": true
+ },
+ {
+  "id": 140,
+  "name": "Lima",
+  "en": "Lima",
+  "ja": "リマ",
+  "tz": "America/Lima",
+  "lon": -77.04,
+  "in_nyC": true
+ },
+ {
+  "id": 141,
+  "name": "Bogota",
+  "en": "Bogota",
+  "ja": "ボゴタ",
+  "tz": "America/Bogota",
+  "lon": -74.07,
+  "in_nyC": true
+ }
+]

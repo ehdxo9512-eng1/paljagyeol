@@ -1,0 +1,676 @@
+{
+ "meta": {
+  "v31_ja": {
+   "md5": "b4ef7fe4d1b6162f79fce523c0ff3971",
+   "bytes": 1114535
+  },
+  "v31_en": {
+   "md5": "09ff44a956929a180676689b445bc682",
+   "bytes": 1098862
+  },
+  "ko_live_a03f802e": {
+   "md5": "a03f802ea66ab59f02abb7bdccf7c2d3",
+   "bytes": 1064075
+  }
+ },
+ "screens": {
+  "v31_ja": {
+   "file": "/workspace/work/paljagyeol/overseas-server-v1-2026-12-27/build/v31_ja.html",
+   "nyC_exists": true,
+   "cases": [
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 30354,
+     "css_len": 17798,
+     "html_sha10": "a9202721a8",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 重い荷物を分け合う年 あなたの日干 辛",
+     "selected_value": "0",
+     "selected_datac": "서울",
+     "label": "1990-06-15 23:30",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": true,
+     "arg_city": "도쿄",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31257,
+     "css_len": 17798,
+     "html_sha10": "11fe325cb7",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年 あなたの日干",
+     "selected_value": "8",
+     "selected_datac": "도쿄",
+     "label": "1990-06-15 23:30",
+     "city_label": "도쿄",
+     "city_arg": "도쿄"
+    },
+    {
+     "ok": true,
+     "arg_city": "Osaka",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31257,
+     "css_len": 17798,
+     "html_sha10": "11fe325cb7",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 壬（みずのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 一日一日こつこつ積む年 あなたの日干",
+     "selected_value": "86",
+     "selected_datac": "Osaka",
+     "label": "1990-06-15 23:30",
+     "city_label": "오사카",
+     "city_arg": "Osaka"
+    },
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31030,
+     "css_len": 17798,
+     "html_sha10": "2c83a16177",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干",
+     "selected_value": "0",
+     "selected_datac": "서울",
+     "label": "1990-02-04 00:30",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": true,
+     "arg_city": "뉴욕",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31321,
+     "css_len": 17798,
+     "html_sha10": "d3683edb5d",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干",
+     "selected_value": "32",
+     "selected_datac": "뉴욕",
+     "label": "1990-02-04 00:30",
+     "city_label": "뉴욕",
+     "city_arg": "뉴욕"
+    },
+    {
+     "ok": true,
+     "arg_city": "로스앤젤레스",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31321,
+     "css_len": 17798,
+     "html_sha10": "d3683edb5d",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干",
+     "selected_value": "37",
+     "selected_datac": "로스앤젤레스",
+     "label": "1990-02-04 00:30",
+     "city_label": "LA",
+     "city_arg": "로스앤젤레스"
+    },
+    {
+     "ok": true,
+     "arg_city": "Washington, D.C.",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31321,
+     "css_len": 17798,
+     "html_sha10": "d3683edb5d",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干",
+     "selected_value": "102",
+     "selected_datac": "Washington, D.C.",
+     "label": "1990-02-04 00:30",
+     "city_label": "Washington, D.C.",
+     "city_arg": "Washington, D.C."
+    },
+    {
+     "ok": true,
+     "arg_city": "뉴욕",
+     "arg_time": "오후 11:05",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31101,
+     "css_len": 17798,
+     "html_sha10": "777731eec8",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 辛（かのと） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 重い荷物を分け合う年 あなたの日干 辛",
+     "selected_value": "32",
+     "selected_datac": "뉴욕",
+     "label": "1990-02-04 23:05 (경도 경계)",
+     "city_label": "뉴욕",
+     "city_arg": "뉴욕"
+    },
+    {
+     "ok": true,
+     "arg_city": "Washington, D.C.",
+     "arg_time": "오후 11:05",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31321,
+     "css_len": 17798,
+     "html_sha10": "d3683edb5d",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027年 新年の運勢 丁未の年・あなたの日干 庚（かのえ） をもとに 2027年 丁未の年、 あなたの一年 2027年 丁未 わたしの一年 約束を守って信頼を得る年 あなたの日干",
+     "selected_value": "102",
+     "selected_datac": "Washington, D.C.",
+     "label": "1990-02-04 23:05 (경도 경계)",
+     "city_label": "Washington, D.C.",
+     "city_arg": "Washington, D.C."
+    },
+    {
+     "ok": false,
+     "error": "Page.evaluate: Error: 고른 도시를 화면에서 찾지 못했어요: Atlantis",
+     "arg_city": "Atlantis",
+     "arg_time": "오후 11:30",
+     "label": "negative: 모르는 도시 Atlantis",
+     "city_label": "Atlantis",
+     "city_arg": "Atlantis"
+    },
+    {
+     "ok": false,
+     "error": "Page.evaluate: Error: 도시 정보가 없어 신년 결과를 만들지 못했어요",
+     "arg_city": null,
+     "arg_time": "오후 11:30",
+     "label": "negative: 도시 없음",
+     "city_label": "(없음)",
+     "city_arg": null
+    }
+   ],
+   "nyC_option_count": 111,
+   "page_errors": []
+  },
+  "v31_en": {
+   "file": "/workspace/work/paljagyeol/overseas-server-v1-2026-12-27/build/v31_en.html",
+   "nyC_exists": true,
+   "cases": [
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 40857,
+     "css_len": 18223,
+     "html_sha10": "6ef41e43a5",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 (Ding ",
+     "selected_value": "0",
+     "selected_datac": "서울",
+     "label": "1990-06-15 23:30",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": true,
+     "arg_city": "도쿄",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42089,
+     "css_len": 18223,
+     "html_sha10": "07c707e136",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "8",
+     "selected_datac": "도쿄",
+     "label": "1990-06-15 23:30",
+     "city_label": "도쿄",
+     "city_arg": "도쿄"
+    },
+    {
+     "ok": true,
+     "arg_city": "Osaka",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42089,
+     "css_len": 18223,
+     "html_sha10": "07c707e136",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 壬 (Yang Water) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "86",
+     "selected_datac": "Osaka",
+     "label": "1990-06-15 23:30",
+     "city_label": "오사카",
+     "city_arg": "Osaka"
+    },
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 41958,
+     "css_len": 18223,
+     "html_sha10": "119f492f00",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "0",
+     "selected_datac": "서울",
+     "label": "1990-02-04 00:30",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": true,
+     "arg_city": "뉴욕",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42177,
+     "css_len": 18223,
+     "html_sha10": "8381e5a5ca",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "32",
+     "selected_datac": "뉴욕",
+     "label": "1990-02-04 00:30",
+     "city_label": "뉴욕",
+     "city_arg": "뉴욕"
+    },
+    {
+     "ok": true,
+     "arg_city": "로스앤젤레스",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42177,
+     "css_len": 18223,
+     "html_sha10": "8381e5a5ca",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "37",
+     "selected_datac": "로스앤젤레스",
+     "label": "1990-02-04 00:30",
+     "city_label": "LA",
+     "city_arg": "로스앤젤레스"
+    },
+    {
+     "ok": true,
+     "arg_city": "Washington, D.C.",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42177,
+     "css_len": 18223,
+     "html_sha10": "8381e5a5ca",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "102",
+     "selected_datac": "Washington, D.C.",
+     "label": "1990-02-04 00:30",
+     "city_label": "Washington, D.C.",
+     "city_arg": "Washington, D.C."
+    },
+    {
+     "ok": true,
+     "arg_city": "뉴욕",
+     "arg_time": "오후 11:05",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 41585,
+     "css_len": 18223,
+     "html_sha10": "d87f16dfaf",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 辛 (Yin Metal) 2027 for you 2027 · 丁未 (Ding ",
+     "selected_value": "32",
+     "selected_datac": "뉴욕",
+     "label": "1990-02-04 23:05 (경도 경계)",
+     "city_label": "뉴욕",
+     "city_arg": "뉴욕"
+    },
+    {
+     "ok": true,
+     "arg_city": "Washington, D.C.",
+     "arg_time": "오후 11:05",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 42177,
+     "css_len": 18223,
+     "html_sha10": "8381e5a5ca",
+     "ko_in_html": 0,
+     "ko_in_text": 0,
+     "text_head": "2027 New Year reading Based on your Day Master 庚 (Yang Metal) 2027 for you 2027 · 丁未 (Ding",
+     "selected_value": "102",
+     "selected_datac": "Washington, D.C.",
+     "label": "1990-02-04 23:05 (경도 경계)",
+     "city_label": "Washington, D.C.",
+     "city_arg": "Washington, D.C."
+    },
+    {
+     "ok": false,
+     "error": "Page.evaluate: Error: 고른 도시를 화면에서 찾지 못했어요: Atlantis",
+     "arg_city": "Atlantis",
+     "arg_time": "오후 11:30",
+     "label": "negative: 모르는 도시 Atlantis",
+     "city_label": "Atlantis",
+     "city_arg": "Atlantis"
+    },
+    {
+     "ok": false,
+     "error": "Page.evaluate: Error: 도시 정보가 없어 신년 결과를 만들지 못했어요",
+     "arg_city": null,
+     "arg_time": "오후 11:30",
+     "label": "negative: 도시 없음",
+     "city_label": "(없음)",
+     "city_arg": null
+    }
+   ],
+   "nyC_option_count": 111,
+   "page_errors": []
+  },
+  "ko_live_a03f802e": {
+   "file": "/workspace/work/paljagyeol/overseas-server-v1-2026-12-27/base/index.live_a03f802e.html",
+   "nyC_exists": false,
+   "cases": [
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오후 11:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 30732,
+     "css_len": 17543,
+     "html_sha10": "3a78e6e50f",
+     "ko_in_html": 6200,
+     "ko_in_text": 6200,
+     "text_head": "2027 신년 결 정미(丁未)년 · 내 일간 辛(쇠) 기준 2027년 정미(丁未)년, 그대의 한 해 결 2027 정미년 나의 한 해 무거운 짐을 나눠 드는 해 내",
+     "selected_value": null,
+     "selected_datac": null,
+     "label": "1990-06-15 23:30 서울(회귀)",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": true,
+     "arg_city": "서울",
+     "arg_time": "오전 12:30",
+     "check": {
+      "two": 2,
+      "why": 6,
+      "steps": 0,
+      "rows": 12,
+      "flow": 24,
+      "bad": false
+     },
+     "check_pass": true,
+     "html_len": 31428,
+     "css_len": 17543,
+     "html_sha10": "a603a35171",
+     "ko_in_html": 6272,
+     "ko_in_text": 6272,
+     "text_head": "2027 신년 결 정미(丁未)년 · 내 일간 庚(쇠) 기준 2027년 정미(丁未)년, 그대의 한 해 결 2027 정미년 나의 한 해 약속을 지켜 믿음을 얻는 해 ",
+     "selected_value": null,
+     "selected_datac": null,
+     "label": "1990-02-04 00:30 서울(회귀)",
+     "city_label": "서울",
+     "city_arg": "서울"
+    },
+    {
+     "ok": false,
+     "error": "Page.evaluate: Error: 이 화면에서는 도시를 고를 수 없어 신년 결과를 만들지 못했어요: Osaka",
+     "arg_city": "Osaka",
+     "arg_time": "오후 11:30",
+     "label": "negative: 이 화면에 Osaka (도시 칸 없음)",
+     "city_label": "Osaka",
+     "city_arg": "Osaka"
+    }
+   ],
+   "nyC_option_count": 0,
+   "page_errors": []
+  }
+ },
+ "js_has_nyc": true,
+ "expect": {
+  "two": 2,
+  "why": 6,
+  "steps": 0,
+  "rows": 12,
+  "flow": 24,
+  "bad": false
+ },
+ "verdict": {
+  "v31_ja": {
+   "all_positive_check_pass": true,
+   "all_positive_ko_zero": true,
+   "positive_count": 9,
+   "negatives_threw_error": true,
+   "negative_errors": [
+    "Page.evaluate: Error: 고른 도시를 화면에서 찾지 못했어요: Atlantis",
+    "Page.evaluate: Error: 도시 정보가 없어 신년 결과를 만들지 못했어요"
+   ],
+   "nyC_exists": true,
+   "nyC_option_count": 111,
+   "diff": {
+    "2330_seoul_ne_tokyo": true,
+    "2330_seoul_ne_osaka": true,
+    "2330_tokyo_eq_osaka": true,
+    "0030_seoul_ne_newyork": true,
+    "0030_seoul_ne_la": true,
+    "0030_seoul_ne_washington": true,
+    "0030_newyork_eq_la": true,
+    "0030_newyork_eq_washington": true,
+    "0030_la_eq_washington": true,
+    "sha": {
+     "서울_2330": "a9202721a8",
+     "도쿄_2330": "11fe325cb7",
+     "오사카_2330": "11fe325cb7",
+     "서울_0030": "2c83a16177",
+     "뉴욕_0030": "d3683edb5d",
+     "LA_0030": "d3683edb5d",
+     "Washington_0030": "d3683edb5d",
+     "뉴욕_2305": "777731eec8",
+     "Washington_2305": "d3683edb5d"
+    },
+    "2305_newyork_ne_washington": true
+   }
+  },
+  "v31_en": {
+   "all_positive_check_pass": true,
+   "all_positive_ko_zero": true,
+   "positive_count": 9,
+   "negatives_threw_error": true,
+   "negative_errors": [
+    "Page.evaluate: Error: 고른 도시를 화면에서 찾지 못했어요: Atlantis",
+    "Page.evaluate: Error: 도시 정보가 없어 신년 결과를 만들지 못했어요"
+   ],
+   "nyC_exists": true,
+   "nyC_option_count": 111,
+   "diff": {
+    "2330_seoul_ne_tokyo": true,
+    "2330_seoul_ne_osaka": true,
+    "2330_tokyo_eq_osaka": true,
+    "0030_seoul_ne_newyork": true,
+    "0030_seoul_ne_la": true,
+    "0030_seoul_ne_washington": true,
+    "0030_newyork_eq_la": true,
+    "0030_newyork_eq_washington": true,
+    "0030_la_eq_washington": true,
+    "sha": {
+     "서울_2330": "6ef41e43a5",
+     "도쿄_2330": "07c707e136",
+     "오사카_2330": "07c707e136",
+     "서울_0030": "119f492f00",
+     "뉴욕_0030": "8381e5a5ca",
+     "LA_0030": "8381e5a5ca",
+     "Washington_0030": "8381e5a5ca",
+     "뉴욕_2305": "d87f16dfaf",
+     "Washington_2305": "8381e5a5ca"
+    },
+    "2305_newyork_ne_washington": true
+   }
+  },
+  "ko_live_a03f802e": {
+   "nyC_exists": false,
+   "seoul_regression_pass": true,
+   "osaka_rejected_no_nyc": "Page.evaluate: Error: 이 화면에서는 도시를 고를 수 없어 신년 결과를 만들지 못했어요: Osaka",
+   "osaka_error": "Page.evaluate: Error: 이 화면에서는 도시를 고를 수 없어 신년 결과를 만들지 못했어요: Osaka",
+   "is_korean_index (한글이 남는 게 정상 · 해외만 0 검사)": true
+  },
+  "PASS": true
+ }
+}

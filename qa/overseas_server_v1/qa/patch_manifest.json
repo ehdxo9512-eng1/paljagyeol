@@ -1,0 +1,90 @@
+[
+ {
+  "file": "alerts.py",
+  "live_md5": "d369bf4a5d1e9e42ec7d21c58c1c7499",
+  "patched_md5": "dcfe087f83481a4490ef78f6134b2ac6",
+  "changed": true,
+  "bytes_live": null,
+  "bytes_patched": 6113
+ },
+ {
+  "file": "app.py",
+  "live_md5": "39418ff98272871d1be7f9305e7d488a",
+  "patched_md5": "46c10203659224f8c583ffa2ff0d8f96",
+  "changed": true,
+  "bytes_live": 78187,
+  "bytes_patched": 80765
+ },
+ {
+  "file": "config.py",
+  "live_md5": "3aa16be5f5572fe116b4fea742b31550",
+  "patched_md5": "401fc99f450cecd76b49fdacfbb11d96",
+  "changed": true,
+  "bytes_live": 14662,
+  "bytes_patched": 15482
+ },
+ {
+  "file": "db.py",
+  "live_md5": "b3d9b8020f55f9be84c1907a31e73a25",
+  "patched_md5": "5e61b638d76d59b7ad6c4b651e077394",
+  "changed": true,
+  "bytes_live": 38282,
+  "bytes_patched": 39006
+ },
+ {
+  "file": "delivery.py",
+  "live_md5": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+  "patched_md5": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+  "changed": false,
+  "bytes_live": 9280,
+  "bytes_patched": 9280
+ },
+ {
+  "file": "latpeed.py",
+  "live_md5": "35052c46856c29449c52eac636a6ac49",
+  "patched_md5": "bfb1095d7db57f04148e772731cd35eb",
+  "changed": true,
+  "bytes_live": 107438,
+  "bytes_patched": 112007
+ },
+ {
+  "file": "pdfgen.py",
+  "live_md5": "9b2fa0016e15a0e696c9cd501d424cf9",
+  "patched_md5": "515f4011ff99fb70cde6f7f8bc66fe4e",
+  "changed": true,
+  "bytes_live": 79710,
+  "bytes_patched": 81410
+ },
+ {
+  "file": "worker.py",
+  "live_md5": "e9fcb3fc52e5e22cb6b9e4cda276de59",
+  "patched_md5": "e9fcb3fc52e5e22cb6b9e4cda276de59",
+  "changed": false,
+  "bytes_live": 11487,
+  "bytes_patched": 11487
+ },
+ {
+  "file": "cities.py",
+  "live_md5": null,
+  "patched_md5": "f033b927f49397ca0cf27e70453912fd",
+  "changed": true,
+  "bytes_live": null,
+  "bytes_patched": 14412
+ },
+ {
+  "file": "mail_i18n.py",
+  "live_md5": null,
+  "patched_md5": "a9695361296ca7f6fd59436f47b55f3e",
+  "changed": true,
+  "bytes_live": null,
+  "bytes_patched": 4861
+ },
+ {
+  "file": "i18n/mail_refund_ja_en.json",
+  "live_md5": null,
+  "patched_md5": "814d1ab5d9bc3e3646cf678bb0648568",
+  "changed": true,
+  "bytes_live": null,
+  "bytes_patched": 9963
+ }
+]

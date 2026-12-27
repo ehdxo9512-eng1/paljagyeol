@@ -1,0 +1,318 @@
+{
+ "time": "2026-12-27",
+ "sandbox": "out/checkout (사본)",
+ "passed": 62,
+ "failed": 0,
+ "results": [
+  {
+   "name": "A1 142곳 (0~72 기존 73 + 73~141 새 69)",
+   "ok": true,
+   "detail": "142"
+  },
+  {
+   "name": "A2 기존 한국 73곳 이름·순서 그대로(0~72)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A3 새 69곳(name=send·ja·tz·lon) = new_cities_69.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A4 화면 CITY 표(ja/en 동일) 142행 = 서버 표(name·tz·lon)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A5 #nyC 111곳(0~41+73~141) data-c·ja/en 라벨 = 서버 표",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A6 기존 한국 73곳 이름 전수 매칭(정본=같은 이름)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A7 기존 별칭 전수 회귀 0 (osaka 제외)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A8 \"osaka\" 별칭 제거 — Osaka 는 86번 도시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A9 새 69곳 send 이름 전수 매칭",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A10 새 69곳 ja 표시 이름 전수 매칭",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A11 주요 도시 매핑(쉼표 포함 Washington, D.C. 그대로)",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "A12 Washington, D.C. = 102번(America/New_York, -77.04)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A13 모르는 도시 = (None, False) — 서울 fallback 없음",
+   "ok": true,
+   "detail": "{'Atlantis': (None, False), '999': (None, False), 'Atlantis, Nowhere': (None, False), 'Xanadu': (None, False), 'Faketown': (None, False), 'Narnia': (None, False), '12345': (None, False)}"
+  },
+  {
+   "name": "A14 \"”/빈 문자열 = (None, False)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A15 Atlanta(새 도시) ≠ Atlantis(모름)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1 #nyC 111곳 data-c 그대로 /api/drafts 통과 + 저장 도시 일치",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B2 기존 한국 73곳(42+31) 전수 통과",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B3 Osaka → city \"Osaka\" 저장(도쿄 아님)",
+   "ok": true,
+   "detail": "Osaka"
+  },
+  {
+   "name": "B4 Washington, D.C. → 통과·그대로 저장",
+   "ok": true,
+   "detail": "(200, 'Washington, D.C.')"
+  },
+  {
+   "name": "B5 모르는 도시 \"Atlantis\" → 422 INVALID_CITY",
+   "ok": true,
+   "detail": "(422, {'error': {'code': 'INVALID_CITY', 'message': '도시를 확인해 주세요.'}})"
+  },
+  {
+   "name": "B5 모르는 도시 \"999\" → 422 INVALID_CITY",
+   "ok": true,
+   "detail": "(422, {'error': {'code': 'INVALID_CITY', 'message': '도시를 확인해 주세요.'}})"
+  },
+  {
+   "name": "B6 차단 시 풀이 번호 미발급",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B7 lang=\"ko\" → payload·draft_codes.lang 저장",
+   "ok": true,
+   "detail": "(200, 'ko')"
+  },
+  {
+   "name": "B7 lang=\"ja\" → payload·draft_codes.lang 저장",
+   "ok": true,
+   "detail": "(200, 'ja')"
+  },
+  {
+   "name": "B7 lang=\"en\" → payload·draft_codes.lang 저장",
+   "ok": true,
+   "detail": "(200, 'en')"
+  },
+  {
+   "name": "B8 lang=\"fr\" → 400 LANG_INVALID",
+   "ok": true,
+   "detail": "(400, {'error': {'code': 'LANG_INVALID', 'message': '언어값을 확인해 주세요.'}})"
+  },
+  {
+   "name": "B9 lang 없음 → 기본 ko",
+   "ok": true,
+   "detail": "(200, 'ko')"
+  },
+  {
+   "name": "B10 city 없음 → 기존 한국 화면 호환 기본 서울",
+   "ok": true,
+   "detail": "(200, '서울')"
+  },
+  {
+   "name": "C1 orders.lang NOT NULL DEFAULT ko",
+   "ok": true,
+   "detail": "(15, 'lang', 'TEXT', 1, \"'ko'\", 0)"
+  },
+  {
+   "name": "C2 orders.hold_reason TEXT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C3 draft_codes.lang NOT NULL DEFAULT ko",
+   "ok": true,
+   "detail": "(7, 'lang', 'TEXT', 1, \"'ko'\", 0)"
+  },
+  {
+   "name": "C4 기존 DB 에 lang·hold_reason 자동 ALTER + 기존 행 lang=ko",
+   "ok": true,
+   "detail": "({'lang': 'ko', 'hold_reason': None}, {'lang': 'ko'})"
+  },
+  {
+   "name": "D1 초안 경로 Osaka(ja): paid·lang ja·city Osaka·queued",
+   "ok": true,
+   "detail": "(200, 'ja', 'Osaka', 'queued')"
+  },
+  {
+   "name": "D2 정상 주문은 워커 큐에 들어감(1회)",
+   "ok": true,
+   "detail": "(1, ['latpeed_webhook_received', 'latpeed_order_created'])"
+  },
+  {
+   "name": "D3 초안 경로 도시 미매칭 → paid 이지만 screen_status=hold·hold_reason",
+   "ok": true,
+   "detail": "(200, 'hold', 'CITY_UNRECOGNIZED')"
+  },
+  {
+   "name": "D4 HOLD 는 워커 큐에 안 들어감 + 운영 이벤트 기록",
+   "ok": true,
+   "detail": "([], ['latpeed_webhook_received', 'latpeed_order_created', 'order_held_manual_review'])"
+  },
+  {
+   "name": "D5 HOLD 주문 화면 API → 409 CITY_HOLD",
+   "ok": true,
+   "detail": "(409, {'error': {'code': 'CITY_HOLD', 'message': '도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.'}})"
+  },
+  {
+   "name": "D6 HOLD 주문 재시도 → 409 CITY_HOLD(우회 불가)",
+   "ok": true,
+   "detail": "(409, {'error': {'code': 'CITY_HOLD', 'message': '도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.'}, 'order': {'orderId': 'lt-c21285c354d527d3', 'paymentId': 'lt-c21285c354d527d3', 'merchantUid': 'lt-c21285c354d527d3', 'orderToken': 'JTH6o-d4DQiCesOXA-npleOAiPkyLi1l', 'productId': 'newyear_990', 'productName': '2027 신년운세 (화면으로 보기)', 'amount': 2990, 'currency': 'KRW', 'status': 'paid', 'payM"
+  },
+  {
+   "name": "D7 HOLD 주문 무료 재생성 → 409 CITY_HOLD",
+   "ok": true,
+   "detail": "(409, {'error': {'code': 'CITY_HOLD', 'message': '도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.'}, 'order': {'orderId': 'lt-c21285c354d527d3', 'paymentId': 'lt-c21285c354d527d3', 'merchantUid': 'lt-c21285c354d527d3', 'orderToken': 'JTH6o-d4DQiCesOXA-npleOAiPkyLi1l', 'productId': 'newyear_990', 'productName': '2027 신년운세 (화면으로 보기)', 'amount': 2990, 'currency': 'KRW', 'status': 'paid', 'payM"
+  },
+  {
+   "name": "D8 재열람 페이지 → 보류 안내(직접 확인) 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "D9 화면 페이지 → 409 도시 확인 안내",
+   "ok": true,
+   "detail": "409"
+  },
+  {
+   "name": "D10 풀이 번호 조회 → state pending_review + 안내",
+   "ok": true,
+   "detail": "(200, 'pending_review', '도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.')"
+  },
+  {
+   "name": "D11 지갑 기록(결제 통계) 은 paid 유지 · 잠금 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D12 PDF 상품 도시 미매칭 → pdf_status=hold · 큐 0",
+   "ok": true,
+   "detail": "(200, 'hold', 'CITY_UNRECOGNIZED')"
+  },
+  {
+   "name": "D13 직접 설문 도시 \"Washington, D.C.\" → paid·queued·city 그대로",
+   "ok": true,
+   "detail": "(200, 'queued', 'Washington, D.C.')"
+  },
+  {
+   "name": "D14 직접 설문 도시 \"Atlantis\" → HOLD(자동 계산 금지)·큐 0·알림 이벤트",
+   "ok": true,
+   "detail": "(200, 'hold', 'CITY_UNRECOGNIZED', [])"
+  },
+  {
+   "name": "D15 직접 설문 도시 질문 없음 → 기존대로 서울·queued",
+   "ok": true,
+   "detail": "(200, 'queued', '서울')"
+  },
+  {
+   "name": "D16 같은 결제 재전송 → 중복 주문 0 · 큐 0",
+   "ok": true,
+   "detail": "(6, 7)"
+  },
+  {
+   "name": "E1 파일 md5 814d1ab5… · ja/en 각 59키 · 키 완전 일치",
+   "ok": true,
+   "detail": "(59, 59)"
+  },
+  {
+   "name": "E2 자리표시자 ja/en 일치",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E3 ja/en 값에 한글([가-힣]) 0건",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "E4 ny_screen.footer1 키 부재(ja/en)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E5 footer1 안전 처리: .get → \"\" (오류 0 · 한국어 누출 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 ny_screen.footer2 · name_suffix · h · title 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E7 refund.s9 / s10 = 제목(.h2)만, 본문 키 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E8 fmt — {name}·{retention_days} 치환, 모르는 자리표시자는 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E9 ko 요청은 default(문자열 없음) — 한국어 문구는 기존 코드/템플릿 그대로",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F1 site_index_path_for: ko=SITE_INDEX_PATH · ja/en 같은 폴더 index.ja/en.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F2 env SITE_INDEX_PATH_JA 우선",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F3 _newyear_birth_arg 에 city 전달(빈 값이면 None)",
+   "ok": true,
+   "detail": "('Osaka', '오후 11:30', None)"
+  },
+  {
+   "name": "F4 NEWYEAR_EXTRACT_JS 가 #nyC·data-c 를 쓴다",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F5 _screen_newyear 가 order.lang 으로 index 선택",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

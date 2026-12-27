@@ -1,0 +1,597 @@
+--- base/live_now/app.py	2026-12-27 13:08:46.991998901 +0900
++++ out/checkout/app.py	2026-12-27 13:16:12.956015200 +0900
+@@ -230,6 +230,20 @@
+     return o.get("email_status") == "pending_review" and o.get("product_id") in ids
+ 
+ 
++# 2026-12-27 overseas_server_v1 — 도시 확인 필요 HOLD(hold_reason=CITY_UNRECOGNIZED · 수동 확인).
++#   이미 결제된 주문인데 도시 이름을 도시 표에서 찾지 못하면 자동 계산·생성하지 않고 사람이 확인한다.
++CITY_HOLD_MSG = ("도시 정보를 확인하고 있어요. 확인이 끝나면 이메일로 보내 드려요. "
++                 "보내기 전에는 전액 환불돼요.")
++CITY_HOLD_NOTICE = ("입력하신 도시를 저희 도시 목록에서 찾지 못해 직접 확인하고 있어요. "
++                    "확인이 끝나면 이메일로 보내 드려요. 보내기 전에는 전액 환불돼요.")
++
++
++def _is_city_hold(o: dict) -> bool:
++    """도시를 못 알아봐 자동 생성을 보류(hold_reason=CITY_UNRECOGNIZED / *Status=hold)한 주문인지."""
++    return (o.get("hold_reason") == latpeed.CITY_HOLD_REASON
++            or o.get("screen_status") == "hold" or o.get("pdf_status") == "hold")
++
++
+ def _same_name(a, b) -> bool:
+     return (str(a or "").strip() == str(b or "").strip())
+ 
+@@ -281,7 +295,8 @@
+     base = config.public_base_url()
+     deliverable = _deliverable(o)
+     expired = is_expired(o)
+-    held = _is_pending_review(o)
++    city_held = _is_city_hold(o)
++    held = _is_pending_review(o) or city_held
+     pdf_ready = o["status"] == "paid" and o["pdf_status"] == "ready" and not expired and deliverable == "pdf" and not held
+     screen_ready = o["status"] == "paid" and (o.get("screen_status") or "none") == "ready" and not expired and deliverable == "screen" and not held
+     out = {
+@@ -297,6 +312,7 @@
+         "payMethod": o["requested_pay_method"],
+         "paidMethod": o["paid_method"],
+         "topic": o["topic"],
++        "lang": o.get("lang") or "ko",
+         "customerName": o["customer_name"],
+         "questions": json.loads(o["questions_json"] or "[]"),
+         "deliverableType": deliverable,
+@@ -315,6 +331,7 @@
+         "purgedAt": o.get("purged_at"),
+         "expired": expired,
+         "pendingReview": held,
++        "cityHold": city_held,
+         "failCode": o["fail_code"],
+         "failReason": o["fail_reason"],
+         "regenCount": o["regen_count"],
+@@ -337,12 +354,12 @@
+         "slaAlertedAt": o.get("sla_alerted_at"),
+         "delayAlertedAt": o.get("delay_alerted_at"),
+         "autoRefundedAt": o.get("auto_refunded_at"),
+-        "canRetry": (o["status"] == "paid" and not expired and
++        "canRetry": (o["status"] == "paid" and not expired and not held and
+                      ((deliverable == "pdf" and o["pdf_status"] in ("failed", "none")) or
+                       (deliverable == "screen" and (o.get("screen_status") or "none") in ("failed", "none")))),
+         "canRefund": (o["status"] == "paid" and not o.get("first_opened_at")
+                       and int(o.get("download_count") or 0) == 0),
+-        "canRegenerate": o["status"] == "paid" and not expired and o["regen_count"] < config.free_regenerations(),
++        "canRegenerate": o["status"] == "paid" and not expired and not held and o["regen_count"] < config.free_regenerations(),
+     }
+     # 24시간 SLA 초과 실패 여부(참고 표시용) — PDF·화면 상품 모두
+     over_sla = False
+@@ -427,6 +444,10 @@
+         out["state"] = "pending_review"
+         out["message"] = PENDING_REVIEW_MSG
+         return out
++    if _is_city_hold(o):
++        out["state"] = "pending_review"
++        out["message"] = CITY_HOLD_MSG
++        return out
+ 
+     if deliverable == "screen":
+         sub = o.get("screen_status") or "none"
+@@ -547,6 +568,7 @@
+                 (payload.pop("sensitiveConsentAt", None) or db.now_iso())
+                 if payload.get("topic") == "baby" else None
+             ),  # fix90: 임신·아기만 동의 창 통과 시각 기록(클라이언트 동의 시각, 없으면 접수 시각)
++            lang=payload.get("lang") or "ko",   # 2026-12-27 overseas_server_v1: 주문 언어를 초안에도 기록
+         )
+         # 2026-12-26 보관함 자동 저장 — 카카오 로그인 세션 쿠키(pj_session)가 유효하면 이 풀이 번호의 주인을 기록한다.
+         #   비로그인·세션 없음·오류 → 아무 것도 저장하지 않는다(기존과 100% 동일). 응답 형식도 그대로.
+@@ -921,6 +943,8 @@
+                           {"order": public_order(order)})
+         if is_expired(order):
+             return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++        if _is_city_hold(order):
++            return _error("CITY_HOLD", CITY_HOLD_MSG, 409, {"order": public_order(order)})
+         if _deliverable(order) == "screen":
+             ss = order.get("screen_status") or "none"
+             if ss == "ready":
+@@ -951,6 +975,8 @@
+             return _error("ORDER_NOT_PAID", "결제 완료된 주문만 재생성할 수 있습니다.", 409)
+         if is_expired(order):
+             return _error("REPORT_EXPIRED", "보관 기간이 지나 삭제된 주문입니다.", 410)
++        if _is_city_hold(order):
++            return _error("CITY_HOLD", CITY_HOLD_MSG, 409, {"order": public_order(order)})
+         if order["regen_count"] >= config.free_regenerations():
+             return _error("FREE_REGENERATION_EXHAUSTED",
+                           f"무료 재생성은 {config.free_regenerations()}회까지 가능합니다. 추가 문의는 환불/고객센터로 부탁드려요.", 409)
+@@ -1257,6 +1283,11 @@
+             return render_template("report_hold.html", order=public_order(o), notice=PENDING_REVIEW_NOTICE,
+                                    contact_email=config.CONTACT_EMAIL,
+                                    checkout_ui=config.mock_checkout_ui_enabled())
++        if _is_city_hold(o):
++            # 2026-12-27 overseas_server_v1 — 도시 확인 필요 HOLD: 수동 확인 전에는 열어 주지 않는다
++            return render_template("report_hold.html", order=public_order(o), notice=CITY_HOLD_NOTICE,
++                                   contact_email=config.CONTACT_EMAIL,
++                                   checkout_ui=config.mock_checkout_ui_enabled())
+         po = public_order(o)
+         return render_template("report.html", order=po, token=token,
+                                retention_days=config.report_retention_days(),
+@@ -1279,6 +1310,8 @@
+             return _error("ORDER_NOT_PAID", "결제 완료 후 볼 수 있어요.", 402)
+         if _is_pending_review(o):
+             return _error("PENDING_REVIEW", PENDING_REVIEW_MSG, 409)
++        if _is_city_hold(o):
++            return _error("CITY_HOLD", CITY_HOLD_MSG, 409)
+         if o.get("screen_status") != "ready" or not o.get("screen_json"):
+             st = o.get("screen_status") or "none"
+             return _error("SCREEN_NOT_READY",
+@@ -1313,6 +1346,9 @@
+         if _is_pending_review(o):
+             return (f"<h1>지금 한 권씩 확인 중입니다</h1><p>{PENDING_REVIEW_NOTICE}</p>", 409,
+                     {"Content-Type": "text/html; charset=utf-8"})
++        if _is_city_hold(o):
++            return (f"<h1>도시 정보를 확인하고 있어요</h1><p>{CITY_HOLD_NOTICE}</p>", 409,
++                    {"Content-Type": "text/html; charset=utf-8"})
+         if o.get("screen_status") != "ready" or not o.get("screen_json"):
+             return ("<h1>화면을 준비하고 있어요</h1><p>재열람 페이지에서 잠시 뒤 다시 확인해 주세요.</p>", 409,
+                     {"Content-Type": "text/html; charset=utf-8"})
+@@ -1409,6 +1445,10 @@
+             return (f"<h1>지금 한 권씩 확인 중입니다</h1><p>{PENDING_REVIEW_NOTICE}</p>"
+                     f"<p>문의: {config.CONTACT_EMAIL}</p>", 409,
+                     {"Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store"})
++        if _is_city_hold(o):
++            return (f"<h1>도시 정보를 확인하고 있어요</h1><p>{CITY_HOLD_NOTICE}</p>"
++                    f"<p>문의: {config.CONTACT_EMAIL}</p>", 409,
++                    {"Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store"})
+         if o["pdf_status"] != "ready" or not o.get("pdf_path"):
+             state = {"queued": "PDF를 만들고 있어요", "processing": "PDF를 만들고 있어요",
+                      "failed": "PDF 생성에 실패했어요 — 재열람 페이지에서 다시 시도해 주세요"}.get(o["pdf_status"], "PDF가 아직 준비되지 않았어요")
+--- base/live_now/config.py	2026-12-27 13:08:46.995998901 +0900
++++ out/checkout/config.py	2026-12-27 13:16:16.288015322 +0900
+@@ -18,6 +18,22 @@
+     os.environ.get("SITE_INDEX_PATH", str(WORK_DIR / "pages-repo" / "index.html"))
+ ).resolve()
+ 
++# 2026-12-27 overseas_server_v1 — 주문 언어별 해외 신년 화면 사본(ja/en).
++#   ko 는 기존 SITE_INDEX_PATH 그대로. ja/en 은 env 또는 SITE_INDEX_PATH 와 같은 폴더의 index.ja.html / index.en.html.
++LANG_INDEX_ENV = {"ja": "SITE_INDEX_PATH_JA", "en": "SITE_INDEX_PATH_EN"}
++LANG_INDEX_FILE = {"ja": "index.ja.html", "en": "index.en.html"}
++
++
++def site_index_path_for(lang: str = "ko") -> pathlib.Path:
++    """주문 언어(ko|ja|en)에 맞는 신년 화면 index.html 경로. 모르는 언어는 ko."""
++    lg = str(lang or "ko").strip().lower()
++    if lg in LANG_INDEX_ENV:
++        env_val = os.environ.get(LANG_INDEX_ENV[lg])
++        if env_val:
++            return pathlib.Path(env_val).resolve()
++        return (SITE_INDEX_PATH.parent / LANG_INDEX_FILE[lg]).resolve()
++    return SITE_INDEX_PATH
++
+ # ---------------------------------------------------------------------------
+ # 상품 카탈로그 (2026-12-22 fix58: 990 / 9,900 / 19,800원 · 꿈해석 심화는 런칭 제외로 목록에서 삭제)
+ #   990원·2,990원 화면 상품(신년운세·갈래별 핵심 한 장) = **화면 제공 · PDF 없음**
+--- base/live_now/db.py	2026-12-27 13:08:46.995998901 +0900
++++ out/checkout/db.py	2026-12-27 13:15:57.504014635 +0900
+@@ -31,6 +31,8 @@
+     requested_pay_method TEXT NOT NULL,            -- card|kakaopay|tosspay
+     paid_method TEXT,
+     topic TEXT,
++    lang TEXT NOT NULL DEFAULT 'ko',                -- 주문 언어 ko|ja|en (2026-12-27 overseas_server_v1)
++    hold_reason TEXT,                               -- 자동 생성 보류 사유(예: CITY_UNRECOGNIZED) — 수동 확인
+     entry_channel TEXT NOT NULL DEFAULT 'unknown',  -- ad|search|direct|unknown (2026-12-22 통계)
+     utm_source TEXT,
+     utm_campaign TEXT,
+@@ -147,6 +149,7 @@
+     expires_at TEXT NOT NULL,
+     used_at TEXT,
+     order_token TEXT,
++    lang TEXT NOT NULL DEFAULT 'ko',                -- 풀이 번호 언어 ko|ja|en (2026-12-27 overseas_server_v1)
+     sensitive_consent_at TEXT                       -- 임신·아기 민감정보 동의 창 통과 시각(2026-12-23 fix90)
+ );
+ CREATE INDEX IF NOT EXISTS idx_draft_codes_expires ON draft_codes(expires_at);
+@@ -170,11 +173,14 @@
+ _MIGRATE_COLUMNS = {
+     "draft_codes": {
+         "sensitive_consent_at": "TEXT",
++        "lang": "TEXT NOT NULL DEFAULT 'ko'",
+     },
+     "orders": {
+         "sensitive_consent_at": "TEXT",
+         "draft_code": "TEXT",
+         "first_opened_at": "TEXT",
++        "lang": "TEXT NOT NULL DEFAULT 'ko'",
++        "hold_reason": "TEXT",
+         "status_note": "TEXT",           # 2026-12-26: 사이트 '기타(직접 적기)' 상황 문장 보존
+         "dream_json": "TEXT",
+         "deliverable_type": "TEXT NOT NULL DEFAULT 'pdf'",
+@@ -796,11 +802,16 @@
+     return "".join(secrets.choice(DRAFT_CODE_ALPHABET) for _ in range(int(length)))
+ 
+ 
+-def create_draft(payload: dict, product_id: str, ttl_hours: int = 24, sensitive_consent_at: str = None) -> dict:
++def create_draft(payload: dict, product_id: str, ttl_hours: int = 24, sensitive_consent_at: str = None,
++                 lang: str = "ko") -> dict:
+     """입력값을 풀이 번호로 임시 보관(기본 24시간). 같은 번호가 겹치면 다시 뽑는다.
+ 
+     sensitive_consent_at: 임신·아기(baby) 풀이만 — 민감정보 동의 창을 거친 시각(fix90).
++    lang: 주문 언어(ko|ja|en, 기본 ko) — 2026-12-27 overseas_server_v1.
+     """
++    lang_val = str(lang or "ko").strip().lower()
++    if lang_val not in ("ko", "ja", "en"):
++        lang_val = "ko"
+     now = datetime.now(timezone.utc)
+     created = now.isoformat(timespec="seconds")
+     expires = (now + timedelta(hours=int(ttl_hours))).isoformat(timespec="seconds")
+@@ -812,9 +823,9 @@
+                 code = generate_draft_code()
+                 try:
+                     c.execute(
+-                        "INSERT INTO draft_codes(code, payload_json, product_id, created_at, expires_at, sensitive_consent_at) "
+-                        "VALUES(?,?,?,?,?,?)",
+-                        (code, blob, product_id, created, expires, sensitive_consent_at),
++                        "INSERT INTO draft_codes(code, payload_json, product_id, created_at, expires_at, sensitive_consent_at, lang) "
++                        "VALUES(?,?,?,?,?,?,?)",
++                        (code, blob, product_id, created, expires, sensitive_consent_at, lang_val),
+                     )
+                     c.commit()
+                     return {"code": code, "expiresAt": expires, "createdAt": created}
+--- base/live_now/latpeed.py	2026-12-27 13:08:46.999998901 +0900
++++ out/checkout/latpeed.py	2026-12-27 13:15:45.240014187 +0900
+@@ -19,7 +19,10 @@
+ import unicodedata
+ from datetime import date, datetime, timedelta, timezone
+ 
+-from . import alerts, config, db
++from . import alerts, cities, config, db
++
++LANG_VALUES = ("ko", "ja", "en")
++CITY_HOLD_REASON = "CITY_UNRECOGNIZED"      # 결제된 주문에서 도시를 못 알아봄 → 자동 생성 보류(수동 확인)
+ 
+ 
+ class PermanentError(ValueError):
+@@ -49,18 +52,16 @@
+         return True
+     return amount in LEGACY_PRODUCT_PRICE.get(product_id, ())
+ 
+-# topic_maker_v2.html·무료 화면(pages-repo/index.html)의 CITY 목록(73곳)과 같은 순서·같은 이름
+-CITY_NAMES = [
+-    "서울", "인천", "대전", "광주", "대구", "부산", "강릉", "제주", "도쿄", "베이징",
+-    "상하이", "홍콩", "타이베이", "하노이", "호찌민", "방콕", "마닐라", "싱가포르", "자카르타", "뭄바이",
+-    "델리", "두바이", "모스크바", "이스탄불", "베를린", "파리", "마드리드", "런던", "라고스", "요하네스버그",
+-    "상파울루", "멕시코시티", "뉴욕", "토론토", "시카고", "댈러스", "덴버", "로스앤젤레스", "밴쿠버", "호놀룰루",
+-    "시드니", "오클랜드", "수원", "성남", "고양", "파주", "의정부", "남양주", "부천", "용인",
+-    "안산", "평택", "춘천", "원주", "속초", "청주", "충주", "천안", "서산", "세종",
+-    "전주", "군산", "목포", "여수", "순천", "구미", "안동", "포항", "경주", "울산",
+-    "창원", "진주", "거제",
+-]
+-CITY_ALIASES = {
++# 도시 표(0~141) — 2026-12-27 overseas_server_v1
++#   0~72   기존 한국 73곳 (topic_maker_v2.html·무료 화면의 CITY 목록과 같은 순서·같은 이름)
++#   73~141 해외 신년 v3.1 새 도시 69곳 (new_cities_69.json · 화면이 보내는 data-c 는 영어 send 이름)
++#   tz·lon·ja/en 표시 이름까지 화면 CITY 표(v31_ja/en)와 같은 값 — checkout/cities.py 참조
++CITY_NAMES = cities.CITY_NAMES          # 142곳 (id 순 · 화면이 보내는 이름)
++CITY_TZ = cities.CITY_TZ
++CITY_LON = cities.CITY_LON
++
++# 기존 별칭(광역시·도·영문 별칭 → 한국 73곳) — 2026-12-27: "osaka": "도쿄" 오매칭 제거(Osaka 는 86번 도시)
++_OLD_CITY_ALIASES = { 
+     # 광역시·도 명칭 → 가까운 73개 도시 (2026-12-23 city73)
+     "서울특별시": "서울", "서울시": "서울", "부산광역시": "부산", "부산시": "부산",
+     "대구광역시": "대구", "대구시": "대구", "인천광역시": "인천", "인천시": "인천",
+@@ -99,7 +100,7 @@
+     # 영문 별칭 (73개 도시)
+     "seoul": "서울", "busan": "부산", "incheon": "인천", "daegu": "대구",
+     "daejeon": "대전", "gwangju": "광주", "jeju": "제주", "tokyo": "도쿄",
+-    "osaka": "도쿄", "beijing": "베이징", "shanghai": "상하이", "hongkong": "홍콩",
++    "beijing": "베이징", "shanghai": "상하이", "hongkong": "홍콩",
+     "hong kong": "홍콩", "taipei": "타이베이", "hanoi": "하노이", "hochiminh": "호찌민",
+     "ho chi minh": "호찌민", "bangkok": "방콕", "manila": "마닐라", "singapore": "싱가포르",
+     "jakarta": "자카르타", "mumbai": "뭄바이", "delhi": "델리", "dubai": "두바이",
+@@ -120,6 +121,15 @@
+     "changwon": "창원", "jinju": "진주", "geoje": "거제",
+ }
+ 
++# 별칭 전체(비교용 키 = cities.city_key: NFKC·소문자·공백/구두점 제거).
++#   새 도시 69곳의 en/ja 표시 이름·한국어 통용 이름(cities.CITY_ALIASES_BY_KEY)을 함께 담는다.
++#   기존 별칭이 우선한다(예: "tokyo" → "도쿄", "osaka" 는 이제 별칭이 아니라 이름 "Osaka" 로만 매칭).
++CITY_ALIASES = dict(cities.CITY_ALIASES_BY_KEY)
++for _alias_raw, _alias_canon in _OLD_CITY_ALIASES.items():
++    CITY_ALIASES.setdefault(cities.city_key(_alias_raw), _alias_canon)
++_NAMES_BY_LEN = sorted(CITY_NAMES, key=lambda n: len(cities.city_key(n)), reverse=True)
++_ALIAS_KEYS_BY_LEN = sorted(CITY_ALIASES, key=len, reverse=True)
++
+ # topic_maker_v2.html '많이 하는 질문'(TOP[t].q) — 19,800원이 3문항 구성을 지키도록 빈 자리를 채운다
+ SUGGESTED = {
+     "love": ["제 인연은 언제쯤 나타나나요?", "지금 만나는 사람과 결혼까지 갈 수 있을까요?",
+@@ -693,27 +703,43 @@
+ 
+ 
+ def parse_city_text(text):
+-    """도시 별칭 → topic_maker CITY 이름(73곳). 못 찾으면 ('서울', False).
++    """도시 이름 → 화면이 보내는 이름(data-c, 142곳). 못 찾으면 (None, False).
+ 
+     2026-12-23 city73: 무료 화면의 73개 도시 이름을 먼저 찾는다(긴 이름부터).
+     '경남 진주'처럼 지역과 도시가 함께 오면 지역 별칭(경남→창원)보다
+     도시 이름(진주)을 먼저 택한다 — 예전 '진주→부산' 같은 오매핑을 없앴다.
++
++    2026-12-27 overseas_server_v1:
++      · 73~141 새 도시 69곳(영어 send 이름) 추가 — Osaka 는 86번 도시 "Osaka"(도쿄 아님).
++      · 비교 키는 cities.city_key (NFKC·소문자·공백/구두점 제거) — "Washington, D.C." 의 쉼표를 쪼개지 않는다.
++      · 모르는 도시는 조용히 서울로 바꾸지 않는다 → (None, False). 호출부가 결제 전 422 / 결제 후 HOLD 로 처리.
+     """
+     t = _s(text)
+     if not t:
+-        return "서울", False
+-    compact = re.sub(r"\s+", "", t).lower()
+-    names = sorted(CITY_NAMES, key=len, reverse=True)
+-    for n in names:
+-        if compact == n.lower() or compact.startswith(n.lower()):
++        return None, False
++    key = cities.city_key(t)
++    if not key:
++        return None, False
++    # 1) 정확히 같은 이름 또는 그 이름으로 시작 (긴 이름부터)
++    for n in _NAMES_BY_LEN:
++        nk = cities.city_key(n)
++        if key == nk or key.startswith(nk):
+             return n, True
+-    for n in names:
+-        if n.lower() in compact:
++    # 2) 이름이 입력 안에 포함 (예: '경남 진주', 'Osaka, Japan')
++    for n in _NAMES_BY_LEN:
++        if cities.city_key(n) in key:
+             return n, True
+-    for alias in sorted(CITY_ALIASES, key=len, reverse=True):
+-        if alias.lower() in compact:
+-            return CITY_ALIASES[alias], True
+-    return "서울", False
++    # 3) 별칭(영문·일문 표시 이름·광역시·도·한국어 통용 이름)이 입력 안에 포함
++    for ak in _ALIAS_KEYS_BY_LEN:
++        if ak and ak in key:
++            return CITY_ALIASES[ak], True
++    return None, False
++
++
++def normalize_lang(raw, default="ko") -> str:
++    """언어 코드 ko|ja|en — 모르는 값이면 default."""
++    s = _s(raw).lower()
++    return s if s in LANG_VALUES else default
+ 
+ 
+ def normalize_email(raw):
+@@ -906,10 +932,23 @@
+     if not time_val and not unknown_time:
+         raise DraftInputError("TIME_REQUIRED", "태어난 시각을 넣거나 모른다고 표시해 주세요.")
+ 
+-    city_raw = _s(body.get("city")) or "서울"
++    # 2026-12-27 overseas_server_v1 — 모르는 도시는 결제 전에 422 INVALID_CITY 로 차단(조용한 서울 fallback 금지).
++    #   city 값을 아예 안 보낸 기존 한국 화면만 서울로 둔다(값이 있으면 반드시 도시 표에 있어야 한다).
++    city_raw = _s(body.get("city"))
+     if len(city_raw) > 30:
+         raise DraftInputError("CITY_INVALID", "도시 이름이 너무 깁니다.")
+-    city, _city_matched = parse_city_text(city_raw)
++    if city_raw:
++        city, city_matched = parse_city_text(city_raw)
++        if not city_matched:
++            raise DraftInputError("INVALID_CITY", "도시를 확인해 주세요.", http_status=422)
++    else:
++        city = "서울"
++
++    # 2026-12-27 overseas_server_v1 — 주문 언어(ko|ja|en, 기본 ko). 해외 v3.1 화면이 lang 을 보낸다.
++    lang_raw = _s(body.get("lang")).lower()
++    if lang_raw and lang_raw not in LANG_VALUES:
++        raise DraftInputError("LANG_INVALID", "언어값을 확인해 주세요.")
++    lang = lang_raw or "ko"
+ 
+     g = str(body.get("gender") or body.get("sex") or "").strip().lower()
+     gender = {"m": "male", "male": "male", "남": "male", "남성": "male",
+@@ -993,6 +1032,7 @@
+         "time": time_val,
+         "unknownTime": bool(unknown_time or not time_val),
+         "city": city,
++        "lang": lang,
+         "gender": gender,
+         "babyStatus": baby_status if topic == "baby" else None,
+         "statusLabel": status_label_raw,
+@@ -1577,9 +1617,19 @@
+             raise PermanentError("TIME_INVALID")
+     unknown_time = bool(d.get("unknownTime")) or not time_val
+ 
+-    city, city_matched = parse_city_text(d.get("city") or "서울")
++    # 2026-12-27 overseas_server_v1 — 이미 결제된 주문(초안 경로)의 도시가 표에 없으면 조용한 서울 계산 금지 →
++    #   자동 생성하지 않고 HOLD(hold_reason=CITY_UNRECOGNIZED · 수동 확인). 도시 값 자체가 없던 옛 초안만 서울.
++    city_raw_d = _s(d.get("city"))
++    city, city_matched = parse_city_text(city_raw_d)
++    city_hold = False
+     if not city_matched:
+-        warnings.append("CITY_FALLBACK_SEOUL")
++        if city_raw_d:
++            city_hold = True
++            city = city_raw_d[:30]
++            warnings.append(CITY_HOLD_REASON)
++        else:
++            city = "서울"
++    lang = normalize_lang(d.get("lang"))
+     gender = parse_gender_text(d.get("gender"))
+     if not gender:
+         raise PermanentError("GENDER_MISSING")
+@@ -1657,6 +1707,7 @@
+         "requested_pay_method": method_key,
+         "paid_method": method_key,
+         "topic": topic,
++        "lang": lang,
+         "customer_name": name,
+         "birth_json": json.dumps(birth_out, ensure_ascii=False),
+         "status_label": status_label,
+@@ -1666,8 +1717,9 @@
+         "questions_json": json.dumps(questions, ensure_ascii=False),
+         "answers_json": None,
+         "deliverable_type": product["deliverable"],
+-        "pdf_status": "queued" if product["deliverable"] == "pdf" else "none",
+-        "screen_status": "queued" if product["deliverable"] == "screen" else "none",
++        "pdf_status": ("hold" if city_hold else "queued") if product["deliverable"] == "pdf" else "none",
++        "screen_status": ("hold" if city_hold else "queued") if product["deliverable"] == "screen" else "none",
++        "hold_reason": CITY_HOLD_REASON if city_hold else None,
+         "entry_channel": "direct",
+         "utm_source": "latpeed",
+         "utm_campaign": product_id,
+@@ -1765,6 +1817,10 @@
+         warnings.append("EMAIL_DOMAIN_TYPO")
+     if not parse_gender_text(fields.get("gender_raw")):
+         warnings.append("GENDER_MISSING")
++    # 2026-12-27 overseas_server_v1 — 도시 이름이 있는데 표에 없으면 결제 후 HOLD 대상(경고로 알림)
++    _city_raw_chk = _s(fields.get("city_raw"))
++    if _city_raw_chk and not parse_city_text(_city_raw_chk)[1]:
++        warnings.append(CITY_HOLD_REASON)
+     if topic == "baby":
+         if not fields.get("status_raw"):
+             warnings.append("BABY_STATUS_MISSING")
+@@ -1856,9 +1912,19 @@
+             raise PermanentError(_amb)
+     if not fields.get("time_raw"):
+         warnings.append("TIME_MISSING_AS_UNKNOWN")
+-    city, city_matched = parse_city_text(fields.get("city_raw"))
++    # 2026-12-27 overseas_server_v1 — 이미 결제된 주문(직접 설문 경로)의 도시를 못 알아보면 조용한 서울 계산 금지 →
++    #   자동 생성하지 않고 HOLD(hold_reason=CITY_UNRECOGNIZED · 수동 확인).
++    #   설문에 도시 질문이 없어 값 자체가 없는 기존 경로는 서울 그대로(변경 없음).
++    city_raw_v = _s(fields.get("city_raw"))
++    city, city_matched = parse_city_text(city_raw_v)
++    city_hold = False
+     if not city_matched:
+-        warnings.append("CITY_FALLBACK_SEOUL")
++        if city_raw_v:
++            city_hold = True
++            city = city_raw_v[:30]
++            warnings.append(CITY_HOLD_REASON)
++        else:
++            city = "서울"
+     gender = parse_gender_text(fields.get("gender_raw"))
+     if not gender:
+         raise PermanentError("GENDER_MISSING")
+@@ -1933,6 +1999,7 @@
+         "requested_pay_method": method_key,
+         "paid_method": method_key,
+         "topic": topic,
++        "lang": "ko",
+         "customer_name": name,
+         "birth_json": json.dumps(birth_out, ensure_ascii=False),
+         "status_label": status_label,
+@@ -1940,8 +2007,9 @@
+         "questions_json": json.dumps(questions, ensure_ascii=False),
+         "answers_json": None,
+         "deliverable_type": product["deliverable"],
+-        "pdf_status": "queued" if product["deliverable"] == "pdf" else "none",
+-        "screen_status": "queued" if product["deliverable"] == "screen" else "none",
++        "pdf_status": ("hold" if city_hold else "queued") if product["deliverable"] == "pdf" else "none",
++        "screen_status": ("hold" if city_hold else "queued") if product["deliverable"] == "screen" else "none",
++        "hold_reason": CITY_HOLD_REASON if city_hold else None,
+         "entry_channel": "direct",
+         "utm_source": "latpeed",
+         "utm_campaign": product_id,
+@@ -1962,6 +2030,8 @@
+     """결과물이 아직 준비 전이면 큐에 넣는다(중복 수신·재기동 대비 멱등)."""
+     if order["status"] != "paid":
+         return
++    if order.get("hold_reason"):        # 2026-12-27 시티 HOLD — 수동 확인 전에는 자동 생성하지 않는다
++        return
+     token = order["order_token"]
+     deliverable = order.get("deliverable_type") or "pdf"
+     if deliverable == "screen":
+@@ -2054,6 +2124,16 @@
+             "warnings": warnings,
+         })
+         db.record_payment_stat(token, "paid")
++        if order.get("hold_reason"):
++            # 2026-12-27 overseas_server_v1 — 도시 확인 필요 HOLD: 생성 큐에 넣지 않고 운영자 알림(개인정보 없음)
++            db.add_event(token, "order_held_manual_review", {
++                "reason": order["hold_reason"], "productId": order["product_id"],
++                "deliverableType": order["deliverable_type"],
++            })
++            alerts.notify_operator(
++                "city_unrecognized_hold", order,
++                "도시 이름을 알아보지 못해 자동 생성을 보류했습니다 — 주문의 도시를 확인한 뒤 수동 처리",
++                {"hold": order["hold_reason"], "reason": order["hold_reason"]})
+     else:
+         db.add_event(token, "latpeed_webhook_duplicate", {"productId": order["product_id"]})
+ 
+--- base/live_now/pdfgen.py	2026-12-27 13:08:46.999998901 +0900
++++ out/checkout/pdfgen.py	2026-12-27 13:16:34.048015971 +0900
+@@ -210,10 +210,22 @@
+ #  입력·해제·클릭까지 한 번에 처리하고, 결제 뒤 화면에 그대로 넣을 html(#nyRes 클론: 👊/✋ 두 칸 +
+ #  열두 달 12행 [흐름·근거·해 볼 것])과 그 모양에 쓰인 css, 그리고 검증값(check)을 돌려받는다.
+ NEWYEAR_EXTRACT_JS = r"""/* 서버(Playwright)에서 index.html을 연 뒤 page.evaluate로 실행.
+-   b = {y,m,d,time:"14:30"|null,unknownTime,lunar,leap}  →  {html, css, check}
+-   손님이 산 화면과 미리보기가 같은 코드에서 나오므로 서로 달라지지 않아요. */
++   b = {y,m,d,time:"14:30"|null,unknownTime,lunar,leap,city}  →  {html, css, check}
++   2026-12-27 overseas_server_v1 — b.city 를 #nyC 선택지(data-c 일치)로 고른다.
++   못 고르면 조용히 서울로 계산하지 않고 멈춘다(오류 메시지 → 워커 실패 → 수동 확인).
++   #nyC 가 없는 예전 한국 화면은 city 가 비었거나 '서울' 일 때만 그대로 진행한다. */
+ (b)=>{
+   const q=i=>document.getElementById(i);
++  const sel=q('nyC');
++  const wantCity=(b.city==null?'':String(b.city)).trim();
++  if(sel){
++    if(!wantCity)throw new Error('도시 정보가 없어 신년 결과를 만들지 못했어요');
++    let opt=null;for(let i=0;i<sel.options.length;i++){const o=sel.options[i];if(o.value&&(o.getAttribute('data-c')||'')===wantCity){opt=o;break;}}
++    if(!opt)throw new Error('고른 도시를 화면에서 찾지 못했어요: '+wantCity);
++    sel.value=opt.value;sel.dispatchEvent(new Event('change',{bubbles:true}));
++  }else if(wantCity&&wantCity!=='서울'){
++    throw new Error('이 화면에서는 도시를 고를 수 없어 신년 결과를 만들지 못했어요: '+wantCity);
++  }
+   const cal=document.querySelector('#nyCal [data-v="'+(b.lunar?'lun':'sol')+'"]');if(cal)cal.click();
+   q('nyY').value=b.y;q('nyM').value=b.m;q('nyD').value=b.d;
+   if(q('nyLeap'))q('nyLeap').checked=!!(b.lunar&&b.leap);
+@@ -766,12 +778,15 @@
+         if tm:
+             hh, mm = int(tm.group(1)), tm.group(2)
+             t = ("오전 " + str(12 if hh == 0 else hh) if hh < 12 else "오후 " + str(12 if hh == 12 else hh - 12)) + ":" + mm
++    # 2026-12-27 overseas_server_v1 — 도시(city)를 버리지 않고 넘긴다. NEWYEAR_EXTRACT_JS 가 #nyC 에서 고른다.
++    city = str(birth.get("city") or "").strip() or None
+     return {
+         "y": int(birth["y"]), "m": int(birth["m"]), "d": int(birth["d"]),
+         "time": t,
+         "unknownTime": bool(birth.get("unknownTime")),
+         "lunar": birth.get("calendar") == "lunar",
+         "leap": bool(birth.get("leap")),
++        "city": city,
+     }
+ 
+ 
+@@ -1152,12 +1167,17 @@
+ 
+ 
+ def _screen_newyear(order: dict) -> dict:
+-    """2026-12-24 fix97 — 신년 990 결과 화면: fin4 newyear_extract.js가 준 html·css를 그대로 쓰고, check로 가드한다."""
++    """2026-12-24 fix97 — 신년 990 결과 화면: fin4 newyear_extract.js가 준 html·css를 그대로 쓰고, check로 가드한다.
++
++    2026-12-27 overseas_server_v1 — 주문 언어(order.lang: ko|ja|en)에 맞는 index 사본을 연다
++    (config.site_index_path_for). ja/en 이면 결과 html 에 한국어 글자가 남아 있지 않은지도 검사한다.
++    """
+     from playwright.sync_api import sync_playwright
+     _ensure_ld_path()
+-    src = pathlib.Path(config.SITE_INDEX_PATH)
++    lang = str(order.get("lang") or "ko").strip().lower()
++    src = pathlib.Path(config.site_index_path_for(lang))
+     if not src.exists():
+-        raise RuntimeError(f"pages-repo/index.html 을 찾을 수 없습니다: {src}")
++        raise RuntimeError(f"언어별 index.html 을 찾을 수 없습니다({lang}): {src}")
+     birth = json.loads(order["birth_json"]) if isinstance(order["birth_json"], str) else order["birth_json"]
+     full = None
+     fields = None
+@@ -1170,6 +1190,10 @@
+             page.goto(src.as_uri(), wait_until="domcontentloaded")
+             full = _extract_newyear_full(page, birth)
+             chk = _require_newyear_check(full)          # 기대와 다르면 RuntimeError로 중단(보내지 않음)
++            if lang in ("ja", "en"):
++                leak = re.findall(r"[가-힣]", full.get("html") or "")
++                if leak:
++                    raise RuntimeError("해외 신년 화면(%s)에 한국어 글자 %d자가 남아 있어 멈춥니다" % (lang, len(leak)))
+             # 구 API 호환 — 같은 화면에서 예전 구조화 필드도 함께 읽어 둔다(화면 표시는 새 html·css 사용).
+             try:
+                 fields = page.evaluate(EXTRACT_NEWYEAR_FIELDS_JS)
+--- /tmp/alerts_live_orig.py	2026-12-27 13:20:24.600024398 +0900
++++ out/checkout/alerts.py	2026-12-27 13:15:47.752014279 +0900
+@@ -33,6 +33,7 @@
+     "refund_sla_exceeded": "1시간 초과 · 생성 실패",
+     "delivery_delay_1h": "1시간 초과 · 전달 지연",
+     "high_tier_autosend_hold": "고가 상품 자동 발송 잠금(pending_review)",
++    "city_unrecognized_hold": "도시 확인 필요(자동 생성 보류 · 수동 확인)",
+     "auto_refund_failed": "자동 환불 실패",
+     "auto_refunded": "자동 환불 완료",
+     "pdf_layout_warning": "PDF 여백 경고",

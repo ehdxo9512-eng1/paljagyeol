@@ -1,0 +1,53 @@
+{
+ "ja_osaka_2330": {
+  "ok": true,
+  "ko": 0,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "len": 31257,
+  "city": "Osaka",
+  "lang": "ja"
+ },
+ "en_washington_0030": {
+  "ok": true,
+  "ko": 0,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "len": 42177,
+  "city": "Washington, D.C.",
+  "lang": "en"
+ },
+ "ja_atlantis_hold": {
+  "ok": false,
+  "error": "Page.evaluate: Error: 고른 도시를 화면에서 찾지 못했어요: Atlantis",
+  "city": "Atlantis",
+  "lang": "ja"
+ },
+ "ko_no_lang_legacy": {
+  "ok": true,
+  "ko": 6200,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "len": 30732,
+  "city": "서울",
+  "lang": "ko"
+ }
+}

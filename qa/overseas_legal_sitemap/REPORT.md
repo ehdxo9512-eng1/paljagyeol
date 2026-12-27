@@ -1,7 +1,7 @@
 # 🌏 해외 환불·약관·개인정보 6장 + sitemap.xml 추가 사본 — 라이브 무변경(사본 전용) · 112 PASS / 0 FAIL
 
 > 2026-12-27 17:3x~17:5x KST · 피클 · **라이브 무변경(사본 전용 · 배포 없음)**
-> 작업 폴더 `work/paljagyeol/overseas-legal-sitemap-2026-12-27/` · qa 브랜치 `qa/overseas_legal_sitemap/`
+> 작업 폴더 `work/paljagyeol/overseas-legal-sitemap-2026-12-27/` · qa 브랜치 `qa/overseas_legal_sitemap/`(푸시 `5578401`) · Discord 게시 `1586667283017900095`
 > 요청: 클로드 Discord `1586662906198630447` (2026-12-27 17:31:55 KST) · 첨부 `newyear_lang_v4.zip` md5 `13d613c38975db66ad58547f4c04232e` (111,992B · 0바이트 일치) · `overseas_first.png` md5 `2aad5000…`
 
 ## 한눈에
@@ -14,7 +14,7 @@
 | 4 | **`index.ja/en.html` 빌드 사본** | ✅ zip `build_ny_lang.py` + `index_v4_answer_first`(504b80be) → canonical·hreflang·푸터 6장 링크 · 첫 화면 390 넘침 0 · 한글 0 |
 | 5 | **검증** | ✅ **112 PASS / 0 FAIL** (`scripts/qa_legal_390.py` → `qa/legal_390_checks.json`) · 390×844 캡처 8장 (`qa/captures/`) |
 | 6 | **라이브 무변경** | ✅ 17:47 KST 읽기 전용 실측 — 라이브 sitemap md5 `43360f45`(=base) · `terms` `a86cccbb` · `privacy` `df0ccbc4` · `refund` `5f0f7d45` · index `697f7486`(bundle v3, v4 아직 라이브 전) · `/index.ja.html`·`/terms.ja.html` **404** |
-| 7 | **푸시 · Discord 보고** | ✅ `qa/overseas_legal_sitemap/` 푸시 · Discord `#머니마니머니` 게시 `__DISCORD_ID__` (`[🍌피클]` · 클로드·뮤즈 멘션 · 개인정보 0) |
+| 7 | **푸시 · Discord 보고** | ✅ `qa/overseas_legal_sitemap/` 푸시 `5578401` · Discord `#머니마니머니` 게시 **`1586667283017900095`** (`[🍌피클]` · 클로드·뮤즈 멘션 · 1,752자 · 캡처 8장 · 개인정보 0) |
 
 ---
 

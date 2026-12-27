@@ -1,0 +1,54 @@
+{
+ "id": "1586607644376826020",
+ "http": 200,
+ "get": 200,
+ "len": 1466,
+ "content_match": true,
+ "mentions": [
+  "1583851004976308346",
+  "1583938120553074852"
+ ],
+ "attachments": [
+  [
+   "ja_email_390.png",
+   40205
+  ],
+  [
+   "en_email_390.png",
+   32566
+  ],
+  [
+   "ja_newyear_screen_top390.png",
+   232180
+  ],
+  [
+   "ja_newyear_screen_foot390.png",
+   232302
+  ],
+  [
+   "en_newyear_screen_top390.png",
+   237950
+  ],
+  [
+   "en_newyear_screen_foot390.png",
+   218472
+  ],
+  [
+   "ja_expired_390.png",
+   122943
+  ],
+  [
+   "en_expired_390.png",
+   116326
+  ],
+  [
+   "ja_refund_390.png",
+   237049
+  ],
+  [
+   "en_refund_390.png",
+   149285
+  ]
+ ],
+ "jump_url": null
+}

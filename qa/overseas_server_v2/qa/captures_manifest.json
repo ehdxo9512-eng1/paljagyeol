@@ -1,0 +1,110 @@
+{
+ "ja_email": {
+  "png": "qa/captures/ja_email_390.png",
+  "md5": "a36730fcede90303489cf2f7c3073ada",
+  "bytes": 40205,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "ja_newyear_screen": {
+  "png": "qa/captures/ja_newyear_screen_390.png",
+  "md5": "c4e46ceddaa701cafe3957f14edede5a",
+  "bytes": 3823504,
+  "page_w": 390,
+  "page_h": 24334,
+  "h_overflow": false,
+  "failed_requests": [],
+  "top": "qa/captures/ja_newyear_screen_top390.png",
+  "foot": "qa/captures/ja_newyear_screen_foot390.png",
+  "scr_f_elem": "qa/captures/ja_newyear_screen_scr_f.png",
+  "scr_f_text": {
+   "html": "この画面は、届いたリンクから30日間、何度でも読めます。",
+   "text": "この画面は、届いたリンクから30日間、何度でも読めます。",
+   "h": 20,
+   "br": 0
+  }
+ },
+ "ja_expired": {
+  "png": "qa/captures/ja_expired_390.png",
+  "md5": "f83d9717ff7365dec95c47426c04086c",
+  "bytes": 122943,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "ja_404": {
+  "png": "qa/captures/ja_404_390.png",
+  "md5": "514b29c60e20d298bd435a96bb9d897e",
+  "bytes": 112303,
+  "page_w": 390,
+  "page_h": 892,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "ja_refund": {
+  "png": "qa/captures/ja_refund_390.png",
+  "md5": "4f3155274dcd017af48f346c81f2fead",
+  "bytes": 237049,
+  "page_w": 390,
+  "page_h": 2130,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "en_email": {
+  "png": "qa/captures/en_email_390.png",
+  "md5": "0bc11f56796ecd4730d3ce48b1ea297b",
+  "bytes": 32566,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "en_newyear_screen": {
+  "png": "qa/captures/en_newyear_screen_390.png",
+  "md5": "bf1afaa5c59c28397af35f5c7c8f5f25",
+  "bytes": 3174244,
+  "page_w": 390,
+  "page_h": 24746,
+  "h_overflow": false,
+  "failed_requests": [],
+  "top": "qa/captures/en_newyear_screen_top390.png",
+  "foot": "qa/captures/en_newyear_screen_foot390.png",
+  "scr_f_elem": "qa/captures/en_newyear_screen_scr_f.png",
+  "scr_f_text": {
+   "html": "You can come back to this page with your link for 30 days.",
+   "text": "You can come back to this page with your link for 30 days.",
+   "h": 20,
+   "br": 0
+  }
+ },
+ "en_expired": {
+  "png": "qa/captures/en_expired_390.png",
+  "md5": "0074ade8bf23c5c05d7b8bb1fcc8655a",
+  "bytes": 116326,
+  "page_w": 390,
+  "page_h": 844,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "en_404": {
+  "png": "qa/captures/en_404_390.png",
+  "md5": "df6e4b44fa7254af9222e68b338ebaa9",
+  "bytes": 112852,
+  "page_w": 390,
+  "page_h": 892,
+  "h_overflow": false,
+  "failed_requests": []
+ },
+ "en_refund": {
+  "png": "qa/captures/en_refund_390.png",
+  "md5": "5b1a0c2cd02e38d59f06cae96e57608f",
+  "bytes": 149285,
+  "page_w": 390,
+  "page_h": 2041,
+  "h_overflow": false,
+  "failed_requests": []
+ }
+}

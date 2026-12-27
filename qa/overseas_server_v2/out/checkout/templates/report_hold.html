@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#05070f">
+<title>팔자결 · 한 권씩 확인 중</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  body { margin:0; background:radial-gradient(120% 80% at 80% 0%,#1b2654 0%,#0b1026 55%,#070a18 100%); min-height:100vh; color:#f3ead7; font:16px/1.75 "Pretendard Variable",Pretendard,"Noto Sans CJK KR","Noto Sans KR",sans-serif; word-break:keep-all; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:520px; margin:0 auto; padding:44px 18px 56px; text-align:center; }
+  .brand { font-family:"Noto Serif KR","Noto Serif CJK KR",serif; font-weight:800; font-size:24px; color:#e7c680; letter-spacing:.04em; margin-bottom:24px; }
+  h1 { font-family:"Noto Serif KR","Noto Serif CJK KR",serif; font-size:22px; margin:0 0 12px; line-height:1.45; color:#fff; }
+  .notice { display:block; margin:0 auto 18px; padding:16px 14px; border:1px solid rgba(231,198,128,.34); border-radius:14px; background:rgba(231,198,128,.08); color:#f7e7c6; font-size:15px; line-height:1.7; font-weight:600; text-align:left; }
+  p { color:#a9b4d6; font-size:14px; margin:0 0 12px; }
+  .meta { margin-top:20px; padding-top:14px; border-top:1px dashed rgba(169,180,214,.22); font-size:12.5px; color:#8d97b8; line-height:1.7; }
+  a.mail { color:#f4d58a; text-decoration:underline; text-underline-offset:2px; }
+  a.btn { display:inline-block; margin-top:16px; padding:13px 22px; border-radius:12px; background:linear-gradient(135deg,#e7c680,#f4d58a); color:#1a1408; font-weight:800; text-decoration:none; font-size:15px; }
+  .foot { margin-top:24px; font-size:11.5px; color:#6f655f; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">팔자결</div>
+  <h1>지금 한 권씩 확인 중입니다</h1>
+  <div class="notice">{{ notice }}</div>
+  <p>확인이 끝나면 적어 주신 이메일로 보내 드려요. 보내기 전에는 전액 환불하실 수 있어요.</p>
+  <p>문의: <a class="mail" href="mailto:{{ contact_email|default('ehdxo9518@gmail.com') }}">{{ contact_email|default('ehdxo9518@gmail.com') }}</a></p>
+  <div class="meta">
+    주문 상품: {{ order.productName }}<br>
+    결제 금액: {{ '{:,}'.format(order.amount) }}원<br>
+    주문번호: <span style="word-break:break-all">{{ order.orderId }}</span>
+  </div>
+  <a class="btn" href="https://paljagyeol.com/">첫 화면으로 가기</a>
+  <div class="foot">팔자결 · 대표 인형준 · 사업자등록번호 244-05-03811<br>통신판매업 신고번호 제2026-용인기흥-02112호</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+ "changed_vs_v1": {
+  "app.py": {
+   "status": "changed",
+   "v1": "46c10203659224f8c583ffa2ff0d8f96",
+   "v2": "1cc91984a18f92512b5b16529f269444",
+   "bytes": 85038
+  },
+  "delivery.py": {
+   "status": "changed",
+   "v1": "e2bef0ba3ae7c1e1e363657f6b2fb21b",
+   "v2": "09fa0cd13438a28003646c67afab02a4",
+   "bytes": 15066
+  },
+  "mail_i18n.py": {
+   "status": "changed",
+   "v1": "a9695361296ca7f6fd59436f47b55f3e",
+   "v2": "7743bccba11f1ea380835b47baab048f",
+   "bytes": 8067
+  },
+  "templates/newyear_screen.html": {
+   "status": "changed",
+   "v1": "6f8e84149b9be47327f2d403e702273d",
+   "v2": "8a557439abae73b590c669d4efd05c75",
+   "bytes": 2317
+  },
+  "templates/refund.html": {
+   "status": "new",
+   "v1": null,
+   "v2": "b59b5f924a455bfa171024f98323c147",
+   "bytes": 6288
+  },
+  "templates/report_404.html": {
+   "status": "changed",
+   "v1": "9f0e6bae20d391529a5173a8e01b47cd",
+   "v2": "5a297578f4a6f5a632f3f89154b9f605",
+   "bytes": 2307
+  },
+  "templates/report_expired.html": {
+   "status": "changed",
+   "v1": "a49e925f000c16bf99dad235d31d93e9",
+   "v2": "44444e8a0377262c7f37b59ab2428ab4",
+   "bytes": 3695
+  },
+  "templates/screen.html": {
+   "status": "changed",
+   "v1": "54c794dd2357d208e87cbefd2d49faf0",
+   "v2": "e5898ff25ee275a1be5bfbefbb6ac313",
+   "bytes": 34925
+  }
+ },
+ "removed": [],
+ "site": {
+  "refund.en.html": {
+   "md5": "dc82740029ef1082c111a3773a016587",
+   "bytes": 3331
+  },
+  "refund.html": {
+   "md5": "5f0f7d4505448c41ac5f59ac9dc3957b",
+   "bytes": 4048
+  },
+  "refund.ja.html": {
+   "md5": "088d9ee593b80adb9d6d951cfcdef4fb",
+   "bytes": 3849
+  }
+ }
+}

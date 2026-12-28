@@ -1,0 +1,2898 @@
+{
+ "started_at": "2026-12-28T12:26:51",
+ "hashes": {
+  "/opt/paljagyeol/topic_maker_v2.html": "048fff397aa63f2fabd314b1431ab90e",
+  "/opt/paljagyeol/pages-repo/index.html": "37b1aaa16c451a0287f0a4168a343760",
+  "/opt/paljagyeol/checkout-server/checkout/pdfgen.py": "9b2fa0016e15a0e696c9cd501d424cf9",
+  "/opt/paljagyeol/checkout-server/checkout/latpeed.py": "2cb644359f4c58106505b9d7603610c6",
+  "/opt/paljagyeol/checkout-server/checkout/app.py": "4c640a052299fb855eaedc8714a1160f",
+  "/opt/paljagyeol/checkout-server/checkout/delivery.py": "36f8ffca738acaf914d14b1934bbc053"
+ },
+ "cases": [
+  {
+   "key": "newyear_2990",
+   "product": "newyear_990",
+   "topic": "newyear",
+   "price": 2990,
+   "deliverable": "screen",
+   "status": null,
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": null,
+    "babyStatus": null
+   },
+   "status_label": null,
+   "questions": [],
+   "screen": {
+    "type": "newyear",
+    "layout": null,
+    "hold": null,
+    "title": "2027 신년운세",
+    "pages": null,
+    "heads": null,
+    "page_text_lens": null,
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "newyear_html_len": 31203,
+    "json_bytes": 74247
+   },
+   "html_bytes": 62856,
+   "shot": {
+    "w": 362,
+    "h": 20225,
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 9.1
+  },
+  {
+   "key": "love_990",
+   "product": "topic_990",
+   "topic": "love",
+   "price": 990,
+   "deliverable": "screen",
+   "status": "지금은 혼자예요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": "지금은 혼자예요",
+    "babyStatus": null
+   },
+   "status_label": "지금은 혼자예요",
+   "questions": [],
+   "screen": {
+    "type": "topic",
+    "layout": "v18",
+    "hold": false,
+    "title": "연애·결혼 · 핵심 한 장",
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 이어 가되 살필 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "이어지는 이야기"
+    ],
+    "page_text_lens": [
+     132795,
+     1514,
+     1704,
+     433,
+     1835,
+     2498,
+     1646,
+     2482
+    ],
+    "check": null,
+    "newyear_html_len": null,
+    "json_bytes": 164239
+   },
+   "html_bytes": 190217,
+   "shot": {
+    "pages": 8,
+    "info": [
+     {
+      "i": 1,
+      "w": 390,
+      "h": 693,
+      "text_len": 56,
+      "scroll_over": false
+     },
+     {
+      "i": 2,
+      "w": 390,
+      "h": 693,
+      "text_len": 494,
+      "scroll_over": false
+     },
+     {
+      "i": 3,
+      "w": 390,
+      "h": 693,
+      "text_len": 582,
+      "scroll_over": false
+     },
+     {
+      "i": 4,
+      "w": 390,
+      "h": 693,
+      "text_len": 89,
+      "scroll_over": false
+     },
+     {
+      "i": 5,
+      "w": 390,
+      "h": 693,
+      "text_len": 476,
+      "scroll_over": false
+     },
+     {
+      "i": 6,
+      "w": 390,
+      "h": 693,
+      "text_len": 696,
+      "scroll_over": false
+     },
+     {
+      "i": 7,
+      "w": 390,
+      "h": 693,
+      "text_len": 524,
+      "scroll_over": false
+     },
+     {
+      "i": 8,
+      "w": 390,
+      "h": 693,
+      "text_len": 260,
+      "scroll_over": false
+     }
+    ],
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 13.5
+  },
+  {
+   "key": "love_9900",
+   "product": "topic_9900",
+   "topic": "love",
+   "price": 9900,
+   "deliverable": "pdf",
+   "status": "지금은 혼자예요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": "지금은 혼자예요",
+    "babyStatus": null
+   },
+   "status_label": "지금은 혼자예요",
+   "questions": [
+    "새 인연이 밝아지는 달이 궁금해요"
+   ],
+   "pdf": {
+    "pages": 33,
+    "expected_pages": 33,
+    "dom_pages": 33,
+    "bytes": 2123244,
+    "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+    "ms": 11279,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 37쪽 해 보기: 위·아래 여백 4.0/4.0 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px"
+    ],
+    "phone_flattened_pages": [
+     6,
+     8,
+     12
+    ],
+    "phone_flatten_error": null,
+    "trimmed": {
+     "pages": 33,
+     "kept": [],
+     "removed": [
+      "모자란 기운이 만드는 빈틈",
+      "배우자 자리의 합과 충",
+      "내가 가진 매력의 별",
+      "지금 지나는 십 년",
+      "흔들리기 쉬운 때",
+      "그때 조심할 장면"
+     ],
+     "toc": [
+      {
+       "g": 1,
+       "title": "내 사주 한 판",
+       "pno": 3,
+       "pnoEnd": 3
+      },
+      {
+       "g": 1,
+       "title": "사랑할 때의 나",
+       "pno": 4,
+       "pnoEnd": 4
+      },
+      {
+       "g": 1,
+       "title": "내 배우자 자리",
+       "pno": 5,
+       "pnoEnd": 5
+      },
+      {
+       "g": 2,
+       "title": "내 인연의 분위기",
+       "pno": 6,
+       "pnoEnd": 6
+      },
+      {
+       "g": 2,
+       "title": "인연의 별",
+       "pno": 7,
+       "pnoEnd": 7
+      },
+      {
+       "g": 2,
+       "title": "인연이 있는 곳",
+       "pno": 8,
+       "pnoEnd": 8
+      },
+      {
+       "g": 2,
+       "title": "방위 지도",
+       "pno": 9,
+       "pnoEnd": 9
+      },
+      {
+       "g": 2,
+       "title": "이날 약속 잡아요",
+       "pno": 10,
+       "pnoEnd": 10
+      },
+      {
+       "g": 3,
+       "title": "열두 달 사랑의 흐름",
+       "pno": 11,
+       "pnoEnd": 11
+      },
+      {
+       "g": 3,
+       "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+       "pno": 12,
+       "pnoEnd": 12
+      },
+      {
+       "g": 3,
+       "title": "달마다 할 일",
+       "pno": 13,
+       "pnoEnd": 24
+      },
+      {
+       "g": 3,
+       "title": "다섯 해 사랑의 흐름",
+       "pno": 25,
+       "pnoEnd": 27
+      },
+      {
+       "g": 3,
+       "title": "연애에서 되풀이되는 일",
+       "pno": 28,
+       "pnoEnd": 28
+      },
+      {
+       "g": 3,
+       "title": "2027년의 연애",
+       "pno": 29,
+       "pnoEnd": 29
+      },
+      {
+       "g": 3,
+       "title": "되는 인연과 안 되는 인연",
+       "pno": 30,
+       "pnoEnd": 30
+      },
+      {
+       "g": 4,
+       "title": "새 인연이 밝아지는 달이 궁금해요",
+       "pno": 31,
+       "pnoEnd": 31
+      },
+      {
+       "g": 4,
+       "title": "용어 풀이",
+       "pno": 32,
+       "pnoEnd": 32
+      }
+     ],
+     "deepKept": 7,
+     "monthKept": 12,
+     "yearKept": 2,
+     "ansKept": 1,
+     "baseKept": 11,
+     "over": []
+    },
+    "deep_guard": {
+     "guard": {
+      "topic": "love",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 1,
+      "ansDom": 1,
+      "baseDom": 13,
+      "daysDom": 1,
+      "total": 39
+     },
+     "trim": {
+      "pages": 33,
+      "deepKept": 7,
+      "monthKept": 12,
+      "yearKept": 2,
+      "ansKept": 1,
+      "daysKept": 1,
+      "baseKept": 11,
+      "removed": [
+       "모자란 기운이 만드는 빈틈",
+       "배우자 자리의 합과 충",
+       "내가 가진 매력의 별",
+       "지금 지나는 십 년",
+       "흔들리기 쉬운 때",
+       "그때 조심할 장면"
+      ],
+      "toc": [
+       {
+        "g": 1,
+        "title": "내 사주 한 판",
+        "pno": 3,
+        "pnoEnd": 3
+       },
+       {
+        "g": 1,
+        "title": "사랑할 때의 나",
+        "pno": 4,
+        "pnoEnd": 4
+       },
+       {
+        "g": 1,
+        "title": "내 배우자 자리",
+        "pno": 5,
+        "pnoEnd": 5
+       },
+       {
+        "g": 2,
+        "title": "내 인연의 분위기",
+        "pno": 6,
+        "pnoEnd": 6
+       },
+       {
+        "g": 2,
+        "title": "인연의 별",
+        "pno": 7,
+        "pnoEnd": 7
+       },
+       {
+        "g": 2,
+        "title": "인연이 있는 곳",
+        "pno": 8,
+        "pnoEnd": 8
+       },
+       {
+        "g": 2,
+        "title": "방위 지도",
+        "pno": 9,
+        "pnoEnd": 9
+       },
+       {
+        "g": 2,
+        "title": "이날 약속 잡아요",
+        "pno": 10,
+        "pnoEnd": 10
+       },
+       {
+        "g": 3,
+        "title": "열두 달 사랑의 흐름",
+        "pno": 11,
+        "pnoEnd": 11
+       },
+       {
+        "g": 3,
+        "title": "열두 달 사랑의 흐름 · 쉬어 갈 달",
+        "pno": 12,
+        "pnoEnd": 12
+       },
+       {
+        "g": 3,
+        "title": "달마다 할 일",
+        "pno": 13,
+        "pnoEnd": 24
+       },
+       {
+        "g": 3,
+        "title": "다섯 해 사랑의 흐름",
+        "pno": 25,
+        "pnoEnd": 27
+       },
+       {
+        "g": 3,
+        "title": "연애에서 되풀이되는 일",
+        "pno": 28,
+        "pnoEnd": 28
+       },
+       {
+        "g": 3,
+        "title": "2027년의 연애",
+        "pno": 29,
+        "pnoEnd": 29
+       },
+       {
+        "g": 3,
+        "title": "되는 인연과 안 되는 인연",
+        "pno": 30,
+        "pnoEnd": 30
+       },
+       {
+        "g": 4,
+        "title": "새 인연이 밝아지는 달이 궁금해요",
+        "pno": 31,
+        "pnoEnd": 31
+       },
+       {
+        "g": 4,
+        "title": "용어 풀이",
+        "pno": 32,
+        "pnoEnd": 32
+       }
+      ]
+     },
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2,
+        2.5,
+        3,
+        4.5,
+        2,
+        2,
+        3,
+        2.5,
+        3,
+        3,
+        3,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2.5,
+        3,
+        3,
+        3,
+        2
+       ],
+       "why": "2028년부터 2030년까지는 움직임이 비슷해요"
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/love_9900.pdf",
+   "elapsed_s": 12.4
+  },
+  {
+   "key": "love_19800",
+   "product": "topic_19800",
+   "topic": "love",
+   "price": 19800,
+   "deliverable": "pdf",
+   "status": "지금은 혼자예요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": "지금은 혼자예요",
+    "babyStatus": null
+   },
+   "status_label": "지금은 혼자예요",
+   "questions": [
+    "끝난 인연, 이어 갈지 고민돼요",
+    "썸인데 연락이 줄었어요",
+    "새 인연이 밝아지는 달이 궁금해요"
+   ],
+   "pdf": {
+    "pages": 41,
+    "expected_pages": 41,
+    "dom_pages": 41,
+    "bytes": 2677206,
+    "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+    "ms": 12364,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN(8~11px 통과): 37쪽 1번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 2번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 3번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 4번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 5번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px | 38쪽 1번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 2번 카드: 위·아래 여백 10.0/10.0 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 37쪽 1번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 2번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 3번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 4번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 5번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px | 38쪽 1번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 2번 카드: 위·아래 여백 10.0/10.0 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 37쪽 1번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 2번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 3번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 4번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 5번 카드: 위·아래 여백 10.1/10.1 < 11px | 37쪽 피하기: 위·아래 여백 4.0/4.0 < 11px | 38쪽 1번 카드: 위·아래 여백 10.0/10.0 < 11px | 38쪽 2번 카드: 위·아래 여백 10.0/10.0 < 11px"
+    ],
+    "phone_flattened_pages": [
+     6,
+     8,
+     12,
+     34,
+     35
+    ],
+    "phone_flatten_error": null,
+    "trimmed": null,
+    "deep_guard": {
+     "guard": {
+      "topic": "love",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 3,
+      "ansDom": 3,
+      "baseDom": 13,
+      "daysDom": 1,
+      "total": 41
+     },
+     "trim": null,
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2,
+        2.5,
+        3,
+        4.5,
+        2,
+        2,
+        3,
+        2.5,
+        3,
+        3,
+        3,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2.5,
+        3,
+        3,
+        3,
+        2
+       ],
+       "why": "2028년부터 2030년까지는 움직임이 비슷해요"
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/love_19800.pdf",
+   "elapsed_s": 13.8
+  },
+  {
+   "key": "wealth_990",
+   "product": "topic_990",
+   "topic": "wealth",
+   "price": 990,
+   "deliverable": "screen",
+   "status": "직장에서 월급 받아요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "직장에서 월급 받아요",
+    "babyStatus": null
+   },
+   "status_label": "직장에서 월급 받아요",
+   "questions": [],
+   "screen": {
+    "type": "topic",
+    "layout": "v18",
+    "hold": false,
+    "title": "재물·돈길 · 핵심 한 장",
+    "pages": 8,
+    "heads": [
+     "",
+     "내 재물 사주 한 판",
+     "돈의 별",
+     "열두 달 돈의 흐름",
+     "등불 아래 한 해의 살림",
+     "2027년 1월 · 힘이 붙는 달",
+     "돈이 새는 이유",
+     "이어지는 이야기"
+    ],
+    "page_text_lens": [
+     89622,
+     1463,
+     1498,
+     8229,
+     198359,
+     1774,
+     1447,
+     2485
+    ],
+    "check": null,
+    "newyear_html_len": null,
+    "json_bytes": 330947
+   },
+   "html_bytes": 356391,
+   "shot": {
+    "pages": 8,
+    "info": [
+     {
+      "i": 1,
+      "w": 390,
+      "h": 693,
+      "text_len": 86,
+      "scroll_over": false
+     },
+     {
+      "i": 2,
+      "w": 390,
+      "h": 693,
+      "text_len": 524,
+      "scroll_over": false
+     },
+     {
+      "i": 3,
+      "w": 390,
+      "h": 693,
+      "text_len": 530,
+      "scroll_over": false
+     },
+     {
+      "i": 4,
+      "w": 390,
+      "h": 693,
+      "text_len": 382,
+      "scroll_over": false
+     },
+     {
+      "i": 5,
+      "w": 390,
+      "h": 693,
+      "text_len": 176,
+      "scroll_over": false
+     },
+     {
+      "i": 6,
+      "w": 390,
+      "h": 693,
+      "text_len": 461,
+      "scroll_over": false
+     },
+     {
+      "i": 7,
+      "w": 390,
+      "h": 693,
+      "text_len": 427,
+      "scroll_over": false
+     },
+     {
+      "i": 8,
+      "w": 390,
+      "h": 693,
+      "text_len": 263,
+      "scroll_over": false
+     }
+    ],
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 22.2
+  },
+  {
+   "key": "wealth_9900",
+   "product": "topic_9900",
+   "topic": "wealth",
+   "price": 9900,
+   "deliverable": "pdf",
+   "status": "직장에서 월급 받아요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "직장에서 월급 받아요",
+    "babyStatus": null
+   },
+   "status_label": "직장에서 월급 받아요",
+   "questions": [
+    "모으기 좋은 때가 궁금해요"
+   ],
+   "pdf": {
+    "pages": 38,
+    "expected_pages": 38,
+    "dom_pages": 38,
+    "bytes": 2282435,
+    "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+    "ms": 19696,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px"
+    ],
+    "phone_flattened_pages": [
+     11,
+     16
+    ],
+    "phone_flatten_error": null,
+    "trimmed": {
+     "pages": 38,
+     "kept": [],
+     "removed": [
+      "집 안의 돈, 함께 쓰는 살림",
+      "지금 지나는 십 년",
+      "흔들리기 쉬운 때"
+     ],
+     "toc": [
+      {
+       "g": 1,
+       "title": "한눈에 보는 나",
+       "pno": 3,
+       "pnoEnd": 3
+      },
+      {
+       "g": 1,
+       "title": "내 재물 사주 한 판",
+       "pno": 4,
+       "pnoEnd": 4
+      },
+      {
+       "g": 1,
+       "title": "돈 앞에서의 나",
+       "pno": 5,
+       "pnoEnd": 5
+      },
+      {
+       "g": 1,
+       "title": "돈의 별",
+       "pno": 6,
+       "pnoEnd": 6
+      },
+      {
+       "g": 1,
+       "title": "남들이 보는 내 돈 그릇",
+       "pno": 7,
+       "pnoEnd": 7
+      },
+      {
+       "g": 1,
+       "title": "돈을 감당하는 그릇",
+       "pno": 9,
+       "pnoEnd": 9
+      },
+      {
+       "g": 2,
+       "title": "돈이 들어오는 길",
+       "pno": 10,
+       "pnoEnd": 10
+      },
+      {
+       "g": 2,
+       "title": "돈이 새는 길과 막는 법",
+       "pno": 11,
+       "pnoEnd": 11
+      },
+      {
+       "g": 2,
+       "title": "돈이 새는 이유",
+       "pno": 12,
+       "pnoEnd": 12
+      },
+      {
+       "g": 2,
+       "title": "모자란 기운이 만드는 빈틈",
+       "pno": 13,
+       "pnoEnd": 13
+      },
+      {
+       "g": 2,
+       "title": "벌이 자리의 합과 충",
+       "pno": 14,
+       "pnoEnd": 14
+      },
+      {
+       "g": 3,
+       "title": "열두 달 돈의 흐름",
+       "pno": 15,
+       "pnoEnd": 15
+      },
+      {
+       "g": 3,
+       "title": "달마다 할 일",
+       "pno": 17,
+       "pnoEnd": 28
+      },
+      {
+       "g": 3,
+       "title": "다섯 해 돈의 큰 흐름",
+       "pno": 30,
+       "pnoEnd": 32
+      },
+      {
+       "g": 3,
+       "title": "2027년의 돈",
+       "pno": 33,
+       "pnoEnd": 33
+      },
+      {
+       "g": 3,
+       "title": "해마다 돌아오는 돈의 달",
+       "pno": 34,
+       "pnoEnd": 34
+      },
+      {
+       "g": 3,
+       "title": "되는 돈과 안 되는 돈",
+       "pno": 35,
+       "pnoEnd": 35
+      },
+      {
+       "g": 4,
+       "title": "모으기 좋은 때가 궁금해요",
+       "pno": 36,
+       "pnoEnd": 36
+      },
+      {
+       "g": 4,
+       "title": "용어 풀이",
+       "pno": 37,
+       "pnoEnd": 37
+      }
+     ],
+     "deepKept": 12,
+     "monthKept": 12,
+     "yearKept": 2,
+     "ansKept": 1,
+     "baseKept": 11,
+     "over": []
+    },
+    "deep_guard": {
+     "guard": {
+      "topic": "wealth",
+      "deep": 14,
+      "deepDom": 14,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 1,
+      "ansDom": 1,
+      "baseDom": 12,
+      "daysDom": 0,
+      "total": 41
+     },
+     "trim": {
+      "pages": 38,
+      "deepKept": 12,
+      "monthKept": 12,
+      "yearKept": 2,
+      "ansKept": 1,
+      "daysKept": 0,
+      "baseKept": 11,
+      "removed": [
+       "집 안의 돈, 함께 쓰는 살림",
+       "지금 지나는 십 년",
+       "흔들리기 쉬운 때"
+      ],
+      "toc": [
+       {
+        "g": 1,
+        "title": "한눈에 보는 나",
+        "pno": 3,
+        "pnoEnd": 3
+       },
+       {
+        "g": 1,
+        "title": "내 재물 사주 한 판",
+        "pno": 4,
+        "pnoEnd": 4
+       },
+       {
+        "g": 1,
+        "title": "돈 앞에서의 나",
+        "pno": 5,
+        "pnoEnd": 5
+       },
+       {
+        "g": 1,
+        "title": "돈의 별",
+        "pno": 6,
+        "pnoEnd": 6
+       },
+       {
+        "g": 1,
+        "title": "남들이 보는 내 돈 그릇",
+        "pno": 7,
+        "pnoEnd": 7
+       },
+       {
+        "g": 1,
+        "title": "돈을 감당하는 그릇",
+        "pno": 9,
+        "pnoEnd": 9
+       },
+       {
+        "g": 2,
+        "title": "돈이 들어오는 길",
+        "pno": 10,
+        "pnoEnd": 10
+       },
+       {
+        "g": 2,
+        "title": "돈이 새는 길과 막는 법",
+        "pno": 11,
+        "pnoEnd": 11
+       },
+       {
+        "g": 2,
+        "title": "돈이 새는 이유",
+        "pno": 12,
+        "pnoEnd": 12
+       },
+       {
+        "g": 2,
+        "title": "모자란 기운이 만드는 빈틈",
+        "pno": 13,
+        "pnoEnd": 13
+       },
+       {
+        "g": 2,
+        "title": "벌이 자리의 합과 충",
+        "pno": 14,
+        "pnoEnd": 14
+       },
+       {
+        "g": 3,
+        "title": "열두 달 돈의 흐름",
+        "pno": 15,
+        "pnoEnd": 15
+       },
+       {
+        "g": 3,
+        "title": "달마다 할 일",
+        "pno": 17,
+        "pnoEnd": 28
+       },
+       {
+        "g": 3,
+        "title": "다섯 해 돈의 큰 흐름",
+        "pno": 30,
+        "pnoEnd": 32
+       },
+       {
+        "g": 3,
+        "title": "2027년의 돈",
+        "pno": 33,
+        "pnoEnd": 33
+       },
+       {
+        "g": 3,
+        "title": "해마다 돌아오는 돈의 달",
+        "pno": 34,
+        "pnoEnd": 34
+       },
+       {
+        "g": 3,
+        "title": "되는 돈과 안 되는 돈",
+        "pno": 35,
+        "pnoEnd": 35
+       },
+       {
+        "g": 4,
+        "title": "모으기 좋은 때가 궁금해요",
+        "pno": 36,
+        "pnoEnd": 36
+       },
+       {
+        "g": 4,
+        "title": "용어 풀이",
+        "pno": 37,
+        "pnoEnd": 37
+       }
+      ]
+     },
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2.5,
+        3,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2,
+        3,
+        3,
+        2,
+        4.5,
+        4
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        3,
+        3,
+        2,
+        4.5,
+        4
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/wealth_9900.pdf",
+   "elapsed_s": 20.3
+  },
+  {
+   "key": "wealth_19800",
+   "product": "topic_19800",
+   "topic": "wealth",
+   "price": 19800,
+   "deliverable": "pdf",
+   "status": "직장에서 월급 받아요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "직장에서 월급 받아요",
+    "babyStatus": null
+   },
+   "status_label": "직장에서 월급 받아요",
+   "questions": [
+    "돈이 자꾸 새요",
+    "부업을 시작해도 될까요",
+    "큰 지출 앞두고 고민돼요"
+   ],
+   "pdf": {
+    "pages": 43,
+    "expected_pages": 43,
+    "dom_pages": 43,
+    "bytes": 2621703,
+    "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+    "ms": 19757,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px",
+     "CARDGEN_WARN: 4쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 5쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 6쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 7쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 9쪽: 한마디 위·아래 여백 9.7/9.7 < 14px | 10쪽: 한마디 위·아래 여백 9.7/9.7 < 14px"
+    ],
+    "phone_flattened_pages": [
+     11,
+     17,
+     36
+    ],
+    "phone_flatten_error": null,
+    "trimmed": null,
+    "deep_guard": {
+     "guard": {
+      "topic": "wealth",
+      "deep": 14,
+      "deepDom": 14,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 3,
+      "ansDom": 3,
+      "baseDom": 12,
+      "daysDom": 0,
+      "total": 43
+     },
+     "trim": null,
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2.5,
+        3,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2,
+        3,
+        3,
+        2,
+        4.5,
+        4
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        3,
+        3,
+        2,
+        4.5,
+        4
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/wealth_19800.pdf",
+   "elapsed_s": 20.5
+  },
+  {
+   "key": "work_990",
+   "product": "topic_990",
+   "topic": "work",
+   "price": 990,
+   "deliverable": "screen",
+   "status": "시험을 준비하고 있어요",
+   "persona": "C",
+   "parsed_input": {
+    "name": "김하람",
+    "city": "대전",
+    "gender": "female",
+    "time": "14:40",
+    "unknownTime": false,
+    "statusLabel": "시험을 준비하고 있어요",
+    "babyStatus": null
+   },
+   "status_label": "시험을 준비하고 있어요",
+   "questions": [],
+   "screen": {
+    "type": "topic",
+    "layout": "v18",
+    "hold": false,
+    "title": "일·이직 · 핵심 한 장",
+    "pages": 8,
+    "heads": [
+     "",
+     "내 일 사주 한 판",
+     "타고난 일터 자리",
+     "내가 빛나는 자리",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 지원하고 제안하기 좋아요",
+     "자꾸 걸려 넘어지는 곳",
+     "이어지는 이야기"
+    ],
+    "page_text_lens": [
+     133781,
+     1479,
+     1644,
+     631,
+     1797,
+     2502,
+     1540,
+     2478
+    ],
+    "check": null,
+    "newyear_html_len": null,
+    "json_bytes": 165660
+   },
+   "html_bytes": 191589,
+   "shot": {
+    "pages": 8,
+    "info": [
+     {
+      "i": 1,
+      "w": 390,
+      "h": 693,
+      "text_len": 54,
+      "scroll_over": false
+     },
+     {
+      "i": 2,
+      "w": 390,
+      "h": 693,
+      "text_len": 506,
+      "scroll_over": false
+     },
+     {
+      "i": 3,
+      "w": 390,
+      "h": 693,
+      "text_len": 522,
+      "scroll_over": false
+     },
+     {
+      "i": 4,
+      "w": 390,
+      "h": 693,
+      "text_len": 156,
+      "scroll_over": false
+     },
+     {
+      "i": 5,
+      "w": 390,
+      "h": 693,
+      "text_len": 438,
+      "scroll_over": false
+     },
+     {
+      "i": 6,
+      "w": 390,
+      "h": 693,
+      "text_len": 700,
+      "scroll_over": false
+     },
+     {
+      "i": 7,
+      "w": 390,
+      "h": 693,
+      "text_len": 445,
+      "scroll_over": false
+     },
+     {
+      "i": 8,
+      "w": 390,
+      "h": 693,
+      "text_len": 256,
+      "scroll_over": false
+     }
+    ],
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 12.1
+  },
+  {
+   "key": "work_9900",
+   "product": "topic_9900",
+   "topic": "work",
+   "price": 9900,
+   "deliverable": "pdf",
+   "status": "시험을 준비하고 있어요",
+   "persona": "C",
+   "parsed_input": {
+    "name": "김하람",
+    "city": "대전",
+    "gender": "female",
+    "time": "14:40",
+    "unknownTime": false,
+    "statusLabel": "시험을 준비하고 있어요",
+    "babyStatus": null
+   },
+   "status_label": "시험을 준비하고 있어요",
+   "questions": [
+    "자격 준비는 언제 시작할까"
+   ],
+   "pdf": {
+    "pages": 31,
+    "expected_pages": 31,
+    "dom_pages": 31,
+    "bytes": 1716674,
+    "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+    "ms": 10169,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [],
+    "phone_flattened_pages": [
+     1,
+     6,
+     31
+    ],
+    "phone_flatten_error": null,
+    "trimmed": {
+     "pages": 31,
+     "kept": [],
+     "removed": [
+      "조직과 윗사람",
+      "성과를 드러내는 힘",
+      "지금 지나는 십 년",
+      "처음 만나는 자리의 나",
+      "열두 달 일의 흐름",
+      "열두 달 일의 흐름 · 쉬어 갈 달",
+      "일이 흔들리기 쉬운 때",
+      "그때 조심할 장면"
+     ],
+     "toc": [
+      {
+       "g": 1,
+       "title": "내 일 사주 한 판",
+       "pno": 3,
+       "pnoEnd": 3
+      },
+      {
+       "g": 1,
+       "title": "일할 때의 나",
+       "pno": 4,
+       "pnoEnd": 4
+      },
+      {
+       "g": 1,
+       "title": "타고난 일터 자리",
+       "pno": 5,
+       "pnoEnd": 5
+      },
+      {
+       "g": 2,
+       "title": "내가 빛나는 자리",
+       "pno": 6,
+       "pnoEnd": 6
+      },
+      {
+       "g": 2,
+       "title": "방위 지도",
+       "pno": 7,
+       "pnoEnd": 7
+      },
+      {
+       "g": 2,
+       "title": "이날 지원하고 제안하기 좋아요",
+       "pno": 8,
+       "pnoEnd": 8
+      },
+      {
+       "g": 3,
+       "title": "일에서 쓰는 내 무기",
+       "pno": 9,
+       "pnoEnd": 9
+      },
+      {
+       "g": 3,
+       "title": "자꾸 걸려 넘어지는 곳",
+       "pno": 10,
+       "pnoEnd": 10
+      },
+      {
+       "g": 3,
+       "title": "옮길까, 머물까",
+       "pno": 11,
+       "pnoEnd": 11
+      },
+      {
+       "g": 4,
+       "title": "달마다 할 일",
+       "pno": 12,
+       "pnoEnd": 23
+      },
+      {
+       "g": 4,
+       "title": "다섯 해 일의 흐름",
+       "pno": 24,
+       "pnoEnd": 26
+      },
+      {
+       "g": 4,
+       "title": "2027년의 일",
+       "pno": 27,
+       "pnoEnd": 27
+      },
+      {
+       "g": 4,
+       "title": "맞는 일과 안 맞는 일",
+       "pno": 28,
+       "pnoEnd": 28
+      },
+      {
+       "g": 5,
+       "title": "자격 준비는 언제 시작할까",
+       "pno": 29,
+       "pnoEnd": 29
+      },
+      {
+       "g": 5,
+       "title": "용어 풀이",
+       "pno": 30,
+       "pnoEnd": 30
+      }
+     ],
+     "deepKept": 8,
+     "monthKept": 12,
+     "yearKept": 2,
+     "ansKept": 1,
+     "baseKept": 8,
+     "over": []
+    },
+    "deep_guard": {
+     "guard": {
+      "topic": "work",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 1,
+      "ansDom": 1,
+      "baseDom": 13,
+      "daysDom": 1,
+      "total": 39
+     },
+     "trim": {
+      "pages": 31,
+      "deepKept": 8,
+      "monthKept": 12,
+      "yearKept": 2,
+      "ansKept": 1,
+      "daysKept": 1,
+      "baseKept": 8,
+      "removed": [
+       "조직과 윗사람",
+       "성과를 드러내는 힘",
+       "지금 지나는 십 년",
+       "처음 만나는 자리의 나",
+       "열두 달 일의 흐름",
+       "열두 달 일의 흐름 · 쉬어 갈 달",
+       "일이 흔들리기 쉬운 때",
+       "그때 조심할 장면"
+      ],
+      "toc": [
+       {
+        "g": 1,
+        "title": "내 일 사주 한 판",
+        "pno": 3,
+        "pnoEnd": 3
+       },
+       {
+        "g": 1,
+        "title": "일할 때의 나",
+        "pno": 4,
+        "pnoEnd": 4
+       },
+       {
+        "g": 1,
+        "title": "타고난 일터 자리",
+        "pno": 5,
+        "pnoEnd": 5
+       },
+       {
+        "g": 2,
+        "title": "내가 빛나는 자리",
+        "pno": 6,
+        "pnoEnd": 6
+       },
+       {
+        "g": 2,
+        "title": "방위 지도",
+        "pno": 7,
+        "pnoEnd": 7
+       },
+       {
+        "g": 2,
+        "title": "이날 지원하고 제안하기 좋아요",
+        "pno": 8,
+        "pnoEnd": 8
+       },
+       {
+        "g": 3,
+        "title": "일에서 쓰는 내 무기",
+        "pno": 9,
+        "pnoEnd": 9
+       },
+       {
+        "g": 3,
+        "title": "자꾸 걸려 넘어지는 곳",
+        "pno": 10,
+        "pnoEnd": 10
+       },
+       {
+        "g": 3,
+        "title": "옮길까, 머물까",
+        "pno": 11,
+        "pnoEnd": 11
+       },
+       {
+        "g": 4,
+        "title": "달마다 할 일",
+        "pno": 12,
+        "pnoEnd": 23
+       },
+       {
+        "g": 4,
+        "title": "다섯 해 일의 흐름",
+        "pno": 24,
+        "pnoEnd": 26
+       },
+       {
+        "g": 4,
+        "title": "2027년의 일",
+        "pno": 27,
+        "pnoEnd": 27
+       },
+       {
+        "g": 4,
+        "title": "맞는 일과 안 맞는 일",
+        "pno": 28,
+        "pnoEnd": 28
+       },
+       {
+        "g": 5,
+        "title": "자격 준비는 언제 시작할까",
+        "pno": 29,
+        "pnoEnd": 29
+       },
+       {
+        "g": 5,
+        "title": "용어 풀이",
+        "pno": 30,
+        "pnoEnd": 30
+       }
+      ]
+     },
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2,
+        1.5,
+        4,
+        4.5,
+        3.5,
+        3.5,
+        3.5,
+        2,
+        2,
+        2,
+        2,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "why": "2027년부터 2031년까지는 움직임이 비슷해요"
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/work_9900.pdf",
+   "elapsed_s": 11.2
+  },
+  {
+   "key": "work_19800",
+   "product": "topic_19800",
+   "topic": "work",
+   "price": 19800,
+   "deliverable": "pdf",
+   "status": "시험을 준비하고 있어요",
+   "persona": "C",
+   "parsed_input": {
+    "name": "김하람",
+    "city": "대전",
+    "gender": "female",
+    "time": "14:40",
+    "unknownTime": false,
+    "statusLabel": "시험을 준비하고 있어요",
+    "babyStatus": null
+   },
+   "status_label": "시험을 준비하고 있어요",
+   "questions": [
+    "시험에 힘이 붙는 때는",
+    "저에게 맞는 일은 뭔가요",
+    "면접 앞두고 준비할 때"
+   ],
+   "pdf": {
+    "pages": 41,
+    "expected_pages": 41,
+    "dom_pages": 41,
+    "bytes": 2784447,
+    "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+    "ms": 10937,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [],
+    "phone_flattened_pages": [
+     1,
+     6,
+     9,
+     16,
+     34,
+     35,
+     41
+    ],
+    "phone_flatten_error": null,
+    "trimmed": null,
+    "deep_guard": {
+     "guard": {
+      "topic": "work",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 3,
+      "ansDom": 3,
+      "baseDom": 13,
+      "daysDom": 1,
+      "total": 41
+     },
+     "trim": null,
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        2,
+        1.5,
+        4,
+        4.5,
+        3.5,
+        3.5,
+        3.5,
+        2,
+        2,
+        2,
+        2,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "why": "2027년부터 2031년까지는 움직임이 비슷해요"
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/work_19800.pdf",
+   "elapsed_s": 12.9
+  },
+  {
+   "key": "baby_990",
+   "product": "topic_990",
+   "topic": "baby",
+   "price": 990,
+   "deliverable": "screen",
+   "status": "자연스럽게 기다리고 있어요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": null,
+    "babyStatus": "자연스럽게 기다리고 있어요"
+   },
+   "status_label": "자연스럽게 기다리고 있어요",
+   "questions": [],
+   "screen": {
+    "type": "topic",
+    "layout": "v18",
+    "hold": false,
+    "title": "임신·아기 · 핵심 한 장",
+    "pages": 8,
+    "heads": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 쉬어 가는 달",
+     "내가 지치는 이유",
+     "이어지는 이야기"
+    ],
+    "page_text_lens": [
+     129879,
+     1447,
+     1524,
+     552,
+     2577,
+     1797,
+     1584,
+     2476
+    ],
+    "check": null,
+    "newyear_html_len": null,
+    "json_bytes": 161421
+   },
+   "html_bytes": 187386,
+   "shot": {
+    "pages": 8,
+    "info": [
+     {
+      "i": 1,
+      "w": 390,
+      "h": 693,
+      "text_len": 62,
+      "scroll_over": false
+     },
+     {
+      "i": 2,
+      "w": 390,
+      "h": 693,
+      "text_len": 466,
+      "scroll_over": false
+     },
+     {
+      "i": 3,
+      "w": 390,
+      "h": 693,
+      "text_len": 459,
+      "scroll_over": false
+     },
+     {
+      "i": 4,
+      "w": 390,
+      "h": 693,
+      "text_len": 184,
+      "scroll_over": false
+     },
+     {
+      "i": 5,
+      "w": 390,
+      "h": 693,
+      "text_len": 720,
+      "scroll_over": false
+     },
+     {
+      "i": 6,
+      "w": 390,
+      "h": 693,
+      "text_len": 435,
+      "scroll_over": false
+     },
+     {
+      "i": 7,
+      "w": 390,
+      "h": 693,
+      "text_len": 460,
+      "scroll_over": false
+     },
+     {
+      "i": 8,
+      "w": 390,
+      "h": 693,
+      "text_len": 254,
+      "scroll_over": false
+     }
+    ],
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 13.4
+  },
+  {
+   "key": "baby_9900",
+   "product": "topic_9900",
+   "topic": "baby",
+   "price": 9900,
+   "deliverable": "pdf",
+   "status": "자연스럽게 기다리고 있어요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": null,
+    "babyStatus": "자연스럽게 기다리고 있어요"
+   },
+   "status_label": "자연스럽게 기다리고 있어요",
+   "questions": [
+    "아이 소식 언제 올까요"
+   ],
+   "pdf": {
+    "pages": 33,
+    "expected_pages": 33,
+    "dom_pages": 33,
+    "bytes": 2795803,
+    "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+    "ms": 11047,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px"
+    ],
+    "phone_flattened_pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     17
+    ],
+    "phone_flatten_error": null,
+    "trimmed": {
+     "pages": 33,
+     "kept": [],
+     "removed": [
+      "지금 지나는 십 년",
+      "내가 물려줄 것, 함께 배울 것",
+      "다섯 해 우리 집의 흐름",
+      "다섯 해 우리 집의 흐름 · 2027~2029년",
+      "다섯 해 우리 집의 흐름 · 2030~2031년",
+      "마음이 흔들릴 때"
+     ],
+     "toc": [
+      {
+       "g": 1,
+       "title": "부모가 되는 내 마음",
+       "pno": 3,
+       "pnoEnd": 3
+      },
+      {
+       "g": 1,
+       "title": "부모로서의 나",
+       "pno": 4,
+       "pnoEnd": 4
+      },
+      {
+       "g": 1,
+       "title": "자녀의 별로 본 마음",
+       "pno": 5,
+       "pnoEnd": 5
+      },
+      {
+       "g": 1,
+       "title": "아이와 나 사이",
+       "pno": 6,
+       "pnoEnd": 6
+      },
+      {
+       "g": 2,
+       "title": "상상으로 그린 아이 1",
+       "pno": 7,
+       "pnoEnd": 7
+      },
+      {
+       "g": 2,
+       "title": "상상으로 그린 아이 2",
+       "pno": 8,
+       "pnoEnd": 8
+      },
+      {
+       "g": 2,
+       "title": "삼신할머니의 한마디",
+       "pno": 9,
+       "pnoEnd": 9
+      },
+      {
+       "g": 2,
+       "title": "어울리는 꿈 그림",
+       "pno": 10,
+       "pnoEnd": 10
+      },
+      {
+       "g": 2,
+       "title": "배우자와 나눌 일",
+       "pno": 11,
+       "pnoEnd": 11
+      },
+      {
+       "g": 2,
+       "title": "둘이 쉬기 좋은 날",
+       "pno": 12,
+       "pnoEnd": 12
+      },
+      {
+       "g": 3,
+       "title": "내가 지치는 이유",
+       "pno": 13,
+       "pnoEnd": 13
+      },
+      {
+       "g": 3,
+       "title": "나를 채워 주는 것",
+       "pno": 14,
+       "pnoEnd": 14
+      },
+      {
+       "g": 3,
+       "title": "두 사람이 함께일 때",
+       "pno": 15,
+       "pnoEnd": 15
+      },
+      {
+       "g": 4,
+       "title": "마음이 편해지기 쉬운 세 달",
+       "pno": 16,
+       "pnoEnd": 16
+      },
+      {
+       "g": 4,
+       "title": "열두 달 마음의 흐름 · 쉬어 갈 달",
+       "pno": 17,
+       "pnoEnd": 17
+      },
+      {
+       "g": 4,
+       "title": "달마다 할 일",
+       "pno": 18,
+       "pnoEnd": 29
+      },
+      {
+       "g": 4,
+       "title": "2027년의 마음 날씨",
+       "pno": 30,
+       "pnoEnd": 30
+      },
+      {
+       "g": 5,
+       "title": "아이 소식 언제 올까요",
+       "pno": 31,
+       "pnoEnd": 31
+      },
+      {
+       "g": 5,
+       "title": "용어 풀이",
+       "pno": 32,
+       "pnoEnd": 32
+      }
+     ],
+     "deepKept": 8,
+     "monthKept": 12,
+     "yearKept": 0,
+     "ansKept": 1,
+     "baseKept": 12,
+     "over": []
+    },
+    "deep_guard": {
+     "guard": {
+      "topic": "baby",
+      "deep": 10,
+      "deepDom": 10,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 1,
+      "ansDom": 1,
+      "baseDom": 14,
+      "daysDom": 1,
+      "total": 39
+     },
+     "trim": {
+      "pages": 33,
+      "deepKept": 8,
+      "monthKept": 12,
+      "yearKept": 0,
+      "ansKept": 1,
+      "daysKept": 1,
+      "baseKept": 12,
+      "removed": [
+       "지금 지나는 십 년",
+       "내가 물려줄 것, 함께 배울 것",
+       "다섯 해 우리 집의 흐름",
+       "다섯 해 우리 집의 흐름 · 2027~2029년",
+       "다섯 해 우리 집의 흐름 · 2030~2031년",
+       "마음이 흔들릴 때"
+      ],
+      "toc": [
+       {
+        "g": 1,
+        "title": "부모가 되는 내 마음",
+        "pno": 3,
+        "pnoEnd": 3
+       },
+       {
+        "g": 1,
+        "title": "부모로서의 나",
+        "pno": 4,
+        "pnoEnd": 4
+       },
+       {
+        "g": 1,
+        "title": "자녀의 별로 본 마음",
+        "pno": 5,
+        "pnoEnd": 5
+       },
+       {
+        "g": 1,
+        "title": "아이와 나 사이",
+        "pno": 6,
+        "pnoEnd": 6
+       },
+       {
+        "g": 2,
+        "title": "상상으로 그린 아이 1",
+        "pno": 7,
+        "pnoEnd": 7
+       },
+       {
+        "g": 2,
+        "title": "상상으로 그린 아이 2",
+        "pno": 8,
+        "pnoEnd": 8
+       },
+       {
+        "g": 2,
+        "title": "삼신할머니의 한마디",
+        "pno": 9,
+        "pnoEnd": 9
+       },
+       {
+        "g": 2,
+        "title": "어울리는 꿈 그림",
+        "pno": 10,
+        "pnoEnd": 10
+       },
+       {
+        "g": 2,
+        "title": "배우자와 나눌 일",
+        "pno": 11,
+        "pnoEnd": 11
+       },
+       {
+        "g": 2,
+        "title": "둘이 쉬기 좋은 날",
+        "pno": 12,
+        "pnoEnd": 12
+       },
+       {
+        "g": 3,
+        "title": "내가 지치는 이유",
+        "pno": 13,
+        "pnoEnd": 13
+       },
+       {
+        "g": 3,
+        "title": "나를 채워 주는 것",
+        "pno": 14,
+        "pnoEnd": 14
+       },
+       {
+        "g": 3,
+        "title": "두 사람이 함께일 때",
+        "pno": 15,
+        "pnoEnd": 15
+       },
+       {
+        "g": 4,
+        "title": "마음이 편해지기 쉬운 세 달",
+        "pno": 16,
+        "pnoEnd": 16
+       },
+       {
+        "g": 4,
+        "title": "열두 달 마음의 흐름 · 쉬어 갈 달",
+        "pno": 17,
+        "pnoEnd": 17
+       },
+       {
+        "g": 4,
+        "title": "달마다 할 일",
+        "pno": 18,
+        "pnoEnd": 29
+       },
+       {
+        "g": 4,
+        "title": "2027년의 마음 날씨",
+        "pno": 30,
+        "pnoEnd": 30
+       },
+       {
+        "g": 5,
+        "title": "아이 소식 언제 올까요",
+        "pno": 31,
+        "pnoEnd": 31
+       },
+       {
+        "g": 5,
+        "title": "용어 풀이",
+        "pno": 32,
+        "pnoEnd": 32
+       }
+      ]
+     },
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3.5,
+        2.5,
+        2.5,
+        3,
+        3.5,
+        1,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2.5,
+        3,
+        3.5,
+        1,
+        2
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/baby_9900.pdf",
+   "elapsed_s": 12.8
+  },
+  {
+   "key": "baby_19800",
+   "product": "topic_19800",
+   "topic": "baby",
+   "price": 19800,
+   "deliverable": "pdf",
+   "status": "자연스럽게 기다리고 있어요",
+   "persona": "A",
+   "parsed_input": {
+    "name": "윤서아",
+    "city": "서울",
+    "gender": "female",
+    "time": "09:20",
+    "unknownTime": false,
+    "statusLabel": null,
+    "babyStatus": "자연스럽게 기다리고 있어요"
+   },
+   "status_label": "자연스럽게 기다리고 있어요",
+   "questions": [
+    "아이 소식 언제 올까요",
+    "둘이 함께 준비할 일은",
+    "어떤 준비가 맞을까"
+   ],
+   "pdf": {
+    "pages": 41,
+    "expected_pages": 41,
+    "dom_pages": 41,
+    "bytes": 3253758,
+    "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+    "ms": 12001,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 피하기: 위·아래 여백 9.0/10.7 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 피하기: 위·아래 여백 9.0/10.7 < 11px",
+     "CARDGEN_WARN(8~11px 통과): 38쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 38쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 39쪽 피하기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 해 보기: 위·아래 여백 9.0/10.7 < 11px | 40쪽 피하기: 위·아래 여백 9.0/10.7 < 11px"
+    ],
+    "phone_flattened_pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     17,
+     35
+    ],
+    "phone_flatten_error": null,
+    "trimmed": null,
+    "deep_guard": {
+     "guard": {
+      "topic": "baby",
+      "deep": 10,
+      "deepDom": 10,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 3,
+      "ansDom": 3,
+      "baseDom": 14,
+      "daysDom": 1,
+      "total": 41
+     },
+     "trim": null,
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3.5,
+        2.5,
+        2.5,
+        3,
+        3.5,
+        1,
+        2
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2.5,
+        3,
+        3.5,
+        1,
+        2
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/baby_19800.pdf",
+   "elapsed_s": 14.0
+  },
+  {
+   "key": "relation_990",
+   "product": "topic_990",
+   "topic": "relation",
+   "price": 990,
+   "deliverable": "screen",
+   "status": "가족 사이가 고민이에요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "가족 사이가 고민이에요",
+    "babyStatus": null
+   },
+   "status_label": "가족 사이가 고민이에요",
+   "questions": [],
+   "screen": {
+    "type": "topic",
+    "layout": "v18",
+    "hold": false,
+    "title": "인연·귀인 · 핵심 한 장",
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사람 사주 한 판",
+     "사람들이 먼저 보는 내 얼굴",
+     "귀인 그림",
+     "힘이 붙는 세 달",
+     "2027년 1월 · 힘이 붙는 달",
+     "곁에 둘 사람, 거리 둘 사람",
+     "이어지는 이야기"
+    ],
+    "page_text_lens": [
+     84259,
+     1434,
+     1464,
+     1004,
+     8347,
+     1721,
+     1653,
+     2476
+    ],
+    "check": null,
+    "newyear_html_len": null,
+    "json_bytes": 131908
+   },
+   "html_bytes": 157273,
+   "shot": {
+    "pages": 8,
+    "info": [
+     {
+      "i": 1,
+      "w": 390,
+      "h": 693,
+      "text_len": 86,
+      "scroll_over": false
+     },
+     {
+      "i": 2,
+      "w": 390,
+      "h": 693,
+      "text_len": 547,
+      "scroll_over": false
+     },
+     {
+      "i": 3,
+      "w": 390,
+      "h": 693,
+      "text_len": 447,
+      "scroll_over": false
+     },
+     {
+      "i": 4,
+      "w": 390,
+      "h": 693,
+      "text_len": 169,
+      "scroll_over": false
+     },
+     {
+      "i": 5,
+      "w": 390,
+      "h": 693,
+      "text_len": 436,
+      "scroll_over": false
+     },
+     {
+      "i": 6,
+      "w": 390,
+      "h": 693,
+      "text_len": 434,
+      "scroll_over": false
+     },
+     {
+      "i": 7,
+      "w": 390,
+      "h": 693,
+      "text_len": 558,
+      "scroll_over": false
+     },
+     {
+      "i": 8,
+      "w": 390,
+      "h": 693,
+      "text_len": 254,
+      "scroll_over": false
+     }
+    ],
+    "page_errors": [],
+    "body_scroll": 0
+   },
+   "elapsed_s": 14.3
+  },
+  {
+   "key": "relation_9900",
+   "product": "topic_9900",
+   "topic": "relation",
+   "price": 9900,
+   "deliverable": "pdf",
+   "status": "가족 사이가 고민이에요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "가족 사이가 고민이에요",
+    "babyStatus": null
+   },
+   "status_label": "가족 사이가 고민이에요",
+   "questions": [
+    "도와줄 사람은 언제 나타날까요"
+   ],
+   "pdf": {
+    "pages": 32,
+    "expected_pages": 32,
+    "dom_pages": 32,
+    "bytes": 1891392,
+    "guard_mode": "그림·그래프 + deep유지(k 기준 trim)",
+    "ms": 12309,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [],
+    "phone_flattened_pages": [
+     12
+    ],
+    "phone_flatten_error": null,
+    "trimmed": {
+     "pages": 32,
+     "kept": [],
+     "removed": [
+      "가까운 사이의 합과 충",
+      "가족과 나",
+      "지금 지나는 십 년",
+      "부딪히기 쉬운 때"
+     ],
+     "toc": [
+      {
+       "g": 1,
+       "title": "내 사람 사주 한 판",
+       "pno": 3,
+       "pnoEnd": 3
+      },
+      {
+       "g": 1,
+       "title": "사람들 속의 나",
+       "pno": 4,
+       "pnoEnd": 4
+      },
+      {
+       "g": 1,
+       "title": "사람들이 먼저 보는 내 얼굴",
+       "pno": 5,
+       "pnoEnd": 5
+      },
+      {
+       "g": 1,
+       "title": "사람들 사이의 내 모습",
+       "pno": 6,
+       "pnoEnd": 6
+      },
+      {
+       "g": 1,
+       "title": "내 곁에 모이는 사람",
+       "pno": 7,
+       "pnoEnd": 7
+      },
+      {
+       "g": 1,
+       "title": "내 곁에 비어 있는 자리",
+       "pno": 8,
+       "pnoEnd": 8
+      },
+      {
+       "g": 1,
+       "title": "나를 돕는 귀인",
+       "pno": 9,
+       "pnoEnd": 9
+      },
+      {
+       "g": 1,
+       "title": "귀인 그림",
+       "pno": 10,
+       "pnoEnd": 10
+      },
+      {
+       "g": 3,
+       "title": "힘이 붙는 세 달",
+       "pno": 11,
+       "pnoEnd": 11
+      },
+      {
+       "g": 3,
+       "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+       "pno": 12,
+       "pnoEnd": 12
+      },
+      {
+       "g": 3,
+       "title": "달마다 할 일",
+       "pno": 13,
+       "pnoEnd": 24
+      },
+      {
+       "g": 3,
+       "title": "다섯 해 인연의 흐름",
+       "pno": 25,
+       "pnoEnd": 27
+      },
+      {
+       "g": 3,
+       "title": "2027년의 사람들",
+       "pno": 28,
+       "pnoEnd": 28
+      },
+      {
+       "g": 3,
+       "title": "곁에 둘 사람, 거리 둘 사람",
+       "pno": 29,
+       "pnoEnd": 29
+      },
+      {
+       "g": 4,
+       "title": "도와줄 사람은 언제 나타날까요",
+       "pno": 30,
+       "pnoEnd": 30
+      },
+      {
+       "g": 4,
+       "title": "용어 풀이",
+       "pno": 31,
+       "pnoEnd": 31
+      }
+     ],
+     "deepKept": 8,
+     "monthKept": 12,
+     "yearKept": 2,
+     "ansKept": 1,
+     "baseKept": 9,
+     "over": []
+    },
+    "deep_guard": {
+     "guard": {
+      "topic": "relation",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 1,
+      "ansDom": 1,
+      "baseDom": 10,
+      "daysDom": 0,
+      "total": 36
+     },
+     "trim": {
+      "pages": 32,
+      "deepKept": 8,
+      "monthKept": 12,
+      "yearKept": 2,
+      "ansKept": 1,
+      "daysKept": 0,
+      "baseKept": 9,
+      "removed": [
+       "가까운 사이의 합과 충",
+       "가족과 나",
+       "지금 지나는 십 년",
+       "부딪히기 쉬운 때"
+      ],
+      "toc": [
+       {
+        "g": 1,
+        "title": "내 사람 사주 한 판",
+        "pno": 3,
+        "pnoEnd": 3
+       },
+       {
+        "g": 1,
+        "title": "사람들 속의 나",
+        "pno": 4,
+        "pnoEnd": 4
+       },
+       {
+        "g": 1,
+        "title": "사람들이 먼저 보는 내 얼굴",
+        "pno": 5,
+        "pnoEnd": 5
+       },
+       {
+        "g": 1,
+        "title": "사람들 사이의 내 모습",
+        "pno": 6,
+        "pnoEnd": 6
+       },
+       {
+        "g": 1,
+        "title": "내 곁에 모이는 사람",
+        "pno": 7,
+        "pnoEnd": 7
+       },
+       {
+        "g": 1,
+        "title": "내 곁에 비어 있는 자리",
+        "pno": 8,
+        "pnoEnd": 8
+       },
+       {
+        "g": 1,
+        "title": "나를 돕는 귀인",
+        "pno": 9,
+        "pnoEnd": 9
+       },
+       {
+        "g": 1,
+        "title": "귀인 그림",
+        "pno": 10,
+        "pnoEnd": 10
+       },
+       {
+        "g": 3,
+        "title": "힘이 붙는 세 달",
+        "pno": 11,
+        "pnoEnd": 11
+       },
+       {
+        "g": 3,
+        "title": "열두 달 인연의 흐름 · 쉬어 갈 달",
+        "pno": 12,
+        "pnoEnd": 12
+       },
+       {
+        "g": 3,
+        "title": "달마다 할 일",
+        "pno": 13,
+        "pnoEnd": 24
+       },
+       {
+        "g": 3,
+        "title": "다섯 해 인연의 흐름",
+        "pno": 25,
+        "pnoEnd": 27
+       },
+       {
+        "g": 3,
+        "title": "2027년의 사람들",
+        "pno": 28,
+        "pnoEnd": 28
+       },
+       {
+        "g": 3,
+        "title": "곁에 둘 사람, 거리 둘 사람",
+        "pno": 29,
+        "pnoEnd": 29
+       },
+       {
+        "g": 4,
+        "title": "도와줄 사람은 언제 나타날까요",
+        "pno": 30,
+        "pnoEnd": 30
+       },
+       {
+        "g": 4,
+        "title": "용어 풀이",
+        "pno": 31,
+        "pnoEnd": 31
+       }
+      ]
+     },
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        3,
+        4.5,
+        2.5,
+        2,
+        3.5,
+        2.5,
+        1,
+        2,
+        4,
+        4,
+        3,
+        3
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2,
+        4,
+        4,
+        3,
+        3
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/relation_9900.pdf",
+   "elapsed_s": 12.7
+  },
+  {
+   "key": "relation_19800",
+   "product": "topic_19800",
+   "topic": "relation",
+   "price": 19800,
+   "deliverable": "pdf",
+   "status": "가족 사이가 고민이에요",
+   "persona": "B",
+   "parsed_input": {
+    "name": "강도현",
+    "city": "부산",
+    "gender": "male",
+    "time": null,
+    "unknownTime": true,
+    "statusLabel": "가족 사이가 고민이에요",
+    "babyStatus": null
+   },
+   "status_label": "가족 사이가 고민이에요",
+   "questions": [
+    "가족과 자꾸 부딪혀요",
+    "함께 일하는 사람이 힘들어요",
+    "멀어진 친구와 다시 가까워질까요"
+   ],
+   "pdf": {
+    "pages": 38,
+    "expected_pages": 38,
+    "dom_pages": 38,
+    "bytes": 2268189,
+    "guard_mode": "그림·그래프 + make(q).pages.length + 달 + 다섯 해 + 고민 답",
+    "ms": 12396,
+    "page_errors": [],
+    "console_errors": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ],
+    "warnings": [],
+    "phone_flattened_pages": [
+     14,
+     32
+    ],
+    "phone_flatten_error": null,
+    "trimmed": null,
+    "deep_guard": {
+     "guard": {
+      "topic": "relation",
+      "deep": 11,
+      "deepDom": 11,
+      "months": 12,
+      "monthDom": 12,
+      "years": 2,
+      "yearDom": 2,
+      "answers": 3,
+      "ansDom": 3,
+      "baseDom": 10,
+      "daysDom": 0,
+      "total": 38
+     },
+     "trim": null,
+     "over": [],
+     "over_pages": [],
+     "five_tie": 0,
+     "gate_graph": {
+      "열두 달": {
+       "v": [
+        3,
+        4.5,
+        2.5,
+        2,
+        3.5,
+        2.5,
+        1,
+        2,
+        4,
+        4,
+        3,
+        3
+       ]
+      },
+      "다섯 해": {
+       "v": [
+        2,
+        4,
+        4,
+        3,
+        3
+       ]
+      }
+     },
+     "meta": {
+      "loss": false
+     }
+    },
+    "phone_check": null
+   },
+   "pdf_file": "/tmp/preflight_1228/pdfs/relation_19800.pdf",
+   "elapsed_s": 12.9
+  }
+ ],
+ "config": {
+  "PRODUCTS": {
+   "newyear_990": {
+    "name": "2027 신년운세 (화면으로 보기)",
+    "price": 2990,
+    "deliverable": "screen"
+   },
+   "topic_990": {
+    "name": "핵심 한 장 (화면으로 보기)",
+    "price": 990,
+    "deliverable": "screen"
+   },
+   "topic_9900": {
+    "name": "자세히 보기 (한 주제 · PDF 21~26쪽)",
+    "price": 9900,
+    "deliverable": "pdf"
+   },
+   "topic_19800": {
+    "name": "한 주제 깊이 보기 (고민 3개 답 · PDF 25~36쪽)",
+    "price": 19800,
+    "deliverable": "pdf"
+   }
+  },
+  "TOPICS": {
+   "love": "연애·결혼",
+   "work": "일·이직",
+   "baby": "임신·아기",
+   "wealth": "재물·돈길",
+   "relation": "인연·귀인"
+  },
+  "allow": [
+   "baby",
+   "love",
+   "relation",
+   "wealth",
+   "work"
+  ],
+  "hold_high": true,
+  "topic_maker": "/opt/paljagyeol/topic_maker_v2.html",
+  "site_index": "/opt/paljagyeol/pages-repo/index.html",
+  "data_dir": "/tmp/preflight_1228/data"
+ },
+ "finished_at": "2026-12-28T12:30:39"
+}

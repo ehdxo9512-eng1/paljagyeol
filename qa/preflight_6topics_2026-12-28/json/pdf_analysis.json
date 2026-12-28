@@ -1,0 +1,3911 @@
+[
+ {
+  "file": "baby_19800.pdf",
+  "page_count": 41,
+  "size_kb": 3177,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 아이  이야기 / 마음 편히 흐르길 / 바랄게요 / 삼신할매 한마디: “오늘 저녁은 둘이 맛있는 것을 먹으렴.” / 풀이 근거: 나는 壬 ‘큰 강과 바다’. 아이의 별 나무(木), 자녀 자리 / 辰. 자세한 근거는 본문 쪽에 담았어요. / 풀이 글과 그림은 AI로 만들었어요 ",
+  "cover_text": "壬 / 申 / 戊 / 申 / 壬 / 戌 / 甲 / 辰 / 윤서아님의 / 아이 이야기 / 아이의 별과 마음이 편해질 때를 사주 근거와 함께 / 팔자결",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   17,
+   35
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 41,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "壬"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 459,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 333,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "부모가 되는 내 마음"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 299,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "부모로서의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "자녀의 별로 본 마음"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 312,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "아이와 나 사이"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.5,
+    "first_line": ""
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 1.3,
+    "first_line": ""
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 10.2,
+    "first_line": ""
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.4,
+    "first_line": ""
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 510,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "둘이 쉬기 좋은 날"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내가 지치는 이유"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "나를 채워 주는 것"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 345,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 사람이 함께일 때"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 297,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "마음이 편해지기 쉬운 세 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 0.9,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 374,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 쉬어 가는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 335,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 308,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 움직임이 많은 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 쉬어 가는 달"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 274,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 우리 집의 흐름"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 405,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 우리 집의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 350,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 우리 집의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 313,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "지금 지나는 십 년"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 398,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 마음 날씨"
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 0.9,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내가 물려줄 것, 함께 배울 것"
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 274,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 번째 고민"
+   },
+   {
+    "p": 39,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 301,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "세 번째 고민"
+   },
+   {
+    "p": 40,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 536,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 41,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 148,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 아이  이야기"
+   }
+  ]
+ },
+ {
+  "file": "baby_9900.pdf",
+  "page_count": 33,
+  "size_kb": 2730,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 아이  이야기 / 마음 편히 흐르길 / 바랄게요 / 삼신할매 한마디: “오늘 저녁은 둘이 맛있는 것을 먹으렴.” / 풀이 근거: 나는 壬 ‘큰 강과 바다’. 아이의 별 나무(木), 자녀 자리 / 辰. 자세한 근거는 본문 쪽에 담았어요. / 풀이 글과 그림은 AI로 만들었어요 ",
+  "cover_text": "壬 / 申 / 戊 / 申 / 壬 / 戌 / 甲 / 辰 / 윤서아님의 / 아이 이야기 / 아이의 별과 마음이 편해질 때를 사주 근거와 함께 / 팔자결",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   17
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 41,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "壬"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 374,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 333,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "부모가 되는 내 마음"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 299,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "부모로서의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "자녀의 별로 본 마음"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 312,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "아이와 나 사이"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.5,
+    "first_line": ""
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 1.3,
+    "first_line": ""
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 10.2,
+    "first_line": ""
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.4,
+    "first_line": ""
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 510,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "둘이 쉬기 좋은 날"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내가 지치는 이유"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "나를 채워 주는 것"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 345,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 사람이 함께일 때"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 297,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "마음이 편해지기 쉬운 세 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 0.9,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 374,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 쉬어 가는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 335,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 308,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 움직임이 많은 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 마음이 편해지기 쉬운 달"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 쉬어 가는 달"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 398,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 마음 날씨"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 536,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 148,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 아이  이야기"
+   }
+  ]
+ },
+ {
+  "file": "love_19800.pdf",
+  "page_count": 41,
+  "size_kb": 2614,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 연애 이야기 / 마음 편히 흐르길 / 바랄게요 / 태어난 날의 글자 壬(큰 강과 바다), 인연의 별 흙(土), 가장 / 두터운 기운 관성. 이 셋을 바탕으로 풀었어요. / 풀이 글과 그림은 AI로 만들었어요 / 팔자결",
+  "cover_text": "壬 / 申 / 戊 / 申 / 壬 / 戌 / 甲 / 辰 / 윤서아님의 / 연애 이야기 / 인연의 때와 사람을, 사주 근거와 함께 / 팔자결",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   6,
+   8,
+   12,
+   34,
+   35
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 37,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "壬"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 418,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 350,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 437,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사랑할 때의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 422,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 배우자 자리"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 4.3,
+    "first_line": ""
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 404,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "인연의 별"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 254,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "방위 지도"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 500,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "이날 약속 잡아요"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 316,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "열두 달 사랑의 흐름"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 5.1,
+    "top_margin_pct": 0.4,
+    "first_line": ""
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 393,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 잠시 지키는 달"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 349,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 351,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 힘이 붙는 달"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 365,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 힘이 붙는 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 338,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 잠시 지키는 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 366,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 336,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 힘이 붙는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 344,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 356,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 226,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 사랑의 흐름"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 426,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사랑의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 366,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사랑의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 378,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "연애에서 되풀이되는 일"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 350,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "모자란 기운이 만드는 빈틈"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 416,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "배우자 자리의 합과 충"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 388,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내가 가진 매력의 별"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 397,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "지금 지나는 십 년"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 414,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 연애"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 7.7,
+    "top_margin_pct": 0.4,
+    "first_line": ""
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.5,
+    "first_line": ""
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 407,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "되는 인연과 안 되는 인연"
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 378,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 번째 고민"
+   },
+   {
+    "p": 39,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 333,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "세 번째 고민"
+   },
+   {
+    "p": 40,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 41,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 85,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 연애 이야기"
+   }
+  ]
+ },
+ {
+  "file": "love_9900.pdf",
+  "page_count": 33,
+  "size_kb": 2073,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 연애 이야기 / 마음 편히 흐르길 / 바랄게요 / 태어난 날의 글자 壬(큰 강과 바다), 인연의 별 흙(土), 가장 / 두터운 기운 관성. 이 셋을 바탕으로 풀었어요. / 풀이 글과 그림은 AI로 만들었어요 / 팔자결",
+  "cover_text": "壬 / 申 / 戊 / 申 / 壬 / 戌 / 甲 / 辰 / 윤서아님의 / 연애 이야기 / 인연의 때와 사람을, 사주 근거와 함께 / 팔자결",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   6,
+   8,
+   12
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 37,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "壬"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 350,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 437,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사랑할 때의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 422,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 배우자 자리"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 4.3,
+    "first_line": ""
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 404,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "인연의 별"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 254,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "방위 지도"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 500,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "이날 약속 잡아요"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 316,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "열두 달 사랑의 흐름"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 5.1,
+    "top_margin_pct": 0.4,
+    "first_line": ""
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 393,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 잠시 지키는 달"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 349,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 351,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 힘이 붙는 달"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 365,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 힘이 붙는 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 338,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 잠시 지키는 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 366,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 336,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 힘이 붙는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 344,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 356,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 226,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 사랑의 흐름"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 426,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사랑의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 366,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사랑의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 378,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "연애에서 되풀이되는 일"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 414,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 연애"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 407,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "되는 인연과 안 되는 인연"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 379,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 85,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 연애 이야기"
+   }
+  ]
+ },
+ {
+  "file": "relation_19800.pdf",
+  "page_count": 38,
+  "size_kb": 2215,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 인연· 귀인 / 오늘도 환하게 웃길 / 바랄게요 / 태어난 날의 글자 丙(한낮의 태양), 사람의 별 쇠(金), 가장 두터운 / 기운 인성. 이 셋을 바탕으로 풀었어요. / 풀이 글과 그림은 AI로 만들었어요 / 팔자결",
+  "cover_text": "戊 / 辰 / 乙 / 卯 / 丙 / 子 / 강도현님의 / 인연과 귀인 이야기 / 가까워질 사람, 거리 둘 사람을 사주 근거와 함께 / 팔자결 / 태어난 시각을 몰라 여섯 글자로 봤어요.",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   14,
+   32
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 59,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "戊"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 399,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 395,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 사람 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사람들 속의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사람들이 먼저 보는 내 얼굴"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 104,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "그림으로 보는 사람들 사이의 내 모습 · 사주 상상화"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 곁에 모이는 사람"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 364,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 곁에 비어 있는 자리"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 377,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "나를 돕는 귀인"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 121,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "그림으로 보는 귀인 · 나란히 걷는 두 사람"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "가까운 사이의 합과 충"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 355,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "가족과 나"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 311,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "힘이 붙는 세 달"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 5.1,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 힘이 붙는 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 338,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 잠시 지키는 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 326,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 잠시 지키는 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 힘이 붙는 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 336,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 힘이 붙는 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 307,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 328,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 219,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 인연의 흐름"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 395,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사람의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 367,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사람의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "지금 지나는 십 년"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 415,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 사람들"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 5.5,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 403,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "곁에 둘 사람, 거리 둘 사람"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 366,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 번째 고민"
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 300,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "세 번째 고민"
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 86,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 인연· 귀인"
+   }
+  ]
+ },
+ {
+  "file": "relation_9900.pdf",
+  "page_count": 32,
+  "size_kb": 1847,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 인연· 귀인 / 오늘도 환하게 웃길 / 바랄게요 / 태어난 날의 글자 丙(한낮의 태양), 사람의 별 쇠(金), 가장 두터운 / 기운 인성. 이 셋을 바탕으로 풀었어요. / 풀이 글과 그림은 AI로 만들었어요 / 팔자결",
+  "cover_text": "戊 / 辰 / 乙 / 卯 / 丙 / 子 / 강도현님의 / 인연과 귀인 이야기 / 가까워질 사람, 거리 둘 사람을 사주 근거와 함께 / 팔자결 / 태어난 시각을 몰라 여섯 글자로 봤어요.",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   12
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 59,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "戊"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 395,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 사람 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사람들 속의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "사람들이 먼저 보는 내 얼굴"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 104,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "그림으로 보는 사람들 사이의 내 모습 · 사주 상상화"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 곁에 모이는 사람"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 364,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 곁에 비어 있는 자리"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 377,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "나를 돕는 귀인"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 121,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "그림으로 보는 귀인 · 나란히 걷는 두 사람"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 311,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "힘이 붙는 세 달"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 5.1,
+    "top_margin_pct": 0.9,
+    "first_line": ""
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 힘이 붙는 달"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 338,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 잠시 지키는 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 326,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 잠시 지키는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 힘이 붙는 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 336,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 힘이 붙는 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 307,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 328,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 219,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 인연의 흐름"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 395,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사람의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 367,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 사람의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 415,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 사람들"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 403,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "곁에 둘 사람, 거리 둘 사람"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 382,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 86,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 인연· 귀인"
+   }
+  ]
+ },
+ {
+  "file": "wealth_19800.pdf",
+  "page_count": 43,
+  "size_kb": 2560,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 재물 이야기 / 오늘도 환하게 웃길 / 바랄게요 / 태어난 날의 글자 丙(한낮의 태양), 돈의 별 쇠(金), 가장 두터운 / 기운 인성. 이 셋을 바탕으로 풀었어요. / 재물에 관한 투자·대출·계약 결정은 꼭 전문가와 상의해 주세요. / 풀이 글과 그림은 AI로 만들었어요. ",
+  "cover_text": "戊 / 辰 / 乙 / 卯 / 丙 / 子 / 강도현님의 / 재물 이야기 / 내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께 / 팔자결 / 태어난 시각을 몰라 여섯 글자로 봤어요.",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   11,
+   17,
+   36
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 58,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "戊"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 438,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 182,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "한눈에 보는 나"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 371,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 재물 사주 한 판"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 397,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈 앞에서의 나"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 375,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈의 별"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 335,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "남들이 보는 내 돈 그릇"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 119,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "내 돈의 그릇을 그림으로"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 330,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈을 감당하는 그릇"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈이 들어오는 길"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 2.1,
+    "top_margin_pct": 1.3,
+    "first_line": ""
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 305,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈이 새는 이유"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "모자란 기운이 만드는 빈틈"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "벌이 자리의 합과 충"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 321,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "집 안의 돈, 함께 쓰는 살림"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 264,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "열두 달 돈의 흐름"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 1.7,
+    "first_line": ""
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 372,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 잠시 지키는 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 334,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 힘이 붙는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 346,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 344,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 353,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 잠시 지키는 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 319,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 340,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 319,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 힘이 붙는 달"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 313,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 힘이 붙는 달"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 123,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "등불 아래 한 해의 살림"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 220,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 돈의 큰 흐름"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 416,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 돈의 큰 흐름 · 2027~2029년"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 381,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 돈의 큰 흐름 · 2030~2031년"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 324,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "지금 지나는 십 년"
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 401,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 돈"
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 7.7,
+    "top_margin_pct": 1.3,
+    "first_line": ""
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 418,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "해마다 돌아오는 돈의 달"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 371,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "되는 돈과 안 되는 돈"
+   },
+   {
+    "p": 39,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 369,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 40,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 311,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 번째 고민"
+   },
+   {
+    "p": 41,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "세 번째 고민"
+   },
+   {
+    "p": 42,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 555,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 43,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 114,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 재물 이야기"
+   }
+  ]
+ },
+ {
+  "file": "wealth_9900.pdf",
+  "page_count": 38,
+  "size_kb": 2229,
+  "forbidden": {},
+  "last_has_ai": true,
+  "last_text_head": "팔자결 · 재물 이야기 / 오늘도 환하게 웃길 / 바랄게요 / 태어난 날의 글자 丙(한낮의 태양), 돈의 별 쇠(金), 가장 두터운 / 기운 인성. 이 셋을 바탕으로 풀었어요. / 재물에 관한 투자·대출·계약 결정은 꼭 전문가와 상의해 주세요. / 풀이 글과 그림은 AI로 만들었어요. ",
+  "cover_text": "戊 / 辰 / 乙 / 卯 / 丙 / 子 / 강도현님의 / 재물 이야기 / 내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께 / 팔자결 / 태어난 시각을 몰라 여섯 글자로 봤어요.",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   11,
+   16
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 58,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 4.7,
+    "first_line": "戊"
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 373,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 182,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "한눈에 보는 나"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 371,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 재물 사주 한 판"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 397,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈 앞에서의 나"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 375,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈의 별"
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 335,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "남들이 보는 내 돈 그릇"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 119,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "내 돈의 그릇을 그림으로"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 330,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈을 감당하는 그릇"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 385,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈이 들어오는 길"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 2.1,
+    "top_margin_pct": 1.3,
+    "first_line": ""
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 305,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "돈이 새는 이유"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "모자란 기운이 만드는 빈틈"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "벌이 자리의 합과 충"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 264,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "열두 달 돈의 흐름"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 1.7,
+    "first_line": ""
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 372,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 잠시 지키는 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 334,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 힘이 붙는 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 342,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 346,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 344,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 353,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 331,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 잠시 지키는 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 319,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 340,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 319,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 힘이 붙는 달"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 313,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 힘이 붙는 달"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 123,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "등불 아래 한 해의 살림"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 220,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 돈의 큰 흐름"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 416,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 돈의 큰 흐름 · 2027~2029년"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 381,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 돈의 큰 흐름 · 2030~2031년"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 401,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 돈"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 418,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "해마다 돌아오는 돈의 달"
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 371,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "되는 돈과 안 되는 돈"
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 374,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 555,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 114,
+    "imgs": 1,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 6.0,
+    "first_line": "팔자결 · 재물 이야기"
+   }
+  ]
+ },
+ {
+  "file": "work_19800.pdf",
+  "page_count": 41,
+  "size_kb": 2719,
+  "forbidden": {},
+  "last_has_ai": false,
+  "last_text_head": "",
+  "cover_text": "",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   1,
+   6,
+   9,
+   16,
+   34,
+   35,
+   41
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 4.3,
+    "first_line": ""
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 423,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 359,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 일 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 382,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "일할 때의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 375,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "타고난 일터 자리"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.1,
+    "first_line": ""
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 252,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "방위 지도"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 499,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "이날 지원하고 제안하기 좋아요"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.1,
+    "first_line": ""
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 327,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "일에서 쓰는 내 무기"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "자꾸 걸려 넘어지는 곳"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 330,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "조직과 윗사람"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 355,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "성과를 드러내는 힘"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 329,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "옮길까, 머물까"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 294,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "열두 달 일의 흐름"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 4.3,
+    "top_margin_pct": 1.7,
+    "first_line": ""
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 376,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 잠시 지키는 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 334,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 힘이 붙는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 힘이 붙는 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 324,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 힘은 붙고 흔들림도 있는 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 323,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 잠시 지키는 달"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 315,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 252,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 일의 흐름"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 398,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 일의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 일의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 32,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 305,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "지금 지나는 십 년"
+   },
+   {
+    "p": 33,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 411,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 일"
+   },
+   {
+    "p": 34,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 4.3,
+    "top_margin_pct": 1.7,
+    "first_line": ""
+   },
+   {
+    "p": 35,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.5,
+    "first_line": ""
+   },
+   {
+    "p": 36,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 363,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "맞는 일과 안 맞는 일"
+   },
+   {
+    "p": 37,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 330,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 38,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 255,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "두 번째 고민"
+   },
+   {
+    "p": 39,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 283,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "세 번째 고민"
+   },
+   {
+    "p": 40,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 41,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 9.8,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   }
+  ]
+ },
+ {
+  "file": "work_9900.pdf",
+  "page_count": 31,
+  "size_kb": 1676,
+  "forbidden": {},
+  "last_has_ai": false,
+  "last_text_head": "",
+  "cover_text": "",
+  "low_text_pages": [],
+  "no_text_image_pages": [
+   1,
+   6,
+   31
+  ],
+  "bottom_over15": [],
+  "bottom_over12": [],
+  "pages": [
+   {
+    "p": 1,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 4.3,
+    "first_line": ""
+   },
+   {
+    "p": 2,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 291,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "목차"
+   },
+   {
+    "p": 3,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 359,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "내 일 사주 한 판"
+   },
+   {
+    "p": 4,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 382,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "일할 때의 나"
+   },
+   {
+    "p": 5,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 375,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "타고난 일터 자리"
+   },
+   {
+    "p": 6,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 3.4,
+    "top_margin_pct": 8.1,
+    "first_line": ""
+   },
+   {
+    "p": 7,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 252,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "방위 지도"
+   },
+   {
+    "p": 8,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 499,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 2.6,
+    "first_line": "이날 지원하고 제안하기 좋아요"
+   },
+   {
+    "p": 9,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 326,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "일에서 쓰는 내 무기"
+   },
+   {
+    "p": 10,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "자꾸 걸려 넘어지는 곳"
+   },
+   {
+    "p": 11,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 329,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "옮길까, 머물까"
+   },
+   {
+    "p": 12,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 376,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2026년 12월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 13,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 314,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 1월 · 잠시 지키는 달"
+   },
+   {
+    "p": 14,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 334,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 2월 · 힘이 붙는 달"
+   },
+   {
+    "p": 15,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 320,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 3월 · 힘이 붙는 달"
+   },
+   {
+    "p": 16,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 324,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 4월 · 힘은 붙고 흔들림도 있는 달"
+   },
+   {
+    "p": 17,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 339,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 5월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 18,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 317,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 6월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 19,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 323,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 7월 · 잠시 지키는 달"
+   },
+   {
+    "p": 20,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 341,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 8월 · 한 번 더 살피는 달"
+   },
+   {
+    "p": 21,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 315,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 9월 · 이어 가되 살필 달"
+   },
+   {
+    "p": 22,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 318,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 10월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 23,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 325,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년 11월 · 이어 가기 좋은 달"
+   },
+   {
+    "p": 24,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 252,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "다섯 해 일의 흐름"
+   },
+   {
+    "p": 25,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 398,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 일의 흐름 · 2027~2029년"
+   },
+   {
+    "p": 26,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 347,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "다섯 해 일의 흐름 · 2030~2031년"
+   },
+   {
+    "p": 27,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 411,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "2027년의 일"
+   },
+   {
+    "p": 28,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 363,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "맞는 일과 안 맞는 일"
+   },
+   {
+    "p": 29,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 332,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 3.0,
+    "first_line": "첫 번째 고민"
+   },
+   {
+    "p": 30,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 535,
+    "imgs": 0,
+    "bottom_margin_pct": 0.0,
+    "top_margin_pct": 0.0,
+    "first_line": "용어 풀이"
+   },
+   {
+    "p": 31,
+    "w": 293.0,
+    "h": 520.1,
+    "chars": 0,
+    "imgs": 1,
+    "bottom_margin_pct": 9.8,
+    "top_margin_pct": 3.8,
+    "first_line": ""
+   }
+  ]
+ }
+]

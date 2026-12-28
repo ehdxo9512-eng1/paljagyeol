@@ -1,0 +1,191 @@
+{
+ "title": "팔자결 2027 신년 결 — 4계절 15초 유료광고·쇼츠 (적용안 A)",
+ "generated_at_kst": "2026-12-28 22:30:14 KST",
+ "status": "ALL PASS",
+ "video": {
+  "file": "paljagyeol_4season_2027_15s.mp4",
+  "duration_s": 15.0,
+  "size_bytes": 11788140,
+  "bit_rate": 6287008,
+  "sha256": "b20b1a75259c65c874cf74b4bd03595d28a1c327cc216e5d482dde9a5067d761",
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "bit_rate": "6090445",
+    "nb_frames": "450",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "186613",
+    "nb_frames": "705"
+   }
+  ]
+ },
+ "audio": {
+  "source": "audio/mix_master.wav (BGM music CLI 생성 + 합성 SFX)",
+  "integrated_lufs": -15.05,
+  "true_peak_dbtp": -1.3,
+  "lra": 10.5
+ },
+ "cuts": {
+  "timeline": [
+   0.0,
+   0.8,
+   1.6,
+   2.5,
+   3.6,
+   6.2,
+   7.8,
+   9.5,
+   12.0,
+   15.0
+  ],
+  "hardcut_frame_diff_peaks": {
+   "0.80": {
+    "frame": 24,
+    "diff": 52.5
+   },
+   "1.60": {
+    "frame": 48,
+    "diff": 40.37
+   },
+   "2.50": {
+    "frame": 75,
+    "diff": 81.21
+   },
+   "3.60": {
+    "frame": 108,
+    "diff": 116.76
+   },
+   "6.20": {
+    "frame": 186,
+    "diff": 52.53
+   },
+   "7.80": {
+    "frame": 234,
+    "diff": 71.38
+   },
+   "9.50": {
+    "frame": 285,
+    "diff": 100.18
+   },
+   "12.00": {
+    "frame": 360,
+    "diff": 124.28
+   }
+  },
+  "note": "모든 컷 경계에서 프레임 차분 피크 확인 (컷 순간 40~124, 일반 구간 1~4)"
+ },
+ "subtitle": {
+  "center_y_px": 1286,
+  "center_y_pct": 66.98,
+  "font": "NanumSquareRoundEB 800",
+  "font_sizes_px": [
+   70,
+   72,
+   76,
+   78,
+   82,
+   84
+  ],
+  "fill": "#FFFFFF",
+  "outline": "#061024 18px stroke (CSS ::before 레이어)",
+  "emphasis": "#FFD24A (컷당 1단어)",
+  "lines_per_cut": "1줄 (가격 2번째 컷만 2줄)"
+ },
+ "endcard": {
+  "logo": "팔자결 금박 (MaruBuri Bold 286px)",
+  "url": "paljagyeol.com (NanumSquareRoundEB 80px)",
+  "pill": "2027 신년 결 · 2,990원",
+  "tagline": "커피 한 잔 값으로 보는 2027 나의 운세",
+  "notice": "AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요",
+  "centering_measured_px": {
+   "ecPill": 0.0,
+   "ecLogo": 0.0,
+   "ecUrl": 0.0,
+   "ecTag": 0.0,
+   "ecNote": 0.0
+  },
+  "centering_max_diff_px": 0.0,
+  "rule": "좌우 여백 차이 ≤4px → 0.0px 통과"
+ },
+ "i2v_clips": [
+  {
+   "scene": "봄",
+   "clip": "clips/clip_spring.mp4",
+   "still": "assets/season_spring.png",
+   "duration_s": 3.03,
+   "frames": 72,
+   "res": "720x1280 → 1080x1920 lanczos",
+   "prompt": "cherry-blossom hanok alley, phone in hand, sighs, petals drift, push in"
+  },
+  {
+   "scene": "여름",
+   "clip": "clips/clip_summer.mp4",
+   "still": "assets/season_summer.png",
+   "duration_s": 3.03,
+   "frames": 72,
+   "prompt": "hot hanok cafe street, stacks of papers, wipes brow, blinks tiredly, push in"
+  },
+  {
+   "scene": "가을",
+   "clip": "clips/clip_autumn.mp4",
+   "still": "assets/season_autumn.png",
+   "duration_s": 3.03,
+   "frames": 72,
+   "prompt": "rainy hanok alley night, empty wallet upside down, coins slip out, worried frown, push in"
+  },
+  {
+   "scene": "겨울",
+   "clip": "clips/clip_winter.mp4",
+   "still": "assets/season_winter.png",
+   "duration_s": 3.03,
+   "frames": 72,
+   "prompt": "snowy night bus stop, hugs arms, breath puff, looks up at snow, lantern sways, push in"
+  },
+  {
+   "scene": "해결(따뜻한 골드)",
+   "clip": "clips/clip_warm.mp4",
+   "still": "assets/warm_gyeol.png",
+   "duration_s": 3.03,
+   "frames": 72,
+   "prompt": "golden lantern-lit hanok courtyard, warm smile, raises glowing lantern, gold particles, push in"
+  }
+ ],
+ "site_screens": {
+  "source": "paljagyeol.com 라이브 1080x1920 Playwright 캡처 (2026-12-28 22:10~22:16 KST)",
+  "example_birth": "1995. 5. 15. 14:30 서울 (예시) — 실제 고객 데이터 0건",
+  "pan": "site/shot_pan.png = 무료 결과 7/16 만세력 명식표 + 8/16 타고난 결(일간 물상)",
+  "lock": "site/shot_lock.png = 2027 신년 결 결과 \"나머지 열한 달\" 블러 + 잠금 박스 + \"2,990원으로 열두 달 펼쳐 보기\""
+ },
+ "compliance": {
+  "도자리_캐릭터_화면_문구_복사": 0,
+  "비교_앵커(5~10만원)": 0,
+  "없는_쿠폰": 0,
+  "점수·단정·1위·보장": 0,
+  "실제_고객정보": 0,
+  "유료결제_원": 0,
+  "할인_표현": 0,
+  "실제_가격": "2,990원 (paljagyeol.com 라이브 2026-12-28 확인)",
+  "사용_문구": "커피 한 잔 값으로 보는 2027 나의 운세 / 한 해 총평 · 열두 달 전체 / 가입 없이 생년월일만"
+ },
+ "notes": [
+  "4번째 컷 문구는 클로드 21:58 피드백 반영: \"내년은 좀 다를까?\" (도자리 문구 겹침 제거)",
+  "VO 없음 — 레퍼런스처럼 자막이 주인공(무음 100% 이해). BGM은 music CLI로 생성한 15초 앰비언트(0~3.5s 쓸쓸 → 3.5s부터 따뜻) + 합성 whoosh/ding SFX",
+  "AI 라벨: 엔드카드 하단 \"AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요\" / 업로드 시 TikTok·YouTube AI 생성 고지 ON 필요"
+ ]
+}

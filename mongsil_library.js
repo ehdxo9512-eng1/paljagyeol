@@ -140,7 +140,20 @@
   function resultFootKeepText() {
     return loginOff()
       ? '이 기기에서 본 풀이는 보관함에서 다시 볼 수 있어요.'
-      : '풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요.';
+      : state.me ? (hasCode() ? '결제한 풀이를 내 보관함에 이어 둘 수 있어요.' : '태어난 날을 저장해 두면 다음엔 다시 적지 않아도 돼요.')
+      : '태어난 날을 저장해 두면 다음엔 안 적어도 돼요.\n결제한 풀이는 다른 기기에서도 30일 동안 열려요.';
+  }
+  function hasCode() { try { return /^[A-Z0-9]{8}$/i.test(String(localStorage.getItem('pj_last_draft') || '')); } catch (e) { return false; } }
+  function footLabel() { return hasCode() ? '보관함에 담기' : state.me ? '태어난 날 저장하기' : '카카오로 시작하기'; }
+  function footPlace() {   // 결제 칸 바로 아래(사업자 정보보다 위)로 옮긴다
+    var f = $('pjResultFoot'), na = document.querySelector('#lock .nextact');
+    if (f && na && na.previousElementSibling !== f) na.parentNode.insertBefore(f, na);
+  }
+  function footSync() {
+    var rk = $('pjResultKeep'), b = $('pjSaveBtn'), f = $('pjResultFoot'), k = resultFootKeepText(), l = footLabel();
+    if (rk && rk.textContent !== k) rk.textContent = k;
+    if (b && b.firstChild && b.firstChild.textContent !== l) b.firstChild.textContent = l;
+    if (f) { var h = (!hasCode() && (loginOff() || !!(state.me && state.birth))); if (f.hidden !== h) f.hidden = h; }
   }
   function applyLoginMode() {
     var off = loginOff();
@@ -154,7 +167,7 @@
     var footNote = $('pjFootNote'); if (footNote) footNote.hidden = off;
     var claimForm = $('pjClaimForm'); if (claimForm) claimForm.hidden = off;
     var bar = $('pjLibLoginBar'); if (bar) bar.hidden = off || !!state.me;
-    var keepText = $('pjResultKeep'); if (keepText) keepText.textContent = resultFootKeepText();
+    footSync();
     var mySub = $('pjMySub'); if (mySub) mySub.textContent = off ? '이용 안내를 확인해요' : '내 계정과 이용 안내를 확인해요';
     if (off) {
       if ($('loginSheet') && !$('loginSheet').hidden) closeSheet(false);
@@ -185,6 +198,15 @@
   }
   function writeGuest(arr) {
     try { localStorage.setItem('pj_guest_library', JSON.stringify((arr || []).slice(0, 20))); } catch (e) { }
+  }
+  /* 이 창에서 방금 본 무료 풀이(창을 닫으면 지워짐) — 서버로 보내지 않는다 */
+  function backItems() {
+    var ks = [];
+    try { ks = (window.__pjBackList && window.__pjBackList()) || []; } catch (e) { }
+    return ks.map(function (x) {
+      return { id: null, kind: 'free', title: x.label + ' 무료 풀이', topic: x.key === 'ny' ? 'newyear' : x.key, topicLabel: x.label, productId: null, amount: 0,
+        deliverable: 'free', pagesLabel: null, savedAt: null, lastOpenedAt: null, openable: true, reason: null, claimMethod: 'guest', openPath: null, pdfPath: null, _back: x.key };
+    });
   }
   function guestAsItems() {
     return readGuest().map(function (x) {
@@ -338,6 +360,7 @@
   function metaLine(it, isGuest) {
     var kindTxt = it.deliverable === 'screen' ? '화면' : (it.deliverable === 'free' ? '무료' : 'PDF' + (it.pagesLabel ? ' ' + it.pagesLabel : ''));
     var s = kindTxt;
+    if (it._back) s += ' · 창을 닫으면 지워져요';
     if (it.savedAt) s += ' · ' + fmtDate(it.savedAt);
     if (it.reason === 'expired') s += ' · 보관 기간이 지난 풀이';
     else if (it.reason === 'refunded') s += ' · 환불된 풀이';
@@ -373,6 +396,7 @@
     return li;
   }
   function openCard(it, isGuest) {
+    if (it._back) { setTab('home'); try { window.__pjBackOpen(it._back); } catch (e) { } return; }
     if (it.reason === 'expired') { toast('보관 기간이 지난 풀이예요. 새로 풀이를 봐 주세요.'); return; }
     if (it.reason === 'refunded') { toast('환불된 풀이예요.'); return; }
     if (it.reason === 'preparing') { toast('아직 만드는 중이에요. 잠시 뒤 다시 열어 주세요.'); return; }
@@ -408,7 +432,7 @@
     var sec = $('pjLibSecLabel'); if (sec) sec.textContent = logged ? '내 풀이' : '최근 본 풀이';
     var tag = $('pjLibStoreTag'); if (tag) tag.textContent = logged ? '내 보관함' : '이 기기에 저장됨';
 
-    var all = logged ? (state.items || []) : guestAsItems();
+    var all = backItems().concat(logged ? (state.items || []) : guestAsItems());
     var counts = countByDeliverable(all);
     var chips = $('pjLibChips');
     if (chips) {
@@ -428,8 +452,8 @@
         var li = el('li');
         var box = el('div', 'pj-empty');
         var msg = logged
-          ? (state.items === null ? '보관함을 불러오는 중이에요…' : '아직 보관함에 담긴 풀이가 없어요. 무료 풀이를 보거나 예전 주문을 연결해 보세요.')
-          : '아직 이 기기에 담긴 풀이가 없어요. 무료 풀이를 보면 여기에 모여요.';
+          ? (state.items === null ? '보관함을 불러오는 중이에요…' : '아직 보관함에 담긴 풀이가 없어요. 예전 주문을 연결해 보세요.')
+          : '아직 본 풀이가 없어요. 무료 풀이를 보면 창을 닫을 때까지 여기서 다시 열 수 있어요.';
         box.appendChild(el('p', null, msg));
         var go = el('button', 'pj-freebtn', '무료로 내 사주 보기');
         go.type = 'button';
@@ -923,18 +947,19 @@
     var res = $('result');
     if (!res) return;
     if ($('pjResultFoot')) {
-      var rk = $('pjResultKeep'); if (rk) rk.textContent = resultFootKeepText();
+      footPlace(); footSync();
       return;
     }
     var foot = el('div', 'pj-resultfoot');
     foot.id = 'pjResultFoot';
     var keep = el('p', 'pj-keep', resultFootKeepText()); keep.id = 'pjResultKeep';
     foot.appendChild(keep);
-    var btn = el('button', 'pj-kakao block', '보관함에 담기');
+    var btn = el('button', 'pj-kakao block', footLabel());
     btn.type = 'button'; btn.id = 'pjSaveBtn';
     btn.appendChild(svgUse('pj-ic-lib'));
     foot.appendChild(btn);
     res.appendChild(foot);
+    footPlace(); footSync();
     btn.addEventListener('click', function () {
       if (!state.me) {
         ensureGuestDraftCode();
@@ -943,6 +968,7 @@
         return;
       }
       var code = ensureGuestDraftCode();
+      if (!code && !state.birth) { setTab('my'); return; }
       if (!code) { toast('담을 풀이 번호를 찾지 못했어요. 이 기기에서 본 풀이가 있으면 보관함에서 연결해 주세요.'); return; }
       // [#25895] 번호만으로 담지 않는다 — 보관함에서 결제할 때 적은 이메일을 확인한 뒤 담는다
       if ($('pjClaimCode')) $('pjClaimCode').value = code;
@@ -976,6 +1002,7 @@
       }
     } catch (e) { }
     if (pending) {
+      try { if (window.PJEV) window.PJEV(state.me ? 'login_ok' : 'login_no'); } catch (e) { }
       if (state.me) toast('카카오로 로그인했어요 · ' + (state.me.nickname || '') + '님');
       else toast('로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.');
       /* 2026-12-26 night P0: 로그인 복귀(성공·취소·뒤로 가기 모두) → 묻지 않고 보던 결과를 바로 펴고 보던 자리로 */
@@ -1237,6 +1264,7 @@
   /* ------------------------------ 화면 변화 감시(자동 입력·체크박스 재삽입) ------------------------------ */
   function observeDom() {
     var deb = 0;
+    try { var lkEl = $('lock'); if (lkEl) new MutationObserver(function () { footPlace(); }).observe(lkEl, { childList: true }); } catch (e) { }
     function kick() {
       clearTimeout(deb);
       deb = setTimeout(function () {

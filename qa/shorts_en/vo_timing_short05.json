@@ -1,0 +1,33 @@
+{
+ "dur": 15.0,
+ "tempo": 1.25,
+ "starts": [
+  0.05,
+  2.874,
+  6.044,
+  9.145,
+  12.94
+ ],
+ "durs": [
+  2.743,
+  3.089,
+  3.02,
+  3.715,
+  1.96
+ ],
+ "vo_texts": [
+  "Same date. Same clock time. Two different Day Masters.",
+  "January 15, 1995. 11:20 PM.",
+  "In Seoul: sun time 10:47 PM. The Midday Sun.",
+  "New York: sun time 11:24 PM. Next day. The Lantern.",
+  "Twenty-seven pages, fourteen ninety-nine."
+ ],
+ "screen_texts": [
+  "Same date. Same clock time. Two different Day Masters.",
+  "January 15, 1995. 11:20 PM.",
+  "In Seoul: sun time 10:47 PM. The Midday Sun.",
+  "New York: sun time 11:24 PM. Next day. The Lantern.",
+  "27-page personalized 2027 Bazi report · $14.99"
+ ],
+ "gap": 0.081
+}

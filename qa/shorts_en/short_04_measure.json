@@ -1,0 +1,171 @@
+{
+ "file": "short_04_ten_day_masters.mp4",
+ "footer_on_navy_t11.9": {
+  "box_row_y": 1300,
+  "box_left_px": 140,
+  "box_right_px": 939,
+  "box_width_px": 800,
+  "left_margin_px": 140,
+  "right_margin_px": 140,
+  "lr_diff_px": 0,
+  "box_top_px": 1196,
+  "box_bottom_px": 1410,
+  "box_height_px": 215,
+  "lines": [
+   {
+    "line": "url",
+    "ink_left_px": 177,
+    "ink_right_px": 903,
+    "ink_width_px": 727,
+    "gap_from_box_left_px": 37,
+    "gap_from_box_right_px": 36,
+    "diff_px": 1
+   },
+   {
+    "line": "price_ai",
+    "ink_left_px": 323,
+    "ink_right_px": 757,
+    "ink_width_px": 435,
+    "gap_from_box_left_px": 183,
+    "gap_from_box_right_px": 182,
+    "diff_px": 1
+   },
+   {
+    "line": "kasi",
+    "ink_left_px": 197,
+    "ink_right_px": 881,
+    "ink_width_px": 685,
+    "gap_from_box_left_px": 57,
+    "gap_from_box_right_px": 58,
+    "diff_px": 1
+   },
+   {
+    "line": "ent",
+    "ink_left_px": 313,
+    "ink_right_px": 767,
+    "ink_width_px": 455,
+    "gap_from_box_left_px": 173,
+    "gap_from_box_right_px": 172,
+    "diff_px": 1
+   }
+  ]
+ },
+ "footer_on_cream_t3.5": {
+  "box_row_y": 1300,
+  "box_left_px": 140,
+  "box_right_px": 939,
+  "box_width_px": 800,
+  "left_margin_px": 140,
+  "right_margin_px": 140,
+  "lr_diff_px": 0,
+  "box_top_px": 1196,
+  "box_bottom_px": 1410,
+  "box_height_px": 215,
+  "lines": [
+   {
+    "line": "url",
+    "ink_left_px": 177,
+    "ink_right_px": 903,
+    "ink_width_px": 727,
+    "gap_from_box_left_px": 37,
+    "gap_from_box_right_px": 36,
+    "diff_px": 1
+   },
+   {
+    "line": "price_ai",
+    "ink_left_px": 323,
+    "ink_right_px": 757,
+    "ink_width_px": 435,
+    "gap_from_box_left_px": 183,
+    "gap_from_box_right_px": 182,
+    "diff_px": 1
+   },
+   {
+    "line": "kasi",
+    "ink_left_px": 197,
+    "ink_right_px": 881,
+    "ink_width_px": 685,
+    "gap_from_box_left_px": 57,
+    "gap_from_box_right_px": 58,
+    "diff_px": 1
+   },
+   {
+    "line": "ent",
+    "ink_left_px": 313,
+    "ink_right_px": 766,
+    "ink_width_px": 454,
+    "gap_from_box_left_px": 173,
+    "gap_from_box_right_px": 173,
+    "diff_px": 0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "name": "S0_hook_chart_card",
+   "t": 1.5,
+   "row_y": 780,
+   "detector": "page",
+   "left_px": 100,
+   "right_px": 979,
+   "left_margin": 100,
+   "right_margin": 100,
+   "lr_diff": 0
+  },
+  {
+   "name": "S1_word1_card",
+   "t": 3.5,
+   "row_y": 700,
+   "detector": "gold",
+   "left_px": 140,
+   "right_px": 939,
+   "left_margin": 140,
+   "right_margin": 140,
+   "lr_diff": 0
+  },
+  {
+   "name": "S6_word6_card",
+   "t": 7.6,
+   "row_y": 700,
+   "detector": "gold",
+   "left_px": 140,
+   "right_px": 939,
+   "left_margin": 140,
+   "right_margin": 140,
+   "lr_diff": 0
+  },
+  {
+   "name": "S10_word10_card",
+   "t": 10.6,
+   "row_y": 700,
+   "detector": "gold",
+   "left_px": 140,
+   "right_px": 939,
+   "left_margin": 140,
+   "right_margin": 140,
+   "lr_diff": 0
+  },
+  {
+   "name": "S11_onlyten_panel",
+   "t": 11.9,
+   "row_y": 700,
+   "detector": "gold",
+   "left_px": 140,
+   "right_px": 939,
+   "left_margin": 140,
+   "right_margin": 140,
+   "lr_diff": 0
+  },
+  {
+   "name": "S12_cta_cards",
+   "t": 13.6,
+   "row_y": 800,
+   "detector": "nonbg",
+   "left_px": 130,
+   "right_px": 949,
+   "left_margin": 130,
+   "right_margin": 130,
+   "lr_diff": 0
+  }
+ ]
+}

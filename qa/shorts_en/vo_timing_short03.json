@@ -1,0 +1,33 @@
+{
+ "dur": 15.0,
+ "tempo": 1.25,
+ "starts": [
+  0.08,
+  3.663,
+  7.053,
+  11.1,
+  12.828
+ ],
+ "durs": [
+  3.383,
+  3.191,
+  3.847,
+  1.528,
+  2.022
+ ],
+ "vo_texts": [
+  "A baby born on February 5, 2027. Horse or Goat?",
+  "By Lunar New Year, still a Horse. The lunar year turns on February 6.",
+  "By the Bazi solar calendar, already a Goat. That year turns around February 4.",
+  "Same baby. Two calendars.",
+  "Twenty-seven pages, fourteen ninety-nine."
+ ],
+ "screen_texts": [
+  "A baby born on February 5, 2027. Horse or Goat?",
+  "By Lunar New Year, still a Horse. The lunar year turns on February 6.",
+  "By the Bazi solar calendar, already a Goat. That year turns around February 4.",
+  "Same baby. Two calendars.",
+  "27-page personalized 2027 Bazi report · $14.99"
+ ],
+ "gap": 0.2
+}

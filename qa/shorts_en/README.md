@@ -1,6 +1,30 @@
-# qa/shorts_en — 영어 유튜브 쇼츠 1호·2호 (Paljagyeol Korean Saju · @paljagyeol_en)
+# qa/shorts_en — 영어 유튜브 쇼츠 1~5호 (Paljagyeol Korean Saju · @paljagyeol_en)
 
-## Short 02 — "Born near 11 PM? Your Day Master may depend on it." (2026-12-28 21:15 KST)
+## Short 03 — "Horse or Goat?" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
+- `short_03_horse_or_goat.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 7,168,191 B, md5 `74b607940d910342c95d2d83576a6715`)
+- `short_03_REPORT.md` — 검수용 보고 (실측 수치·고지·사실 근거)
+- `short_03_script_en.md` — 타임라인·자막·내레이션 전문
+- `stills03/` · `short03_keyframes_4cut.png` · `short03_frame_hook.png` · `short03_frame_compare.png`
+- `vo_timing_short03.json` — VO 시작 0.080 · 3.663 · 7.053 · 11.100 · 12.828s (tempo **1.25x** ≤ 1.25)
+- `short_03_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
+
+## Short 04 — "Ten Day Masters" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
+- `short_04_ten_day_masters.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 5,618,860 B, md5 `0087ad29c330676e1dbbf8f5c40ac146`)
+- `short_04_REPORT.md` · `short_04_script_en.md`
+- `stills04/` · `short04_keyframes_4cut.png` · `short04_frame_hook.png` · `short04_frame_sun.png` · `short04_frame_onlyten.png`
+- `vo_timing_short04.json` — 훅 0.050 · 한자 10단어 슬롯 3.150+0.8×i (각 1.15x) · 3컷 11.200 · CTA 12.700 (메인 **1.25x**)
+- `short_04_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
+- **고정 댓글 메모**: `Please don't post your birth date here.` (업로드 시 필수)
+
+## Short 05 — "Same birthday, same clock, different chart" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
+- `short_05_same_birthday.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 5,895,394 B, md5 `b5ebf3ba6581af3eb65991bb5e2ba66e`)
+- `short_05_REPORT.md` · `short_05_script_en.md`
+- `stills05/` · `short05_keyframes_4cut.png` · `short05_frame_seoul.png` · `short05_frame_newyork.png`
+- `vo_timing_short05.json` — VO 시작 0.050 · 2.874 · 6.044 · 9.145 · 12.940s (tempo **1.25x** ≤ 1.25)
+- `short_05_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
+- **게시표 메모**: 2호(`Born near 11 PM?`, 12/28 22:38 게시)와 이틀 간격 유지 (클로드 21:23 지시)
+
+## Short 02 — "Born near 11 PM? Your Day Master may depend on it." (2026-12-28 21:15 KST · 클로드·뮤즈 쌍합격)
 - `short_02_born_11pm.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 7,408,779 B, md5 71d71028df58253a73f0a276be5e6c55)
 - `short_02_REPORT.md` — 검수용 보고 (실측 수치·고지·사실 근거)
 - `short_02_script_en.md` — 타임라인·자막·내레이션 전문
@@ -17,3 +41,8 @@
 
 ## 채널
 - `channel_en/` — CHANNEL_SETUP.md · profile_800.png · banner_2560x1440.png · https://www.youtube.com/@paljagyeol_en
+
+## 메모 — 내일(12/29) 18:00 한국 양띠 영상 (`zodiac_sheep_send`)
+- 파일: `mongsil_sheep.mp4` (7,855,374 B) — Discord **`#머니마니머니` 글 `1586883342605746279`** 첨부 (채널 `1583846102665404506`, 2026-12-28 08:07 KST 클로드 게시, 양띠+토끼+소 3편 중 1번 첨부) · **뮤즈 전달 확인** (뮤즈는 최근 100건 조회 범위 밖이라 직접 못 열었다고 보고 · 파일 열림 여부 확인 필요)
+- 내일 18:00 전 채널 동일 게시: 인스타·스레드(뮤즈) · 페이스북(클로드) · 한국 유튜브·틱톡(피클) · 첫 줄 「양띠 가족에게 보내 주세요. 2027년 손잡는 달이 세 번 있어요」 · UTM `zodiac_sheep_send` · 주소 `https://paljagyeol.com/?utm_source=<채널>&utm_medium=social&utm_campaign=zodiac_sheep_send#newyear`
+- (참고) `qa/mongsil_zodiac/` 에는 띠별 소리(`sheep.wav` 등)와 대본만 있고 mp4는 없음 — mp4는 위 Discord 첨부.

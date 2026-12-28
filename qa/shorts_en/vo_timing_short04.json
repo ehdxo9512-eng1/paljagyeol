@@ -1,0 +1,129 @@
+{
+ "dur": 15.0,
+ "tempo_main": 1.25,
+ "tempo_words": 1.15,
+ "hook_end": 3.15,
+ "word_t0": 3.15,
+ "slot": 0.8,
+ "words_end": 11.15,
+ "s11_start": 11.15,
+ "cta_start": 12.65,
+ "main": [
+  {
+   "tag": "A",
+   "start": 0.05,
+   "dur": 3.066,
+   "tempo": 1.25,
+   "vo": "Birth year gives your animal. Birth day gives your Day Master.",
+   "screen": "Birth year gives your animal. Birth day gives your Day Master."
+  },
+  {
+   "tag": "B",
+   "start": 11.2,
+   "dur": 1.419,
+   "tempo": 1.25,
+   "vo": "Only ten. Which one are you?",
+   "screen": "Only ten. Which one are you?"
+  },
+  {
+   "tag": "E",
+   "start": 12.7,
+   "dur": 1.767,
+   "tempo": 1.25,
+   "vo": "Twenty-seven pages, fourteen ninety-nine.",
+   "screen": "27-page personalized 2027 Bazi report · $14.99"
+  }
+ ],
+ "words": [
+  {
+   "i": 1,
+   "hanja": "甲",
+   "word": "Tree",
+   "slot_start": 3.15,
+   "start": 3.2,
+   "dur": 0.412,
+   "tempo": 1.15
+  },
+  {
+   "i": 2,
+   "hanja": "乙",
+   "word": "Vine",
+   "slot_start": 3.95,
+   "start": 4.0,
+   "dur": 0.658,
+   "tempo": 1.15
+  },
+  {
+   "i": 3,
+   "hanja": "丙",
+   "word": "Sun",
+   "slot_start": 4.75,
+   "start": 4.8,
+   "dur": 0.637,
+   "tempo": 1.15
+  },
+  {
+   "i": 4,
+   "hanja": "丁",
+   "word": "Lantern",
+   "slot_start": 5.55,
+   "start": 5.6,
+   "dur": 0.565,
+   "tempo": 1.15
+  },
+  {
+   "i": 5,
+   "hanja": "戊",
+   "word": "Mountain",
+   "slot_start": 6.35,
+   "start": 6.4,
+   "dur": 0.574,
+   "tempo": 1.15
+  },
+  {
+   "i": 6,
+   "hanja": "己",
+   "word": "Garden",
+   "slot_start": 7.15,
+   "start": 7.2,
+   "dur": 0.634,
+   "tempo": 1.15
+  },
+  {
+   "i": 7,
+   "hanja": "庚",
+   "word": "Metal",
+   "slot_start": 7.95,
+   "start": 8.0,
+   "dur": 0.575,
+   "tempo": 1.15
+  },
+  {
+   "i": 8,
+   "hanja": "辛",
+   "word": "Gem",
+   "slot_start": 8.75,
+   "start": 8.8,
+   "dur": 0.462,
+   "tempo": 1.15
+  },
+  {
+   "i": 9,
+   "hanja": "壬",
+   "word": "River",
+   "slot_start": 9.55,
+   "start": 9.6,
+   "dur": 0.47,
+   "tempo": 1.15
+  },
+  {
+   "i": 10,
+   "hanja": "癸",
+   "word": "Rain",
+   "slot_start": 10.35,
+   "start": 10.4,
+   "dur": 0.352,
+   "tempo": 1.15
+  }
+ ]
+}

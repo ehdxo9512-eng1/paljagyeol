@@ -32,7 +32,7 @@ VO 시작 시각: 훅 `0.050`(3.066초) · 한자 10단어 슬롯 시작 `3.150 
 | 4 | 丁 | DING · Yin Fire | Lantern | The Lantern |
 | 5 | 戊 | WU · Yang Earth | Mountain | The Mountain |
 | 6 | 己 | JI · Yin Earth | Garden | The Garden Soil |
-| 7 | 庚 | GENG · Yang Metal | Metal | The Raw Iron |
+| 7 | 庚 | GENG · Yang Metal | Metal | The Raw Metal |
 | 8 | 辛 | XIN · Yin Metal | Gem | The Polished Gem |
 | 9 | 壬 | REN · Yang Water | River | The River and Sea |
 | 10 | 癸 | GUI · Yin Water | Rain | The Dew and Spring Rain |

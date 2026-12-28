@@ -1,7 +1,7 @@
-# qa/shorts_en — 영어 유튜브 쇼츠 5호 「Same birthday, same clock, different chart」 검수용 보고 (v1 · 2026-12-28 21:55 KST)
+# qa/shorts_en — 영어 유튜브 쇼츠 5호 「Same birthday, same clock, different chart」 검수용 보고 (v1.1 · 2026-12-28 22:02 KST)
 
 ## 파일
-- `short_05_same_birthday.mp4` — **15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo 200kbps · 5,895,394 B · md5 `b5ebf3ba6581af3eb65991bb5e2ba66e`** (영어 VO Achird **1.25x** + 앰비언트 배경음악 더킹 · 지출 0원 · 통합 라우드니스 −16.6 LUFS · 피크 −1.0 dBFS)
+- `short_05_same_birthday.mp4` — **15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo 200kbps · 5,883,990 B · md5 `46b607cc16d13bf82fcfa78733f78a0b`** (영어 VO Achird **1.25x** + 앰비언트 배경음악 더킹 · 지출 0원 · 통합 라우드니스 −16.6 LUFS · 피크 −1.0 dBFS)
 - `short_05_script_en.md` — 타임라인·화면 자막·내레이션 전문 (실측 수치 포함)
 - `stills05/` (5컷 실사 프레임) · `short05_keyframes_4cut.png` (4컷 시트) · `short05_frame_seoul.png` · `short05_frame_newyork.png`
 - `vo_timing_short05.json` — VO 시작 0.050 · 2.874 · 6.044 · 9.145 · 12.940s (2.743 · 3.089 · 3.020 · 3.715 · 1.960s, 간격 0.081s, tempo **1.25**)
@@ -10,8 +10,8 @@
 ## 클로드·뮤즈 21:23 합의안 반영 (스크립트 · 1.25x 한도로 일부 문구 축약)
 | 시간(실제) | 화면 자막 | VO |
 |---|---|---|
-| 0.000–2.824 | `Same date.` / `Same clock time.` / `Two different Day Masters.` + 패널 `SAME BIRTH MOMENT` `JAN 15, 1995` `11:20 PM` `SEOUL · NEW YORK` | Same date. Same clock time. Two different Day Masters. |
-| 2.824–5.994 | `January 15, 1995.` + 패널 `SAME CLOCK TIME` `11:20 PM` `SEOUL` `NEW YORK` `One date. One clock time. Two cities.` | January 15, 1995. 11:20 PM. |
+| 0.000–2.824 | `Same date.` / `Same clock time.` / `Two different Day Masters.` + 패널 `SAME CLOCK TIME` `JAN 15, 1995` `11:20 PM` `SEOUL · NEW YORK` | Same date. Same clock time. Two different Day Masters. |
+| 2.824–5.994 | `January 15, 1995.` + 패널 `TWO CITIES` `11:20 PM` `SEOUL` `NEW YORK` `One date. One clock time. Two cities.` | January 15, 1995. 11:20 PM. |
 | 5.994–9.095 | `In Seoul: sun time` / `10:47 PM` / `The Midday Sun.` + 사기둥 `甲戌 丁丑 丙午 己亥` (DAY 금테) + `丙 Bing · Yang Fire` + 작은 글 | In Seoul: sun time 10:47 PM. The Midday Sun. |
 | 9.095–12.890 | `New York: sun time` / `11:24 PM` / `Next day. The Lantern.` + 사기둥 `甲戌 丁丑 丁未 庚子` (DAY 금테) + `丁 Ding · Yin Fire` + 작은 글 | New York: sun time 11:24 PM. Next day. The Lantern. |
 | 12.890–15.000 | `27-page personalized` / `2027 Bazi report` / `$14.99` | Twenty-seven pages, fourteen ninety-nine. |
@@ -45,3 +45,8 @@
 - **클로드**: ① 서울 10:47 PM 丙 / 뉴욕 11:24 PM 丁·다음 날 · 사기둥 4열 일치 ② 밤 11시 태양시 규약·학파 고지 ③ 축약 문구(3·4컷) 사실 유지 확인 ④ 픽셀 실측(상자 140/140, 줄별 ≤1px) ⑤ 소리(VO **1.25x** · 5문장)
 - **뮤즈**: ① 영어 자연스러움·모바일 가독성 ② 사기둥 4칸·작은 글(32px) ③ 4컷 시트 눈 검수
 - **유튜브 업로드: 하지 않음** — 검수 합격 후 진행 (2호와 이틀 간격)
+
+## v1.1 수정 (클로드 21:58 검수 반영)
+- 1컷 패널 `SAME BIRTH MOMENT` → **`SAME CLOCK TIME`** (서울·뉴욕 11:20 PM은 같은 순간이 아님)
+- 2컷 패널 `SAME CLOCK TIME` → **`TWO CITIES`**
+- 재인코딩: 5,883,990 B · md5 `46b607cc16d13bf82fcfa78733f78a0b` · 사기둥·태양시·학파 글은 그대로.

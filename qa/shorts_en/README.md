@@ -1,27 +1,30 @@
 # qa/shorts_en — 영어 유튜브 쇼츠 1~5호 (Paljagyeol Korean Saju · @paljagyeol_en)
 
-## Short 03 — "Horse or Goat?" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
-- `short_03_horse_or_goat.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 7,168,191 B, md5 `74b607940d910342c95d2d83576a6715`)
+## Short 03 — "Horse or Goat?" (v1.1, 2026-12-28 22:02 KST · 클로드 21:58 "한 곳 고치면 합격" 반영)
+- `short_03_horse_or_goat.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1.1, 7,183,610 B, md5 `b129bf89f9f308e938bcc14475f3eddf`)
 - `short_03_REPORT.md` — 검수용 보고 (실측 수치·고지·사실 근거)
 - `short_03_script_en.md` — 타임라인·자막·내레이션 전문
 - `stills03/` · `short03_keyframes_4cut.png` · `short03_frame_hook.png` · `short03_frame_compare.png`
 - `vo_timing_short03.json` — VO 시작 0.080 · 3.663 · 7.053 · 11.100 · 12.828s (tempo **1.25x** ≤ 1.25)
 - `short_03_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
+- v1.1: 2컷 패널 `The lunar year turns on` → `The lunar year turns on February 6.` (클로드 21:58 지적)
 
-## Short 04 — "Ten Day Masters" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
+## Short 04 — "Ten Day Masters" (v1, 2026-12-28 21:55 KST · 클로드 21:58 **합격** → 12/29 09:30 게시)
 - `short_04_ten_day_masters.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 5,618,860 B, md5 `0087ad29c330676e1dbbf8f5c40ac146`)
 - `short_04_REPORT.md` · `short_04_script_en.md`
 - `stills04/` · `short04_keyframes_4cut.png` · `short04_frame_hook.png` · `short04_frame_sun.png` · `short04_frame_onlyten.png`
 - `vo_timing_short04.json` — 훅 0.050 · 한자 10단어 슬롯 3.150+0.8×i (각 1.15x) · 3컷 11.200 · CTA 12.700 (메인 **1.25x**)
 - `short_04_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
 - **고정 댓글 메모**: `Please don't post your birth date here.` (업로드 시 필수)
+- (설명서) 庚 정식명 `The Raw Iron` → `The Raw Metal` (클로드 21:58: 책 최신본 반영, 영상 글자는 `Metal` 그대로)
 
-## Short 05 — "Same birthday, same clock, different chart" (v1, 2026-12-28 21:55 KST · 검수 요청 중)
-- `short_05_same_birthday.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 5,895,394 B, md5 `b5ebf3ba6581af3eb65991bb5e2ba66e`)
+## Short 05 — "Same birthday, same clock, different chart" (v1.1, 2026-12-28 22:02 KST · 클로드 21:58 반영)
+- `short_05_same_birthday.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1.1, 5,883,990 B, md5 `46b607cc16d13bf82fcfa78733f78a0b`)
 - `short_05_REPORT.md` · `short_05_script_en.md`
 - `stills05/` · `short05_keyframes_4cut.png` · `short05_frame_seoul.png` · `short05_frame_newyork.png`
 - `vo_timing_short05.json` — VO 시작 0.050 · 2.874 · 6.044 · 9.145 · 12.940s (tempo **1.25x** ≤ 1.25)
 - `short_05_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px
+- v1.1: 1컷 패널 `SAME BIRTH MOMENT` → `SAME CLOCK TIME`, 2컷 `SAME CLOCK TIME` → `TWO CITIES` (클로드 21:58 지적)
 - **게시표 메모**: 2호(`Born near 11 PM?`, 12/28 22:38 게시)와 이틀 간격 유지 (클로드 21:23 지시)
 
 ## Short 02 — "Born near 11 PM? Your Day Master may depend on it." (2026-12-28 21:15 KST · 클로드·뮤즈 쌍합격)

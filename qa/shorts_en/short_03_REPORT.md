@@ -1,7 +1,7 @@
-# qa/shorts_en — 영어 유튜브 쇼츠 3호 「Horse or Goat?」 검수용 보고 (v1 · 2026-12-28 21:55 KST)
+# qa/shorts_en — 영어 유튜브 쇼츠 3호 「Horse or Goat?」 검수용 보고 (v1.1 · 2026-12-28 22:02 KST)
 
 ## 파일
-- `short_03_horse_or_goat.mp4` — **15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo 198kbps · 7,168,191 B · md5 `74b607940d910342c95d2d83576a6715`** (영어 VO Achird **1.25x** + 앰비언트 배경음악 더킹 · 지출 0원 · 통합 라우드니스 −15.0 LUFS · 피크 −0.8 dBFS)
+- `short_03_horse_or_goat.mp4` — **15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo 198kbps · 7,183,610 B · md5 `b129bf89f9f308e938bcc14475f3eddf`** (영어 VO Achird **1.25x** + 앰비언트 배경음악 더킹 · 지출 0원 · 통합 라우드니스 −15.0 LUFS · 피크 −0.8 dBFS)
 - `short_03_script_en.md` — 타임라인·화면 자막·내레이션 전문 (실측 수치 포함)
 - `stills03/` (5컷 실사 프레임) · `short03_keyframes_4cut.png` (4컷 시트) · `short03_frame_hook.png` · `short03_frame_compare.png`
 - `vo_timing_short03.json` — VO 시작 0.080 · 3.663 · 7.053 · 11.100 · 12.828s (3.383 · 3.191 · 3.847 · 1.528 · 2.022s, 간격 0.200s, tempo **1.25**)
@@ -11,7 +11,7 @@
 | 시간(실제) | 화면 자막 | VO |
 |---|---|---|
 | 0.000–3.613 | `A baby born on` / `February 5, 2027.` / `Horse or Goat?` + 캘린더 카드 `FEBRUARY 2027 · FRIDAY` `5` `HORSE or GOAT` | A baby born on February 5, 2027. Horse or Goat? |
-| 3.613–7.003 | `By Lunar New Year,` / `still a Horse.` + `LUNAR NEW YEAR 2027` `FEB 6` `STILL A HORSE` + 작은 글 | By Lunar New Year, still a Horse. The lunar year turns on February 6. |
+| 3.613–7.003 | `By Lunar New Year,` / `still a Horse.` + `LUNAR NEW YEAR 2027` `FEB 6` `The lunar year turns on February 6.` `STILL A HORSE` + 작은 글 | By Lunar New Year, still a Horse. The lunar year turns on February 6. |
 | 7.003–11.050 | `By the Bazi solar calendar,` / `already a Goat.` + `BAZI SOLAR CALENDAR` `AROUND FEB 4` `That year turns around February 4.` `ALREADY A GOAT` + `In U.S. Eastern time, the turn is the evening of February 3.` + 작은 글 | By the Bazi solar calendar, already a Goat. That year turns around February 4. |
 | 11.050–12.778 | `Same baby.` / `Two calendars.` + 비교 패널(음력 FEB 6 HORSE ↔ Bazi AROUND FEB 4 GOAT) + 작은 글 | Same baby. Two calendars. |
 | 12.778–15.000 | `27-page personalized` / `2027 Bazi report` / `$14.99` | Twenty-seven pages, fourteen ninety-nine. |
@@ -41,3 +41,7 @@
 - **클로드**: ① 음력(중국 2/6·한국 2/7) vs Bazi(around 2/4 · 미국 동부 2/3 저녁) 표현 ② `around` 유지·우열 질문 없음 ③ 픽셀 실측(상자 140/140, 줄별 ≤1px) ④ 소리(VO **1.25x** · 5문장 · 단어 순서)
 - **뮤즈**: ① 영어 자연스러움·모바일 가독성 ② 작은 글(34/32px) ③ 4컷 시트 눈 검수
 - **유튜브 업로드: 하지 않음** — 검수 합격 후 진행
+
+## v1.1 수정 (클로드 21:58 검수 반영)
+- 2컷 패널: `The lunar year turns on` → **`The lunar year turns on February 6.`** (문장 연결 · 큰 `FEB 6` 유지) — 재인코딩 7,183,610 B · md5 `b129bf89f9f308e938bcc14475f3eddf`
+- 나머지(날짜·요일·미국 2/3 저녁·픽셀 140/140)는 클로드 확인대로 유지.

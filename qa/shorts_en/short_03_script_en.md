@@ -1,7 +1,7 @@
-# Short 03 — "Horse or Goat?" (EN) — 최종 스크립트·자막 대본 (v1 · 클로드·뮤즈 21:23 합의안 · VO ≤1.25x)
+# Short 03 — "Horse or Goat?" (EN) — 최종 스크립트·자막 대본 (v1.1 · 클로드·뮤즈 21:23 합의안 · 클로드 21:58 검수 반영 · VO ≤1.25x)
 
 - 파일: `work/side-biz-etsy-bazi-en/shorts_en/short_03_horse_or_goat.mp4`
-- 규격: 1080×1920 (9:16) · 15.000초 · 30fps · H.264 High / yuv420p · AAC 48kHz stereo 198kbps · 7,168,191 B · md5 `74b607940d910342c95d2d83576a6715`
+- 규격: 1080×1920 (9:16) · 15.000초 · 30fps · H.264 High / yuv420p · AAC 48kHz stereo 198kbps · 7,183,610 B · md5 `b129bf89f9f308e938bcc14475f3eddf`
 - 음성: 영어 남성 내레이션 (Achird, media-generation `speech` · **1.25x** · 5문장) · 배경음악: 1호와 같은 생성형 앰비언트(`audio/bed_try1.mp3`, VO 아래 자동 더킹) · 통합 라우드니스 −15.0 LUFS · 피크 −0.8 dBFS
 - 화면 소재: 실제 27쪽 리포트 `builder_v3/v3/out_1993_f.pdf` (Casey 샘플 · 1993-04-12 09:15 서울) 3x 렌더 → p.1 표지 · p.3 사기둥 (5컷 CTA 카드 + 샘플 캡션)
 - 지출: 0원 · 과장 문구 0건 · AI 고지·KASI 고지 상시 표시 · `around` 유지 · 「어느 쪽이 맞나」 질문 문구 없음
@@ -12,7 +12,7 @@
 | # | 시간 (초) | 화면 자막 (ON-SCREEN) | 내레이션 (VO) | 비주얼 |
 |---|---|---|---|---|
 | 1 | **0.000–3.613** | **A baby born on** / **February 5, 2027.** / **Horse or Goat?** + 캘린더 카드 `FEBRUARY 2027 · FRIDAY` / `5` / `HORSE or GOAT` | "A baby born on February 5, 2027. Horse or Goat?" | 다크 네이비 · 크림 캘린더 카드(140/140px) |
-| 2 | **3.613–7.003** | **By Lunar New Year,** / **still a Horse.** + 패널 `LUNAR NEW YEAR 2027` / `FEB 6` / `The lunar year turns on` / `STILL A HORSE` + 작은 글 `Date by China time.` / `In Korea, Lunar New Year 2027 is February 7.` | "By Lunar New Year, still a Horse. The lunar year turns on February 6." | 크림 배경 · 800px 남색 패널 (140/140px) |
+| 2 | **3.613–7.003** | **By Lunar New Year,** / **still a Horse.** + 패널 `LUNAR NEW YEAR 2027` / `FEB 6` / `The lunar year turns on February 6.` / `STILL A HORSE` + 작은 글 `Date by China time.` / `In Korea, Lunar New Year 2027 is February 7.` | "By Lunar New Year, still a Horse. The lunar year turns on February 6." | 크림 배경 · 800px 남색 패널 (140/140px) |
 | 3 | **7.003–11.050** | **By the Bazi solar calendar,** / **already a Goat.** + 패널 `BAZI SOLAR CALENDAR` / `AROUND FEB 4` / `That year turns around February 4.` / `ALREADY A GOAT` / `In U.S. Eastern time, the turn is the evening of February 3.` + 작은 글(중국·한국 날짜) | "By the Bazi solar calendar, already a Goat. That year turns around February 4." | 다크 네이비 · 800px 패널 (140/140px) — `around` 유지 |
 | 4 | **11.050–12.778** | **Same baby.** / **Two calendars.** + 비교 패널 `BORN FEBRUARY 5, 2027` / `LUNAR NEW YEAR · FEB 6 · HORSE` / `BAZI SOLAR CALENDAR · AROUND FEB 4 · GOAT` + 작은 글(중국·한국 날짜) | "Same baby. Two calendars." | 크림 배경 · 800px 비교 패널 (140/140px) |
 | 5 | **12.778–15.000** | **27-page personalized** / **2027 Bazi report** / **$14.99** | "Twenty-seven pages, fourteen ninety-nine." | 다크 네이비 · p.3 + p.1 카드(130/130px) · 하단 4줄 주소 카드 |
@@ -65,7 +65,7 @@ VO 시작 시각: `0.080 · 3.663 · 7.053 · 11.100 · 12.828`초 (`audio3/vo_t
 2. `A baby born on` / `February 5, 2027.` / `Horse or Goat?`
 3. `FEBRUARY 2027 · FRIDAY` / `5` / `HORSE` `or` `GOAT`
 4. `By Lunar New Year,` / `still a Horse.`
-5. `LUNAR NEW YEAR 2027` / `FEB 6` / `The lunar year turns on` / `STILL A HORSE`
+5. `LUNAR NEW YEAR 2027` / `FEB 6` / `The lunar year turns on February 6.` / `STILL A HORSE`
 6. `Date by China time.` / `In Korea, Lunar New Year 2027 is February 7.`
 7. `By the Bazi solar calendar,` / `already a Goat.`
 8. `BAZI SOLAR CALENDAR` / `AROUND FEB 4` / `That year turns around February 4.` / `ALREADY A GOAT` / `In U.S. Eastern time, the turn is the evening of February 3.`
@@ -78,3 +78,7 @@ VO 시작 시각: `0.080 · 3.663 · 7.053 · 11.100 · 12.828`초 (`audio3/vo_t
 ## 절대 미사용 문구 (검증)
 
 `#1`, `best`, `guaranteed`, `100% accurate`, `wrong Day Master`, 조회수·판매수, 가짜 후기, 「어느 달력이 맞나」 질문 — 0건. `around` 유지 확인.
+
+## v1.1 수정 (클로드 21:58 검수 반영)
+- 2컷 패널 문장 연결: `The lunar year turns on` → `The lunar year turns on February 6.` (FEB 6 큰 글씨 유지, `STILL A HORSE` 배지)
+- 재인코딩: 7,183,610 B · md5 `b129bf89f9f308e938bcc14475f3eddf`

@@ -17,7 +17,7 @@
 
 ※ 명목 구간(0–3 / 3–11 / 11–12.5 / 12.5–15초)은 VO 길이에 맞춰 장면 전환만 조정 — 한자 10개는 **정확히 0.8초 간격**(3.15~11.15초).
 ※ 3컷 문구는 1.25x 한도에 맞춰 `There are only ten. Which one are you?` → `Only ten. Which one are you?` (2단어 줄임 · 뜻 동일).
-※ **한자 이름**: 합의 원고의 짧은 이름(`Tree/Vine/Sun/Lantern/Mountain/Garden/Metal/Gem/River/Rain`) 그대로 — 리포트 p.6 「The ten Day Masters」의 같은 글자(정식명 The Tall Tree / The Vine and Flower / The Midday Sun / The Lantern / The Mountain / The Garden Soil / The Raw Iron / The Polished Gem / The River and Sea / The Dew and Spring Rain) · 대조표 `short_04_script_en.md`.
+※ **한자 이름**: 합의 원고의 짧은 이름(`Tree/Vine/Sun/Lantern/Mountain/Garden/Metal/Gem/River/Rain`) 그대로 — 리포트 p.6 「The ten Day Masters」의 같은 글자(정식명 The Tall Tree / The Vine and Flower / The Midday Sun / The Lantern / The Mountain / The Garden Soil / The Raw Metal / The Polished Gem / The River and Sea / The Dew and Spring Rain) · 대조표 `short_04_script_en.md`.
 ※ CTA 내레이션은 `Twenty-seven pages, fourteen ninety-nine.` — `$14.99 · Made with AI tools`는 하단 2번째 줄 전 장면 상시.
 
 ## 픽셀 실측 (인코딩된 mp4에서 뽑은 프레임 · `short_04_measure.json`)

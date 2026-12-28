@@ -1,7 +1,7 @@
-# Short 05 — "Same birthday, same clock, different chart" (EN) — 최종 스크립트·자막 대본 (v1 · 클로드·뮤즈 21:23 합의안 · VO ≤1.25x)
+# Short 05 — "Same birthday, same clock, different chart" (EN) — 최종 스크립트·자막 대본 (v1.1 · 클로드·뮤즈 21:23 합의안 · 클로드 21:58 검수 반영 · VO ≤1.25x)
 
 - 파일: `work/side-biz-etsy-bazi-en/shorts_en/short_05_same_birthday.mp4`
-- 규격: 1080×1920 (9:16) · 15.000초 · 30fps · H.264 High / yuv420p · AAC 48kHz stereo 200kbps · 5,895,394 B · md5 `b5ebf3ba6581af3eb65991bb5e2ba66e`
+- 규격: 1080×1920 (9:16) · 15.000초 · 30fps · H.264 High / yuv420p · AAC 48kHz stereo 200kbps · 5,883,990 B · md5 `46b607cc16d13bf82fcfa78733f78a0b`
 - 음성: 영어 남성 내레이션 (Achird, media-generation `speech` · **1.25x** · 5문장) · 배경음악: 생성형 앰비언트(`audio/bed_try1.mp3`, VO 아래 자동 더킹) · 통합 라우드니스 −16.6 LUFS · 피크 −1.0 dBFS
 - 화면 소재: 실제 27쪽 리포트 `builder_v3/v3/out_1993_f.pdf` (Casey 샘플) 3x 렌더 → p.1 표지 · p.3 사기둥 (5컷 CTA 카드 + 샘플 캡션). 사기둥 패널은 합의된 두 차트(서울 甲戌 丁丑 丙午 己亥 · 뉴욕 甲戌 丁丑 丁未 庚子)를 직접 그림.
 - 지출: 0원 · 과장 문구 0건 · AI 고지·KASI 고지 상시 표시 · 학파 고지 6.0–12.9초 상시 표시
@@ -12,8 +12,8 @@
 
 | # | 시간 (초) | 화면 자막 (ON-SCREEN) | 내레이션 (VO) | 비주얼 |
 |---|---|---|---|---|
-| 1 | **0.000–2.824** | **Same date.** / **Same clock time.** / **Two different Day Masters.** + 패널 `SAME BIRTH MOMENT` / `JAN 15, 1995` / `11:20 PM` / `SEOUL · NEW YORK` | "Same date. Same clock time. Two different Day Masters." | 다크 네이비 · 800px 패널 (140/140px) |
-| 2 | **2.824–5.994** | **January 15, 1995.** + 패널 `SAME CLOCK TIME` / **11:20 PM** / `SEOUL` `NEW YORK` / `One date. One clock time. Two cities.` | "January 15, 1995. 11:20 PM." | 크림 배경 · 800px 남색 패널 (140/140px) |
+| 1 | **0.000–2.824** | **Same date.** / **Same clock time.** / **Two different Day Masters.** + 패널 `SAME CLOCK TIME` / `JAN 15, 1995` / `11:20 PM` / `SEOUL · NEW YORK` | "Same date. Same clock time. Two different Day Masters." | 다크 네이비 · 800px 패널 (140/140px) |
+| 2 | **2.824–5.994** | **January 15, 1995.** + 패널 `TWO CITIES` / **11:20 PM** / `SEOUL` `NEW YORK` / `One date. One clock time. Two cities.` | "January 15, 1995. 11:20 PM." | 크림 배경 · 800px 남색 패널 (140/140px) |
 | 3 | **5.994–9.095** | **In Seoul: sun time** / **10:47 PM** / **The Midday Sun.** + 사기둥 `SEOUL · FOUR PILLARS` 甲戌 丁丑 **丙午** 己亥 + `丙 Bing · Yang Fire` + 작은 글 | "In Seoul: sun time 10:47 PM. The Midday Sun." | 다크 네이비 · 800px 패널 (140/140px) · DAY 기둥 금박 테두리 |
 | 4 | **9.095–12.890** | **New York: sun time** / **11:24 PM** / **Next day. The Lantern.** + 사기둥 `NEW YORK · FOUR PILLARS` 甲戌 丁丑 **丁未** 庚子 + `丁 Ding · Yin Fire` + 작은 글 | "New York: sun time 11:24 PM. Next day. The Lantern." | 다크 네이비 · 800px 패널 (140/140px) · DAY 기둥 금박 테두리 |
 | 5 | **12.890–15.000** | **27-page personalized** / **2027 Bazi report** / **$14.99** | "Twenty-seven pages, fourteen ninety-nine." | 다크 네이비 · p.3 + p.1 카드(130/130px) · 하단 4줄 주소 카드 |
@@ -58,9 +58,9 @@ VO 시작 시각: `0.050 · 2.874 · 6.044 · 9.145 · 12.940`초 (`audio5/vo_ti
 
 1. `PALJAGYEOL · KOREAN SAJU`
 2. `Same date.` / `Same clock time.` / `Two different Day Masters.`
-3. `SAME BIRTH MOMENT` / `JAN 15, 1995` / `11:20 PM` / `SEOUL · NEW YORK`
+3. `SAME CLOCK TIME` / `JAN 15, 1995` / `11:20 PM` / `SEOUL · NEW YORK`
 4. `January 15, 1995.`
-5. `SAME CLOCK TIME` / `11:20 PM` / `SEOUL` `NEW YORK` / `One date. One clock time. Two cities.`
+5. `TWO CITIES` / `11:20 PM` / `SEOUL` `NEW YORK` / `One date. One clock time. Two cities.`
 6. `In Seoul: sun time` / `10:47 PM` / `The Midday Sun.`
 7. `SEOUL · FOUR PILLARS` / `YEAR 甲戌` `MONTH 丁丑` `DAY 丙午` `HOUR 己亥` / `丙 Bing · Yang Fire`
 8. `New York: sun time` / `11:24 PM` / `Next day. The Lantern.`
@@ -73,3 +73,8 @@ VO 시작 시각: `0.050 · 2.874 · 6.044 · 9.145 · 12.940`초 (`audio5/vo_ti
 ## 절대 미사용 문구 (검증)
 
 `#1`, `best`, `guaranteed`, `100% accurate`, `wrong Day Master`, 조회수·판매수, 가짜 후기 — 0건.
+
+## v1.1 수정 (클로드 21:58 검수 반영)
+- 1컷 패널 `SAME BIRTH MOMENT` → **`SAME CLOCK TIME`** (서울 밤 11:20과 뉴욕 밤 11:20은 같은 순간이 아니라 14시간 차이)
+- 2컷 패널 `SAME CLOCK TIME` → **`TWO CITIES`**
+- 재인코딩: 5,883,990 B · md5 `46b607cc16d13bf82fcfa78733f78a0b` · 사기둥·태양시·학파 글은 그대로.

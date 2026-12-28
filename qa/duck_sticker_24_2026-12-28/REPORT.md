@@ -58,3 +58,5 @@
 - `https://raw.githubusercontent.com/ehdxo9512-eng1/paljagyeol/qa/qa/duck_sticker_24_2026-12-28/contact_sheet_ko.png`
 - `https://raw.githubusercontent.com/ehdxo9512-eng1/paljagyeol/qa/qa/duck_sticker_24_2026-12-28/contact_sheet_jp.png`
 - 폴더: `qa/duck_sticker_24_2026-12-28/ogq/` · `line_ko/` · `line_jp/` · `METADATA.md` · `qa_report.json` · `prompts.json`
+
+- Discord 게시 `1586987865240240208` (2026-12-28 15:04 KST · contact_sheet_ko.png + contact_sheet_jp.png 첨부) · qa commit `98f6bc1`

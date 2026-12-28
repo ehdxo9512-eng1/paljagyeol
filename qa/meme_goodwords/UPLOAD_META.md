@@ -1,7 +1,7 @@
 # 📤 UPLOAD_META — 팔자결 밈 릴스 「좋은 말만 해드리진 않아요」 (15초)
 
 > **상태: 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 검수 통과 뒤 아래 값으로 올린다.
-> 영상: `paljagyeol_meme_goodwords_15s.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 10.73MB · SHA-256 `70080a5c…6e606fa`)
+> 영상: `paljagyeol_meme_goodwords_15s.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 10.73MB · SHA-256 `70080a5c…5be606fa`)
 > UTM: `utm_source=youtube&utm_medium=shorts&utm_campaign=meme_goodwords_1229` (한국 쇼츠 기준 · TikTok은 `utm_source=tiktok&utm_medium=organic&utm_campaign=meme_goodwords_1229`)
 
 ---

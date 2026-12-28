@@ -1,0 +1,12 @@
+pages: 20 (expected 20) -> PASS
+page size 612x792 pt (US Letter) all 20 pages -> PASS
+Korean (Hangul) characters: 0 -> PASS
+CJK glyphs drawn with non-CJK fonts (tofu risk): 0 -> PASS
+required facts/strings present: 29/29 -> PASS
+promise/guarantee phrases: 0 -> PASS ; 'does not guarantee/promise' present: True
+bottom empty gap (interior pages): worst p19 100.8pt = 12.7% (limit 15%) -> PASS
+pages with <120 chars: none -> PASS
+fonts embedded: 5 -> ['AAAAAA+Cinzel-Regular', 'AAAAAA+CormorantGaramond-LightItalic', 'AAAAAA+Jost-Regular', 'AAAAAA+NotoSerifCJKKR-Regular', 'AAAAAA+PlayfairDisplay-Regular'] ...
+images placed: 2, lowest effective DPI: 757.9 -> PASS
+
+OVERALL: ALL PASS

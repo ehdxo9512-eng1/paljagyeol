@@ -1,0 +1,416 @@
+{
+ "NY": {
+  "비견": {
+   "t": "A year of standing on your own feet",
+   "b": "Energy just like your own stays beside you all year, so your power to decide and push ahead grows. It's a good time to prepare for the independence or fresh start you've put off, and to meet people who think like you. You may dig in your heels, so ask for one more opinion before big decisions.",
+   "c": "Don't carry everything alone"
+  },
+  "겁재": {
+   "t": "A year that toughens you through competition",
+   "b": "You'll be measured against people in similar positions more often. Each clash makes your own standards clearer, and moving together takes you farther than going alone. Take your time with impulse spending or anything that ties you to someone else's trouble, like co-signing.",
+   "c": "Cut back on impulse promises and spending"
+  },
+  "식신": {
+   "t": "A year your talents bloom",
+   "b": "The talent and ease inside you flow out naturally. Learning, making and sharing all gain energy, and body and mind tend to relax. Keep doing something you love, even in small ways, and you'll likely have something to show by year's end.",
+   "c": "Don't let comfort slow you down"
+  },
+  "상관": {
+   "t": "A year to express yourself beyond the frame",
+   "b": "New ideas and things you want to say keep coming. It's a good time to change a familiar way of doing things or to show work under your own name. Your words can turn sharp, so soften them once before speaking to a boss or signing a contract.",
+   "c": "Let emotional words rest for a day"
+  },
+  "편재": {
+   "t": "A year your world widens",
+   "b": "People and chances flow in from outside. New work, new meetings and new places bring unexpected links. What comes in can go out just as easily, so choose one thing you will keep before you begin.",
+   "c": "Don't start many things at once"
+  },
+  "정재": {
+   "t": "A year that builds up steadily",
+   "b": "What you look after carefully stays in your hands. It's a good time to put your life and work in order and to earn trust by keeping promises. Small habits change this year more than one big win.",
+   "c": "Don't save so hard that you skip the rest you need"
+  },
+  "편관": {
+   "t": "A year you grow by holding on",
+   "b": "Responsibility and pressure arrive together. Some things may feel like too much, but each one you get past makes your skills and your place more solid. Don't ignore the signals your body sends, and write your rest days on the calendar first.",
+   "c": "Don't overload your schedule"
+  },
+  "정관": {
+   "t": "A year your place becomes solid",
+   "b": "Order and responsibility come alive, so you're more easily recognized. Anything with a visible result, such as an exam, a review or a promotion, gains strength, and your steady manner stands out. You shine more by finishing what you hold than by starting something new.",
+   "c": "Don't skim over the rules"
+  },
+  "편인": {
+   "t": "A year of going deeper",
+   "b": "Energy gathers in the time you spend alone. Study, research and preparing for a certificate suit you, and your intuition is clear. Too much thinking can weigh you down, so keep light walks and good talks close by.",
+   "c": "Don't hold your worries alone"
+  },
+  "정인": {
+   "t": "A year help reaches you",
+   "b": "Warm hands and learning come in from around you. Advice from an elder, family or a teacher can become your path, and papers and contracts gain strength too. Asking and leaning on someone first makes the year lighter than struggling alone.",
+   "c": "Don't turn down help for no reason"
+  }
+ },
+ "NYS": {
+  "비견": [
+   "energy like your own",
+   "the power of your own will and independence",
+   "stubbornness"
+  ],
+  "겁재": [
+   "energy that resembles you but competes with you",
+   "people and money moving together",
+   "quarrels and spending"
+  ],
+  "식신": [
+   "the energy you create",
+   "skill and ease coming out",
+   "slackness"
+  ],
+  "상관": [
+   "energy that breaks the frame and shows itself",
+   "stronger words and expression",
+   "slips of the tongue"
+  ],
+  "편재": [
+   "money energy that moves widely",
+   "people and chances coming in",
+   "spreading yourself thin"
+  ],
+  "정재": [
+   "money energy that builds up steadily",
+   "carefulness turning into results",
+   "too much worry"
+  ],
+  "편관": [
+   "energy that pushes you",
+   "responsibility and high stakes",
+   "an overloaded schedule"
+  ],
+  "정관": [
+   "energy that sets you straight",
+   "reviews and promises coming to light",
+   "worrying what others think"
+  ],
+  "편인": [
+   "energy that digs deep",
+   "study and intuition growing",
+   "private worries"
+  ],
+  "정인": [
+   "energy that helps you",
+   "learning and papers coming in",
+   "leaning on others"
+  ]
+ },
+ "NYP": {
+  "비견": [
+   "Work done in your own name",
+   [
+    "Pick just one thing you can finish alone",
+    "Give that one thing an hour first, every day",
+    "Show the finished piece under your own name"
+   ]
+  ],
+  "겁재": [
+   "Working with people who share your aim",
+   [
+    "Reach out first to someone you'd like to work with",
+    "Write down who does what and who gets what",
+    "Check the first result together and settle up"
+   ]
+  ],
+  "식신": [
+   "A skill you've kept up steadily",
+   [
+    "Pick the one thing you're most sure of",
+    "Finish it so that others can see it",
+    "Show it to three people and ask what they think"
+   ]
+  ],
+  "상관": [
+   "A new way and your own voice",
+   [
+    "Write one thing you want to change on a single page",
+    "Make a small sample and show it first",
+    "Listen to reactions, polish once, then release it"
+   ]
+  ],
+  "편재": [
+   "New people and new deals",
+   [
+    "Catch up on overdue messages in one go",
+    "Write down who you met and the terms",
+    "Choose the single best one and begin"
+   ]
+  ],
+  "정재": [
+   "Saving and putting your budget in order",
+   [
+    "Write down everything you pay each month",
+    "Cancel one thing you don't use and set a savings day",
+    "Divide up next month's budget in advance"
+   ]
+  ],
+  "편관": [
+   "Something hard you've been putting off",
+   [
+    "Write down the deadline of your heaviest task first",
+    "Split it in three and finish one at a time",
+    "Report the result directly to the person in charge"
+   ]
+  ],
+  "정관": [
+   "A place to be recognized",
+   [
+    "Choose one: an exam, a review or an application",
+    "Get your papers ready and show them to one person",
+    "Submit two days before the deadline"
+   ]
+  ],
+  "편인": [
+   "Study that goes deep",
+   [
+    "Pick just one thing you've wanted to learn",
+    "Do it 30 minutes at the same time every day",
+    "Sum up what you learned on one page"
+   ]
+  ],
+  "정인": [
+   "Paperwork and getting help",
+   [
+    "Take out the forms you've put off",
+    "Reach out first to someone who can advise you",
+    "Finish one thing the way you were advised"
+   ]
+  ]
+ },
+ "NYC": {
+  "비견": [
+   "Putting only your own view first",
+   "Cutting someone off just because they disagree",
+   [
+    "Answer a day later",
+    "Repeat the other person's words back once"
+   ]
+  ],
+  "겁재": [
+   "Favors that involve money",
+   "Lending or co-signing because of the mood",
+   [
+    "Write down one line for saying no",
+    "Split shared costs the same day"
+   ]
+  ],
+  "식신": [
+   "A routine that's getting loose",
+   "Spending it all at once on food and fun",
+   [
+    "Protect just your bedtime",
+    "Finish your to-dos first thing in the morning"
+   ]
+  ],
+  "상관": [
+   "Words that are getting sharp",
+   "Sending a message while angry",
+   [
+    "Read it aloud before you send it",
+    "Say important things in person"
+   ]
+  ],
+  "편재": [
+   "Starting everything at once",
+   "Stacking new payments and new plans",
+   [
+    "For each plan you add, clear one",
+    "Wait three days before a big payment"
+   ]
+  ],
+  "정재": [
+   "Too much thrift and worry",
+   "Putting off even what you truly need",
+   [
+    "Make two lists: will spend, won't spend",
+    "Turn your worries into numbers on paper"
+   ]
+  ],
+  "편관": [
+   "an overloaded schedule",
+   "Filling even your days off with work",
+   [
+    "Put your rest days on the calendar first",
+    "Take on only as much of a hard request as you can"
+   ]
+  ],
+  "정관": [
+   "Rules and deadlines that are easy to miss",
+   "Signing without reading properly",
+   [
+    "Check once more two days before the deadline",
+    "Ask about any clause you don't understand"
+   ]
+  ],
+  "편인": [
+   "Worry that grows when you're alone",
+   "Reaching conclusions alone late at night",
+   [
+    "Tell one person what's troubling you",
+    "Decide in the daytime, writing as you think"
+   ]
+  ],
+  "정인": [
+   "Thinking someone else will handle it",
+   "Only waiting, without saying anything",
+   [
+    "When you ask a favor, give a date",
+    "Finish one small thing by yourself"
+   ]
+  ]
+ },
+ "NYM": {
+  "비견": [
+   "Things feel easier when you move in the order you set yourself.",
+   "Talk with someone in a similar spot and you'll see a way forward."
+  ],
+  "겁재": [
+   "Split shared costs day by day.",
+   "Compare yourself with last month's you, not with other people's pace."
+  ],
+  "식신": [
+   "Set aside 30 minutes a day for something you love.",
+   "It's a good time to share a meal with someone you're thankful for."
+  ],
+  "상관": [
+   "Write ideas down right away and they'll be useful.",
+   "The shorter you make it, the better it gets across."
+  ],
+  "편재": [
+   "Go once to an area or a group you've never been to.",
+   "Decide where money goes when it arrives and less will leak."
+  ],
+  "정재": [
+   "Look over your spending on the same day each week.",
+   "Keeping small promises leaves trust behind."
+  ],
+  "편관": [
+   "Cut your list to three and you can breathe.",
+   "With a hard request, offer only what you can really do."
+  ],
+  "정관": [
+   "Check papers and dates once more and you'll feel safe.",
+   "People notice how cleanly you finish what you were given."
+  ],
+  "편인": [
+   "Book quiet time first and your thoughts will untangle.",
+   "If you've been guessing for a while, it's quicker to just ask."
+  ],
+  "정인": [
+   "Ask first and it will come loose more easily than you think.",
+   "Use one thing you've learned each day."
+  ]
+ },
+ "NYF": {
+  "비견": [
+   "Your thinking is clear, so what you decide alone moves fast. Meeting people in a similar spot gives strength to you both.",
+   "It's a time to firm up your place again. Keep to the plan you made instead of comparing yourself with others.",
+   "Your will is strong, so opinions clash easily. You don't need to settle who is right. Just seeing where you differ is enough."
+  ],
+  "겁재": [
+   "People gather and things grow. Together you go farther than alone, but it stays comfortable only if you agree on shares first.",
+   "You'll see both the people who help and the people who want too much. Spend more time on those you want to keep.",
+   "Money and time can leak through other people's affairs. Take on only the favors you can manage, and let rushed offers rest for a day."
+  ],
+  "식신": [
+   "Body and mind have room, and the work you've kept up shows naturally. It's a good time to keep showing what you do well.",
+   "Good food and happy things give you strength. Share what you love and it may lead to a new chance.",
+   "You may lean toward comfort and let tasks pile up. Finish just one a day and the flow won't break."
+  ],
+  "상관": [
+   "New ideas come easily and your words carry weight. It's good for anything that shows who you are, like a proposal, a profile or a talk.",
+   "You'll want to change a way of doing things that feels stuck. Pick just one thing and test it small.",
+   "Words can run ahead and cause misunderstandings. Write important things down before you bring them up."
+  ],
+  "편재": [
+   "You'll meet more people and more money will move. If a new deal or introduction comes, look calmly at the terms first.",
+   "The more you move, the more chances you see. You may hear something unexpected in a place you don't usually go.",
+   "You may take on too much and scatter your money and time. Tie up what you're doing before you start something new."
+  ],
+  "정재": [
+   "What you work for stays with you. It's a good time to look after steady money like pay, invoices and savings.",
+   "Put your home in order and your mind settles too. Keeping your word comes back to you as trust.",
+   "Money worries may grow until you put off even what you need. Write needs and wants in separate lists."
+  ],
+  "편관": [
+   "As responsibility grows, recognition follows. Start the hard thing you've put off and it may come loose faster than you think.",
+   "Tension turns into strength. Set a deadline and you can go to the end without wavering.",
+   "Tasks pile up and you may tire. Don't try to do it all. Keep only the three that must be done."
+  ],
+  "정관": [
+   "People notice that you did your job well. It's good for formal things like exams, reviews and contracts.",
+   "Promises and order protect you. Don't rush, follow the steps, and you'll earn trust.",
+   "You may overdo it because others are watching. Keep to the rules and the dates and you're already doing well."
+  ],
+  "편인": [
+   "The deeper you dig alone, the clearer the answer. Spend time on study, research and writing.",
+   "Your intuition is bright. Write ideas down right away and read them again the next day.",
+   "One thought leads to another and decisions get delayed. Don't guess alone. Ask someone close."
+  ],
+  "정인": [
+   "Helpers and good news come easily. It's good for things that need preparing, such as learning, papers and applications.",
+   "You feel at ease and what you learned takes root. Advice from someone older shortens the road.",
+   "You may miss the moment while waiting for someone to do it. Move on something small first and help will follow."
+  ]
+ },
+ "NYD": {
+  "비견": [
+   "Write one thing to finish this month on your calendar",
+   "Reopen one plan you've put off for a long time",
+   "Hold your reply for a day and read it again"
+  ],
+  "겁재": [
+   "Write down everyone's share of a joint project",
+   "Plan a meal with one person you're thankful for",
+   "Answer any request for money the next day"
+  ],
+  "식신": [
+   "Record one thing you do well in a photo or a note",
+   "Spend 30 minutes a day on something you love",
+   "Start the morning with your easiest task"
+  ],
+  "상관": [
+   "Write a one-page introduction or proposal",
+   "Change one thing about your usual way",
+   "Read it aloud once before you send it"
+  ],
+  "편재": [
+   "Reach out first to three people you've put off",
+   "Visit one group or area you've never been to",
+   "Keep one new plan and cut the rest"
+  ],
+  "정재": [
+   "List every fixed cost you pay",
+   "Set your savings for the day after you're paid",
+   "Wait three days before you buy something you want"
+  ],
+  "편관": [
+   "Spend 30 minutes on your heaviest task",
+   "Tell the people around you your deadline",
+   "Put your rest days on the calendar first"
+  ],
+  "정관": [
+   "Write an exam or contract date on your calendar",
+   "Arrive 10 minutes before you're due",
+   "Write one line for saying no in advance"
+  ],
+  "편인": [
+   "Try something you've wanted to learn, 30 minutes at a time",
+   "Start a notebook for passing ideas",
+   "Tell someone you trust about one worry"
+  ],
+  "정인": [
+   "Take out an application or form you've put off",
+   "Reach out first to someone who can advise you",
+   "When you ask a favor, give a date"
+  ]
+ }
+}

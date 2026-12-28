@@ -1,0 +1,33 @@
+{
+ "dur": 15.0,
+ "tempo": 1.45,
+ "starts": [
+  0.08,
+  2.702,
+  4.864,
+  9.187,
+  12.206
+ ],
+ "durs": [
+  2.508,
+  2.049,
+  4.21,
+  2.905,
+  2.644
+ ],
+ "vo_texts": [
+  "Born near eleven PM? Your Day Master may depend on it.",
+  "In Saju, the day does not always change at midnight.",
+  "In Seoul, eleven twenty PM may still be today. Eleven forty PM may already be tomorrow.",
+  "A different day can mean a different Day Master, the character that represents you.",
+  "Twenty-seven pages, fourteen ninety-nine. Made with AI tools."
+ ],
+ "screen_texts": [
+  "Born near 11 PM? Your Day Master may depend on it.",
+  "In Saju, the day does not always change at midnight.",
+  "In Seoul, 11:20 PM may still be today. 11:40 PM may already be tomorrow.",
+  "A different day can mean a different Day Master — the character that represents you.",
+  "27-page personalized 2027 Bazi report · $14.99"
+ ],
+ "gap": 0.113
+}

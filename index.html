@@ -2769,7 +2769,7 @@ var PJ_LOVE_ROW2={"연애 중":["친구처럼 편한 사이로 지낼 때 가장
 </footer>
 </div>
 </main>
-<div id="ov" hidden><div class="ov-in"><header class="ov-hd"><button type="button" id="ovBk" aria-label="닫기">‹</button><div class="ov-tt"><span class="ov-brand pj-home-logo" role="link" tabindex="0" aria-label="팔자결 홈">팔자결</span><b id="ovT"></b></div></header><div id="ovBody" class="ov-body"></div></div></div>
+<div id="ov" hidden><div id="nyDock" role="region" aria-label="신년운세 이어 보기"><p>남은 열한 달과 한 해 총평</p><button type="button" id="nyDockGo">2,990원 내용 보기</button></div><div class="ov-in"><header class="ov-hd"><button type="button" id="ovBk" aria-label="닫기">‹</button><div class="ov-tt"><span class="ov-brand pj-home-logo" role="link" tabindex="0" aria-label="팔자결 홈">팔자결</span><b id="ovT"></b></div></header><div id="ovBody" class="ov-body"></div></div></div>
 <div id="dock" aria-hidden="true"><button type="button" id="dockbtn">무료로 내 사주 펼치기</button></div>
 <section id="result" hidden><div id="strip" class="cutoff"></div><div id="lock"></div></section>
 <div hidden><div id="picks"></div><form id="f" novalidate>
@@ -5858,6 +5858,7 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       +'</div><div id="nyOut"></div></div>';
     try{window.__bdGuardNY=bdGuard({y:"nyY",m:"nyM",d:"nyD",lunar:function(){var b=m("nyCal")&&m("nyCal").querySelector('[aria-pressed="true"]');return !!(b&&b.getAttribute("data-v")==="lun");},leap:function(){return !!(m("nyLeap")&&m("nyLeap").checked);}});}catch(e){}
     ovAdv(['nyY','nyM','nyD'],function(){ var tt=m('nyT'); if(tt&&!tt.disabled){ var ti=m('nyTi'); if(ti){ try{ ti.focus(); }catch(e){} } } });
+    try{var _bx=ovBody.querySelector('.ov-gtime'),_ck=_bx&&_bx.querySelector('.clk');if(_ck){var _bt=document.createElement('button');_bt.type='button';_bt.className='f1t';_bt.textContent='시계로 고르기';_bt.setAttribute('aria-expanded','false');_ck.hidden=true;_bt.onclick=function(){_ck.hidden=!_ck.hidden;_bt.textContent=_ck.hidden?'시계로 고르기':'시계 접기';_bt.setAttribute('aria-expanded',String(!_ck.hidden))};_ck.parentNode.insertBefore(_bt,_ck)}}catch(e){}
     try{clkMount("nyT",{inId:"nyTi"});clkSetDisabled("nyT",!!(m("nyU")&&m("nyU").checked));var _nti=m("nyTi");if(_nti)_nti.disabled=!!(m("nyU")&&m("nyU").checked);}catch(e){}
   }
   function nyGo(){
@@ -5897,12 +5898,13 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       /* 2026-12-27 bundle_conv_v1 — 첫 달(2027년 2월)은 가리지 않고 그대로 보여 준다. 나머지 11달은 잠금.
          첫 달은 결제 뒤 nyFull(top=false) 표기와 같은 함수로 그린다. best 달이어도 top 표기·「확실하게 밀고 나갈 것」 안내는 쓰지 않는다. */
       var NYD0=NYDEEP(ch.D,arr), firstOpen=nyFull(ch,arr[0],nyL,{},false,NYD0[0]);
-      var lockRows=arr.slice(1).map(function(m){
-        return '<div class="ny-mo blur"><b>'+v(nyLabel(m))+'</b><span class="gz">'+v(m.gzKo)+'월</span></div>';
+      var lockRows=arr.slice(1).map(function(m,i){
+        var w=String((NYD0[i+1]||{}).lead||'').split(' '),h=w.slice(0,Math.max(1,Math.floor(w.length/2))).join(' ');
+        return '<li><b>'+v(nyLabel(m).slice(m.y1===arr[0].y1?6:0))+'</b><span>'+v(h)+' <i aria-hidden="true"></i></span></li>';
       }).join('');
       rest='<p class="ny-yr">사주의 새해는 1월 1일이 아니라 <b>입춘(2월 4일)</b>에 시작해요. 그래서 <b>2027년 2월부터 2028년 1월까지</b>가 정미년 열두 달이에요.</p>'
         +'<div class="ny-open" id="nyOpen1"><p class="ny-openh">첫 달은 가리지 않고 그대로 보여 드려요 · <b>'+v(nyLabel(arr[0]))+'</b></p>'+firstOpen+'</div>'
-        +'<div class="ny-lock"><p class="ny-lockhd">나머지 열한 달</p><div class="ny-locklist" aria-hidden="true">'+lockRows+'</div>'
+        +'<div class="ny-lock"><p class="ny-lockhd">나머지 열한 달</p><ul class="ny-lk">'+lockRows+'</ul>'
         +'<div class="ny-lockmsg"><span class="ny-lockic" aria-hidden="true">'+LK_SVG+'</span><b>'+v(yc.lockNote)+'</b><p>열두 달마다 흐름과 근거, 해 볼 것까지 모두 담겨 있어요.</p>'
         +'<ul class="ny-4"><li>한 해 총평과 열두 달을 모두 볼 수 있어요</li><li>결제하면 1~3분 안에 메일로 보는 링크가 와요</li><li>받은 날부터 30일 동안 다시 볼 수 있어요</li><li>보내 드린 뒤에는 환불되지 않아요 (오류·미발송 시 전액 환불)</li></ul>'
         +'<button type="button" class="main" id="nyBuy" data-url="https://www.latpeed.com/products/edFxr">2,990원으로 열두 달 펼쳐 보기</button>'
@@ -6295,10 +6297,11 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
   </div>
   <p class="pjd-load" id="pjdLoad" role="status" aria-live="polite">풀이 번호를 만드는 중…</p>
   <div id="pjdOk" hidden>
+   <p class="pjd-item" id="pjdItem"></p>
    <div class="pjd-code" id="pjdCode" aria-label="풀이 번호"></div>
    <button type="button" class="pjd-copy" id="pjdCopy">복사하기</button>
    <p class="pjd-cp" id="pjdCp" role="status" aria-live="polite"></p>
-   <p class="pjd-guide">결제창에서 '풀이 번호' 1칸에 붙여넣어 주세요.</p>
+   <p class="pjd-guide" id="pjdGuide">번호는 이미 복사해 두었어요.<br>결제창의 '풀이 번호' 칸을 길게 눌러<br>붙여넣어 주세요.</p>
    <p class="pjd-sub">입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요.</p>
    <p class="pjd-mail" id="pjdMail">결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. 결제하면 바로 만들어 보내 드려서, 보내 드린 뒤에는 환불되지 않아요.</p>
   </div>
@@ -6865,6 +6868,7 @@ if(typeof module!=='undefined')module.exports=WARM;
     /* fix92: 결제 완료 페이지(done.html) '내 결과 바로 보기' 자동 채움용 — 24시간 TTL */
     try{localStorage.setItem("pj_last_draft",code);localStorage.setItem("pj_last_draft_at",String(Date.now()));}catch(e){}
     copyText(code).then(function(ok){
+     E("pjdGuide").innerHTML=(ok?"번호는 이미 복사해 두었어요.<br>":"")+"결제창의 '풀이 번호' 칸"+(ok?(matchMedia("(pointer:coarse)").matches?"을 길게 눌러<br>붙여넣어":"을 누르고<br>붙여넣어"):"에<br>이 번호를 넣어")+" 주세요.";
      if(ok){markCopied();}
      else{CP.style.color="#b9a8a0";CP.textContent="자동 복사가 안 됐어요. 위 번호를 길게 눌러 복사하거나 복사하기를 눌러 주세요.";}
     });
@@ -6885,6 +6889,7 @@ if(typeof module!=='undefined')module.exports=WARM;
   var payload=buildPayload(btn.id==="nyBuy"?"ny":"buy");
   ST.url=url; ST.payload=payload; ST.code=""; window.__pjDraftCode=""; ST.busy=false;
   ST.lastFocus=document.activeElement; CP.style.color="";
+  E("pjdItem").textContent=payload?({newyear_990:"2027 신년 결 · 2,990원",topic_990:"맛보기 · 990원",topic_9900:"고민 1개 리포트 · 9,900원",topic_19800:"고민 3개 리포트 · 19,800원"}[payload.productId]||""):"";
   M.hidden=false;
   if(!payload){
    if(typeof window.__pjStatusPick==="function"&&window.__pjStatusNeedsPick&&window.__pjStatusNeedsPick()){
@@ -8260,4 +8265,34 @@ p.gnote,.gnote,.gnote b,.gnote2{font-size:12.5px}
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',bind); else bind();
 })();</script>
+<style id="pay_v6">
+/* 2026-12-28 가격 → 결제: 잠긴 달 제목 앞 절반 · 신년 따라다니는 막대 · 번호 창 상품과 가격 */
+.ny-res .ny-lk{list-style:none;margin:0 0 12px;padding:4px 13px;border:1px solid #f4cd8833;border-radius:14px;background:#070a1470}
+.ny-lk li{display:flex;align-items:center;gap:10px;min-height:38px;border-top:1px solid #ffffff12}
+.ny-lk li:first-child{border-top:0}
+.ny-lk b{flex:none;min-width:38px;font:700 14px/1.4 Hahmlet,serif;color:#f4cd88;white-space:nowrap}
+.ny-lk span{display:flex;align-items:center;gap:7px;min-width:0;flex:1;font-size:14px;line-height:1.4;color:#f0e4dc;white-space:nowrap}
+.ny-lk i{flex:1;min-width:34px;max-width:110px;height:11px;border-radius:6px;background:linear-gradient(90deg,#d9c9c066,#d9c9c02e);filter:blur(3px)}
+.ov-gtime .clk[hidden]{display:none!important}
+#nyDock{position:fixed;left:50%;bottom:0;z-index:3;width:100%;max-width:480px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:11px 14px max(11px,env(safe-area-inset-bottom));background:linear-gradient(180deg,#0f1730 0,#080d1d 100%);border-top:1px solid #f4cd8859;border-radius:18px 18px 0 0;box-shadow:0 -14px 34px #000a;transform:translate(-50%,110%);visibility:hidden;transition:transform .28s cubic-bezier(.22,1,.36,1),visibility 0s .28s}
+#nyDock.on{transform:translate(-50%,0);visibility:visible;transition:transform .28s cubic-bezier(.22,1,.36,1)}
+#nyDock p{flex:1;min-width:0;margin:0;font-size:13.5px;line-height:1.45;color:#f0e4dc;word-break:keep-all}
+#nyDock button{flex:none;min-height:48px;padding:0 18px;border:1px solid #f4cd8866;border-radius:99px;background:linear-gradient(180deg,#d9475a 0,#b3203a 100%);color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+#nyDock button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#pjDraft .pjd-item{margin:2px 0 4px;font-size:15px;line-height:1.5;font-weight:700;color:#f4cd88}
+@media(prefers-reduced-motion:reduce){#nyDock,#nyDock.on{transition:none}}
+</style>
+<script>
+(function(){
+ var D=document.getElementById("nyDock"),B=document.getElementById("nyDockGo"),ov=document.getElementById("ov"),t=0;if(!D||!ov)return;
+ function q(s){return ov.querySelector(s)}
+ function upd(){t=0;var r=q("#nyRes .nf"),b=q("#nyBuy"),on=false;
+  if(!ov.hidden&&r&&b){var h=innerHeight;on=r.getBoundingClientRect().top<h*.6&&b.getBoundingClientRect().top>h-40}
+  D.classList.toggle("on",on)}
+ function ask(){if(!t)t=requestAnimationFrame(upd)}
+ ov.addEventListener("scroll",ask,{passive:true,capture:true});addEventListener("resize",ask);
+ new MutationObserver(ask).observe(ov,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden"]});
+ B.onclick=function(){var m=q("#nyBuy");if(m)m.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"})};
+})();
+</script>
 </body></html>

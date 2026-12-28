@@ -2,10 +2,10 @@
  "sets": {
   "ogq": {
    "zip": "ogq_duck_24_v1.zip",
-   "zip_bytes": 2831365,
+   "zip_bytes": 2862145,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "5433bbc4",
+   "zip_md5": "a61f9e74",
    "files": {
     "01.png": {
      "size": [
@@ -358,14 +358,14 @@
       640
      ],
      "mode": "RGBA",
-     "bytes": 102079,
+     "bytes": 132757,
      "margin_px": 33,
-     "transparent_frac": 0.75,
+     "transparent_frac": 0.682,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "2e1e5097"
+     "md5": "6d804013"
     },
     "main.png": {
      "size": [
@@ -405,10 +405,10 @@
   },
   "line_ko": {
    "zip": "line_duck_ko_24_v1.zip",
-   "zip_bytes": 999247,
+   "zip_bytes": 1007604,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "99fd2bb5",
+   "zip_md5": "4b8c1640",
    "files": {
     "01.png": {
      "size": [
@@ -761,14 +761,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 37472,
+     "bytes": 45743,
      "margin_px": 16,
-     "transparent_frac": 0.744,
+     "transparent_frac": 0.674,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "d81ab1e7"
+     "md5": "0387fe2c"
     },
     "main.png": {
      "size": [
@@ -808,10 +808,10 @@
   },
   "line_jp": {
    "zip": "line_duck_jp_24_v1.zip",
-   "zip_bytes": 1080965,
+   "zip_bytes": 1089275,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "e361cc56",
+   "zip_md5": "5623402a",
    "files": {
     "01.png": {
      "size": [
@@ -1164,14 +1164,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 45642,
+     "bytes": 53779,
      "margin_px": 19,
-     "transparent_frac": 0.708,
+     "transparent_frac": 0.639,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "1a634674"
+     "md5": "3bf5e82a"
     },
     "main.png": {
      "size": [

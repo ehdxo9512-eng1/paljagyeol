@@ -1,0 +1,26 @@
+{
+ "dur": 15.0,
+ "tempo": 1.22,
+ "starts": [
+  0.08,
+  3.084,
+  5.719,
+  9.038,
+  11.704
+ ],
+ "durs": [
+  2.904,
+  2.534,
+  3.219,
+  2.565,
+  3.146
+ ],
+ "texts": [
+  "Born at 9:15? Your chart may say 8:42.",
+  "Clock time and sun time are not the same.",
+  "Twenty twenty-seven is the Year of the Fire Goat in the Bazi solar calendar.",
+  "Your birth hour accounts for two of your eight characters.",
+  "Twenty-seven pages, fourteen ninety-nine. Made with AI tools."
+ ],
+ "gap": 0.1
+}

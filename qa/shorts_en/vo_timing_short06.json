@@ -1,0 +1,40 @@
+{
+ "dur": 15.0,
+ "tempo": 1.25,
+ "starts": [
+  0.05,
+  3.05,
+  5.95,
+  10.43,
+  13.07
+ ],
+ "durs": [
+  1.536,
+  2.806,
+  3.602,
+  2.513,
+  1.732
+ ],
+ "scene_starts": [
+  0.0,
+  3.0,
+  5.9,
+  10.38,
+  13.02,
+  15.0
+ ],
+ "vo_texts": [
+  "Born in Atlanta in summer?",
+  "About four in five hour pillars differ from clock time.",
+  "Atlanta, eighty-one percent. Los Angeles, forty-four percent.",
+  "Your chart should use your birthplace, not just the clock.",
+  "Twenty-seven pages, fourteen ninety-nine."
+ ],
+ "screen_texts": [
+  "Born in Atlanta in summer?",
+  "About 4 in 5 hour pillars differ from clock time.",
+  "Atlanta 81% · Detroit 77% · Houston 68% · New York 47% · Los Angeles 44%",
+  "Your chart should use your birthplace, not just the clock.",
+  "2027 Bazi Report · $14.99"
+ ]
+}

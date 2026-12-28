@@ -1,4 +1,16 @@
-# qa/shorts_en — 영어 유튜브 쇼츠 1~5호 (Paljagyeol Korean Saju · @paljagyeol_en)
+# qa/shorts_en — 영어 유튜브 쇼츠 1~6호 (Paljagyeol Korean Saju · @paljagyeol_en)
+
+## Short 06 — "Born in Atlanta in summer?" (v1, 2026-12-29 08:05 KST · 클로드 22:32 최종 원고 + 뮤즈 22:43 접수 + 숏츠 6호 최종 미세 수정 반영 · 검수 요청 중)
+- `short_06_atlanta_summer.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1, 6,515,642 B, md5 `25991d83d3e2b0c264c68898472354a7`)
+- `short_06_REPORT.md` — 검수용 보고 (실측 수치·사실 근거·픽셀 비율)
+- `short_06_script_en.md` — 타임라인·자막·내레이션 전문
+- `short_06_meta.json` — 제목(`Born in Summer in the US? Check Your Hour Pillar | Korean Saju`) · UTM(`atlanta_summer`) · 설명(작은 글 포함) · 고정 댓글(상점 주소 포함) · `ai_disclosure` ON
+- `stills06/` (5컷 mp4 프레임) · `short06_keyframes_4cut.png` · `short06_frame_clock.png` · `short06_frame_bars.png` · `short06_frame_birthplace.png`
+- `vo_timing_short06.json` — VO 시작 0.050 · 3.050 · 5.950 · 10.430 · 13.070s (1.536 · 2.806 · 3.602 · 2.513 · 1.732s, tempo **1.25x** ≤ 1.25)
+- `short_06_measure.json` — 하단 상자 폭 800px · 좌 140 / 우 140 · 차이 0px · 4줄 30~36px · 장면 140/140(CTA 130/130)
+- **막대 비율 (mp4 t=8.0 실측)**: 트랙 720px(x 180..899) · Atlanta 81%→582px · Detroit 77%→554px · Houston 68%→490px · New York 47%→338px · Los Angeles 44%→316px (7.182–7.206 px/%, ±1px)
+- **최종 원고**: `shift` → **`differ from clock time`** · 훅 0.0–3.0s · 장면 3 **4.48s** · 작은 글 `Clock time vs. local mean solar time, July 1995 time zones.` / `Assumes births spread evenly through the day.` · 시계 12:00 → 10:22 (−98 min)
+- **유튜브 업로드 안 함** — 검수 합격 후 자동 게시 큐 등록 (5호 다음 순서)
 
 ## Short 03 — "Horse or Goat?" (v1.1, 2026-12-28 22:02 KST · 클로드 21:58 "한 곳 고치면 합격" 반영)
 - `short_03_horse_or_goat.mp4` — 15.000s · 1080×1920 · 30fps · H.264 High/yuv420p · AAC 48k stereo (v1.1, 7,183,610 B, md5 `b129bf89f9f308e938bcc14475f3eddf`)

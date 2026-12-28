@@ -1,0 +1,214 @@
+{
+ "short": "short_06_atlanta_summer",
+ "number": 6,
+ "file": "work/side-biz-etsy-bazi-en/shorts_en/short_06_atlanta_summer.mp4",
+ "md5": "25991d83d3e2b0c264c68898472354a7",
+ "bytes": 6515642,
+ "duration_s": 15.0,
+ "resolution": "1080x1920",
+ "fps": 30,
+ "video": "H.264 High / yuv420p / 30fps / 450 frames",
+ "audio": "AAC LC 48kHz stereo 192kbps · integrated -14.8 LUFS · peak -0.5 dBFS",
+ "vo": {
+  "voice": "Achird",
+  "tempo": 1.25,
+  "starts": [
+   0.05,
+   3.05,
+   5.95,
+   10.43,
+   13.07
+  ],
+  "durs": [
+   1.536,
+   2.806,
+   3.602,
+   2.513,
+   1.732
+  ],
+  "lines": [
+   "Born in Atlanta in summer?",
+   "About four in five hour pillars differ from clock time.",
+   "Atlanta, eighty-one percent. Los Angeles, forty-four percent.",
+   "Your chart should use your birthplace, not just the clock.",
+   "Twenty-seven pages, fourteen ninety-nine."
+  ],
+  "note": "Scene-3 VO reads only the top and bottom cities (Atlanta 81% -> Los Angeles 44%); reading all five takes 7.35-8.13 s at 1.25x, over the 4.5 s slot. All five values are on screen as proportional bars."
+ },
+ "scene_starts": [
+  0.0,
+  3.0,
+  5.9,
+  10.38,
+  13.02,
+  15.0
+ ],
+ "title": "Born in Summer in the US? Check Your Hour Pillar | Korean Saju",
+ "utm": "utm_source=youtube&utm_medium=shorts&utm_campaign=atlanta_summer",
+ "link": "https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=youtube&utm_medium=shorts&utm_campaign=atlanta_summer",
+ "small_print": [
+  "Clock time vs. local mean solar time, July 1995 time zones.",
+  "Assumes births spread evenly through the day."
+ ],
+ "description": "Born in Atlanta in summer? In July (US daylight saving time), clock time and local mean solar time differ by about 98 minutes in Atlanta — so about 4 in 5 births land in a different hour pillar than the clock suggests.\n\nShare of births whose hour pillar differs from clock time:\nAtlanta 81% · Detroit 77% · Houston 68% · New York 47% · Los Angeles 44%\nClock time vs. local mean solar time, July 1995 time zones. Assumes births spread evenly through the day.\n\nYour chart should use your birthplace, not just the clock.\n\n27-page personalized 2027 Bazi report — $14.99, delivered by email within 24 hours:\nhttps://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=youtube&utm_medium=shorts&utm_campaign=atlanta_summer\n\nCharts are calculated with solar-term times published by KASI (Korea Astronomy and Space Science Institute). Reports are made with AI tools and our calendar engine. For reflection & entertainment. Not medical, legal or financial advice. 18+.\n\n#Shorts #Bazi #Saju #FourPillars #KoreanAstrology #2027FireGoat #SolarTime",
+ "comment": "Full 27-page personalized report ($14.99, emailed within 24 hours): https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=youtube&utm_medium=shorts&utm_campaign=atlanta_summer — Clock time vs. local mean solar time, July 1995 time zones. Assumes births spread evenly through the day. Calculated with solar-term times published by KASI. Made with AI tools. For reflection & entertainment, 18+.",
+ "tags": [
+  "Korean saju",
+  "saju",
+  "bazi",
+  "four pillars",
+  "hour pillar",
+  "birth time",
+  "true solar time",
+  "local mean solar time",
+  "daylight saving time",
+  "1995 time zones",
+  "2027 fire goat",
+  "2027 bazi report",
+  "korean astrology",
+  "birth chart",
+  "KASI"
+ ],
+ "ai_disclosure": "ON (Altered/synthetic content: Yes — footer line '$14.99 · Made with AI tools' on every scene + description/comment text)",
+ "made_for_kids": false,
+ "visibility": "not uploaded (QA review first)",
+ "bars": [
+  {
+   "city": "Atlanta",
+   "pct": 81,
+   "design_px": 583,
+   "measured_px": 582,
+   "measured_px_per_pct": 7.185,
+   "delta_px": -1
+  },
+  {
+   "city": "Detroit",
+   "pct": 77,
+   "design_px": 554,
+   "measured_px": 554,
+   "measured_px_per_pct": 7.195,
+   "delta_px": 0
+  },
+  {
+   "city": "Houston",
+   "pct": 68,
+   "design_px": 490,
+   "measured_px": 490,
+   "measured_px_per_pct": 7.206,
+   "delta_px": 0
+  },
+  {
+   "city": "New York",
+   "pct": 47,
+   "design_px": 338,
+   "measured_px": 338,
+   "measured_px_per_pct": 7.192,
+   "delta_px": 0
+  },
+  {
+   "city": "Los Angeles",
+   "pct": 44,
+   "design_px": 317,
+   "measured_px": 316,
+   "measured_px_per_pct": 7.182,
+   "delta_px": -1
+  }
+ ],
+ "bar_track": {
+  "x0": 180,
+  "x1": 899,
+  "width_px": 720,
+  "ideal_px_per_pct": 7.2,
+  "measured_px_per_pct_range": [
+   7.182,
+   7.206
+  ],
+  "spread_pct": 0.25
+ },
+ "footer_box": {
+  "x0": 140,
+  "x1": 939,
+  "width_px": 800,
+  "left_margin_px": 140,
+  "right_margin_px": 140,
+  "lr_diff_px": 0,
+  "y0": 1196,
+  "y1": 1410
+ },
+ "facts": {
+  "basis": "Hour pillar changes every 120 min; fraction = (longitude - July 1995 DST meridian) x 4 min / 120; July 1995 US time zones; longitude correction only; births spread evenly through the day.",
+  "Atlanta": {
+   "lon_w": 84.388,
+   "meridian_w": 60,
+   "offset_min": 97.55,
+   "raw_pct": 81.29,
+   "pct": 81
+  },
+  "Detroit": {
+   "lon_w": 83.046,
+   "meridian_w": 60,
+   "offset_min": 92.18,
+   "raw_pct": 76.82,
+   "pct": 77
+  },
+  "Houston": {
+   "lon_w": 95.37,
+   "meridian_w": 75,
+   "offset_min": 81.48,
+   "raw_pct": 67.9,
+   "pct": 68
+  },
+  "New York": {
+   "lon_w": 74.006,
+   "meridian_w": 60,
+   "offset_min": 56.02,
+   "raw_pct": 46.69,
+   "pct": 47
+  },
+  "Los Angeles": {
+   "lon_w": 118.244,
+   "meridian_w": 105,
+   "offset_min": 52.97,
+   "raw_pct": 44.15,
+   "pct": 44
+  },
+  "clock_1200_to_solar": "10:22",
+  "summer_only": "Winter (standard time) Atlanta ~31% — Summer/July wording kept in title, panel and small print."
+ },
+ "assets": {
+  "keyframes_4cut": "work/side-biz-etsy-bazi-en/shorts_en/short06_keyframes_4cut.png",
+  "frame_clock": "work/side-biz-etsy-bazi-en/shorts_en/short06_frame_clock.png",
+  "frame_bars": "work/side-biz-etsy-bazi-en/shorts_en/short06_frame_bars.png",
+  "frame_birthplace": "work/side-biz-etsy-bazi-en/shorts_en/short06_frame_birthplace.png",
+  "stills_dir": "work/side-biz-etsy-bazi-en/shorts_en/stills06/",
+  "measure": "work/side-biz-etsy-bazi-en/shorts_en/short_06_measure.json",
+  "script": "work/side-biz-etsy-bazi-en/shorts_en/short_06_script_en.md",
+  "report": "work/side-biz-etsy-bazi-en/shorts_en/short_06_REPORT.md"
+ },
+ "forbidden_phrases_check": {
+  "#1": 0,
+  "best": 0,
+  "guaranteed": 0,
+  "100% accurate": 0,
+  "other apps": 0,
+  "wrong": 0,
+  "view/sales counts": 0,
+  "fake reviews": 0
+ },
+ "qa": {
+  "github_branch": "qa",
+  "github_path": "qa/shorts_en/",
+  "commit": "PENDING",
+  "discord_message_id": "PENDING"
+ },
+ "created_kst": "2026-12-29 08:00",
+ "scene_durations_s": [
+  3.0,
+  2.9,
+  4.48,
+  2.64,
+  1.98
+ ],
+ "timing_note": "Hook held a full 3.0 s; VO line 2 (2.806 s) pushes the bar scene to 5.90-10.38 (4.48 s, >=3.5 s and ~4.5 s agreed); later scenes shift +0.38 s; CTA 2.0 s.",
+ "revised_kst": "2026-12-29 08:10"
+}

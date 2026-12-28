@@ -39,7 +39,7 @@
 ## 3. 검증 (`qa/verify_p17_hq.json` · 29/29 PASS)
 
 **방법**: 사본 HTML을 로컬 프록시(v5 QA 하네스 `qa_v5.py`)로 서빙, 자산은 `https://paljagyeol.com` **GET만** 프록시 · `api.paljagyeol.com` POST는 route에서 차단(무결제·라이브 쓰기 0) · 390×844 mobile DPR2.
-**시나리오**: 5주제 `love(solo·1997-09-05 14:30)` · `wealth(salary)` · `work(prep)` · `baby(wait)` · `relation(family)` (나머지 1994-07-21 09:10 서울 여성).
+**시나리오**: 5주제 `love(solo·1995-03-10 14:30)` · `wealth(salary)` · `work(prep)` · `baby(wait)` · `relation(family)` (나머지 1994-07-21 09:10 서울 여성).
 
 | 주제 | 쪽 | data-im / class | src | naturalWidth × Height | complete | 에러 | 넘침 |
 |---|---|---|---|---|---|---|---|

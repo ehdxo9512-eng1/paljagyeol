@@ -459,7 +459,7 @@ def validate_birth(birth: dict, text=None) -> None:
 
 
 def parse_birth_text(text):
-    """'1997년 9월 5일 양력' / '음력 1990.1.15 윤달' / '1997-09-05' / '95년 5월 15일' / '950515' → birth dict."""
+    """'1995년 3월 10일 양력' / '음력 1990.1.15 윤달' / '1995-03-10' / '95년 5월 15일' / '950515' → birth dict."""
     t = _s(text)
     if not t:
         raise PermanentError("BIRTH_MISSING")

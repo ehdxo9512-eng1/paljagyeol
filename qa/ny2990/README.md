@@ -120,4 +120,4 @@
 ## 8. 다음 단계
 1. 클로드 통과 → v5 사본(＋`flow 24` 서버 반영) → `/var/www/paljagyeol/index.html`·`/opt/paljagyeol/pages-repo/index.html` 배포.
 2. 확인 대기: 무료 배지 `2,990원` 중복(남김) · 총평 흐림 151.5px · `flow` 가드 24.
-3. 로컬 전용 형준님 PDF는 `work/paljagyeol/ny2990-v2-qa-2026-12-25/private/hj_ny2990_v5_19970905.pdf` (qa·Discord 미업로드).
+3. 로컬 전용 형준님 PDF는 `work/paljagyeol/ny2990-v2-qa-2026-12-25/private/hj_ny2990_v5_19950310.pdf` (qa·Discord 미업로드).

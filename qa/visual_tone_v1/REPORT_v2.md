@@ -47,7 +47,7 @@
 
 ### 2-1. `scripts/verify_tone_v2.py` → `qa/verify_tone_v2.json` · `qa/verify_tone_v2_run.log` — **66 / 66 PASS**
 - 소스: `점수·퍼센트` 0 · `지금 가장 많이 찾는` 0 · `아이 기운이 가장 강한` 0 · 새 문구 인기 1 / 임신·아기 1 · `mzSum13` 정의 1 + 호출 1 · `<style id="tonev2">` 1 · (v1 유지) `참고용` 0 · `NL_H` 0 · `mz-col nl`/`mz-row nl` 0 · ❤/♥ 0 · `index_tone_v1.html` md5 `e32422b0` 무변경
-- 결과 5주제(연애 1997-09-05 14:30 / 재물·직업·임신·귀인 1994-07-21 09:10, 서울·여성, v5 흐름) 각 16쪽:
+- 결과 5주제(연애 1995-03-10 14:30 / 재물·직업·임신·귀인 1994-07-21 09:10, 서울·여성, v5 흐름) 각 16쪽:
   - 12/16: `.mz-sum13` 존재 · 가려진 판 1 · `.mz-col` 0 · `font-size 14px` · 판 바로 위(간격 16px) · 페이지 안 · 합 12 · **expected(pjY·pjVerdict)와 완전 일치**
   - 2/16: `.st-note` 0 · `점수·퍼센트` 0 · 버튼 2개 유지
   - 5/16: `.em.sm` `margin-top 0` · `display flex` · `transform matrix(…, 1.4)` · em–b 중심차 1.4px · 엠블럼 글자 木火土金水

@@ -198,8 +198,11 @@
  "qa": {
   "github_branch": "qa",
   "github_path": "qa/shorts_en/",
-  "commit": "PENDING",
-  "discord_message_id": "PENDING"
+  "commit": "c6173f4",
+  "discord_message_id": "1587245375519989812",
+  "discord_channel": "1586001049393561651",
+  "discord_posted_kst": "2026-12-29 08:06:29",
+  "review_status": "requested — Claude & Muse mentioned; NOT uploaded"
  },
  "created_kst": "2026-12-29 08:00",
  "scene_durations_s": [

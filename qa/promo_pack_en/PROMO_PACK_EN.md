@@ -55,14 +55,14 @@
 
 **파일**: `pin_1_solar_minute.png` · `pin_2_wrong_day_master.png` *(둘 다 하단에 `paljagyeol.gumroad.com` 표기, 실페이지 + 실표지 합성, 영문 US 철자 `personalized` 확인)*
 
-### 핀 1 — `pin_1_solar_minute.png`
-- **이미지 문구**: *"Stop reading generic zodiac horoscopes. In Korea, we read your exact birth hour — down to the solar minute."* (p.3 사기둥 차트 + 2027 표지)
-- **Title (79/100)**:
-  `Korean Saju: Your Exact Birth Hour, Down to the Solar Minute | 2027 Bazi Report`
-- **Description (493/500)**:
-  `Stop reading generic zodiac horoscopes. In Korea, saju (Four Pillars / Bazi) reads your year, month, day AND hour of birth — 8 characters total, calculated with the Korea Astronomy and Space Science Institute's 24 solar-term times and your birth city's true solar time. Our 27-page personalized 2027 Fire Goat report covers your Four Pillars chart, Five Elements, Day Master and all 12 months (Feb 2027–Jan 2028). US Letter PDF, $14.99, emailed within 24 hours. For reflection & entertainment.`
-- **Alt Text (311/500)**:
-  `Cream and navy vertical pin with the headline 'In Korea, we read your exact birth hour — down to the solar minute,' shown above two real sample pages from the 27-page Bazi report: the Four Pillars chart (Year, Month, Day, Hour) and the navy 2027 Fire Goat cover. paljagyeol.gumroad.com is printed at the bottom.`
+### 핀 1 — `pin_1_solar_minute.png` (2026-12-28 19:35 KST 재생성 — 클로드 지적 반영: 헤드라인 교체 · 구 훅 문구 삭제)
+- **이미지 문구**: *"Born at 9:15? Your chart may say 8:42."* / *"Clock time and sun time are not the same. We use the sun time of your birth city."* (p.3 사기둥 차트 + 2027 표지 · 하단 캡션 `REAL PAGES FROM THE 27-PAGE REPORT · SAMPLE: CASEY, 1993-04-12 09:15, SEOUL`)
+- **Title (69/100)**:
+  `Born at 9:15? Your Chart May Say 8:42. | Korean Saju 2027 Bazi Report`
+- **Description (499/500)**:
+  `Born at 9:15? In Korea, saju (Four Pillars / Bazi) reads your year, month, day AND hour of birth — 8 characters total, using the Korea Astronomy and Space Science Institute's 24 solar-term times and your birth city's true solar time. Clock time and sun time are not the same. Our 27-page personalized 2027 Fire Goat report covers your Four Pillars chart, Five Elements, Day Master and all 12 months (Feb 2027–Jan 2028). US Letter PDF, $14.99, emailed within 24 hours. For reflection & entertainment.`
+- **Alt Text (379/500)**:
+  `Cream and navy vertical pin with the headline 'Born at 9:15? Your chart may say 8:42.' and the line 'Clock time and sun time are not the same. We use the sun time of your birth city,' shown above two real sample pages from the 27-page Bazi report: the Four Pillars chart (Year, Month, Day, Hour) and the navy 2027 Fire Goat cover. paljagyeol.gumroad.com is printed at the bottom.`
 - **Destination URL**:
   `https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=pinterest&utm_medium=organic&utm_campaign=bazi_2027_en&utm_content=pin_1_solar_minute`
 
@@ -182,9 +182,9 @@ The birth hour is the part most people skip. In Korean saju, your hour pillar is
 > 스레드 1/3에 핀 1 이미지(`pin_1_solar_minute.png`), 3/3에 핀 2 또는 표지 이미지 첨부 권장. X는 해시태그를 본문에 남발하지 말고 아래 1개만 마지막에 붙이거나 생략: `#Bazi`
 
 ### X 1-liner (단발 · 둘 중 하나 선택)
-- A (254자):
+- A (252자):
 ```
-Stop reading generic zodiac horoscopes. In Korea, we read your exact birth hour — down to the solar minute. 27-page personalized 2027 Bazi report: https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=x&utm_medium=organic&utm_campaign=bazi_2027_en
+Born at 9:15? Your chart may say 8:42. In Korea, we read your birth hour with your birth city's sun time. 27-page personalized 2027 Bazi report: https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=x&utm_medium=organic&utm_campaign=bazi_2027_en
 ```
 - B (254자):
 ```
@@ -208,7 +208,7 @@ A 27-page personalized 2027 Bazi PDF — Four Pillars, Day Master, month-by-mont
 
 ### Threads 1-liner
 ```
-Stop reading generic zodiac horoscopes. In Korea, we read your exact birth hour — down to the solar minute. 27-page personalized 2027 Bazi report: https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=threads&utm_medium=organic&utm_campaign=bazi_2027_en
+Born at 9:15? Your chart may say 8:42. Clock time and sun time are not the same — we use the sun time of your birth city. 27-page personalized 2027 Bazi report: https://paljagyeol.gumroad.com/l/2027-bazi-report?utm_source=threads&utm_medium=organic&utm_campaign=bazi_2027_en
 ```
 **해시태그 세트 (Threads용 · 골라 3~5개)**: `#Bazi #Saju #FourPillars #KoreanAstrology #2027FireGoat #BirthChart #YearAhead #Astrology`
 

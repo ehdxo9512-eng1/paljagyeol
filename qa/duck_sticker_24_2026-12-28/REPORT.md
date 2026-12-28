@@ -90,4 +90,4 @@
 - 폴더: `qa/duck_sticker_24_2026-12-28/ogq/` · `line_ko/` · `line_jp/` · `similarity/` · `METADATA.md` · `SIMILARITY_CHECK.md` · `qa_report.json` · `prompts.json` · `raw_sheet_v2.png`
 
 - v1 Discord 게시 `1586987865240240208` (15:04 KST) · v1 qa commit `98f6bc1`→`83b3062`
-- **v2 Discord 재검수 게시 `__V2_MSG_ID__`** (2026-12-28 15:4x KST · `contact_sheet_ko.png` + `contact_sheet_jp.png` 첨부) · **v2 qa commit `__V2_COMMIT__`**
+- **v2 Discord 재검수 게시 `1586996760830808125`** (2026-12-28 15:38 KST · `contact_sheet_ko.png` + `contact_sheet_jp.png` 첨부) · **v2 qa commit `220fa0c`**

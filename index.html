@@ -2603,6 +2603,16 @@ img[src$="ilgan_6.jpg"]{object-position:42% 50%!important}
 .ny-nopdf{font-size:11px;line-height:1.45;color:#a99b95;margin:6px 0 0;text-align:center}
 .ny-lockmsg .ny-nopdf+.ny-pn{margin-top:5px}
 </style>
+<style id="ig-head-chip">
+/* 홈 첫 화면 상단 헤더 금박 인스타 칩 (@paljagyeol) — 2026-12-28 형준님 A안 승인 */
+.htop-r{display:flex;align-items:center;gap:8px}
+.ig-chip{display:inline-flex;align-items:center;gap:5px;height:38px;padding:0 12px 0 10px;border:1px solid #f4cd8873;border-radius:999px;background:#070a14b8;color:#f4cd88;font:700 12px/1 "Gothic A1",Pretendard,sans-serif;letter-spacing:.01em;text-decoration:none;white-space:nowrap;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);-webkit-tap-highlight-color:rgba(244,205,136,.18);transition:border-color .18s,background .18s}
+.ig-chip .ig-ic{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ig-chip .ig-dot{fill:currentColor;stroke:none}
+.ig-chip:hover,.ig-chip:focus-visible{border-color:#f4cd88;background:#0d1428db;outline:none}
+.ig-chip:active{transform:translateY(1px)}
+@media(max-width:359px){.ig-chip span{display:none}.ig-chip{padding:0 11px}}
+</style>
 </head><body>
 <div id="gate" role="status" aria-live="polite" aria-label="초롱을 밝히고 있어요">
 <div class="gate-bg"></div>
@@ -2659,7 +2669,7 @@ var PJ_LOVE_ROW2={"연애 중":["친구처럼 편한 사이로 지낼 때 가장
 </script>
 <main id="app"><div id="bgs"></div><div class="bar"><button id="bk" aria-label="뒤로">‹</button><div id="dots"></div><b class="pj-home-logo" role="link" tabindex="0" aria-label="팔자결 홈">팔자결</b></div>
 <section id="hero" aria-label="팔자결 소개"><div class="hbgi"></div><div class="hin">
-<div class="htop"><b class="pj-home-logo" role="link" tabindex="0" aria-label="팔자결 홈">팔자결</b><button type="button" id="heroGo">무료로 보기</button></div>
+<div class="htop"><b class="pj-home-logo" role="link" tabindex="0" aria-label="팔자결 홈">팔자결</b><div class="htop-r"><a class="ig-chip" href="https://www.instagram.com/paljagyeol/" target="_blank" rel="noopener noreferrer" aria-label="팔자결 인스타그램 @paljagyeol (새 창)"><svg class="ig-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.35" cy="6.65" r="1.05" class="ig-dot"/></svg><span>@paljagyeol</span></a><button type="button" id="heroGo">무료로 보기</button></div></div>
 <div class="hcopy">
 <p class="heyebrow">한국천문연구원 절기 자료로 계산한 만세력</p>
 <h1>그대가 태어난 날의<br class="mb"> 여덟 글자,<br class="dt"> 그 안에<br class="mb"> 그대의 <em>때가</em><br class="dt"> 적혀 있어요</h1>
@@ -3477,7 +3487,9 @@ const Ae=e=>"love"===e||"wealth"===e||"relation"===e||ie("guide_"+e),eeList=()=>
 f(){
  const tp=m("xtp");
  if(tp)tp.onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const k=b.dataset.t;
+  if(G===k)return;
   if(G!==k){
+   if(window.__afterBirthToResult){window.__afterBirthToResult=false;const bn=document.getElementById("pjBirthNote");if(bn)bn.remove();}
    const ny=m("xy").value.trim(),nm0=m("xm").value.trim(),nd=m("xd").value.trim();
    if(ny||nm0||nd){window.__prevBirth={y:ny,mo:nm0,d:nd,cal:m("lun").checked?"lun":"sol",leap:m("xk").checked,t:m("tt").value||"",unk:m("xu").checked,sex:m("mal").checked?"m":(m("fem").checked?"f":""),lik:m("lik").value,city:m("xp").value,citytxt:m("xpq").value};}
    ae(k);for(const i of[1,2,3])m("q"+i).value="";je.s=0;je.stk="";je.stl="";je.sti=0;je.etc="";je.worry="";m("etc").value="";m("due").value="";m("tm").value="";m("tme").value="";m("tmw").value="";for(const id of["lhow","lct","lcte","lhoe","py","pm","pd","wjob","wwr","bwr","bwt"])m(id).value="";

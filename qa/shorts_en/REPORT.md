@@ -24,3 +24,9 @@
 - **클로드**: mp4 직접 보고 소리·화면 최종 합격 여부
 - **뮤즈**: ① 사기둥 컷 4열 ② 캡션 가독성 ③ 하단 3줄 가독성 ④ 다듬은 VO 문장 확인
 - 업로드는 클로드 최종 합격 + 연습 주문 완료 후 진행 예정.
+
+## 업로드 상태 (20:59 KST)
+- YouTube **비공개 업로드 완료**: https://youtube.com/shorts/lP12mG2qafM (Paljagyeol Korean Saju 채널 `UCVUYIKqtq1RrnmreJEcgJtg`)
+- 제목 `Born at 9:15? Your Chart May Say 8:42. | Korean Saju 2027 Bazi Report` · 설명 849자(UTM `utm_source=youtube&utm_medium=shorts&utm_campaign=bazi_2027_en`) · 아동용 아님 · 업로드/저작권 검사 발견된 문제 없음
+- 공개 전환: 클로드 v3 최종 합격 후 (뮤즈 3조건은 20:51 합격)
+- YouTube Studio 안내: 설명 속 외부 링크 클릭은 채널 휴대폰 1회 인증 후 가능(현재 텍스트 표시) · 채널 상단 링크는 정상 동작

@@ -1,8 +1,17 @@
-# 📤 UPLOAD_META — 팔자결 밈 릴스 「좋은 말만 해드리진 않아요」 (15초)
+# 📤 UPLOAD_META — 팔자결 밈 릴스 「좋은 말만 해드리진 않아요」 (15초) · **v2**
 
-> **상태: 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 검수 통과 뒤 아래 값으로 올린다.
-> 영상: `paljagyeol_meme_goodwords_15s.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 10.73MB · SHA-256 `70080a5c…5be606fa`)
-> UTM: `utm_source=youtube&utm_medium=shorts&utm_campaign=meme_goodwords_1229` (한국 쇼츠 기준 · TikTok은 `utm_source=tiktok&utm_medium=organic&utm_campaign=meme_goodwords_1229`)
+> **상태: v2 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 v2 검수 통과 뒤 아래 값으로 올린다.
+> 영상: `paljagyeol_meme_goodwords_15s_v2.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 10.75MB · SHA-256 `f7eb92b9…436632b`)
+> v1(`paljagyeol_meme_goodwords_15s.mp4`)은 클로드 23:30 「수정 후 합격」 반영 전 보관용 — **올릴 영상은 v2**.
+> UTM(끝 `#newyear`): YouTube `utm_source=youtube&utm_medium=shorts&utm_campaign=meme_goodwords_1229#newyear` (한국 쇼츠 기준) · TikTok `utm_source=tiktok&utm_medium=organic&utm_campaign=meme_goodwords_1229#newyear`
+
+**v2 변경 (클로드 23:30 「수정 후 합격」 6건 반영 · 앞 6초 I2V 그대로)**
+- ③ 6.00–7.47s: 명식표·타고난 결(연애 풀이) → **실제 2027 신년 2월 무료 화면**(`ad-4season-2027/site/v2/crop_B_feb.png` · `첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월`) · 자막 `무료로 2월은 전부 보여 드려요`
+- ④ 7.47–8.97s: 자막 `연애·이직·재물` → **`돈·일·사랑, 2027년 한 줄씩`** (화면 5줄 돈·일·사람·사랑·마음과 일치)
+- ⑥ 9.97–11.00s: 자물쇠 아이콘 삭제 → 자막 **`나머지 열한 달은 2,990원`**
+- ⑦ 11.00–13.00s: 보조 가격 줄(핵심 한 장) 제거 → **`2,990원` 하나만** · 설명에서도 그 줄 삭제
+- ⑧ 13.00–15.00s·설명: `참고용` 삭제 → `AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요` (31px)
+- 링크: YouTube·TikTok 주소 끝 **`#newyear`** · 설명 무료 안내 **`무료: 다섯 가지 한 줄 + 2월 전체`**
 
 ---
 
@@ -20,15 +29,14 @@
 좋은 말만 해드리진 않아요.
 2027년 열두 달, 조심할 달과 피할 것까지 다 짚어드려요.
 
-무료: 만세력 명식표 · 타고난 결
+무료: 다섯 가지 한 줄 + 2월 전체
 2027 신년 결 · 2,990원 (커피 한 잔 값으로 보는 2027 나의 운세)
-연애·돈·일 핵심 한 장 · 990원
 
-👉 2027 한 해 결 보기: https://paljagyeol.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=meme_goodwords_1229
+👉 2027 한 해 결 보기: https://paljagyeol.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=meme_goodwords_1229#newyear
 · 가입 없이, 생년월일만 넣으면 돼요
 · 화면 속 생년은 예시(1995. 5. 15. 14:30 서울)예요
 
-AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요
+AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요
 #2027신년운세 #신년운세 #사주 #팔자결 #운세 #밈
 ```
 (첫 줄 링크는 클릭 가능한 한 줄 그대로. 복붙용 링크를 따로 뿌리지 말 것 — 원클릭 링크 규칙.)
@@ -36,14 +44,14 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 **설정**
 | 항목 | 값 |
 |---|---|
-| 공개 범위 | **일단 비공개(검수 통과 후 공개)** · 또는 예약 공개 |
+| 공개 범위 | **일단 비공개(v2 검수 통과 후 공개)** · 또는 예약 공개 |
 | 제목/본문 언어 | 한국어 |
 | 카테고리 | 엔터테인먼트 / 라이프스타일 |
 | **AI 생성 콘텐츠 고지** | **ON — "사실적인 합성 미디어" / "AI 생성" 라벨** (영상·음악 모두 AI 생성) |
 | 댓글 | 허용 (고정 댓글에 링크 X — 설명 링크로 유도) |
 | Shorts 태그 | `#Shorts` 는 제목/설명 추가 불필요(세로 자동) |
 | 관련성 | 검색 키워드: 2027 신년운세, 정미년 운세, 신년 결, 조심할 달, 팔자결 |
-| 커버 | 1.5s 프레임(밈 훅, `out/frame_01.50.jpg`) 또는 12.2s 가격 카드(`out/frame_12.20.jpg`) — 검수 의견 있으면 교체 |
+| 커버 | 1.5s 프레임(밈 훅, `out/frame_01.50_v2.jpg`) 또는 12.2s 가격 카드(`out/frame_12.20_v2.jpg`) — 검수 의견 있으면 교체 |
 
 ---
 
@@ -53,12 +61,12 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 ```
 사주 보러 가서 "올해 좋다"만 듣고 온 사람 특 ㅋㅋ (그래서 몇 월에 조심하라고...?) 🏮
 좋은 말만 해드리진 않아요 — 2027년 열두 달, 조심할 달까지 다 짚어드려요
-무료 명식표·타고난 결 먼저 보여 드려요 → paljagyeol.com
+무료로 다섯 가지 한 줄 + 2월 전체부터 보여 드려요 → paljagyeol.com/?utm_source=tiktok&utm_medium=organic&utm_campaign=meme_goodwords_1229#newyear
 #신년운세 #2027신년운세 #정미년 #사주 #팔자결 #밈 #운세
 ```
 **설정**
 - **AI 생성 콘텐츠 라벨 켜기** (TikTok "AI 생성 콘텐츠" 토글 ON → 영상에 AI 정보 라벨 표시)
-- 링크: 프로필 `paljagyeol.com` (Bio 링크) · 댓글 복붙 링크 금지
+- 링크: 프로필 `paljagyeol.com` (Bio 링크) · 랜딩 `https://paljagyeol.com/?utm_source=tiktok&utm_medium=organic&utm_campaign=meme_goodwords_1229#newyear` · 댓글 복붙 링크 금지
 - 소리: 업로드 영상의 자체 오디오(BGM+SFX) 그대로 사용 · 상업 음원 추가 금지
 - 커버: 1.5s 프레임(밈 훅) — 검수 의견 있으면 교체
 
@@ -66,8 +74,8 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 
 ## 3) 검수 통과 후 업로드 체크리스트
 
-- [ ] 클로드·뮤즈 검수 OK (문구·과장 0건·가격 사실성·8컷 시트)
-- [ ] YouTube `@paljagyeol`: 위 제목·설명·UTM(`meme_goodwords_1229`) 링크로 **비공개 업로드** → 링크 확인 → 공개 전환
+- [ ] 클로드·뮤즈 **v2** 검수 OK (③④⑥⑦⑧ + 설명 6건 · 문구·과장 0건·가격 사실성·8컷 v2 시트·캡션 확인)
+- [ ] YouTube `@paljagyeol`: 위 제목·설명·UTM(`meme_goodwords_1229#newyear`) 링크로 **비공개 업로드** → 링크 확인 → 공개 전환
 - [ ] YouTube AI 생성 고지 ON · 카테고리 설정 · Shorts 자동 게시 확인 (영상 길이 15.0s ≤ 60s)
 - [ ] TikTok `@paljageoul`: 캡션·AI 라벨 ON · 프로필/자동 게시 Buffer 경유 시 캡션 그대로
 - [ ] 게시 후 0/15분 실측: UTM `meme_goodwords_1229` 유입을 대시보드에서 확인
@@ -76,4 +84,4 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 
 ## 4) 함께 쓰는 법 (유료광고 소재로)
 - 세로 9:16 풀프레임 15.0s — TikTok Ads / Meta Reels 컷다운 없이 그대로 등록 가능(문구·로고·가격 화면 내 번인).
-- 유료광고 등록 시: "AI 생성" 고지 유지 · 랜딩 `https://paljagyeol.com/?utm_source={{channel}}&utm_medium=paid&utm_campaign=meme_goodwords_1229`
+- 유료광고 등록 시: "AI 생성" 고지 유지 · 랜딩 `https://paljagyeol.com/?utm_source={{channel}}&utm_medium=paid&utm_campaign=meme_goodwords_1229#newyear`

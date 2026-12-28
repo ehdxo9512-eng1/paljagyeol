@@ -1,0 +1,399 @@
+{
+ "title": "팔자결 밈 릴스 「좋은 말만 해드리진 않아요」 — 15초 · v2 (클로드 23:30 「수정 후 합격」 6건 반영)",
+ "version": "v2",
+ "generated_at_kst": "2026-12-28 23:46:46 KST",
+ "status": "ALL PASS",
+ "video": {
+  "file": "paljagyeol_meme_goodwords_15s_v2.mp4",
+  "duration_s": 15.0,
+  "size_bytes": 10746983,
+  "bit_rate": 5731724,
+  "sha256": "f7eb92b91e92e5ec79c9c387cbe322c2976ab2991c645e130385590c7436632b",
+  "md5": "360661008fd53f1db8faf9f333c4c748",
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "bit_rate": "5533656",
+    "nb_frames": "450",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "188132",
+    "nb_frames": "705"
+   }
+  ]
+ },
+ "audio": {
+  "source": "audio/mix_master.wav (v1과 동일 — music CLI BGM 구간 재배열 + 합성 SFX, 재인코딩 없음)",
+  "integrated_lufs": -15.25,
+  "true_peak_dbtp": -1.07,
+  "lra": 4.7,
+  "vo": "없음 (무음 100% 이해 — 자막이 주인공)"
+ },
+ "cuts": {
+  "timeline_s": [
+   0.0,
+   3.0,
+   6.0,
+   7.4667,
+   8.9667,
+   9.9667,
+   11.0,
+   13.0,
+   15.0
+  ],
+  "hardcut_frame_diff_peaks": {
+   "3.00": {
+    "frame": 90,
+    "diff": 98.6,
+    "prev": 1.65
+   },
+   "6.00": {
+    "frame": 180,
+    "diff": 54.31,
+    "prev": 1.16
+   },
+   "7.47": {
+    "frame": 224,
+    "diff": 43.01,
+    "prev": 0.0
+   },
+   "8.97": {
+    "frame": 269,
+    "diff": 47.31,
+    "prev": 0.02
+   },
+   "9.97": {
+    "frame": 299,
+    "diff": 51.68,
+    "prev": 0.02
+   },
+   "11.00": {
+    "frame": 330,
+    "diff": 105.89,
+    "prev": 0.04
+   },
+   "13.00": {
+    "frame": 390,
+    "diff": 126.67,
+    "prev": 0.14
+   }
+  },
+  "segment_motion_frame_diff": {
+   "hook 0.00-3.00": {
+    "mean": 1.43,
+    "min": 0.0,
+    "max": 2.49
+   },
+   "reversal 3.00-6.00": {
+    "mean": 3.06,
+    "min": 0.0,
+    "max": 33.28
+   },
+   "feb 6.00-7.47": {
+    "mean": 6.47,
+    "min": 0.0,
+    "max": 31.04
+   },
+   "hanshot 7.47-8.97": {
+    "mean": 1.52,
+    "min": 0.0,
+    "max": 29.59
+   },
+   "caution 8.97-9.97": {
+    "mean": 2.42,
+    "min": 0.02,
+    "max": 23.6
+   },
+   "lock 9.97-11.00": {
+    "mean": 2.61,
+    "min": 0.04,
+    "max": 35.74
+   },
+   "price 11.00-13.00": {
+    "mean": 2.78,
+    "min": 0.12,
+    "max": 30.22
+   },
+   "endcard 13.00-15.00": {
+    "mean": 2.51,
+    "min": 0.12,
+    "max": 32.01
+   }
+  },
+  "note": "0–5.967s(프레임 0–179)는 v1 프레임 그대로(픽셀 동일), 180–449만 v2 렌더. 모든 하드컷(7곳)이 프레임 차분 피크 상위 7개."
+ },
+ "subtitle": {
+  "center_y_px": 1322,
+  "center_y_pct": 68.85,
+  "font": "NanumSquareRoundEB 800",
+  "font_sizes_px": [
+   64,
+   70,
+   78,
+   80,
+   82,
+   90
+  ],
+  "fill": "#FFFFFF",
+  "outline": "#061024 18px (별도 레이어)",
+  "emphasis": "#FFD24A 컷당 1단어",
+  "lines": "1~2줄",
+  "bottom_15pct": "비움 (y>1632)",
+  "beats": [
+   {
+    "a": 0.0,
+    "b": 3.0,
+    "text": "사주 보러 가서 / \"올해 좋다\"만 듣고 온 사람"
+   },
+   {
+    "a": 3.0,
+    "b": 4.45,
+    "text": "\"좋은 말만 / 해드리진 않아요.\""
+   },
+   {
+    "a": 4.45,
+    "b": 6.0,
+    "text": "2027년 열두 달을 다 짚어드려요"
+   },
+   {
+    "a": 6.0,
+    "b": 7.4667,
+    "text": "무료로 2월은 전부 보여 드려요"
+   },
+   {
+    "a": 7.4667,
+    "b": 8.9667,
+    "text": "돈·일·사랑, 2027년 한 줄씩"
+   },
+   {
+    "a": 8.9667,
+    "b": 9.9667,
+    "text": "조심할 달, 피할 것까지"
+   },
+   {
+    "a": 9.9667,
+    "b": 11.0,
+    "text": "나머지 열한 달은 2,990원"
+   }
+  ],
+  "changed_cut_dom_width_px": {
+   "3": {
+    "a": 6,
+    "b": 7.4667,
+    "w": 865.2,
+    "left": 107.4,
+    "right": 107.4,
+    "diff": 0
+   },
+   "4": {
+    "a": 7.4667,
+    "b": 8.9667,
+    "w": 729.7,
+    "left": 175.1,
+    "right": 175.1,
+    "diff": 0
+   },
+   "5": {
+    "a": 8.9667,
+    "b": 9.9667,
+    "w": 704.8,
+    "left": 187.6,
+    "right": 187.6,
+    "diff": 0
+   },
+   "6": {
+    "a": 9.9667,
+    "b": 11,
+    "w": 869.4,
+    "left": 105.3,
+    "right": 105.3,
+    "diff": 0
+   }
+  },
+  "note": "v2 자막 ③④⑥ DOM 좌우 diff 0.0px"
+ },
+ "inner_voice_yellow": {
+  "center_y_px": 327,
+  "center_y_pct": 17.03,
+  "font": "NanumSquareRoundEB 800 56px",
+  "fill": "#FFE94A",
+  "outline": "#0c0c0c 15px + 그림자",
+  "tilt_deg": -2.4,
+  "text": "(그래서 몇 월에 조심하라고...?)",
+  "a": 0.15,
+  "b": 2.86
+ },
+ "price_card": {
+  "a": 11.0,
+  "b": 13.0,
+  "lines": [
+   "2027 신년 결",
+   "2,990원 (0→2,990 카운트업 0.20s)",
+   "커피 한 잔 값으로 보는 2027 나의 운세",
+   "가입 없이, 생년월일만 넣으면 돼요"
+  ],
+  "removed": "보조 가격 줄(핵심 한 장) 제거 — 2,990원 하나만",
+  "dom_box_centering_diff_px": {
+   "pchip": 0,
+   "priceNum": 0,
+   "priceTag": 0,
+   "priceFeat2": 0
+  },
+  "pixel_ink_centering_px": {
+   "pchip": {
+    "left": 399,
+    "right": 399,
+    "diff": 0
+   },
+   "priceNum": {
+    "left": 200,
+    "right": 200,
+    "diff": 0
+   },
+   "priceTag": {
+    "left": 225,
+    "right": 224,
+    "diff": 1
+   },
+   "priceFeat2": {
+    "left": 308,
+    "right": 307,
+    "diff": 1
+   }
+  },
+  "max_diff_px": 1,
+  "rule": "좌우 차이 ≤4px → 통과 (DOM 박스 + 글리프 잉크 실측, 프레임 12.93s f_0388)",
+  "note": "글리프 잉크 실측: 요소 DOM 박스(±4px) 안에서 최대채널>160(열당 ≥2px). pchip/priceNum 은 MaruBuri 좌우 여백 보정(padding) 후 잉크 0px."
+ },
+ "endcard": {
+  "a": 13.0,
+  "b": 15.0,
+  "logo": "팔자결 금박 (MaruBuri Bold 286px, 글리프 좌우 여백 보정 padding-left 37px)",
+  "url": "paljagyeol.com (NanumSquareRoundEB 80px)",
+  "pill": "2027 신년 결 · 2,990원",
+  "tagline": "커피 한 잔 값으로 보는 2027 나의 운세",
+  "notice": "AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요 (31px)",
+  "dom_box_centering_diff_px": {
+   "ecPill": 0,
+   "ecLogo": 0,
+   "ecUrl": 0,
+   "ecTag": 0,
+   "ecNote": 0
+  },
+  "pixel_ink_centering_px": {
+   "ecPill": {
+    "left": 290,
+    "right": 290,
+    "diff": 0
+   },
+   "ecLogo": {
+    "left": 124,
+    "right": 124,
+    "diff": 0
+   },
+   "ecUrl": {
+    "left": 246,
+    "right": 246,
+    "diff": 0
+   },
+   "ecTag": {
+    "left": 174,
+    "right": 176,
+    "diff": 2
+   },
+   "ecNote": {
+    "left": 231,
+    "right": 230,
+    "diff": 1
+   }
+  },
+  "max_diff_px": 2,
+  "rule": "좌우 차이 ≤4px → 통과 (DOM 박스 + 글리프 잉크 실측, 프레임 14.80s f_0444)"
+ },
+ "i2v_clips": [
+  {
+   "scene": "1컷 밈 훅 — 복채 내고 나온 결이 멍 때림 (v1 그대로)",
+   "clip": "clips/clip_hook.mp4",
+   "still": "assets/hook_deadpan.png",
+   "duration_s": 3.0,
+   "frames": 72,
+   "fps": 24,
+   "res": "720x1280 → 1080x1920 lanczos"
+  },
+  {
+   "scene": "2컷 반전 — 휴대폰 보며 눈 번쩍/어이없음 (v1 그대로)",
+   "clip": "clips/clip_reversal.mp4",
+   "still": "assets/reversal_phone.png",
+   "duration_s": 3.0,
+   "frames": 72,
+   "fps": 24,
+   "res": "720x1280 → 1080x1920 lanczos"
+  }
+ ],
+ "site_screens": {
+  "source": "paljagyeol.com 라이브 캡처 — ③은 ad-4season-2027/site/v2/ 라이브 캡처(2026-12-28 23:07 KST · dsf2)의 2월 무료 화면 crop_B_feb.png 재사용, ④⑤⑥은 v1의 같은 날 라이브 캡처 그대로",
+  "example_birth": "1995. 5. 15. 14:30 서울 (예시) — 실제 고객 데이터 0건 · 하단 알약 \"팔자결 실제 화면 · 예시 1995. 5. 15. 14:30 서울\"",
+  "feb": "site/shot_feb_v2.png = 실제 2027 신년 결 2월 무료 화면 — \"첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월\"(임인월 2월 4일~3월 5일, 무거운 일로 이름이 서는 달이에요, 흐름·근거, 돈·일·사람·사랑 카드, 이런 일이 생기기 쉬워요, 꼭 해 보세요·이건 멈추세요) · 6.00–7.47s 상단 헤더 0.3s → 5카드 스크롤 + 줌 1.00→1.035",
+  "hanshot": "site/shot_hanshot.png = 2027년, 나에게 한 줄씩 (돈·일·사람·사랑·마음 5줄) 카드 크롭·줌",
+  "caution": "site/shot_caution.png = 2027년, 이 두 가지만 기억하세요 — 확실하게 밀고 나갈 것(잠금) · 주의할 달과 피할 것(잠금) 카드 크롭·줌",
+  "lock": "site/shot_lock.png = 나머지 열한 달(3월~2028년 1월) 블러 목록 + 잠금 박스 + \"2,990원으로 열두 달 펼쳐 보기\" 버튼"
+ },
+ "compliance": {
+  "도자리_청월당_캐릭터_화면_문구_브랜드명_복사": 0,
+  "비교_앵커(5~10만원)": 0,
+  "없는_쿠폰·할인": 0,
+  "점수·단정·1위·보장": 0,
+  "실제_고객정보": 0,
+  "유료결제_원": 0,
+  "참고용_표현": 0,
+  "보조가격(핵심한장)_표기": 0,
+  "자물쇠_아이콘(자막)": 0,
+  "newyear_해시태그": "YouTube·TikTok 링크 끝 포함",
+  "실제_가격": "2027 신년 결 · 2,990원 (paljagyeol.com 라이브 2026-12-28 확인)",
+  "사용_문구": "커피 한 잔 값으로 보는 2027 나의 운세 / 가입 없이, 생년월일만 넣으면 돼요",
+  "무료_안내": "무료: 다섯 가지 한 줄 + 2월 전체",
+  "AI_라벨": "엔드카드 하단 \"AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요\" + 업로드 시 AI 생성 고지 ON"
+ },
+ "text_checks": {
+  "video_has_no_참고용_source": true,
+  "video_has_no_참고용_new_text": true,
+  "video_has_no_lock_svg": true,
+  "video_has_single_price_only": true,
+  "upload_copy_no_참고용": true,
+  "upload_copy_no_standalone_990": true,
+  "upload_copy_newyear_count": 2,
+  "upload_copy_free_line": true,
+  "upload_meta_참고용_total(설명 제외 문서 서술 포함)": 1,
+  "upload_meta_standalone_990_total": 0,
+  "upload_meta_newyear_total": 9
+ },
+ "v2_changes": [
+  "③ 6.00–7.47s: 명식표·타고난 결(연애 풀이) → 실제 2027 신년 2월 무료 화면(site/shot_feb_v2.png = ad-4season-2027/site/v2/crop_B_feb.png) · 자막 \"무료로 2월은 전부 보여 드려요\"(금색 무료)",
+  "④ 7.47–8.97s: 자막 \"연애·이직·재물, 2027년 한 줄씩\" → \"돈·일·사랑, 2027년 한 줄씩\" (금색 한 줄씩)",
+  "⑥ 9.97–11.00s: 자물쇠 아이콘 삭제 → 자막 \"나머지 열한 달은 2,990원\" (금색 열한 달)",
+  "⑦ 11.00–13.00s: 가격 카드 보조 가격 줄 제거 → 2,990원 하나만 (카드 top 470→520, 글리프 잉크 0px 보정) · UPLOAD_META 설명에서도 삭제",
+  "⑧ 13.00–15.00s: 엔드카드·설명 \"참고용\" 삭제 → \"AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요\" (31px)",
+  "링크·설명: YouTube·TikTok 주소 끝 #newyear · 설명 무료 안내 \"무료: 다섯 가지 한 줄 + 2월 전체\" · 앞 6초(I2V 2클립)·BGM/SFX v1 그대로"
+ ],
+ "notes": [
+  "형준님 2026-12-28 22:54 선택 2번 「사주 보러 가서 '올해 좋다'만 듣고 온 사람 특」 · 클로드 23:30 「수정 후 합격」 6건 반영 v2",
+  "v1 보존: paljagyeol_meme_goodwords_15s.mp4 · qc/sheet_8cut.jpg · discord/preview_1080p_crf27.mp4 · verify_report.json · qc/verify_report_v1.json · html/render_v1.html",
+  "공개 업로드 안 함 — 클로드·뮤즈 v2 검수 통과 후 UPLOAD_META.md 대로 비공개 업로드→공개",
+  "지출 0원 — 새 생성 없음(기존 라이브 캡처·v1 클립·v1 BGM 재사용)"
+ ]
+}

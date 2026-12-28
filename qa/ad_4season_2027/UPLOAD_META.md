@@ -1,8 +1,14 @@
-# 📤 UPLOAD_META — 팔자결 4계절 15초 (2027 신년 결)
+# 📤 UPLOAD_META — 팔자결 4계절 15초 (2027 신년 결) · **v2**
 
-> **상태: 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 검수 통과 뒤 아래 값으로 올린다.
-> 영상: `paljagyeol_4season_2027_15s.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 11.79MB · SHA-256 `b20b1a75…6d761`)
-> UTM: `utm_source=youtube&utm_medium=shorts&utm_campaign=4season_2027` (한국 쇼츠 기준 · TikTok은 `utm_source=tiktok&utm_medium=organic&utm_campaign=4season_2027`)
+> **상태: v2 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 v2 검수 통과 뒤 아래 값으로 올린다.
+> 영상: `paljagyeol_4season_2027_15s_v2.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 12.11MB · SHA-256 `1442864d…ccb9e`)
+> v1(`paljagyeol_4season_2027_15s.mp4`)은 클로드 22:33 「수정 후 합격」 반영 전 보관용 — **올릴 영상은 v2**.
+> UTM(끝 `#newyear`): YouTube `utm_source=youtube&utm_medium=shorts&utm_campaign=4season_2027#newyear` · TikTok `utm_source=tiktok&utm_medium=organic&utm_campaign=4season_2027#newyear`
+
+**v2 변경 (클로드 22:33 「수정 후 합격」 반영)**
+- ⑥ 6.20–7.80s: 실제 2027 신년 결 무료 화면(다섯 가지 한 줄 + 첫 달 2027년 2월 전체 · 예시 1995. 5. 15. 14:30 서울) · 자막 `무료: 다섯 가지 한 줄 + 2월 전체` · 자막 뒤 스크림 더 짙게
+- ⑦ 7.80–9.50s: 자물쇠 아이콘 제거 · 자막 `나머지 열한 달은 2,990원` · 달 목록+빨간 결제 버튼 줌 크롭
+- ⑧ 9.50–12.00s: 자막 `커피 한 잔 값으로` 1줄만 · ⑨ 엔드카드·설명: `참고용` 삭제 → `AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요`
 
 ---
 
@@ -17,15 +23,15 @@
 봄엔 계획만 세우고, 여름엔 일만 쌓이고, 가을엔 돈만 새고…
 그래서 2027년 열두 달을 결이한테 물어봤어요.
 
-무료: 정통 명식표 · 타고난 결
+무료: 다섯 가지 한 줄 + 2월 전체
 나머지 열한 달과 한 해 총평: 2027 신년 결 · 2,990원
 (커피 한 잔 값으로 보는 2027 나의 운세)
 
-👉 한 해 결 보기: https://paljagyeol.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=4season_2027
+👉 한 해 결 보기: https://paljagyeol.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=4season_2027#newyear
 · 가입 없이 생년월일만 넣으면 돼요
 · 화면 속 생년은 예시(1995. 5. 15. 14:30 서울)예요
 
-AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요
+AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요
 #2027신년운세 #신년운세 #사주 #팔자결 #정미년 #운세
 ```
 (첫 줄 링크는 클릭 가능한 한 줄 그대로. 복붙용 링크를 따로 뿌리지 말 것 — 원클릭 링크 규칙.)
@@ -33,7 +39,7 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 **설정**
 | 항목 | 값 |
 |---|---|
-| 공개 범위 | **일단 비공개(검수 통과 후 공개)** · 또는 예약 공개 |
+| 공개 범위 | **일단 비공개(v2 검수 통과 후 공개)** · 또는 예약 공개 |
 | 제목/본문 언어 | 한국어 |
 | 카테고리 | 엔터테인먼트 / 라이프스타일 |
 | **AI 생성 콘텐츠 고지** | **ON — "사실적인 합성 미디어" / "AI 생성" 라벨** (영상·음악 모두 AI 생성) |
@@ -47,13 +53,14 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 
 **캡션**
 ```
-봄엔 계획만, 여름엔 일만, 가을엔 돈만… 내년은 좀 다를까? 🏮
-무료로 명식표·타고난 결 먼저 보여 드려요 → paljagyeol.com
-#신년운세 #2027신년운세 #정미년 #사주 #팔자결 #운세
+봄엔 계획만 세우고, 여름엔 일만 쌓이고… 내년은 좀 다를까? 🏮
+무료로 다섯 가지 한 줄 + 2월 전체부터 보여 드려요. 나머지 열한 달은 2,990원.
+👉 paljagyeol.com/?utm_source=tiktok&utm_medium=organic&utm_campaign=4season_2027#newyear
+#사주 #신년운세 #2027운세 #팔자결 #정미년
 ```
 **설정**
 - **AI 생성 콘텐츠 라벨 켜기** (TikTok "AI 생성 콘텐츠" 토글 ON → 영상에 AI 정보 라벨 표시)
-- 링크: 프로필 `paljagyeol.com` (Bio 링크) · 댓글 복붙 링크 금지
+- 링크: 프로필 `paljagyeol.com` (Bio 링크) · 랜딩 `https://paljagyeol.com/?utm_source=tiktok&utm_medium=organic&utm_campaign=4season_2027#newyear` · 댓글 복붙 링크 금지
 - 소리: 업로드 영상의 자체 오디오(BGM 포함) 그대로 사용 · 상업 음원 추가 금지
 - 커버: 영상 0.4s 프레임(봄) 또는 `frame_10.40.jpg`(2,990원 카드) — 검수 의견 있으면 교체
 
@@ -61,8 +68,8 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 
 ## 3) 검수 통과 후 업로드 체크리스트
 
-- [ ] 클로드·뮤즈 검수 OK (문구·과장·가격 사실성·8컷 시트)
-- [ ] YouTube `@paljagyeol`: 위 제목·설명·UTM 링크로 **비공개 업로드** → 링크 확인 → 공개 전환
+- [ ] 클로드·뮤즈 **v2** 검수 OK (⑥⑦⑧⑨ 수정 · 문구·과장·가격 사실성 · 8컷 v2 시트)
+- [ ] YouTube `@paljagyeol`: 위 제목·설명·UTM(`#newyear`) 링크로 **비공개 업로드** → 링크 확인 → 공개 전환
 - [ ] YouTube AI 생성 고지 ON · 카테고리 설정 · Shorts 자동 게시 확인 (영상 길이 15.0s ≤ 60s)
 - [ ] TikTok `@paljageoul`: 캡션·AI 라벨 ON · 프로필/자동 게시 Buffer 경유 시 캡션 그대로
 - [ ] 게시 후 0/15분 실측: UTM `4season_2027` 유입을 대시보드에서 확인
@@ -71,5 +78,5 @@ AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세�
 
 ## 4) 함께 쓰는 법 (유료광고 소재로)
 - 세로 9:16 풀프레임 15.0s — TikTok Ads / Meta Reels 컷다운 없이 그대로 등록 가능(문구·로고·가격 화면 내 번인).
-- 유료광고 등록 시: "AI 생성" 고지 유지 · 랜딩 `https://paljagyeol.com/?utm_source={{channel}}&utm_medium=paid&utm_campaign=4season_2027`
+- 유료광고 등록 시: "AI 생성" 고지 유지 · 랜딩 `https://paljagyeol.com/?utm_source={{channel}}&utm_medium=paid&utm_campaign=4season_2027#newyear`
 - A/B 확장안(후속 제작용, 이번 영상에는 미포함): B 연애·2030 `봄엔 마음만 앞서고 / 여름엔 연락만 뜸해지고 / 가을엔 혼자만 남고 / 내년엔 인연이 올까?`, C 40~60대 재물 `봄엔 지출만 늘고 / 여름엔 일만 쌓이고 / 가을엔 돈만 새고 / 2027년엔 좀 풀릴까?`

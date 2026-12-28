@@ -1,13 +1,14 @@
 {
- "title": "팔자결 2027 신년 결 — 4계절 15초 유료광고·쇼츠 (적용안 A)",
- "generated_at_kst": "2026-12-28 22:30:14 KST",
+ "title": "팔자결 2027 신년 결 — 4계절 15초 유료광고·쇼츠 (적용안 A · v2)",
+ "generated_at_kst": "2026-12-28 23:16:26 KST",
  "status": "ALL PASS",
+ "version": "v2 (클로드 22:33 KST \"수정 후 합격\" 반영: ⑥⑦⑧⑨ + UPLOAD_META만 수정 · 0~6.2s I2V 5클립 그대로)",
  "video": {
-  "file": "paljagyeol_4season_2027_15s.mp4",
+  "file": "paljagyeol_4season_2027_15s_v2.mp4",
   "duration_s": 15.0,
-  "size_bytes": 11788140,
-  "bit_rate": 6287008,
-  "sha256": "b20b1a75259c65c874cf74b4bd03595d28a1c327cc216e5d482dde9a5067d761",
+  "size_bytes": 12114646,
+  "bit_rate": 6461144,
+  "sha256": "1442864dc19db2a751316a0fab53ea5b22cc290b2d3744c1a6d6c95e96bccb9e",
   "streams": [
    {
     "codec_name": "h264",
@@ -17,7 +18,7 @@
     "height": 1920,
     "pix_fmt": "yuv420p",
     "r_frame_rate": "30/1",
-    "bit_rate": "6090445",
+    "bit_rate": "6264573",
     "nb_frames": "450",
     "side_data_list": [
      {}
@@ -36,7 +37,7 @@
   ]
  },
  "audio": {
-  "source": "audio/mix_master.wav (BGM music CLI 생성 + 합성 SFX)",
+  "source": "audio/mix_master.wav (BGM music CLI 생성 + 합성 SFX · v1과 동일)",
   "integrated_lufs": -15.05,
   "true_peak_dbtp": -1.3,
   "lra": 10.5
@@ -57,11 +58,11 @@
   "hardcut_frame_diff_peaks": {
    "0.80": {
     "frame": 24,
-    "diff": 52.5
+    "diff": 52.45
    },
    "1.60": {
     "frame": 48,
-    "diff": 40.37
+    "diff": 40.44
    },
    "2.50": {
     "frame": 75,
@@ -69,26 +70,26 @@
    },
    "3.60": {
     "frame": 108,
-    "diff": 116.76
+    "diff": 116.75
    },
    "6.20": {
     "frame": 186,
-    "diff": 52.53
+    "diff": 54.67
    },
    "7.80": {
     "frame": 234,
-    "diff": 71.38
+    "diff": 69.92
    },
    "9.50": {
     "frame": 285,
-    "diff": 100.18
+    "diff": 96.94
    },
    "12.00": {
     "frame": 360,
-    "diff": 124.28
+    "diff": 125.21
    }
   },
-  "note": "모든 컷 경계에서 프레임 차분 피크 확인 (컷 순간 40~124, 일반 구간 1~4)"
+  "note": "모든 컷 경계에서 프레임 차분 피크 확인 (컷 순간 40~125) · 0~6.2s는 v1과 동일(I2V 5클립) · 6.2~9.5s 연속 팬·줌으로 매 프레임 움직임"
  },
  "subtitle": {
   "center_y_px": 1286,
@@ -98,29 +99,48 @@
    70,
    72,
    76,
-   78,
    82,
    84
   ],
   "fill": "#FFFFFF",
   "outline": "#061024 18px stroke (CSS ::before 레이어)",
   "emphasis": "#FFD24A (컷당 1단어)",
-  "lines_per_cut": "1줄 (가격 2번째 컷만 2줄)"
+  "lines_per_cut": "1줄 (전 컷 1줄 — v2: 가격 자막 1줄·잠금 아이콘 제거)",
+  "v2_widths_px": {
+   "6.20–7.80 무료": {
+    "w": 918,
+    "left": 81,
+    "right": 81,
+    "diff": 0
+   },
+   "7.80–9.50 잠금": {
+    "w": 798.8,
+    "left": 140.6,
+    "right": 140.6,
+    "diff": 0
+   },
+   "9.50–12.00 가격": {
+    "w": 582.4,
+    "left": 248.8,
+    "right": 248.8,
+    "diff": 0
+   }
+  }
  },
  "endcard": {
   "logo": "팔자결 금박 (MaruBuri Bold 286px)",
   "url": "paljagyeol.com (NanumSquareRoundEB 80px)",
   "pill": "2027 신년 결 · 2,990원",
   "tagline": "커피 한 잔 값으로 보는 2027 나의 운세",
-  "notice": "AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요",
+  "notice": "AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요 (31px · 「참고용」 삭제)",
   "centering_measured_px": {
-   "ecPill": 0.0,
-   "ecLogo": 0.0,
-   "ecUrl": 0.0,
-   "ecTag": 0.0,
-   "ecNote": 0.0
+   "ecPill": 0,
+   "ecLogo": 0,
+   "ecUrl": 0,
+   "ecTag": 0,
+   "ecNote": 0
   },
-  "centering_max_diff_px": 0.0,
+  "centering_max_diff_px": 0,
   "rule": "좌우 여백 차이 ≤4px → 0.0px 통과"
  },
  "i2v_clips": [
@@ -131,7 +151,8 @@
    "duration_s": 3.03,
    "frames": 72,
    "res": "720x1280 → 1080x1920 lanczos",
-   "prompt": "cherry-blossom hanok alley, phone in hand, sighs, petals drift, push in"
+   "prompt": "cherry-blossom hanok alley, phone in hand, sighs, petals drift, push in",
+   "v2": "변경 없음 (v1 유지)"
   },
   {
    "scene": "여름",
@@ -139,7 +160,9 @@
    "still": "assets/season_summer.png",
    "duration_s": 3.03,
    "frames": 72,
-   "prompt": "hot hanok cafe street, stacks of papers, wipes brow, blinks tiredly, push in"
+   "res": "720x1280 → 1080x1920 lanczos",
+   "prompt": "hot hanok cafe street, stacks of papers, wipes brow, blinks tiredly, push in",
+   "v2": "변경 없음 (v1 유지)"
   },
   {
    "scene": "가을",
@@ -147,7 +170,9 @@
    "still": "assets/season_autumn.png",
    "duration_s": 3.03,
    "frames": 72,
-   "prompt": "rainy hanok alley night, empty wallet upside down, coins slip out, worried frown, push in"
+   "res": "720x1280 → 1080x1920 lanczos",
+   "prompt": "rainy hanok alley night, empty wallet upside down, coins slip out, worried frown, push in",
+   "v2": "변경 없음 (v1 유지)"
   },
   {
    "scene": "겨울",
@@ -155,7 +180,9 @@
    "still": "assets/season_winter.png",
    "duration_s": 3.03,
    "frames": 72,
-   "prompt": "snowy night bus stop, hugs arms, breath puff, looks up at snow, lantern sways, push in"
+   "res": "720x1280 → 1080x1920 lanczos",
+   "prompt": "snowy night bus stop, hugs arms, breath puff, looks up at snow, lantern sways, push in",
+   "v2": "변경 없음 (v1 유지)"
   },
   {
    "scene": "해결(따뜻한 골드)",
@@ -163,14 +190,16 @@
    "still": "assets/warm_gyeol.png",
    "duration_s": 3.03,
    "frames": 72,
-   "prompt": "golden lantern-lit hanok courtyard, warm smile, raises glowing lantern, gold particles, push in"
+   "res": "720x1280 → 1080x1920 lanczos",
+   "prompt": "golden lantern-lit hanok courtyard, warm smile, raises glowing lantern, gold particles, push in",
+   "v2": "변경 없음 (v1 유지)"
   }
  ],
  "site_screens": {
-  "source": "paljagyeol.com 라이브 1080x1920 Playwright 캡처 (2026-12-28 22:10~22:16 KST)",
+  "source": "paljagyeol.com#newyear 라이브 1080x1920 Playwright 캡처 (2026-12-28 23:07 KST · dsf2) · 예시 1995. 5. 15. 14:30 서울",
   "example_birth": "1995. 5. 15. 14:30 서울 (예시) — 실제 고객 데이터 0건",
-  "pan": "site/shot_pan.png = 무료 결과 7/16 만세력 명식표 + 8/16 타고난 결(일간 물상)",
-  "lock": "site/shot_lock.png = 2027 신년 결 결과 \"나머지 열한 달\" 블러 + 잠금 박스 + \"2,990원으로 열두 달 펼쳐 보기\""
+  "free": "site/v2/free_strip_v2.png = 2027 신년 결 무료 화면 — 「2027년, 나에게 한 줄씩」(돈·일·사람·사랑·마음 다섯 가지 한 줄) + 「첫 달은 가리지 않고 그대로 보여 드려요 · 2027년 2월」 카드 전체(무거운 일로 이름이 서는 달이에요·흐름·근거·돈·일·사람·사랑·이런 일·꼭 해 보세요·이건 멈추세요) · 6.62~7.16s 스크롤 팬",
+  "lock": "site/v2/lock_v2.png = 「나머지 열한 달」 월 목록(3월~2028년 1월) + 잠금 박스 + 빨간 「2,990원으로 열두 달 펼쳐 보기」 버튼 · 1.43→1.52× 줌 크롭(달 목록·버튼 크게)"
  },
  "compliance": {
   "도자리_캐릭터_화면_문구_복사": 0,
@@ -180,12 +209,20 @@
   "실제_고객정보": 0,
   "유료결제_원": 0,
   "할인_표현": 0,
+  "참고용_표현": 0,
   "실제_가격": "2,990원 (paljagyeol.com 라이브 2026-12-28 확인)",
-  "사용_문구": "커피 한 잔 값으로 보는 2027 나의 운세 / 한 해 총평 · 열두 달 전체 / 가입 없이 생년월일만"
+  "사용_문구": "무료: 다섯 가지 한 줄 + 2월 전체 / 나머지 열한 달은 2,990원 / 커피 한 잔 값으로 / AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요"
  },
+ "v2_changes": [
+  "⑥ 6.20–7.80s: 연애 풀이(명식표·타고난 결) → 실제 2027 신년 결 무료 화면(예시 1995. 5. 15. 14:30 서울 · 다섯 가지 한 줄 + 첫 달 2027년 2월 전체)으로 교체 · 자막 「무료: 다섯 가지 한 줄 + 2월 전체」 · 자막 뒤 스크림 .975/opacity 1로 더 짙게",
+  "⑦ 7.80–9.50s: 자물쇠 아이콘 제거 · 자막 「나머지 열한 달은 2,990원」 · 달 목록과 빨간 결제 버튼이 크게 보이도록 줌 크롭(1.43→1.52×) · 상단 라벨 아래(108px)에서 시작",
+  "⑧ 9.50–12.00s: 가격 카드와 중복이던 자막 2줄(2027 신년 결 · 2,990원 / 보는 2027 나의 운세) 제거 → 「커피 한 잔 값으로」 1줄만",
+  "⑨ 12.00–15.00s 엔드카드: 「참고용」 삭제 → 「AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요」(31px)",
+  "UPLOAD_META.md: YouTube/TikTok URL 끝 #newyear · 설명 무료 안내 「무료: 다섯 가지 한 줄 + 2월 전체」 일치 · 「참고용」 삭제",
+  "0~6.2s I2V 5클립·자막·BGM·SFX·컷 타임라인 변경 없음"
+ ],
  "notes": [
-  "4번째 컷 문구는 클로드 21:58 피드백 반영: \"내년은 좀 다를까?\" (도자리 문구 겹침 제거)",
-  "VO 없음 — 레퍼런스처럼 자막이 주인공(무음 100% 이해). BGM은 music CLI로 생성한 15초 앰비언트(0~3.5s 쓸쓸 → 3.5s부터 따뜻) + 합성 whoosh/ding SFX",
-  "AI 라벨: 엔드카드 하단 \"AI 활용 · 참고용 · 건강·법·돈 결정은 전문가와 상의하세요\" / 업로드 시 TikTok·YouTube AI 생성 고지 ON 필요"
+  "v2는 클로드 22:33 KST 「수정 후 합격」의 필수 4건 + 같이 하면 좋은 것 3건 전부 반영. 공개 업로드·광고 집행 없음(지출 0원)",
+  "AI 라벨: 엔드카드 하단 「AI 활용 · 건강·법·돈 결정은 전문가와 상의하세요」 / 업로드 시 TikTok·YouTube AI 생성 고지 ON 필요"
  ]
 }

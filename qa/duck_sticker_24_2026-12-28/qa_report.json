@@ -2,10 +2,10 @@
  "sets": {
   "ogq": {
    "zip": "ogq_duck_24_v1.zip",
-   "zip_bytes": 2922839,
+   "zip_bytes": 2831365,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "5f54b15b",
+   "zip_md5": "5433bbc4",
    "files": {
     "01.png": {
      "size": [
@@ -298,14 +298,14 @@
       640
      ],
      "mode": "RGBA",
-     "bytes": 113112,
+     "bytes": 118345,
      "margin_px": 24,
-     "transparent_frac": 0.743,
+     "transparent_frac": 0.72,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "c9f72a97"
+     "md5": "91d48e87"
     },
     "21.png": {
      "size": [
@@ -343,14 +343,14 @@
       640
      ],
      "mode": "RGBA",
-     "bytes": 164306,
+     "bytes": 152397,
      "margin_px": 24,
-     "transparent_frac": 0.687,
+     "transparent_frac": 0.729,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "3df2c338"
+     "md5": "032a9233"
     },
     "24.png": {
      "size": [
@@ -358,14 +358,14 @@
       640
      ],
      "mode": "RGBA",
-     "bytes": 186297,
-     "margin_px": 24,
-     "transparent_frac": 0.561,
+     "bytes": 102079,
+     "margin_px": 33,
+     "transparent_frac": 0.75,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "e764ec71"
+     "md5": "2e1e5097"
     },
     "main.png": {
      "size": [
@@ -400,15 +400,15 @@
    },
    "errors": [],
    "unique_stickers": 24,
-   "max_sticker_bytes": 186297,
+   "max_sticker_bytes": 152397,
    "min_sticker_margin": 24
   },
   "line_ko": {
    "zip": "line_duck_ko_24_v1.zip",
-   "zip_bytes": 1025452,
+   "zip_bytes": 999247,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "fe44b9b3",
+   "zip_md5": "99fd2bb5",
    "files": {
     "01.png": {
      "size": [
@@ -701,14 +701,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 40380,
+     "bytes": 41461,
      "margin_px": 12,
-     "transparent_frac": 0.736,
+     "transparent_frac": 0.713,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "e4b3c4cd"
+     "md5": "e544c9c5"
     },
     "21.png": {
      "size": [
@@ -746,14 +746,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 59557,
+     "bytes": 53530,
      "margin_px": 12,
-     "transparent_frac": 0.677,
+     "transparent_frac": 0.722,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "4686442f"
+     "md5": "104e8710"
     },
     "24.png": {
      "size": [
@@ -761,14 +761,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 58515,
-     "margin_px": 12,
-     "transparent_frac": 0.555,
+     "bytes": 37472,
+     "margin_px": 16,
+     "transparent_frac": 0.744,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "ec6f694b"
+     "md5": "d81ab1e7"
     },
     "main.png": {
      "size": [
@@ -803,15 +803,15 @@
    },
    "errors": [],
    "unique_stickers": 24,
-   "max_sticker_bytes": 59557,
+   "max_sticker_bytes": 53530,
    "min_sticker_margin": 12
   },
   "line_jp": {
    "zip": "line_duck_jp_24_v1.zip",
-   "zip_bytes": 1097161,
+   "zip_bytes": 1080965,
    "zip_entries": 26,
    "zip_bad": null,
-   "zip_md5": "fee1966b",
+   "zip_md5": "e361cc56",
    "files": {
     "01.png": {
      "size": [
@@ -819,14 +819,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 41902,
+     "bytes": 34660,
      "margin_px": 12,
-     "transparent_frac": 0.73,
+     "transparent_frac": 0.772,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "53b11749"
+     "md5": "281bbd13"
     },
     "02.png": {
      "size": [
@@ -1089,14 +1089,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 46548,
+     "bytes": 47612,
      "margin_px": 12,
-     "transparent_frac": 0.697,
+     "transparent_frac": 0.699,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "7baf5788"
+     "md5": "3bef816f"
     },
     "20.png": {
      "size": [
@@ -1104,14 +1104,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 40926,
+     "bytes": 47191,
      "margin_px": 12,
-     "transparent_frac": 0.747,
+     "transparent_frac": 0.695,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "cf2d10b3"
+     "md5": "fe562cf8"
     },
     "21.png": {
      "size": [
@@ -1149,14 +1149,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 57683,
+     "bytes": 60405,
      "margin_px": 12,
-     "transparent_frac": 0.708,
+     "transparent_frac": 0.692,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "8a4178cd"
+     "md5": "ac015812"
     },
     "24.png": {
      "size": [
@@ -1164,14 +1164,14 @@
       320
      ],
      "mode": "RGBA",
-     "bytes": 64169,
-     "margin_px": 12,
-     "transparent_frac": 0.523,
+     "bytes": 45642,
+     "margin_px": 19,
+     "transparent_frac": 0.708,
      "dpi": [
       72.009,
       72.009
      ],
-     "md5": "49772a60"
+     "md5": "1a634674"
     },
     "main.png": {
      "size": [
@@ -1206,7 +1206,7 @@
    },
    "errors": [],
    "unique_stickers": 24,
-   "max_sticker_bytes": 64169,
+   "max_sticker_bytes": 60405,
    "min_sticker_margin": 12
   }
  },

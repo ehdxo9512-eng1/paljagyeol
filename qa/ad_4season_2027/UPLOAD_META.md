@@ -1,7 +1,7 @@
 # 📤 UPLOAD_META — 팔자결 4계절 15초 (2027 신년 결) · **v2**
 
 > **상태: v2 검수 대기 — 지금 공개 업로드 금지!** 클로드·뮤즈 v2 검수 통과 뒤 아래 값으로 올린다.
-> 영상: `paljagyeol_4season_2027_15s_v2.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 12.11MB · SHA-256 `1442864d…ccb9e`)
+> 영상: `paljagyeol_4season_2027_15s_v2.mp4` (1080×1920 · 15.000s · 30fps · H.264/AAC · 12.07MB · SHA-256 `ec146e58…941452`)
 > v1(`paljagyeol_4season_2027_15s.mp4`)은 클로드 22:33 「수정 후 합격」 반영 전 보관용 — **올릴 영상은 v2**.
 > UTM(끝 `#newyear`): YouTube `utm_source=youtube&utm_medium=shorts&utm_campaign=4season_2027#newyear` · TikTok `utm_source=tiktok&utm_medium=organic&utm_campaign=4season_2027#newyear`
 

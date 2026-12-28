@@ -1,14 +1,14 @@
 {
  "title": "팔자결 2027 신년 결 — 4계절 15초 유료광고·쇼츠 (적용안 A · v2)",
- "generated_at_kst": "2026-12-28 23:16:26 KST",
+ "generated_at_kst": "2026-12-28 23:21:30 KST",
  "status": "ALL PASS",
  "version": "v2 (클로드 22:33 KST \"수정 후 합격\" 반영: ⑥⑦⑧⑨ + UPLOAD_META만 수정 · 0~6.2s I2V 5클립 그대로)",
  "video": {
   "file": "paljagyeol_4season_2027_15s_v2.mp4",
   "duration_s": 15.0,
-  "size_bytes": 12114646,
-  "bit_rate": 6461144,
-  "sha256": "1442864dc19db2a751316a0fab53ea5b22cc290b2d3744c1a6d6c95e96bccb9e",
+  "size_bytes": 12065566,
+  "bit_rate": 6434968,
+  "sha256": "ec146e58be5d6ef4d622d55d1271dc2c67cf9983b38d1f1cc8c3150e5c941452",
   "streams": [
    {
     "codec_name": "h264",
@@ -18,7 +18,7 @@
     "height": 1920,
     "pix_fmt": "yuv420p",
     "r_frame_rate": "30/1",
-    "bit_rate": "6264573",
+    "bit_rate": "6238410",
     "nb_frames": "450",
     "side_data_list": [
      {}
@@ -58,11 +58,11 @@
   "hardcut_frame_diff_peaks": {
    "0.80": {
     "frame": 24,
-    "diff": 52.45
+    "diff": 52.5
    },
    "1.60": {
     "frame": 48,
-    "diff": 40.44
+    "diff": 40.37
    },
    "2.50": {
     "frame": 75,
@@ -70,11 +70,11 @@
    },
    "3.60": {
     "frame": 108,
-    "diff": 116.75
+    "diff": 116.76
    },
    "6.20": {
     "frame": 186,
-    "diff": 54.67
+    "diff": 54.69
    },
    "7.80": {
     "frame": 234,

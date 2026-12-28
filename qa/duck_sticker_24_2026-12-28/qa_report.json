@@ -1,0 +1,1214 @@
+{
+ "sets": {
+  "ogq": {
+   "zip": "ogq_duck_24_v1.zip",
+   "zip_bytes": 2922839,
+   "zip_entries": 26,
+   "zip_bad": null,
+   "zip_md5": "5f54b15b",
+   "files": {
+    "01.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 107176,
+     "margin_px": 24,
+     "transparent_frac": 0.767,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "be61e47a"
+    },
+    "02.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 112206,
+     "margin_px": 24,
+     "transparent_frac": 0.754,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "9fd7d09e"
+    },
+    "03.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 103839,
+     "margin_px": 24,
+     "transparent_frac": 0.782,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "46bf091d"
+    },
+    "04.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 101009,
+     "margin_px": 24,
+     "transparent_frac": 0.784,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "b1b07756"
+    },
+    "05.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 110897,
+     "margin_px": 24,
+     "transparent_frac": 0.761,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "01e895f6"
+    },
+    "06.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 117114,
+     "margin_px": 24,
+     "transparent_frac": 0.753,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "bc252b60"
+    },
+    "07.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 122927,
+     "margin_px": 24,
+     "transparent_frac": 0.755,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "4e30d67b"
+    },
+    "08.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 123287,
+     "margin_px": 24,
+     "transparent_frac": 0.756,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "2afa9a93"
+    },
+    "09.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 140487,
+     "margin_px": 24,
+     "transparent_frac": 0.765,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "367610c6"
+    },
+    "10.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 100013,
+     "margin_px": 24,
+     "transparent_frac": 0.8,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "8044f3a1"
+    },
+    "11.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 118197,
+     "margin_px": 24,
+     "transparent_frac": 0.749,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cffe961c"
+    },
+    "12.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 126433,
+     "margin_px": 24,
+     "transparent_frac": 0.731,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "e9b7332f"
+    },
+    "13.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 108041,
+     "margin_px": 24,
+     "transparent_frac": 0.757,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "013eb212"
+    },
+    "14.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 108179,
+     "margin_px": 24,
+     "transparent_frac": 0.776,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "938ac0b3"
+    },
+    "15.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 146396,
+     "margin_px": 24,
+     "transparent_frac": 0.706,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "f06fd32f"
+    },
+    "16.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 117036,
+     "margin_px": 24,
+     "transparent_frac": 0.74,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "5d0a57f9"
+    },
+    "17.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 125130,
+     "margin_px": 24,
+     "transparent_frac": 0.73,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "324ad8d9"
+    },
+    "18.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 119333,
+     "margin_px": 24,
+     "transparent_frac": 0.739,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "529dbd73"
+    },
+    "19.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 144449,
+     "margin_px": 24,
+     "transparent_frac": 0.681,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "fd43f486"
+    },
+    "20.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 113112,
+     "margin_px": 24,
+     "transparent_frac": 0.743,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "c9f72a97"
+    },
+    "21.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 121018,
+     "margin_px": 24,
+     "transparent_frac": 0.767,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "2b82cb6f"
+    },
+    "22.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 106900,
+     "margin_px": 24,
+     "transparent_frac": 0.763,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "c82b4110"
+    },
+    "23.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 164306,
+     "margin_px": 24,
+     "transparent_frac": 0.687,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "3df2c338"
+    },
+    "24.png": {
+     "size": [
+      740,
+      640
+     ],
+     "mode": "RGBA",
+     "bytes": 186297,
+     "margin_px": 24,
+     "transparent_frac": 0.561,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "e764ec71"
+    },
+    "main.png": {
+     "size": [
+      240,
+      240
+     ],
+     "mode": "RGBA",
+     "bytes": 25036,
+     "margin_px": 11,
+     "transparent_frac": 0.591,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "a7e21616"
+    },
+    "tab.png": {
+     "size": [
+      96,
+      74
+     ],
+     "mode": "RGBA",
+     "bytes": 5384,
+     "margin_px": 2,
+     "transparent_frac": 0.423,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "6d94e2b3"
+    }
+   },
+   "errors": [],
+   "unique_stickers": 24,
+   "max_sticker_bytes": 186297,
+   "min_sticker_margin": 24
+  },
+  "line_ko": {
+   "zip": "line_duck_ko_24_v1.zip",
+   "zip_bytes": 1025452,
+   "zip_entries": 26,
+   "zip_bad": null,
+   "zip_md5": "fe44b9b3",
+   "files": {
+    "01.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 35335,
+     "margin_px": 12,
+     "transparent_frac": 0.76,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "5f32be36"
+    },
+    "02.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 37146,
+     "margin_px": 12,
+     "transparent_frac": 0.749,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "3ca68f15"
+    },
+    "03.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 34131,
+     "margin_px": 12,
+     "transparent_frac": 0.776,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cf20a44c"
+    },
+    "04.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 34833,
+     "margin_px": 12,
+     "transparent_frac": 0.779,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "40d3ef53"
+    },
+    "05.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 36293,
+     "margin_px": 12,
+     "transparent_frac": 0.754,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "fd054e04"
+    },
+    "06.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 40268,
+     "margin_px": 12,
+     "transparent_frac": 0.748,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "1d5c7aa1"
+    },
+    "07.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41384,
+     "margin_px": 12,
+     "transparent_frac": 0.75,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cfd541e7"
+    },
+    "08.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 42433,
+     "margin_px": 12,
+     "transparent_frac": 0.749,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "d41a2cde"
+    },
+    "09.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 46298,
+     "margin_px": 12,
+     "transparent_frac": 0.761,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "80a57e87"
+    },
+    "10.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 34805,
+     "margin_px": 12,
+     "transparent_frac": 0.796,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "1b60ce13"
+    },
+    "11.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 39364,
+     "margin_px": 12,
+     "transparent_frac": 0.742,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "65d3fbc4"
+    },
+    "12.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 42684,
+     "margin_px": 12,
+     "transparent_frac": 0.723,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "87a897be"
+    },
+    "13.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 36630,
+     "margin_px": 12,
+     "transparent_frac": 0.752,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "0a084516"
+    },
+    "14.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 36485,
+     "margin_px": 12,
+     "transparent_frac": 0.771,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "00241530"
+    },
+    "15.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 48213,
+     "margin_px": 12,
+     "transparent_frac": 0.699,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "c875ae99"
+    },
+    "16.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 40495,
+     "margin_px": 12,
+     "transparent_frac": 0.735,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "c3e213e3"
+    },
+    "17.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 42166,
+     "margin_px": 12,
+     "transparent_frac": 0.724,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "514eb1d3"
+    },
+    "18.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41345,
+     "margin_px": 12,
+     "transparent_frac": 0.733,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "07b8788f"
+    },
+    "19.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 52017,
+     "margin_px": 12,
+     "transparent_frac": 0.671,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cbd53bd2"
+    },
+    "20.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 40380,
+     "margin_px": 12,
+     "transparent_frac": 0.736,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "e4b3c4cd"
+    },
+    "21.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41297,
+     "margin_px": 12,
+     "transparent_frac": 0.762,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "3ab4c80b"
+    },
+    "22.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 38505,
+     "margin_px": 12,
+     "transparent_frac": 0.758,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "aa22c318"
+    },
+    "23.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 59557,
+     "margin_px": 12,
+     "transparent_frac": 0.677,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "4686442f"
+    },
+    "24.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 58515,
+     "margin_px": 12,
+     "transparent_frac": 0.555,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "ec6f694b"
+    },
+    "main.png": {
+     "size": [
+      240,
+      240
+     ],
+     "mode": "RGBA",
+     "bytes": 25036,
+     "margin_px": 11,
+     "transparent_frac": 0.591,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "a7e21616"
+    },
+    "tab.png": {
+     "size": [
+      96,
+      74
+     ],
+     "mode": "RGBA",
+     "bytes": 5384,
+     "margin_px": 2,
+     "transparent_frac": 0.423,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "6d94e2b3"
+    }
+   },
+   "errors": [],
+   "unique_stickers": 24,
+   "max_sticker_bytes": 59557,
+   "min_sticker_margin": 12
+  },
+  "line_jp": {
+   "zip": "line_duck_jp_24_v1.zip",
+   "zip_bytes": 1097161,
+   "zip_entries": 26,
+   "zip_bad": null,
+   "zip_md5": "fee1966b",
+   "files": {
+    "01.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41902,
+     "margin_px": 12,
+     "transparent_frac": 0.73,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "53b11749"
+    },
+    "02.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41232,
+     "margin_px": 12,
+     "transparent_frac": 0.739,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "2521d224"
+    },
+    "03.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 35800,
+     "margin_px": 12,
+     "transparent_frac": 0.769,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "fd9957d4"
+    },
+    "04.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 39478,
+     "margin_px": 12,
+     "transparent_frac": 0.762,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "5b03b127"
+    },
+    "05.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 37157,
+     "margin_px": 12,
+     "transparent_frac": 0.762,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "3b8bd72a"
+    },
+    "06.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 50363,
+     "margin_px": 12,
+     "transparent_frac": 0.693,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "8e964c0e"
+    },
+    "07.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 44063,
+     "margin_px": 12,
+     "transparent_frac": 0.735,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "e41ed0ac"
+    },
+    "08.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41106,
+     "margin_px": 12,
+     "transparent_frac": 0.767,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "63f9a7b4"
+    },
+    "09.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 53240,
+     "margin_px": 12,
+     "transparent_frac": 0.727,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "2c088cda"
+    },
+    "10.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 36961,
+     "margin_px": 12,
+     "transparent_frac": 0.787,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "8042d90c"
+    },
+    "11.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 42640,
+     "margin_px": 12,
+     "transparent_frac": 0.731,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "7c3b06fa"
+    },
+    "12.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 44805,
+     "margin_px": 12,
+     "transparent_frac": 0.728,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "c408655f"
+    },
+    "13.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 44456,
+     "margin_px": 12,
+     "transparent_frac": 0.725,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "f69d7200"
+    },
+    "14.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41062,
+     "margin_px": 12,
+     "transparent_frac": 0.756,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "20ec4d5f"
+    },
+    "15.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 54259,
+     "margin_px": 12,
+     "transparent_frac": 0.673,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "3beb9d33"
+    },
+    "16.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 45156,
+     "margin_px": 12,
+     "transparent_frac": 0.718,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "4ab8ad39"
+    },
+    "17.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 46169,
+     "margin_px": 12,
+     "transparent_frac": 0.708,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "4dc6d689"
+    },
+    "18.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 44134,
+     "margin_px": 12,
+     "transparent_frac": 0.728,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "6f10e777"
+    },
+    "19.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 46548,
+     "margin_px": 12,
+     "transparent_frac": 0.697,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "7baf5788"
+    },
+    "20.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 40926,
+     "margin_px": 12,
+     "transparent_frac": 0.747,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cf2d10b3"
+    },
+    "21.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 41495,
+     "margin_px": 12,
+     "transparent_frac": 0.748,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "de37f96e"
+    },
+    "22.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 37726,
+     "margin_px": 12,
+     "transparent_frac": 0.757,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "cde6a642"
+    },
+    "23.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 57683,
+     "margin_px": 12,
+     "transparent_frac": 0.708,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "8a4178cd"
+    },
+    "24.png": {
+     "size": [
+      370,
+      320
+     ],
+     "mode": "RGBA",
+     "bytes": 64169,
+     "margin_px": 12,
+     "transparent_frac": 0.523,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "49772a60"
+    },
+    "main.png": {
+     "size": [
+      240,
+      240
+     ],
+     "mode": "RGBA",
+     "bytes": 25036,
+     "margin_px": 11,
+     "transparent_frac": 0.591,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "a7e21616"
+    },
+    "tab.png": {
+     "size": [
+      96,
+      74
+     ],
+     "mode": "RGBA",
+     "bytes": 5384,
+     "margin_px": 2,
+     "transparent_frac": 0.423,
+     "dpi": [
+      72.009,
+      72.009
+     ],
+     "md5": "6d94e2b3"
+    }
+   },
+   "errors": [],
+   "unique_stickers": 24,
+   "max_sticker_bytes": 64169,
+   "min_sticker_margin": 12
+  }
+ },
+ "all_pass": true
+}

@@ -1,0 +1,101 @@
+{
+  "base": "Redraw this exact chubby white duck character in the same B-grade hand-drawn doodle sticker style. Keep its identity 100% identical to the reference: same round chubby pear-shaped white body with flat pure white fill, same thick wobbly uneven black marker-pen ink outline, same bright orange beak and orange webbed feet, same tiny black dot eyes, same small wavy smug eyebrow line, same simple wing-arms and round belly, same flat colors with no shading, no gradient, no texture, no highlights, no 3D. MS Paint scribble meme humor style. IMPORTANT: the background must be completely flat solid pure magenta (#FF00FF chroma key color), absolutely no shadow, no gradient, no texture, no speckles, no other background objects. Ignore the thin light-gray die-cut sticker line around the character in the reference; draw ONLY the duck's black ink outline, no gray border, no white sticker edge. The character is centered on the square canvas, full body visible with clear margin on all sides. ABSOLUTELY NO text, no letters, no numbers, no speech bubbles, no captions, no watermark anywhere in the image.",
+  "items": [
+    {
+      "id": 1, "ko": "어쩔", "ja": "だから？", "slug": "eojjeol",
+      "pose": "Pose: the exact reference pose — standing upright, both wing-hands planted on its hips, chest puffed out, chin tilted up, half-lidded smug eyes, the wavy eyebrow raised high, a tiny confident smirk on its beak. Main-character attitude."
+    },
+    {
+      "id": 2, "ko": "몰루", "ja": "しらん", "slug": "mollu",
+      "pose": "Pose: clueless shrug — both wing-arms raised out to the sides with palms up, head tilted to one side, blank tiny dot eyes staring at the viewer, beak slightly open in a small dumb 'o', totally clueless no-idea expression."
+    },
+    {
+      "id": 3, "ko": "ㅇㅇ", "ja": "うん", "slug": "ung",
+      "pose": "Pose: nodding yes — eyes closed as two small relaxed curved arcs, calm little satisfied smile on the beak, head tilted slightly down in a nod, both wing-hands resting on its hips, easygoing chill face."
+    },
+    {
+      "id": 4, "ko": "아니", "ja": "ちがう", "slug": "ani",
+      "pose": "Pose: firm NO — both wing-arms crossed in a big X shape right in front of its chest, head tilted, unimpressed flat half-lidded eyes, eyebrows slanted down in a small frown, beak closed in a flat grumpy line."
+    },
+    {
+      "id": 5, "ko": "그래", "ja": "りょ", "slug": "geurae",
+      "pose": "Pose: cool acknowledgement — one wing-hand making a small OK circle sign, the other wing-hand on its hip, calm half-lidded eyes, small knowing smirk, chin slightly up, relaxed 'got it' attitude."
+    },
+    {
+      "id": 6, "ko": "감사", "ja": "ありがとう", "slug": "gamsa",
+      "pose": "Pose: grateful bow — leaning forward in a polite bow, both wing-hands pressed together in front of its chest, eyes closed in two happy curved arcs, warm sweet smile on its beak, tiny happy sparkles near the head."
+    },
+    {
+      "id": 7, "ko": "죄송", "ja": "ごめん", "slug": "joesong",
+      "pose": "Pose: apologetic sorry bow — bowing low with head down, both wing-hands pressed together in front of its chest, worried raised eyebrows, tiny wobbly guilty mouth, one small sweat drop flying beside its head."
+    },
+    {
+      "id": 8, "ko": "ㅋㅋㅋ", "ja": "草", "slug": "kkk",
+      "pose": "Pose: laughing out loud — head thrown back, huge wide open laughing beak, eyes squeezed shut as > < arcs, both wing-hands slapping its round belly, small laugh lines around the head."
+    },
+    {
+      "id": 9, "ko": "ㅠㅠ", "ja": "ぴえん", "slug": "cry",
+      "pose": "Pose: crying hard — big waterfall tears streaming down from both eyes, wailing wide open beak with a wobbly mouth, sad slanted eyebrows, both wing-hands rubbing its eyes, a small tear puddle below."
+    },
+    {
+      "id": 10, "ko": "헐", "ja": "えっ", "slug": "heol",
+      "pose": "Pose: totally shocked — tiny round wide-open eyes, beak wide open in a big O shape, both wing-hands pressed on its cheeks, a few short shock lines radiating around the top of its head."
+    },
+    {
+      "id": 11, "ko": "잠만", "ja": "待って", "slug": "jamman",
+      "pose": "Pose: wait a second — leaning forward with one wing-hand raised forward palm-out in a 'stop, wait' gesture, eyebrows raised, small urgent slightly open beak, the other wing-hand on its hip."
+    },
+    {
+      "id": 12, "ko": "퇴근", "ja": "おつ", "slug": "toegeun",
+      "pose": "Pose: leaving work — briskly marching away toward the right side, one webbed foot lifted mid-stride, looking back over its shoulder with a big relieved happy grin and closed happy-arc eyes, one wing-hand waving goodbye, small motion lines behind it."
+    },
+    {
+      "id": 13, "ko": "배고파", "ja": "はらへった", "slug": "baegopa",
+      "pose": "Pose: hungry — both wing-hands patting its chubby round belly, drool dripping from the corner of its beak, big pleading watery eyes, sad raised eyebrows, hungry desperate look."
+    },
+    {
+      "id": 14, "ko": "졸려", "ja": "ねむい", "slug": "jollyeo",
+      "pose": "Pose: sleepy — droopy half-closed eyes with heavy eyelids, a big yawn with the beak wide open, one wing-hand covering its beak, head tilted to the side, a tiny tear at the corner of one eye."
+    },
+    {
+      "id": 15, "ko": "잘 자", "ja": "おやすみ", "slug": "jalja",
+      "pose": "Pose: fast asleep — sitting hunched with eyes closed peacefully, head drooping down resting on its wing-hands, beak closed in a tiny peaceful smile, a small sleep bubble floating from its beak (a plain circle, no letters)."
+    },
+    {
+      "id": 16, "ko": "굿모닝", "ja": "おはよう", "slug": "goodmorning",
+      "pose": "Pose: good morning wake-up stretch — both wing-arms stretched high up above its head, standing tall, eyes closed in happy curved arcs, beak open in a big cheerful wake-up yawn-smile, a few tiny sparkling morning rays around the head."
+    },
+    {
+      "id": 17, "ko": "화이팅", "ja": "がんばれ", "slug": "fighting",
+      "pose": "Pose: fighting spirit — one wing-hand clenched in a fist raised high up, the other fist clenched at its side, confident big grin, determined slanted eyebrows, bright fired-up eyes."
+    },
+    {
+      "id": 18, "ko": "킹받네", "ja": "ムカつく", "slug": "kingbadne",
+      "pose": "Pose: annoyed and triggered — eyebrows twitched and slanted sharply, glaring half-lidded eyes, beak twisted in a grumpy grimace, a couple of steam puffs puffing out from the top of its head, one wing-hand clenched into a fist, cheeks slightly puffed."
+    },
+    {
+      "id": 19, "ko": "오히려 좋아", "ja": "逆にいい", "slug": "rather-good",
+      "pose": "Pose: bright thumbs-up — one wing-hand giving a big confident thumbs-up, one eye winking, big cheerful smile with the beak open, a few small sparkle stars floating around its head, other wing-hand on hip."
+    },
+    {
+      "id": 20, "ko": "그래서 뭐", "ja": "それで？", "slug": "so-what",
+      "pose": "Pose: unimpressed deadpan — both wing-arms crossed over its chest, chin up, flat half-lidded stare, one eyebrow raised high, beak in a flat tiny pout, totally unbothered skeptical attitude."
+    },
+    {
+      "id": 21, "ko": "좋아", "ja": "いいね", "slug": "joha",
+      "pose": "Pose: love it — both wing-hands holding up a small bright red heart against its chest, eyes closed in happy curved arcs, big warm smile, tiny rosy blush on both cheeks, a couple of tiny hearts floating around."
+    },
+    {
+      "id": 22, "ko": "생각중", "ja": "考え中", "slug": "thinking",
+      "pose": "Pose: thinking hard — one wing-hand touching its chin, eyes looking up to the side, beak pursed to one side, head tilted, the other wing-hand on its hip, a small empty cloud-like thought bubble above its head with three plain dots inside."
+    },
+    {
+      "id": 23, "ko": "새해 복 많이", "ja": "あけおめ", "slug": "newyear",
+      "pose": "Pose: New Year fortune greeting — happily holding a plump red lucky pouch (Korean bokjumeoni) tied with a gold string in both wing-hands, big cheerful smile, eyes closed in happy curved arcs, a few tiny gold sparkles around, festive happy mood."
+    },
+    {
+      "id": 24, "ko": "세배", "ja": "ことよろ", "slug": "sebae",
+      "pose": "Pose: New Year deep bow (Sebae) — kneeling down and bowing deeply forward with its forehead near the ground, both wing-hands placed together flat in front on the floor, back curved round, eyes closed respectfully, calm humble expression."
+    }
+  ]
+}

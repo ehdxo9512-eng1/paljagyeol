@@ -105,3 +105,14 @@
 
 - v1 Discord 게시 `1586987865240240208` (15:04 KST) · v1 qa commit `98f6bc1`→`83b3062`
 - **v2 Discord 재검수 게시 `1586996760830808125`** (2026-12-28 15:38 KST · `contact_sheet_ko.png` + `contact_sheet_jp.png` 첨부) · **v2 qa commit `220fa0c`**
+- **v3 최종 보고 게시 `1587010606056083467`** (2026-12-28 16:33 KST · `top_compare_v2.png` + `contact_sheet_ko.png` 첨부) · **v3 qa commit `c4010ea`**
+
+## 6. OGQ 가입·인증·업로드 상태 (2026-12-28 16:35 KST)
+
+- 네이버 로그인은 사람확인 챌린지로 차단 → **같은 OGQ 통합계정 이메일 가입**(닉네임 `하찮은뚱오리`) → 크리에이터 스튜디오 NORMAL → **PASS 휴대폰 2단계 인증 완료**(SKT). 결제·유료 0원.
+- `/upload/sticker`: 제목·내용(151/160)·태그 20·**AI 생성(전부)**·가이드 체크·main.png·tab.png 첨부 완료 · 스티커는 16번 슬롯에 01.png 1컷.
+- **판매 등록(심사 제출)은 누르지 않음** — `images` CLI 상업 판매 약관 확인 전 브레이크(16:31).
+- 스티커 24컷 그리드는 드래그앤드랍 전용(파일선택은 중앙 슬롯만) → 자동화로는 23컷 추가 불가. `ogq/01~24.png`·`ogq_upload_1to24/`·ZIP 준비됨 → 형준님 드래그 후 1클릭 제출.
+- 같은 `images` CLI 사용: 몽실이 24컷(`images --edit`) · Gumroad 2027 달력 커버+12띠 13장(`images`).
+- LINE Creators: LINE 계정 필요(LINE 앱 전화번호 가입만 가능) — 계정 보유 여부 확인 대기.
+- 화면 캡처: `ogq_upload_state_20261228_1633.png` · `ogq_upload_grid_01only_1629.png`

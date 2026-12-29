@@ -1,27 +1,30 @@
 # -*- coding: utf-8 -*-
-"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v2.
+"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v3.
 
-AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v2.
-격리 폴더(`work/paljagyeol/smartstore-poller-v2/`)에서 검증한다 — 실제 네이버 API 0 ·
+AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v3.
+격리 폴더(`work/paljagyeol/smartstore-poller-v3/`)에서 검증한다 — 실제 네이버 API 0 ·
 실제 메일 0 · 라이브 서버 수정 0.
 
-v1 → v2 바뀐 점
-  1) **단일 주문 장부**: 별도 smartstore.db 를 없앴다. 주문은 checkout.db 의 `orders` 표에
-     `utm_source='smartstore'` 로 넣는다(체크아웃·PayPal·래피드와 같은 주문 장부 하나).
-     네이버 productOrderId 가 중복 방지 열쇠다(idempotency_key='smartstore:<productOrderId>').
-     → 다시 보기 링크(/report/<token>), 30일 파기(maintenance.purge_expired_orders),
-       메일(delivery.deliver·build_message), 운영 알림(alerts.notify_operator)을 그대로 재사용.
-  2) **고객 입력 파서 분리**: `input_parser.parse_customer_input(raw_order)` 어댑터.
-     네이버 수집 방식(배송 메모/옵션/…)이 바뀌면 input_parser.py 한 파일만 교체.
-  3) **멈춤 규칙 추가**: 수량 2개 이상(QUANTITY_NOT_ONE) · 한 주문에 상품 2개(MULTI_PRODUCT_ORDER) ·
-     상품-메모 갈래 불일치(TOPIC_MISMATCH) · 주제 선택형 프리미엄에서 주제 미선택(TOPIC_NOT_SELECTED).
-  4) **메일 발송 직전 주문 상태 재확인**: 생성 중 손님이 취소(CANCELED/CANCEL_REQUESTED 등)하면
-     메일을 보내지 않고 멈추고 알림(ORDER_CANCELED_BEFORE_MAIL).
-  5) **멈춘 즉시 알림**: 차단을 발견한 그 폴링 사이클 안에서 바로 alert(대기·배치 없음).
+v2 → v3 바뀐 점 (클로드 `1587331173242245264` · 뮤즈 `1587332206580211923` · `1587334645312262327`)
+  1) **주제·상황은 상품/선택 옵션으로만**: `option_topic`/`option_status` 우선(input_parser).
+     기존 상품 글 예시 「솔로」「이별」「월급 받는 직장인」「이직 고민 중」「직장 사람이 힘들어요」도
+     상태 별칭으로 읽는다. 프리미엄(ss-19800) 주제는 `주제` 옵션으로만 받는다.
+  2) **`고민` 칸을 주제로 읽던 버그 제거**: `고민:`/`고민은` 값은 글자 그대로 고민으로만.
+     고민이 비면 WORRY_MISSING 으로 멈추고 알림.
+  3) **조용히 멈추던 곳에 알림**:
+     - 주문 1건 예상 못한 예외 → 주문별 try/except 격리(그 주문만 needs_attention + 알림, 뒤 주문은 계속)
+     - 네이버 API 연결 3분(180초) 이상 실패 → NAVER_API_UNAVAILABLE_3MIN 운영 알림
+     - 메일 성공 뒤 dispatch 3분(180초) 이상 미완료 → DISPATCH_PENDING_3MIN 운영 알림
+     - 폴러가 1일 이상 꺼졌다 켜지면 24시간 이하 창으로 나누어 커서부터 현재까지 누락 없이 끝까지 읽기
+  4) **`ss-baby-9900` / `ss-baby-19800` 제거**(스토어 미판매 확정 — 등록하면 UNKNOWN_PRODUCT_CODE 차단)
+
+(참고) 발주 확인(product-orders/confirm)은 공식 문서상 발송처리(dispatch)의 선행 조건이 아니다 —
+  상품주문상태 PAYED 에서 바로 dispatch 가능하고, 발송처리 시 자동으로 발주확인이 함께 처리된다.
+  배송없음 상품은 결제 시 자동 발주확인. 그래서 이 폴러는 dispatch 만 호출한다(confirm 미호출).
 
 파이프라인
   1) OAuth 토큰 발급 — bcrypt(client_id_timestamp, client_secret) → base64 → form-urlencoded POST
-  2) GET  /v1/pay-order/seller/product-orders/last-changed-statuses  (커서−2분 ~ now, more 페이지)
+  2) GET  /v1/pay-order/seller/product-orders/last-changed-statuses  (커서−2분 ~ now, 24h 이하 창 분할, more 페이지)
   3) POST /v1/pay-order/seller/product-orders/query                  (productOrderId 30건 배치)
   4) input_parser.parse_customer_input → 상품별 검증 → orders 표에 주문 1건(paid)
   5) 생성: 2,990원=화면 데이터 / 9,900·19,800원=PDF (pdfgen 재사용)
@@ -109,13 +112,12 @@ SELLER_CODES = {
     "ss-wealth-9900": ("topic_9900", "wealth"),
     "ss-work-9900": ("topic_9900", "work"),
     "ss-relation-9900": ("topic_9900", "relation"),
-    "ss-baby-9900": ("topic_9900", "baby"),
+    # ss-baby-9900 / ss-baby-19800 은 v3 에서 제거 — 스토어 미판매 확정(임신·아기 상품 없음)
     "ss-love-19800": ("topic_19800", "love"),
     "ss-wealth-19800": ("topic_19800", "wealth"),
     "ss-work-19800": ("topic_19800", "work"),
     "ss-relation-19800": ("topic_19800", "relation"),
-    "ss-baby-19800": ("topic_19800", "baby"),
-    "ss-19800": ("topic_19800", None),    # 프리미엄 주제 선택형(단일 상품) — 갈래는 메모에서
+    "ss-19800": ("topic_19800", None),    # 프리미엄 주제 선택형(단일 상품) — 주제는 '주제' 옵션으로만
 }
 
 TOPIC_LABEL = {"newyear": "신년", "love": "연애·결혼", "work": "일·이직",
@@ -138,6 +140,13 @@ def price_for(product_id: str) -> int:
 DEFAULT_QUERY_CHUNK = 30          # dispatch 30건 제한과 같은 배치 크기
 MAX_LAST_CHANGED_PAGES = 20       # more 페이지 무한 반복 방지
 DISPATCH_DELIVERY_METHOD = "NOTHING"   # 배송없음(디지털 콘텐츠)
+
+# v3 — 조용히 멈추지 않게 하는 시간 기준
+API_FAILURE_ALERT_S = 180         # 네이버 API 연결이 이만큼(3분) 넘게 실패하면 운영 알림
+DISPATCH_PENDING_ALERT_S = 180    # 메일은 갔는데 dispatch 가 이만큼(3분) 안 끝나면 운영 알림
+MAX_POLL_WINDOW = timedelta(hours=24)   # last-changed 조회 최대 범위(공식) — 꺼졌다 켜지면 하루 단위 분할
+WINDOW_OVERLAP = timedelta(minutes=2)   # 창 사이 2분 겹침(중복은 productOrderId 멱등으로 흡수)
+MAX_POLL_WINDOWS = 400            # 400일 넘는 공백 방어(무한 반복 금지)
 
 
 # ---------------------------------------------------------------------------
@@ -632,26 +641,52 @@ def build_order_fields(*, po_id: str, product_id: str, product: dict, topic: str
     }
 
 
+def resolve_status_label(topic: str, raw):
+    """상황 원문 → 사이트 상태 라벨. 정확·부분 일치(사이트와 같은 말) + 기존 상품 예시 별칭."""
+    if not raw:
+        return None
+    label = latpeed._status_label_for(topic, raw)
+    if label:
+        return label
+    c = input_parser._compact(raw)
+    if not c:
+        return None
+    for t, alias, lab in input_parser._status_aliases_any():
+        if t != topic:
+            continue
+        ca = input_parser._compact(alias)
+        if ca and (ca == c or ca in c):
+            return lab
+    return None
+
+
 def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
-    """상품별 필수 항목·갈래 검증(읽기와 분리 — input_parser 는 값만 돌려준다)."""
+    """상품별 필수 항목·갈래 검증(읽기와 분리 — input_parser 는 값만 돌려준다).
+
+    v3: 이름은 선택(웹 초안과 같음) · 도시가 없으면 '서울'(웹 초안과 같은 기본값) ·
+        상황은 옵션/라벨/별칭으로 확인 · 고민이 비면 WORRY_MISSING 으로 멈춘다.
+    """
     if product_id == "newyear_990":
         out = dict(f)
         out.update({"gender": None, "city": None, "status": None,
-                    "worries": [], "topic_in_memo": None})
+                    "worries": [], "topic_in_memo": None, "option_topic": None})
         return out
-    if not f.get("name"):
-        raise MemoError("NAME_MISSING")
-    if not f.get("gender"):
+    out = dict(f)
+    if out.get("city") is None:
+        out["city"] = "서울"
+    if not out.get("gender"):
         raise MemoError("GENDER_MISSING")
-    if f.get("city") is None:
-        raise MemoError("CITY_MISSING")
-    if not f.get("status"):
+    if not out.get("status"):
         raise MemoError("STATUS_MISSING")
-    if latpeed._status_label_for(topic, f.get("status")) is None:
+    if resolve_status_label(topic, out.get("status")) is None:
         raise MemoError("STATUS_UNRECOGNIZED")
-    if f.get("topic_in_memo") and f["topic_in_memo"] != topic:
-        raise MemoError("TOPIC_MISMATCH", f"memo={f.get('topic_in_memo')} code={topic}")
-    return dict(f)
+    if out.get("option_topic") and out["option_topic"] != topic:
+        raise MemoError("TOPIC_MISMATCH", f"option={out.get('option_topic')} code={topic}")
+    if out.get("topic_in_memo") and out["topic_in_memo"] != topic:
+        raise MemoError("TOPIC_MISMATCH", f"memo={out.get('topic_in_memo')} code={topic}")
+    if not out.get("worries"):
+        raise MemoError("WORRY_MISSING")
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -821,6 +856,16 @@ class SmartstoreStore:
         finally:
             c.close()
 
+    def has_event(self, product_order_id, event: str) -> bool:
+        c = checkout_db._conn()
+        try:
+            r = c.execute(
+                "SELECT 1 FROM smartstore_events WHERE product_order_id=? AND event=? LIMIT 1",
+                (str(product_order_id), str(event))).fetchone()
+            return r is not None
+        finally:
+            c.close()
+
     # ---------------------------------------------------------------- cursor (meta 재사용)
     def get_cursor(self):
         return parse_iso_dt(checkout_db.meta_get(CURSOR_META_KEY))
@@ -833,7 +878,7 @@ class SmartstoreStore:
 # 폴러 · 상태머신
 # ---------------------------------------------------------------------------
 class SmartstorePoller:
-    """스마트스토어 주문 폴링 + 자동발송 상태머신 (v2 — orders 표 단일 장부).
+    """스마트스토어 주문 폴링 + 자동발송 상태머신 (v3 — orders 표 단일 장부 · 옵션 우선 · 주문별 격리).
 
     단계: detected → parsed → generated → mailed → dispatched
           (어느 단계든 실패·누락·오타·수량이상·갈래불일치·주제미선택·취소 → needs_attention + 즉시 알림)
@@ -886,6 +931,9 @@ class SmartstorePoller:
             "dispatch_calls": 0, "duplicate_skips": 0, "needs_attention": 0,
         }
         self._groups: dict = {}
+        # v3 — API 연속 실패 / dispatch 미완료 추적 (3분 이상이면 운영 알림 1회)
+        self._api_fail_since: datetime | None = None
+        self._api_fail_alerted: bool = False
 
     def close(self):
         """연결을 오래 들고 있지 않는다 — 상태표 접근은 호출마다 checkout_db._conn() 을 연다."""
@@ -940,77 +988,167 @@ class SmartstorePoller:
         except Exception:
             self._log("alert_failed", reason=payload.get("reason"))
 
+    def _alert_system(self, code: str, note: str = ""):
+        """주문 1건이 아닌 운영 알림(API 3분 실패 · dispatch 3분 미완료) — 개인정보 0."""
+        payload = {
+            "product_order_id_masked": None,
+            "reason": code,
+            "note": scrub_text(note, 120),
+            "at": self._iso(),
+            "product_id": None,
+            "amount": None,
+            "system": True,
+        }
+        if self.alert_fn:
+            try:
+                self.alert_fn(payload)
+            except Exception:
+                pass
+            return
+        try:
+            msg = f"[{code}] {payload['note']}".strip()
+            alerts.notify_operator("smartstore_poller_alert", None, msg, {"system": True})
+        except Exception:
+            self._log("alert_failed", reason=code)
+
+    def _note_api_failure(self, code: str, stage: str):
+        now = self._now()
+        if self._api_fail_since is None:
+            self._api_fail_since = now
+        elapsed = (now - self._api_fail_since).total_seconds()
+        if not self._api_fail_alerted and elapsed >= API_FAILURE_ALERT_S:
+            self._api_fail_alerted = True
+            safe_code = scrub_text(code, 60)
+            self.store.add_event(None, "api_failure_alert", {
+                "stage": stage, "code": safe_code, "elapsed_s": int(elapsed)})
+            self._log("api_failure_alert", stage=stage, code=safe_code, elapsed_s=int(elapsed))
+            self._alert_system("NAVER_API_UNAVAILABLE_3MIN",
+                               f"stage={stage} code={safe_code} elapsed={int(elapsed)}s")
+
+    def _note_api_success(self):
+        if self._api_fail_since is not None or self._api_fail_alerted:
+            self.store.add_event(None, "api_recovered", {})
+        self._api_fail_since = None
+        self._api_fail_alerted = False
+
+    def _check_dispatch_overdue(self, now: datetime):
+        """메일 성공 뒤 3분(180초) 넘게 dispatch 가 끝나지 않은 주문 → 운영 알림(주문당 1회)."""
+        for row in self.store.list_by_stage(["mailed"], limit=500):
+            po_id = row["product_order_id"]
+            sent = parse_iso_dt(row.get("sent_at"))
+            if sent is None:
+                continue
+            elapsed = (now - sent).total_seconds()
+            if elapsed < DISPATCH_PENDING_ALERT_S:
+                continue
+            if self.store.has_event(po_id, "dispatch_pending_alert"):
+                continue
+            self.store.add_event(po_id, "dispatch_pending_alert", {"elapsed_s": int(elapsed)})
+            self._log("dispatch_pending_alert", po=mask_order_id(po_id), elapsed_s=int(elapsed))
+            self._alert_system("DISPATCH_PENDING_3MIN",
+                               f"order={mask_order_id(po_id)} elapsed={int(elapsed)}s")
+
     # ------------------------------------------------------------- 폴링 1회
+    def _poll_windows(self, start: datetime, now: datetime):
+        """커서부터 현재까지 '하루(24h) 이하' 창으로 나눈다 — 꺼졌다 켜져도 누락 없이 따라잡는다."""
+        out = []
+        cur = start
+        guard = 0
+        span = MAX_POLL_WINDOW - timedelta(seconds=1)   # API 최대 24시간 — 1초 여유
+        while cur < now and guard < MAX_POLL_WINDOWS:
+            guard += 1
+            end = min(now, cur + span)
+            out.append((cur, end))
+            if end >= now:
+                break
+            nxt = end - WINDOW_OVERLAP     # 2분 겹침(중복은 productOrderId 멱등으로 흡수)
+            cur = nxt if nxt > cur else end + timedelta(seconds=1)
+        return out
+
     def poll_once(self) -> dict:
-        """1회 폴링: last-changed → 신규 detected → 상세 query → 커서 저장 → 큐 처리."""
+        """1회 폴링: (24h 이하 창으로 나눠) last-changed → 신규 detected → 상세 query → 커서 저장 → 큐 처리."""
         now = self._now()
         cursor = self.store.get_cursor()
         if cursor is None:
-            frm = now - timedelta(minutes=self.initial_lookback_minutes)
+            start = now - timedelta(minutes=self.initial_lookback_minutes)
         else:
-            frm = min(cursor, now) - timedelta(minutes=2)   # 중복 여유 2분
-        floor = now - timedelta(hours=23)                  # 최대 24시간 윈도우
-        if frm < floor:
-            frm = floor
+            start = min(cursor, now) - timedelta(minutes=2)   # 중복 여유 2분
+        if start >= now:
+            start = now - timedelta(minutes=2)
+        windows = self._poll_windows(start, now)
 
-        try:
-            events = self.api.get_last_changed_statuses(frm, now, limit_count=300)
-        except CommerceApiError as e:
-            self._log("last_changed_failed", code=e.code, status=e.status)
-            return {"ok": False, "stage": "last_changed_statuses", "error": e.code,
-                    "status": e.status, "cursor_advanced": False}
-
-        fetched = len(events)
-        groups = self._order_groups(events)
-        new_ids: list[str] = []
+        all_events: list = []
+        new_count = 0
         duplicates = 0
-        for ev in events:
-            if not is_new_payed_event(ev):
-                continue
-            po_id = ev.get("productOrderId")
-            if not po_id:
-                continue
-            po_id = str(po_id)
-            if self.store.insert_detected(po_id, order_id=ev.get("orderId")):
-                new_ids.append(po_id)
-                self.store.add_event(po_id, "detected", {
-                    "status": ev.get("productOrderStatus"),
-                    "lastChangedType": ev.get("lastChangedType"),
-                })
-            else:
-                duplicates += 1
-                self.counters["duplicate_skips"] += 1
-                existing = self.store.get(po_id) or {}
-                self.store.add_event(po_id, "duplicate_skipped", {"stage": existing.get("stage")})
-                self._log("duplicate_skipped", po=mask_order_id(po_id), stage=existing.get("stage"))
-
-        # 상세 조회 — 아직 상세를 못 받은(detected) 주문 전부(이번 신규 + 이전에 실패한 건)
-        waiting = self.store.list_by_stage(["detected"])
         details_by_id: dict = {}
         details_saved = 0
-        if waiting:
-            todo = [r["product_order_id"] for r in waiting]
+        windows_done = 0
+        advanced_any = False
+
+        for frm, to in windows:
             try:
-                details = self.api.query_product_orders(todo)
+                events = self.api.get_last_changed_statuses(frm, to, limit_count=300)
+                self._note_api_success()
             except CommerceApiError as e:
-                self._log("product_orders_query_failed", code=e.code, status=e.status)
-                return {"ok": False, "stage": "product_orders_query", "error": e.code,
-                        "fetched": fetched, "new": len(new_ids), "duplicates": duplicates,
-                        "cursor_advanced": False}
-            for d in details:
-                dpo = str(d.get("productOrderId") or "")
-                if dpo:
-                    details_by_id[dpo] = d
-                    details_saved += 1
+                self._note_api_failure(e.code, "last_changed_statuses")
+                self._log("last_changed_failed", code=e.code, status=e.status)
+                return {"ok": False, "stage": "last_changed_statuses", "error": e.code,
+                        "status": e.status, "cursor_advanced": advanced_any,
+                        "windows": len(windows), "windows_done": windows_done}
+            all_events.extend(events)
 
-        # 여기까지 성공했을 때만 커서를 전진시킨다(실패 시 다음 폴링이 같은 구간을 다시 본다)
-        self.store.set_cursor(now)
+            for ev in events:
+                if not is_new_payed_event(ev):
+                    continue
+                po_id = ev.get("productOrderId")
+                if not po_id:
+                    continue
+                po_id = str(po_id)
+                if self.store.insert_detected(po_id, order_id=ev.get("orderId")):
+                    new_count += 1
+                    self.store.add_event(po_id, "detected", {
+                        "status": ev.get("productOrderStatus"),
+                        "lastChangedType": ev.get("lastChangedType"),
+                    })
+                else:
+                    duplicates += 1
+                    self.counters["duplicate_skips"] += 1
+                    existing = self.store.get(po_id) or {}
+                    self.store.add_event(po_id, "duplicate_skipped", {"stage": existing.get("stage")})
+                    self._log("duplicate_skipped", po=mask_order_id(po_id), stage=existing.get("stage"))
 
+            # 상세 조회 — 아직 상세를 못 받은(detected) 주문 전부(이번 신규 + 이전에 실패한 건)
+            waiting = self.store.list_by_stage(["detected"])
+            if waiting:
+                todo = [r["product_order_id"] for r in waiting]
+                try:
+                    details = self.api.query_product_orders(todo)
+                    self._note_api_success()
+                except CommerceApiError as e:
+                    self._note_api_failure(e.code, "product_orders_query")
+                    self._log("product_orders_query_failed", code=e.code, status=e.status)
+                    return {"ok": False, "stage": "product_orders_query", "error": e.code,
+                            "fetched": len(all_events), "new": new_count, "duplicates": duplicates,
+                            "cursor_advanced": advanced_any, "windows": len(windows),
+                            "windows_done": windows_done}
+                for d in details:
+                    dpo = str(d.get("productOrderId") or "")
+                    if dpo:
+                        details_by_id[dpo] = d
+                        details_saved += 1
+            # 이 창의 조회·상세가 모두 성공했을 때만 커서를 그 창 끝으로 전진시킨다(실패 시 다음 폴링 재조회)
+            self.store.set_cursor(to)
+            advanced_any = True
+            windows_done += 1
+
+        groups = self._order_groups(all_events)
         processed = self.process_queue(details_by_id, groups)
+        self._check_dispatch_overdue(now)
         return {
-            "ok": True, "fetched": fetched, "new": len(new_ids), "duplicates": duplicates,
+            "ok": True, "fetched": len(all_events), "new": new_count, "duplicates": duplicates,
             "details_saved": details_saved, "processed": processed,
             "cursor": iso3_kst(now), "cursor_advanced": True,
+            "windows": len(windows), "windows_done": windows_done,
         }
 
     def _order_groups(self, events) -> dict:
@@ -1047,7 +1185,20 @@ class SmartstorePoller:
             if pid not in seen:
                 seen.add(pid)
                 queue_ids.append(pid)
-        return [self._advance(pid, details_by_id.get(pid), groups) for pid in queue_ids]
+        # v3 — 주문 1건의 예상 못한 예외가 뒤 주문까지 막지 않도록 주문별로 격리한다.
+        #   그 주문만 needs_attention + 즉시 알림, 나머지는 계속 정상 처리.
+        results = []
+        for pid in queue_ids:
+            try:
+                results.append(self._advance(pid, details_by_id.get(pid), groups))
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:100]}"
+                try:
+                    res = self._fail(pid, "UNEXPECTED_ERROR", err)
+                except Exception:
+                    res = {"product_order_id": pid, "outcome": "blocked", "reason": "UNEXPECTED_ERROR"}
+                results.append(res)
+        return results
 
     def _advance(self, po_id: str, detail, groups) -> dict:
         for _ in range(6):
@@ -1135,23 +1286,38 @@ class SmartstorePoller:
 
         self.store.update(po_id, email_masked=mask_email(f.get("email")))
 
-        # 갈래(주제) 확정 — 상품 코드에 적힌 갈래가 우선, '주제 선택형'이면 메모에서
+        # 주제는 상품 코드(또는 프리미엄 옵션)로만 결정 — 고민 글에서는 뽑지 않는다
+        option_topic = f.get("option_topic")
         if product_id == "newyear_990":
             topic = "newyear"
         elif code_topic is not None:
             topic = code_topic
+            if option_topic and option_topic != topic:
+                return self._fail(po_id, "TOPIC_MISMATCH",
+                                  f"option={option_topic} code={topic}",
+                                  product_id=product_id, amount=expected_price)
             if f.get("topic_in_memo") and f["topic_in_memo"] != topic:
                 return self._fail(po_id, "TOPIC_MISMATCH",
                                   f"memo={f.get('topic_in_memo')} code={topic}",
                                   product_id=product_id, amount=expected_price)
         else:
-            topic = f.get("topic_in_memo")
+            # ss-19800 프리미엄 — 주제는 `주제` 선택 옵션으로만 (메모 글은 주제를 정하지 않는다)
+            topic = option_topic
             if not topic or topic == "newyear" or topic not in config.ALLOWED_TOPICS:
-                # ④ 프리미엄(19,800원)에서 주제를 안 고름 → 즉시 멈춤 + 알림
                 return self._fail(po_id, "TOPIC_NOT_SELECTED", f"product={product_id}",
                                   product_id=product_id, amount=expected_price)
+            if f.get("topic_in_memo") and f["topic_in_memo"] != topic:
+                return self._fail(po_id, "TOPIC_MISMATCH",
+                                  f"memo={f.get('topic_in_memo')} option={topic}",
+                                  product_id=product_id, amount=expected_price)
 
-        # 상품별 필수 항목(신년은 이름·성별·도시 없음)
+        # 상황은 옵션(option_status) 우선 → 메모 '지금 상황' 라벨 → 메모 글에서 찾은 상황 표현
+        if not f.get("status"):
+            hit = (f.get("status_hits") or {}).get(topic)
+            if hit:
+                f["status"] = hit
+
+        # 상품별 필수 항목(신년은 이름·성별·도시·상황 없음 / 이름은 선택)
         try:
             f = validate_customer_input(f, product_id, topic)
         except MemoError as e:
@@ -1167,7 +1333,7 @@ class SmartstorePoller:
 
         status_label = None
         if topic != "newyear":
-            status_label = latpeed._status_label_for(topic, draft.get("statusLabel"))
+            status_label = resolve_status_label(topic, draft.get("statusLabel"))
             if status_label is None:
                 return self._fail(po_id, "STATUS_UNRECOGNIZED", "",
                                   product_id=product_id, amount=expected_price)
@@ -1299,7 +1465,9 @@ class SmartstorePoller:
         # ② 메일 발송 직전 주문 상태 재확인 — PDF/화면을 만드는 동안 손님이 취소했으면 보내지 않는다
         try:
             fresh_list = self.api.query_product_orders([po_id])
+            self._note_api_success()
         except CommerceApiError as e:
+            self._note_api_failure(e.code, "product_orders_query")
             self.store.add_event(po_id, "mail_recheck_retry_later", {"code": e.code, "status": e.status})
             return {"product_order_id": po_id, "outcome": "retry_later", "reason": e.code}
         fresh = next((d for d in fresh_list if str(d.get("productOrderId")) == po_id), None)
@@ -1429,7 +1597,7 @@ def is_new_payed_event(ev: dict) -> bool:
 def main(argv=None):
     import argparse
 
-    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v2")
+    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v3")
     ap.add_argument("--db", default=os.environ.get("SMARTSTORE_CHECKOUT_DB") or str(config.DATA_DIR / "checkout.db"))
     ap.add_argument("--pdf-dir", default=os.environ.get("SMARTSTORE_PDF_DIR") or None)
     ap.add_argument("--interval", type=float, default=float(os.environ.get("SMARTSTORE_POLL_INTERVAL_S", "60")))

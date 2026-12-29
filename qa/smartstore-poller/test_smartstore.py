@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""smartstore.py v2 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증.
+"""smartstore.py v3 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (46 tests).
 
 실행:  python3 test_smartstore.py        (pytest 불필요 · 표준 unittest)
 
@@ -10,13 +10,19 @@
   - 라이브 DB 0: CHECKOUT_DATA_DIR / checkout.db 경로를 전부 임시폴더로 강제.
   - 지출 0원.
 
-v2 구조(리뷰 반영)
-  - 주문 장부는 checkout.db.orders 하나(utm_source='smartstore', idempotency_key='smartstore:<productOrderId>').
-  - 폴러 상태는 같은 checkout.db 의 smartstore_state / smartstore_events.
-  - 고객 입력 파서는 input_parser.parse_customer_input (별도 모듈).
-  - 신규 시험 32~36: ① dispatch만 실패 → 재생성·재메일 0 · ② 생성 중 취소 → 메일 직전 재확인 ·
-    ③ 수량 2개·한 주문 2상품 → 멈춤 · ④ 주제 불일치/프리미엄 주제 미선택 → 멈춤 ·
-    ⑤ 멈춘 즉시(2~3분 안) 알림.
+v3 구조 (클로드·뮤즈 리뷰 6건 반영 — 2026-12-29)
+  - 기존 01~36 유지(주문 장부 orders 하나 · 상태표 smartstore_state/events · input_parser 어댑터).
+  - 신규 37~46:
+    37 ① option_topic/option_status 우선 + 기존 상품 예시 5개(솔로·이별·월급 받는 직장인·이직 고민 중·직장 사람이 힘들어요)
+    38 ② 고민 칸을 주제로 읽던 버그 제거(결혼해도 될까요·인연 언제) · 고민 비면 WORRY_MISSING+알림
+    39 ⑤ 뮤즈 10개 글 그대로 — 3·7·10 시간모름/4 윤달 통과 · 1 밤11시쯤·8 자정쯤 멈춤+알림 · 5·10 고민 보존
+    40 ③-1 주문별 예외 격리(그 주문만 needs_attention+알림, 뒤 주문 정상)
+    41 ③-2 네이버 API 3분(180초) 이상 실패 알림
+    42 ③-3 dispatch 3분(180초) 이상 미완료 알림
+    43 ③-4 1일+ 다운타임 → 24h 이하 창 분할 폴링(누락 0)
+    44 ③-4b 분할 폴링 중간 창 실패 → 그 창 끝 커서 저장 · 다음 폴링 이어 읽기
+    45 ④ ss-baby-9900 / ss-baby-19800 제거
+    46 ⑥ 발주확인(confirm) 선행 불필요 — dispatch 만 호출
 """
 from __future__ import annotations
 
@@ -80,11 +86,14 @@ class FakeTransport:
         self.last_changed_script = deque()   # (status, payload) 를 먼저 소진
         self.last_changed_pages = deque()    # 200 응답 페이지들
         self.last_changed_default = {"data": {"lastChangeStatuses": [], "more": None}}
+        self.last_changed_force = None       # 고정 (status, payload) — 연속 실패 시험용
+        self.last_changed_dynamic = None     # fn(params) -> (status,payload) | None — 창 분할 시험용
 
         self.query_script = deque()
         self.query_details = {}              # po_id -> {"order":…, "productOrder":…}
 
         self.dispatch_script = deque()
+        self.dispatch_force = None           # 고정 (status, payload) — dispatch 3분 미완료 시험용
         self.dispatch_fail = {}              # po_id -> {"code","message"}
         self.dispatch_requests = []
 
@@ -117,6 +126,12 @@ class FakeTransport:
 
         if path.endswith("/last-changed-statuses"):
             self._mark("last_changed")
+            if self.last_changed_force is not None:
+                return self.last_changed_force
+            if self.last_changed_dynamic is not None:
+                r = self.last_changed_dynamic(dict(params or {}))
+                if r is not None:
+                    return r
             if self.last_changed_script:
                 return self.last_changed_script.popleft()
             if self.last_changed_pages:
@@ -132,6 +147,8 @@ class FakeTransport:
             return 200, {"data": data}
 
         if path.endswith("/product-orders/dispatch"):
+            if self.dispatch_force is not None:
+                return self.dispatch_force
             if self.dispatch_script:
                 return self.dispatch_script.popleft()
             self._mark("dispatch")
@@ -333,7 +350,7 @@ class BaseCase(unittest.TestCase):
                    birth="1994-07-22 (양력)", time_text="14:05", gender="남", city="서울",
                    status=None, worries=None, memo=None, price=None, po_status="PAYED",
                    claim_status=None, style="numbered", memo_extra=(), last_changed_type=None,
-                   quantity=1, order_id=None, gal_label=None):
+                   quantity=1, order_id=None, gal_label=None, product_option=None):
         topic = self.topic_of_code(code)
         memo_topic = topic if topic in T_LABEL else "love"
         if status is None:
@@ -366,6 +383,8 @@ class BaseCase(unittest.TestCase):
         }
         if last_changed_type is not None:
             detail["productOrder"]["lastChangedType"] = last_changed_type
+        if product_option is not None:
+            detail["productOrder"]["productOption"] = product_option
         return detail
 
     @staticmethod
@@ -1186,9 +1205,11 @@ class ParserAndPrivacyTests(BaseCase):
         self.assertIsNone(f7["gender"])
         self.assertIsNone(f7["city"])
         self.assertIsNone(f7["status"])
+        self.assertEqual(f7["worries"], [])
         with self.assertRaises(ip.InputParseError) as ctx7:
             ss.validate_customer_input(f7, "topic_9900", "love")
-        self.assertEqual(ctx7.exception.code, "NAME_MISSING")
+        # v3: 이름은 선택(웹 초안과 같음) · 도시는 없으면 서울 · 성별이 없으면 GENDER_MISSING
+        self.assertEqual(ctx7.exception.code, "GENDER_MISSING")
 
     def test_29_privacy_masking_events_and_db_permissions(self):
         po_id = "2026122900000080"
@@ -1396,10 +1417,11 @@ class ReviewV2AddedTests(BaseCase):
         self.assertEqual(sorted(a["reason"] for a in self.alerts),
                          ["TOPIC_MISMATCH", "TOPIC_NOT_SELECTED"])
 
-        # 대조군: 같은 프리미엄 '주제 선택형' 상품이라도 메모에 갈래를 적으면 정상 진행
+        # 대조군: 같은 프리미엄 '주제 선택형' 상품이라도 '주제' 옵션을 고르면 정상 진행
         po_ok = "2026122900000096"
         d_ok = self.make_order(po_id=po_ok, code="ss-19800", worries=W3["wealth"],
-                               gal_label="재물", status="직장에서 월급 받아요")
+                               gal_label="", status="직장에서 월급 받아요",
+                               product_option="주제: 재물·돈길")
         self.set_orders([d_ok])
         res2 = self.poller.poll_once()
         self.assertTrue(res2["ok"])
@@ -1408,6 +1430,16 @@ class ReviewV2AddedTests(BaseCase):
         self.assertEqual(st["stage"], "dispatched")
         self.assertEqual(st["topic"], "wealth")
         self.assertEqual(self.order_of(po_ok)["amount"], 19800)
+
+        # v3: 프리미엄은 메모에 갈래를 적어도 주제로 삼지 않는다(주제는 상품/옵션으로만)
+        po_memo = "2026122900000099"
+        d_memo = self.make_order(po_id=po_memo, code="ss-19800", worries=W3["wealth"],
+                                 gal_label="재물", status="직장에서 월급 받아요")
+        self.set_orders([d_memo])
+        res3 = self.poller.poll_once()
+        self.assertTrue(res3["ok"])
+        self.assertEqual(res3["processed"][0]["outcome"], "blocked")
+        self.assertEqual(res3["processed"][0]["reason"], "TOPIC_NOT_SELECTED")
 
     def test_35_canceled_during_generation_stops_before_mail(self):
         """② PDF/화면 생성 중 손님 취소 → 메일 발송 직전 주문 상태 재확인해 발송 중단 + 알림."""
@@ -1531,6 +1563,486 @@ class ReviewV2AddedTests(BaseCase):
             self.assertNotIn(po_bad, captured[0]["message"])  # 주문번호는 끝 4자리만
         finally:
             ss.alerts.notify_operator = orig
+
+
+# ---------------------------------------------------------------------------
+# 9. v3 신규 — 클로드·뮤즈 리뷰 6건 (①~⑥)
+# ---------------------------------------------------------------------------
+MUSE_EXAMPLES = [
+    # 뮤즈 `1587332206580211923` "손님이 적을 법한 글 10개" 그대로
+    "1995.3.14 양력 밤 11시쯤 여자예요 솔로인데 인연 언제 와요? 😭 메일 test1@example.com",
+    "1) 88년 11월 2일 2) 음력 3) 새벽 4시 반 4) 직장인 5) 이직해도 될까요 test2@example.com",
+    "생년월일: 2001-07-09 / 양력 / 시간 몰라요 / 이별한 지 한 달 됐어요 / 재회 가능할까요? / test3@example.com",
+    "1990년5월20일 음력윤달 오후2시 남자 월급받는직장인인데 돈 언제 모여요 test4@example.com",
+    "고민: 결혼해도 될까요, 1993/12/01 양력 오전 9시 15분, 연애 중이에요 💍 test5@example.com",
+    "1998.08.08 양력 20:30 여, 직장 사람이 너무 힘들어요ㅠㅠ 버틸까요 그만둘까요 test6@example.com",
+    "97년 1월 30일 양녁(양력) 태어난 시간은 엄마가 모른대요 솔로예요 올해 연애운 궁금해요✨ test7@example.com",
+    "이름은 안 적을게요 1985-04-17 음력 자정쯤 남자 사업 고민 중인데 확장해도 되나요 test8@example.com",
+    "2003년 9월 9일 양력 오후 6시 40분 여자 이직 고민 중!!! 지금 회사 계속 다녀도 될까요?? test9@example.com",
+    "1992.06.25 양력 시간모름 고민은 인연 언제 만나는지예요 메일은 test10@example.com 입니다🙏",
+]
+
+
+class ReviewV3AddedTests(BaseCase):
+    def test_37_option_topic_status_priority_and_legacy_status_phrases(self):
+        """① 주제·상황은 옵션 우선 + 기존 상품 예시 5개(솔로·이별·월급 받는 직장인·이직 고민 중·직장 사람이 힘들어요) 지원."""
+        # (a) 기존 상품 글 예시 문구를 '지금 상황'으로 적어도 상태 별칭으로 읽는다
+        cases = [
+            ("2026122900000401", "ss-love-9900", "솔로", "지금은 혼자예요"),
+            ("2026122900000402", "ss-love-9900", "이별", "헤어진 사람이 생각나요"),
+            ("2026122900000403", "ss-wealth-9900", "월급 받는 직장인", "직장에서 월급 받아요"),
+            ("2026122900000404", "ss-work-9900", "이직 고민 중", "이직을 생각하고 있어요"),
+            ("2026122900000405", "ss-relation-9900", "직장 사람이 힘들어요", "직장·동료 사이가 고민이에요"),
+        ]
+        self.set_orders([
+            self.make_order(po_id=po, code=code, status=phrase) for po, code, phrase, _ in cases
+        ])
+        res = self.poller.poll_once()
+        self.assertTrue(res["ok"])
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        for po, code, phrase, expected_label in cases:
+            self.assertEqual(out[po]["outcome"], "success", (po, phrase, out[po]))
+            self.assertEqual(self.state(po)["stage"], "dispatched")
+            self.assertEqual(self.order_of(po)["status_label"], expected_label, phrase)
+
+        # (a2) 라벨 없이 글 속에 섞인 상황 표현도 별칭(status_hits)으로 찾는다
+        for text, topic, label in [
+            ("솔로인데 인연 언제 와요?", "love", "지금은 혼자예요"),
+            ("이별한 지 한 달 됐어요", "love", "헤어진 사람이 생각나요"),
+            ("월급 받는 직장인인데 돈 언제 모여요", "wealth", "직장에서 월급 받아요"),
+            ("이직 고민 중이에요", "work", "이직을 생각하고 있어요"),
+            ("직장 사람이 힘들어요", "relation", "직장·동료 사이가 고민이에요"),
+        ]:
+            self.assertEqual(ip._scan_status_hits(text).get(topic), label, text)
+
+        # (b) 옵션(option_status)이 메모의 자유 입력 '지금 상황'보다 우선한다
+        po_b = "2026122900000406"
+        self.set_orders([self.make_order(
+            po_id=po_b, code="ss-love-9900", status="썸이 있어요",
+            product_option="지금 상황: 연애 중이에요")])
+        r2 = self.poller.poll_once()
+        self.assertEqual(r2["processed"][0]["outcome"], "success")
+        self.assertEqual(self.order_of(po_b)["status_label"], "연애 중이에요")
+
+        # (c) 프리미엄(ss-19800)은 '주제' 옵션으로 주제를 고른다
+        po_c = "2026122900000407"
+        self.set_orders([self.make_order(
+            po_id=po_c, code="ss-19800", worries=W3["work"], gal_label="",
+            status="이직을 생각하고 있어요",
+            product_option="주제: 일·이직 / 지금 상황: 이직을 생각하고 있어요")])
+        r3 = self.poller.poll_once()
+        self.assertEqual(r3["processed"][0]["outcome"], "success")
+        self.assertEqual(self.state(po_c)["topic"], "work")
+
+        # (d) 상품 코드 주제와 옵션 주제가 다르면 짐작하지 않고 멈춘다(TOPIC_MISMATCH + 알림)
+        po_d = "2026122900000408"
+        self.set_orders([self.make_order(
+            po_id=po_d, code="ss-love-9900",
+            product_option="주제: 재물·돈길")])
+        r4 = self.poller.poll_once()
+        self.assertEqual(r4["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r4["processed"][0]["reason"], "TOPIC_MISMATCH")
+        self.assertEqual(self.state(po_d)["reason"], "TOPIC_MISMATCH")
+        self.assertIn("TOPIC_MISMATCH", [a["reason"] for a in self.alerts])
+
+        # (e) 이메일은 옵션('풀이를 받으실 이메일')에서도 읽고, 메모 이메일과 다르면 멈춘다
+        po_e = "2026122900000409"
+        self.set_orders([self.make_order(
+            po_id=po_e, code="ss-love-9900", email=None,
+            product_option="풀이를 받으실 이메일: opt.user@example.com / 지금 상황: 썸이 있어요")])
+        r5 = self.poller.poll_once()
+        self.assertEqual(r5["processed"][0]["outcome"], "success")
+        self.assertEqual(self.order_of(po_e)["email_to"], "opt.user@example.com")
+
+        po_f = "2026122900000410"
+        self.set_orders([self.make_order(
+            po_id=po_f, code="ss-love-9900", email="memo.user@example.com",
+            product_option="풀이를 받으실 이메일: opt.user@example.com / 지금 상황: 썸이 있어요")])
+        r6 = self.poller.poll_once()
+        self.assertEqual(r6["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r6["processed"][0]["reason"], "EMAIL_MISMATCH")
+
+    def test_38_worry_field_never_read_as_topic_and_missing_worry_blocks(self):
+        """② `고민` 칸을 주제로 읽던 버그 제거 — 고민은 글자 그대로, 고민이 비면 멈춤 + 알림."""
+        # (a) 연애 상품 + '고민: 결혼해도 될까요' → 고민이 그대로 남고 주제로 읽혀 사라지지 않는다
+        po_a = "2026122900000421"
+        memo_a = "\n".join([
+            "1) 받으실 이메일: worry.a@example.com",
+            "2) 이름(표지): 김하나",
+            "3) 생년월일: 1994-05-12 양력",
+            "4) 태어난 시각: 13:20",
+            "5) 성별: 여",
+            "6) 태어난 곳: 서울",
+            "7) 고민: 결혼해도 될까요",
+            "8) 지금 상황: 연애 중이에요",
+        ])
+        self.set_orders([self.make_order(po_id=po_a, code="ss-love-9900", memo=memo_a)])
+        f_a = ip.parse_customer_input({"shippingMemo": memo_a})
+        self.assertEqual(f_a["worries"], ["결혼해도 될까요"])
+        self.assertIsNone(f_a["topic_in_memo"])          # 고민 글에서 주제를 뽑지 않는다
+        r = self.poller.poll_once()
+        self.assertEqual(r["processed"][0]["outcome"], "success")
+        self.assertEqual(json.loads(self.order_of(po_a)["questions_json"]), ["결혼해도 될까요"])
+
+        # (b) 연애 상품 + '고민: 인연 언제' → 인연을 주제로 읽어 멈추던 버그 제거
+        po_b = "2026122900000422"
+        memo_b = memo_a.replace("worry.a@example.com", "worry.b@example.com").replace(
+            "7) 고민: 결혼해도 될까요", "7) 고민: 인연 언제")
+        f_b = ip.parse_customer_input({"shippingMemo": memo_b})
+        self.assertEqual(f_b["worries"], ["인연 언제"])
+        self.assertIsNone(f_b["topic_in_memo"])
+        self.set_orders([self.make_order(po_id=po_b, code="ss-love-9900", memo=memo_b)])
+        r2 = self.poller.poll_once()
+        self.assertEqual(r2["processed"][0]["outcome"], "success")
+        self.assertEqual(json.loads(self.order_of(po_b)["questions_json"]), ["인연 언제"])
+
+        # (c) 대조군: `갈래: 재물` 라벨은 주제 라벨이므로 불일치로 멈춘다(고민 글만 주제에서 뺰다)
+        po_c = "2026122900000423"
+        memo_c = memo_a.replace("7) 고민: 결혼해도 될까요", "7) 갈래: 재물 / 부업을 할까요")
+        self.set_orders([self.make_order(po_id=po_c, code="ss-love-9900", memo=memo_c)])
+        r3 = self.poller.poll_once()
+        self.assertEqual(r3["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r3["processed"][0]["reason"], "TOPIC_MISMATCH")
+
+        # (d) 고민이 비면 멈추고 알림(WORRY_MISSING) — 빈 답을 지어내지 않는다
+        po_d = "2026122900000424"
+        memo_d = "\n".join([
+            "1) 받으실 이메일: worry.d@example.com",
+            "2) 생년월일: 1994-05-12 양력",
+            "3) 태어난 시각: 13:20",
+            "4) 성별: 여",
+            "5) 태어난 곳: 서울",
+            "6) 고민: 없음",
+            "7) 지금 상황: 썸이 있어요",
+        ])
+        self.set_orders([self.make_order(po_id=po_d, code="ss-love-9900", memo=memo_d)])
+        r4 = self.poller.poll_once()
+        self.assertEqual(r4["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r4["processed"][0]["reason"], "WORRY_MISSING")
+        self.assertEqual(self.state(po_d)["stage"], "needs_attention")
+        self.assertEqual(self.alerts[-1]["reason"], "WORRY_MISSING")
+        self.assertIsNone(self.order_of(po_d))
+
+    def test_39_muse_ten_example_inputs(self):
+        """⑤ 뮤즈가 올린 '손님이 적을 법한 글 10개' 그대로 — 통과 4건(3·7·10 시간모름, 4 윤달) · 멈춤+알림 2건(1 밤11시쯤, 8 자정쯤)."""
+        # (i) 파서 단위 — 시간모름 3·7·10은 unknownTime=True, 윤달 4는 leap=True, 1·8은 경계로 멈춤
+        f3 = ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[2]})
+        self.assertTrue(f3["unknownTime"])
+        self.assertIsNone(f3["time"])
+        self.assertEqual(f3["worries"], ["재회 가능할까요?"])
+        f4 = ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[3]})
+        self.assertEqual((f4["birth"]["calendar"], f4["birth"]["leap"], f4["birth"]["y"],
+                         f4["birth"]["m"], f4["birth"]["d"]), ("lunar", True, 1990, 5, 20))
+        self.assertEqual(f4["time"], "14:00")
+        self.assertEqual(f4["worries"], ["돈 언제 모여요"])
+        f7 = ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[6]})
+        self.assertTrue(f7["unknownTime"])
+        self.assertEqual(f7["worries"], ["올해 연애운 궁금해요"])
+        f10 = ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[9]})
+        self.assertTrue(f10["unknownTime"])
+        self.assertEqual(f10["worries"], ["인연 언제 만나는지예요"])
+        f5 = ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[4]})
+        self.assertEqual(f5["worries"], ["결혼해도 될까요"])
+        self.assertIsNone(f5["topic_in_memo"])          # 5번: 고민이 주제로 읽혀 비지 않는다
+        with self.assertRaises(ip.InputParseError) as c1:
+            ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[0]})
+        self.assertEqual(c1.exception.code, "TIME_APPROX_AT_BOUNDARY")  # 1번: 밤 11시쯤
+        with self.assertRaises(ip.InputParseError) as c8:
+            ip.parse_customer_input({"shippingMemo": MUSE_EXAMPLES[7]})
+        self.assertEqual(c8.exception.code, "TIME_BOUNDARY_AMBIGUOUS")  # 8번: 자정쯤
+
+        # (ii) 주문 전 구간 — 스토어 옵션(상황·성별)을 함께 넣어 시험
+        #      (스토어가 선택 옵션으로 받으면 손님 글이 자유 형식이어도 책이 나간다)
+        plan = [
+            # (번호, 코드, productOption, 기대)
+            (1, "ss-love-9900", "지금 상황: 지금은 혼자예요 / 성별: 여", "blocked:TIME_APPROX_AT_BOUNDARY"),
+            (2, "ss-work-9900", "지금 상황: 이직을 생각하고 있어요 / 성별: 여", "success"),
+            (3, "ss-love-9900", "지금 상황: 헤어진 사람이 생각나요 / 성별: 여", "success:unknownTime"),
+            (4, "ss-wealth-9900", "지금 상황: 직장에서 월급 받아요", "success:leap"),
+            (5, "ss-love-9900", "지금 상황: 연애 중이에요 / 성별: 여", "success:결혼해도 될까요"),
+            (6, "ss-relation-9900", "지금 상황: 직장·동료 사이가 고민이에요", "success"),
+            (7, "ss-love-9900", "지금 상황: 지금은 혼자예요 / 성별: 여", "success:unknownTime"),
+            (8, "ss-wealth-9900", "지금 상황: 사업·가게를 해요", "blocked:TIME_BOUNDARY_AMBIGUOUS"),
+            (9, "ss-work-9900", "지금 상황: 이직을 생각하고 있어요", "success"),
+            (10, "ss-love-9900", "지금 상황: 지금은 혼자예요 / 성별: 여", "success:인연 언제 만나는지예요"),
+        ]
+        details = []
+        ids = {}
+        for num, code, opt, _exp in plan:
+            po_id = f"20261229000005{num:02d}"
+            ids[num] = po_id
+            details.append(self.make_order(
+                po_id=po_id, code=code, memo=MUSE_EXAMPLES[num - 1], product_option=opt))
+        self.set_orders(details)
+        res = self.poller.poll_once()
+        self.assertTrue(res["ok"])
+        out = {p["product_order_id"]: p for p in res["processed"]}
+
+        for num, code, opt, exp in plan:
+            po_id = ids[num]
+            if exp.startswith("blocked:"):
+                reason = exp.split(":", 1)[1]
+                self.assertEqual(out[po_id]["outcome"], "blocked", (num, out[po_id]))
+                self.assertEqual(out[po_id]["reason"], reason, num)
+                self.assertEqual(self.state(po_id)["stage"], "needs_attention")
+            else:
+                self.assertEqual(out[po_id]["outcome"], "success", (num, out[po_id]))
+                self.assertEqual(self.state(po_id)["stage"], "dispatched", num)
+
+        # 1번·8번은 즉시 알림 2건(그 두 건만)
+        self.assertEqual(sorted(a["reason"] for a in self.alerts if not a.get("system")),
+                         ["TIME_APPROX_AT_BOUNDARY", "TIME_BOUNDARY_AMBIGUOUS"])
+        # 멈춘 1·8은 주문 행 자체가 없다(지어내지 않는다)
+        self.assertIsNone(self.order_of(ids[1]))
+        self.assertIsNone(self.order_of(ids[8]))
+
+        # 3·7·10은 시각 모름, 4는 윤달로 책이 나갔다
+        for num in (3, 7, 10):
+            b = json.loads(self.order_of(ids[num])["birth_json"])
+            self.assertTrue(b["unknownTime"], num)
+            self.assertIsNone(b["time"], num)
+        b4 = json.loads(self.order_of(ids[4])["birth_json"])
+        self.assertEqual(b4["calendar"], "lunar")
+        self.assertTrue(b4["leap"])
+        self.assertEqual((b4["y"], b4["m"], b4["d"]), (1990, 5, 20))
+        # 5번 고민 = 결혼해도 될까요 · 10번 고민 = 인연 언제 만나는지예요
+        self.assertEqual(json.loads(self.order_of(ids[5])["questions_json"])[0], "결혼해도 될까요")
+        self.assertEqual(json.loads(self.order_of(ids[10])["questions_json"])[0],
+                         "인연 언제 만나는지예요")
+        # 시간 모름도 시각을 지어내지 않았다
+        self.assertIsNone(json.loads(self.order_of(ids[3])["birth_json"])["time"])
+
+    def test_40_per_order_exception_isolation(self):
+        """③-1 주문 1건 예상 못 한 예외 → 그 주문만 needs_attention+알림, 뒤 주문은 계속 정상 처리."""
+        po_bad = "2026122900000601"
+        po_ok1 = "2026122900000602"
+        po_ok2 = "2026122900000603"
+        details = [
+            self.make_order(po_id=po_bad, code="ss-love-9900", memo="BOOM-MARKER 아무 내용"),
+            self.make_order(po_id=po_ok1, code="ss-love-9900"),
+            self.make_order(po_id=po_ok2, code="ss-work-9900"),
+        ]
+        self.set_orders(details)
+        orig = ss.input_parser.parse_customer_input
+
+        def _explode(po):
+            if "BOOM-MARKER" in (po.get("shippingMemo") or ""):
+                raise RuntimeError("unexpected boom in one order")
+            return orig(po)
+
+        ss.input_parser.parse_customer_input = _explode
+        try:
+            res = self.poller.poll_once()
+        finally:
+            ss.input_parser.parse_customer_input = orig
+        self.assertTrue(res["ok"])
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        self.assertEqual(out[po_bad]["outcome"], "blocked")
+        self.assertEqual(out[po_bad]["reason"], "UNEXPECTED_ERROR")
+        self.assertEqual(self.state(po_bad)["stage"], "needs_attention")
+        # 예외가 난 주문 빼고 뒤 주문 2건은 정상 발송처리됨
+        self.assertEqual(out[po_ok1]["outcome"], "success")
+        self.assertEqual(out[po_ok2]["outcome"], "success")
+        self.assertEqual(self.state(po_ok1)["stage"], "dispatched")
+        self.assertEqual(self.state(po_ok2)["stage"], "dispatched")
+        self.assertEqual(len(self.all_orders()), 2)
+        self.assertEqual(len(self.transport.dispatch_requests), 2)
+        # 알림은 그 주문 1건에만 — 보안(주문번호 원문 0)
+        self.assertEqual([a["reason"] for a in self.alerts], ["UNEXPECTED_ERROR"])
+        self.assertNotIn(po_bad, json.dumps(self.alerts, ensure_ascii=False))
+
+    def test_41_api_down_three_minutes_alert(self):
+        """③-2 네이버 API 연결 3분(180초) 이상 실패 → 운영자 알림(1회, 회복 후 다시 3분이면 또)."""
+        self.transport.last_changed_force = (500, {"code": "GW.INTERNAL"})
+        self.now = NOW0
+        r1 = self.poller.poll_once()
+        self.assertFalse(r1["ok"])
+        self.assertEqual(self.alerts, [])
+        self.poller.poll_once()  # 같은 시각 재시도 — 아직 3분 전
+        self.assertEqual(self.alerts, [])
+
+        self.now = NOW0 + timedelta(seconds=120)
+        self.poller.poll_once()
+        self.assertEqual(self.alerts, [])
+
+        self.now = NOW0 + timedelta(seconds=180)
+        self.poller.poll_once()
+        self.assertEqual(len(self.alerts), 1)
+        self.assertEqual(self.alerts[0]["reason"], "NAVER_API_UNAVAILABLE_3MIN")
+        self.assertTrue(self.alerts[0].get("system"))
+        self.assertIsNone(self.alerts[0]["product_order_id_masked"])
+
+        # 계속 실패해도 3분 알림은 한 번만(도배 금지)
+        self.now = NOW0 + timedelta(seconds=240)
+        self.poller.poll_once()
+        self.assertEqual(len(self.alerts), 1)
+
+        # 회복 → 다음 실패는 다시 3분부터 새로 센다
+        self.transport.last_changed_force = None
+        r2 = self.poller.poll_once()
+        self.assertTrue(r2["ok"])
+        self.assertTrue(any(e["event"] == "api_recovered" for e in self.events()))
+        self.transport.last_changed_force = (500, {"code": "GW.INTERNAL"})
+        self.now = NOW0 + timedelta(seconds=400)
+        self.poller.poll_once()
+        self.assertEqual(len(self.alerts), 1)
+        self.now = NOW0 + timedelta(seconds=580)
+        self.poller.poll_once()
+        self.assertEqual(len(self.alerts), 2)
+
+    def test_42_dispatch_pending_three_minutes_alert(self):
+        """③-3 메일 성공 뒤 dispatch 3분(180초) 이상 미완료 → 운영자 알림(주문당 1회)."""
+        po_id = "2026122900000701"
+        self.set_orders([self.make_order(po_id=po_id, code="ss-love-9900")])
+        self.transport.dispatch_force = (500, {"code": "GW.INTERNAL"})
+        r1 = self.poller.poll_once()
+        self.assertEqual(r1["processed"][0]["outcome"], "retry_later")
+        self.assertEqual(self.state(po_id)["stage"], "mailed")
+        self.assertEqual(self.alerts, [])
+
+        self.now = NOW0 + timedelta(seconds=120)
+        self.poller.poll_once()
+        self.assertEqual(self.alerts, [])
+
+        self.now = NOW0 + timedelta(seconds=181)
+        self.poller.poll_once()
+        self.assertEqual(self.state(po_id)["stage"], "mailed")
+        self.assertEqual(len(self.alerts), 1)
+        self.assertEqual(self.alerts[0]["reason"], "DISPATCH_PENDING_3MIN")
+        self.assertTrue(self.alerts[0].get("system"))
+        self.assertNotIn(po_id, json.dumps(self.alerts, ensure_ascii=False))
+
+        # 재알림 0 — 같은 주문은 한 번만
+        self.now = NOW0 + timedelta(seconds=250)
+        self.poller.poll_once()
+        self.assertEqual(len(self.alerts), 1)
+
+        # dispatch 가 끝나면 dispatched 로 종결(메일 재발송 0)
+        self.transport.dispatch_force = None
+        self.now = NOW0 + timedelta(seconds=300)
+        r2 = self.poller.poll_once()
+        self.assertEqual(r2["processed"][0]["outcome"], "success")
+        self.assertEqual(self.state(po_id)["stage"], "dispatched")
+        self.assertEqual(self.poller.counters["mail_calls"], 1)
+
+    def test_43_downtime_multi_day_split_windows_reads_everything(self):
+        """③-4 폴러가 1일 이상 꺼졌다 켜지면 24시간 이하 창으로 나누어 커서부터 현재까지 누락 없이 읽는다."""
+        days = [
+            ("2026122900000801", "2026-12-26"),
+            ("2026122900000802", "2026-12-27"),
+            ("2026122900000803", "2026-12-28"),
+        ]
+        details = []
+        events_by_day = {}
+        for po_id, day in days:
+            d = self.make_order(po_id=po_id, code="ss-love-9900")
+            details.append(d)
+            self.transport.query_details[po_id] = d
+            events_by_day[day] = [self.make_event(po_id)]
+        self.poller.store.set_cursor(datetime(2026, 12, 26, 9, 0, 0, tzinfo=KST))
+        self.now = NOW0   # 12-29 09:00 KST → 3일(72h) 공백
+
+        def _dyn(params):
+            frm = params["lastChangedFrom"]
+            for day, evs in events_by_day.items():
+                if frm.startswith(day):
+                    return 200, {"data": {"lastChangeStatuses": evs, "more": None}}
+            return 200, {"data": {"lastChangeStatuses": [], "more": None}}
+
+        self.transport.last_changed_dynamic = _dyn
+        res = self.poller.poll_once()
+        self.assertTrue(res["ok"])
+        self.assertEqual(res["windows"], 4)          # 72h → 24h 이하 창 4개
+        self.assertEqual(res["windows_done"], 4)
+        self.assertEqual(res["new"], 3)
+        for po_id, _day in days:
+            self.assertEqual(self.state(po_id)["stage"], "dispatched", po_id)
+        self.assertEqual(ss.iso3_kst(self.poller.store.get_cursor()), ss.iso3_kst(NOW0))
+
+        # 창은 모두 24시간 이하 · 앞뒤로 간극(빠진 구간) 없음 — 2분 겹침만 허용
+        lc = [c for c in self.transport.calls if c["path"].endswith("/last-changed-statuses")]
+        self.assertEqual(len(lc), 4)
+        spans = []
+        for c in lc:
+            frm = datetime.fromisoformat(c["params"]["lastChangedFrom"])
+            to = datetime.fromisoformat(c["params"]["lastChangedTo"])
+            spans.append((frm, to))
+            self.assertLessEqual((to - frm).total_seconds(), 24 * 3600)
+        for (f1, t1), (f2, t2) in zip(spans, spans[1:]):
+            self.assertLessEqual(f2, t1)                          # 간극 없음(다음 시작 ≤ 이전 끝)
+            self.assertLessEqual((t1 - f2).total_seconds(), 120)  # 겹침은 2분 이내
+            self.assertGreater(t2, t1)
+
+    def test_44_downtime_partial_failure_resumes_without_loss(self):
+        """③-4b 분할 폴링 중간 창이 실패하면 그 창 끝 커서만 저장 → 다음 폴링이 이어 읽어 누락 0."""
+        po1, po2 = "2026122900000811", "2026122900000812"
+        d1 = self.make_order(po_id=po1, code="ss-love-9900")
+        d2 = self.make_order(po_id=po2, code="ss-work-9900")
+        self.transport.query_details[po1] = d1
+        self.transport.query_details[po2] = d2
+        e1, e2 = self.make_event(po1), self.make_event(po2)
+        self.poller.store.set_cursor(datetime(2026, 12, 26, 9, 0, 0, tzinfo=KST))  # 3일 공백
+        self.now = NOW0
+        state = {"fail_day2": True}
+
+        def _dyn(params):
+            frm = params["lastChangedFrom"]
+            if frm.startswith("2026-12-26"):
+                return 200, {"data": {"lastChangeStatuses": [e1], "more": None}}
+            if frm.startswith("2026-12-27"):
+                if state["fail_day2"]:
+                    return 500, {"code": "GW.INTERNAL"}
+                return 200, {"data": {"lastChangeStatuses": [e2], "more": None}}
+            return 200, {"data": {"lastChangeStatuses": [], "more": None}}
+
+        self.transport.last_changed_dynamic = _dyn
+        r1 = self.poller.poll_once()
+        self.assertFalse(r1["ok"])
+        self.assertEqual(r1["stage"], "last_changed_statuses")
+        self.assertTrue(r1["cursor_advanced"])        # 첫 24h 창은 성공해 커서가 그 끝까지 전진
+        cur1 = self.poller.store.get_cursor()
+        self.assertEqual(ss.iso3_kst(cur1), "2026-12-27T08:57:59.000+09:00")
+
+        state["fail_day2"] = False
+        r2 = self.poller.poll_once()
+        self.assertTrue(r2["ok"])
+        self.assertEqual(self.state(po1)["stage"], "dispatched")
+        self.assertEqual(self.state(po2)["stage"], "dispatched")
+        self.assertEqual(ss.iso3_kst(self.poller.store.get_cursor()), ss.iso3_kst(NOW0))
+        self.assertEqual(len(self.all_orders()), 2)
+
+    def test_45_baby_product_codes_removed(self):
+        """④ ss-baby-9900 / ss-baby-19800 제거 — 스토어 미판매 확정."""
+        self.assertNotIn("ss-baby-9900", ss.SELLER_CODES)
+        self.assertNotIn("ss-baby-19800", ss.SELLER_CODES)
+        self.assertNotIn("baby", {t for _pid, t in ss.SELLER_CODES.values() if t})
+
+        po1, po2 = "2026122900000901", "2026122900000902"
+        d1 = self.make_order(po_id=po1, code="ss-baby-9900", status="지금 임신 중이에요",
+                             worries=("아이 기운이 가장 강한 때는 언제인가요?",))
+        d2 = self.make_order(po_id=po2, code="ss-baby-19800", status="지금 임신 중이에요",
+                             worries=W3["love"])
+        self.set_orders([d1, d2])
+        res = self.poller.poll_once()
+        self.assertTrue(res["ok"])
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        for po in (po1, po2):
+            self.assertEqual(out[po]["outcome"], "blocked")
+            self.assertEqual(out[po]["reason"], "UNKNOWN_PRODUCT_CODE")
+            self.assertEqual(self.state(po)["stage"], "needs_attention")
+        self.assertEqual(self.all_orders(), [])
+        self.assertEqual(len(self.alerts), 2)
+
+    def test_46_dispatch_only_no_confirm_call(self):
+        """⑥ 공식 문서 확인 반영: 발주확인(confirm)은 필수 선행이 아니다 — dispatch 만 호출한다."""
+        po_id = "2026122900000911"
+        self.set_orders([self.make_order(po_id=po_id, code="ss-wealth-9900")])
+        res = self.poller.poll_once()
+        self.assertEqual(res["processed"][0]["outcome"], "success")
+        paths = [c["path"] for c in self.transport.calls]
+        self.assertFalse(any(p.endswith("/confirm") for p in paths))
+        self.assertTrue(any(p.endswith("/product-orders/dispatch") for p in paths))
+        self.assertFalse(hasattr(ss, "PATH_CONFIRM"))
 
 
 if __name__ == "__main__":

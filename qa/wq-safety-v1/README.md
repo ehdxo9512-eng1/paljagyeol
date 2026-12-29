@@ -6,7 +6,7 @@
 
 - 라이브 `https://paljagyeol.com/` 의 `index.html` (md5 `59c22f2272a781df4ee75f866d84297d`, 2026-12-29 10:44 KST · `/opt/paljagyeol/pages-repo/index.html`) 사본에
   **`wq_stop_extra.py` 와 같은 3범주 차단 규칙**을 최소 diff 로 넣은 시험본.
-- 시험본 md5 `074186c559bceb625aa83e654ed4c442` (849,448 bytes · 라이브 사본 1,123,665 bytes 에 규칙 블록만 추가).
+- 시험본 md5 `074186c559bceb625aa83e654ed4c442` (1,126,084 bytes · 라이브 사본 1,123,665 bytes 에 규칙 블록만 추가).
 - 위치(로컬 작업공간): `work/paljagyeol/wq-safety-2026-12-29/index_wq_safety.html`.
 - 기준 파일: Discord `#머니마니머니` 클로드 `1587364817386213386`(07:01Z) 첨부 `wq_stop_extra.py` (md5 `eaea2c4e157787ff0d855a383884f2de`).
 

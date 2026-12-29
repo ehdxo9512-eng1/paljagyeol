@@ -5450,8 +5450,8 @@ if(typeof module!=="undefined")module.exports={DR,DR_EMO,drMatch,drRead};
       +'<div class="td-mini"><div><span>오늘의 색·숫자 (재미로)</span><b class="td-luckv">'+v(luckText)+'</b></div>'
       +'<div><span>오늘의 한마디</span><b class="td-wordv" id="tdWord">'+v(pg.word)+'</b></div></div>'
       +'<div class="td-tom"><span>내일 한 줄</span><p>'+v(pg.tomorrow||'')+'</p></div>'
-      +'<div class="td-cta"><h4>내일과 2027년은 어떻게 흐를까요</h4><p>2027 신년운세에서 한 해 흐름과 비교적 밝게 잡히는 달을 이어 볼 수 있어요. 오늘의 결을 내 여덟 글자 전체로도 풀어 드려요.</p>'
-      +'<button type="button" class="main" data-ovl="newyear">2027 신년운세 2,990원 보기</button>'
+      +'<div class="td-cta"><h4>내일과 2027년은 어떻게 흐를까요</h4><p>방금 넣은 생일 그대로 내 2027년을 펼쳐 드려요. 다섯 가지 한 줄과 첫 달은 무료이고, 열두 달 전체는 2,990원이에요.</p>'
+      +'<button type="button" class="main" data-ovl="newyear">내 2027년 무료로 먼저 보기</button>'
       +'<button type="button" class="td-free" id="tdFree">무료로 내 사주 보기 (다섯 갈래)</button></div>'
       +'<p class="td-why">근거: 오늘 '+v(gz)+'('+v(gzKo)+')일의 천간 '+tStem+'('+v(MJ_EL[dayEl])+')'+drJ(MJ_EL[dayEl],'이','가')+' 내 일간 '+meStem+'('+v(meEl)+')에게 '+v(ss)+' 기운으로 들어왔어요 · 입춘 기준 '+v(bandName)+'.</p>'
       +'<p class="td-disc">'+v(pg.note)+'</p>'
@@ -7980,7 +7980,7 @@ if(typeof module!=='undefined')module.exports=WARM;
 (function(){
  "use strict";
  try{
-  var STEPS=["arrive","hq","hqr","price","pay_click","v3","v10","sc","tap","pick","pay_try","ny_go","login_tap","login_ok","login_no"];
+  var STEPS=["arrive","hq","hqr","price","pay_click","v3","v10","sc","tap","pick","pay_try","ny_go","login_tap","login_ok","login_no","r_tp","r_ny","r_td","r_dr","ny_dock"];
   var ENTRIES=["ad","search","direct","unknown"];
   var KEY="pj_evq_20261226_";
   /* ?qa=1 이면 이 페이지 로드에서는 아무것도 보내지 않는다 */
@@ -8056,8 +8056,10 @@ if(typeof module!=='undefined')module.exports=WARM;
   var hit=function(){
    try{
     var r=document.getElementById("result");
-    if(r&&!r.hidden&&r.getClientRects().length){ fire("hqr"); return; }
-    if(document.querySelector("#nyRes,#tdRes,#drRes")) fire("hqr");
+    if(document.querySelector("#nyRes")){ fire("hqr"); fire("r_ny"); }
+    if(document.querySelector("#tdRes")){ fire("hqr"); fire("r_td"); }
+    if(document.querySelector("#drRes")){ fire("hqr"); fire("r_dr"); }
+    if(r&&!r.hidden&&r.getClientRects().length){ fire("hqr"); fire("r_tp"); }
    }catch(e){}
   };
   hit();
@@ -8341,11 +8343,29 @@ p.gnote,.gnote,.gnote b,.gnote2{font-size:12.5px}
  function q(s){return ov.querySelector(s)}
  function upd(){t=0;var r=q("#nyRes .nf"),b=q("#nyBuy"),on=false;
   if(!ov.hidden&&r&&b){var h=innerHeight;on=r.getBoundingClientRect().top<h*.6&&b.getBoundingClientRect().top>h-40}
-  D.classList.toggle("on",on)}
+  D.classList.toggle("on",on);if(on&&window.PJEV)window.PJEV("ny_dock")}
  function ask(){if(!t)t=requestAnimationFrame(upd)}
  ov.addEventListener("scroll",ask,{passive:true,capture:true});addEventListener("resize",ask);
  new MutationObserver(ask).observe(ov,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden"]});
  B.onclick=function(){var m=q("#nyBuy");if(m)m.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"})};
+})();
+</script>
+<script id="pj-carry">
+/* 오늘의 운세에서 신년으로 갈 때 방금 넣은 생일을 그대로 이어 준다. 이 화면 안에서만 쓰고 저장하거나 보내지 않는다 */
+(function(){
+ function q(i){return document.getElementById(i)}
+ document.addEventListener("click",function(ev){
+  var b=ev.target&&ev.target.closest?ev.target.closest('#tdRes [data-ovl="newyear"]'):null;if(!b||!q("tdY"))return;
+  var lun=document.querySelector('#tdCal [data-v="lun"][aria-pressed="true"]'),V={Y:q("tdY").value,M:q("tdM").value,D:q("tdD").value,lun:!!lun,leap:!!(lun&&q("tdLeap")&&q("tdLeap").checked)};
+  if(!V.Y||!V.M||!V.D)return;var n=0;
+  (function go(){
+   if(!q("nyY")||!q("nyGo")){if(n++<40)setTimeout(go,50);return}
+   var c=document.querySelector('#nyCal [data-v="'+(V.lun?"lun":"sol")+'"]');if(c&&c.getAttribute("aria-pressed")!=="true")c.click();
+   ["Y","M","D"].forEach(function(k){var e=q("ny"+k);e.value=V[k];e.dispatchEvent(new Event("input",{bubbles:true}))});
+   var l=q("nyLeap");if(l&&l.checked!==V.leap)l.click();
+   q("nyGo").click();
+  })();
+ },true);
 })();
 </script>
 </body></html>

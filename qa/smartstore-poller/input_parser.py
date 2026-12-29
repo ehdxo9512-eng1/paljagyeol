@@ -1,9 +1,20 @@
 # -*- coding: utf-8 -*-
-"""고객 입력 파서 (input_parser.py) v4 — 네이버 주문 원문(raw_order) → 고객 입력값.
+"""고객 입력 파서 (input_parser.py) v5 — 네이버 주문 원문(raw_order) → 고객 입력값.
 
 네이버가 '고객 입력을 어떤 칸으로 받는지'는 아직 정해지지 않았다(배송 메모 `shippingMemo` /
 선택 옵션 `productOption` / 주문 후 별도 폼 … 2026-12-29 기술지원 답신 대기). 그 방식이
 정해지거나 바뀌어도 **이 파일 하나만** 바꾸면 되도록 smartstore.py(주문 처리)와 분리한 어댑터다.
+
+v5 바뀐 점 (클로드 `1587353302314778867` · 뮤즈 `1587355080171069493` v4 검수 반영, 2026-12-29)
+  ② **성별 오인 방지** — `「남자친구와 결혼해도 될까요」` 를 `남자` 로 읽지 않는다. 성별은
+     `성별` 옵션/라벨 칸 또는 홀로 적힌 말(`여자`·`남자`·`남`·`여성`·`남성`·`여`)에서만 읽는다.
+     (성별이 없으면 smartstore.validate_customer_input 이 GENDER_MISSING 으로 멈춘다)
+  ③ **이름표 있는 고민의 날짜·시각 보존** — `고민:`/`고민1:` 같은 이름표가 붙은 고민 값은 날짜·시각을
+     지우지 않고 원문 그대로 남긴다(`2027년 3월 1일에 결혼해도 될까요` · `매일 밤 11시에 연락하는 사람 마음이`).
+     날짜·시각 제거는 이름표 없는 자유 글에서만 한다.
+  ④ **프리미엄(19,800원) 물음표 없는 쉼표 세 덩이 고민 분리** —
+     `내년 가게 매출, 대출 갚는 시기, 동업` → 정확히 3개.
+     (사이트 `WQ.read` 위기·안전 고민 검사는 smartstore.py 가 고민마다 돌린다 — 이 파일은 읽기만 한다)
 
 v4 바뀐 점 (클로드·뮤즈 v3 검수 반영, 2026-12-29)
   ② `고민1:`/`고민2:`/`고민3:` 번호 라벨을 정확히 3개로 분리(한 줄 `고민1: … 고민2: … 고민3: …` 포함).
@@ -426,7 +437,13 @@ _BIRTH_TOKEN_RE = re.compile(
     r"|(?<!\d)\d{2}\s*[.\-/]\s*(?:평달\s*|윤달\s*|윤\s*)?\d{1,2}\s*[.\-/]\s*\d{1,2}(?!\d)"
     r"|(?<!\d)\d{6}(?!\d)")
 _CALENDAR_WORDS_RE = re.compile(r"양력|음력|윤달|평달|윤\s*\d+\s*월|양녁")
-_GENDER_WORD_RE = re.compile(r"남성|남자|여성|여자|(?<![가-힣A-Za-z0-9])[남여](?![가-힣A-Za-z0-9])")
+# v5 — 성별은 '홀로 적힌 말'에서만(남자친구·여자친구처럼 다른 낱말의 앞부분은 성별이 아니다).
+#   남성·남자·여성·여자 뒤에 조사(예요/입니다/이고…)가 붙은 말은 남긴다. 한 글자 '남'·'여'는
+#   앞뒤가 낱말 경계일 때만('남은 돈' 의 '남' 을 남성으로 읽지 않게).
+_GENDER_WORD_RE = re.compile(
+    r"(?<![가-힣A-Za-z0-9])(?:"
+    r"(?:남성|남자|여성|여자)(?=$|[^가-힣A-Za-z0-9]|(?:이?에요|입니다|이요|임|이야|야|인데|이고|이라|라는))"
+    r"|[남여](?![가-힣A-Za-z0-9]))")
 _QUESTION_RE = re.compile(
     r"\?|까요|나요|가요|군요|인가요|은가요|을까요|할까요|될까요|되나요|있나요|있을까요|궁금|알고\s*싶|"
     r"어떻게|언제|어디|누구|무엇|뭐가|뭘|왜|어느|어떤|좋을까|괜찮|될지|하는지|인지")
@@ -498,7 +515,11 @@ def _resolve_time_from_text(text: str):
 
 
 def _gender_from_text(text: str):
-    """자유 글에서 성별 표현(여자예요 · 여, · 남자 …)을 찾는다."""
+    """자유 글에서 홀로 적힌 성별 말(여자 · 남 · 여성 · 남성 · 여)만 찾는다(v5).
+
+    '남자친구와 결혼해도 될까요' · '여자친구' 처럼 다른 낱말의 앞부분은 성별로 읽지 않는다.
+    성별 칸(옵션·라벨)은 이 함수가 아니라 parse_gender_text 로 그대로 읽는다.
+    """
     m = _GENDER_WORD_RE.search(text or "")
     if not m:
         return None
@@ -578,11 +599,28 @@ def _is_standalone_phrase(seg: str, end: int) -> bool:
     return nxt.startswith(("인데", "이고", "이에요", "예요", "입니다", "이라", "은", "는", "이", "가", "도"))
 
 
-def _split_worry_parts(value: str) -> list[str]:
-    """고민 한 줄 값 → 고민 조각들(v4).
+def _premium_comma_three(line: str):
+    """v5 ④ 프리미엄 — 물음표 없이 쉼표로 '정확히 세 덩이'인 고민 줄 → [3덩이] | None.
+
+    예: `내년 가게 매출, 대출 갚는 시기, 동업` → 3개. 날짜·시각·이메일이 섞인 줄은 고민이 아니다.
+    """
+    s = (line or "").strip()
+    if not s or "?" in s or "？" in s:
+        return None
+    if latpeed._EMAIL_RE.search(s) or _BIRTH_TOKEN_RE.search(s) or _TIME_SNIPPET_RE.search(s):
+        return None
+    parts = [p.strip() for p in re.split(r"[,，、;；]", s) if p.strip()]
+    if len(parts) != 3:
+        return None
+    return parts
+
+
+def _split_worry_parts(value: str, *, premium3: bool = False) -> list[str]:
+    """고민 한 줄 값 → 고민 조각들(v5).
 
     - `돈 언제 모여요?, 이직해도 될까요?, 결혼해도 될까요?` 처럼 묻는 말이 여러 번 나오는
       쉼표·구분자 고민을 나눈다(물음표 2개 이상 또는 질문 꼴 조각 2개 이상).
+    - v5 ④ 프리미엄(premium3)은 물음표 없이 쉼표로 정확히 세 덩이여도 셋으로 나눈다.
     - 쉼표가 없는 한 문장은 그대로 둔다.
     """
     v = (value or "").strip()
@@ -602,6 +640,8 @@ def _split_worry_parts(value: str) -> list[str]:
         elif marks >= 2:
             chunks = [c.strip() for c in re.split(r"(?<=[?？])\s+", seg) if c.strip()]
             out.extend(chunks if len(chunks) >= 2 else [seg])
+        elif premium3 and marks == 0 and len(parts) == 3:
+            out.extend(parts)   # v5 ④ 프리미엄 쉼표 정확히 세 덩이
         else:
             out.append(seg)
     return out
@@ -660,6 +700,9 @@ def parse_customer_input(raw_order: dict) -> dict:
     """
     po = raw_order if isinstance(raw_order, dict) else {}
     memo = po.get("shippingMemo") or ""
+    # v5 ④ 프리미엄(19,800원 · 고민 3문항) 여부 — 물음표 없는 쉼표 세 덩이 고민 분리에 쓴다
+    _code = str(po.get("sellerProductCode") or "")
+    premium3 = (_code == "ss-19800") or _code.endswith("-19800")
     opt_text = _option_text(po)
     opt = _parse_option_text(opt_text) if opt_text else {
         "topic": None, "status": None, "gender": None, "city": None,
@@ -805,18 +848,22 @@ def parse_customer_input(raw_order: dict) -> dict:
             v = val.strip()
             if not v:
                 continue
-            mixed = bool(latpeed._EMAIL_RE.search(v) or _BIRTH_TOKEN_RE.search(v) or _TIME_SNIPPET_RE.search(v))
+            # v5 ③ 이름표(`고민:`/`고민1:` …)가 붙은 고민은 날짜·시각을 지우지 않고 원문 그대로 보존한다.
+            #   (날짜·시각 제거는 이름표 없는 자유 글에서만 — _extract_worries)
+            #   단, 그 줄에 이메일·양력/음력·'시간모름' 처럼 다른 칸 값이 섞여 들어온 경우만 걷어낸다(v4 유지).
+            mixed = bool(latpeed._EMAIL_RE.search(v) or _CALENDAR_WORDS_RE.search(v)
+                         or _TIME_UNKNOWN_CTX_RE.search(v))
             if mixed:
                 # 한 줄에 다른 칸까지 섞여 들어온 값 — 필드 부분을 걷어내고 고민만 남긴다
                 worries.extend(_extract_worries(v))
             else:
-                for p in _split_worry_parts(v):
+                for p in _split_worry_parts(v, premium3=premium3):
                     c = latpeed._clean_worry(p)
                     if c and c not in worries:
                         worries.append(c)
     elif worry_src:
         for p in worry_src:
-            for q in _split_worry_parts(p):
+            for q in _split_worry_parts(p, premium3=premium3):
                 c = latpeed._clean_worry(q)
                 if c and c not in worries:
                     worries.append(c)
@@ -832,7 +879,19 @@ def parse_customer_input(raw_order: dict) -> dict:
                 for p in re.split(r"[/|]", val):
                     if _QUESTION_RE.search(p):
                         fb_parts.append(p)
-        worries.extend(_extract_worries("\n".join(fb_parts)))
+        if premium3:
+            # v5 ④ 프리미엄 — 이름표 없는 줄도 물음표 없이 쉼표로 정확히 세 덩이면 셋으로 나눈다
+            for el in fb_parts:
+                chunks = _premium_comma_three(el)
+                if chunks:
+                    for p in chunks:
+                        c = latpeed._clean_worry(p)
+                        if c and c not in worries:
+                            worries.append(c)
+                else:
+                    worries.extend(_extract_worries(el))
+        else:
+            worries.extend(_extract_worries("\n".join(fb_parts)))
 
     out["worries"] = worries[:3]
     out["warnings"] = []

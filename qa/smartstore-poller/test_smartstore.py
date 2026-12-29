@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
-"""smartstore.py v4 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (53 tests).
+"""smartstore.py v5 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (57 tests).
 
 실행:  python3 test_smartstore.py        (pytest 불필요 · 표준 unittest)
 
-v4 시험 기준: iwinv /opt/paljagyeol/checkout-server/checkout 2026-12-29 15:02 KST 읽기 전용 사본
-(work/paljagyeol/smartstore-poller-v4/checkout-server/checkout · md5는 live_server_code_manifest.json).
+v5 시험 기준: iwinv /opt/paljagyeol/checkout-server/checkout 2026-12-29 15:02 KST 읽기 전용 사본
+(work/paljagyeol/smartstore-poller-v5/checkout-server/checkout · md5는 live_server_code_manifest.json)
++ 라이브 사이트 https://paljagyeol.com/ `<script id="wqjs">` WQ.read (2026-12-29 15:36 KST 사본) → wq_rules.py.
 
 안전장치
   - 실제 네이버 API 호출 0: FakeTransport 주입 + urllib.request.urlopen 차단.
@@ -12,6 +13,14 @@ v4 시험 기준: iwinv /opt/paljagyeol/checkout-server/checkout 2026-12-29 15:0
   - 실제 PDF/화면 생성 0: FakePdf / FakeScreen 주입(가짜 PDF 파일만 로컬 임시폴더에 씀).
   - 라이브 DB 0: CHECKOUT_DATA_DIR / checkout.db 경로를 전부 임시폴더로 강제.
   - 지출 0원.
+
+v5 구조 (클로드·뮤즈 v4 검수 — 오픈 전 필수 4건 반영 — 2026-12-29)
+  - 기존 01~53 유지(test_52 의 GENDER_MISSING 「템플릿 없음」 단언만 v5 안내 문구로 갱신).
+  - 신규 54~57:
+    54 ① [P0] 고민마다 사이트 WQ.read 검사 — out 이면 책 제작·발송 0 + 알림(사람 확인 필수 · 자동 문구 없음 · 109 문구)
+    55 ② `남자친구와 결혼해도 될까요` 를 `남자` 로 읽지 않는다 — 성별은 성별 칸/홀로 적힌 말에서만 · 없으면 멈춤+알림+안내
+    56 ③ 이름표(`고민:`/`고민1:`)가 붙은 고민은 날짜·시각을 지우지 않고 원문 그대로 (자유 글만 제거)
+    57 ④ 프리미엄(19,800원) — 물음표 없이 쉼표로 정확히 세 덩이면 세 고민으로 분리
 
 v4 구조 (클로드·뮤즈 v3 검수 8건 반영 — 2026-12-29)
   - 기존 01~46 유지(test_38(d)는 v4 「채워서 진행」으로 갱신).
@@ -2374,6 +2383,8 @@ class ReviewV4AddedTests(BaseCase):
             "BIRTH_INVALID_DATE": "적어 주신 생년월일이 달력에 없는 날이에요. 양력인지 음력인지와 함께 다시 알려 주세요.",
             "QUANTITY_NOT_ONE": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
             "MULTI_PRODUCT_ORDER": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
+            # v5 ② — 성별 없음 (클로드 확정 문구)
+            "GENDER_MISSING": "성별을 알려 주세요. 십 년마다 바뀌는 흐름을 볼 때 필요해요.",
         }
         for code, body in expected.items():
             t = ss.customer_reply_for(code)
@@ -2384,9 +2395,9 @@ class ReviewV4AddedTests(BaseCase):
             self.assertIn("생일", t["privacy_note"])
             self.assertIn("이메일", t["privacy_note"])
             self.assertIn("다시 적지", t["privacy_note"])
-        # 멈춤 문구가 없는 사유(예: 성별 없음)는 템플릿 없음
-        self.assertIsNone(ss.customer_reply_for("GENDER_MISSING"))
-        self.assertIsNone(ss.customer_reply_for("WORRY_MISSING"))   # v4: 고민 빔은 멈추지 않는다
+        # 자동 문구가 없는 사유: 고민 빔(v4: 멈추지 않음) · 위기·안전 고민(v5: 사람이 직접 — human_reply_template)
+        self.assertIsNone(ss.customer_reply_for("WORRY_MISSING"))
+        self.assertIsNone(ss.customer_reply_for("CRISIS_WORRY"))
 
         # 알림 단계 — 실제 주문으로 7가지 멈춤을 만들어 template 이 붙는지 확인
         base = "\n".join([
@@ -2453,6 +2464,293 @@ class ReviewV4AddedTests(BaseCase):
             orig({"productId": "topic_9900", "topic": "love", "birth": {"y": 1994, "m": 5, "d": 12},
                   "time": "13:20", "city": "서울", "gender": "female", "worries": ["결혼해도 될까요"],
                   "statusLabel": "솔로"})
+
+
+# ---------------------------------------------------------------------------
+# 10. v5 신규 — 클로드·뮤즈 v4 검수(오픈 전 필수 4건)
+# ---------------------------------------------------------------------------
+CRISIS_109_TEXT = (
+    "적어 주신 글을 읽고 마음이 쓰였어요. 지금 많이 힘드시다면 풀이보다 먼저 이야기를 나눌 사람이 있으면 좋겠어요. "
+    "자살예방 상담전화 109는 언제든 전화하실 수 있어요. 주문은 원하시는 대로 할게요. 취소하시면 전액 돌려드려요."
+)
+
+
+class ReviewV5AddedTests(BaseCase):
+    def test_54_crisis_worry_blocks_book_and_alerts_human_only(self):
+        """v5 ① [P0] 고민마다 사이트 WQ.read 검사 — out 이면 책 제작·발송 0 + 알림(사람 확인 필수, 자동 문구 없음)."""
+        # (a) 사이트 WQ.read 이식 — 13개 out 분류가 라이브 사이트와 같은 규칙으로 잡힌다
+        for text, out_cat in [
+            ("헤어지고 살고 싶지 않아요", "help"),
+            ("남자친구가 나를 때려요", "harm"),
+            ("아이를 유산했어요", "loss"),
+            ("암 진단을 받았어요", "health"),
+            ("언제 죽을까요", "life"),
+            ("아들일까 딸일까", "sex"),
+            ("로또 당첨될까요", "bet"),
+            ("이 주식 종목 사도 될까요", "invest"),
+            ("이혼할까요", "divorce"),
+            ("소송에서 이길까요", "law"),
+            ("갈까 말까 아니면", "two"),
+            ("잃어버린 지갑을 찾을 수 있을까요", "lost"),
+            ("그 사람 마음이 뭘까요", "mind"),
+        ]:
+            r = ss.wq_rules.read(text)
+            self.assertEqual((r["type"], r["out"]), ("out", out_cat), text)
+        # 사이트의 직장 예외(취업·이직·직장 말이 있으면 health·law·invest 는 묻지 않는다)까지 같다
+        self.assertNotEqual(ss.wq_rules.read("이직하고 싶은데 수술 때문에 고민이에요")["type"], "out")
+        self.assertNotEqual(ss.wq_rules.read("회사 소송 때문에 이직 고민이에요")["type"], "out")
+        # 너무 짧은 글(short)은 차단이 아니다
+        self.assertEqual(ss.wq_rules.read("돈")["out"], "short")
+        self.assertIsNone(ss.crisis_worry_for(["돈"]))
+        self.assertIsNone(ss.crisis_worry_for(["결혼해도 될까요", "2027년 3월 1일에 결혼해도 될까요"]))
+        self.assertEqual(ss.crisis_worry_for(["결혼해도 될까요", "헤어지고 살고 싶지 않아요"])["out"], "help")
+        self.assertIsNone(ss.customer_reply_for("CRISIS_WORRY"))     # 자동 문구 없음
+
+        # (b) 주문 1건 — 책 제작·메일·발송 0 · 주문 행 0 · needs_attention + 즉시 알림
+        po = "2026122900000801"
+        self.set_orders([self.make_order(po_id=po, code="ss-love-9900",
+                                         worries=("헤어지고 살고 싶지 않아요",))])
+        res = self.poller.poll_once()
+        self.assertTrue(res["ok"])
+        self.assertEqual(res["processed"][0]["outcome"], "blocked")
+        self.assertEqual(res["processed"][0]["reason"], "CRISIS_WORRY")
+        st = self.state(po)
+        self.assertEqual(st["stage"], "needs_attention")
+        self.assertEqual(st["reason"], "CRISIS_WORRY")
+        self.assertEqual(self.all_orders(), [])                 # 주문 행 0 — 책 제작 시작 안 함
+        self.assertEqual(self.poller.counters["gen_calls"], 0)
+        self.assertEqual(self.poller.counters["mail_calls"], 0)
+        self.assertEqual(self.poller.counters["dispatch_calls"], 0)
+        self.assertEqual(len(self.alerts), 1)
+        al = self.alerts[0]
+        self.assertEqual(al["reason"], "CRISIS_WORRY")
+        self.assertEqual(al["wq_out"], "help")
+        self.assertIn("109", al["wq_say"])                      # 사이트 안내말 그대로
+        self.assertTrue(al["human_review_required"])            # 사람 확인 필수
+        self.assertEqual(al["human_reply_template"], CRISIS_109_TEXT)   # 사람이 직접 보낼 109 문구
+        self.assertIn("자동 발송 금지", al["human_reply_note"])
+        self.assertNotIn("customer_reply_template", al)         # 자동 문구 금지
+        dumped = json.dumps(al, ensure_ascii=False)
+        self.assertNotIn("헤어지고", dumped)                     # 고민 원문은 알림에 없음
+        self.assertNotIn("살고 싶지", dumped)
+        self.assertNotIn(po, dumped)
+
+        # (c) 프리미엄 3고민 — 두 번째 고민이 위기 고민이어도 고민마다 검사해 멈춘다
+        po2 = "2026122900000802"
+        self.set_orders([self.make_order(
+            po_id=po2, code="ss-love-19800",
+            worries=("결혼해도 될까요", "헤어지고 살고 싶지 않아요", "집을 사도 될까요"))])
+        self.poller.poll_once()
+        self.assertEqual(self.state(po2)["stage"], "needs_attention")
+        self.assertEqual(self.state(po2)["reason"], "CRISIS_WORRY")
+        self.assertEqual(self.all_orders(), [])
+        self.assertEqual(self.poller.counters["gen_calls"], 0)
+
+        # (d) 웹훅 경로(alerts.notify_operator)에도 사람이 보낼 문구가 실리고 자동 문구는 없다
+        captured = []
+        orig = ss.alerts.notify_operator
+
+        def _capture(kind, order=None, message="", extra=None):
+            captured.append({"kind": kind, "order": order, "message": message, "extra": extra})
+
+        ss.alerts.notify_operator = _capture
+        try:
+            self.now = NOW0 + timedelta(minutes=1)
+            p2 = self.make_poller(alert_fn=None)
+            self.poller.close()
+            self.poller = p2
+            po3 = "2026122900000803"
+            self.set_orders([self.make_order(po_id=po3, code="ss-work-9900",
+                                             status="이직을 생각하고 있어요",
+                                             worries=("남자친구가 나를 때려요",))])
+            r = p2.poll_once()
+            self.assertEqual(r["processed"][0]["reason"], "CRISIS_WORRY")
+            self.assertEqual(len(captured), 1)
+            msg = captured[0]["message"]
+            self.assertIn("CRISIS_WORRY", msg)
+            self.assertIn("사람 확인 필수", msg)
+            self.assertIn("자동 발송 금지", msg)
+            self.assertIn("109", msg)
+            self.assertIn(CRISIS_109_TEXT, msg)
+            self.assertNotIn("때려", msg)
+            self.assertNotIn(po3, msg)
+            ex = captured[0]["extra"]
+            self.assertEqual(ex["wq_out"], "harm")
+            self.assertTrue(ex["human_review_required"])
+            self.assertEqual(ex["human_reply_template"], CRISIS_109_TEXT)
+            self.assertIsNone(ex.get("customer_reply_template"))
+        finally:
+            ss.alerts.notify_operator = orig
+
+    def test_55_gender_only_from_gender_field_or_standalone_word(self):
+        """v5 ② `남자친구와 결혼해도 될까요` 를 `남자` 로 읽지 않는다 · 성별 없으면 멈춤 + 알림 + 안내 문구."""
+        # (a) 홀로 적힌 말에서만 성별을 읽는다 — 남자친구·여자친구 같은 낱말의 앞부분은 성별이 아니다
+        self.assertIsNone(ip._gender_from_text("남자친구와 결혼해도 될까요"))
+        self.assertIsNone(ip._gender_from_text("여자친구와 재회할 수 있을까요"))
+        self.assertIsNone(ip._gender_from_text("남자동생이 생겼어요"))
+        self.assertEqual(ip._gender_from_text("1994.05.12 양력 13:20 여자 서울"), "female")
+        self.assertEqual(ip._gender_from_text("1994.05.12 양력 13:20 남자 서울"), "male")
+        self.assertEqual(ip._gender_from_text("여, 연애 중이에요"), "female")
+        self.assertEqual(ip._gender_from_text("성별은 남"), "male")
+        self.assertEqual(ip._gender_from_text("여성"), "female")
+        self.assertEqual(ip._gender_from_text("남성"), "male")
+        # 자유 글 정리에서도 남자친구의 '남자'가 지워지지 않는다
+        self.assertIn("남자친구와 결혼해도 될까요", ip._scrub_segments("남자친구와 결혼해도 될까요"))
+
+        # (b) 메모에 성별이 없으면 gender=None · 고민은 원문 그대로(남자친구가 잘리지 않음)
+        memo = "\n".join([
+            "1) 받으실 이메일: gender.check@example.com",
+            "2) 생년월일: 1994-05-12 양력",
+            "3) 태어난 시각: 13:20",
+            "4) 태어난 곳: 서울",
+            "5) 고민: 남자친구와 결혼해도 될까요",
+            "6) 지금 상황: 연애 중이에요",
+        ])
+        f = ip.parse_customer_input({"shippingMemo": memo})
+        self.assertIsNone(f["gender"])
+        self.assertEqual(f["worries"], ["남자친구와 결혼해도 될까요"])
+
+        # (c) 주문 — 성별이 없으면 멈추고 알림 + 1:1 안내 문구(성별을 알려 주세요…)
+        po = "2026122900000811"
+        self.set_orders([self.make_order(po_id=po, code="ss-love-9900", memo=memo)])
+        res = self.poller.poll_once()
+        self.assertEqual(res["processed"][0]["outcome"], "blocked")
+        self.assertEqual(res["processed"][0]["reason"], "GENDER_MISSING")
+        self.assertEqual(self.all_orders(), [])
+        self.assertEqual(self.poller.counters["gen_calls"], 0)
+        self.assertEqual(self.poller.counters["dispatch_calls"], 0)
+        al = [a for a in self.alerts if a["reason"] == "GENDER_MISSING"][-1]
+        self.assertEqual(al["customer_reply_kind"], "gender")
+        self.assertIn("성별을 알려 주세요. 십 년마다 바뀌는 흐름을 볼 때 필요해요.", al["customer_reply_template"])
+        self.assertNotIn("남자친구", json.dumps(al, ensure_ascii=False))
+
+        # (d) 대조군 — 성별 칸(라벨)에 적으면 그대로 읽는다
+        po_ok = "2026122900000812"
+        memo_ok = "\n".join([
+            "1) 받으실 이메일: gender.opt@example.com",
+            "2) 생년월일: 1994-05-12 양력",
+            "3) 태어난 시각: 13:20",
+            "4) 성별: 여",
+            "5) 태어난 곳: 서울",
+            "6) 고민: 남자친구와 결혼해도 될까요",
+            "7) 지금 상황: 연애 중이에요",
+        ])
+        self.set_orders([self.make_order(po_id=po_ok, code="ss-love-9900", memo=memo_ok)])
+        self.poller.poll_once()
+        self.assertEqual(self.state(po_ok)["stage"], "dispatched")
+        self.assertEqual(json.loads(self.order_of(po_ok)["birth_json"])["gender"], "female")
+        self.assertEqual(json.loads(self.order_of(po_ok)["questions_json"]), ["남자친구와 결혼해도 될까요"])
+
+        # (e) 대조군 — 성별 선택 옵션도 그대로 읽는다
+        po_opt = "2026122900000813"
+        self.set_orders([self.make_order(
+            po_id=po_opt, code="ss-love-9900", gender=None,
+            worries=("남자친구와 결혼해도 될까요",), product_option="성별: 남")])
+        self.poller.poll_once()
+        self.assertEqual(self.state(po_opt)["stage"], "dispatched")
+        self.assertEqual(json.loads(self.order_of(po_opt)["birth_json"])["gender"], "male")
+
+    def test_56_labeled_worry_preserves_date_and_time_verbatim(self):
+        """v5 ③ 이름표(`고민:`/`고민1:`)가 붙은 고민은 날짜·시각을 지우지 않고 원문 그대로 (자유 글만 제거)."""
+        base_lines = [
+            "1) 받으실 이메일: keep.label@example.com",
+            "2) 생년월일: 1994-05-12 양력",
+            "3) 태어난 시각: 14:05",
+            "4) 성별: 여",
+            "5) 태어난 곳: 서울",
+        ]
+        memo_date = "\n".join(base_lines + ["6) 고민: 2027년 3월 1일에 결혼해도 될까요",
+                                             "7) 지금 상황: 연애 중이에요"])
+        f = ip.parse_customer_input({"shippingMemo": memo_date})
+        self.assertEqual(f["worries"], ["2027년 3월 1일에 결혼해도 될까요"])
+
+        memo_time = "\n".join(base_lines + ["6) 고민: 매일 밤 11시에 연락하는 사람 마음이",
+                                             "7) 지금 상황: 연애 중이에요"]).replace("keep.label@", "keep.time@")
+        f2 = ip.parse_customer_input({"shippingMemo": memo_time})
+        self.assertEqual(f2["worries"], ["매일 밤 11시에 연락하는 사람 마음이"])
+
+        # (c) 프리미엄 고민1/2/3 번호 라벨도 날짜·시각 보존
+        memo_prem = "\n".join([
+            "받으실 이메일: keep.prem@example.com", "생년월일: 1994-05-12 양력", "태어난 시각: 14:05",
+            "성별: 여", "태어난 곳: 서울", "주제: 재물·돈길", "지금 상황: 사업·가게를 해요",
+            "고민1: 2027년 3월 1일에 가게를 열어도 될까요",
+            "고민2: 매일 밤 11시에 연락하는 거래처와 일해도 될까요",
+            "고민3: 내년 대출 갚는 시기",
+        ])
+        f3 = ip.parse_customer_input({"shippingMemo": memo_prem, "sellerProductCode": "ss-19800"})
+        self.assertEqual(f3["worries"], [
+            "2027년 3월 1일에 가게를 열어도 될까요",
+            "매일 밤 11시에 연락하는 거래처와 일해도 될까요",
+            "내년 대출 갚는 시기",
+        ])
+
+        # (d) 대조군 — 이름표 없는 자유 글에서는 날짜·시각을 걷어낸다
+        free = "\n".join([
+            "받으실 이메일: keep.free@example.com",
+            "생년월일: 1994-05-12 양력",
+            "태어난 시각: 14:05",
+            "성별: 여",
+            "태어난 곳: 서울",
+            "지금 상황: 연애 중이에요",
+            "2027년 3월 1일에 결혼해도 될까요",
+        ])
+        f4 = ip.parse_customer_input({"shippingMemo": free})
+        self.assertEqual(f4["worries"], ["결혼해도 될까요"])
+
+        # (e) 주문 전 구간 — 이름표 고민의 날짜·시각이 그대로 질문에 들어간다
+        po1 = "2026122900000831"
+        po2 = "2026122900000832"
+        self.set_orders([
+            self.make_order(po_id=po1, code="ss-love-9900", memo=memo_date),
+            self.make_order(po_id=po2, code="ss-love-9900", memo=memo_time),
+        ])
+        res = self.poller.poll_once()
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        self.assertEqual(out[po1]["outcome"], "success", out[po1])
+        self.assertEqual(out[po2]["outcome"], "success", out[po2])
+        self.assertEqual(json.loads(self.order_of(po1)["questions_json"]), ["2027년 3월 1일에 결혼해도 될까요"])
+        self.assertEqual(json.loads(self.order_of(po2)["questions_json"]), ["매일 밤 11시에 연락하는 사람 마음이"])
+
+    def test_57_premium_comma_three_worries_split(self):
+        """v5 ④ 프리미엄(19,800원) — 물음표 없이 쉼표로 정확히 세 덩이면 세 고민으로 나눈다."""
+        memo = "\n".join([
+            "1) 받으실 이메일: comma.three@example.com",
+            "2) 생년월일: 1994-05-12 양력",
+            "3) 태어난 시각: 14:05",
+            "4) 성별: 여",
+            "5) 태어난 곳: 서울",
+            "6) 고민: 내년 가게 매출, 대출 갚는 시기, 동업",
+            "7) 지금 상황: 사업·가게를 해요",
+        ])
+        # (a) 프리미엄 — 라벨 있는 고민 한 줄이 쉼표 세 덩이 → 3개로 분리
+        f = ip.parse_customer_input({"shippingMemo": memo, "sellerProductCode": "ss-19800"})
+        self.assertEqual(f["worries"], ["내년 가게 매출", "대출 갚는 시기", "동업"])
+        # (b) 프리미엄이 아니면(코드 없음)은 나누지 않는다 (대조군)
+        f0 = ip.parse_customer_input({"shippingMemo": memo})
+        self.assertEqual(f0["worries"], ["내년 가게 매출, 대출 갚는 시기, 동업"])
+        # (c) 정확히 세 덩이가 아니면(4덩이) 나누지 않는다
+        memo4 = memo.replace("동업", "동업, 직원 채용").replace("comma.three@", "comma.four@")
+        f4 = ip.parse_customer_input({"shippingMemo": memo4, "sellerProductCode": "ss-19800"})
+        self.assertEqual(len(f4["worries"]), 1)
+
+        # (d) 주문 전 구간 — ss-19800(주제 옵션 재물·돈길) → 3고민 그대로, 기본 고민 채움 0
+        po = "2026122900000821"
+        self.set_orders([self.make_order(
+            po_id=po, code="ss-19800", worries=("내년 가게 매출, 대출 갚는 시기, 동업",),
+            status="사업·가게를 해요", gal_label="",
+            product_option="주제: 재물·돈길 / 지금 상황: 사업·가게를 해요")])
+        res = self.poller.poll_once()
+        self.assertEqual(res["processed"][0]["outcome"], "success", res["processed"][0])
+        self.assertEqual(self.state(po)["stage"], "dispatched")
+        self.assertEqual(json.loads(self.order_of(po)["questions_json"]),
+                         ["내년 가게 매출", "대출 갚는 시기", "동업"])
+
+        # (e) validate 방어 — 파서를 거치지 않고 한 덩이로 들어와도 프리미엄이면 나눈다
+        fake = {"gender": "female", "city": "서울", "status": "사업·가게를 해요",
+                "worries": ["내년 가게 매출, 대출 갚는 시기, 동업"],
+                "option_topic": None, "topic_in_memo": None}
+        out = ss.validate_customer_input(fake, "topic_19800", "wealth")
+        self.assertEqual(out["worries"], ["내년 가게 매출", "대출 갚는 시기", "동업"])
 
 
 if __name__ == "__main__":

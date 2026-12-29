@@ -1,9 +1,22 @@
 # -*- coding: utf-8 -*-
-"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v4.
+"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v5.
 
-AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v4.
-격리 폴더(`work/paljagyeol/smartstore-poller-v4/`)에서 검증한다 — 실제 네이버 API 0 ·
+AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v5.
+격리 폴더(`work/paljagyeol/smartstore-poller-v5/`)에서 검증한다 — 실제 네이버 API 0 ·
 실제 메일 0 · 라이브 서버 수정 0.
+
+v4 → v5 바뀐 점 (클로드 `1587353302314778867` · 뮤즈 `1587355080171069493` v4 검수 — 오픈 전 필수 4건)
+  1) **[P0] 위기·안전 고민 차단** — 고민마다 사이트 `WQ.read` 와 같은 검사(wq_rules.py = 라이브 index.html
+     `<script id="wqjs">` 이식)를 돌린다. `out`(help·harm·loss·life·sex·health·bet·invest·divorce·law·
+     two·lost·mind)이면 책 생성·메일·발송을 즉시 멈추고 알림(사람 확인 필수, `CRISIS_WORRY`).
+     자동 문구(`customer_reply_template`)는 붙이지 않는다 — 사람이 직접 보낼 109 안내 문구를
+     `human_reply_template` 로 알림에만 붙인다.
+  2) **성별 오인 방지** — `남자친구와 결혼해도 될까요` 를 `남자` 로 읽지 않는다(input_parser).
+     성별이 없으면 멈춤 + 알림 + 안내 문구(`GENDER_MISSING` → 「성별을 알려 주세요. 십 년마다 바뀌는
+     흐름을 볼 때 필요해요.」).
+  3) **이름표 있는 고민의 날짜·시각 보존** — `고민:`/`고민1:` 등 이름표가 붙은 고민은 원문 그대로(input_parser).
+  4) **프리미엄 쉼표 세 덩이 고민 분리** — 물음표 없이 쉼표로 정확히 3덩이면 3개로(input_parser +
+     validate 방어).
 
 v3 → v4 바뀐 점 (클로드 `1587342254018666498`·`1587344906421018719`·`1587347650649399484` ·
 뮤즈 `1587344793011232902`·`1587347267294334997` v3 검수 반영)
@@ -103,6 +116,7 @@ _bootstrap_checkout_path()
 
 from checkout import alerts, config, db as checkout_db, delivery, latpeed, mailer as checkout_mailer, pdfgen  # noqa: E402
 import input_parser  # noqa: E402  (같은 폴더의 고객 입력 파서 어댑터)
+import wq_rules  # noqa: E402  (v5 · 라이브 사이트 WQ.read 이식 — 고민 안전 검사)
 
 KST = timezone(timedelta(hours=9))
 UTC = timezone.utc
@@ -168,6 +182,8 @@ CUSTOMER_REPLY_BODIES = {
     "city": "태어난 도시를 찾지 못했어요. 가까운 큰 도시 이름을 알려 주세요.",
     "birth_date": "적어 주신 생년월일이 달력에 없는 날이에요. 양력인지 음력인지와 함께 다시 알려 주세요.",
     "order_multiple": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
+    # v5 ② — 성별이 없을 때(클로드 확정 문구 그대로)
+    "gender": "성별을 알려 주세요. 십 년마다 바뀌는 흐름을 볼 때 필요해요.",
 }
 CUSTOMER_REPLY_MAP = {
     # 이메일 없음/오타/서로 다름
@@ -184,7 +200,40 @@ CUSTOMER_REPLY_MAP = {
     "BIRTH_OUT_OF_RANGE": "birth_date",
     # 두 개 이상 주문(수량 ≥ 2 · 한 주문에 상품 2개)
     "QUANTITY_NOT_ONE": "order_multiple", "MULTI_PRODUCT_ORDER": "order_multiple",
+    # v5 ② 성별 없음
+    "GENDER_MISSING": "gender",
 }
+
+# ---------------------------------------------------------------------------
+# v5 ① [P0] 위기·안전 고민 차단 — 사이트 WQ.read 와 같은 검사 (wq_rules.py)
+#   · 고민마다 wq_rules.read(worry) → type=="out" 이고 out != "short" 이면 멈춤(사람 확인 필수).
+#   · 자동 문구(customer_reply_template)는 붙이지 않는다. 사람이 보고 직접 보낼 109 안내 문구를
+#     알림에만 붙인다(human_reply_template · human_review_required=True).
+# ---------------------------------------------------------------------------
+CRISIS_WORRY_REASON = "CRISIS_WORRY"
+CRISIS_HUMAN_REPLY_TEXT = (
+    "적어 주신 글을 읽고 마음이 쓰였어요. 지금 많이 힘드시다면 풀이보다 먼저 이야기를 나눌 사람이 있으면 좋겠어요. "
+    "자살예방 상담전화 109는 언제든 전화하실 수 있어요. 주문은 원하시는 대로 할게요. 취소하시면 전액 돌려드려요."
+)
+CRISIS_HUMAN_REPLY_NOTE = (
+    "사람이 직접 확인한 뒤 1:1로 보내 주세요(자동 발송 금지). 힘든 마음·폭력·유산·질병처럼 사주로 답하면 안 되는 "
+    "고민이라 책을 만들지 않고 멈췄어요. 손님의 고민 원문은 알림에 싣지 않았어요."
+)
+
+
+def crisis_worry_for(worries):
+    """v5 ① 고민마다 사이트 WQ.read 검사 → 첫 번째 out 요약 | None.
+
+    사이트는 WQ.read 의 out 이 비면 결제 전에 막는다. 스마트스토어는 이 문을 거치지 않으므로
+    여기서 같은 검사를 돌린다. 'short'(너무 짧은 글)는 사이트 입력 칸 안내일 뿐 차단이 아니므로 뺀다.
+    반환: {"index", "out", "say", "tip"} — 손님 고민 원문은 담지 않는다(알림·로그 개인정보 0).
+    """
+    for i, w in enumerate(worries or []):
+        r = wq_rules.read(w)
+        out_cat = r.get("out") or ""
+        if r.get("type") == "out" and out_cat and out_cat != "short":
+            return {"index": i, "out": out_cat, "say": r.get("say") or "", "tip": r.get("tip") or ""}
+    return None
 
 
 def customer_reply_for(code: str):
@@ -765,8 +814,9 @@ def resolve_status_label(topic: str, raw):
 def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
     """상품별 필수 항목·갈래 검증(읽기와 분리 — input_parser 는 값만 돌려준다).
 
-    v3: 이름은 선택(웹 초안과 같음) · 도시가 없으면 '서울'(웹 초안과 같은 기본값) ·
-        상황은 옵션/라벨/별칭으로 확인 · 고민이 비면 WORRY_MISSING 으로 멈춘다.
+    v5: 고민마다 사이트 WQ.read 검사(위기·안전 고민 → CRISIS_WORRY · 사람 확인 필수)를
+        가장 먼저 돌리고, 성별이 없으면 GENDER_MISSING(안내 문구 포함), 프리미엄 쉼표 세 덩이는
+        방어적으로 한 번 더 나눈다. 이름은 선택 · 도시가 없으면 '서울' · 고민이 모자라면 대표 고민으로 채움.
     """
     if product_id == "newyear_990":
         out = dict(f)
@@ -774,6 +824,15 @@ def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
                     "worries": [], "topic_in_memo": None, "option_topic": None})
         return out
     out = dict(f)
+    # v5 ① [P0] — 손님이 적은 고민마다 사이트 WQ.read 와 같은 검사. out 이면 책을 만들지 않고 멈춤.
+    #   (자동으로 채우는 기본 고민은 손님 글이 아니므로 검사하지 않는다 — 검사 뒤에 채운다)
+    crisis = crisis_worry_for(out.get("worries"))
+    if crisis:
+        exc = MemoError(CRISIS_WORRY_REASON, f"wq_out={crisis['out']}")
+        exc.wq_out = crisis["out"]
+        exc.wq_say = crisis["say"]
+        exc.wq_tip = crisis["tip"]
+        raise exc
     if out.get("city") is None:
         out["city"] = "서울"
     if not out.get("gender"):
@@ -786,6 +845,12 @@ def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
         raise MemoError("TOPIC_MISMATCH", f"option={out.get('option_topic')} code={topic}")
     if out.get("topic_in_memo") and out["topic_in_memo"] != topic:
         raise MemoError("TOPIC_MISMATCH", f"memo={out.get('topic_in_memo')} code={topic}")
+    # v5 ④ — 프리미엄(19,800원)은 물음표 없이 쉼표로 정확히 세 덩이인 고민을 한 번 더 나눈다(방어)
+    if product_id == "topic_19800":
+        split = []
+        for w in out.get("worries") or []:
+            split.extend(input_parser._split_worry_parts(w, premium3=True))
+        out["worries"] = split
     # v4 — 고민이 비지거나 3개보다 적어도 멈추지 않고 그 주제의 대표 기본 고민으로 채워 진행
     out["worries"] = fill_default_worries(topic, product_id, out.get("worries"))
     return out
@@ -1059,10 +1124,12 @@ class SmartstorePoller:
         except Exception:
             pass
 
-    def _alert(self, po_id, code: str, note: str = "", *, product_id=None, amount=None):
+    def _alert(self, po_id, code: str, note: str = "", *, product_id=None, amount=None, extra=None):
         """멈춘 주문 알림 — 발견한 그 자리(같은 폴링 사이클)에서 즉시 발동한다.
 
         v4: 멈춘 사유에 1:1 손님 안내 문구(customer_reply_template)를 함께 붙인다.
+        v5: 위기·안전 고민(CRISIS_WORRY)은 자동 문구를 붙이지 않고, 사람이 직접 보낼 109 안내
+            문구(human_reply_template)와 사람 확인 필수 표시를 알림에만 붙인다.
         """
         payload = {
             "product_order_id_masked": mask_order_id(po_id),
@@ -1072,6 +1139,13 @@ class SmartstorePoller:
             "product_id": product_id,
             "amount": amount,
         }
+        if extra:
+            payload.update(extra)
+        if str(code) == CRISIS_WORRY_REASON:
+            # 사람 확인 필수 — 자동 문구(customer_reply_template) 없음
+            payload["human_review_required"] = True
+            payload["human_reply_template"] = CRISIS_HUMAN_REPLY_TEXT
+            payload["human_reply_note"] = CRISIS_HUMAN_REPLY_NOTE
         reply = customer_reply_for(code)
         if reply:
             payload["customer_reply_kind"] = reply["kind"]
@@ -1091,6 +1165,12 @@ class SmartstorePoller:
             msg = f"[{payload['reason']}] 주문 {payload['product_order_id_masked']}"
             if payload.get("note"):
                 msg += f" · {payload['note']}"
+            if payload.get("human_review_required"):
+                msg += " · 사람 확인 필수(자동 발송 금지)"
+            if payload.get("wq_say"):
+                msg += f"\n↪ 사이트 안내말: {payload['wq_say']}"
+            if payload.get("human_reply_template"):
+                msg += f"\n↪ 사람이 직접 보낼 문구(자동 발송 금지): {payload['human_reply_template']}"
             if payload.get("customer_reply_template"):
                 msg += f"\n↪ 1:1 손님 안내: {payload['customer_reply_template']}"
             alerts.notify_operator(
@@ -1098,7 +1178,11 @@ class SmartstorePoller:
                 {"productId": payload.get("product_id"), "amount": payload.get("amount"),
                  "customer_reply_kind": payload.get("customer_reply_kind"),
                  "customer_reply_template": payload.get("customer_reply_template"),
-                 "customer_reply_privacy_note": payload.get("customer_reply_privacy_note")},
+                 "customer_reply_privacy_note": payload.get("customer_reply_privacy_note"),
+                 "wq_out": payload.get("wq_out"), "wq_say": payload.get("wq_say"),
+                 "human_review_required": payload.get("human_review_required"),
+                 "human_reply_template": payload.get("human_reply_template"),
+                 "human_reply_note": payload.get("human_reply_note")},
             )
         except Exception:
             self._log("alert_failed", reason=payload.get("reason"))
@@ -1343,13 +1427,14 @@ class SmartstorePoller:
             return {"product_order_id": po_id, "outcome": st, "reason": row.get("reason")}
         return {"product_order_id": po_id, "outcome": "loop_guard"}
 
-    def _fail(self, po_id: str, code: str, note: str = "", *, product_id=None, amount=None) -> dict:
+    def _fail(self, po_id: str, code: str, note: str = "", *, product_id=None, amount=None,
+              extra=None) -> dict:
         self.counters["needs_attention"] += 1
         safe_note = scrub_text(note, 120)
         self.store.update(po_id, stage="needs_attention", reason=code)
         self.store.add_event(po_id, "needs_attention", {"reason": code, "note": safe_note})
         self._log("needs_attention", po=mask_order_id(po_id), reason=code, note=safe_note)
-        self._alert(po_id, code, safe_note, product_id=product_id, amount=amount)
+        self._alert(po_id, code, safe_note, product_id=product_id, amount=amount, extra=extra)
         return {"product_order_id": po_id, "outcome": "blocked", "reason": code, "note": safe_note}
 
     # ---- 1단계: 필터·상품매핑·고객 입력 파싱·검증 --------------------------
@@ -1436,7 +1521,12 @@ class SmartstorePoller:
         try:
             f = validate_customer_input(f, product_id, topic)
         except MemoError as e:
-            return self._fail(po_id, e.code, e.note, product_id=product_id, amount=expected_price)
+            extra = None
+            if getattr(e, "wq_out", None):   # v5 ① 위기·안전 고민 — 알림에만 분류·안내말 싣는다(고민 원문 0)
+                extra = {"wq_out": e.wq_out, "wq_say": getattr(e, "wq_say", ""),
+                         "wq_tip": getattr(e, "wq_tip", "")}
+            return self._fail(po_id, e.code, e.note, product_id=product_id, amount=expected_price,
+                              extra=extra)
 
         # v4 — parse_draft_input 에는 손님 원문(예: '솔로')이 아니라 이미 매핑한 정규 상태 문구
         #      ('지금은 혼자예요')를 넘긴다(라이브 서버 검증이 옛 별칭을 모르기 때문).
@@ -1721,7 +1811,7 @@ def is_new_payed_event(ev: dict) -> bool:
 def main(argv=None):
     import argparse
 
-    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v4")
+    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v5")
     ap.add_argument("--db", default=os.environ.get("SMARTSTORE_CHECKOUT_DB") or str(config.DATA_DIR / "checkout.db"))
     ap.add_argument("--pdf-dir", default=os.environ.get("SMARTSTORE_PDF_DIR") or None)
     ap.add_argument("--interval", type=float, default=float(os.environ.get("SMARTSTORE_POLL_INTERVAL_S", "60")))

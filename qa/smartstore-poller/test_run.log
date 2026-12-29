@@ -72,17 +72,23 @@ v4 ⑦ 멈춤 알림에 1:1 손님 안내 문구 템플릿(customer_reply_templa
 test_53_poller_runs_on_live_server_copy_and_passes_canonical_status (__main__.ReviewV4AddedTests.test_53_poller_runs_on_live_server_copy_and_passes_canonical_status)
 v4 ① 시험은 라이브 서버(2026-12-29) 코드 사본으로 돌고, parse_draft_input 에 정규 상태 문구를 넘긴다. ... ok
 test_54_crisis_worry_blocks_book_and_alerts_human_only (__main__.ReviewV5AddedTests.test_54_crisis_worry_blocks_book_and_alerts_human_only)
-v5 ① [P0] 고민마다 사이트 WQ.read 검사 — out 이면 책 제작·발송 0 + 알림(사람 확인 필수, 자동 문구 없음). ... ok
+v6 ① [P0] 고민마다 3범주(help·harm·loss) 검사 — 걸리면 책 제작·발송 0 + 알림(사람 확인 필수, 자동 문구 없음). ... ok
 test_55_gender_only_from_gender_field_or_standalone_word (__main__.ReviewV5AddedTests.test_55_gender_only_from_gender_field_or_standalone_word)
 v5 ② `남자친구와 결혼해도 될까요` 를 `남자` 로 읽지 않는다 · 성별 없으면 멈춤 + 알림 + 안내 문구. ... ok
 test_56_labeled_worry_preserves_date_and_time_verbatim (__main__.ReviewV5AddedTests.test_56_labeled_worry_preserves_date_and_time_verbatim)
 v5 ③ 이름표(`고민:`/`고민1:`)가 붙은 고민은 날짜·시각을 지우지 않고 원문 그대로 (자유 글만 제거). ... ok
 test_57_premium_comma_three_worries_split (__main__.ReviewV5AddedTests.test_57_premium_comma_three_worries_split)
 v5 ④ 프리미엄(19,800원) — 물음표 없이 쉼표로 정확히 세 덩이면 세 고민으로 나눈다. ... ok
+test_58_crisis_scope_narrowed_to_three_categories_warm_answers_pass (__main__.ReviewV6AddedTests.test_58_crisis_scope_narrowed_to_three_categories_warm_answers_pass)
+v6 ① 멈추는 범위를 13개 → 3범주(help·harm·loss)만으로 축소 — 책 파일(653d60d8)에 따뜻한 답이 있는 문장은 통과. ... ok
+test_59_wq_stop_extra_block_and_pass_boundaries (__main__.ReviewV6AddedTests.test_59_wq_stop_extra_block_and_pass_boundaries)
+v6 ① wq_stop_extra.stop_kind 통합 — 놓치던 5문장 차단 + 오차단 5문장 통과 경계. ... ok
+test_60_crisis_human_reply_split_by_three_categories (__main__.ReviewV6AddedTests.test_60_crisis_human_reply_split_by_three_categories)
+v6 ① 멈췄을 때 사람 검토용 안내문 3범주별 분리 — help 109 / harm 112·1366·117·1350 / loss 위로+고민 바꾸기. ... ok
 test_01_official_bcrypt_signature_vector (__main__.TokenSignatureTests.test_01_official_bcrypt_signature_vector) ... ok
 test_02_token_cache_refresh_and_401_reissue (__main__.TokenSignatureTests.test_02_token_cache_refresh_and_401_reissue) ... ok
 
 ----------------------------------------------------------------------
-Ran 57 tests in 5.104s
+Ran 60 tests in 5.481s
 
 OK

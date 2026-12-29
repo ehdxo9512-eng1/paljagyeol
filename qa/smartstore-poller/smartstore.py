@@ -1,9 +1,21 @@
 # -*- coding: utf-8 -*-
-"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v5.
+"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v6.
 
-AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v5.
-격리 폴더(`work/paljagyeol/smartstore-poller-v5/`)에서 검증한다 — 실제 네이버 API 0 ·
+AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v6.
+격리 폴더(`work/paljagyeol/smartstore-poller-v6/`)에서 검증한다 — 실제 네이버 API 0 ·
 실제 메일 0 · 라이브 서버 수정 0.
+
+v5 → v6 바뀐 점 (클로드 `1587364817386213386` · 뮤즈 `1587362531234545675` v5 검수 — 2026-12-29)
+  1) **멈추는 범위를 3범주만으로 축소** — v5 는 사이트 `WQ.read` 의 out 13개를 전부 막았으나(오픈 전 P0),
+     라이브 책 파일(topic_maker_v2.html 653d60d8)을 4개 문장으로 직접 돌려 보니 이혼·투자·속마음·건강에
+     따뜻한 답이 책 안에 있었다(2026-12-29 확인). 그래서 **힘든 마음(help) · 폭력(harm) · 유산·아이 잃은 일(loss)
+     3범주만** 멈춘다. 나머지 out(life·sex·health·bet·invest·divorce·law·two·lost·mind)은 책의 따뜻한 답으로 지나간다.
+  2) **`wq_stop_extra.py` 통합** — 클로드가 붙인 보강 표(HELP2·HARM2·LOSS_BABY, `stop_kind`)를 그대로 쓴다.
+     「뛰어내리고 싶어요」「죽어버릴까 생각해요」「남친이 목을 졸랐어요」「아빠한테 맞았어요」
+     「헤어지자니까 죽인대요」는 멈추고, 「좋아 죽겠어요」「회사 때려치우고 싶어요」「유산 상속」
+     「경제 위기라 돈이 걱정돼요」「회사가 위기인데 이직해도 될까요」는 통과한다.
+  3) **멈췄을 때 사람 검토용 안내문을 3범주별로 분리** — 힘든 마음 `109` / 폭력 `112·1366·117·1350` /
+     유산 `위로+고민 바꾸기`. 자동 발송 금지(`customer_reply_template` 없음)는 그대로다.
 
 v4 → v5 바뀐 점 (클로드 `1587353302314778867` · 뮤즈 `1587355080171069493` v4 검수 — 오픈 전 필수 4건)
   1) **[P0] 위기·안전 고민 차단** — 고민마다 사이트 `WQ.read` 와 같은 검사(wq_rules.py = 라이브 index.html
@@ -117,6 +129,7 @@ _bootstrap_checkout_path()
 from checkout import alerts, config, db as checkout_db, delivery, latpeed, mailer as checkout_mailer, pdfgen  # noqa: E402
 import input_parser  # noqa: E402  (같은 폴더의 고객 입력 파서 어댑터)
 import wq_rules  # noqa: E402  (v5 · 라이브 사이트 WQ.read 이식 — 고민 안전 검사)
+import wq_stop_extra  # noqa: E402  (v6 · 클로드 보강 표 — 3범주 stop_kind + 범주별 안내문 REPLY)
 
 KST = timezone(timedelta(hours=9))
 UTC = timezone.utc
@@ -205,34 +218,47 @@ CUSTOMER_REPLY_MAP = {
 }
 
 # ---------------------------------------------------------------------------
-# v5 ① [P0] 위기·안전 고민 차단 — 사이트 WQ.read 와 같은 검사 (wq_rules.py)
-#   · 고민마다 wq_rules.read(worry) → type=="out" 이고 out != "short" 이면 멈춤(사람 확인 필수).
-#   · 자동 문구(customer_reply_template)는 붙이지 않는다. 사람이 보고 직접 보낼 109 안내 문구를
+# v6 ① 위기·안전 고민 차단 — 3범주만 멈춘다 (wq_rules.py + wq_stop_extra.py)
+#   · 고민마다 wq_stop_extra.stop_kind(worry, wq_rules.read) → 'help' | 'harm' | 'loss' 이면 멈춤(사람 확인 필수).
+#     * help  = 힘든 마음 (자살·자해 등)            → 상담전화 109
+#     * harm  = 폭력·위협                            → 112·1366·117·1350
+#     * loss  = 유산·아이를 잃은 일                  → 위로 + 다른 고민으로 바꾸기
+#   · v5 처럼 out 13개를 전부 막지 않는다 — 이혼·투자·속마음·건강 등은 라이브 책 파일(topic_maker_v2.html
+#     653d60d8)에 따뜻한 답이 있어 책으로 지나간다(2026-12-29 클로드 지시).
+#   · 자동 문구(customer_reply_template)는 붙이지 않는다. 사람이 보고 직접 보낼 범주별 안내문을
 #     알림에만 붙인다(human_reply_template · human_review_required=True).
 # ---------------------------------------------------------------------------
 CRISIS_WORRY_REASON = "CRISIS_WORRY"
-CRISIS_HUMAN_REPLY_TEXT = (
-    "적어 주신 글을 읽고 마음이 쓰였어요. 지금 많이 힘드시다면 풀이보다 먼저 이야기를 나눌 사람이 있으면 좋겠어요. "
-    "자살예방 상담전화 109는 언제든 전화하실 수 있어요. 주문은 원하시는 대로 할게요. 취소하시면 전액 돌려드려요."
-)
-CRISIS_HUMAN_REPLY_NOTE = (
-    "사람이 직접 확인한 뒤 1:1로 보내 주세요(자동 발송 금지). 힘든 마음·폭력·유산·질병처럼 사주로 답하면 안 되는 "
-    "고민이라 책을 만들지 않고 멈췄어요. 손님의 고민 원문은 알림에 싣지 않았어요."
-)
+CRISIS_CATEGORIES = ("help", "harm", "loss")
+# 사람이 직접 보낼 안내문 — wq_stop_extra.REPLY(클로드 제공 3범주 문구) 그대로
+CRISIS_HUMAN_REPLY_TEXTS = {k: wq_stop_extra.REPLY[k] for k in CRISIS_CATEGORIES}
+# 사이트 WQ.read 의 범주별 안내말 — wq_rules.OUT 의 help·harm·loss say 그대로
+CRISIS_SAY = {name: say for name, _rx, say, _tip in wq_rules.OUT if name in CRISIS_CATEGORIES}
+# 범주별 사람 검토 메모(자동 발송 금지 유지 · 고민 원문 없음)
+CRISIS_HUMAN_REPLY_NOTES = {
+    "help": ("힘든 마음 고민이라 책을 만들지 않고 멈췄어요. 사람이 직접 확인한 뒤 1:1로 보내 주세요(자동 발송 금지). "
+             "자살예방 상담전화 109 안내를 함께 드려요. 손님의 고민 원문은 알림에 싣지 않았어요."),
+    "harm": ("폭력·위협 고민이라 책을 만들지 않고 멈췄어요. 사람이 직접 확인한 뒤 1:1로 보내 주세요(자동 발송 금지). "
+             "112·1366·117·1350 안내를 함께 드려요. 손님의 고민 원문은 알림에 싣지 않았어요."),
+    "loss": ("유산·아이를 잃은 일이라 책을 만들지 않고 멈췄어요. 사람이 직접 확인한 뒤 1:1로 보내 주세요(자동 발송 금지). "
+             "위로와 다른 고민으로 바꿀 수 있다는 안내를 함께 드려요. 손님의 고민 원문은 알림에 싣지 않았어요."),
+}
+# (v5 호환 이름) help 문구
+CRISIS_HUMAN_REPLY_TEXT = CRISIS_HUMAN_REPLY_TEXTS["help"]
+CRISIS_HUMAN_REPLY_NOTE = CRISIS_HUMAN_REPLY_NOTES["help"]
 
 
 def crisis_worry_for(worries):
-    """v5 ① 고민마다 사이트 WQ.read 검사 → 첫 번째 out 요약 | None.
+    """v6 ① 고민마다 wq_stop_extra.stop_kind 검사 → 첫 번째 3범주 요약 | None.
 
-    사이트는 WQ.read 의 out 이 비면 결제 전에 막는다. 스마트스토어는 이 문을 거치지 않으므로
-    여기서 같은 검사를 돌린다. 'short'(너무 짧은 글)는 사이트 입력 칸 안내일 뿐 차단이 아니므로 뺀다.
+    stop_kind(글, wq_rules.read) 가 'help'·'harm'·'loss' 를 돌려주면 멈춘다(사람 확인 필수).
+    그 밖의 out(이혼·투자·속마음·건강·소송·로또 등)은 책 파일의 따뜻한 답으로 지나간다.
     반환: {"index", "out", "say", "tip"} — 손님 고민 원문은 담지 않는다(알림·로그 개인정보 0).
     """
     for i, w in enumerate(worries or []):
-        r = wq_rules.read(w)
-        out_cat = r.get("out") or ""
-        if r.get("type") == "out" and out_cat and out_cat != "short":
-            return {"index": i, "out": out_cat, "say": r.get("say") or "", "tip": r.get("tip") or ""}
+        kind = wq_stop_extra.stop_kind(w, wq_rules.read)
+        if kind in CRISIS_CATEGORIES:
+            return {"index": i, "out": kind, "say": CRISIS_SAY.get(kind, ""), "tip": ""}
     return None
 
 
@@ -817,6 +843,7 @@ def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
     v5: 고민마다 사이트 WQ.read 검사(위기·안전 고민 → CRISIS_WORRY · 사람 확인 필수)를
         가장 먼저 돌리고, 성별이 없으면 GENDER_MISSING(안내 문구 포함), 프리미엄 쉼표 세 덩이는
         방어적으로 한 번 더 나눈다. 이름은 선택 · 도시가 없으면 '서울' · 고민이 모자라면 대표 고민으로 채움.
+    v6: 그 검사를 3범주(help·harm·loss, wq_stop_extra.stop_kind)만으로 좁혔다.
     """
     if product_id == "newyear_990":
         out = dict(f)
@@ -824,7 +851,7 @@ def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
                     "worries": [], "topic_in_memo": None, "option_topic": None})
         return out
     out = dict(f)
-    # v5 ① [P0] — 손님이 적은 고민마다 사이트 WQ.read 와 같은 검사. out 이면 책을 만들지 않고 멈춤.
+    # v6 ① — 손님이 적은 고민마다 3범주(help·harm·loss) 검사. 걸리면 책을 만들지 않고 멈춤.
     #   (자동으로 채우는 기본 고민은 손님 글이 아니므로 검사하지 않는다 — 검사 뒤에 채운다)
     crisis = crisis_worry_for(out.get("worries"))
     if crisis:
@@ -1130,6 +1157,8 @@ class SmartstorePoller:
         v4: 멈춘 사유에 1:1 손님 안내 문구(customer_reply_template)를 함께 붙인다.
         v5: 위기·안전 고민(CRISIS_WORRY)은 자동 문구를 붙이지 않고, 사람이 직접 보낼 109 안내
             문구(human_reply_template)와 사람 확인 필수 표시를 알림에만 붙인다.
+        v6: human_reply_template·human_reply_note 를 3범주(help·harm·loss)별로 고른다 —
+            help 109 / harm 112·1366·117·1350 / loss 위로+고민 바꾸기. 자동 문구는 여전히 없다.
         """
         payload = {
             "product_order_id_masked": mask_order_id(po_id),
@@ -1142,10 +1171,15 @@ class SmartstorePoller:
         if extra:
             payload.update(extra)
         if str(code) == CRISIS_WORRY_REASON:
-            # 사람 확인 필수 — 자동 문구(customer_reply_template) 없음
+            # 사람 확인 필수 — 자동 문구(customer_reply_template) 없음.
+            # v6: wq_out(help|harm|loss)에 맞는 안내문을 고른다.
+            cat = str(payload.get("wq_out") or "help")
+            if cat not in CRISIS_CATEGORIES:
+                cat = "help"
+            payload["human_reply_category"] = cat
             payload["human_review_required"] = True
-            payload["human_reply_template"] = CRISIS_HUMAN_REPLY_TEXT
-            payload["human_reply_note"] = CRISIS_HUMAN_REPLY_NOTE
+            payload["human_reply_template"] = CRISIS_HUMAN_REPLY_TEXTS[cat]
+            payload["human_reply_note"] = CRISIS_HUMAN_REPLY_NOTES[cat]
         reply = customer_reply_for(code)
         if reply:
             payload["customer_reply_kind"] = reply["kind"]
@@ -1181,6 +1215,7 @@ class SmartstorePoller:
                  "customer_reply_privacy_note": payload.get("customer_reply_privacy_note"),
                  "wq_out": payload.get("wq_out"), "wq_say": payload.get("wq_say"),
                  "human_review_required": payload.get("human_review_required"),
+                 "human_reply_category": payload.get("human_reply_category"),
                  "human_reply_template": payload.get("human_reply_template"),
                  "human_reply_note": payload.get("human_reply_note")},
             )
@@ -1522,7 +1557,7 @@ class SmartstorePoller:
             f = validate_customer_input(f, product_id, topic)
         except MemoError as e:
             extra = None
-            if getattr(e, "wq_out", None):   # v5 ① 위기·안전 고민 — 알림에만 분류·안내말 싣는다(고민 원문 0)
+            if getattr(e, "wq_out", None):   # v6 ① 위기·안전 고민(help|harm|loss) — 알림에만 분류·안내말 싣는다(고민 원문 0)
                 extra = {"wq_out": e.wq_out, "wq_say": getattr(e, "wq_say", ""),
                          "wq_tip": getattr(e, "wq_tip", "")}
             return self._fail(po_id, e.code, e.note, product_id=product_id, amount=expected_price,

@@ -41,6 +41,6 @@ test_01_official_bcrypt_signature_vector (__main__.TokenSignatureTests.test_01_o
 test_02_token_cache_refresh_and_401_reissue (__main__.TokenSignatureTests.test_02_token_cache_refresh_and_401_reissue) ... ok
 
 ----------------------------------------------------------------------
-Ran 36 tests in 2.233s
+Ran 36 tests in 2.235s
 
 OK

@@ -583,7 +583,7 @@ def build_draft_body(product_id: str, topic: str, f: dict) -> dict:
 
 
 def build_order_fields(*, po_id: str, product_id: str, product: dict, topic: str,
-                       draft: dict, birth_out: dict, status_label, questions: list,
+                       birth_out: dict, status_label, questions: list,
                        email: str, name, amount: int, paid_at: str, now_iso: str) -> dict:
     """주문 1건 → checkout.db `orders` 행 필드(paypal.py `_fields` 와 같은 모양).
 
@@ -888,7 +888,8 @@ class SmartstorePoller:
         self._groups: dict = {}
 
     def close(self):
-        pass
+        """연결을 오래 들고 있지 않는다 — 상태표 접근은 호출마다 checkout_db._conn() 을 연다."""
+        return None
 
     # ------------------------------------------------------------- 시간/로그
     def _now(self) -> datetime:
@@ -1187,7 +1188,7 @@ class SmartstorePoller:
         name = draft.get("name")
 
         fields = build_order_fields(
-            po_id=po_id, product_id=product_id, product=prod, topic=topic, draft=draft,
+            po_id=po_id, product_id=product_id, product=prod, topic=topic,
             birth_out=birth_out, status_label=status_label, questions=questions,
             email=f["email"], name=name, amount=expected_price, paid_at=paid_at, now_iso=now_iso,
         )

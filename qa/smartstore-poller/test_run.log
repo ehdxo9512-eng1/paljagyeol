@@ -1,0 +1,46 @@
+test_19_api_429_retry_safety (__main__.ApiRetrySafetyTests.test_19_api_429_retry_safety) ... ok
+test_20_api_500_retry_then_success (__main__.ApiRetrySafetyTests.test_20_api_500_retry_then_success) ... ok
+test_21_api_500_exhausted_keeps_cursor_and_retries_next_poll (__main__.ApiRetrySafetyTests.test_21_api_500_exhausted_keeps_cursor_and_retries_next_poll) ... ok
+test_22_api_500_on_query_does_not_advance_cursor (__main__.ApiRetrySafetyTests.test_22_api_500_on_query_does_not_advance_cursor) ... ok
+test_23_poll_params_and_cursor_math (__main__.CursorPaginationDispatchTests.test_23_poll_params_and_cursor_math) ... ok
+test_24_pagination_more_sequence (__main__.CursorPaginationDispatchTests.test_24_pagination_more_sequence) ... ok
+test_25_dispatch_retry_only_never_resends_mail (__main__.CursorPaginationDispatchTests.test_25_dispatch_retry_only_never_resends_mail) ... ok
+test_26_dispatch_already_done_and_fail_info (__main__.CursorPaginationDispatchTests.test_26_dispatch_already_done_and_fail_info) ... ok
+test_27_dispatch_guard_requires_mailed (__main__.CursorPaginationDispatchTests.test_27_dispatch_guard_requires_mailed) ... ok
+test_10_duplicate_product_order_id_skipped (__main__.DedupAndBlockTests.test_10_duplicate_product_order_id_skipped) ... ok
+test_11_email_domain_typo_blocked (__main__.DedupAndBlockTests.test_11_email_domain_typo_blocked) ... ok
+test_12_email_missing_blocked (__main__.DedupAndBlockTests.test_12_email_missing_blocked) ... ok
+test_13_price_mismatch_and_unknown_code_blocked (__main__.DedupAndBlockTests.test_13_price_mismatch_and_unknown_code_blocked) ... ok
+test_14_non_payed_events_filtered_and_claim_blocked (__main__.DedupAndBlockTests.test_14_non_payed_events_filtered_and_claim_blocked) ... ok
+test_03_newyear_2990_screen_link_flow (__main__.HappyPathTests.test_03_newyear_2990_screen_link_flow) ... ok
+test_04_love_9900_pdf_flow (__main__.HappyPathTests.test_04_love_9900_pdf_flow) ... ok
+test_05_wealth_9900_dash_memo_and_ampm (__main__.HappyPathTests.test_05_wealth_9900_dash_memo_and_ampm) ... ok
+test_06_premium_19800_three_worries (__main__.HappyPathTests.test_06_premium_19800_three_worries) ... ok
+test_07_lunar_leap_birth (__main__.HappyPathTests.test_07_lunar_leap_birth) ... ok
+test_08_unknown_time (__main__.HappyPathTests.test_08_unknown_time) ... ok
+test_09_unique_tokens_for_two_newyear_orders (__main__.HappyPathTests.test_09_unique_tokens_for_two_newyear_orders) ... ok
+test_15_mail_failure_dispatches_zero (__main__.MailDispatchInvariantTests.test_15_mail_failure_dispatches_zero) ... ok
+test_16_mail_transient_failure_then_success (__main__.MailDispatchInvariantTests.test_16_mail_transient_failure_then_success) ... ok
+test_17_generation_retry_then_success (__main__.MailDispatchInvariantTests.test_17_generation_retry_then_success) ... ok
+test_18_generation_failure_blocks_before_mail_and_dispatch (__main__.MailDispatchInvariantTests.test_18_generation_failure_blocks_before_mail_and_dispatch) ... ok
+test_28_memo_format_variants_parser (__main__.ParserAndPrivacyTests.test_28_memo_format_variants_parser) ... ok
+test_29_privacy_masking_events_and_db_permissions (__main__.ParserAndPrivacyTests.test_29_privacy_masking_events_and_db_permissions) ... ok
+test_30_purge_expired_after_30_days (__main__.ParserAndPrivacyTests.test_30_purge_expired_after_30_days) ... ok
+test_31_status_machine_resume_from_mailed_only_dispatches (__main__.ParserAndPrivacyTests.test_31_status_machine_resume_from_mailed_only_dispatches) ... ok
+test_32_mail_ok_dispatch_only_fail_no_regen_no_remail (__main__.ReviewV2AddedTests.test_32_mail_ok_dispatch_only_fail_no_regen_no_remail)
+① 메일 성공(mailed) + dispatch만 실패 → 재생성·재메일 0회, dispatch만 재시도. ... ok
+test_33_quantity_two_or_two_products_in_one_order_blocked (__main__.ReviewV2AddedTests.test_33_quantity_two_or_two_products_in_one_order_blocked)
+③ 수량 2개 이상 또는 한 번에 2상품 주문 → 짐작하지 않고 즉시 멈춤 + 알림. ... ok
+test_34_topic_mismatch_and_premium_topic_missing_blocked (__main__.ReviewV2AddedTests.test_34_topic_mismatch_and_premium_topic_missing_blocked)
+④ 상품-메모 주제 불일치 / 프리미엄(19,800원) 주제 미선택 → 즉시 멈춤 + 알림. ... ok
+test_35_canceled_during_generation_stops_before_mail (__main__.ReviewV2AddedTests.test_35_canceled_during_generation_stops_before_mail)
+② PDF/화면 생성 중 손님 취소 → 메일 발송 직전 주문 상태 재확인해 발송 중단 + 알림. ... ok
+test_36_stopped_order_alert_within_three_minutes (__main__.ReviewV2AddedTests.test_36_stopped_order_alert_within_three_minutes)
+⑤ 멈춘 주문 알림이 즉시(늦어도 2~3분 이내, 10분 SLA 안) 발동하는지 타이밍·호출 검증. ... ok
+test_01_official_bcrypt_signature_vector (__main__.TokenSignatureTests.test_01_official_bcrypt_signature_vector) ... ok
+test_02_token_cache_refresh_and_401_reissue (__main__.TokenSignatureTests.test_02_token_cache_refresh_and_401_reissue) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 2.233s
+
+OK

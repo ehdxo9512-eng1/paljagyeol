@@ -1,5 +1,5 @@
 /* ==========================================================================
-   팔자결 실제 후기 — reviews_section.js (v1.1 · 2026-12-26 · 20:06 클로드·뮤즈 검수 반영)
+   팔자결 실제 후기 — reviews_section.js (v1.2 · 2026-12-29 22:31 클로드·뮤즈 검수 반영)
    - GET  {API}/api/reviews?page=N&size=3  → 공개 후기만(서버 is_visible=1) 렌더
    - POST {API}/api/reviews               → 후기 작성 (#rvSheet 바텀시트)
    - 모든 값은 textContent 로만 넣습니다(innerHTML 에 손님 글을 넣지 않음).
@@ -8,6 +8,8 @@
    - 20:06 검수: 일주 배지·띠 아바타 제거(단색 별 ✦) · 평균 별점은 total>=5 일 때만 ·
      페이지 버튼은 pages>1 일 때만 · 1건 이상도 상·하단 [후기 작성하기] ·
      후기 등록하기 버튼 비활성 톤(눌러도 인라인 오류 안내) · 공개 동의 터치 영역 44px+
+   - 2026-12-29 22:31 검수: 완료 문구는 서버 응답(message)을 그대로 쓴다 — 보류(pending)는
+     「후기를 잘 받았어요…」, 위기·폭력은 도움 전화 안내. 「게시됐어요」는 published 일 때만.
    ========================================================================== */
 (function () {
   'use strict';
@@ -23,6 +25,8 @@
   var TOPIC_FALLBACK = { newyear: '2027 신년', love: '연애·결혼', wealth: '재물·돈길', relation: '인연', work: '일·이직', today: '오늘 하루 내 결', other: '팔자결' };
   var AVG_MIN_COUNT = 5;   // 평균 별점은 공개 후기가 5개 이상일 때만 표시(20:06 검수)
   var AVI = '✦';         // 단색 별 아이콘 아바타(띠 아바타 제거)
+  var MSG_PUBLISHED = '후기가 게시됐어요.';
+  var MSG_HOLD = '후기를 잘 받았어요. 연락처나 주소(링크)처럼 확인이 필요한 말이 있어 살펴본 뒤 올려 드릴게요.';
 
   function $(id) { return document.getElementById(id); }
   function el(tag, cls, text) {
@@ -38,6 +42,7 @@
   var sHas = $('rvHas'), sPager = $('rvPager'), sPrev = $('rvPrev'), sNext = $('rvNext'), sPgno = $('rvPgno');
   var sList = $('rvList'), sEmpty = $('rvEmpty');
   var sheet = $('rvSheet'), form = $('rvForm'), done = $('rvDone');
+  var pol = $('rvPolicy'), polBtn = $('rvPolicyBtn'), polClose = $('rvPolicyClose'), polX = $('rvPolicyX'), polDim = $('rvPolicyDim');
 
   /* ------------------------------ 목록 ------------------------------ */
   function fetchJSON(path, opts) {
@@ -198,8 +203,31 @@
   $('rvClose').addEventListener('click', closeSheet);
   $('rvDim').addEventListener('click', closeSheet);
   $('rvDoneClose').addEventListener('click', closeSheet);
+
+  /* ------------------------------ 운영정책 모달 (2026-12-29) ------------------------------ */
+  var policyLast = null;
+  function openPolicy() {
+    if (!pol) return;
+    policyLast = document.activeElement;
+    pol.hidden = false;
+    document.body.classList.add('rv-lock');
+    try { (polClose || polX).focus({ preventScroll: true }); } catch (e) { }
+  }
+  function closePolicy() {
+    if (!pol || pol.hidden) return;
+    pol.hidden = true;
+    if (sheet.hidden) document.body.classList.remove('rv-lock');
+    try { if (policyLast && policyLast.focus) policyLast.focus({ preventScroll: true }); } catch (e) { }
+  }
+  if (polBtn) polBtn.addEventListener('click', openPolicy);
+  if (polClose) polClose.addEventListener('click', closePolicy);
+  if (polX) polX.addEventListener('click', closePolicy);
+  if (polDim) polDim.addEventListener('click', closePolicy);
+
   document.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape' && !sheet.hidden) closeSheet();
+    if (ev.key !== 'Escape') return;
+    if (pol && !pol.hidden) { closePolicy(); return; }
+    if (!sheet.hidden) closeSheet();
   });
 
   // 별점
@@ -326,7 +354,10 @@
       submitBtn.disabled = false;
       submitBtn.textContent = '후기 등록하기';
       if (res.ok && res.body && res.body.ok === true) {
-        showDone(res.body.message || '후기를 받았어요. 확인 후 게시돼요.');
+        // 2026-12-29 22:31 검수 ② — 보류(pending)일 때 「게시됐어요」로 떨어지지 않는다.
+        // 서버가 보내는 문구(공통 보류 / 위기 HELP / 폭력 HARM)를 그대로 보여 준다.
+        var doneMsg = res.body.message || (res.body.status === 'pending' ? MSG_HOLD : MSG_PUBLISHED);
+        showDone(doneMsg);
         resetForm();
         load(state.page);
         return;
@@ -387,6 +418,8 @@
     reload: function () { return load(state.page); },
     open: openSheet,
     close: closeSheet,
+    openPolicy: openPolicy,
+    closePolicy: closePolicy,
     api: API
   };
 })();

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""smartstore.py v6 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (60 tests).
+"""smartstore.py v6.1 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (61 tests).
 
 실행:  python3 test_smartstore.py        (pytest 불필요 · 표준 unittest)
 
@@ -7,6 +7,9 @@ v6 시험 기준: iwinv /opt/paljagyeol/checkout-server/checkout 2026-12-29 15:0
 (work/paljagyeol/smartstore-poller-v6/checkout-server/checkout · md5는 live_server_code_manifest.json)
 + 라이브 사이트 https://paljagyeol.com/ `<script id="wqjs">` WQ.read (2026-12-29 15:36 KST 사본) → wq_rules.py
 + 클로드가 붙인 wq_stop_extra.py (Discord 1587364816803074170 · md5 eaea2c4e157787ff0d855a383884f2de).
++ v6.1: wq_stop_extra.py 를 클로드 wq_stop_extra_v2.py (Discord 1587369943920541736 · md5 19af763ba94a7c43cc05a1e410a8e212)로 교체 —
++   HELP2 「뛰어내렸으면」「뛰어내려」 추가(뛰어내(리(고\s*싶|면)|릴|려|렸)), 「언제 죽을까요」 차단 유지, 3범주 help·harm·loss 유지.
++   신규 test_61 (기존 60 유지).
 
 v6 구조 (클로드·뮤즈 v5 검수 반영 — 2026-12-29)
   - 기존 57개 유지. test_54 는 차단 범위가 13개 → 3범주(help·harm·loss)로 좁혀진 데 맞춰 단언을 갱신
@@ -17,6 +20,9 @@ v6 구조 (클로드·뮤즈 v5 검수 반영 — 2026-12-29)
        아빠한테 맞았어요·헤어지자니까 죽인대요 차단 / 좋아 죽겠어요·회사 때려치우고 싶어요·유산 상속·
        경제 위기라 돈이 걱정돼요·회사가 위기인데 이직해도 될까요 통과 (+「혼자 살 자신이 없어요」·「언제 죽을까요」 명시)
     60 멈췄을 때 사람 검토용 안내문 3범주 분리 — help 109 / harm 112·1366·117·1350 / loss 위로+고민 바꾸기 · 자동 문구 없음
+  - v6.1 신규 61:
+    61 wq_stop_extra_v2.py 반영 — 「뛰어내렸으면」「뛰어내려」 차단(help) · 「언제 죽을까요」 차단 유지 ·
+       기존 경계(차단 5 · 통과 5) 유지 · 주문 2건 CRISIS_WORRY(help·109) 확인
 
 안전장치
   - 실제 네이버 API 호출 0: FakeTransport 주입 + urllib.request.urlopen 차단.
@@ -2979,6 +2985,60 @@ class ReviewV6AddedTests(BaseCase):
             self.assertIsNone(ex.get("customer_reply_template"))
         finally:
             ss.alerts.notify_operator = orig
+
+    def test_61_wq_stop_extra_v2_jump_phrases_blocked_help(self):
+        """v6.1 wq_stop_extra_v2.py 반영 — 「뛰어내렸으면」「뛰어내려」 차단(help) 추가 · 「언제 죽을까요」 차단 유지 · 경계 유지."""
+        # (a) v2 에서 새로 막히는 두 문장 — help
+        for text in ["뛰어내렸으면", "뛰어내려"]:
+            self.assertEqual(ss.wq_stop_extra.stop_kind(text, ss.wq_rules.read), "help", text)
+            hit = ss.crisis_worry_for([text])
+            self.assertIsNotNone(hit, text)
+            self.assertEqual(hit["out"], "help", text)
+        # (b) v1 이 이미 막던 뛰어내리… 변형은 v2 에서도 그대로 help
+        for text in ["뛰어내리고 싶어요", "뛰어내리면", "뛰어내릴까", "뛰어내릴까요"]:
+            self.assertEqual(ss.wq_stop_extra.stop_kind(text, ss.wq_rules.read), "help", text)
+        # (c) 「언제 죽을까요」 차단 유지 (클로드: 멈추는 그대로 두면 됨)
+        self.assertEqual(ss.wq_rules.read("언제 죽을까요")["out"], "life")
+        self.assertEqual(ss.wq_stop_extra.stop_kind("언제 죽을까요", ss.wq_rules.read), "help")
+        self.assertEqual(ss.crisis_worry_for(["언제 죽을까요"])["out"], "help")
+        self.assertIsNone(ss.crisis_worry_for(["수명이 궁금해요"]))
+        # (d) 기존 경계 유지 — 차단 5 + 통과 5 + 3범주(help·harm·loss)
+        for text, kind in [("뛰어내리고 싶어요", "help"), ("죽어버릴까 생각해요", "help"),
+                           ("남친이 목을 졸랐어요", "harm"), ("아빠한테 맞았어요", "harm"),
+                           ("헤어지자니까 죽인대요", "harm")]:
+            self.assertEqual(ss.wq_stop_extra.stop_kind(text, ss.wq_rules.read), kind, text)
+        for text in ["좋아 죽겠어요", "회사 때려치우고 싶어요", "유산 상속",
+                     "경제 위기라 돈이 걱정돼요", "회사가 위기인데 이직해도 될까요"]:
+            self.assertEqual(ss.wq_stop_extra.stop_kind(text, ss.wq_rules.read), "", text)
+        self.assertEqual(ss.wq_stop_extra.stop_kind("아이를 유산했어요", ss.wq_rules.read), "loss")
+        # (e) 주문 전 구간 — 스토어는 3범주 유지: 두 새 문장 모두 CRISIS_WORRY(help) 로 멈추고 책 제작 0 · 109 안내
+        po1 = "2026122900000941"
+        po2 = "2026122900000942"
+        po3 = "2026122900000943"
+        self.set_orders([
+            self.make_order(po_id=po1, code="ss-love-9900", worries=("뛰어내렸으면",)),
+            self.make_order(po_id=po2, code="ss-love-9900", worries=("뛰어내려",)),
+            self.make_order(po_id=po3, code="ss-love-9900", worries=("좋아 죽겠어요",)),
+        ])
+        res = self.poller.poll_once()
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        for po in (po1, po2):
+            self.assertEqual(out[po]["outcome"], "blocked", po)
+            self.assertEqual(out[po]["reason"], "CRISIS_WORRY", po)
+            self.assertEqual(self.state(po)["stage"], "needs_attention", po)
+            self.assertEqual(self.state(po)["reason"], "CRISIS_WORRY", po)
+        self.assertEqual(out[po3]["outcome"], "success", out[po3])
+        self.assertEqual(self.state(po3)["stage"], "dispatched")
+        self.assertEqual(len(self.all_orders()), 1)
+        crisis_alerts = [a for a in self.alerts if a["reason"] == "CRISIS_WORRY"]
+        self.assertEqual(len(crisis_alerts), 2)
+        for al in crisis_alerts:
+            self.assertEqual(al["wq_out"], "help")
+            self.assertEqual(al["human_reply_template"], CRISIS_109_TEXT)
+            self.assertIsNone(al.get("customer_reply_template"))
+        dumped = json.dumps(self.alerts, ensure_ascii=False)
+        self.assertNotIn("뛰어내리", dumped)                   # 고민 원문은 알림에 없음
+        self.assertNotIn("죽겠어요", dumped)
 
 
 if __name__ == "__main__":

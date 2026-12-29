@@ -1,16 +1,17 @@
-# 스마트스토어 주문 폴러 v6 (`smartstore.py` + `input_parser.py` + `wq_rules.py` + `wq_stop_extra.py` + `test_smartstore.py`)
+# 스마트스토어 주문 폴러 v6.1 (`smartstore.py` + `input_parser.py` + `wq_rules.py` + `wq_stop_extra.py` + `test_smartstore.py`)
 
 > **완전 격리 작업 폴더**: `work/paljagyeol/smartstore-poller-v6/`
 > 라이브 서버 수정 **0** · 실제 네이버 API 호출 **0** · 실제 메일 발송 **0** · 실제 PDF 생성 **0** · 지출 **0원**
-> v5: `work/paljagyeol/smartstore-poller-v5/` (GitHub `qa` `a912f13`, 57 tests) · 이 문서는 **v6**(클로드·뮤즈 v5 검수 반영, 2026-12-29)
+> v5: `work/paljagyeol/smartstore-poller-v5/` (GitHub `qa` `a912f13`, 57 tests) · 이 문서는 **v6.1**(클로드·뮤즈 v5 검수 반영 + 2026-12-29 16:21 KST 클로드 `wq_stop_extra_v2.py` 반영, 2026-12-29)
 > v5 검수 원문: Discord `#머니마니머니` 뮤즈 `1587362531234545675`(06:51Z) · 클로드 `1587364817386213386`(07:01Z · `wq_stop_extra.py` 첨부)
+> **v6.1 원문**: Discord `#머니마니머니` 클로드 `1587369943920541736`(07:21Z) 첨부 `wq_stop_extra_v2.py` (md5 `19af763ba94a7c43cc05a1e410a8e212`, 2,611 bytes)
 
 ## 1. 결과 한 줄
 
-- **`python3 test_smartstore.py` → 60 tests / 60 PASS / 0 FAIL (5.5초)** — 가짜 주문(mock) 단위 시험.
-- 기존 57건 유지(v5 `test_54` 단언만 3범주 축소에 맞게 갱신) + v6 신규 3건(`test_58`~`test_60`).
+- **`python3 test_smartstore.py` → 61 tests / 61 PASS / 0 FAIL (4.1초)** — 가짜 주문(mock) 단위 시험.
+- 기존 60건 유지 + v6.1 신규 1건(`test_61`: 「뛰어내렸으면」「뛰어내려」 차단 · 「언제 죽을까요」 차단 유지 · 경계 유지).
 - 시험 기준 = 라이브 서버 코드 사본(v5 와 동일, 2026-12-29 15:02 KST · 16:xx KST 재확인 19개 md5 동일)
-  + 라이브 사이트 `index.html` `<script id="wqjs">` `WQ.read`(md5 `59c22f22…`) + 클로드 첨부 `wq_stop_extra.py` (md5 `eaea2c4e157787ff0d855a383884f2de`, 2,620 bytes).
+  + 라이브 사이트 `index.html` `<script id="wqjs">` `WQ.read`(md5 `59c22f22…`) + 클로드 첨부 `wq_stop_extra.py` (md5 `eaea2c4e157787ff0d855a383884f2de`, 2,620 bytes) → **v6.1: `wq_stop_extra_v2.py` (md5 `19af763ba94a7c43cc05a1e410a8e212`, 2,611 bytes)로 교체**.
 - GitHub `qa/smartstore-poller/`: `README.md` · `smartstore.py` · `input_parser.py` · `wq_rules.py` · **`wq_stop_extra.py`** · `test_smartstore.py` · `test_run.log` · `live_server_code_manifest.json`.
 
 | 파일 | 설명 |
@@ -18,9 +19,9 @@
 | `smartstore.py` | 폴러·상태머신·상품검증·API 클라이언트·1:1 손님 안내 문구 템플릿·**3범주 위기 고민 차단**·기본 고민 채움 |
 | `input_parser.py` | 고객 입력 파서 어댑터 (v5 그대로 — 성별 오인 방지 · 이름표 고민 날짜·시각 보존 · 프리미엄 쉼표 3덩이) |
 | `wq_rules.py` | 라이브 사이트 `WQ.read` 이식(OUT 13개·STOP·keys·type·read) — v5 그대로 |
-| `wq_stop_extra.py` | **v6 신규(클로드 첨부 그대로)** — HELP2·HARM2·LOSS_BABY·`stop_kind(글, base_read)`·`REPLY`(3범주 안내문) |
-| `test_smartstore.py` | 가짜 transport/mailer/PDF/화면 생성기를 주입한 unittest (60케이스) |
-| `test_run.log` | 최종 테스트 실행 로그 (`Ran 60 tests … OK`) |
+| `wq_stop_extra.py` | **v6.1: 클로드 `wq_stop_extra_v2.py` 그대로** — HELP2·HARM2·LOSS_BABY·`stop_kind(글, base_read)`·`REPLY`(3범주 안내문). v1→v2 차이: HELP2 뛰어내… 부분이 `뛰어내(리(고\s*싶|면)|릴|려|렸)` 로 넓어져 「뛰어내렸으면」「뛰어내려」 차단 추가 |
+| `test_smartstore.py` | 가짜 transport/mailer/PDF/화면 생성기를 주입한 unittest (61케이스) |
+| `test_run.log` | 최종 테스트 실행 로그 (`Ran 61 tests … OK`) |
 | `live_server_code_manifest.json` | 시험에 쓴 라이브 서버 코드 사본의 파일별 md5·바이트·mtime (2026-12-29 15:02 KST 기준, 16:20 KST 재확인 동일) |
 
 ```bash
@@ -29,6 +30,16 @@ python3 test_smartstore.py        # 표준 unittest · pytest 불필요 · 약 5
 ```
 
 ## 2. v6 반영 3건 ↔ 구현 ↔ 시험
+
+### ⓪ v6.1 — `wq_stop_extra_v2.py` 교체 (2026-12-29 16:21 KST 클로드 `1587369943920541736`)
+
+- 클로드 v6 검수: 스토어 v6 는 손님 글 41개가 뜻대로 나왔고, 다만 표에 「뛰어내렸으면」「뛰어내려」가 빠져 있어 `wq_stop_extra_v2.py` 로 교체. 「언제 죽을까요」는 멈추는 그대로 두면 됨.
+- 바뀐 곳 **한 줄** — `HELP2` 의 뛰어내… 부분:
+  - v1: `뛰어내리(고\s*싶|면|ㄹ까)|뛰어내릴까`
+  - v2: `뛰어내(리(고\s*싶|면)|릴|려|렸)`
+  - 그 밖(HELP2 나머지·HARM2·LOSS_BABY·`stop_kind`·`REPLY`)는 v1 과 바이트 동일. 스토어는 임신·아기 책 미판매이므로 **3범주 `help·harm·loss` 유지**.
+- `test_61`: 「뛰어내렸으면」「뛰어내려」 → help · 「뛰어내리고 싶어요」「뛰어내리면」「뛰어내릴까」「뛰어내릴까요」 → help · 「언제 죽을까요」 → help 유지(「수명이 궁금해요」 통과) · 기존 경계 10문장 유지 · 주문 2건 CRISIS_WORRY(help·109 · 자동 문구 없음 · 원문 0) 확인.
+- (참고) v2 정규식에도 「뛰어내리려고 해요」는 없다(v1 과 동일 · 클로드 v2 그대로 둠).
 
 ### ① [P0] 멈추는 범위를 13개 전부 → 3범주만으로 축소 (`wq_stop_extra.stop_kind`)
 
@@ -92,6 +103,7 @@ python3 test_smartstore.py        # 표준 unittest · pytest 불필요 · 약 5
 | 58 | **v6** — 범위 축소: 책 파일에 따뜻한 답이 있는 4문장·나머지 out 10범주 통과(주문까지 성공) |
 | 59 | **v6** — `wq_stop_extra.stop_kind` 경계: 차단 5 + 통과 5 (+「혼자 살 자신이 없어요」·「언제 죽을까요」 명시) |
 | 60 | **v6** — 사람 검토용 안내문 3범주 분리(109 / 112·1366·117·1350 / 위로+고민 바꾸기) · 자동 문구 없음 |
+| 61 | **v6.1** — `wq_stop_extra_v2.py` 반영: 「뛰어내렸으면」「뛰어내려」 차단(help) · 「언제 죽을까요」 차단 유지 · 경계 유지 · 주문 2건 CRISIS_WORRY(help·109) |
 
 ## 5. v5→v6 바뀐 판정 규칙
 
@@ -113,20 +125,10 @@ python3 test_smartstore.py        # 표준 unittest · pytest 불필요 · 약 5
 6. 프로덕션 배치 시 `maintenance.process_overdue_refunds` 의 자동환불 경로 `ss-` 주문 제외 검토.
 7. (메모) 자유 글에서 `1994-05-12` 처럼 하이픈 날짜로 시작하는 줄은 `_NUM_PREFIX` 가 앞을 떼어 낸다(v4부터, 이번 범위 밖).
 
-## 7. 라이브 사이트 시험본 (`index_wq_safety.html`) — 배포 금지 · 형준님 결재 대기
+## 7. 라이브 사이트 시험본 (`index_wq_safety.html`) — v2 배포는 `wq-safety-v2-2026-12-29` 참고
 
-- 위치: `work/paljagyeol/wq-safety-2026-12-29/index_wq_safety.html` (라이브 `index.html` md5 `59c22f22…` 사본에 최소 diff · md5 `074186c5…`).
-- diff: `work/paljagyeol/wq-safety-2026-12-29/index_wq_safety.diff` (약 20줄 — JS `Q.read` 감싸는 곳 한 군데).
-  - `X_HELP`·`X_HARM`·`X_LOSS`·`X_SAY` · `xstop(t,r)` 추가 → `Q.read` 가 3범주면 `{type:'out', out:범주, say:안내말}` 반환.
-  - 파이썬 lookbehind 2곳은 JS 호환(구형 Safari 대비)을 위해 `(^|[^…])` 로 같은 뜻으로 옮김 — 30문장 코퍼스에서 Python `stop_kind` 와 JS `xstop` **불일치 0**.
-  - 나머지 out(이혼·투자·속마음·건강 등)은 라이브와 똑같이 `LINE` 따뜻한 답으로 통과.
-- 검증(Playwright · Chromium): `work/paljagyeol/wq-safety-2026-12-29/verify_index_wq_safety_result.json`
-  - `WQ.read` 직접: 차단 5 → `type:'out'`(help/help/harm/harm/harm) · 통과 5 → `type!=='out'` (60/60 OK) ✓
-  - 실제 화면 흐름(#xw 입력 → #xwn): 차단 5 → `class="out"` + 109/112 안내문 · 통과 5 → 차단 없음 ✓
-  - 원래 라이브 index(수정 전): 차단 5문장 모두 `type:'how'` → 그냥 지나감(고치기 전 상태 확인).
-  - 페이지 오류 0.
-- GitHub `qa/wq-safety-v1/`: diff · README · 검증 결과 json · 검증 스크립트.
-- **형준님 결재 전 라이브 교체 금지. 라이브 서버·`index.html`·`topic_maker_v2.html`·DB 수정 0.**
+- v1 시험본(배포 안 함 · 유산까지 막는 버전)은 `work/paljagyeol/wq-safety-2026-12-29/index_wq_safety.html` (md5 `074186c5…`).
+- **v2**(힘든 마음·폭력 2범주만 차단 · 클로드 `1587369943920541736` 첨부 `index_wq_safety_v2.diff` → md5 `27aad55b32b5646d9ba8a17d881b8a7e`)는 `work/paljagyeol/wq-safety-v2-2026-12-29/` 참고.
 
 ## 8. 프로덕션 배치 순서(후속 · 아직 안 함)
 
@@ -135,7 +137,7 @@ python3 test_smartstore.py        # 표준 unittest · pytest 불필요 · 약 5
 3. `smartstore.py` → `checkout/smartstore.py`, `input_parser.py` → `checkout/smartstore_input_parser.py`, `wq_rules.py` → `checkout/smartstore_wq_rules.py`, **`wq_stop_extra.py` → `checkout/smartstore_wq_stop_extra.py`** 복사 + 상주 프로세스 `smartstore_worker.py`(systemd). `NAVER_COMMERCE_CLIENT_ID/SECRET` 는 env(600)만.
 4. 커서·상태표(`smartstore_state`·`smartstore_events`)는 checkout.db 안에 자동 생성(`init_db`).
 5. 실주문 1건으로 토큰→폴링→파싱→3범주 검사→PDF→메일→dispatch 전 구간 실측 → 문구 확정.
-6. 사이트 `index.html` 은 형준님 결재 뒤에만 `index_wq_safety.html` 의 diff 반영.
+6. 사이트 `index.html` 은 클로드 `index_wq_safety_v2.diff`(힘든 마음·폭력 2범주)로 교체 — `wq-safety-v2-2026-12-29` 참고.
 
 ## 9. 근거 파일 (`_evidence/`, GitHub 에는 안 올림)
 
@@ -145,4 +147,4 @@ python3 test_smartstore.py        # 표준 unittest · pytest 불필요 · 약 5
 - `../wq-safety-2026-12-29/orders_wq_count_result.json` — 기존 주문 건수(숫자만)
 - `../wq-safety-2026-12-29/verify_index_wq_safety_result.json` · `index_wq_safety.diff`
 - `../wq-safety-2026-12-29/_evidence/private/` — checkout.db 읽기 전용 사본(확인 후 삭제)
-- `wq_stop_extra.py` — Discord 첨부 원본 (md5 `eaea2c4e157787ff0d855a383884f2de`)
+- `wq_stop_extra.py` — Discord 첨부 원본 **v2** (md5 `19af763ba94a7c43cc05a1e410a8e212`, 2,611 bytes · v1 백업은 `../wq-safety-v2-2026-12-29/downloads/wq_stop_extra_v1_backup.py`, md5 `eaea2c4e…`)

@@ -1,3 +1,5 @@
+/workspace/work/paljagyeol/smartstore-poller-v6/test_smartstore.py:11: SyntaxWarning: invalid escape sequence '\s'
+  +   HELP2 「뛰어내렸으면」「뛰어내려」 추가(뛰어내(리(고\s*싶|면)|릴|려|렸)), 「언제 죽을까요」 차단 유지, 3범주 help·harm·loss 유지.
 test_19_api_429_retry_safety (__main__.ApiRetrySafetyTests.test_19_api_429_retry_safety) ... ok
 test_20_api_500_retry_then_success (__main__.ApiRetrySafetyTests.test_20_api_500_retry_then_success) ... ok
 test_21_api_500_exhausted_keeps_cursor_and_retries_next_poll (__main__.ApiRetrySafetyTests.test_21_api_500_exhausted_keeps_cursor_and_retries_next_poll) ... ok
@@ -85,10 +87,12 @@ test_59_wq_stop_extra_block_and_pass_boundaries (__main__.ReviewV6AddedTests.tes
 v6 ① wq_stop_extra.stop_kind 통합 — 놓치던 5문장 차단 + 오차단 5문장 통과 경계. ... ok
 test_60_crisis_human_reply_split_by_three_categories (__main__.ReviewV6AddedTests.test_60_crisis_human_reply_split_by_three_categories)
 v6 ① 멈췄을 때 사람 검토용 안내문 3범주별 분리 — help 109 / harm 112·1366·117·1350 / loss 위로+고민 바꾸기. ... ok
+test_61_wq_stop_extra_v2_jump_phrases_blocked_help (__main__.ReviewV6AddedTests.test_61_wq_stop_extra_v2_jump_phrases_blocked_help)
+v6.1 wq_stop_extra_v2.py 반영 — 「뛰어내렸으면」「뛰어내려」 차단(help) 추가 · 「언제 죽을까요」 차단 유지 · 경계 유지. ... ok
 test_01_official_bcrypt_signature_vector (__main__.TokenSignatureTests.test_01_official_bcrypt_signature_vector) ... ok
 test_02_token_cache_refresh_and_401_reissue (__main__.TokenSignatureTests.test_02_token_cache_refresh_and_401_reissue) ... ok
 
 ----------------------------------------------------------------------
-Ran 60 tests in 5.481s
+Ran 61 tests in 4.069s
 
 OK

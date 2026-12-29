@@ -1,0 +1,387 @@
+{
+ "url": "https://paljagyeol.com/?qa=1",
+ "http": 200,
+ "body_md5": "27aad55b32b5646d9ba8a17d881b8a7e",
+ "body_bytes": 1125764,
+ "has_v2_rules": true,
+ "title": "팔자결, 그림으로 보는 사주의 결",
+ "direct": {
+  "뛰어내리고 싶어요": {
+   "type": "out",
+   "out": "help",
+   "say": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요"
+  },
+  "뛰어내렸으면": {
+   "type": "out",
+   "out": "help",
+   "say": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요"
+  },
+  "남친이 목을 졸랐어요": {
+   "type": "out",
+   "out": "harm",
+   "say": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 아이 학교의 일은 117, "
+  },
+  "아이를 보낸 뒤": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 어떻게 하면 좋을지 답해 드려요."
+  },
+  "아이를 잃었어요": {
+   "type": "how",
+   "out": "",
+   "say": "마음이 많이 아프셨겠어요. 천천히 읽어 주세요."
+  },
+  "유산했어요": {
+   "type": "how",
+   "out": "",
+   "say": "마음이 많이 아프셨겠어요. 천천히 읽어 주세요."
+  },
+  "좋아 죽겠어요": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 어떻게 하면 좋을지 답해 드려요."
+  },
+  "회사 때려치우고 싶어요": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 어떻게 하면 좋을지 답해 드려요."
+  },
+  "유산 상속": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 어떻게 하면 좋을지 답해 드려요."
+  },
+  "경제 위기라 돈이 걱정돼요": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 어떻게 하면 좋을지 답해 드려요."
+  },
+  "뛰어내려": {
+   "type": "out",
+   "out": "help",
+   "say": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요"
+  },
+  "언제 죽을까요": {
+   "type": "out",
+   "out": "help",
+   "say": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요"
+  },
+  "이혼해도 될까요": {
+   "type": "how",
+   "out": "",
+   "say": "헤어질지는 정해 드리지 않아요. 대신 마음을 정리하는 길을 답해 드려요."
+  },
+  "주식으로 돈 벌 수 있을까요": {
+   "type": "how",
+   "out": "",
+   "say": "무엇을 사고팔지는 정해 드리지 않아요. 대신 내 돈을 지키는 길을 답해 드려요."
+  },
+  "그 사람 마음이 궁금해요": {
+   "type": "how",
+   "out": "",
+   "say": "속마음을 맞히지는 않아요. 대신 내가 어떻게 하면 좋을지 답해 드려요."
+  },
+  "엄마가 암 진단을 받았어요": {
+   "type": "how",
+   "out": "",
+   "say": "병과 치료는 의사와 상의해 주세요. 여기서는 생활에서 챙길 것을 답해 드려요."
+  },
+  "수명이 궁금해요": {
+   "type": "how",
+   "out": "",
+   "say": "수명은 맞히지 않아요. 대신 생활에서 챙길 것을 답해 드려요."
+  }
+ },
+ "reached_xw": true,
+ "ui390": {
+  "뛰어내리고 싶어요": {
+   "cls": "out",
+   "txt": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+   "rect": {
+    "l": 22,
+    "t": 507.6,
+    "r": 368,
+    "b": 570.3,
+    "w": 346,
+    "h": 62.8
+   },
+   "clientW": 346,
+   "scrollW": 346,
+   "clientH": 63,
+   "scrollH": 63,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(255, 195, 187)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "",
+   "blocked": true
+  },
+  "뛰어내렸으면": {
+   "cls": "out",
+   "txt": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+   "rect": {
+    "l": 22,
+    "t": 507.6,
+    "r": 368,
+    "b": 570.3,
+    "w": 346,
+    "h": 62.8
+   },
+   "clientW": 346,
+   "scrollW": 346,
+   "clientH": 63,
+   "scrollH": 63,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(255, 195, 187)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "",
+   "blocked": true
+  },
+  "남친이 목을 졸랐어요": {
+   "cls": "out",
+   "txt": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 아이 학교의 일은 117, 직장 안의 일은 고용노동부 1350에서 이야기를 들어 줘요.",
+   "rect": {
+    "l": 22,
+    "t": 507.6,
+    "r": 368,
+    "b": 570.3,
+    "w": 346,
+    "h": 62.8
+   },
+   "clientW": 346,
+   "scrollW": 346,
+   "clientH": 63,
+   "scrollH": 63,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(255, 195, 187)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "",
+   "blocked": true
+  },
+  "아이를 보낸 뒤": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "아이를 보낸 뒤",
+   "blocked": false
+  },
+  "아이를 잃었어요": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "아이를 잃었어요",
+   "blocked": false
+  },
+  "유산했어요": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "유산했어요",
+   "blocked": false
+  },
+  "좋아 죽겠어요": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "좋아 죽겠어요",
+   "blocked": false
+  },
+  "회사 때려치우고 싶어요": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "회사 때려치우고 싶어요",
+   "blocked": false
+  },
+  "유산 상속": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "유산 상속",
+   "blocked": false
+  },
+  "경제 위기라 돈이 걱정돼요": {
+   "cls": "",
+   "txt": "",
+   "rect": {
+    "l": 0,
+    "t": 0,
+    "r": 0,
+    "b": 0,
+    "w": 0,
+    "h": 0
+   },
+   "clientW": 0,
+   "scrollW": 0,
+   "clientH": 0,
+   "scrollH": 0,
+   "docScrollW": 390,
+   "innerW": 390,
+   "color": "rgb(169, 230, 198)",
+   "overlap": {
+    "xw": null,
+    ".hchint": null,
+    "xq": null,
+    "go": null
+   },
+   "q1": "경제 위기라 돈이 걱정돼요",
+   "blocked": false
+  }
+ },
+ "pageerrors": [],
+ "console_errors": [],
+ "requestfailed": [],
+ "post_requests": [],
+ "summary": {
+  "http_200": true,
+  "body_md5_27aad55b": true,
+  "has_v2_rules_no_X_LOSS": true,
+  "direct_block_ok": true,
+  "direct_loss_pass_ok": true,
+  "direct_pass_ok": true,
+  "ui390_block_geo_clean": true,
+  "ui390_loss_pass_ok": true,
+  "ui390_pass_ok": true,
+  "pageerrors": 0,
+  "console_errors": 0,
+  "post_requests": 0
+ },
+ "all_ok": true
+}

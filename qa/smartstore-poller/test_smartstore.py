@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
-"""smartstore.py v3 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (46 tests).
+"""smartstore.py v4 단위·모의 시험 — 가짜 주문(mock)으로 전 구간 검증 (53 tests).
 
 실행:  python3 test_smartstore.py        (pytest 불필요 · 표준 unittest)
+
+v4 시험 기준: iwinv /opt/paljagyeol/checkout-server/checkout 2026-12-29 15:02 KST 읽기 전용 사본
+(work/paljagyeol/smartstore-poller-v4/checkout-server/checkout · md5는 live_server_code_manifest.json).
 
 안전장치
   - 실제 네이버 API 호출 0: FakeTransport 주입 + urllib.request.urlopen 차단.
@@ -9,6 +12,17 @@
   - 실제 PDF/화면 생성 0: FakePdf / FakeScreen 주입(가짜 PDF 파일만 로컬 임시폴더에 씀).
   - 라이브 DB 0: CHECKOUT_DATA_DIR / checkout.db 경로를 전부 임시폴더로 강제.
   - 지출 0원.
+
+v4 구조 (클로드·뮤즈 v3 검수 8건 반영 — 2026-12-29)
+  - 기존 01~46 유지(test_38(d)는 v4 「채워서 진행」으로 갱신).
+  - 신규 47~53:
+    47 뮤즈 5개 필수 테스트 원문 그대로(고민1/2/3 · 시각+도시 부산 · 쉼표 고민 3개 · 이메일 2개 멈춤 · 솔로 통과)
+    48 프리미엄 고민1/2/3 번호 라벨 정확히 3개 + 메타 라벨 줄(태어난 도시·성별·이름·이메일) 고민 후보 제외
+    49 쉼표 한 줄 고민 분리 + 모자라거나 비어도 멈추지 않고 대표 기본 고민으로 채워 진행(확인 문구 없음)
+    50 시각과 같은 줄의 도시 추출(`1993/12/01 양력 오후 2시 30분 부산`) · 없으면 서울
+    51 서로 다른 이메일 2개 → 어디에 있든 EMAIL_MISMATCH + 알림(짐작 금지)
+    52 멈춤 알림에 1:1 손님 안내 문구 템플릿(customer_reply_template) + 개인정보 주의 메모 매핑
+    53 라이브 서버 사본(md5) 기준 실행 + parse_draft_input 에 정규 상태 문구('지금은 혼자예요') 전달
 
 v3 구조 (클로드·뮤즈 리뷰 6건 반영 — 2026-12-29)
   - 기존 01~36 유지(주문 장부 orders 하나 · 상태표 smartstore_state/events · input_parser 어댑터).
@@ -27,6 +41,7 @@ v3 구조 (클로드·뮤즈 리뷰 6건 반영 — 2026-12-29)
 from __future__ import annotations
 
 import json
+import hashlib
 import os
 import pathlib
 import shutil
@@ -1662,8 +1677,8 @@ class ReviewV3AddedTests(BaseCase):
         self.assertEqual(r6["processed"][0]["outcome"], "blocked")
         self.assertEqual(r6["processed"][0]["reason"], "EMAIL_MISMATCH")
 
-    def test_38_worry_field_never_read_as_topic_and_missing_worry_blocks(self):
-        """② `고민` 칸을 주제로 읽던 버그 제거 — 고민은 글자 그대로, 고민이 비면 멈춤 + 알림."""
+    def test_38_worry_field_never_read_as_topic_and_missing_worry_fills(self):
+        """② `고민` 칸을 주제로 읽던 버그 제거 — 고민은 글자 그대로, v4: 고민이 비면 대표 고민으로 채워 진행."""
         # (a) 연애 상품 + '고민: 결혼해도 될까요' → 고민이 그대로 남고 주제로 읽혀 사라지지 않는다
         po_a = "2026122900000421"
         memo_a = "\n".join([
@@ -1704,7 +1719,7 @@ class ReviewV3AddedTests(BaseCase):
         self.assertEqual(r3["processed"][0]["outcome"], "blocked")
         self.assertEqual(r3["processed"][0]["reason"], "TOPIC_MISMATCH")
 
-        # (d) 고민이 비면 멈추고 알림(WORRY_MISSING) — 빈 답을 지어내지 않는다
+        # (d) v4 — 고민이 비어도 멈추지 않는다: 그 주제의 대표 기본 고민으로 채워 진행(확인 문구 사용 안 함)
         po_d = "2026122900000424"
         memo_d = "\n".join([
             "1) 받으실 이메일: worry.d@example.com",
@@ -1716,12 +1731,15 @@ class ReviewV3AddedTests(BaseCase):
             "7) 지금 상황: 썸이 있어요",
         ])
         self.set_orders([self.make_order(po_id=po_d, code="ss-love-9900", memo=memo_d)])
+        alerts_before = len(self.alerts)
         r4 = self.poller.poll_once()
-        self.assertEqual(r4["processed"][0]["outcome"], "blocked")
-        self.assertEqual(r4["processed"][0]["reason"], "WORRY_MISSING")
-        self.assertEqual(self.state(po_d)["stage"], "needs_attention")
-        self.assertEqual(self.alerts[-1]["reason"], "WORRY_MISSING")
-        self.assertIsNone(self.order_of(po_d))
+        self.assertEqual(r4["processed"][0]["outcome"], "success")
+        self.assertEqual(self.state(po_d)["stage"], "dispatched")
+        qs_d = json.loads(self.order_of(po_d)["questions_json"])
+        self.assertEqual(len(qs_d), 1)
+        self.assertIn(qs_d[0], ss.latpeed.SUGGESTED["love"])
+        self.assertEqual(len(self.alerts), alerts_before)        # WORRY_MISSING 알림·확인 문구 없음
+        self.assertNotIn("WORRY_MISSING", [a["reason"] for a in self.alerts])
 
     def test_39_muse_ten_example_inputs(self):
         """⑤ 뮤즈가 올린 '손님이 적을 법한 글 10개' 그대로 — 통과 4건(3·7·10 시간모름, 4 윤달) · 멈춤+알림 2건(1 밤11시쯤, 8 자정쯤)."""
@@ -2043,6 +2061,398 @@ class ReviewV3AddedTests(BaseCase):
         self.assertFalse(any(p.endswith("/confirm") for p in paths))
         self.assertTrue(any(p.endswith("/product-orders/dispatch") for p in paths))
         self.assertFalse(hasattr(ss, "PATH_CONFIRM"))
+
+
+# ---------------------------------------------------------------------------
+# 10. v4 신규 — 라이브 서버 기준 사본·리뷰 8건(클로드·뮤즈 v3 검수)
+# ---------------------------------------------------------------------------
+CLAUDE_FOUR_HEAD = ("고민1: 언제 돈이 모일까요 고민2: 이직해도 될까요 고민3: 결혼은 언제쯤일까요")
+MUSE_FIVE = [
+    "고민1: 언제 돈이 모일까요 고민2: 이직해도 될까요 고민3: 결혼은 언제쯤일까요",
+    "1993/12/01 양력 오후 2시 30분 부산",
+    "고민: 돈 언제 모여요?, 이직해도 될까요?, 결혼해도 될까요?",
+    # 4·5번은 아래 시험에서 조립한다(이메일 2개 서로 다름 · '솔로')
+]
+
+
+class ReviewV4AddedTests(BaseCase):
+    def test_47_muse_five_required_inputs_verbatim(self):
+        """v4 ⑧ 뮤즈 5개 필수 테스트 원문 그대로 — 1·2·3·5 통과, 4는 멈춤+알림(문구 포함)."""
+        # (1) 번호 라벨 고민 1/2/3 — 고민 3개 그대로, '태어난 도시' 답 금지
+        memo1 = "\n".join([
+            "받으실 이메일: muse1.user@example.com",
+            "생년월일: 1990-03-15 양력",
+            "태어난 시각: 오후 2시 30분",
+            "성별: 남",
+            "태어난 도시: 부산",
+            MUSE_FIVE[0],
+            "지금 상황: 직장에서 월급 받아요",
+        ])
+        f1 = ip.parse_customer_input({"shippingMemo": memo1})
+        self.assertEqual(f1["worries"], ["언제 돈이 모일까요", "이직해도 될까요", "결혼은 언제쯤일까요"])
+        self.assertEqual(f1["city"], "부산")
+        self.assertFalse(any("태어난 도시" in w for w in f1["worries"]))
+        po1 = "2026122900000701"
+        self.set_orders([self.make_order(po_id=po1, code="ss-19800", memo=memo1,
+                                         product_option="주제: 재물·돈길")])
+        r1 = self.poller.poll_once()
+        self.assertEqual(r1["processed"][0]["outcome"], "success", r1["processed"][0])
+        self.assertEqual(self.state(po1)["topic"], "wealth")
+        q1 = json.loads(self.order_of(po1)["questions_json"])
+        self.assertEqual(q1, ["언제 돈이 모일까요", "이직해도 될까요", "결혼은 언제쯤일까요"])
+        self.assertNotIn("태어난 도시", json.dumps(q1, ensure_ascii=False))
+        b1 = json.loads(self.order_of(po1)["birth_json"])
+        self.assertEqual(b1["city"], "부산")
+        self.assertEqual(b1["time"], "14:30")
+
+        # (2) 시각과 도시가 같은 줄 — 부산으로 계산(서울 아님)
+        memo2 = "\n".join([
+            MUSE_FIVE[1],
+            "받으실 이메일: muse2.user@example.com",
+            "성별: 여",
+            "지금 상황: 썸이 있어요",
+            "고민: 결혼해도 될까요",
+        ])
+        f2 = ip.parse_customer_input({"shippingMemo": memo2})
+        self.assertEqual(f2["city"], "부산")
+        self.assertEqual(f2["time"], "14:30")
+        po2 = "2026122900000702"
+        self.set_orders([self.make_order(po_id=po2, code="ss-love-9900", memo=memo2)])
+        r2 = self.poller.poll_once()
+        self.assertEqual(r2["processed"][0]["outcome"], "success", r2["processed"][0])
+        b2 = json.loads(self.order_of(po2)["birth_json"])
+        self.assertEqual(b2["city"], "부산")
+        self.assertNotEqual(b2["city"], "서울")
+
+        # (3) 쉼표 한 줄 고민 → 고민 3개로 분리
+        memo3 = "\n".join([
+            "받으실 이메일: muse3.user@example.com",
+            "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20",
+            "성별: 여",
+            "태어난 곳: 서울",
+            MUSE_FIVE[2],
+            "지금 상황: 직장에서 월급 받아요",
+        ])
+        f3 = ip.parse_customer_input({"shippingMemo": memo3})
+        self.assertEqual(f3["worries"], ["돈 언제 모여요?", "이직해도 될까요?", "결혼해도 될까요?"])
+        po3 = "2026122900000703"
+        self.set_orders([self.make_order(po_id=po3, code="ss-19800", memo=memo3,
+                                         product_option="주제: 재물·돈길")])
+        r3 = self.poller.poll_once()
+        self.assertEqual(r3["processed"][0]["outcome"], "success", r3["processed"][0])
+        q3 = json.loads(self.order_of(po3)["questions_json"])
+        self.assertEqual(q3, ["돈 언제 모여요?", "이직해도 될까요?", "결혼해도 될까요?"])
+
+        # (4) 서로 다른 이메일 두 개 → 멈춤 + 알림(1:1 손님 문구 포함)
+        memo4 = "\n".join([
+            "받으실 이메일: first.mail@example.com",
+            "메일: second.mail@example.com",
+            "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20",
+            "성별: 여",
+            "태어난 곳: 서울",
+            "지금 상황: 썸이 있어요",
+            "고민: 결혼해도 될까요",
+        ])
+        po4 = "2026122900000704"
+        self.set_orders([self.make_order(po_id=po4, code="ss-love-9900", memo=memo4)])
+        r4 = self.poller.poll_once()
+        self.assertEqual(r4["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r4["processed"][0]["reason"], "EMAIL_MISMATCH")
+        self.assertEqual(self.state(po4)["stage"], "needs_attention")
+        self.assertIsNone(self.order_of(po4))
+        a4 = [a for a in self.alerts if a["reason"] == "EMAIL_MISMATCH"][-1]
+        self.assertEqual(
+            a4["customer_reply_template"],
+            "안녕하세요, 팔자결이에요. 주문 고맙습니다. 받으실 이메일이 비어 있거나 주소가 조금 달라 보여요. "
+            "이메일 주소를 한 번만 다시 적어 주세요. 알려 주시면 10분 안에 만들어 보내 드릴게요.")
+        self.assertIn("1:1", a4["customer_reply_privacy_note"])
+
+        # (5) 「솔로」 입력 → 라이브 사본 기준 통과(정규 문구 '지금은 혼자예요'로 매핑해 넘김)
+        po5 = "2026122900000705"
+        self.set_orders([self.make_order(po_id=po5, code="ss-love-9900", status="솔로")])
+        r5 = self.poller.poll_once()
+        self.assertEqual(r5["processed"][0]["outcome"], "success", r5["processed"][0])
+        self.assertEqual(self.order_of(po5)["status_label"], "지금은 혼자예요")
+
+    def test_48_premium_numbered_labels_and_meta_label_lines_excluded(self):
+        """v4 ② `고민1:/고민2:/고민3:` 정확히 3개 분리 + `태어난 도시:`·`성별:`·`이름:`·`이메일:` 줄은 고민 후보 제외."""
+        memo = "\n".join([
+            "이메일: labels.user@example.com",
+            "이름: 홍길동",
+            "생년월일: 1988-09-05 양력",
+            "태어난 시각: 오전 7시 10분",
+            "성별: 남",
+            "태어난 도시: 대전",
+            CLAUDE_FOUR_HEAD.replace("고민1: ", "고민1: "),
+            "지금 상황: 이직을 생각하고 있어요",
+        ])
+        f = ip.parse_customer_input({"shippingMemo": memo})
+        self.assertEqual(f["worries"], ["언제 돈이 모일까요", "이직해도 될까요", "결혼은 언제쯤일까요"])
+        self.assertEqual(len(f["worries"]), 3)
+        self.assertEqual(f["name"], "홍길동")
+        self.assertEqual(f["gender"], "male")
+        self.assertEqual(f["city"], "대전")
+        for meta in ("태어난 도시", "성별", "이름", "이메일", "대전"):
+            self.assertFalse(any(meta in w for w in f["worries"]), meta)
+
+        # 메타 라벨 줄만 있고 고민 라벨이 없는 메모 — 메타 줄이 고민 후보로 새지 않는다
+        memo2 = "\n".join([
+            "이메일: meta.only@example.com",
+            "이름(표지): 김하나",
+            "생년월일: 1991-02-03 양력",
+            "태어난 시각: 09:40",
+            "성별: 여",
+            "태어난 도시: 부산광역시",
+            "지금 상황: 썸이 있어요",
+        ])
+        f2 = ip.parse_customer_input({"shippingMemo": memo2})
+        self.assertEqual(f2["worries"], [])
+        self.assertEqual(f2["city"], "부산")
+
+        # 한 줄에 이어 적은 `고민1: … 고민2: … 고민3: …`도 정확히 3개
+        memo3 = "\n".join([
+            "이메일: inline.user@example.com",
+            "생년월일: 1990-01-01 양력",
+            "태어난 시각: 오후 3시",
+            "성별: 남",
+            "태어난 곳: 서울",
+            "지금 상황: 직장에서 월급 받아요",
+            CLAUDE_FOUR_HEAD,
+        ])
+        f3 = ip.parse_customer_input({"shippingMemo": memo3})
+        self.assertEqual(f3["worries"], ["언제 돈이 모일까요", "이직해도 될까요", "결혼은 언제쯤일까요"])
+
+    def test_49_one_line_comma_worries_split_and_default_fill_without_stop(self):
+        """v4 ③ 쉼표 한 줄 고민 분리 + 모자라거나 비어도 멈추지 않고 대표 기본 고민으로 채워 진행(확인 문구 없음)."""
+        # (a) 물음표 여러 개 쉼표 구분 → 분리
+        f = ip.parse_customer_input({"shippingMemo": "\n".join([
+            "받으실 이메일: comma.user@example.com", "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20", "성별: 여", "태어난 곳: 서울",
+            "지금 상황: 연애 중이에요",
+            "고민: 돈 언제 모여요?, 이직해도 될까요?, 결혼해도 될까요?"])})
+        self.assertEqual(f["worries"], ["돈 언제 모여요?", "이직해도 될까요?", "결혼해도 될까요?"])
+
+        # (b) 물음표 없이 쉼표로 이은 질문 꼴 3개도 분리
+        f2 = ip.parse_customer_input({"shippingMemo": "\n".join([
+            "받으실 이메일: comma2.user@example.com", "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20", "성별: 여", "태어난 곳: 서울",
+            "지금 상황: 연애 중이에요",
+            "고민: 돈 언제 모여요, 이직해도 될까요, 결혼해도 될까요"])})
+        self.assertEqual(f2["worries"], ["돈 언제 모여요", "이직해도 될까요", "결혼해도 될까요"])
+
+        # (c) 프리미엄(3문항)에 고민 1개 → 모자란 2개를 그 주제 대표 기본 고민으로 채워 멈추지 않고 진행
+        memo_c = "\n".join([
+            "받으실 이메일: fill.user@example.com", "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20", "성별: 남", "태어난 곳: 서울",
+            "지금 상황: 이직을 생각하고 있어요",
+            "고민: 올해 이직운이 궁금해요",
+        ])
+        po_c = "2026122900000721"
+        self.set_orders([self.make_order(po_id=po_c, code="ss-19800", memo=memo_c,
+                                         product_option="주제: 일·이직")])
+        rc = self.poller.poll_once()
+        self.assertEqual(rc["processed"][0]["outcome"], "success", rc["processed"][0])
+        qc = json.loads(self.order_of(po_c)["questions_json"])
+        self.assertEqual(len(qc), 3)
+        self.assertEqual(qc[0], "올해 이직운이 궁금해요")
+        self.assertEqual(len(set(qc)), 3)
+        for extra in qc[1:]:
+            self.assertIn(extra, ss.latpeed.SUGGESTED["work"])
+        self.assertEqual(self.alerts, [])
+
+        # (d) 고민 칸이 아예 비어도(고민 라인 없음) 멈추지 않고 대표 고민 3개로 진행
+        memo_d = "\n".join([
+            "받으실 이메일: empty.user@example.com", "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20", "성별: 여", "태어난 곳: 서울",
+            "지금 상황: 연애 중이에요",
+        ])
+        f4 = ip.parse_customer_input({"shippingMemo": memo_d})
+        self.assertEqual(f4["worries"], [])
+        po_d = "2026122900000722"
+        self.set_orders([self.make_order(po_id=po_d, code="ss-19800", memo=memo_d,
+                                         product_option="주제: 연애·결혼")])
+        rd = self.poller.poll_once()
+        self.assertEqual(rd["processed"][0]["outcome"], "success", rd["processed"][0])
+        qd = json.loads(self.order_of(po_d)["questions_json"])
+        self.assertEqual(len(qd), 3)
+        self.assertEqual(len(set(qd)), 3)
+        self.assertEqual(qd[0], ss.latpeed.SUGGESTED["love"][0])
+        for q in qd:
+            self.assertIn(q, ss.latpeed.SUGGESTED["love"])
+        self.assertNotIn("WORRY_MISSING", [a["reason"] for a in self.alerts])
+        self.assertEqual(self.alerts, [])
+
+        # (e) 9,900원도 고민이 비면 대표 고민 1개로 진행
+        po_e = "2026122900000723"
+        self.set_orders([self.make_order(po_id=po_e, code="ss-love-9900", memo=memo_d.replace(
+            "empty.user@example.com", "empty2.user@example.com"))])
+        re_ = self.poller.poll_once()
+        self.assertEqual(re_["processed"][0]["outcome"], "success", re_["processed"][0])
+        qe = json.loads(self.order_of(po_e)["questions_json"])
+        self.assertEqual(qe, [ss.latpeed.SUGGESTED["love"][0]])
+
+    def test_50_city_on_same_line_as_time_and_seoul_default(self):
+        """v4 ④ `1993/12/01 양력 오후 2시 30분 부산` 처럼 시각과 같은 줄에 있는 도시 추출 · 없으면 서울."""
+        f = ip.parse_customer_input({"shippingMemo": "\n".join([
+            "1993/12/01 양력 오후 2시 30분 부산",
+            "받으실 이메일: city1.user@example.com",
+            "성별: 여", "지금 상황: 썸이 있어요", "고민: 결혼해도 될까요"])})
+        self.assertEqual(f["city"], "부산")
+        self.assertEqual(f["time"], "14:30")
+
+        # 라벨이 붙은 시각 줄에 이어 적은 도시
+        f2 = ip.parse_customer_input({"shippingMemo": "\n".join([
+            "받으실 이메일: city2.user@example.com",
+            "생년월일: 1993-12-01 양력", "태어난 시각: 오후 2시 30분 대구",
+            "성별: 남", "지금 상황: 썸이 있어요", "고민: 결혼해도 될까요"])})
+        self.assertEqual(f2["city"], "대구")
+        self.assertEqual(f2["time"], "14:30")
+
+        # 도시가 아예 없으면 서울 기본(주문 계산에도 서울)
+        memo3 = "\n".join([
+            "받으실 이메일: city3.user@example.com",
+            "생년월일: 1993-12-01 양력", "태어난 시각: 오후 2시 30분",
+            "성별: 남", "지금 상황: 썸이 있어요", "고민: 결혼해도 될까요"])
+        f3 = ip.parse_customer_input({"shippingMemo": memo3})
+        self.assertIsNone(f3["city"])
+        po3 = "2026122900000731"
+        self.set_orders([self.make_order(po_id=po3, code="ss-love-9900", memo=memo3)])
+        r3 = self.poller.poll_once()
+        self.assertEqual(r3["processed"][0]["outcome"], "success", r3["processed"][0])
+        self.assertEqual(json.loads(self.order_of(po3)["birth_json"])["city"], "서울")
+
+    def test_51_two_different_emails_always_stop_with_alert(self):
+        """v4 ⑤ 서로 다른 이메일 2개면 어디에 있든 무조건 EMAIL_MISMATCH + 알림(짐작 금지)."""
+        # (a) 메모 안에 메일 두 개
+        memo_a = "\n".join([
+            "받으실 이메일: first.one@example.com", "메일: second.one@example.com",
+            "생년월일: 1994-05-12 양력", "태어난 시각: 13:20", "성별: 여",
+            "태어난 곳: 서울", "지금 상황: 썸이 있어요", "고민: 결혼해도 될까요"])
+        with self.assertRaises(ip.InputParseError) as c1:
+            ip.parse_customer_input({"shippingMemo": memo_a})
+        self.assertEqual(c1.exception.code, "EMAIL_MISMATCH")
+
+        # (b) 옵션 이메일 ≠ 메모 이메일
+        with self.assertRaises(ip.InputParseError) as c2:
+            ip.parse_customer_input({
+                "shippingMemo": memo_a.replace("second.one@example.com", "first.one@example.com"),
+                "productOption": "풀이를 받으실 이메일: other.mail@example.com"})
+        self.assertEqual(c2.exception.code, "EMAIL_MISMATCH")
+
+        # (c) 같은 이메일을 두 번 적은 것은 멈추지 않는다
+        f3 = ip.parse_customer_input({"shippingMemo": memo_a.replace(
+            "second.one@example.com", "first.one@example.com")})
+        self.assertEqual(f3["email"], "first.one@example.com")
+
+        # (d) 주문 전 구간 — 멈춤 + 알림에 손님 안내 문구 첨부, 주문 행 없음
+        po = "2026122900000741"
+        self.set_orders([self.make_order(po_id=po, code="ss-love-9900", memo=memo_a)])
+        r = self.poller.poll_once()
+        self.assertEqual(r["processed"][0]["outcome"], "blocked")
+        self.assertEqual(r["processed"][0]["reason"], "EMAIL_MISMATCH")
+        self.assertEqual(self.state(po)["stage"], "needs_attention")
+        self.assertIsNone(self.order_of(po))
+        a = [x for x in self.alerts if x["reason"] == "EMAIL_MISMATCH"][-1]
+        self.assertTrue(a["customer_reply_template"].startswith("안녕하세요, 팔자결이에요. 주문 고맙습니다. "))
+        self.assertTrue(a["customer_reply_template"].endswith("알려 주시면 10분 안에 만들어 보내 드릴게요."))
+        self.assertNotIn(po, json.dumps(a, ensure_ascii=False))
+        self.assertNotIn("first.one@example.com", json.dumps(a, ensure_ascii=False))
+
+    def test_52_customer_reply_templates_mapped_on_stop_alerts(self):
+        """v4 ⑦ 멈춤 알림에 1:1 손님 안내 문구 템플릿(customer_reply_template) + 개인정보 주의 메모."""
+        P, S = ss.CUSTOMER_REPLY_PREFIX, ss.CUSTOMER_REPLY_SUFFIX
+        expected = {
+            "EMAIL_MISSING": "받으실 이메일이 비어 있거나 주소가 조금 달라 보여요. 이메일 주소를 한 번만 다시 적어 주세요.",
+            "EMAIL_DOMAIN_TYPO": "받으실 이메일이 비어 있거나 주소가 조금 달라 보여요. 이메일 주소를 한 번만 다시 적어 주세요.",
+            "EMAIL_MISMATCH": "받으실 이메일이 비어 있거나 주소가 조금 달라 보여요. 이메일 주소를 한 번만 다시 적어 주세요.",
+            "TIME_APPROX_AT_BOUNDARY": "밤 11시를 넘으면 사주의 날짜가 바뀌어요. 태어난 시각이 11시 전인지 뒤인지 알려 주세요. 모르시면 모른다고 적어 주셔도 돼요.",
+            "TIME_BOUNDARY_AMBIGUOUS": "자정 앞뒤로 날짜가 헷갈리기 쉬워요. 적어 주신 날의 밤 12시가 하루가 시작될 때인지 끝날 때인지 알려 주세요.",
+            "TIME_AMBIGUOUS_AMPM": "태어난 시각이 오전인지 오후인지 알려 주세요.",
+            "CITY_UNKNOWN": "태어난 도시를 찾지 못했어요. 가까운 큰 도시 이름을 알려 주세요.",
+            "BIRTH_INVALID_DATE": "적어 주신 생년월일이 달력에 없는 날이에요. 양력인지 음력인지와 함께 다시 알려 주세요.",
+            "QUANTITY_NOT_ONE": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
+            "MULTI_PRODUCT_ORDER": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
+        }
+        for code, body in expected.items():
+            t = ss.customer_reply_for(code)
+            self.assertIsNotNone(t, code)
+            self.assertEqual(t["text"], f"{P} {body} {S}", code)
+            self.assertEqual(t["privacy_note"], ss.CUSTOMER_REPLY_PRIVACY_NOTE)
+            self.assertIn("1:1", t["privacy_note"])
+            self.assertIn("생일", t["privacy_note"])
+            self.assertIn("이메일", t["privacy_note"])
+            self.assertIn("다시 적지", t["privacy_note"])
+        # 멈춤 문구가 없는 사유(예: 성별 없음)는 템플릿 없음
+        self.assertIsNone(ss.customer_reply_for("GENDER_MISSING"))
+        self.assertIsNone(ss.customer_reply_for("WORRY_MISSING"))   # v4: 고민 빔은 멈추지 않는다
+
+        # 알림 단계 — 실제 주문으로 7가지 멈춤을 만들어 template 이 붙는지 확인
+        base = "\n".join([
+            "받으실 이메일: tpl.user@example.com", "생년월일: 1994-05-12 양력",
+            "태어난 시각: 13:20", "성별: 여", "태어난 곳: 서울",
+            "지금 상황: 썸이 있어요", "고민: 결혼해도 될까요"])
+        orders = [
+            ("2026122900000751", dict(code="ss-love-9900", email="typo.user@gmai.com"), "EMAIL_DOMAIN_TYPO"),
+            ("2026122900000752", dict(code="ss-love-9900", memo=base.replace("13:20", "밤 11시쯤")), "TIME_APPROX_AT_BOUNDARY"),
+            ("2026122900000753", dict(code="ss-love-9900", memo=base.replace("13:20", "자정쯤")), "TIME_BOUNDARY_AMBIGUOUS"),
+            ("2026122900000754", dict(code="ss-love-9900", memo=base.replace("13:20", "2시")), "TIME_AMBIGUOUS_AMPM"),
+            ("2026122900000755", dict(code="ss-love-9900", memo=base.replace("서울", "암스테르담")), "CITY_UNKNOWN"),
+            ("2026122900000756", dict(code="ss-love-9900", memo=base.replace("1994-05-12", "1994-02-30")), "BIRTH_INVALID_DATE"),
+            ("2026122900000757", dict(code="ss-love-9900", quantity=2), "QUANTITY_NOT_ONE"),
+        ]
+        details = [self.make_order(po_id=po, **kw) for po, kw, _ in orders]
+        self.set_orders(details)
+        res = self.poller.poll_once()
+        out = {p["product_order_id"]: p for p in res["processed"]}
+        for po, _kw, reason in orders:
+            self.assertEqual(out[po]["outcome"], "blocked", (po, out[po]))
+            self.assertEqual(out[po]["reason"], reason, po)
+            al = [a for a in self.alerts if a["reason"] == reason and a["at"]][-1]
+            self.assertEqual(al["customer_reply_template"], ss.customer_reply_for(reason)["text"], reason)
+            self.assertEqual(al["customer_reply_privacy_note"], ss.CUSTOMER_REPLY_PRIVACY_NOTE)
+            self.assertNotIn(po, json.dumps(al, ensure_ascii=False))
+
+    def test_53_poller_runs_on_live_server_copy_and_passes_canonical_status(self):
+        """v4 ① 시험은 라이브 서버(2026-12-29) 코드 사본으로 돌고, parse_draft_input 에 정규 상태 문구를 넘긴다."""
+        loaded = pathlib.Path(ss.latpeed.__file__).resolve()
+        live_copy = (HERE / "checkout-server" / "checkout").resolve()
+        manifest_path = HERE / "live_server_code_manifest.json"
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            files = manifest.get("files", manifest)
+            h = hashlib.md5(loaded.read_bytes()).hexdigest()
+            self.assertEqual(files["latpeed.py"]["md5"], h)
+            self.assertEqual(files["config.py"]["md5"],
+                             hashlib.md5(pathlib.Path(ss.config.__file__).read_bytes()).hexdigest())
+        if live_copy.exists():
+            self.assertTrue(str(loaded).startswith(str(live_copy)))
+        else:
+            self.assertTrue(hasattr(ss.latpeed, "parse_draft_input"))
+
+        # parse_draft_input 이 손님 원문('솔로')이 아니라 정규 문구('지금은 혼자예요')를 받는다
+        seen = []
+        orig = ss.latpeed.parse_draft_input
+
+        def _spy(body):
+            seen.append(body.get("statusLabel"))
+            return orig(body)
+
+        ss.latpeed.parse_draft_input = _spy
+        try:
+            po = "2026122900000761"
+            self.set_orders([self.make_order(po_id=po, code="ss-love-9900", status="솔로")])
+            r = self.poller.poll_once()
+            self.assertEqual(r["processed"][0]["outcome"], "success", r["processed"][0])
+        finally:
+            ss.latpeed.parse_draft_input = orig
+        self.assertEqual(seen, ["지금은 혼자예요"])
+        # 라이브 서버 검증은 옛 별칭 '솔로'를 모른다 — 정규 문구를 넘겼기 때문에 통과했다
+        with self.assertRaises(Exception):
+            orig({"productId": "topic_9900", "topic": "love", "birth": {"y": 1994, "m": 5, "d": 12},
+                  "time": "13:20", "city": "서울", "gender": "female", "worries": ["결혼해도 될까요"],
+                  "statusLabel": "솔로"})
 
 
 if __name__ == "__main__":

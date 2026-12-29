@@ -39,8 +39,8 @@ test_36_stopped_order_alert_within_three_minutes (__main__.ReviewV2AddedTests.te
 ⑤ 멈춘 주문 알림이 즉시(늦어도 2~3분 이내, 10분 SLA 안) 발동하는지 타이밍·호출 검증. ... ok
 test_37_option_topic_status_priority_and_legacy_status_phrases (__main__.ReviewV3AddedTests.test_37_option_topic_status_priority_and_legacy_status_phrases)
 ① 주제·상황은 옵션 우선 + 기존 상품 예시 5개(솔로·이별·월급 받는 직장인·이직 고민 중·직장 사람이 힘들어요) 지원. ... ok
-test_38_worry_field_never_read_as_topic_and_missing_worry_blocks (__main__.ReviewV3AddedTests.test_38_worry_field_never_read_as_topic_and_missing_worry_blocks)
-② `고민` 칸을 주제로 읽던 버그 제거 — 고민은 글자 그대로, 고민이 비면 멈춤 + 알림. ... ok
+test_38_worry_field_never_read_as_topic_and_missing_worry_fills (__main__.ReviewV3AddedTests.test_38_worry_field_never_read_as_topic_and_missing_worry_fills)
+② `고민` 칸을 주제로 읽던 버그 제거 — 고민은 글자 그대로, v4: 고민이 비면 대표 고민으로 채워 진행. ... ok
 test_39_muse_ten_example_inputs (__main__.ReviewV3AddedTests.test_39_muse_ten_example_inputs)
 ⑤ 뮤즈가 올린 '손님이 적을 법한 글 10개' 그대로 — 통과 4건(3·7·10 시간모름, 4 윤달) · 멈춤+알림 2건(1 밤11시쯤, 8 자정쯤). ... ok
 test_40_per_order_exception_isolation (__main__.ReviewV3AddedTests.test_40_per_order_exception_isolation)
@@ -57,10 +57,24 @@ test_45_baby_product_codes_removed (__main__.ReviewV3AddedTests.test_45_baby_pro
 ④ ss-baby-9900 / ss-baby-19800 제거 — 스토어 미판매 확정. ... ok
 test_46_dispatch_only_no_confirm_call (__main__.ReviewV3AddedTests.test_46_dispatch_only_no_confirm_call)
 ⑥ 공식 문서 확인 반영: 발주확인(confirm)은 필수 선행이 아니다 — dispatch 만 호출한다. ... ok
+test_47_muse_five_required_inputs_verbatim (__main__.ReviewV4AddedTests.test_47_muse_five_required_inputs_verbatim)
+v4 ⑧ 뮤즈 5개 필수 테스트 원문 그대로 — 1·2·3·5 통과, 4는 멈춤+알림(문구 포함). ... ok
+test_48_premium_numbered_labels_and_meta_label_lines_excluded (__main__.ReviewV4AddedTests.test_48_premium_numbered_labels_and_meta_label_lines_excluded)
+v4 ② `고민1:/고민2:/고민3:` 정확히 3개 분리 + `태어난 도시:`·`성별:`·`이름:`·`이메일:` 줄은 고민 후보 제외. ... ok
+test_49_one_line_comma_worries_split_and_default_fill_without_stop (__main__.ReviewV4AddedTests.test_49_one_line_comma_worries_split_and_default_fill_without_stop)
+v4 ③ 쉼표 한 줄 고민 분리 + 모자라거나 비어도 멈추지 않고 대표 기본 고민으로 채워 진행(확인 문구 없음). ... ok
+test_50_city_on_same_line_as_time_and_seoul_default (__main__.ReviewV4AddedTests.test_50_city_on_same_line_as_time_and_seoul_default)
+v4 ④ `1993/12/01 양력 오후 2시 30분 부산` 처럼 시각과 같은 줄에 있는 도시 추출 · 없으면 서울. ... ok
+test_51_two_different_emails_always_stop_with_alert (__main__.ReviewV4AddedTests.test_51_two_different_emails_always_stop_with_alert)
+v4 ⑤ 서로 다른 이메일 2개면 어디에 있든 무조건 EMAIL_MISMATCH + 알림(짐작 금지). ... ok
+test_52_customer_reply_templates_mapped_on_stop_alerts (__main__.ReviewV4AddedTests.test_52_customer_reply_templates_mapped_on_stop_alerts)
+v4 ⑦ 멈춤 알림에 1:1 손님 안내 문구 템플릿(customer_reply_template) + 개인정보 주의 메모. ... ok
+test_53_poller_runs_on_live_server_copy_and_passes_canonical_status (__main__.ReviewV4AddedTests.test_53_poller_runs_on_live_server_copy_and_passes_canonical_status)
+v4 ① 시험은 라이브 서버(2026-12-29) 코드 사본으로 돌고, parse_draft_input 에 정규 상태 문구를 넘긴다. ... ok
 test_01_official_bcrypt_signature_vector (__main__.TokenSignatureTests.test_01_official_bcrypt_signature_vector) ... ok
 test_02_token_cache_refresh_and_401_reissue (__main__.TokenSignatureTests.test_02_token_cache_refresh_and_401_reissue) ... ok
 
 ----------------------------------------------------------------------
-Ran 46 tests in 3.024s
+Ran 53 tests in 4.714s
 
 OK

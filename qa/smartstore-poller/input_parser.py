@@ -1,9 +1,17 @@
 # -*- coding: utf-8 -*-
-"""고객 입력 파서 (input_parser.py) v3 — 네이버 주문 원문(raw_order) → 고객 입력값.
+"""고객 입력 파서 (input_parser.py) v4 — 네이버 주문 원문(raw_order) → 고객 입력값.
 
 네이버가 '고객 입력을 어떤 칸으로 받는지'는 아직 정해지지 않았다(배송 메모 `shippingMemo` /
 선택 옵션 `productOption` / 주문 후 별도 폼 … 2026-12-29 기술지원 답신 대기). 그 방식이
 정해지거나 바뀌어도 **이 파일 하나만** 바꾸면 되도록 smartstore.py(주문 처리)와 분리한 어댑터다.
+
+v4 바뀐 점 (클로드·뮤즈 v3 검수 반영, 2026-12-29)
+  ② `고민1:`/`고민2:`/`고민3:` 번호 라벨을 정확히 3개로 분리(한 줄 `고민1: … 고민2: … 고민3: …` 포함).
+     `태어난 도시:`·`성별:`·`이름:`·`이메일:` 같은 라벨 줄은 고민 후보에서 제외한다.
+  ③ 쉼표·구분자 한 줄 고민(`돈 언제 모여요?, 이직해도 될까요?, 결혼해도 될까요?`)을 분리한다.
+     고민이 모자라거나 비어도 여기서는 멈추지 않는다(채우는 일은 smartstore.validate_customer_input 몫).
+  ④ 시각·생년월일과 같은 줄의 도시(`1993/12/01 양력 오후 2시 30분 부산`)를 찾는다 · 없으면 서울 기본.
+  ⑤ 서로 다른 이메일이 둘 이상 보이면(옵션·메모 어디에 있든) 무조건 EMAIL_MISMATCH.
 
 v3 바뀐 점 (클로드·뮤즈 리뷰 6건 반영)
   ① 주제·상황은 상품/선택 옵션으로만 결정 —
@@ -61,7 +69,7 @@ try:  # 격리 초안 실행용: 로컬 참고본(checkout-server)을 읽기 전
     from checkout import latpeed  # noqa: F401
 except ImportError:  # pragma: no cover
     _here = pathlib.Path(__file__).resolve().parent
-    for _cand in (_here.parent / "checkout-server", _here / "checkout-server",
+    for _cand in (_here / "checkout-server", _here.parent / "checkout-server",
                   pathlib.Path("/opt/paljagyeol/checkout-server")):
         if (_cand / "checkout" / "__init__.py").exists() and str(_cand) not in sys.path:
             sys.path.append(str(_cand))
@@ -338,17 +346,50 @@ def _parse_option_text(text: str) -> dict:
 # ---------------------------------------------------------------------------
 # 메모 라벨 나누기
 # ---------------------------------------------------------------------------
+_WORRY_LABEL_INLINE_RE = re.compile(r"[\s,/|]+(?=(?:고민|질문)\s*(?:[1-9]|[①-⑨])\s*[:：.)])")
+# 라벨: 한글/영문으로 시작해 글자로 끝난다(+ 고민1 같은 숫자 꼬리). '20:30'·'PM 2:30' 은 라벨이 아니다.
+_LABEL_RE = re.compile(
+    r"^([가-힣A-Za-z()·](?:[가-힣A-Za-z()·\s]{0,16}[가-힣A-Za-z()·])?[0-9①-⑨]?)\s*[:：]\s*(.*)$")
+
+
+def _expand_numbered_worry_labels(memo: str) -> str:
+    """한 줄에 이어 적은 `고민1: A 고민2: B 고민3: C` 를 줄마다 하나씩 나눈다(v4)."""
+    out = []
+    for raw in (memo or "").replace("\r", "\n").split("\n"):
+        for p in _WORRY_LABEL_INLINE_RE.split(raw):
+            if p.strip():
+                out.append(re.sub(r"^(\s*(?:\d+\s*[).]|[-*•·])?\s*)(고민|질문)\s+([1-9①-⑨])(\s*[:：.)])",
+                                  r"\1\2\3\4", p))
+    return "\n".join(out)
+
+
+def _is_worry_key(key: str) -> bool:
+    return bool(key) and ("고민" in key or "질문" in key)
+
+
+_META_KEY_WORDS = ("이메일", "메일", "생년월일", "생일", "양력", "음력", "시각", "시간",
+                   "이름", "표지", "닉네임", "성별", "태어난곳", "태어난도시", "도시",
+                   "출생지", "지역", "상황", "주제", "갈래", "토픽")
+
+
+def _is_meta_key(key: str) -> bool:
+    """이메일·생년월일·도시·성별·이름 같은 라벨 줄 — 고민 후보에서 뺀다(v4)."""
+    return bool(key) and any(k in key for k in _META_KEY_WORDS) and not _is_worry_key(key)
+
+
 def _split_lines(memo: str):
     """메모 → [(정규화 라벨, 값, 원문)] . 번호/불릿 접두어를 떼고 `라벨: 값` 을 나눈다."""
     out = []
-    for raw in (memo or "").replace("\r", "\n").split("\n"):
+    for raw in _expand_numbered_worry_labels(memo).split("\n"):
         s = raw.strip()
         if not s:
             continue
         s2 = _NUM_PREFIX.sub("", s, count=1)
         s2 = _BULLET_PREFIX.sub("", s2, count=1)
-        # 라벨은 한글/영문 짧은 이름만 — '20:30' 같은 시각의 콜론을 라벨로 오해하지 않는다
-        m = re.match(r"^([가-힣A-Za-z()\s·]{1,20})\s*[:：]\s*(.*)$", s2)
+        if not s2.strip():
+            continue
+        # 라벨은 한글/영문(+고민1 같은 숫자 꼬리) — '20:30' 같은 시각의 콜론을 라벨로 오해하지 않는다
+        m = _LABEL_RE.match(s2)
         if m:
             key = re.sub(r"\s+", "", m.group(1))
             out.append((key, m.group(2).strip(), s2))
@@ -464,6 +505,28 @@ def _gender_from_text(text: str):
     return latpeed.parse_gender_text(m.group(0))
 
 
+def _city_from_text(text: str):
+    """시각·생년월일과 같은 줄에 적은 도시(예: '1993/12/01 양력 오후 2시 30분 부산')를 찾는다(v4).
+
+    날짜·시각·성별·이메일 조각을 걷어낸 낱말에서만 73개 도시 이름을 찾는다 — 짐작하지 않는다.
+    """
+    s = str(text or "")
+    if not s:
+        return None
+    s = latpeed._EMAIL_RE.sub(" ", s)
+    s = _BIRTH_TOKEN_RE.sub(" ", s, count=1)
+    s = _CALENDAR_WORDS_RE.sub(" ", s)
+    s = _TIME_SNIPPET_RE.sub(" ", s)
+    s = _GENDER_WORD_RE.sub(" ", s)
+    for tok in re.split(r"[^가-힣A-Za-z]+", s):
+        if len(tok) < 2:
+            continue
+        city, matched = latpeed.parse_city_text(tok)
+        if matched:
+            return city
+    return None
+
+
 # ---------------------------------------------------------------------------
 # 자유 글 → 고민 문장 다듬기
 # ---------------------------------------------------------------------------
@@ -513,6 +576,35 @@ def _is_standalone_phrase(seg: str, end: int) -> bool:
     if seg[end] in " \t,./!?~·…":
         return True
     return nxt.startswith(("인데", "이고", "이에요", "예요", "입니다", "이라", "은", "는", "이", "가", "도"))
+
+
+def _split_worry_parts(value: str) -> list[str]:
+    """고민 한 줄 값 → 고민 조각들(v4).
+
+    - `돈 언제 모여요?, 이직해도 될까요?, 결혼해도 될까요?` 처럼 묻는 말이 여러 번 나오는
+      쉼표·구분자 고민을 나눈다(물음표 2개 이상 또는 질문 꼴 조각 2개 이상).
+    - 쉼표가 없는 한 문장은 그대로 둔다.
+    """
+    v = (value or "").strip()
+    if not v:
+        return []
+    if re.search(r"[/|]", v):
+        base = [p.strip() for p in re.split(r"\s*[/|]\s*", v) if p.strip()]
+    else:
+        base = [v]
+    out = []
+    for seg in base:
+        marks = seg.count("?") + seg.count("？")
+        parts = [p.strip() for p in re.split(r"[,，、;；]", seg) if p.strip()]
+        q_parts = sum(1 for p in parts if _QUESTION_RE.search(p))
+        if len(parts) >= 2 and (marks >= 2 or q_parts >= 2):
+            out.extend(parts)
+        elif marks >= 2:
+            chunks = [c.strip() for c in re.split(r"(?<=[?？])\s+", seg) if c.strip()]
+            out.extend(chunks if len(chunks) >= 2 else [seg])
+        else:
+            out.append(seg)
+    return out
 
 
 def _extract_worries(text: str, *, known_topic: str | None = None,
@@ -590,14 +682,21 @@ def parse_customer_input(raw_order: dict) -> dict:
         raise InputParseError("EMAIL_MISSING", "option_email_unreadable")
 
     # ------------------------------------------------------------ 1) 이메일
-    email_raw = _find(lines, "이메일", "메일")
-    memo_email = latpeed.normalize_email(email_raw) if email_raw is not None else None
-    if not memo_email:
-        m = latpeed._EMAIL_RE.search(memo)
-        memo_email = latpeed.normalize_email(m.group(0)) if m else None
-    if opt_email and memo_email and opt_email != memo_email:
-        raise InputParseError("EMAIL_MISMATCH", "option≠memo")
-    email = opt_email or memo_email
+    # v4 — 서로 다른 이메일이 둘 이상 보이면(옵션·메모 어디에 있든) 짐작하지 않고 멈춘다.
+    found_emails: list[str] = []
+    if opt_email:
+        found_emails.append(opt_email)
+    for m in latpeed._EMAIL_RE.finditer(memo or ""):
+        e = latpeed.normalize_email(m.group(0))
+        if e and e not in found_emails:
+            found_emails.append(e)
+    for m in latpeed._EMAIL_RE.finditer(opt_text or ""):
+        e = latpeed.normalize_email(m.group(0))
+        if e and e not in found_emails:
+            found_emails.append(e)
+    if len(found_emails) > 1:
+        raise InputParseError("EMAIL_MISMATCH", f"count={len(found_emails)}")
+    email = found_emails[0] if found_emails else None
     if not email:
         raise InputParseError("EMAIL_MISSING")
     typo = latpeed.detect_email_typo(email)
@@ -653,6 +752,14 @@ def parse_customer_input(raw_order: dict) -> dict:
             out["option_city"] = city
     else:
         out["city"] = None
+        # v4 — 시각·생년월일과 같은 줄에 적은 도시(예: '1993/12/01 양력 오후 2시 30분 부산')
+        for _k, _v, _raw in lines:
+            if not (_TIME_SNIPPET_RE.search(_raw) or _BIRTH_TOKEN_RE.search(_raw)):
+                continue
+            found_city = _city_from_text(_raw)
+            if found_city:
+                out["city"] = found_city
+                break
 
     # ------------------------------------------------------- 7) 상황(옵션 우선)
     status_from_label = _find(lines, "상황")
@@ -703,18 +810,29 @@ def parse_customer_input(raw_order: dict) -> dict:
                 # 한 줄에 다른 칸까지 섞여 들어온 값 — 필드 부분을 걷어내고 고민만 남긴다
                 worries.extend(_extract_worries(v))
             else:
-                for p in re.split(r"[/|]", v):
-                    c = latpeed._clean_worry(p.strip())
+                for p in _split_worry_parts(v):
+                    c = latpeed._clean_worry(p)
                     if c and c not in worries:
                         worries.append(c)
     elif worry_src:
         for p in worry_src:
-            c = latpeed._clean_worry(p.strip())
-            if c and c not in worries:
-                worries.append(c)
+            for q in _split_worry_parts(p):
+                c = latpeed._clean_worry(q)
+                if c and c not in worries:
+                    worries.append(c)
     elif not topic_in_memo:
-        # 라벨이 전혀 없는 자유 글(한 줄·번호 나열) — 남은 글에서 질문만 고른다
-        worries.extend(_extract_worries(memo))
+        # 라벨이 전혀 없는 자유 글(한 줄·번호 나열) — 남은 글에서 질문만 고른다.
+        # v4 — 라벨이 붙은 줄(태어난 도시·성별·이름·이메일 …)은 고민 후보에서 뺀다
+        #      (한 줄에 다른 칸과 섞여 들어온 경우에만 그 줄의 '묻는 말' 조각을 남긴다).
+        fb_parts = []
+        for key, val, raw in lines:
+            if not key or not _is_meta_key(key):
+                fb_parts.append(raw)
+            else:
+                for p in re.split(r"[/|]", val):
+                    if _QUESTION_RE.search(p):
+                        fb_parts.append(p)
+        worries.extend(_extract_worries("\n".join(fb_parts)))
 
     out["worries"] = worries[:3]
     out["warnings"] = []

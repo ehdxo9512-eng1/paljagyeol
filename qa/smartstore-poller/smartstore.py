@@ -1,9 +1,24 @@
 # -*- coding: utf-8 -*-
-"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v3.
+"""스마트스토어 주문 폴링·자동발송 모듈(smartstore.py) — v4.
 
-AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v3.
-격리 폴더(`work/paljagyeol/smartstore-poller-v3/`)에서 검증한다 — 실제 네이버 API 0 ·
+AUTO_DISPATCH_PLAN.md §4 설계 + 클로드·뮤즈 리뷰(2026-12-29) 반영 v4.
+격리 폴더(`work/paljagyeol/smartstore-poller-v4/`)에서 검증한다 — 실제 네이버 API 0 ·
 실제 메일 0 · 라이브 서버 수정 0.
+
+v3 → v4 바뀐 점 (클로드 `1587342254018666498`·`1587344906421018719`·`1587347650649399484` ·
+뮤즈 `1587344793011232902`·`1587347267294334997` v3 검수 반영)
+  1) **라이브 서버와 같은 최신 코드 사본으로 시험**: v4/checkout-server/checkout(2026-12-29 iwinv
+     /opt/paljagyeol/checkout-server/checkout 읽기 전용 사본, md5는 live_server_code_manifest.json)으로 돈다.
+     parse_draft_input 에는 손님 원문('솔로')이 아니라 이미 매핑한 정규 상태 문구('지금은 혼자예요')를 넘긴다.
+  2) **프리미엄 고민 3개 번호 라벨(`고민1:`/`고민2:`/`고민3:`) + 메타 라벨 줄 제외**(input_parser)
+  3) **쉼표·한 줄 고민 분리 + 부족/빔 시 기본 고민 채움** — 고민이 모자라도 멈추지 않고
+     그 주제의 대표 고민(SUGGESTED)으로 채운다(19,800원 3개 · 9,900원 1개).
+  4) **시각과 같은 줄의 도시 추출**(`1993/12/01 양력 오후 2시 30분 부산`) · 없으면 서울 기본(input_parser)
+  5) **서로 다른 이메일 2개 → 무조건 EMAIL_MISMATCH + 알림**(옵션·메모 어디에 있든)
+  6) **WORRY_MISSING → 「채워서 진행」 확정**: 고민이 빈 경우는 멈추지 않고 10분 안에 발송(확인 문구 사용 안 함).
+     이메일·생년월일·시각 경계·도시 불명·수량 ≥2 는 그대로 멈춤 + 알림.
+  7) **멈춤 알림에 1:1 손님 안내 문구 템플릿(`customer_reply_template`) + 개인정보 주의 메모**
+     — 클로드 확정 문구 그대로 매핑(앞·뒤 문장 포함).
 
 v2 → v3 바뀐 점 (클로드 `1587331173242245264` · 뮤즈 `1587332206580211923` · `1587334645312262327`)
   1) **주제·상황은 상품/선택 옵션으로만**: `option_topic`/`option_status` 우선(input_parser).
@@ -78,7 +93,7 @@ def _bootstrap_checkout_path() -> None:
     아무 일도 하지 않는다. 라이브 `/opt/paljagyeol` 은 수정하지 않는다.
     """
     here = pathlib.Path(__file__).resolve().parent
-    for cand in (here.parent / "checkout-server", here / "checkout-server",
+    for cand in (here / "checkout-server", here.parent / "checkout-server",
                  pathlib.Path("/opt/paljagyeol/checkout-server")):
         if (cand / "checkout" / "__init__.py").exists() and str(cand) not in sys.path:
             sys.path.append(str(cand))
@@ -131,6 +146,93 @@ SMARTSTORE_PRICES = {
     "topic_9900": 9900,
     "topic_19800": 19800,
 }
+
+# ---------------------------------------------------------------------------
+# v4 — 멈춘 주문 알림에 함께 붙이는 1:1 손님 안내 문구 템플릿 (클로드 확정 2026-12-29)
+#   앞에 PREFIX, 뒤에 SUFFIX 를 붙여 그대로 손님께 보낸다.
+#   ※ 손님의 생일·이메일을 답글에 다시 적지 않고, 1:1 문의로만 묻는다.
+#   ※ 고민이 빈 경우(WORRY_MISSING)는 v4에서 멈추지 않고 대표 고민으로 채워 진행하므로
+#      고민 확인 문구는 쓰지 않는다.
+# ---------------------------------------------------------------------------
+CUSTOMER_REPLY_PREFIX = "안녕하세요, 팔자결이에요. 주문 고맙습니다."
+CUSTOMER_REPLY_SUFFIX = "알려 주시면 10분 안에 만들어 보내 드릴게요."
+CUSTOMER_REPLY_PRIVACY_NOTE = (
+    "손님의 생일·이메일을 답글에 다시 적지 말고, 다른 사람이 볼 수 있는 상품 문의가 아닌 "
+    "1:1 문의로만 물어보세요. 답이 없으면 책을 만들지 말고 다음 날 한 번 더 물어보세요."
+)
+CUSTOMER_REPLY_BODIES = {
+    "email": "받으실 이메일이 비어 있거나 주소가 조금 달라 보여요. 이메일 주소를 한 번만 다시 적어 주세요.",
+    "time_night11": "밤 11시를 넘으면 사주의 날짜가 바뀌어요. 태어난 시각이 11시 전인지 뒤인지 알려 주세요. 모르시면 모른다고 적어 주셔도 돼요.",
+    "time_midnight": "자정 앞뒤로 날짜가 헷갈리기 쉬워요. 적어 주신 날의 밤 12시가 하루가 시작될 때인지 끝날 때인지 알려 주세요.",
+    "time_ampm": "태어난 시각이 오전인지 오후인지 알려 주세요.",
+    "city": "태어난 도시를 찾지 못했어요. 가까운 큰 도시 이름을 알려 주세요.",
+    "birth_date": "적어 주신 생년월일이 달력에 없는 날이에요. 양력인지 음력인지와 함께 다시 알려 주세요.",
+    "order_multiple": "주문이 두 건이라, 한 권씩 어떤 정보로 만들지 알려 주세요. 같은 상품을 잘못 두 번 주문하셨다면 하나는 취소해 드릴게요.",
+}
+CUSTOMER_REPLY_MAP = {
+    # 이메일 없음/오타/서로 다름
+    "EMAIL_MISSING": "email", "EMAIL_DOMAIN_TYPO": "email", "EMAIL_MISMATCH": "email",
+    # 밤 11시쯤 · 자정쯤 · 오전/오후 없음
+    "TIME_APPROX_AT_BOUNDARY": "time_night11",
+    "TIME_BOUNDARY_AMBIGUOUS": "time_midnight",
+    "TIME_AMBIGUOUS_AMPM": "time_ampm",
+    # 도시 못 읽음
+    "CITY_UNKNOWN": "city",
+    # 생일이 달력에 없는 날
+    "BIRTH_INVALID_DATE": "birth_date", "BIRTH_LUNAR_DATE_INVALID": "birth_date",
+    "BIRTH_LUNAR_LEAP_INVALID": "birth_date", "BIRTH_LUNAR_LEAP_AMBIGUOUS": "birth_date",
+    "BIRTH_OUT_OF_RANGE": "birth_date",
+    # 두 개 이상 주문(수량 ≥ 2 · 한 주문에 상품 2개)
+    "QUANTITY_NOT_ONE": "order_multiple", "MULTI_PRODUCT_ORDER": "order_multiple",
+}
+
+
+def customer_reply_for(code: str):
+    """멈춘 사유코드 → 1:1 손님 안내 문구(앞·뒤 문장 포함) | None."""
+    kind = CUSTOMER_REPLY_MAP.get(str(code or ""))
+    if not kind:
+        return None
+    body = CUSTOMER_REPLY_BODIES[kind]
+    return {
+        "kind": kind,
+        "body": body,
+        "text": f"{CUSTOMER_REPLY_PREFIX} {body} {CUSTOMER_REPLY_SUFFIX}",
+        "privacy_note": CUSTOMER_REPLY_PRIVACY_NOTE,
+    }
+
+
+def fill_default_worries(topic: str, product_id: str, worries) -> list:
+    """v4 — 고민이 비거나 3개보다 적으면 멈추지 않고 그 주제의 대표 기본 고민(SUGGESTED)으로 채운다.
+
+    19,800원(3문항)은 3개, 9,900원(1문항)은 1개까지. 신년(화면)은 고민 없음.
+    """
+    out = [w for w in (worries or []) if w]
+    need = 3 if product_id == "topic_19800" else (1 if product_id == "topic_9900" else 0)
+    if need <= 0 or len(out) >= need:
+        return out[:3]
+    cands = list((getattr(latpeed, "SUGGESTED", {}) or {}).get(topic) or [])
+    if not cands:
+        try:
+            cands = [config.TOPICS[topic]["sample_question"]]
+        except Exception:
+            cands = []
+    cleaned = []
+    for c in cands:
+        c = latpeed._clean_worry(c)
+        if c and c not in cleaned:
+            cleaned.append(c)
+    for c in cleaned:                      # 1차: 손님 고민과 겹치지 않는 대표 고민
+        if len(out) >= need:
+            break
+        if c in out or any(latpeed._q_overlap(c, w) for w in out):
+            continue
+        out.append(c)
+    for c in cleaned:                      # 2차: 자리가 모자라면 겹침을 풀고 채운다
+        if len(out) >= need:
+            break
+        if c not in out:
+            out.append(c)
+    return out[:3]
 
 
 def price_for(product_id: str) -> int:
@@ -684,8 +786,8 @@ def validate_customer_input(f: dict, product_id: str, topic: str) -> dict:
         raise MemoError("TOPIC_MISMATCH", f"option={out.get('option_topic')} code={topic}")
     if out.get("topic_in_memo") and out["topic_in_memo"] != topic:
         raise MemoError("TOPIC_MISMATCH", f"memo={out.get('topic_in_memo')} code={topic}")
-    if not out.get("worries"):
-        raise MemoError("WORRY_MISSING")
+    # v4 — 고민이 비지거나 3개보다 적어도 멈추지 않고 그 주제의 대표 기본 고민으로 채워 진행
+    out["worries"] = fill_default_worries(topic, product_id, out.get("worries"))
     return out
 
 
@@ -958,7 +1060,10 @@ class SmartstorePoller:
             pass
 
     def _alert(self, po_id, code: str, note: str = "", *, product_id=None, amount=None):
-        """멈춘 주문 알림 — 발견한 그 자리(같은 폴링 사이클)에서 즉시 발동한다."""
+        """멈춘 주문 알림 — 발견한 그 자리(같은 폴링 사이클)에서 즉시 발동한다.
+
+        v4: 멈춘 사유에 1:1 손님 안내 문구(customer_reply_template)를 함께 붙인다.
+        """
         payload = {
             "product_order_id_masked": mask_order_id(po_id),
             "reason": code,
@@ -967,6 +1072,11 @@ class SmartstorePoller:
             "product_id": product_id,
             "amount": amount,
         }
+        reply = customer_reply_for(code)
+        if reply:
+            payload["customer_reply_kind"] = reply["kind"]
+            payload["customer_reply_template"] = reply["text"]
+            payload["customer_reply_privacy_note"] = reply["privacy_note"]
         if self.alert_fn:
             try:
                 self.alert_fn(payload)
@@ -981,9 +1091,14 @@ class SmartstorePoller:
             msg = f"[{payload['reason']}] 주문 {payload['product_order_id_masked']}"
             if payload.get("note"):
                 msg += f" · {payload['note']}"
+            if payload.get("customer_reply_template"):
+                msg += f"\n↪ 1:1 손님 안내: {payload['customer_reply_template']}"
             alerts.notify_operator(
                 "smartstore_order_stopped", None, msg,
-                {"productId": payload.get("product_id"), "amount": payload.get("amount")},
+                {"productId": payload.get("product_id"), "amount": payload.get("amount"),
+                 "customer_reply_kind": payload.get("customer_reply_kind"),
+                 "customer_reply_template": payload.get("customer_reply_template"),
+                 "customer_reply_privacy_note": payload.get("customer_reply_privacy_note")},
             )
         except Exception:
             self._log("alert_failed", reason=payload.get("reason"))
@@ -1323,6 +1438,16 @@ class SmartstorePoller:
         except MemoError as e:
             return self._fail(po_id, e.code, e.note, product_id=product_id, amount=expected_price)
 
+        # v4 — parse_draft_input 에는 손님 원문(예: '솔로')이 아니라 이미 매핑한 정규 상태 문구
+        #      ('지금은 혼자예요')를 넘긴다(라이브 서버 검증이 옛 별칭을 모르기 때문).
+        status_label = None
+        if topic != "newyear":
+            status_label = resolve_status_label(topic, f.get("status"))
+            if status_label is None:
+                return self._fail(po_id, "STATUS_UNRECOGNIZED", "",
+                                  product_id=product_id, amount=expected_price)
+            f["status"] = status_label
+
         # 웹 초안과 같은 입력 검증(생년월일 실재성·시각·성별 등)을 한 번 더 통과시킨다
         try:
             draft = latpeed.parse_draft_input(build_draft_body(product_id, topic, f))
@@ -1331,9 +1456,8 @@ class SmartstorePoller:
                               getattr(e, "message", "")[:120],
                               product_id=product_id, amount=expected_price)
 
-        status_label = None
         if topic != "newyear":
-            status_label = resolve_status_label(topic, draft.get("statusLabel"))
+            status_label = resolve_status_label(topic, draft.get("statusLabel")) or status_label
             if status_label is None:
                 return self._fail(po_id, "STATUS_UNRECOGNIZED", "",
                                   product_id=product_id, amount=expected_price)
@@ -1597,7 +1721,7 @@ def is_new_payed_event(ev: dict) -> bool:
 def main(argv=None):
     import argparse
 
-    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v3")
+    ap = argparse.ArgumentParser(description="스마트스토어 주문 폴러(커머스 API → 자동발송) v4")
     ap.add_argument("--db", default=os.environ.get("SMARTSTORE_CHECKOUT_DB") or str(config.DATA_DIR / "checkout.db"))
     ap.add_argument("--pdf-dir", default=os.environ.get("SMARTSTORE_PDF_DIR") or None)
     ap.add_argument("--interval", type=float, default=float(os.environ.get("SMARTSTORE_POLL_INTERVAL_S", "60")))

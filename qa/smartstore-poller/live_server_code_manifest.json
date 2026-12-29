@@ -1,0 +1,103 @@
+{
+ "source": "iwinv /opt/paljagyeol/checkout-server/checkout (read-only copy)",
+ "fetched_at": "2026-12-29 15:02 KST",
+ "note": "라이브 서버 파이썬 코드 사본 — .env/DB/비밀값 제외. v4 시험이 이 사본으로 돈다.",
+ "latest_mtime_kst": "2026-12-29 10:44 KST",
+ "files": {
+  "__init__.py": {
+   "md5": "c9ec797125d18ad3499b193cb5238db5",
+   "bytes": 90,
+   "mtime_kst": "2026-12-21 14:03 KST"
+  },
+  "alerts.py": {
+   "md5": "d369bf4a5d1e9e42ec7d21c58c1c7499",
+   "bytes": 6020,
+   "mtime_kst": "2026-12-24 19:13 KST"
+  },
+  "app.py": {
+   "md5": "34c2fbeeac8b5781f70eca2d4f74196c",
+   "bytes": 78706,
+   "mtime_kst": "2026-12-29 10:44 KST"
+  },
+  "auto_library.py": {
+   "md5": "4236b117c7a09a8ceba1a3d3c5741ad3",
+   "bytes": 7693,
+   "mtime_kst": "2026-12-26 10:52 KST"
+  },
+  "config.py": {
+   "md5": "a44cca80a1aebafcfedb622eb9de6d8f",
+   "bytes": 14662,
+   "mtime_kst": "2026-12-28 13:03 KST"
+  },
+  "db.py": {
+   "md5": "40b4f8c6fa3b0f4b84985b9c1fe2fccb",
+   "bytes": 39877,
+   "mtime_kst": "2026-12-28 07:50 KST"
+  },
+  "delivery.py": {
+   "md5": "547d52a959815152167dc510a6d5f305",
+   "bytes": 9427,
+   "mtime_kst": "2026-12-28 13:03 KST"
+  },
+  "kakao_auth.py": {
+   "md5": "35a96003f47d403a8c71b72fde766db9",
+   "bytes": 39713,
+   "mtime_kst": "2026-12-26 10:27 KST"
+  },
+  "kakao_schema.py": {
+   "md5": "c71b53790da1f0d7fd09df593684b02d",
+   "bytes": 7089,
+   "mtime_kst": "2026-12-26 10:52 KST"
+  },
+  "latpeed.py": {
+   "md5": "2cb644359f4c58106505b9d7603610c6",
+   "bytes": 111739,
+   "mtime_kst": "2026-12-27 14:17 KST"
+  },
+  "library_api.py": {
+   "md5": "9fc058d5e86aac8afcf329f429d1b330",
+   "bytes": 26658,
+   "mtime_kst": "2026-12-28 13:03 KST"
+  },
+  "mailer.py": {
+   "md5": "cb30cd448d6d95d9e0fb3e611b293f86",
+   "bytes": 6453,
+   "mtime_kst": "2026-12-23 13:25 KST"
+  },
+  "maintenance.py": {
+   "md5": "76a89c2811fa7113a0b1bb4cb571be59",
+   "bytes": 15772,
+   "mtime_kst": "2026-12-28 07:50 KST"
+  },
+  "pdfgen.py": {
+   "md5": "9b2fa0016e15a0e696c9cd501d424cf9",
+   "bytes": 79710,
+   "mtime_kst": "2026-12-27 07:33 KST"
+  },
+  "portone.py": {
+   "md5": "db2a162765197e0aa18882057fde0a22",
+   "bytes": 10428,
+   "mtime_kst": "2026-12-21 14:03 KST"
+  },
+  "reviews_api.py": {
+   "md5": "ba3203e19d59728051620e5c25ce091e",
+   "bytes": 21724,
+   "mtime_kst": "2026-12-26 20:54 KST"
+  },
+  "reviews_schema.sql": {
+   "md5": "edaee7f706cf86e456c02e5dea07834a",
+   "bytes": 2944,
+   "mtime_kst": "2026-12-26 20:21 KST"
+  },
+  "stats.py": {
+   "md5": "e90516134da8e2ed338c54b8960532a1",
+   "bytes": 3374,
+   "mtime_kst": "2026-12-22 09:41 KST"
+  },
+  "worker.py": {
+   "md5": "e9fcb3fc52e5e22cb6b9e4cda276de59",
+   "bytes": 11487,
+   "mtime_kst": "2026-12-25 00:32 KST"
+  }
+ }
+}

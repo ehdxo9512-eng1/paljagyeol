@@ -1,0 +1,485 @@
+{
+ "at_kst": "2026-12-29 22:41:18",
+ "checks": {
+  "load.review_cards": {
+   "pass": true,
+   "detail": {
+    "cards": 4,
+    "expected": 4
+   }
+  },
+  "js.hooks": {
+   "pass": true,
+   "detail": true
+  },
+  "layout.no_horizontal_overflow": {
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  "title.text": {
+   "pass": true,
+   "detail": "후기"
+  },
+  "help.button_present": {
+   "pass": true,
+   "detail": {
+    "x": 211,
+    "y": -5.4,
+    "w": 44,
+    "h": 44,
+    "right": 255,
+    "bottom": 38.6
+   }
+  },
+  "help.circle_18px": {
+   "pass": true,
+   "detail": {
+    "x": 224,
+    "y": 7.6,
+    "w": 18,
+    "h": 18,
+    "right": 242,
+    "bottom": 25.6
+   }
+  },
+  "help.touch_44px": {
+   "pass": true,
+   "detail": {
+    "x": 211,
+    "y": -5.4,
+    "w": 44,
+    "h": 44,
+    "right": 255,
+    "bottom": 38.6
+   }
+  },
+  "help.beside_title": {
+   "pass": true,
+   "detail": {
+    "gap_px": 7,
+    "title_right": 217,
+    "circle_left": 224
+   }
+  },
+  "help.aria": {
+   "pass": true,
+   "detail": {
+    "title": {
+     "x": 173,
+     "y": 0,
+     "w": 44,
+     "h": 31.2,
+     "right": 217,
+     "bottom": 31.2
+    },
+    "btn": {
+     "x": 211,
+     "y": -5.4,
+     "w": 44,
+     "h": 44,
+     "right": 255,
+     "bottom": 38.6
+    },
+    "ic": {
+     "x": 224,
+     "y": 7.6,
+     "w": 18,
+     "h": 18,
+     "right": 242,
+     "bottom": 25.6
+    },
+    "titleText": "후기",
+    "btnLabel": "후기 운영정책 보기",
+    "btnTag": "BUTTON",
+    "icText": "?",
+    "hasHaspopup": "dialog",
+    "controls": "rvPolicy",
+    "hidden": true
+   }
+  },
+  "modal.initially_hidden": {
+   "pass": true,
+   "detail": true
+  },
+  "shot.title_390": {
+   "pass": true,
+   "detail": null
+  },
+  "modal.opens": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "role": "dialog"
+   }
+  },
+  "modal.title": {
+   "pass": true,
+   "detail": "후기 운영정책"
+  },
+  "modal.item_count": {
+   "pass": true,
+   "detail": 10
+  },
+  "modal.text:결제 후 제공되는 리포트 ": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:별점(1점~5점)": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:작성 즉시 게시": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:별점이 낮거나 불만을 적은": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:도용": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:도배": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:허위정보": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:개인정보·외부링크": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:10시·14시·18시·22": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:크몽·포스타입": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:24시간(1일) 이내": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:별도의 만료 기한이 없고": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:최신순": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:평점은 공개된 후기의 고객": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:비공개 처리된 후기는 후기": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.text:1:1 문의": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.old_avg_wording_gone": {
+   "pass": true,
+   "detail": null
+  },
+  "modal.old_hold_wording_gone": {
+   "pass": true,
+   "detail": null
+  },
+  "modal.close_button": {
+   "pass": true,
+   "detail": {
+    "x": 21,
+    "y": 774,
+    "w": 348,
+    "h": 48,
+    "right": 369,
+    "bottom": 822
+   }
+  },
+  "modal.no_clip_items": {
+   "pass": true,
+   "detail": {
+    "clippedItems": 0
+   }
+  },
+  "modal.no_scroll_needed": {
+   "pass": true,
+   "detail": {
+    "scrollH": 647,
+    "clientH": 647
+   }
+  },
+  "modal.no_horizontal_overflow": {
+   "pass": true,
+   "detail": {
+    "scrollW": 388,
+    "clientW": 388,
+    "docSW": 390
+   }
+  },
+  "modal.inside_viewport": {
+   "pass": true,
+   "detail": {
+    "panel": {
+     "x": 0,
+     "y": 196.4,
+     "w": 390,
+     "h": 647.6,
+     "right": 390,
+     "bottom": 844
+    },
+    "vh": 844
+   }
+  },
+  "modal.body_lock": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.tabbar_hidden": {
+   "pass": true,
+   "detail": "none"
+  },
+  "modal.focus_on_close": {
+   "pass": true,
+   "detail": "rvPolicyClose"
+  },
+  "shot.modal_390": {
+   "pass": true,
+   "detail": {
+    "size": 256461
+   }
+  },
+  "modal.closes_on_button": {
+   "pass": true,
+   "detail": {
+    "hidden": true,
+    "lock": false,
+    "active": "rvPolicyBtn"
+   }
+  },
+  "modal.focus_returns": {
+   "pass": true,
+   "detail": "rvPolicyBtn"
+  },
+  "modal.closes_on_escape": {
+   "pass": true,
+   "detail": true
+  },
+  "modal.closes_on_dim": {
+   "pass": true,
+   "detail": true
+  },
+  "sheet.copy_instant": {
+   "pass": true,
+   "detail": "결제하신 풀이 한 건에 후기 한 개를 남길 수 있어요.\n작성한 후기는 바로 게시돼요."
+  },
+  "sheet.post_done_message": {
+   "pass": true,
+   "detail": {
+    "done": {
+     "t": "후기가 게시됐어요.",
+     "hidden": false
+    },
+    "post_body": {
+     "orderCode": "ABCD2345",
+     "nickname": "인형준",
+     "rating": 5,
+     "body": "이번 패치 격리 시험용 정상 후기입니다. 바로 게시되는지 봐요.",
+     "consent": true,
+     "website": ""
+    }
+   }
+  },
+  "sheet.pending_done_message": {
+   "pass": true,
+   "detail": "후기를 잘 받았어요. 연락처나 주소(링크)처럼 확인이 필요한 말이 있어 살펴본 뒤 올려 드릴게요."
+  },
+  "sheet.crisis_done_message": {
+   "pass": true,
+   "detail": "적어 주신 글을 읽고 마음이 쓰였어요. 지금 많이 힘드시다면 풀이보다 먼저 이야기를 나눌 사람이 있으면 좋겠어요. 자살예방 상담전화 109는 언제든 전화하실 수 있어요."
+  },
+  "sheet.violence_done_message": {
+   "pass": true,
+   "detail": "적어 주신 글을 읽고 걱정이 됐어요. 지금 위험하시면 112에 먼저 전화해 주세요. 가정이나 연인 사이의 일은 여성긴급전화 1366, 아이 학교의 일은 117, 직장 안의 일은 1350에서 이야기를 들어 줘요."
+  },
+  "sheet.pending_fallback_not_published": {
+   "pass": true,
+   "detail": "후기를 잘 받았어요. 연락처나 주소(링크)처럼 확인이 필요한 말이 있어 살펴본 뒤 올려 드릴게요."
+  },
+  "sheet.post_count": {
+   "pass": true,
+   "detail": 5
+  },
+  "assets.review_assets_no_404": {
+   "pass": true,
+   "detail": []
+  },
+  "js.review_related_errors_0": {
+   "pass": true,
+   "detail": []
+  },
+  "js.pageerrors_0": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "facts": {
+  "geo": {
+   "title": {
+    "x": 173,
+    "y": 0,
+    "w": 44,
+    "h": 31.2,
+    "right": 217,
+    "bottom": 31.2
+   },
+   "btn": {
+    "x": 211,
+    "y": -5.4,
+    "w": 44,
+    "h": 44,
+    "right": 255,
+    "bottom": 38.6
+   },
+   "ic": {
+    "x": 224,
+    "y": 7.6,
+    "w": 18,
+    "h": 18,
+    "right": 242,
+    "bottom": 25.6
+   },
+   "titleText": "후기",
+   "btnLabel": "후기 운영정책 보기",
+   "btnTag": "BUTTON",
+   "icText": "?",
+   "hasHaspopup": "dialog",
+   "controls": "rvPolicy",
+   "hidden": true
+  },
+  "modal": {
+   "title": "후기 운영정책",
+   "itemCount": 10,
+   "panel": {
+    "x": 0,
+    "y": 196.4,
+    "w": 390,
+    "h": 647.6,
+    "right": 390,
+    "bottom": 844
+   },
+   "close": {
+    "x": 21,
+    "y": 774,
+    "w": 348,
+    "h": 48,
+    "right": 369,
+    "bottom": 822
+   },
+   "clippedItems": 0,
+   "panelScrollH": 647,
+   "panelClientH": 647,
+   "panelScrollW": 388,
+   "panelClientW": 388,
+   "bodyLock": true,
+   "tabbarDisplay": "none",
+   "activeId": "rvPolicyClose",
+   "docSW": 390
+  },
+  "bad_responses": [
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/sample_card_480.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/assets/mongsil/cloud_dosa_transparent.png"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/lantern_end.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/guide_cover_m.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/sample_card_480.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/sample_ilgan_480.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/sample_who_480.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/guide_cover.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/guide_thread.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/lantern_end.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/ilgan_2.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/thumb_work_350.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/thumb_love_350.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/thumb_wealth_350.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/thumb_baby_350.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/thumb_relation_350.webp"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/assets/mongsil/cloud_dosa_transparent.png"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/img/guide_cover.jpg"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/api/auth/me"
+   },
+   {
+    "status": 404,
+    "url": "http://127.0.0.1:39451/fonts/NanumSquareRoundR.ttf"
+   }
+  ],
+  "pageerrors_all": [],
+  "console_errors_count": 25
+ },
+ "ok": true
+}

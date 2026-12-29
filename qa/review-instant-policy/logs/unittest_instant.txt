@@ -1,0 +1,25 @@
+test_auto_visible_off_kill_switch (test_reviews_instant.InstantPublishApiTests.test_auto_visible_off_kill_switch) ... ok
+test_average_uses_visible_reviews_only (test_reviews_instant.InstantPublishApiTests.test_average_uses_visible_reviews_only) ... ok
+test_complaint_phrases_publish_immediately (test_reviews_instant.InstantPublishApiTests.test_complaint_phrases_publish_immediately) ... ok
+test_consent_rating_length_still_required (test_reviews_instant.InstantPublishApiTests.test_consent_rating_length_still_required) ... ok
+test_crisis_message_help_phone_without_cancel (test_reviews_instant.InstantPublishApiTests.test_crisis_message_help_phone_without_cancel) ... ok
+test_default_instant_publish (test_reviews_instant.InstantPublishApiTests.test_default_instant_publish) ... ok
+test_duplicate_body_held (test_reviews_instant.InstantPublishApiTests.test_duplicate_body_held) ... ok
+test_env_default_on_and_off (test_reviews_instant.InstantPublishApiTests.test_env_default_on_and_off) ... ok
+test_existing_hidden_rows_untouched (test_reviews_instant.InstantPublishApiTests.test_existing_hidden_rows_untouched) ... ok
+test_held_contact_not_in_public_payload (test_reviews_instant.InstantPublishApiTests.test_held_contact_not_in_public_payload) ... ok
+test_hold_message_split_from_published (test_reviews_instant.InstantPublishApiTests.test_hold_message_split_from_published) ... ok
+test_low_rating_instant_publish (test_reviews_instant.InstantPublishApiTests.test_low_rating_instant_publish) ... ok
+test_order_token_verification_still_required (test_reviews_instant.InstantPublishApiTests.test_order_token_verification_still_required) ... ok
+test_safety_filter_holds_instead_of_rejecting (test_reviews_instant.InstantPublishApiTests.test_safety_filter_holds_instead_of_rejecting) ... ok
+test_violence_message_harm_phone_without_cancel (test_reviews_instant.InstantPublishApiTests.test_violence_message_harm_phone_without_cancel) ... ok
+test_complaint_phrases_pass (test_reviews_instant.SafetyFilterUnitTests.test_complaint_phrases_pass) ... ok
+test_crisis_variants_caught (test_reviews_instant.SafetyFilterUnitTests.test_crisis_variants_caught) ... ok
+test_hold_reason_categories (test_reviews_instant.SafetyFilterUnitTests.test_hold_reason_categories) ... ok
+test_legacy_is_blocked_compatible (test_reviews_instant.SafetyFilterUnitTests.test_legacy_is_blocked_compatible) ... ok
+test_normal_reviews_pass (test_reviews_instant.SafetyFilterUnitTests.test_normal_reviews_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.061s
+
+OK

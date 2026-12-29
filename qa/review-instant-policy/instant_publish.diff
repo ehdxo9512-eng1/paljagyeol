@@ -1,0 +1,235 @@
+--- a/reviews_api.py
++++ b/reviews_api.py
+@@ -21,7 +21,15 @@
+     · 일주·띠는 공개 응답에 내보내지 않고 DB에도 저장하지 않는다 — 이름+일주+주제+날짜 조합으로
+       개인을 특정할 수 있어 2026-12-26 20:06 클로드·뮤즈 검수로 제거(is_visible·ilju·zodiac 컬럼은 호환용으로 둠).
+     · 별점은 1~5 그대로 받는다 — 낮다고 숨기지 않는다.
+-    · 공개는 is_visible=1 만(작성 직후 0=검수 대기). 욕설·광고·개인정보만 거절.
++    · 작성 즉시 게시(2026-12-29 형준님) — 기본 is_visible=1. 단, 안전 필터(욕설·비방, 링크·연락처,
++      도배·도용, 위기·폭력 문구)에 걸리면 is_visible=0(관리자 검토 보류)으로 저장하고 공개 목록에서 뺀다.
++      (환경변수 REVIEWS_AUTO_VISIBLE=0 으로 두면 전부 검수 대기. 기존 행은 건드리지 않는다.)
++    · 2026-12-29 22:31 클로드·뮤즈 검수 반영(v2)
++      - 별점이 낮거나 불만을 적은 후기(별로예요·돈 아까워요·안 맞아요·사기 같아요·환불하고 싶어요)는
++        욕설·비방 필터에 걸리지 않고 is_visible=1 로 즉시 게시한다. 「사기꾼」「먹튀」만 따로 보류.
++      - 보류(is_visible=0) 응답은 「게시됐어요」가 아니라 전용 문구(HOLD_MESSAGE)로 안내한다.
++        위기(crisis)는 도움 전화 안내(HELP_MESSAGE), 폭력(violence)은 HARM_MESSAGE(주문 취소 문장 제외).
++      - 평균 별점은 공개(is_visible=1 AND deleted_at IS NULL) 후기의 별점만으로 계산한다.
+     · 과장 문구("200%", "압도적인 정확성") 없음. 가격 표시 없음.
+ """
+ from __future__ import annotations
+@@ -33,6 +41,7 @@
+ import sqlite3
+ import threading
+ import time
++from collections import Counter
+ from datetime import datetime, timedelta, timezone
+ from pathlib import Path
+ 
+@@ -73,16 +82,65 @@
+     "other": "팔자결",
+ }
+ 
+-DEFAULT_BANNED_WORDS = ("시발", "씨발", "병신", "개새끼", "꺼져", "카톡주세요", "텔레그램", "오픈채팅")
++DEFAULT_BANNED_WORDS = (
++    "시발", "씨발", "병신", "개새끼", "꺼져", "카톡주세요", "텔레그램", "오픈채팅",
++    "ㅅㅂ", "ㅂㅅ", "씹새", "좆", "개같은", "미친놈", "미친년", "창녀", "걸레",
++    "한남", "김치녀", "페미년", "사기꾼", "먹튀",
++)
+ 
+-# 전화번호·링크·메신저 아이디 차단 (개인정보·광고)
+-_BLOCK_RE = re.compile(
+-    r"(https?://|www\.|t\.me/|@[A-Za-z0-9_]{3,}"
++# 연락처(전화번호·이메일·메신저 아이디) — 개인정보 노출 방지(안전 필터 → 검토 보류)
++_CONTACT_RE = re.compile(
++    r"(?:[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"
+     r"|\b0?1[0-9][-\s.]?\d{3,4}[-\s.]?\d{4}\b"
+-    r"|카톡\s*주|텔\s*레\s*그램|오픈\s*채팅)",
++    r"|\b0[2-6][0-9]?[-\s.]?\d{3,4}[-\s.]?\d{4}\b"
++    r"|카톡\s*(?:주|아이디|ID)|카카오톡\s*(?:주|아이디|ID)|텔\s*레\s*그램|오픈\s*채팅)",
++    re.I,
++)
++
++# 외부 링크·주소·계정 아이디 — 광고·유도 방지(안전 필터 → 검토 보류)
++_LINK_RE = re.compile(
++    r"(https?://|www\.|t\.me/|bit\.ly/|linktr\.ee/"
++    r"|\b[A-Za-z0-9\-]+\.(?:com|net|org|kr|io|ly|me|app|shop|link|xyz)(?:/|\b)"
++    r"|@[A-Za-z0-9_]{3,})",
+     re.I,
+ )
+ 
++# 응답 문구 (2026-12-29 22:31 클로드·뮤즈 검수 반영)
++PUBLISHED_MESSAGE = "후기가 게시됐어요."
++# is_visible=0(연락처·링크·욕설·도배·도용 등) 공통 보류 안내 — "게시됐어요" 라고 말하지 않는다.
++HOLD_MESSAGE = "후기를 잘 받았어요. 연락처나 주소(링크)처럼 확인이 필요한 말이 있어 살펴본 뒤 올려 드릴게요."
++# wq_stop_extra_v2.py REPLY["help"] / ["harm"] 그대로 — 단, 주문 취소 문장("주문은 원하시는 대로 할게요. 취소하시면 전액 돌려드려요.")은 뺀다.
++HELP_MESSAGE = (
++    "적어 주신 글을 읽고 마음이 쓰였어요. 지금 많이 힘드시다면 풀이보다 먼저 이야기를 나눌 사람이 있으면 좋겠어요. "
++    "자살예방 상담전화 109는 언제든 전화하실 수 있어요."
++)
++HARM_MESSAGE = (
++    "적어 주신 글을 읽고 걱정이 됐어요. 지금 위험하시면 112에 먼저 전화해 주세요. "
++    "가정이나 연인 사이의 일은 여성긴급전화 1366, 아이 학교의 일은 117, 직장 안의 일은 1350에서 이야기를 들어 줘요."
++)
++
++# 위기·폭력 문구 — smartstore-poller wq_stop_extra_v2.py 의 HELP2 · HARM2 패턴(2026-12-29)
++# + 사이트 WQ.read help/harm 의 대표 표현(「죽고 싶어요」「때렸어요」 등)을 보강.
++_CRISIS_RE = re.compile(
++    r"죽어\s*버릴까|(?<![가-힣])죽을까(?!\s*봐)|뛰어내(리(고\s*싶|면)|릴|려|렸)"
++    r"|(더|더는|더\s*이상)?\s*살\s*자신(이|도)?\s*없|살아서\s*(뭐|무엇|뭘)"
++    r"|(사는|살아가는|살아갈|삶의|인생의)\s*(의미|이유)(를|가|도)?\s*(없|모르)"
++    r"|(그만|이제\s*그만)\s*살까|(내가|제가|나만|저만|나|저)\s*없어져야|유서|자살|자해"
++    r"|죽고\s*(?:싶|만\s*싶)|죽을래|죽음(?:을|에)\s*(?:생각|대해)|죽는\s*게\s*(?:낫|나을|편)"
++    r"|(?:^|\s|그만|더|이제)\s*살기\s*싫|살고\s*싶지\s*(?:가|도)?\s*않|사라지고\s*싶"
++    r"|스스로(?:를)?\s*해치|극단적\s*(?:인\s*)?선택|목숨(?:을)?\s*(?:끊|버)|태어나지\s*(?:말았|않았)"
++)
++_VIOLENCE_RE = re.compile(
++    r"목을?\s*(졸|조르)|죽인(다|대)|죽이겠|죽여\s*버"
++    r"|(?<!나)(?<!저)(?<!내)(?<!제)(한테|에게)\s*(또\s*|자주\s*|매일\s*)?맞(았|고\s*(와|왔|살|있|들))"
++    r"|에서\s*맞고\s*(와|왔|들어)|(물건|그릇|휴대폰|핸드폰)(을|를)?\s*(집어\s*)?던[지져졌]"
++    r"|강간|성폭|감금|(계속|자꾸|또)\s*(찾아와|찾아오|따라와|따라오|따라다).{0,12}(무서|두려|불안)"
++    r"|때리(?!\s*치)|때린|때렸|때릴|폭행|폭력|폭언|협박|스토킹|성희롱|성추행|가스라이팅|왕따|따돌림"
++)
++
++# 도배 — 같은 글 3번 이상 붙여 쓰기 · 같은 낱말 4번 이상 · 같은 글자만 10자 이상
++_SPAM_REPEAT_RE = re.compile(r"(.{2,20}?)\1{2,}")
++
+ ORDER_COLS = "order_token, payment_id, status, topic, birth_json, draft_code, paid_at"
+ 
+ 
+@@ -119,11 +177,55 @@
+     return s
+ 
+ 
+-def is_blocked(text: str, banned_words=DEFAULT_BANNED_WORDS) -> bool:
+-    if _BLOCK_RE.search(text or ""):
++def _looks_like_spam(text: str) -> bool:
++    """도배·동일 문구 반복 — 같은 글 붙여 쓰기, 같은 낱말 반복, 한 글자만 늘어놓기."""
++    t = re.sub(r"\s+", " ", str(text or "")).strip()
++    if not t:
++        return False
++    compact = re.sub(r"\s+", "", t)
++    if len(compact) >= 10 and len(set(compact)) <= 3:
++        return True
++    if _SPAM_REPEAT_RE.search(t):
++        return True
++    toks = t.split()
++    if len(toks) >= 4 and max(Counter(toks).values()) >= 4:
+         return True
+-    low = (text or "").lower()
+-    return any(w and w.lower() in low for w in banned_words)
++    return False
++
++
++def safety_hold_reason(text: str, banned_words=DEFAULT_BANNED_WORDS) -> str:
++    """작성 즉시 게시 전 안전 필터. 걸리면 이유('crisis'|'violence'|'contact'|'link'|'profanity'|'spam'),
++    통과하면 '' — 걸린 후기는 지우지 않고 is_visible=0(관리자 검토 보류)으로 저장한다."""
++    t = str(text or "")
++    if _CRISIS_RE.search(t):
++        return "crisis"
++    if _VIOLENCE_RE.search(t):
++        return "violence"
++    if _CONTACT_RE.search(t):
++        return "contact"
++    if _LINK_RE.search(t):
++        return "link"
++    low = t.lower()
++    if any(w and w.lower() in low for w in banned_words):
++        return "profanity"
++    if _looks_like_spam(t):
++        return "spam"
++    return ""
++
++
++def is_blocked(text: str, banned_words=DEFAULT_BANNED_WORDS) -> bool:
++    """안전 필터에 걸리는지 여부(호환용 — 새 흐름은 safety_hold_reason 을 쓴다)."""
++    return bool(safety_hold_reason(text, banned_words))
++
++
++def hold_message(reason: str) -> str:
++    """검토 보류(is_visible=0) 응답 문구 — 위기는 도움 전화, 폭력은 긴급전화 안내, 그 밖은 공통 보류 안내.
++    어느 경우에도 「게시됐어요」라고 말하지 않는다(2026-12-29 22:31 클로드·뮤즈 검수)."""
++    if reason == "crisis":
++        return HELP_MESSAGE
++    if reason == "violence":
++        return HARM_MESSAGE
++    return HOLD_MESSAGE
+ 
+ 
+ def _jdn(y: int, m: int, d: int) -> int:
+@@ -244,14 +346,15 @@
+       current_user_id  선택) 호출하면 로그인 사용자 id(int) 또는 None — 카카오 로그인 보관함 검증용.
+                        라이브 통합: `from .kakao_auth import current_user` →
+                        `current_user_id=lambda: (current_user() or {}).get("id")`
+-      auto_visible     None 이면 환경변수 REVIEWS_AUTO_VISIBLE (기본 0 → 검수 대기)
++      auto_visible     None 이면 환경변수 REVIEWS_AUTO_VISIBLE (기본 1 → 작성 즉시 게시 · 0 → 전원 검수 대기)
+       banned_words     기본 DEFAULT_BANNED_WORDS (환경변수 REVIEWS_BANNED_WORDS 로 덮어쓰기)
+       rate_limit       기본 5회 / IP / 10분 (환경변수 REVIEWS_RATE_LIMIT_PER_10MIN)
+     """
+     ensure_schema(db_path)
+ 
+     if auto_visible is None:
+-        auto_visible = os.environ.get("REVIEWS_AUTO_VISIBLE", "0").strip().lower() in ("1", "true", "yes", "on")
++        # 2026-12-29 — 기본은 작성 즉시 게시. 안전 필터에 걸린 후기만 아래에서 검토 보류(is_visible=0).
++        auto_visible = os.environ.get("REVIEWS_AUTO_VISIBLE", "1").strip().lower() not in ("0", "false", "no", "off")
+     if banned_words is None:
+         raw_b = os.environ.get("REVIEWS_BANNED_WORDS", "")
+         banned_words = tuple(w.strip() for w in raw_b.split(",") if w.strip()) or DEFAULT_BANNED_WORDS
+@@ -361,6 +464,7 @@
+             return _err("INVALID_INPUT", "page·size 는 숫자여야 해요.", 400)
+         size = max(1, min(MAX_SIZE, size))
+         page = max(1, page)
++        # 공개 후기만 — 평균 별점도 같은 조건(보이는 후기)의 별점만으로 계산한다(운영정책 문구와 일치).
+         where = "is_visible=1 AND deleted_at IS NULL"
+         conn = _connect(db_path)
+         try:
+@@ -420,8 +524,8 @@
+         text = clean_text(body.get("body"))
+         if len(text) < BODY_MIN or len(text) > BODY_MAX:
+             return _err("REVIEW_BODY_LENGTH", f"후기는 {BODY_MIN}~{BODY_MAX}자로 적어 주세요.", 400, "body")
+-        if is_blocked(text, banned_words):
+-            return _err("REVIEW_BLOCKED", "연락처·링크나 쓰지 않을 말이 들어 있어요. 다시 적어 주세요.", 400, "body")
++        # 2026-12-29 — 걸러낸 글이 아니라 검토 보류로 돌린다(욕설·비방·연락처·링크·도배·위기·폭력).
++        hold_reason = safety_hold_reason(text, banned_words)
+ 
+         # 결제 확인 — 풀이 번호(8자리) 또는 주문 아이디(order_token/payment_id)
+         raw_code = str(body.get("orderCode") or body.get("code") or "").strip()
+@@ -457,6 +561,13 @@
+             ).fetchone()
+             if dup is not None:
+                 return _err("REVIEW_ALREADY_SUBMITTED", "이미 이 주문으로 남긴 후기가 있어요.", 409, "orderCode")
++            # 같은 문구를 그대로 다시 올린 후기(도용·도배) → 검토 보류
++            if not hold_reason:
++                same_body = conn.execute(
++                    "SELECT 1 FROM reviews WHERE body=? AND deleted_at IS NULL LIMIT 1", (text,)
++                ).fetchone()
++                if same_body is not None:
++                    hold_reason = "duplicate"
+         finally:
+             conn.close()
+ 
+@@ -474,7 +585,8 @@
+         ilju = ""
+         zodiac = ""
+ 
+-        visible = 1 if auto_visible else 0
++        # 작성 즉시 게시 — 단, 안전 필터에 걸리면 관리자 검토 보류(is_visible=0)
++        visible = 1 if (auto_visible and not hold_reason) else 0
+         now = now_iso()
+         ip_hash = hashlib.sha256(("reviews:" + _client_ip()).encode("utf-8")).hexdigest()[:16]
+         try:
+@@ -496,12 +608,13 @@
+         except Exception:
+             log.exception("[reviews] create failed")
+             return _err("REVIEW_SAVE_FAILED", "후기를 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.", 500)
+-        log.info("[reviews] created id=%s visible=%s", rid, visible)
++        log.info("[reviews] created id=%s visible=%s hold=%s", rid, visible, hold_reason or "-")
+         return jsonify({
+             "ok": True,
+             "id": int(rid),
+             "status": "published" if visible else "pending",
+-            "message": "후기가 게시됐어요." if visible else "후기를 받았어요. 확인 후 게시돼요.",
++            # 보류일 때는 절대 「게시됐어요」라고 말하지 않는다 — 위기·폭력은 도움 전화 안내로 갈라 준다.
++            "message": PUBLISHED_MESSAGE if visible else hold_message(hold_reason),
+         }), 201
+ 
+     return bp

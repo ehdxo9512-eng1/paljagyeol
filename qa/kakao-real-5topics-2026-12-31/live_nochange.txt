@@ -1,0 +1,27 @@
+라이브 무변경 확인 — 2026-12-31 (KST) 5주제 진짜 풀이 e2e 실행 후
+
+[HTTP GET — 읽기 전용]
+https://paljagyeol.com/ → HTTP 200 · 1138637B · md5 1347eead4ae320fa5047d97e32eb3cc4
+https://paljagyeol.com/privacy.html → HTTP 200 · 9294B · md5 df0ccbc42b931fd8b3636056cab4dc75
+https://api.paljagyeol.com/api/kakao/free-trial → HTTP 404 (라이브에는 무료 맛보기 API 없음 · 404)
+
+[SSH 읽기 전용 md5 — /opt/paljagyeol (변경 0)]
+653d60d87ded9257065967302c46adc6  /opt/paljagyeol/topic_maker_v2.html
+1347eead4ae320fa5047d97e32eb3cc4  /opt/paljagyeol/pages-repo/index.html
+df0ccbc42b931fd8b3636056cab4dc75  /opt/paljagyeol/pages-repo/privacy.html
+34c2fbeeac8b5781f70eca2d4f74196c  /opt/paljagyeol/checkout-server/checkout/app.py
+a44cca80a1aebafcfedb622eb9de6d8f  /opt/paljagyeol/checkout-server/checkout/config.py
+40b4f8c6fa3b0f4b84985b9c1fe2fccb  /opt/paljagyeol/checkout-server/checkout/db.py
+547d52a959815152167dc510a6d5f305  /opt/paljagyeol/checkout-server/checkout/delivery.py
+35a96003f47d403a8c71b72fde766db9  /opt/paljagyeol/checkout-server/checkout/kakao_auth.py
+c71b53790da1f0d7fd09df593684b02d  /opt/paljagyeol/checkout-server/checkout/kakao_schema.py
+e9fcb3fc52e5e22cb6b9e4cda276de59  /opt/paljagyeol/checkout-server/checkout/worker.py
+74d0556fb741bf5b0b350a4bceed2261  /opt/paljagyeol/checkout-server/checkout/templates/report.html
+---
+/opt/paljagyeol/topic_maker_v2.html 8259254 2026-12-29 12:37:59.362032856 +0900
+/opt/paljagyeol/pages-repo/index.html 1138637 2026-12-30 20:35:16.814545456 +0900
+---
+10
+20810
+---
+live_healthz=200

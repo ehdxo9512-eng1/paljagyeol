@@ -1,0 +1,106 @@
+{
+ "love": {
+  "chosen": "지금은 혼자예요",
+  "alt": "연애 중이에요",
+  "pages": 8,
+  "alt_pages": 8,
+  "changed_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "diff_heads": [
+   [
+    4,
+    "인연이 있는 곳",
+    "둘이 가 보면 좋은 곳"
+   ],
+   [
+    7,
+    "연애에서 되풀이되는 일",
+    "둘 사이에 되풀이되는 일"
+   ]
+  ],
+  "example": {
+   "page": 1,
+   "onlyA": [
+    "사람을,",
+    "인연의"
+   ],
+   "onlyB": [
+    "두",
+    "마음을,",
+    "사람의"
+   ]
+  },
+  "a_same_as_probe": false
+ },
+ "work": {
+  "chosen": "이직을 생각하고 있어요",
+  "alt": "취업을 준비하고 있어요",
+  "pages": 8,
+  "alt_pages": 8,
+  "changed_pages": [],
+  "diff_heads": [],
+  "example": null,
+  "a_same_as_probe": false
+ },
+ "wealth": {
+  "chosen": "직장에서 월급 받아요",
+  "alt": "사업·가게를 해요",
+  "pages": 8,
+  "alt_pages": 8,
+  "changed_pages": [],
+  "diff_heads": [],
+  "example": null,
+  "a_same_as_probe": false
+ },
+ "relation": {
+  "chosen": "가족 사이가 고민이에요",
+  "alt": "친구 사이가 고민이에요",
+  "pages": 8,
+  "alt_pages": 8,
+  "changed_pages": [],
+  "diff_heads": [],
+  "example": null,
+  "a_same_as_probe": false
+ },
+ "baby": {
+  "chosen": "자연스럽게 기다리고 있어요",
+  "alt": "시험관이나 인공수정을 준비해요",
+  "pages": 8,
+  "alt_pages": 8,
+  "changed_pages": [
+   4
+  ],
+  "diff_heads": [],
+  "example": {
+   "page": 4,
+   "onlyA": [
+    "이",
+    "“서두르지",
+    "말을",
+    "않아도",
+    "먹으렴.”",
+    "된단다.",
+    "꺼내",
+    "다시"
+   ],
+   "onlyB": [
+    "가는",
+    "한",
+    "병원",
+    "“여기까지",
+    "아침에",
+    "읽고",
+    "온&nbsp;것만으로도",
+    "쉬려무나.”"
+   ]
+  },
+  "a_same_as_probe": false
+ }
+}

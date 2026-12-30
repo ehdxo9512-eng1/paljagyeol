@@ -1,0 +1,70 @@
+{
+ "perTopic": {
+  "love": {
+   "worker_elapsed_ms": 6551,
+   "worker_elapsed_s": 6.55,
+   "screen_started_at": "2026-12-30T16:51:11+00:00",
+   "screen_ready_at": "2026-12-30T16:51:18+00:00",
+   "click_to_post_resp_s": 0.16,
+   "click_to_ready_s": 6.92,
+   "click_to_done_modal_s": 7.87,
+   "event_wall_s": 7.0
+  },
+  "work": {
+   "worker_elapsed_ms": 6019,
+   "worker_elapsed_s": 6.02,
+   "screen_started_at": "2026-12-30T16:51:40+00:00",
+   "screen_ready_at": "2026-12-30T16:51:46+00:00",
+   "click_to_post_resp_s": 0.2,
+   "click_to_ready_s": 6.31,
+   "click_to_done_modal_s": 7.91,
+   "event_wall_s": 6.0
+  },
+  "wealth": {
+   "worker_elapsed_ms": 9379,
+   "worker_elapsed_s": 9.38,
+   "screen_started_at": "2026-12-30T16:52:17+00:00",
+   "screen_ready_at": "2026-12-30T16:52:26+00:00",
+   "click_to_post_resp_s": 0.2,
+   "click_to_ready_s": 9.81,
+   "click_to_done_modal_s": 10.51,
+   "event_wall_s": 9.0
+  },
+  "relation": {
+   "worker_elapsed_ms": 6853,
+   "worker_elapsed_s": 6.85,
+   "screen_started_at": "2026-12-30T16:52:49+00:00",
+   "screen_ready_at": "2026-12-30T16:52:55+00:00",
+   "click_to_post_resp_s": 0.18,
+   "click_to_ready_s": 7.2,
+   "click_to_done_modal_s": 7.9,
+   "event_wall_s": 6.0
+  },
+  "baby": {
+   "worker_elapsed_ms": 6959,
+   "worker_elapsed_s": 6.96,
+   "screen_started_at": "2026-12-30T16:53:40+00:00",
+   "screen_ready_at": "2026-12-30T16:53:47+00:00",
+   "click_to_post_resp_s": 0.53,
+   "click_to_ready_s": 7.84,
+   "click_to_done_modal_s": 8.28,
+   "event_wall_s": 7.0
+  }
+ },
+ "worker_elapsed_s": {
+  "avg": 7.15,
+  "min": 6.02,
+  "max": 9.38,
+  "n": 5,
+  "click_to_ready_s": {
+   "avg": 7.62,
+   "min": 6.31,
+   "max": 9.81
+  },
+  "click_to_done_modal_s": {
+   "avg": 8.49,
+   "min": 7.87,
+   "max": 10.51
+  }
+ }
+}

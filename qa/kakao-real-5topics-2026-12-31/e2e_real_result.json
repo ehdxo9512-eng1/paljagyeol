@@ -1,0 +1,4374 @@
+{
+ "at_kst": "2026-12-31 01:53:26",
+ "checks": {
+  "T-love 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+     "mail": "sent"
+    },
+    "tries": 27
+   }
+  },
+  "T-love 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-love /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-love 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     696620,
+     203659,
+     210071,
+     935061,
+     215264,
+     269699,
+     203755,
+     204986
+    ]
+   }
+  },
+  "T-love 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-love 이름·주제가 표지 본문에 정확히 반영(「김서윤님의 연애 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "丙 子 辛 卯 庚 戌 庚 辰 김서윤님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-love 고른 상황(「솔로·썸」) 본문 반영 마커 3/3": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   }
+  },
+  "T-love 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/Oh5utx6A/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "mail": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "api": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "library": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+    "library_screen": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen"
+   }
+  },
+  "T-love 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "300198817c8bbbc8",
+     "email": "300198817c8bbbc8",
+     "free_api": "300198817c8bbbc8",
+     "library": "300198817c8bbbc8"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-love DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status_label": "지금은 혼자예요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-love DB 생년월일·시각·도시·성별이 입력과 일치(1996-03-14 08:20 서울 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-love 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-work 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+     "mail": "pending"
+    },
+    "tries": 24
+   }
+  },
+  "T-work 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-work /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 일 사주 한 판",
+     "타고난 일터 자리",
+     "내가 빛나는 자리",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 지원하고 제안하기 좋아요",
+     "자꾸 걸려 넘어지는 곳",
+     "내가 움직일 방향은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-work 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     925026,
+     200056,
+     214392,
+     959658,
+     200461,
+     271717,
+     192016,
+     205860
+    ]
+   }
+  },
+  "T-work 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-work 이름·주제가 표지 본문에 정확히 반영(「박도현님의 일 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "辛 未 戊 戌 丙 子 己 亥 박도현님의 일 이야기 일의 때와 자리를, 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-work 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/FSmRDJLE/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "mail": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "api": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "library": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+    "library_screen": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen"
+   }
+  },
+  "T-work 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "b25c7fec0eb6e6b0",
+     "email": "b25c7fec0eb6e6b0",
+     "free_api": "b25c7fec0eb6e6b0",
+     "library": "b25c7fec0eb6e6b0"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-work DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "work",
+    "customer_name": "박도현",
+    "status_label": "이직을 생각하고 있어요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-work DB 생년월일·시각·도시·성별이 입력과 일치(1991-11-02 22:10 부산 male)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1991,
+     "m": 11,
+     "d": 2,
+     "time": "22:10",
+     "unknownTime": false,
+     "leap": false,
+     "city": "부산",
+     "gender": "male"
+    }
+   }
+  },
+  "T-work 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-wealth 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+     "mail": "sent"
+    },
+    "tries": 38
+   }
+  },
+  "T-wealth 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-wealth /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 재물 사주 한 판",
+     "돈의 별",
+     "열두 달 돈의 흐름",
+     "등불 아래 한 해의 살림",
+     "2027년 1월 · 한 번 더 살피는 달",
+     "돈이 새는 이유",
+     "돈을 지키는 자리는 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-wealth 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     821633,
+     184461,
+     196784,
+     139462,
+     809612,
+     199543,
+     191267,
+     201801
+    ]
+   }
+  },
+  "T-wealth 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-wealth 이름·주제가 표지 본문에 정확히 반영(「이지아님의 재물 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "戊 辰 己 未 己 卯 辛 未 이지아님의 재물 이야기 내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-wealth 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/1eZvQ6E_/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "mail": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "api": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "library": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+    "library_screen": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen"
+   }
+  },
+  "T-wealth 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "ce9fc8e30d9ffa42",
+     "email": "ce9fc8e30d9ffa42",
+     "free_api": "ce9fc8e30d9ffa42",
+     "library": "ce9fc8e30d9ffa42"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-wealth DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "wealth",
+    "customer_name": "이지아",
+    "status_label": "직장에서 월급 받아요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-wealth DB 생년월일·시각·도시·성별이 입력과 일치(1988-07-23 14:45 대구 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1988,
+     "m": 7,
+     "d": 23,
+     "time": "14:45",
+     "unknownTime": false,
+     "leap": false,
+     "city": "대구",
+     "gender": "female"
+    }
+   }
+  },
+  "T-wealth 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-relation 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+     "mail": "pending"
+    },
+    "tries": 28
+   }
+  },
+  "T-relation 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-relation /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사람 사주 한 판",
+     "사람들이 먼저 보는 내 얼굴",
+     "귀인 그림",
+     "힘이 붙는 세 달",
+     "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "곁에 둘 사람, 거리 둘 사람",
+     "곁에 남을 사람은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-relation 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     784624,
+     202457,
+     204624,
+     941664,
+     149630,
+     201058,
+     212196,
+     203912
+    ]
+   }
+  },
+  "T-relation 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-relation 이름·주제가 표지 본문에 정확히 반영(「최민서님의 인연과 귀인 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "己 卯 己 巳 壬 午 癸 卯 최민서님의 인연과 귀인 이야기 가까워질 사람, 거리 둘 사람을 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-relation 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/MmN8kslF/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "mail": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "api": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "library": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+    "library_screen": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen"
+   }
+  },
+  "T-relation 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "95dd4604528447ba",
+     "email": "95dd4604528447ba",
+     "free_api": "95dd4604528447ba",
+     "library": "95dd4604528447ba"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-relation DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "relation",
+    "customer_name": "최민서",
+    "status_label": "가족 사이가 고민이에요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-relation DB 생년월일·시각·도시·성별이 입력과 일치(1999-05-30 06:05 인천 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1999,
+     "m": 5,
+     "d": 30,
+     "time": "06:05",
+     "unknownTime": false,
+     "leap": false,
+     "city": "인천",
+     "gender": "female"
+    }
+   }
+  },
+  "T-relation 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-baby 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+     "mail": "sent"
+    },
+    "tries": 29
+   }
+  },
+  "T-baby 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-baby /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-baby 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     684888,
+     198066,
+     193097,
+     1099191,
+     261327,
+     201958,
+     195534,
+     205067
+    ]
+   }
+  },
+  "T-baby 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-baby 이름·주제가 표지 본문에 정확히 반영(「정하은님의 아이 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "壬 申 癸 丑 戊 戌 丁 巳 정하은님의 아이 이야기 아이의 별과 마음이 편해질 때를 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-baby 고른 상황(「자연 기다림」) 본문 반영 마커 1/1": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "서두르지"
+    ]
+   }
+  },
+  "T-baby 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/3NWWs-SJ/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "mail": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "api": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "library": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+    "library_screen": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen"
+   }
+  },
+  "T-baby 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "ffd70bf3e1d07be1",
+     "email": "ffd70bf3e1d07be1",
+     "free_api": "ffd70bf3e1d07be1",
+     "library": "ffd70bf3e1d07be1"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-baby DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-baby DB 생년월일·시각·도시·성별이 입력과 일치(1993-01-17 11:30 서울 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-baby baby 민감정보 동의 시각 기록(sensitive_consent_at)": {
+   "pass": true,
+   "detail": {
+    "at": "2026-12-30T16:53:39.941Z"
+   }
+  },
+  "T-baby 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "생성 시간 5주제 모두 측정 · 평균 7.15s (최소 6.02s · 최대 9.38s)": {
+   "pass": true,
+   "detail": {
+    "avg": 7.15,
+    "min": 6.02,
+    "max": 9.38,
+    "n": 5
+   }
+  },
+  "T-love 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "ending_upsell_exception_count": 5,
+    "content_advice_exception_count": 0
+   }
+  },
+  "T-work 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "ending_upsell_exception_count": 5,
+    "content_advice_exception_count": 0
+   }
+  },
+  "T-wealth 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 1건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+      "page": 5,
+      "head": "등불 아래 한 해의 살림",
+      "class": "content_advice_exception"
+     },
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "ending_upsell_exception_count": 5,
+    "content_advice_exception_count": 1
+   }
+  },
+  "T-relation 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "어요 방금 본 사람들 사이에서 누가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 사람들 사이의 내 모",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 인연 9,900원 · 약 32쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "ending_upsell_exception_count": 5,
+    "content_advice_exception_count": 0
+   }
+  },
+  "T-baby 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "ending_upsell_exception_count": 5,
+    "content_advice_exception_count": 0
+   }
+  }
+ },
+ "facts": {
+  "topic_love": {
+   "person": {
+    "topic": "love",
+    "label": "연애",
+    "name": "김서윤",
+    "gender": "female",
+    "seek": "m",
+    "y": 1996,
+    "m": 3,
+    "d": 14,
+    "time": "08:20",
+    "time_txt": "오전 8:20",
+    "city": "서울",
+    "status_key": "solo",
+    "status_txt": "솔로·썸",
+    "status_label": "지금은 혼자예요",
+    "mock_user": "love2email",
+    "email": "e2e.love.real@example.com",
+    "cover_marker": "김서윤님의 연애 이야기",
+    "status_markers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798649471.2297437,
+    "t_post_resp": 1798649471.3848941
+   },
+   "poll": {
+    "tries": 27,
+    "t_ready": 1798649478.1460037,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_love_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798649471.23,
+    "t_post_resp": 1798649471.385,
+    "t_ready": 1798649478.146,
+    "t_done_modal": 1798649479.097,
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 6.92,
+    "click_to_done_modal_s": 7.87,
+    "post_resp_to_ready_s": 6.76
+   },
+   "go_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+   "token": "Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_love_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 696620
+    },
+    {
+     "i": 2,
+     "file": "real_love_p2_내사주한판.png",
+     "head": "내 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 203659
+    },
+    {
+     "i": 3,
+     "file": "real_love_p3_내배우자자리.png",
+     "head": "내 배우자 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 210071
+    },
+    {
+     "i": 4,
+     "file": "real_love_p4_인연이있는곳.png",
+     "head": "인연이 있는 곳",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 935061
+    },
+    {
+     "i": 5,
+     "file": "real_love_p5_2027년1월잠시지키는달.png",
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 215264
+    },
+    {
+     "i": 6,
+     "file": "real_love_p6_이날약속잡아요.png",
+     "head": "이날 약속 잡아요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 269699
+    },
+    {
+     "i": 7,
+     "file": "real_love_p7_연애에서되풀이되는일.png",
+     "head": "연애에서 되풀이되는 일",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 203755
+    },
+    {
+     "i": 8,
+     "file": "real_love_p8_그사람의얼굴은아직남아있어요.png",
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 204986
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "내 배우자 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "인연이 있는 곳",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 5,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "2027년 1월 · 잠시 지키는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "이날 약속 잡아요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 44,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "연애에서 되풀이되는 일",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "김서윤님의 연애 이야기",
+    "coverOk": true,
+    "statusMarkers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "statusMarkerHits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+    "completion_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+     "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen"
+    ],
+    "email_subject": "[팔자결] 연애·결혼 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-015118-93d396fd.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "library_item": {
+     "id": 1,
+     "kind": "order",
+     "title": "연애·결혼 · 핵심 한 장",
+     "topic": "love",
+     "topicLabel": "연애·결혼",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+    "library_screen_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "300198817c8bbbc8",
+      "screen_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "300198817c8bbbc8",
+      "screen_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "300198817c8bbbc8",
+      "screen_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "300198817c8bbbc8",
+      "screen_url": "http://127.0.0.1:8787/report/Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+    "product_id": "topic_990",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.3217b9@example.com",
+    "status_label": "지금은 혼자예요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 159873,
+    "screen_json_pages": 8,
+    "screen_json_topic": "love",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T16:51:11+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "love",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T16:51:11+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T16:51:18+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6551
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T16:51:18+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T16:51:19+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T16:51:11+00:00",
+    "screen_ready_at": "2026-12-30T16:51:18+00:00",
+    "worker_elapsed_ms": 6551,
+    "email_sent_at": "2026-12-30T16:51:18+00:00"
+   }
+  },
+  "topic_work": {
+   "person": {
+    "topic": "work",
+    "label": "일",
+    "name": "박도현",
+    "gender": "male",
+    "y": 1991,
+    "m": 11,
+    "d": 2,
+    "time": "22:10",
+    "time_txt": "오후 10:10",
+    "city": "부산",
+    "status_key": "move",
+    "status_txt": "재직·이직",
+    "status_label": "이직을 생각하고 있어요",
+    "mock_user": "work2email",
+    "email": "e2e.work.real@example.com",
+    "cover_marker": "박도현님의 일 이야기",
+    "status_markers": []
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798649500.6304061,
+    "t_post_resp": 1798649500.827697
+   },
+   "poll": {
+    "tries": 24,
+    "t_ready": 1798649506.9450505,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+      "mail": "pending"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_work_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798649500.63,
+    "t_post_resp": 1798649500.828,
+    "t_ready": 1798649506.945,
+    "t_done_modal": 1798649508.542,
+    "click_to_post_resp_s": 0.2,
+    "click_to_ready_s": 6.31,
+    "click_to_done_modal_s": 7.91,
+    "post_resp_to_ready_s": 6.12
+   },
+   "go_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+   "token": "FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 일·이직 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 일 사주 한 판",
+     "타고난 일터 자리",
+     "내가 빛나는 자리",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 지원하고 제안하기 좋아요",
+     "자꾸 걸려 넘어지는 곳",
+     "내가 움직일 방향은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_work_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 925026
+    },
+    {
+     "i": 2,
+     "file": "real_work_p2_내일사주한판.png",
+     "head": "내 일 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 200056
+    },
+    {
+     "i": 3,
+     "file": "real_work_p3_타고난일터자리.png",
+     "head": "타고난 일터 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 214392
+    },
+    {
+     "i": 4,
+     "file": "real_work_p4_내가빛나는자리.png",
+     "head": "내가 빛나는 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 959658
+    },
+    {
+     "i": 5,
+     "file": "real_work_p5_2027년1월잠시지키는달.png",
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 200461
+    },
+    {
+     "i": 6,
+     "file": "real_work_p6_이날지원하고제안하기좋아요.png",
+     "head": "이날 지원하고 제안하기 좋아요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 271717
+    },
+    {
+     "i": 7,
+     "file": "real_work_p7_자꾸걸려넘어지는곳.png",
+     "head": "자꾸 걸려 넘어지는 곳",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 192016
+    },
+    {
+     "i": 8,
+     "file": "real_work_p8_내가움직일방향은아직남아있어.png",
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 205860
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 일 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "타고난 일터 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "내가 빛나는 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 5,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "2027년 1월 · 잠시 지키는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "이날 지원하고 제안하기 좋아요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 48,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "자꾸 걸려 넘어지는 곳",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "박도현님의 일 이야기",
+    "coverOk": true,
+    "statusMarkers": [],
+    "statusMarkerHits": [],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵"
+     }
+    ]
+   },
+   "links": {
+    "token": "FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+    "completion_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+     "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen"
+    ],
+    "email_subject": "[팔자결] 일·이직 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-015146-632a13b0.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "library_item": {
+     "id": 2,
+     "kind": "order",
+     "title": "일·이직 · 핵심 한 장",
+     "topic": "work",
+     "topicLabel": "일·이직",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+    "library_screen_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "b25c7fec0eb6e6b0",
+      "screen_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "b25c7fec0eb6e6b0",
+      "screen_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "b25c7fec0eb6e6b0",
+      "screen_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "b25c7fec0eb6e6b0",
+      "screen_url": "http://127.0.0.1:8787/report/FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+    "product_id": "topic_990",
+    "topic": "work",
+    "customer_name": "박도현",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.84563c@example.com",
+    "status_label": "이직을 생각하고 있어요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1991,
+     "m": 11,
+     "d": 2,
+     "time": "22:10",
+     "unknownTime": false,
+     "leap": false,
+     "city": "부산",
+     "gender": "male"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 161815,
+    "screen_json_pages": 8,
+    "screen_json_topic": "work",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T16:51:40+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "work",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T16:51:40+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T16:51:46+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6019
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T16:51:47+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T16:51:48+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T16:51:40+00:00",
+    "screen_ready_at": "2026-12-30T16:51:46+00:00",
+    "worker_elapsed_ms": 6019,
+    "email_sent_at": "2026-12-30T16:51:47+00:00"
+   }
+  },
+  "topic_wealth": {
+   "person": {
+    "topic": "wealth",
+    "label": "재물",
+    "name": "이지아",
+    "gender": "female",
+    "y": 1988,
+    "m": 7,
+    "d": 23,
+    "time": "14:45",
+    "time_txt": "오후 2:45",
+    "city": "대구",
+    "status_key": "salary",
+    "status_txt": "직장에서 월급 받아요",
+    "status_label": "직장에서 월급 받아요",
+    "mock_user": "wealth2email",
+    "email": "e2e.wealth.real@example.com",
+    "cover_marker": "이지아님의 재물 이야기",
+    "status_markers": []
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798649536.8151183,
+    "t_post_resp": 1798649537.0145528
+   },
+   "poll": {
+    "tries": 38,
+    "t_ready": 1798649546.6212535,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_wealth_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798649536.815,
+    "t_post_resp": 1798649537.015,
+    "t_ready": 1798649546.621,
+    "t_done_modal": 1798649547.324,
+    "click_to_post_resp_s": 0.2,
+    "click_to_ready_s": 9.81,
+    "click_to_done_modal_s": 10.51,
+    "post_resp_to_ready_s": 9.61
+   },
+   "go_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+   "token": "1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 재물 사주 한 판",
+     "돈의 별",
+     "열두 달 돈의 흐름",
+     "등불 아래 한 해의 살림",
+     "2027년 1월 · 한 번 더 살피는 달",
+     "돈이 새는 이유",
+     "돈을 지키는 자리는 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_wealth_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 821633
+    },
+    {
+     "i": 2,
+     "file": "real_wealth_p2_내재물사주한판.png",
+     "head": "내 재물 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 184461
+    },
+    {
+     "i": 3,
+     "file": "real_wealth_p3_돈의별.png",
+     "head": "돈의 별",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 196784
+    },
+    {
+     "i": 4,
+     "file": "real_wealth_p4_열두달돈의흐름.png",
+     "head": "열두 달 돈의 흐름",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 139462
+    },
+    {
+     "i": 5,
+     "file": "real_wealth_p5_등불아래한해의살림.png",
+     "head": "등불 아래 한 해의 살림",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 809612
+    },
+    {
+     "i": 6,
+     "file": "real_wealth_p6_2027년1월한번더살피는달.png",
+     "head": "2027년 1월 · 한 번 더 살피는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 199543
+    },
+    {
+     "i": 7,
+     "file": "real_wealth_p7_돈이새는이유.png",
+     "head": "돈이 새는 이유",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 191267
+    },
+    {
+     "i": 8,
+     "file": "real_wealth_p8_돈을지키는자리는아직남아있어.png",
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 201801
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 재물 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "돈의 별",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "열두 달 돈의 흐름",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 3,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "등불 아래 한 해의 살림",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 1,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "2027년 1월 · 한 번 더 살피는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "돈이 새는 이유",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "이지아님의 재물 이야기",
+    "coverOk": true,
+    "statusMarkers": [],
+    "statusMarkerHits": [],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+      "page": 5,
+      "head": "등불 아래 한 해의 살림",
+      "class": "DEFECT"
+     },
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+    "completion_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+     "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen"
+    ],
+    "email_subject": "[팔자결] 재물·돈길 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-015226-9fe453fe.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "library_item": {
+     "id": 3,
+     "kind": "order",
+     "title": "재물·돈길 · 핵심 한 장",
+     "topic": "wealth",
+     "topicLabel": "재물·돈길",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+    "library_screen_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "ce9fc8e30d9ffa42",
+      "screen_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "ce9fc8e30d9ffa42",
+      "screen_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "ce9fc8e30d9ffa42",
+      "screen_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "ce9fc8e30d9ffa42",
+      "screen_url": "http://127.0.0.1:8787/report/1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+    "product_id": "topic_990",
+    "topic": "wealth",
+    "customer_name": "이지아",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.48d407@example.com",
+    "status_label": "직장에서 월급 받아요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1988,
+     "m": 7,
+     "d": 23,
+     "time": "14:45",
+     "unknownTime": false,
+     "leap": false,
+     "city": "대구",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 327368,
+    "screen_json_pages": 8,
+    "screen_json_topic": "wealth",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T16:52:16+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "wealth",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T16:52:17+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T16:52:26+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 9379
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T16:52:26+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T16:52:27+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T16:52:17+00:00",
+    "screen_ready_at": "2026-12-30T16:52:26+00:00",
+    "worker_elapsed_ms": 9379,
+    "email_sent_at": "2026-12-30T16:52:26+00:00"
+   }
+  },
+  "topic_relation": {
+   "person": {
+    "topic": "relation",
+    "label": "인연",
+    "name": "최민서",
+    "gender": "female",
+    "y": 1999,
+    "m": 5,
+    "d": 30,
+    "time": "06:05",
+    "time_txt": "오전 6:05",
+    "city": "인천",
+    "status_key": "family",
+    "status_txt": "가족 사이가 고민이에요",
+    "status_label": "가족 사이가 고민이에요",
+    "mock_user": "rel2email",
+    "email": "e2e.relation.real@example.com",
+    "cover_marker": "최민서님의 인연과 귀인 이야기",
+    "status_markers": []
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798649568.821075,
+    "t_post_resp": 1798649569.0034227
+   },
+   "poll": {
+    "tries": 28,
+    "t_ready": 1798649576.0211663,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+      "mail": "pending"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_relation_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798649568.821,
+    "t_post_resp": 1798649569.003,
+    "t_ready": 1798649576.021,
+    "t_done_modal": 1798649576.723,
+    "click_to_post_resp_s": 0.18,
+    "click_to_ready_s": 7.2,
+    "click_to_done_modal_s": 7.9,
+    "post_resp_to_ready_s": 7.02
+   },
+   "go_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+   "token": "MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 인연·귀인 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 사람 사주 한 판",
+     "사람들이 먼저 보는 내 얼굴",
+     "귀인 그림",
+     "힘이 붙는 세 달",
+     "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "곁에 둘 사람, 거리 둘 사람",
+     "곁에 남을 사람은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_relation_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 784624
+    },
+    {
+     "i": 2,
+     "file": "real_relation_p2_내사람사주한판.png",
+     "head": "내 사람 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 202457
+    },
+    {
+     "i": 3,
+     "file": "real_relation_p3_사람들이먼저보는내얼굴.png",
+     "head": "사람들이 먼저 보는 내 얼굴",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 204624
+    },
+    {
+     "i": 4,
+     "file": "real_relation_p4_귀인그림.png",
+     "head": "귀인 그림",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 941664
+    },
+    {
+     "i": 5,
+     "file": "real_relation_p5_힘이붙는세달.png",
+     "head": "힘이 붙는 세 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 149630
+    },
+    {
+     "i": 6,
+     "file": "real_relation_p6_2027년1월힘은붙고흔들림.png",
+     "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 201058
+    },
+    {
+     "i": 7,
+     "file": "real_relation_p7_곁에둘사람거리둘사람.png",
+     "head": "곁에 둘 사람, 거리 둘 사람",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 212196
+    },
+    {
+     "i": 8,
+     "file": "real_relation_p8_곁에남을사람은아직남아있어요.png",
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 203912
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 사람 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "사람들이 먼저 보는 내 얼굴",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "귀인 그림",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 2,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "힘이 붙는 세 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 3,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "곁에 둘 사람, 거리 둘 사람",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "최민서님의 인연과 귀인 이야기",
+    "coverOk": true,
+    "statusMarkers": [],
+    "statusMarkerHits": [],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "어요 방금 본 사람들 사이에서 누가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 사람들 사이의 내 모",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 인연 9,900원 · 약 32쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "곁에 남을 사람은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 인연·귀인 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 인연·귀인 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+    "completion_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+     "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen"
+    ],
+    "email_subject": "[팔자결] 인연·귀인 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-015255-a0378999.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "library_item": {
+     "id": 4,
+     "kind": "order",
+     "title": "인연·귀인 · 핵심 한 장",
+     "topic": "relation",
+     "topicLabel": "인연·귀인",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+    "library_screen_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "95dd4604528447ba",
+      "screen_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+      "title": "팔자결 · 인연·귀인 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "95dd4604528447ba",
+      "screen_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+      "title": "팔자결 · 인연·귀인 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "95dd4604528447ba",
+      "screen_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+      "title": "팔자결 · 인연·귀인 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "95dd4604528447ba",
+      "screen_url": "http://127.0.0.1:8787/report/MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq/screen",
+      "title": "팔자결 · 인연·귀인 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+    "product_id": "topic_990",
+    "topic": "relation",
+    "customer_name": "최민서",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.dcb713@example.com",
+    "status_label": "가족 사이가 고민이에요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1999,
+     "m": 5,
+     "d": 30,
+     "time": "06:05",
+     "unknownTime": false,
+     "leap": false,
+     "city": "인천",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 127696,
+    "screen_json_pages": 8,
+    "screen_json_topic": "relation",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T16:52:48+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "relation",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T16:52:49+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T16:52:55+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6853
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T16:52:56+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T16:52:57+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T16:52:49+00:00",
+    "screen_ready_at": "2026-12-30T16:52:55+00:00",
+    "worker_elapsed_ms": 6853,
+    "email_sent_at": "2026-12-30T16:52:56+00:00"
+   }
+  },
+  "topic_baby": {
+   "person": {
+    "topic": "baby",
+    "label": "임신·아기",
+    "name": "정하은",
+    "gender": "female",
+    "y": 1993,
+    "m": 1,
+    "d": 17,
+    "time": "11:30",
+    "time_txt": "오전 11:30",
+    "city": "서울",
+    "status_key": "wait",
+    "status_txt": "자연 기다림",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "mock_user": "baby2email",
+    "email": "e2e.baby.real@example.com",
+    "cover_marker": "정하은님의 아이 이야기",
+    "status_markers": [
+     "서두르지"
+    ]
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798649619.6268313,
+    "t_post_resp": 1798649620.1594422
+   },
+   "poll": {
+    "tries": 29,
+    "t_ready": 1798649627.4618366,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_baby_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798649619.627,
+    "t_post_resp": 1798649620.159,
+    "t_ready": 1798649627.462,
+    "t_done_modal": 1798649627.905,
+    "click_to_post_resp_s": 0.53,
+    "click_to_ready_s": 7.84,
+    "click_to_done_modal_s": 8.28,
+    "post_resp_to_ready_s": 7.3
+   },
+   "go_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+   "token": "3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 임신·아기 · 핵심 한 장",
+    "headers": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_baby_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 684888
+    },
+    {
+     "i": 2,
+     "file": "real_baby_p2_부모가되는내마음.png",
+     "head": "부모가 되는 내 마음",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 198066
+    },
+    {
+     "i": 3,
+     "file": "real_baby_p3_자녀의별로본마음.png",
+     "head": "자녀의 별로 본 마음",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 193097
+    },
+    {
+     "i": 4,
+     "file": "real_baby_p4_삼신할머니의한마디.png",
+     "head": "삼신할머니의 한마디",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 1099191
+    },
+    {
+     "i": 5,
+     "file": "real_baby_p5_둘이쉬기좋은날.png",
+     "head": "둘이 쉬기 좋은 날",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 261327
+    },
+    {
+     "i": 6,
+     "file": "real_baby_p6_2027년1월마음이편해지기.png",
+     "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 201958
+    },
+    {
+     "i": 7,
+     "file": "real_baby_p7_내가지치는이유.png",
+     "head": "내가 지치는 이유",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 195534
+    },
+    {
+     "i": 8,
+     "file": "real_baby_p8_나를채워주는이야기는아직남아.png",
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 205067
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "부모가 되는 내 마음",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "자녀의 별로 본 마음",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "삼신할머니의 한마디",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 6,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "둘이 쉬기 좋은 날",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 53,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "내가 지치는 이유",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "정하은님의 아이 이야기",
+    "coverOk": true,
+    "statusMarkers": [
+     "서두르지"
+    ],
+    "statusMarkerHits": [
+     "서두르지"
+    ],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+    "completion_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+     "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen"
+    ],
+    "email_subject": "[팔자결] 임신·아기 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-015347-2199f67c.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "library_item": {
+     "id": 5,
+     "kind": "order",
+     "title": "임신·아기 · 핵심 한 장",
+     "topic": "baby",
+     "topicLabel": "임신·아기",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+    "library_screen_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "ffd70bf3e1d07be1",
+      "screen_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "ffd70bf3e1d07be1",
+      "screen_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "ffd70bf3e1d07be1",
+      "screen_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "ffd70bf3e1d07be1",
+      "screen_url": "http://127.0.0.1:8787/report/3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+    "product_id": "topic_990",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.7c3145@example.com",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": "2026-12-30T16:53:39.941Z",
+    "screen_json_bytes": 157093,
+    "screen_json_pages": 8,
+    "screen_json_topic": "baby",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T16:53:40+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "baby",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T16:53:40+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T16:53:47+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6959
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T16:53:47+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T16:53:48+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T16:53:40+00:00",
+    "screen_ready_at": "2026-12-30T16:53:47+00:00",
+    "worker_elapsed_ms": 6959,
+    "email_sent_at": "2026-12-30T16:53:47+00:00"
+   }
+  }
+ },
+ "persons": [
+  {
+   "topic": "love",
+   "label": "연애",
+   "name": "김서윤",
+   "gender": "female",
+   "seek": "m",
+   "y": 1996,
+   "m": 3,
+   "d": 14,
+   "time": "08:20",
+   "time_txt": "오전 8:20",
+   "city": "서울",
+   "status_key": "solo",
+   "status_txt": "솔로·썸",
+   "status_label": "지금은 혼자예요",
+   "mock_user": "love2email",
+   "email": "e2e.love.real@example.com",
+   "cover_marker": "김서윤님의 연애 이야기",
+   "status_markers": [
+    "인연이 있는 곳",
+    "연애에서 되풀이되는 일",
+    "인연의 때와 사람을"
+   ]
+  },
+  {
+   "topic": "work",
+   "label": "일",
+   "name": "박도현",
+   "gender": "male",
+   "y": 1991,
+   "m": 11,
+   "d": 2,
+   "time": "22:10",
+   "time_txt": "오후 10:10",
+   "city": "부산",
+   "status_key": "move",
+   "status_txt": "재직·이직",
+   "status_label": "이직을 생각하고 있어요",
+   "mock_user": "work2email",
+   "email": "e2e.work.real@example.com",
+   "cover_marker": "박도현님의 일 이야기",
+   "status_markers": []
+  },
+  {
+   "topic": "wealth",
+   "label": "재물",
+   "name": "이지아",
+   "gender": "female",
+   "y": 1988,
+   "m": 7,
+   "d": 23,
+   "time": "14:45",
+   "time_txt": "오후 2:45",
+   "city": "대구",
+   "status_key": "salary",
+   "status_txt": "직장에서 월급 받아요",
+   "status_label": "직장에서 월급 받아요",
+   "mock_user": "wealth2email",
+   "email": "e2e.wealth.real@example.com",
+   "cover_marker": "이지아님의 재물 이야기",
+   "status_markers": []
+  },
+  {
+   "topic": "relation",
+   "label": "인연",
+   "name": "최민서",
+   "gender": "female",
+   "y": 1999,
+   "m": 5,
+   "d": 30,
+   "time": "06:05",
+   "time_txt": "오전 6:05",
+   "city": "인천",
+   "status_key": "family",
+   "status_txt": "가족 사이가 고민이에요",
+   "status_label": "가족 사이가 고민이에요",
+   "mock_user": "rel2email",
+   "email": "e2e.relation.real@example.com",
+   "cover_marker": "최민서님의 인연과 귀인 이야기",
+   "status_markers": []
+  },
+  {
+   "topic": "baby",
+   "label": "임신·아기",
+   "name": "정하은",
+   "gender": "female",
+   "y": 1993,
+   "m": 1,
+   "d": 17,
+   "time": "11:30",
+   "time_txt": "오전 11:30",
+   "city": "서울",
+   "status_key": "wait",
+   "status_txt": "자연 기다림",
+   "status_label": "자연스럽게 기다리고 있어요",
+   "mock_user": "baby2email",
+   "email": "e2e.baby.real@example.com",
+   "cover_marker": "정하은님의 아이 이야기",
+   "status_markers": [
+    "서두르지"
+   ]
+  }
+ ],
+ "paid_scan": {
+  "love": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+    }
+   ],
+   "defects": [],
+   "exceptions": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ]
+  },
+  "work": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵"
+    }
+   ],
+   "defects": [],
+   "exceptions": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ]
+  },
+  "wealth": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+     "page": 5,
+     "head": "등불 아래 한 해의 살림",
+     "class": "content_advice_exception"
+    },
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · "
+    }
+   ],
+   "defects": [],
+   "exceptions": [
+    {
+     "word": "결제",
+     "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+     "page": 5,
+     "head": "등불 아래 한 해의 살림",
+     "class": "content_advice_exception"
+    },
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ]
+  },
+  "relation": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "어요 방금 본 사람들 사이에서 누가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 사람들 사이의 내 모",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 인연 9,900원 · 약 32쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 인연·귀인 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 인연·귀인 · "
+    }
+   ],
+   "defects": [],
+   "exceptions": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "어요 방금 본 사람들 사이에서 누가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "가 귀인이 될지, 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 사람들 사이의 내 모",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 인연 9,900원 · 약 32쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "곁에 남을 사람은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ]
+  },
+  "baby": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · "
+    }
+   ],
+   "defects": [],
+   "exceptions": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ]
+  }
+ },
+ "timings": {
+  "perTopic": {
+   "love": {
+    "worker_elapsed_ms": 6551,
+    "worker_elapsed_s": 6.55,
+    "screen_started_at": "2026-12-30T16:51:11+00:00",
+    "screen_ready_at": "2026-12-30T16:51:18+00:00",
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 6.92,
+    "click_to_done_modal_s": 7.87,
+    "event_wall_s": 7.0
+   },
+   "work": {
+    "worker_elapsed_ms": 6019,
+    "worker_elapsed_s": 6.02,
+    "screen_started_at": "2026-12-30T16:51:40+00:00",
+    "screen_ready_at": "2026-12-30T16:51:46+00:00",
+    "click_to_post_resp_s": 0.2,
+    "click_to_ready_s": 6.31,
+    "click_to_done_modal_s": 7.91,
+    "event_wall_s": 6.0
+   },
+   "wealth": {
+    "worker_elapsed_ms": 9379,
+    "worker_elapsed_s": 9.38,
+    "screen_started_at": "2026-12-30T16:52:17+00:00",
+    "screen_ready_at": "2026-12-30T16:52:26+00:00",
+    "click_to_post_resp_s": 0.2,
+    "click_to_ready_s": 9.81,
+    "click_to_done_modal_s": 10.51,
+    "event_wall_s": 9.0
+   },
+   "relation": {
+    "worker_elapsed_ms": 6853,
+    "worker_elapsed_s": 6.85,
+    "screen_started_at": "2026-12-30T16:52:49+00:00",
+    "screen_ready_at": "2026-12-30T16:52:55+00:00",
+    "click_to_post_resp_s": 0.18,
+    "click_to_ready_s": 7.2,
+    "click_to_done_modal_s": 7.9,
+    "event_wall_s": 6.0
+   },
+   "baby": {
+    "worker_elapsed_ms": 6959,
+    "worker_elapsed_s": 6.96,
+    "screen_started_at": "2026-12-30T16:53:40+00:00",
+    "screen_ready_at": "2026-12-30T16:53:47+00:00",
+    "click_to_post_resp_s": 0.53,
+    "click_to_ready_s": 7.84,
+    "click_to_done_modal_s": 8.28,
+    "event_wall_s": 7.0
+   }
+  },
+  "worker_elapsed_s": {
+   "avg": 7.15,
+   "min": 6.02,
+   "max": 9.38,
+   "n": 5,
+   "click_to_ready_s": {
+    "avg": 7.62,
+    "min": 6.31,
+    "max": 9.81
+   },
+   "click_to_done_modal_s": {
+    "avg": 8.49,
+    "min": 7.87,
+    "max": 10.51
+   }
+  }
+ },
+ "summary": {
+  "checks_total": 64,
+  "checks_pass": 64,
+  "fails": [],
+  "paid_word_defects_total": 0,
+  "page_count_per_topic": {
+   "love": 8,
+   "work": 8,
+   "wealth": 8,
+   "relation": 8,
+   "baby": 8
+  },
+  "shots_total": 40,
+  "link_identity": {
+   "love": {
+    "token": "Oh5utx6AqkeMK2lvcjFLY4z3Nm_upBok",
+    "all_same_hash": true,
+    "hashes": {
+     "completion": "300198817c8bbbc8",
+     "email": "300198817c8bbbc8",
+     "free_api": "300198817c8bbbc8",
+     "library": "300198817c8bbbc8"
+    }
+   },
+   "work": {
+    "token": "FSmRDJLEEJ1C5lroGC19VOHqkaSK_NBD",
+    "all_same_hash": true,
+    "hashes": {
+     "completion": "b25c7fec0eb6e6b0",
+     "email": "b25c7fec0eb6e6b0",
+     "free_api": "b25c7fec0eb6e6b0",
+     "library": "b25c7fec0eb6e6b0"
+    }
+   },
+   "wealth": {
+    "token": "1eZvQ6E_X9mY4L5DsrmW48ZCvG12Pxwj",
+    "all_same_hash": true,
+    "hashes": {
+     "completion": "ce9fc8e30d9ffa42",
+     "email": "ce9fc8e30d9ffa42",
+     "free_api": "ce9fc8e30d9ffa42",
+     "library": "ce9fc8e30d9ffa42"
+    }
+   },
+   "relation": {
+    "token": "MmN8kslFBk2CcHddI0_L5XZwVFqLF1mq",
+    "all_same_hash": true,
+    "hashes": {
+     "completion": "95dd4604528447ba",
+     "email": "95dd4604528447ba",
+     "free_api": "95dd4604528447ba",
+     "library": "95dd4604528447ba"
+    }
+   },
+   "baby": {
+    "token": "3NWWs-SJhLWT8ovAXEqBdOQgGkto5CmI",
+    "all_same_hash": true,
+    "hashes": {
+     "completion": "ffd70bf3e1d07be1",
+     "email": "ffd70bf3e1d07be1",
+     "free_api": "ffd70bf3e1d07be1",
+     "library": "ffd70bf3e1d07be1"
+    }
+   }
+  }
+ }
+}

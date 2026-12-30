@@ -7989,7 +7989,7 @@ if(typeof module!=='undefined')module.exports=WARM;
 (function(){
  "use strict";
  try{
-  var STEPS=["arrive","hq","hqr","price","pay_click","v3","v10","sc","tap","pick","pay_try","ny_go","login_tap","login_ok","login_no","r_tp","r_ny","r_td","r_dr","ny_dock","bk_open"];
+  var STEPS=["arrive","hq","hqr","price","pay_click","v3","v10","sc","tap","pick","pay_try","ny_go","login_tap","login_ok","login_no","r_tp","r_ny","r_td","r_dr","ny_dock","bk_open","bk_res"];
   var ENTRIES=["ad","search","direct","unknown"];
   var KEY="pj_evq_20261226_";
   /* ?qa=1 이면 이 페이지 로드에서는 아무것도 보내지 않는다 */
@@ -8417,7 +8417,7 @@ window.pjBkRow=function(G,first,se){var L=S[G];if(!L)return"";var h='<p class="f
 if(G==="love"&&first)h+='<figure class="pvfig"><img src="'+se[first[0]]+'" alt="'+first[1]+', 사주 기운으로 그려 본 이미지 예시"><span>'+first[1]+'</span></figure>';
 L.forEach(function(x){h+='<figure class="pvfig bk2" tabindex="0" role="button" data-bk="bk_'+G+'_'+x[0]+'" aria-label="'+x[1]+' 크게 보기"><img src="img/bk_'+G+'_'+x[0]+'_360.webp" width="360" height="640" alt="'+N[G]+' 책 견본, '+x[1]+'" decoding="async"><span>'+x[1]+'</span></figure>'});
 return h+'</div><p class="bk2-n">가상 인물로 만든 실제 책이에요</p>'};
-function open(f){var o=document.createElement("div");o.className="samp-lb pjbk-lb";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","책 견본 크게 보기");var b=document.createElement("button");b.type="button";b.className="samp-lbx";b.textContent="닫기 ✕";var p=document.createElement("p");p.className="samp-lbt";p.textContent="가상 인물의 책이에요";var i=document.createElement("img");i.src="img/"+f.getAttribute("data-bk")+"_1000.webp";i.alt=f.querySelector("img").alt;o.appendChild(b);o.appendChild(p);o.appendChild(i);function k(e){if(e.key==="Escape")close()}function close(){o.remove();document.removeEventListener("keydown",k);try{f.focus({preventScroll:true})}catch(e){}}o.addEventListener("click",function(e){if(e.target===o||e.target===b)close()});document.addEventListener("keydown",k);document.body.appendChild(o);b.focus({preventScroll:true});if(window.PJEV)window.PJEV("bk_open")}
+function open(f){var o=document.createElement("div");o.className="samp-lb pjbk-lb";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","책 견본 크게 보기");var b=document.createElement("button");b.type="button";b.className="samp-lbx";b.textContent="닫기 ✕";var p=document.createElement("p");p.className="samp-lbt";p.textContent="가상 인물의 책이에요";var i=document.createElement("img");i.src="img/"+f.getAttribute("data-bk")+"_1000.webp";i.alt=f.querySelector("img").alt;o.appendChild(b);o.appendChild(p);o.appendChild(i);function k(e){if(e.key==="Escape")close()}function close(){o.remove();document.removeEventListener("keydown",k);try{f.focus({preventScroll:true})}catch(e){}}o.addEventListener("click",function(e){if(e.target===o||e.target===b)close()});document.addEventListener("keydown",k);document.body.appendChild(o);b.focus({preventScroll:true});if(window.PJEV)window.PJEV("bk_res")}
 document.addEventListener("click",function(e){var f=e.target.closest&&e.target.closest("[data-bk]");if(f)open(f)});
 document.addEventListener("keydown",function(e){var f=(e.key==="Enter"||e.key===" ")&&e.target.closest&&e.target.closest("[data-bk]");if(f){e.preventDefault();open(f)}});
 var B=document.getElementById("pjBook");if(B)B.addEventListener("click",function(e){if(e.target.closest("figure")&&window.PJEV)window.PJEV("bk_open")});

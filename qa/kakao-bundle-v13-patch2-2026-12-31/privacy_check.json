@@ -1,0 +1,35 @@
+{
+ "at_kst": "2026-12-31 08:05:48",
+ "live_privacy_20261226": {
+  "url": "https://paljagyeol.com/privacy.html",
+  "bytes": 9294,
+  "md5": "df0ccbc42b931fd8b3636056cab4dc75",
+  "item1_kakao_info": "카카오에서 받는 정보: 카카오 회원번호, 닉네임. 프로필 사진, 카카오 비밀번호, 전화번호, 결제 정보는 받지 않아요.",
+  "item1_present": true,
+  "item1_note": "「별명」이 아니라 「닉네임」 표현으로 적혀 있음",
+  "item2_free_once_record_purpose": null,
+  "item2_present": false,
+  "item2_note": "「한 번」 0회 · 「무료 맛보기」/「맛보기」 0회 · 「기록」은 4회 모두 다른 맥락(보관함 기록·로그인 기록·계약/결제/환불 기록·보관함 기록)",
+  "item2_conflict_quote": "무료 풀이는 기기 안에서만 계산하고 서버로 보내지 않습니다.",
+  "item3_sensitive_paid_only": "임신·아기 풀이는 따로 동의받은 임신·출산 상황(민감정보)",
+  "item3_present": true,
+  "item3_note": "「유료 상품에서 처리하는 정보」 절 아래에만 있음 — 무료 절에는 없음",
+  "verdict": "다안 불가",
+  "verdict_basis": "② 무료를 한 번만 드리려고 썼는지 기록·보관한다는 목적 문구 없음 · ④ 「무료 풀이는 서버로 보내지 않습니다」와 무료 맛보기(서버 처리) 충돌",
+  "claude_muse": "클로드 메시지 1587955866802458716 대조 결론과 일치 · 클로드·뮤즈 다안 제외 확정"
+ },
+ "privacy_draft_eb4d953b": {
+  "file": "privacy_draft_eb4d953b.html",
+  "md5": "eb4d953b0256f045b9cea3f823d5250e",
+  "bytes": 10761,
+  "placeholder_count": 4,
+  "note": "md5만 검증 · {{개정일}} 채우기 0 · 라이브 업로드 0"
+ },
+ "privacy_1231": {
+  "file": "privacy_1231.html",
+  "md5": "78835bc274975fde84090e50e9614255",
+  "bytes": 10952,
+  "placeholder_count": 0,
+  "note": "최종 배포용 확정본(2026-12-31 개정) · md5만 검증 · 라이브 업로드 0"
+ }
+}

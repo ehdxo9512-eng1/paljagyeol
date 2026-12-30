@@ -1,0 +1,253 @@
+{
+ "at_kst": "2026-12-31 08:03:15",
+ "total": 500,
+ "expected_total": 500,
+ "success": 500,
+ "fail_count": 0,
+ "over_count": 0,
+ "page_mismatch_count": 0,
+ "missing_count": 0,
+ "groups": {
+  "orig|topic_9900|love": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    33
+   ],
+   "elapsed_avg_s": 20.25,
+   "errors": []
+  },
+  "patched2|topic_9900|love": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    33
+   ],
+   "elapsed_avg_s": 20.22,
+   "errors": []
+  },
+  "orig|topic_9900|work": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    31
+   ],
+   "elapsed_avg_s": 16.81,
+   "errors": []
+  },
+  "patched2|topic_9900|work": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    31
+   ],
+   "elapsed_avg_s": 19.97,
+   "errors": []
+  },
+  "orig|topic_9900|wealth": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    38
+   ],
+   "elapsed_avg_s": 10.84,
+   "errors": []
+  },
+  "patched2|topic_9900|wealth": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    38
+   ],
+   "elapsed_avg_s": 10.92,
+   "errors": []
+  },
+  "orig|topic_9900|relation": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    32
+   ],
+   "elapsed_avg_s": 7.46,
+   "errors": []
+  },
+  "patched2|topic_9900|relation": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    32
+   ],
+   "elapsed_avg_s": 7.49,
+   "errors": []
+  },
+  "orig|topic_9900|baby": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    16,
+    17,
+    32,
+    33
+   ],
+   "elapsed_avg_s": 8.22,
+   "errors": []
+  },
+  "patched2|topic_9900|baby": {
+   "n": 30,
+   "ok": 30,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    16,
+    17,
+    32,
+    33
+   ],
+   "elapsed_avg_s": 8.2,
+   "errors": []
+  },
+  "orig|topic_19800|love": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    41
+   ],
+   "elapsed_avg_s": 8.67,
+   "errors": []
+  },
+  "patched2|topic_19800|love": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    41
+   ],
+   "elapsed_avg_s": 8.07,
+   "errors": []
+  },
+  "orig|topic_19800|work": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    41
+   ],
+   "elapsed_avg_s": 7.93,
+   "errors": []
+  },
+  "patched2|topic_19800|work": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    41
+   ],
+   "elapsed_avg_s": 7.92,
+   "errors": []
+  },
+  "orig|topic_19800|wealth": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    43,
+    44,
+    45
+   ],
+   "elapsed_avg_s": 11.42,
+   "errors": []
+  },
+  "patched2|topic_19800|wealth": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    43,
+    44,
+    45
+   ],
+   "elapsed_avg_s": 11.49,
+   "errors": []
+  },
+  "orig|topic_19800|relation": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    38
+   ],
+   "elapsed_avg_s": 7.88,
+   "errors": []
+  },
+  "patched2|topic_19800|relation": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    38
+   ],
+   "elapsed_avg_s": 8.31,
+   "errors": []
+  },
+  "orig|topic_19800|baby": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    24,
+    25,
+    40,
+    41
+   ],
+   "elapsed_avg_s": 8.94,
+   "errors": []
+  },
+  "patched2|topic_19800|baby": {
+   "n": 20,
+   "ok": 20,
+   "fail": 0,
+   "over": 0,
+   "pages_set": [
+    24,
+    25,
+    40,
+    41
+   ],
+   "elapsed_avg_s": 9.34,
+   "errors": []
+  }
+ },
+ "fails": [],
+ "overs": [],
+ "page_mismatch": [],
+ "missing": [],
+ "verdict": "PASS — 실패 0 · 넘침 0 · 쪽수 같음"
+}

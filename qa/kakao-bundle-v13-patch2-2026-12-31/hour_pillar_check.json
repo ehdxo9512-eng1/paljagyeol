@@ -1,0 +1,131 @@
+{
+ "at": "2026-12-31 07:14:30",
+ "cases": [
+  {
+   "variant": "orig",
+   "date": "1988-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "丁未",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "戊 辰 戊 午 丁 巳 丁 未 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "戊辰 / 戊午 / 丁巳 / 丁未",
+   "hour": "丁未",
+   "dayChar": "丁",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불과 흙이 가장 두텁고, 쇠와 물이 가장 적어요 火 가장 두터운 기운 · 불과 흙",
+   "pass": true
+  },
+  {
+   "variant": "orig",
+   "date": "1989-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "戊申",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "己 巳 庚 午 壬 戌 戊 申 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "己巳 / 庚午 / 壬戌 / 戊申",
+   "hour": "戊申",
+   "dayChar": "壬",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불과 쇠가 가장 두텁고, 나무가 비어 있어요 火 가장 두터운 기운 · 불과 쇠 4",
+   "pass": true
+  },
+  {
+   "variant": "orig",
+   "date": "1957-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "辛未",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "丁 酉 丙 午 甲 戌 辛 未 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "丁酉 / 丙午 / 甲戌 / 辛未",
+   "hour": "辛未",
+   "dayChar": "甲",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불이 가장 두텁고, 물이 비어 있어요 火 가장 두터운 기운 · 불 6개 드러내고 ",
+   "pass": true
+  },
+  {
+   "variant": "patched2",
+   "date": "1988-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "丁未",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "戊 辰 戊 午 丁 巳 丁 未 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "戊辰 / 戊午 / 丁巳 / 丁未",
+   "hour": "丁未",
+   "dayChar": "丁",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불과 흙이 가장 두텁고, 쇠와 물이 가장 적어요 火 가장 두터운 기운 · 불과 흙",
+   "pass": true
+  },
+  {
+   "variant": "patched2",
+   "date": "1989-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "戊申",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "己 巳 庚 午 壬 戌 戊 申 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "己巳 / 庚午 / 壬戌 / 戊申",
+   "hour": "戊申",
+   "dayChar": "壬",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불과 쇠가 가장 두텁고, 나무가 비어 있어요 火 가장 두터운 기운 · 불과 쇠 4",
+   "pass": true
+  },
+  {
+   "variant": "patched2",
+   "date": "1957-07-01",
+   "time": "15:45",
+   "city": "서울",
+   "expect_hour": "辛未",
+   "form": {
+    "city": "0",
+    "cityText": "서울"
+   },
+   "pageerrors": [],
+   "coverHead": "丁 酉 丙 午 甲 戌 辛 未 시주확인님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결",
+   "pillars": "丁酉 / 丙午 / 甲戌 / 辛未",
+   "hour": "辛未",
+   "dayChar": "甲",
+   "pages": 38,
+   "p3head": "한눈에 보는 나 다섯 기운 중 나를 움직이는 힘은? · 나만의 매력은? 한마디로 불이 가장 두텁고, 물이 비어 있어요 火 가장 두터운 기운 · 불 6개 드러내고 ",
+   "pass": true
+  }
+ ],
+ "files": {
+  "orig": {
+   "path": "/workspace/work/paljagyeol/bundle-v13-patch2-2026-12-31/topic/topic_maker_v2.orig.html",
+   "md5": "653d60d87ded9257065967302c46adc6",
+   "bytes": 8259254
+  },
+  "patched2": {
+   "path": "/workspace/work/paljagyeol/bundle-v13-patch2-2026-12-31/topic/topic_maker_v2.patched2.html",
+   "md5": "3e799dc1f5c6841a9f9e732886bec7df",
+   "bytes": 8259224
+  }
+ }
+}

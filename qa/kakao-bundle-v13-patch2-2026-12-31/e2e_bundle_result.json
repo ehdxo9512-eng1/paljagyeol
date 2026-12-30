@@ -1,0 +1,902 @@
+{
+ "at_kst": "2026-12-31 07:25:20",
+ "checks": {
+  "A-1 첫 화면 390: 히어로 노란 단추 노출 · 로드 직후 팝업 0 · 가로넘침 0 · 촬영": {
+   "pass": true,
+   "detail": {
+    "visible": true,
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "rect": {
+     "top": 441.6,
+     "left": 20,
+     "width": 350,
+     "height": 50
+    },
+    "popupAtTop": false,
+    "hOverflow": 0,
+    "scrollY": 0,
+    "fonts": "loaded"
+   }
+  },
+  "A-2 스크롤 팝업 390: 문구·버튼·닫기 일치 · 뷰포트 안 · 넘침 0 · 촬영": {
+   "pass": true,
+   "detail": {
+    "h2": "카카오 로그인하면 첫 1회 무료예요",
+    "go": "카카오 로그인하고 무료로 받기",
+    "no": "로그인 없이 그냥 볼게요",
+    "inView": true,
+    "cardRect": {
+     "top": 173.5,
+     "bottom": 490.5,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 317
+    },
+    "hOverflow": 0
+   }
+  },
+  "A-3 팝업 버튼(.pkgo) → 카카오 로그인 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick",
+    "want": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "T-love 히어로 노란 단추 → 카카오 로그인 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "T-love 카카오 목 로그인 복귀 · #kfHint 안내 표시": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요."
+   }
+  },
+  "T-love 990 카드: 「카카오 로그인 첫 1회 무료」 태그 · 노란 무료 버튼 · 「로그인하지 않고 990원에 사기」": {
+   "pass": true,
+   "detail": {
+    "bodyClass": "has-tabbar kf-open kf-990",
+    "kftag": "카카오 로그인 첫 1회 무료",
+    "cardText": "990원 카카오 로그인 첫 1회 무료 내 연애 사주 핵심 한 장 내 연애 사주 한 판 끌리는 사람의 특징 인연을 만날 곳, 분위기 그림 이날 약속 잡아요 되풀이하는 버릇과 조심할 것 이메일로 받은 링크에서 바로 보기",
+    "buyText": "무료로 받기",
+    "buyBg": "rgb(254, 229, 0)",
+    "kfPaid": "로그인하지 않고 990원에 사기",
+    "dockText": "무료로 받기",
+    "kfPaidVisible": true
+   }
+  },
+  "T-love 「어디로 보내 드릴까요?」 메일 입력 창 노출 (카카오 계정에 메일 없음 → 손님이 직접 입력)": {
+   "pass": true,
+   "detail": {
+    "head": "어디로 보내 드릴까요?",
+    "p": "다 되면 이 화면에서 바로 열 수 있고, 메일로도 보내 드려요."
+   }
+  },
+  "T-love 무료 받기 → POST /api/kakao/free-trial 200": {
+   "pass": true,
+   "detail": {
+    "keys": [
+     "ok",
+     "state",
+     "order"
+    ]
+   }
+  },
+  "T-love 무료 주문 ready · order.mail=\"sent\"": {
+   "pass": true,
+   "detail": {
+    "order": {
+     "status": "ready",
+     "openPath": "/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+     "mail": "sent"
+    }
+   }
+  },
+  "T-love 완성 창: 「지금 열어 보기」 + 「메일로도 보내 드렸어요」": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-love /report/<token>/screen 열림 · 쪽 8/8 · 가로넘침 0 · 깨진 그림 0": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ],
+    "hOverflow": 0
+   }
+  },
+  "T-love 화면 8쪽: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0": {
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  "T-love 표지 이름·주제 반영 「김서윤님의 연애 이야기」": {
+   "pass": true,
+   "detail": {
+    "bodyHead": "팔자결 화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 丙 子 辛 卯 庚 戌 庚 辰 김서윤님의 연애 이야기 인연의 때와 사람을, 사주 "
+   }
+  },
+  "T-love 완성 창·메일·무료 API·보관함 → 같은 토큰 /report/fW7bYbsF/screen": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "mail": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "api": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "library": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+    "library_screen": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+   }
+  },
+  "T-love 보관함 동일성: 4경로(완성창·메일·API·보관함) 본문 hash 4/4 같음": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "654c4881a1444b1f",
+     "email": "654c4881a1444b1f",
+     "free_api": "654c4881a1444b1f",
+     "library": "654c4881a1444b1f"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-love DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status_label": "지금은 혼자예요",
+    "screen_json_pages": 8
+   }
+  },
+  "T-love DB 생년월일·시각·도시·성별 입력 일치": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-love 연애: 민감정보 동의 기록 없음(sensitive_consent_at null)": {
+   "pass": true,
+   "detail": {
+    "at": null
+   }
+  },
+  "T-love 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": []
+   }
+  },
+  "T-baby 히어로 노란 단추 → 카카오 로그인 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "T-baby 카카오 목 로그인 복귀 · #kfHint 안내 표시": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요."
+   }
+  },
+  "T-baby 990 카드: 「카카오 로그인 첫 1회 무료」 태그 · 노란 무료 버튼 · 「로그인하지 않고 990원에 사기」": {
+   "pass": true,
+   "detail": {
+    "bodyClass": "has-tabbar kf-open kf-990",
+    "kftag": "카카오 로그인 첫 1회 무료",
+    "cardText": "990원 카카오 로그인 첫 1회 무료 우리 아이 상상화 맛보기 부모가 되는 내 마음 자녀의 별로 본 마음 삼신할머니의 한마디 내가 지치는 이유 이메일로 받은 링크에서 바로 보기",
+    "buyText": "무료로 받기",
+    "buyBg": "rgb(254, 229, 0)",
+    "kfPaid": "로그인하지 않고 990원에 사기",
+    "dockText": "무료로 받기",
+    "kfPaidVisible": true
+   }
+  },
+  "T-baby #pjcons 민감정보 동의창 선행 노출 (동의 전 계속 버튼 잠김 · 문구에 「민감한 정보」·「동의하지 않으면」)": {
+   "pass": true,
+   "detail": {
+    "text": "한 가지만 확인할게요 적어 주신 임신·출산 상황은 건강에 관한 민감한 정보예요. 풀이를 만드는 데만 써요. 풀이를 만들어 드리면 30일 뒤에 지우고, 만들지 않고 멈추면 24시간 뒤에 지워요. 동의하지 않으면 이 풀이는 만들지 않아요. 지금 보신 화면은 그대로 볼 수 있어요. (필수) 임신·출산 상황을 풀이를 만드는 데 쓰는 것에 동의해요. 자세히 동의하고 계속하기 그만두기",
+    "okDisabled": true
+   }
+  },
+  "T-baby #pjcCk 체크 후 계속 버튼 활성화": {
+   "pass": true,
+   "detail": {
+    "okDisabled": false
+   }
+  },
+  "T-baby 「어디로 보내 드릴까요?」 메일 입력 창 노출 (카카오 계정에 메일 없음 → 손님이 직접 입력)": {
+   "pass": true,
+   "detail": {
+    "head": "어디로 보내 드릴까요?",
+    "p": "다 되면 이 화면에서 바로 열 수 있고, 메일로도 보내 드려요."
+   }
+  },
+  "T-baby 무료 받기 → POST /api/kakao/free-trial 200": {
+   "pass": true,
+   "detail": {
+    "keys": [
+     "ok",
+     "state",
+     "order"
+    ]
+   }
+  },
+  "T-baby 무료 주문 ready · order.mail=\"sent\"": {
+   "pass": true,
+   "detail": {
+    "order": {
+     "status": "ready",
+     "openPath": "/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+     "mail": "sent"
+    }
+   }
+  },
+  "T-baby 완성 창: 「지금 열어 보기」 + 「메일로도 보내 드렸어요」": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-baby /report/<token>/screen 열림 · 쪽 8/8 · 가로넘침 0 · 깨진 그림 0": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ],
+    "hOverflow": 0
+   }
+  },
+  "T-baby 화면 8쪽: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0": {
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  "T-baby 표지 이름·주제 반영 「정하은님의 아이 이야기」": {
+   "pass": true,
+   "detail": {
+    "bodyHead": "팔자결 화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 壬 申 癸 丑 戊 戌 丁 巳 정하은님의 아이 이야기 아이의 별과 마음이 편해질 "
+   }
+  },
+  "T-baby 완성 창·메일·무료 API·보관함 → 같은 토큰 /report/v7VipwTz/screen": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "mail": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "api": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "library": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+    "library_screen": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+   }
+  },
+  "T-baby 보관함 동일성: 4경로(완성창·메일·API·보관함) 본문 hash 4/4 같음": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "df9efe738725f963",
+     "email": "df9efe738725f963",
+     "free_api": "df9efe738725f963",
+     "library": "df9efe738725f963"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-baby DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "screen_json_pages": 8
+   }
+  },
+  "T-baby DB 생년월일·시각·도시·성별 입력 일치": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-baby baby 민감정보 동의 시각 기록(sensitive_consent_at)": {
+   "pass": true,
+   "detail": {
+    "at": "2026-12-30T22:26:09.363Z"
+   }
+  },
+  "T-baby 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": []
+   }
+  }
+ },
+ "facts": {
+  "phase_popup": {
+   "firstScreen": {
+    "visible": true,
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "rect": {
+     "top": 441.6,
+     "left": 20,
+     "width": 350,
+     "height": 50
+    },
+    "popupAtTop": false,
+    "hOverflow": 0,
+    "scrollY": 0,
+    "fonts": "loaded"
+   },
+   "popup": {
+    "exists": true,
+    "visible": true,
+    "cardRect": {
+     "top": 173.5,
+     "bottom": 490.5,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 317
+    },
+    "inView": true,
+    "h2": "카카오 로그인하면 첫 1회 무료예요",
+    "p": "990원 맛보기를 무료로 드려요. 로그인한 뒤 주제를 고르면 돼요. 카드는 등록하지 않아요.",
+    "go": {
+     "text": "카카오 로그인하고 무료로 받기",
+     "rect": {
+      "top": 369.5,
+      "bottom": 421.5,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 52
+     },
+     "hit": {
+      "hit": "pkgo",
+      "ok": true
+     },
+     "h": 52,
+     "icon": "#pj-ic-kakao"
+    },
+    "no": {
+     "text": "로그인 없이 그냥 볼게요",
+     "hit": {
+      "hit": "pkno",
+      "ok": true
+     }
+    },
+    "x": {
+     "aria": "닫기",
+     "hit": {
+      "hit": "pkx",
+      "ok": true
+     }
+    },
+    "scrollY": 697,
+    "vw": 390,
+    "vh": 664,
+    "hOverflow": 0
+   },
+   "popupLoginUrl": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+  },
+  "topic_love": {
+   "person": {
+    "topic": "love",
+    "label": "연애",
+    "name": "김서윤",
+    "gender": "female",
+    "seek": "m",
+    "y": 1996,
+    "m": 3,
+    "d": 14,
+    "time": "08:20",
+    "time_txt": "오전 8:20",
+    "city": "서울",
+    "status_key": "solo",
+    "status_txt": "솔로·썸",
+    "status_label": "지금은 혼자예요",
+    "mock_user": "bundlelove",
+    "email": "e2e.bundle.love@example.com",
+    "cover_marker": "김서윤님의 연애 이야기"
+   },
+   "heroLoginUrl": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick",
+   "kfHint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+   "card": {
+    "bodyClass": "has-tabbar kf-open kf-990",
+    "kftag": "카카오 로그인 첫 1회 무료",
+    "cardText": "990원 카카오 로그인 첫 1회 무료 내 연애 사주 핵심 한 장 내 연애 사주 한 판 끌리는 사람의 특징 인연을 만날 곳, 분위기 그림 이날 약속 잡아요 되풀이하는 버릇과 조심할 것 이메일로 받은 링크에서 바로 보기",
+    "buyText": "무료로 받기",
+    "buyBg": "rgb(254, 229, 0)",
+    "kfPaid": "로그인하지 않고 990원에 사기",
+    "dockText": "무료로 받기",
+    "kfPaidVisible": true
+   },
+   "shot_990": "bundle_v13_patch2_3_990card_390.png",
+   "askDialog": {
+    "hidden": false,
+    "head": "어디로 보내 드릴까요?",
+    "p": "다 되면 이 화면에서 바로 열 수 있고,\n메일로도 보내 드려요.",
+    "mailForm": true,
+    "emailValue": ""
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798669538.6159585,
+    "t_post": 1798669539.5517442
+   },
+   "poll": {
+    "tries": 28,
+    "t_ready": 1798669546.5897882,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": false,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+      "mail": "sent"
+     }
+    },
+    "t_post": 1798669539.5517442
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "shot_done": "bundle_v13_patch2_4_done_390.png",
+   "timing": {
+    "click_to_ready_s": 7.97,
+    "click_to_done_s": 8.66,
+    "poll_tries": 28
+   },
+   "go_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+   "token": "fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "pageCount": 8,
+    "headers": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ],
+    "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+    "hOverflow": 0,
+    "fontsStatus": "loaded",
+    "brokenImgs": [],
+    "pendingImgs": 0
+   },
+   "links": {
+    "token": "fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+    "completion_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+    ],
+    "email_subject": "[팔자결] 연애·결혼 핵심 한 장이 준비됐어요",
+    "free_api_openPath": "/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "library_item": {
+     "id": 1,
+     "kind": "order",
+     "title": "연애·결혼 · 핵심 한 장",
+     "topic": "love",
+     "topicLabel": "연애·결혼",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+    "library_screen_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "654c4881a1444b1f",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+     },
+     "email": {
+      "sha256": "654c4881a1444b1f",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+     },
+     "free_api": {
+      "sha256": "654c4881a1444b1f",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+     },
+     "library": {
+      "sha256": "654c4881a1444b1f",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX/screen"
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "fW7bYbsFOfAcHOXbPspVruhiWMIB6_uX",
+    "product_id": "topic_990",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "e2e.bundle.love@example.com",
+    "status_label": "지금은 혼자예요",
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_pages": 8,
+    "screen_json_topic": "love",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T22:25:39+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "love",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T22:25:39+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T22:25:46+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6746
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T22:25:46+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T22:25:48+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    }
+   }
+  },
+  "topic_baby": {
+   "person": {
+    "topic": "baby",
+    "label": "임신·아기",
+    "name": "정하은",
+    "gender": "female",
+    "y": 1993,
+    "m": 1,
+    "d": 17,
+    "time": "11:30",
+    "time_txt": "오전 11:30",
+    "city": "서울",
+    "status_key": "wait",
+    "status_txt": "자연 기다림",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "mock_user": "bundlebaby",
+    "email": "e2e.bundle.baby@example.com",
+    "cover_marker": "정하은님의 아이 이야기"
+   },
+   "heroLoginUrl": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick",
+   "kfHint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+   "card": {
+    "bodyClass": "has-tabbar kf-open kf-990",
+    "kftag": "카카오 로그인 첫 1회 무료",
+    "cardText": "990원 카카오 로그인 첫 1회 무료 우리 아이 상상화 맛보기 부모가 되는 내 마음 자녀의 별로 본 마음 삼신할머니의 한마디 내가 지치는 이유 이메일로 받은 링크에서 바로 보기",
+    "buyText": "무료로 받기",
+    "buyBg": "rgb(254, 229, 0)",
+    "kfPaid": "로그인하지 않고 990원에 사기",
+    "dockText": "무료로 받기",
+    "kfPaidVisible": true
+   },
+   "consentDialog": {
+    "text": "한 가지만 확인할게요 적어 주신 임신·출산 상황은 건강에 관한 민감한 정보예요. 풀이를 만드는 데만 써요. 풀이를 만들어 드리면 30일 뒤에 지우고, 만들지 않고 멈추면 24시간 뒤에 지워요. 동의하지 않으면 이 풀이는 만들지 않아요. 지금 보신 화면은 그대로 볼 수 있어요. (필수) 임신·출산 상황을 풀이를 만드는 데 쓰는 것에 동의해요. 자세히 동의하고 계속하기 그만두기",
+    "okDisabled": true,
+    "checked": false
+   },
+   "askDialog": {
+    "hidden": false,
+    "head": "어디로 보내 드릴까요?",
+    "p": "다 되면 이 화면에서 바로 열 수 있고,\n메일로도 보내 드려요.",
+    "mailForm": true,
+    "emailValue": ""
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798669568.8685212,
+    "t_post": 1798669570.1334364
+   },
+   "poll": {
+    "tries": 27,
+    "t_ready": 1798669576.911931,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": false,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+      "mail": "sent"
+     }
+    },
+    "t_post": 1798669570.1334364
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "timing": {
+    "click_to_ready_s": 8.04,
+    "click_to_done_s": 8.99,
+    "poll_tries": 27
+   },
+   "go_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+   "token": "v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+   "screen": {
+    "url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "pageCount": 8,
+    "headers": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ],
+    "title": "팔자결 · 임신·아기 · 핵심 한 장",
+    "hOverflow": 0,
+    "fontsStatus": "loaded",
+    "brokenImgs": [],
+    "pendingImgs": 0
+   },
+   "links": {
+    "token": "v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+    "completion_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "email_links": [
+     "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+    ],
+    "email_subject": "[팔자결] 임신·아기 핵심 한 장이 준비됐어요",
+    "free_api_openPath": "/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "free_api_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "library_item": {
+     "id": 2,
+     "kind": "order",
+     "title": "임신·아기 · 핵심 한 장",
+     "topic": "baby",
+     "topicLabel": "임신·아기",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+    "library_screen_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "df9efe738725f963",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+     },
+     "email": {
+      "sha256": "df9efe738725f963",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+     },
+     "free_api": {
+      "sha256": "df9efe738725f963",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+     },
+     "library": {
+      "sha256": "df9efe738725f963",
+      "pages": 8,
+      "name_present": true,
+      "screen_url": "http://127.0.0.1:8787/report/v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL/screen"
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "v7VipwTzzZC8MYwamkZS5ALrE4Zb_kvL",
+    "product_id": "topic_990",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "e2e.bundle.baby@example.com",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": "2026-12-30T22:26:09.363Z",
+    "screen_json_pages": 8,
+    "screen_json_topic": "baby",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T22:26:10+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "baby",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T22:26:10+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T22:26:16+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6546
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T22:26:16+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T22:26:19+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    }
+   }
+  }
+ },
+ "summary": {
+  "checks": 37,
+  "passed": 37,
+  "failed": []
+ }
+}

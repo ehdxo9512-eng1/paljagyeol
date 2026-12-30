@@ -1,0 +1,2358 @@
+{
+ "at_kst": "2026-12-31 00:45:48",
+ "checks": {
+  "R1 배지→카카오 로그인 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "R1 복귀 안내 #kfHint 한 줄 표시 · 문구 일치": {
+   "pass": true,
+   "detail": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요."
+  },
+  "R1 「로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요」(겨울 안내) 0건 — PJ_API_BASE 반영 후": {
+   "pass": true,
+   "detail": {
+    "hasNoLoginLine": false,
+    "matches": 0,
+    "pjToastOn": true,
+    "pjToastText": "카카오로 로그인했어요 · 초롱님",
+    "toastOn": false,
+    "toastText": null
+   }
+  },
+  "R1 mongsil_library /api/auth/me → 격리 API(8787)로 가고 로그인 상태(loggedIn true) · 8800 /api 요청 0": {
+   "pass": true,
+   "detail": {
+    "me": {
+     "loggedIn": true,
+     "enabled": true,
+     "user": {
+      "id": 1,
+      "nickname": "초롱",
+      "profileImage": null,
+      "createdAt": "2026-12-30T15:45:54+00:00"
+     }
+    },
+    "site_api": []
+   }
+  },
+  "R1 #xn(이름칸)을 가리지 않음(겹침 0px) · 떠 있는 토스트(#kfToast) 아님": {
+   "pass": true,
+   "detail": {
+    "overlapXn": 0,
+    "toastOn": false,
+    "hintRect": {
+     "top": 14.7,
+     "bottom": 89.2,
+     "h": 74.5
+    }
+   }
+  },
+  "R1 콘솔/페이지 오류 0 · 가로 넘침 0 · 그림 깨짐 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "broken": [],
+    "pendingLazy": 6
+   }
+  },
+  "T-wealth 990 카드 노란 배지: 가격 바로 옆(간격 9.0px) · 세로중심차 0.0px · 패딩 11/11 · 글자 가운데(차 0.0)": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.8,
+      "bottom": 200.6,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.7
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "tagInsideCardRight": 132.2
+   }
+  },
+  "T-wealth 그림 깨짐 0 · 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 37,
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "T-wealth 「로그인하지 않고 990원에 사기」 버튼 존재 · 문구 · 14px": {
+   "pass": true,
+   "detail": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1394.9,
+     "bottom": 1438.9,
+     "left": 92.6,
+     "right": 297.4,
+     "width": 204.8,
+     "height": 44,
+     "cx": 195,
+     "cy": 1416.9
+    },
+    "inView": false,
+    "hit": {
+     "hit": null,
+     "ok": false
+    },
+    "display": "block",
+    "font": "14px",
+    "dockCover": 0,
+    "tabCover": 0
+   }
+  },
+  "T-wealth 배지 정렬 360px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-wealth 배지 정렬 430px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-wealth 완성 창 mail=\"sent\" · 「메일로도 보내 드렸어요」 화면 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "mail": "sent",
+    "state": "used"
+   }
+  },
+  "T-wealth 완성 창이 뷰포트 안에 들어옴(잘림 0)": {
+   "pass": true,
+   "detail": {
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vh": 664
+   }
+  },
+  "T-wealth 완성 → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": "http://127.0.0.1:8787/report/lAumnHlyWJ6vVSRHmcxhynJLPPmBRMi8/screen"
+  },
+  "T-baby 990 카드 노란 배지: 가격 바로 옆(간격 9.0px) · 세로중심차 0.0px · 패딩 11/11 · 글자 가운데(차 0.0)": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.5,
+      "bottom": 200.4,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.4
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "tagInsideCardRight": 132.2
+   }
+  },
+  "T-baby 그림 깨짐 0 · 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 32,
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "T-baby 「로그인하지 않고 990원에 사기」 버튼 존재 · 문구 · 14px": {
+   "pass": true,
+   "detail": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1297.2,
+     "bottom": 1341.2,
+     "left": 92.6,
+     "right": 297.4,
+     "width": 204.8,
+     "height": 44,
+     "cx": 195,
+     "cy": 1319.2
+    },
+    "inView": false,
+    "hit": {
+     "hit": null,
+     "ok": false
+    },
+    "display": "block",
+    "font": "14px",
+    "dockCover": 0,
+    "tabCover": 0
+   }
+  },
+  "T-baby 배지 정렬 360px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": -0.1,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-baby 배지 정렬 430px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-baby 완성 창 mail=\"sent\" · 「메일로도 보내 드렸어요」 화면 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "mail": "sent",
+    "state": "used"
+   }
+  },
+  "T-baby 완성 창이 뷰포트 안에 들어옴(잘림 0)": {
+   "pass": true,
+   "detail": {
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vh": 664
+   }
+  },
+  "T-baby 완성 → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": "http://127.0.0.1:8787/report/OtfcTT8ddDOhJS7YOeDzjKzcJmjsAnRL/screen"
+  },
+  "T-love 990 카드 노란 배지: 가격 바로 옆(간격 9.0px) · 세로중심차 -0.1px · 패딩 11/11 · 글자 가운데(차 0.0)": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 159.3,
+      "bottom": 185.2,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 172.2
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "centerDy": -0.1,
+    "tagInsideCardRight": 132.2
+   }
+  },
+  "T-love 그림 깨짐 0 · 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 33,
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "T-love 「로그인하지 않고 990원에 사기」 버튼 존재 · 문구 · 14px": {
+   "pass": true,
+   "detail": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1493.6,
+     "bottom": 1537.6,
+     "left": 92.6,
+     "right": 297.4,
+     "width": 204.8,
+     "height": 44,
+     "cx": 195,
+     "cy": 1515.6
+    },
+    "inView": false,
+    "hit": {
+     "hit": null,
+     "ok": false
+    },
+    "display": "block",
+    "font": "14px",
+    "dockCover": 0,
+    "tabCover": 0
+   }
+  },
+  "T-love 배지 정렬 360px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-love 배지 정렬 430px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-love 완성 창 mail=\"sent\" · 「메일로도 보내 드렸어요」 화면 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "mail": "sent",
+    "state": "used"
+   }
+  },
+  "T-love 완성 창이 뷰포트 안에 들어옴(잘림 0)": {
+   "pass": true,
+   "detail": {
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vh": 664
+   }
+  },
+  "T-love 완성 → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": "http://127.0.0.1:8787/report/UUoaZ07wfR0Txj5iQ7xF675VH6WcQ4qQ/screen"
+  },
+  "T-work 990 카드 노란 배지: 가격 바로 옆(간격 9.0px) · 세로중심차 0.0px · 패딩 11/11 · 글자 가운데(차 0.0)": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.8,
+      "bottom": 200.7,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.8
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "tagInsideCardRight": 132.2
+   }
+  },
+  "T-work 그림 깨짐 0 · 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 34,
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "T-work 「로그인하지 않고 990원에 사기」 버튼 존재 · 문구 · 14px": {
+   "pass": true,
+   "detail": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1459.9,
+     "bottom": 1503.9,
+     "left": 92.6,
+     "right": 297.4,
+     "width": 204.8,
+     "height": 44,
+     "cx": 195,
+     "cy": 1481.9
+    },
+    "inView": false,
+    "hit": {
+     "hit": null,
+     "ok": false
+    },
+    "display": "block",
+    "font": "14px",
+    "dockCover": 0,
+    "tabCover": 0
+   }
+  },
+  "T-work 배지 정렬 360px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-work 배지 정렬 430px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-work 완성 창 mail=\"sent\" · 「메일로도 보내 드렸어요」 화면 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "mail": "sent",
+    "state": "used"
+   }
+  },
+  "T-work 완성 창이 뷰포트 안에 들어옴(잘림 0)": {
+   "pass": true,
+   "detail": {
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vh": 664
+   }
+  },
+  "T-work 완성 → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": "http://127.0.0.1:8787/report/PccTuBpQid0JDIbMsHTShANri1hx7sl6/screen"
+  },
+  "T-relation 990 카드 노란 배지: 가격 바로 옆(간격 9.0px) · 세로중심차 0.0px · 패딩 11/11 · 글자 가운데(차 0.0)": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 175.2,
+      "bottom": 201.1,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 188.1
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "tagInsideCardRight": 132.2
+   }
+  },
+  "T-relation 그림 깨짐 0 · 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 34,
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "T-relation 「로그인하지 않고 990원에 사기」 버튼 존재 · 문구 · 14px": {
+   "pass": true,
+   "detail": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1460.3,
+     "bottom": 1504.3,
+     "left": 92.6,
+     "right": 297.4,
+     "width": 204.8,
+     "height": 44,
+     "cx": 195,
+     "cy": 1482.3
+    },
+    "inView": false,
+    "hit": {
+     "hit": null,
+     "ok": false
+    },
+    "display": "block",
+    "font": "14px",
+    "dockCover": 0,
+    "tabCover": 0
+   }
+  },
+  "T-relation 배지 정렬 360px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-relation 배지 정렬 430px 동일": {
+   "pass": true,
+   "detail": {
+    "gapPriceTag": 9,
+    "centerDy": 0,
+    "padL": "11px",
+    "padR": "11px",
+    "gapL": 11,
+    "gapR": 11,
+    "width": 120.8,
+    "hOverflow": 0
+   }
+  },
+  "T-relation 완성 창 mail=\"sent\" · 「메일로도 보내 드렸어요」 화면 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "mail": "sent",
+    "state": "used"
+   }
+  },
+  "T-relation 완성 창이 뷰포트 안에 들어옴(잘림 0)": {
+   "pass": true,
+   "detail": {
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vh": 664
+   }
+  },
+  "T-relation 완성 → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": "http://127.0.0.1:8787/report/Dqpx-uDTSeuqr72RFYT0J38zjcby0Ns1/screen"
+  },
+  "D-iso 1280×800 격리: 그림 깨짐 0 (전 0개)": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 30,
+    "non200": []
+   }
+  },
+  "D-iso 1280×800 격리: 가로 넘침 0 · 콘솔 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "D-live 1280×800 라이브 1347eead 캡처 완료 · 그림 깨짐 0": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "imgCount": 29,
+    "hOverflow": 0
+   }
+  }
+ },
+ "facts": {
+  "return": {
+   "state": {
+    "hintExists": true,
+    "hintVisible": true,
+    "hintText": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "hintRect": {
+     "top": 14.7,
+     "bottom": 89.2,
+     "h": 74.5
+    },
+    "toastExists": false,
+    "toastOn": false,
+    "toastText": null,
+    "pjToastExists": true,
+    "pjToastOn": true,
+    "pjToastText": "카카오로 로그인했어요 · 초롱님",
+    "hasNoLoginLine": false,
+    "noLoginMatches": 0,
+    "hasLoggedInPhraseCount": 2,
+    "overlapXn": 0,
+    "scrollY": 777,
+    "vh": 664
+   },
+   "me": {
+    "loggedIn": true,
+    "enabled": true,
+    "user": {
+     "id": 1,
+     "nickname": "초롱",
+     "profileImage": null,
+     "createdAt": "2026-12-30T15:45:54+00:00"
+    }
+   },
+   "login_url": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick",
+   "site_me_requests": []
+  },
+  "paid_visibility": {
+   "wealth": {
+    "inViewWithoutScroll": false,
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1394.9,
+      "bottom": 1438.9,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1416.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "dockOn": true,
+    "dockRect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 100.8,
+     "cx": 195,
+     "cy": 613.6
+    },
+    "scrollY": 15264,
+    "afterScroll": {
+     "inView": true,
+     "paid": {
+      "text": "로그인하지 않고 990원에 사기",
+      "rect": {
+       "top": 262.3,
+       "bottom": 306.3,
+       "left": 92.6,
+       "right": 297.4,
+       "width": 204.8,
+       "height": 44,
+       "cx": 195,
+       "cy": 284.3
+      },
+      "inView": true,
+      "hit": {
+       "hit": "kfPaid",
+       "ok": true
+      },
+      "display": "block",
+      "font": "14px",
+      "dockCover": 0,
+      "tabCover": 0
+     },
+     "scrollY": 16328
+    }
+   },
+   "baby": {
+    "inViewWithoutScroll": false,
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1297.2,
+      "bottom": 1341.2,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1319.2
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "dockOn": true,
+    "dockRect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 100.8,
+     "cx": 195,
+     "cy": 613.6
+    },
+    "scrollY": 14779
+   },
+   "love": {
+    "inViewWithoutScroll": false,
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1493.6,
+      "bottom": 1537.6,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1515.6
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "dockOn": true,
+    "dockRect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 100.8,
+     "cx": 195,
+     "cy": 613.6
+    },
+    "scrollY": 14829
+   },
+   "work": {
+    "inViewWithoutScroll": false,
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1459.9,
+      "bottom": 1503.9,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1481.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "dockOn": true,
+    "dockRect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 100.8,
+     "cx": 195,
+     "cy": 613.6
+    },
+    "scrollY": 14796
+   },
+   "relation": {
+    "inViewWithoutScroll": false,
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1460.3,
+      "bottom": 1504.3,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1482.3
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "dockOn": true,
+    "dockRect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 100.8,
+     "cx": 195,
+     "cy": 613.6
+    },
+    "scrollY": 14719
+   }
+  },
+  "topic_wealth": {
+   "topic": "wealth",
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 15264,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": 174,
+     "bottom": 201.5,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 187.7
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": 187
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.8,
+      "bottom": 200.6,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.7
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.7,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.9,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": 157,
+     "bottom": 411.2,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": 284.1
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 1332.9,
+      "bottom": 1384.9,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1358.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1394.9,
+      "bottom": 1438.9,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1416.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": false,
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     }
+    },
+    "tab": {
+     "vis": false,
+     "rect": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "width": 0,
+      "height": 0,
+      "cx": 0,
+      "cy": 0
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 37,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "badge_widths": {
+    "360": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    },
+    "430": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    }
+   },
+   "card_after_scroll": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 16328,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": -958.7,
+     "bottom": -931.2,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": -944.9
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": -945.7
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": -957.9,
+      "bottom": -932,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": -944.9
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.8,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.8,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": -975.7,
+     "bottom": -721.4,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": -848.5
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 200.3,
+      "bottom": 252.3,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 226.3
+     },
+     "inView": true,
+     "hit": {
+      "hit": "buy",
+      "ok": true
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 262.3,
+      "bottom": 306.3,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 284.3
+     },
+     "inView": true,
+     "hit": {
+      "hit": "kfPaid",
+      "ok": true
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": true,
+    "dock": {
+     "on": false,
+     "rect": {
+      "top": 680.5,
+      "bottom": 845.3,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 164.8,
+      "cx": 195,
+      "cy": 762.9
+     }
+    },
+    "tab": {
+     "vis": true,
+     "rect": {
+      "top": 596.6,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4,
+      "cx": 195,
+      "cy": 630.3
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 37,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false,
+    "ovRect": {
+     "top": 0,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 664
+    },
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vw": 390,
+    "vh": 664
+   },
+   "free_trial_get": {
+    "state": "used",
+    "hasEmail": true,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/lAumnHlyWJ6vVSRHmcxhynJLPPmBRMi8/screen",
+     "mail": "sent"
+    }
+   },
+   "site_non200": []
+  },
+  "topic_baby": {
+   "topic": "baby",
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 14779,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": 173.7,
+     "bottom": 201.2,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 187.4
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": 186.7
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.5,
+      "bottom": 200.4,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.4
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.8,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.8,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": 156.7,
+     "bottom": 410.9,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": 283.8
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 1235.2,
+      "bottom": 1287.2,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1261.2
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1297.2,
+      "bottom": 1341.2,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1319.2
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": false,
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     }
+    },
+    "tab": {
+     "vis": false,
+     "rect": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "width": 0,
+      "height": 0,
+      "cx": 0,
+      "cy": 0
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 32,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "badge_widths": {
+    "360": {
+     "gapPriceTag": 9,
+     "centerDy": -0.1,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    },
+    "430": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false,
+    "ovRect": {
+     "top": 0,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 664
+    },
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vw": 390,
+    "vh": 664
+   },
+   "free_trial_get": {
+    "state": "used",
+    "hasEmail": true,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/OtfcTT8ddDOhJS7YOeDzjKzcJmjsAnRL/screen",
+     "mail": "sent"
+    }
+   },
+   "site_non200": []
+  },
+  "topic_love": {
+   "topic": "love",
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 14829,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": 158.5,
+     "bottom": 186,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 172.3
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": 171.5
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 159.3,
+      "bottom": 185.2,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 172.2
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.8,
+    "centerDy": -0.1,
+    "topDy": 0.8,
+    "bottomDy": -0.8,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": 141.5,
+     "bottom": 426.2,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 284.7,
+     "cx": 195,
+     "cy": 283.8
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 1431.6,
+      "bottom": 1483.6,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1457.6
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1493.6,
+      "bottom": 1537.6,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1515.6
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": false,
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     }
+    },
+    "tab": {
+     "vis": false,
+     "rect": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "width": 0,
+      "height": 0,
+      "cx": 0,
+      "cy": 0
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 33,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "badge_widths": {
+    "360": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    },
+    "430": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false,
+    "ovRect": {
+     "top": 0,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 664
+    },
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vw": 390,
+    "vh": 664
+   },
+   "free_trial_get": {
+    "state": "used",
+    "hasEmail": true,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/UUoaZ07wfR0Txj5iQ7xF675VH6WcQ4qQ/screen",
+     "mail": "sent"
+    }
+   },
+   "site_non200": []
+  },
+  "topic_work": {
+   "topic": "work",
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 14796,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": 174,
+     "bottom": 201.5,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 187.8
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": 187
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 174.8,
+      "bottom": 200.7,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 187.8
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.8,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.8,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": 157,
+     "bottom": 411.3,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": 284.2
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 1397.9,
+      "bottom": 1449.9,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1423.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1459.9,
+      "bottom": 1503.9,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1481.9
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": false,
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     }
+    },
+    "tab": {
+     "vis": false,
+     "rect": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "width": 0,
+      "height": 0,
+      "cx": 0,
+      "cy": 0
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 34,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "badge_widths": {
+    "360": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    },
+    "430": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false,
+    "ovRect": {
+     "top": 0,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 664
+    },
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vw": 390,
+    "vh": 664
+   },
+   "free_trial_get": {
+    "state": "used",
+    "hasEmail": false,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/PccTuBpQid0JDIbMsHTShANri1hx7sl6/screen",
+     "mail": "sent"
+    }
+   },
+   "site_non200": []
+  },
+  "topic_relation": {
+   "topic": "relation",
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 14719,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "strongText": "990원",
+    "strong": {
+     "top": 174.4,
+     "bottom": 201.9,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 188.1
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 103,
+     "width": 61,
+     "cy": 187.4
+    },
+    "tag": {
+     "text": "카카오 첫 1회 무료",
+     "rect": {
+      "top": 175.2,
+      "bottom": 201.1,
+      "left": 112,
+      "right": 232.8,
+      "width": 120.8,
+      "height": 25.9,
+      "cx": 172.4,
+      "cy": 188.1
+     },
+     "textRect": {
+      "left": 123,
+      "right": 221.8,
+      "width": 98.8,
+      "height": 16
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 98.8,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "width": 120.8,
+     "height": 25.9
+    },
+    "gapPriceTag": 9,
+    "gapPriceTagBox": -206,
+    "textCenterDy": 0.7,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.8,
+    "tagInsideCardRight": 132.2,
+    "cardRect": {
+     "top": 157.4,
+     "bottom": 411.6,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": 284.5
+    },
+    "buy": {
+     "text": "카카오로 무료로 받기",
+     "rect": {
+      "top": 1398.3,
+      "bottom": 1450.3,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1424.3
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1460.3,
+      "bottom": 1504.3,
+      "left": 92.6,
+      "right": 297.4,
+      "width": 204.8,
+      "height": 44,
+      "cx": 195,
+      "cy": 1482.3
+     },
+     "inView": false,
+     "hit": {
+      "hit": null,
+      "ok": false
+     },
+     "display": "block",
+     "font": "14px",
+     "dockCover": 0,
+     "tabCover": 0
+    },
+    "paidVisibleWithoutScroll": false,
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     }
+    },
+    "tab": {
+     "vis": false,
+     "rect": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0,
+      "width": 0,
+      "height": 0,
+      "cx": 0,
+      "cy": 0
+     }
+    },
+    "tabOverXnY": 0,
+    "tabOverXnX": 0,
+    "hOverflow": 0,
+    "imgCount": 34,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "pageerror": null
+   },
+   "badge_widths": {
+    "360": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    },
+    "430": {
+     "gapPriceTag": 9,
+     "centerDy": 0,
+     "padL": "11px",
+     "padR": "11px",
+     "gapL": 11,
+     "gapR": 11,
+     "width": 120.8,
+     "hOverflow": 0
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false,
+    "ovRect": {
+     "top": 0,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "w": 390,
+     "h": 664
+    },
+    "cardRect": {
+     "top": 162.2,
+     "bottom": 501.8,
+     "left": 20,
+     "right": 370,
+     "w": 350,
+     "h": 339.6
+    },
+    "vw": 390,
+    "vh": 664
+   },
+   "free_trial_get": {
+    "state": "used",
+    "hasEmail": true,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/Dqpx-uDTSeuqr72RFYT0J38zjcby0Ns1/screen",
+     "mail": "sent"
+    }
+   },
+   "site_non200": []
+  },
+  "desktop_isolated": {
+   "vw": 1280,
+   "vh": 800,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "broken": [],
+   "brokenCount": 0,
+   "pendingLazyCount": 6,
+   "pendingLazy": [
+    "http://127.0.0.1:8800/assets/popular/icon_newyear.webp",
+    "http://127.0.0.1:8800/assets/popular/icon_love.webp",
+    "http://127.0.0.1:8800/assets/popular/icon_work.webp",
+    "http://127.0.0.1:8800/assets/popular/icon_wealth.webp",
+    "http://127.0.0.1:8800/assets/popular/icon_relation.webp",
+    "http://127.0.0.1:8800/assets/popular/icon_baby.webp"
+   ],
+   "tab": {
+    "exists": true,
+    "vis": true,
+    "rect": {
+     "top": 732.6,
+     "bottom": 800,
+     "left": 400,
+     "right": 880,
+     "width": 480,
+     "height": 67.4
+    }
+   },
+   "xn": {
+    "exists": true,
+    "rect": {
+     "top": 711.6,
+     "bottom": 754.6,
+     "left": 829,
+     "right": 1211,
+     "width": 382,
+     "height": 43
+    }
+   },
+   "tabOverXnY": 22,
+   "tabOverXnX": 51,
+   "dockOn": false,
+   "bgs": [
+    {
+     "id": "",
+     "cls": "hbgi",
+     "bg": "url(\"http://127.0.0.1:8800/img/guide_cover.jpg\")",
+     "rect": {
+      "top": 26,
+      "bottom": 661.8,
+      "left": 439.2,
+      "right": 780,
+      "width": 340.8,
+      "height": 635.8
+     }
+    }
+   ],
+   "kfOpen": true,
+   "title": "팔자결, 그림으로 보는 사주의 결",
+   "bodyStart": "팔자결\n@paljagyeol\n\n한국천문연구원 절기 자료로 계산한 만세력\n\n그대가 태어난 날의 여덟 글자, 그 안에 그대의 때가 적혀 있어요\n\n회원가입 없이 바로 무료로 봐요. 내 사주와 타고난 결, 흐름의 첫머리까지요.\n\n무료\n정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\n유료\n달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+   "site_non200": [],
+   "tabOverXn": {
+    "y": 22,
+    "x": 51,
+    "tab": {
+     "exists": true,
+     "vis": true,
+     "rect": {
+      "top": 732.6,
+      "bottom": 800,
+      "left": 400,
+      "right": 880,
+      "width": 480,
+      "height": 67.4
+     }
+    },
+    "xn": {
+     "exists": true,
+     "rect": {
+      "top": 711.6,
+      "bottom": 754.6,
+      "left": 829,
+      "right": 1211,
+      "width": 382,
+      "height": 43
+     }
+    }
+   }
+  },
+  "desktop_live": {
+   "vw": 1280,
+   "vh": 800,
+   "hOverflow": 0,
+   "imgCount": 29,
+   "broken": [],
+   "brokenCount": 0,
+   "pendingLazyCount": 6,
+   "pendingLazy": [
+    "https://paljagyeol.com/assets/popular/icon_newyear.webp",
+    "https://paljagyeol.com/assets/popular/icon_love.webp",
+    "https://paljagyeol.com/assets/popular/icon_work.webp",
+    "https://paljagyeol.com/assets/popular/icon_wealth.webp",
+    "https://paljagyeol.com/assets/popular/icon_relation.webp",
+    "https://paljagyeol.com/assets/popular/icon_baby.webp"
+   ],
+   "tab": {
+    "exists": true,
+    "vis": true,
+    "rect": {
+     "top": 732.6,
+     "bottom": 800,
+     "left": 400,
+     "right": 880,
+     "width": 480,
+     "height": 67.4
+    }
+   },
+   "xn": {
+    "exists": true,
+    "rect": {
+     "top": 717.6,
+     "bottom": 760.6,
+     "left": 829,
+     "right": 1211,
+     "width": 382,
+     "height": 43
+    }
+   },
+   "tabOverXnY": 28,
+   "tabOverXnX": 51,
+   "dockOn": false,
+   "bgs": [
+    {
+     "id": "",
+     "cls": "hbgi",
+     "bg": "url(\"https://paljagyeol.com/img/guide_cover.jpg\")",
+     "rect": {
+      "top": 26,
+      "bottom": 638.2,
+      "left": 439.2,
+      "right": 780,
+      "width": 340.8,
+      "height": 612.2
+     }
+    }
+   ],
+   "kfOpen": false,
+   "title": "팔자결, 그림으로 보는 사주의 결",
+   "bodyStart": "팔자결\n@paljagyeol\n\n한국천문연구원 절기 자료로 계산한 만세력\n\n그대가 태어난 날의 여덟 글자, 그 안에 그대의 때가 적혀 있어요\n\n회원가입 없이 바로 무료로 봐요. 내 사주와 타고난 결, 흐름의 첫머리까지요.\n\n무료\n정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\n유료\n달 안의 흐름과 힘이 실리기 쉬운 날 · 대처법 · 질문 답",
+   "tabOverXn": {
+    "y": 28,
+    "x": 51,
+    "tab": {
+     "exists": true,
+     "vis": true,
+     "rect": {
+      "top": 732.6,
+      "bottom": 800,
+      "left": 400,
+      "right": 880,
+      "width": 480,
+      "height": 67.4
+     }
+    },
+    "xn": {
+     "exists": true,
+     "rect": {
+      "top": 717.6,
+      "bottom": 760.6,
+      "left": 829,
+      "right": 1211,
+      "width": 382,
+      "height": 43
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "v7": {
+  "bytes": 1163504,
+  "md5": "24bd6c4d5227dec94b79fcd7b4f6b200"
+ },
+ "v9": {
+  "bytes": 1163776,
+  "md5": "611a3f21401ae22554bbb8c3660d36a7"
+ },
+ "common_prefix_bytes": 1139220,
+ "common_suffix_bytes": 24284,
+ "delta_bytes": 272,
+ "changed_lines": [
+  8428
+ ],
+ "change": "<style id=\"pjkfcss\"># … #kfHint{…} 한 줄에서 '#kfHint' 앞에 CSS 규칙 1줄 삽입(272B). 그 외 1,163,504B 전부 바이트 동일.",
+ "inserted_css": "#app.landing #hero #pjHeroKf{margin-right:12px!important}@media(min-width:1000px){#app.landing #hero .hcopy .hsub{text-align:left!important}body #pjTabbar{left:50px!important;right:auto!important;transform:none!important;width:369px!important;border-radius:18px 18px 0 0}}",
+ "inserted_css_len": 272
+}

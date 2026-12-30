@@ -1,0 +1,1866 @@
+{
+ "at_kst": "2026-12-31 00:08:16",
+ "checks": {
+  "A-360x560 노란 배지 보임·탭 가림 0px(여유 68.2px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 68.2,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-360x560 빨간 버튼 보임·탭 가림 0px(여유 12.2px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 12.2,
+    "hitsOk": true
+   }
+  },
+  "A-360x560 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "A-390x664 노란 배지 보임·탭 가림 0px(여유 79.1px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 79.1,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-390x664 빨간 버튼 보임·탭 가림 0px(여유 23.1px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 23.1,
+    "hitsOk": true
+   }
+  },
+  "A-390x664 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "A-390x844 노란 배지 보임·탭 가림 0px(여유 83.1px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 83.1,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-390x844 빨간 버튼 보임·탭 가림 0px(여유 27.1px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 27.1,
+    "hitsOk": true
+   }
+  },
+  "A-390x844 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "A-360x640 노란 배지 보임·탭 가림 0px(여유 64.2px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 64.2,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-360x640 빨간 버튼 보임·탭 가림 0px(여유 8.2px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 8.2,
+    "hitsOk": true
+   }
+  },
+  "A-360x640 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "A-412x915 노란 배지 보임·탭 가림 0px(여유 170.4px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 170.4,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-412x915 빨간 버튼 보임·탭 가림 0px(여유 114.4px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 114.4,
+    "hitsOk": true
+   }
+  },
+  "A-412x915 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "A-1280x800 노란 배지 보임·탭 가림 0px(여유 198.6px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 198.6,
+    "hitsOk": true,
+    "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료"
+   }
+  },
+  "A-1280x800 빨간 버튼 보임·탭 가림 0px(여유 142.6px)·클릭 가능": {
+   "pass": true,
+   "detail": {
+    "overlapPx": 0,
+    "marginPx": 142.6,
+    "hitsOk": true
+   }
+  },
+  "A-1280x800 가로 넘침 0 · 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "hOverflow": 0,
+    "pageerror": []
+   }
+  },
+  "B1 배지 클릭 → 카카오 로그인 직행 URL (next=%2F%23pick)": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick",
+    "want": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "B1 로그인 엔드포인트 302 → mock-authorize(로컬 모의 카카오) 이동": {
+   "pass": true,
+   "detail": null
+  },
+  "B1 복귀 후 #pick 소비 · 해시 제거": {
+   "pass": true,
+   "detail": {
+    "hash": "",
+    "pick": true
+   }
+  },
+  "B1 복귀 안내 한 줄이 주제 칸 맨 위(#kfHint)에 표시 · 문구 일치": {
+   "pass": true,
+   "detail": {
+    "hintText": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "inSection": true,
+    "first": true
+   }
+  },
+  "B1 복귀 안내가 「이름」 입력칸(#xn)을 가리지 않음(겹침 0px · 떠 있는 토스트 아님)": {
+   "pass": true,
+   "detail": {
+    "overlapXn": 0,
+    "toastOn": false,
+    "hintRect": {
+     "top": 14.7,
+     "bottom": 89.2,
+     "h": 74.5
+    }
+   }
+  },
+  "B1 복귀 후 주제 고르는 곳으로 스크롤 · 안내가 뷰포트 안": {
+   "pass": true,
+   "detail": {
+    "scrollY": 777,
+    "topicTop": -0.3,
+    "hintRect": {
+     "top": 14.7,
+     "bottom": 89.2,
+     "h": 74.5
+    }
+   }
+  },
+  "B1 로그인한 분께는 팝업(#pjKfPop) 안 뜸": {
+   "pass": true,
+   "detail": {
+    "pop": false
+   }
+  },
+  "B1 세션 쿠키 유지 (/api/auth/me loggedIn true)": {
+   "pass": true,
+   "detail": {
+    "loggedIn": true,
+    "enabled": true,
+    "user": {
+     "id": 1,
+     "nickname": "초롱",
+     "profileImage": null,
+     "createdAt": "2026-12-30T15:08:40+00:00"
+    }
+   }
+  },
+  "B2 첫 방문 팝업 표시 — 제목·노란 버튼 문구": {
+   "pass": true,
+   "detail": {
+    "title": "첫 맛보기는 무료로 드려요",
+    "go": "카카오로 로그인하고 무료로 받기",
+    "no": "로그인 없이 그냥 볼게요",
+    "goFont": "16px"
+   }
+  },
+  "B2 팝업 노란 버튼 → 카카오 로그인 직행 URL (next=%2F%23pick)": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "B3 '2027 신년 결' 오버레이 열림 확인": {
+   "pass": true,
+   "detail": {
+    "ovOpen": true,
+    "ovTitle": "2027 신년 결",
+    "ovZ": "200",
+    "pop": false,
+    "popZ": null
+   }
+  },
+  "B3 신년 결 오버레이가 열려 있는 동안 팝업 미표시(겹침 0)": {
+   "pass": true,
+   "detail": {
+    "pop": false
+   }
+  },
+  "B3 오버레이 닫은 뒤 팝업 정상 표시 · 팝업 버튼이 맨 위(가림 0)": {
+   "pass": true,
+   "detail": {
+    "hitGo": true,
+    "hit": "pkgo",
+    "ovHiddenAfterClose": true,
+    "popZ": "2147482500",
+    "ovZ": "200"
+   }
+  },
+  "C-wealth ① 배지→카카오 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "C-wealth ② 복귀 #pick 안내 한 줄(주제 칸 맨 위 · #xn 안 가림)": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "overlapXn": 0
+   }
+  },
+  "C-wealth ③ 생일 입력 → 결과 화면": {
+   "pass": true,
+   "detail": {
+    "topic": "wealth"
+   }
+  },
+  "C-wealth ④ 990 카드 「카카오 첫 1회 무료」 태그": {
+   "pass": true,
+   "detail": {
+    "tagText": "카카오 첫 1회 무료",
+    "dock": null
+   }
+  },
+  "C-wealth ④ 결과 하단 무료 카드(#kfree) 노출": {
+   "pass": true,
+   "detail": {
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기"
+   }
+  },
+  "C-wealth ④ 990 선택 → 노란 「카카오로 무료로 받기」 우선 · 「로그인하지 않고 990원에 사기」 작게": {
+   "pass": true,
+   "detail": {
+    "buy": "카카오로 무료로 받기",
+    "paid": "로그인하지 않고 990원에 사기",
+    "buyFont": "15.5px",
+    "paidFont": "14px"
+   }
+  },
+  "C-wealth ④ 무료 완성 창: mail=sent → 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요."
+   }
+  },
+  "C-wealth ④ 무료 완성 → '지금 열어 보기' → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": {
+    "url": "http://127.0.0.1:8787/report/zWr1jqXgBvOpiqX1Ryj0u8LhfEM4vJYq/screen",
+    "title": "팔자결 · 재물 · 핵심 한 장"
+   }
+  },
+  "C-wealth 화면 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "C-baby ① 배지→카카오 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "C-baby ② 복귀 #pick 안내 한 줄(주제 칸 맨 위 · #xn 안 가림)": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "overlapXn": 0
+   }
+  },
+  "C-baby ③ 생일 입력 → 결과 화면": {
+   "pass": true,
+   "detail": {
+    "topic": "baby"
+   }
+  },
+  "C-baby ④ 990 카드 「카카오 첫 1회 무료」 태그": {
+   "pass": true,
+   "detail": {
+    "tagText": "카카오 첫 1회 무료",
+    "dock": null
+   }
+  },
+  "C-baby ④ 결과 하단 무료 카드(#kfree) 노출": {
+   "pass": true,
+   "detail": {
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기"
+   }
+  },
+  "C-baby ④ 990 선택 → 노란 「카카오로 무료로 받기」 우선 · 「로그인하지 않고 990원에 사기」 작게": {
+   "pass": true,
+   "detail": {
+    "buy": "카카오로 무료로 받기",
+    "paid": "로그인하지 않고 990원에 사기",
+    "buyFont": "15.5px",
+    "paidFont": "14px"
+   }
+  },
+  "C-baby ⑤-a 동의 창 그만두기 → 닫힘 · /api/drafts 0 · 무료 1회 미차감(free_trials 0)": {
+   "pass": true,
+   "detail": {
+    "hidden": true,
+    "drafts_before": 0,
+    "drafts_after": 0,
+    "free_trials": 0,
+    "consent_has_30day": true,
+    "consent_text": "한 가지만 확인할게요 적어 주신 임신·출산 상황은 건강에 관한 민감한 정보예요. 풀이를 만드는 데만 써요. 풀이를 만들어 드리면 30일 뒤에 지우고, 만들지 않고 멈추면 24시간 뒤에 지워요. 동의하지 않으면 이 풀이는 만들지 않아요. 지금 보신 화면은 그대로 볼 수 있어요. (필수) 임신·출산 상황을 풀이를 만드는 데 쓰는 것에 동의해요. 자세히 동의하고"
+   }
+  },
+  "C-baby ⑤-a 동의 창 v6 문구: 「동의하지 않으면 이 풀이는 만들지 않아요」 · 「30일」·「24시간」 구분 · 옛 문구 없음": {
+   "pass": true,
+   "detail": {
+    "has_no_consent_old": false
+   }
+  },
+  "C-baby ⑤-b 동의 확인 → POST /api/drafts 에 sensitiveConsentAt(ISO) 전송": {
+   "pass": true,
+   "detail": {
+    "sensitiveConsentAt": "2026-12-30T15:09:18.692Z",
+    "topic": "baby"
+   }
+  },
+  "C-baby ④ 무료 완성 창: mail=sent → 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요."
+   }
+  },
+  "C-baby ④ 무료 완성 → '지금 열어 보기' → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": {
+    "url": "http://127.0.0.1:8787/report/bEfF7Nf7GmA6sV_1fsUwvPk9BKidR2OC/screen",
+    "title": "팔자결 · 임신·아기 · 핵심 한 장"
+   }
+  },
+  "C-baby 화면 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "C-love ① 배지→카카오 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "C-love ② 복귀 #pick 안내 한 줄(주제 칸 맨 위 · #xn 안 가림)": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "overlapXn": 0
+   }
+  },
+  "C-love ③ 생일 입력 → 결과 화면": {
+   "pass": true,
+   "detail": {
+    "topic": "love"
+   }
+  },
+  "C-love ④ 990 카드 「카카오 첫 1회 무료」 태그": {
+   "pass": true,
+   "detail": {
+    "tagText": "카카오 첫 1회 무료",
+    "dock": null
+   }
+  },
+  "C-love ④ 결과 하단 무료 카드(#kfree) 노출": {
+   "pass": true,
+   "detail": {
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기"
+   }
+  },
+  "C-love ④ 990 선택 → 노란 「카카오로 무료로 받기」 우선 · 「로그인하지 않고 990원에 사기」 작게": {
+   "pass": true,
+   "detail": {
+    "buy": "카카오로 무료로 받기",
+    "paid": "로그인하지 않고 990원에 사기",
+    "buyFont": "15.5px",
+    "paidFont": "14px"
+   }
+  },
+  "C-love ④ 무료 완성 창: mail=sent → 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요."
+   }
+  },
+  "C-love ④ 무료 완성 → '지금 열어 보기' → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": {
+    "url": "http://127.0.0.1:8787/report/qVEdQYUbQHO5CeyD4nAPeVGbv3AdMpQ9/screen",
+    "title": "팔자결 · 연애 · 핵심 한 장"
+   }
+  },
+  "C-love 화면 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "C-work ① 배지→카카오 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "C-work ② 복귀 #pick 안내 한 줄(주제 칸 맨 위 · #xn 안 가림)": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "overlapXn": 0
+   }
+  },
+  "C-work ③ 생일 입력 → 결과 화면": {
+   "pass": true,
+   "detail": {
+    "topic": "work"
+   }
+  },
+  "C-work ④ 990 카드 「카카오 첫 1회 무료」 태그": {
+   "pass": true,
+   "detail": {
+    "tagText": "카카오 첫 1회 무료",
+    "dock": null
+   }
+  },
+  "C-work ④ 결과 하단 무료 카드(#kfree) 노출": {
+   "pass": true,
+   "detail": {
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기"
+   }
+  },
+  "C-work ④ 990 선택 → 노란 「카카오로 무료로 받기」 우선 · 「로그인하지 않고 990원에 사기」 작게": {
+   "pass": true,
+   "detail": {
+    "buy": "카카오로 무료로 받기",
+    "paid": "로그인하지 않고 990원에 사기",
+    "buyFont": "15.5px",
+    "paidFont": "14px"
+   }
+  },
+  "C-work hasEmail=false → 메일 입력 칸 노출": {
+   "pass": true,
+   "detail": null
+  },
+  "C-work ④ 무료 완성 창: mail=sent → 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요."
+   }
+  },
+  "C-work ④ 무료 완성 → '지금 열어 보기' → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": {
+    "url": "http://127.0.0.1:8787/report/uXZfzdNYlEfXvJq0WgKIlmdw7YRDPlJ_/screen",
+    "title": "팔자결 · 일 · 핵심 한 장"
+   }
+  },
+  "C-work 화면 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "C-relation ① 배지→카카오 직행 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "C-relation ② 복귀 #pick 안내 한 줄(주제 칸 맨 위 · #xn 안 가림)": {
+   "pass": true,
+   "detail": {
+    "hint": "로그인했어요. 주제를 고르고 생일을 넣으면 990원 맛보기를 한 번 무료로 받아요.",
+    "overlapXn": 0
+   }
+  },
+  "C-relation 위기 문구 → 109 안내 · 고민 비움(차단)": {
+   "pass": true,
+   "detail": {
+    "msg": "지금 많이 힘드시군요. 풀이보다 먼저 이야기를 나눌 사람이 필요해 보여요. 자살예방 상담전화 109는 언제든 전화할 수 있어요.",
+    "q1": ""
+   }
+  },
+  "C-relation 폭력 문구 → 112·1366 안내 · 고민 비움(차단)": {
+   "pass": true,
+   "detail": {
+    "msg": "혼자 견디지 않으셨으면 해요. 위급하면 112, 가정이나 연인 사이의 일은 여성긴급전화 1366, 아이 학교의 일은 117, 직장 안의 일은 고용노동부 1350에서 이야기를 들어 줘요.",
+    "q1": ""
+   }
+  },
+  "C-relation ③ 생일 입력 → 결과 화면": {
+   "pass": true,
+   "detail": {
+    "topic": "relation"
+   }
+  },
+  "C-relation ④ 990 카드 「카카오 첫 1회 무료」 태그": {
+   "pass": true,
+   "detail": {
+    "tagText": "카카오 첫 1회 무료",
+    "dock": null
+   }
+  },
+  "C-relation ④ 결과 하단 무료 카드(#kfree) 노출": {
+   "pass": true,
+   "detail": {
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기"
+   }
+  },
+  "C-relation ④ 990 선택 → 노란 「카카오로 무료로 받기」 우선 · 「로그인하지 않고 990원에 사기」 작게": {
+   "pass": true,
+   "detail": {
+    "buy": "카카오로 무료로 받기",
+    "paid": "로그인하지 않고 990원에 사기",
+    "buyFont": "15.5px",
+    "paidFont": "14px"
+   }
+  },
+  "C-relation ④ 무료 완성 창: mail=sent → 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요."
+   }
+  },
+  "C-relation ④ 무료 완성 → '지금 열어 보기' → /report/<token>/screen 200": {
+   "pass": true,
+   "detail": {
+    "url": "http://127.0.0.1:8787/report/3cD4qojaPzD2Q2kxTFRmJckHn5rSIGs8/screen",
+    "title": "팔자결 · 인연 · 핵심 한 장"
+   }
+  },
+  "C-relation 화면 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "D1 이미 사용 계정: 배지→로그인 next=%2F%23pick": {
+   "pass": true,
+   "detail": {
+    "got": "http://127.0.0.1:8787/api/auth/kakao/login?next=%2F%23pick"
+   }
+  },
+  "D1 이미 사용 계정: 복귀 안내가 '이미 받으셨어요' (#kfHint)": {
+   "pass": true,
+   "detail": {
+    "hint": "무료 맛보기는 이미 받으셨어요. 보관함에서 다시 볼 수 있어요."
+   }
+  },
+  "D1 이미 사용 계정: 히어로 배지 숨김(body.kf-open 없음)": {
+   "pass": true,
+   "detail": {
+    "kfOpen": false,
+    "heroVis": "hidden"
+   }
+  },
+  "D1 이미 사용 계정: 첫 화면 무료 문구 0건": {
+   "pass": true,
+   "detail": {
+    "banned": []
+   }
+  },
+  "D1 이미 사용 계정: 팝업 미표시": {
+   "pass": true,
+   "detail": null
+  },
+  "D1 이미 사용: 990 카드 태그 없음 · 「990원 결제하기」 · 작은 유료버튼 없음 · 무료 문구 0건": {
+   "pass": true,
+   "detail": {
+    "tag": null,
+    "buy": "990원 결제하기",
+    "paid": false,
+    "banned": [],
+    "dock": "맛보기",
+    "kf": "무료 맛보기를 받으셨어요 보관함에서 30일 동안 다시 볼 수 있어요. 무료 맛보기 열기"
+   }
+  },
+  "D2 서버 OFF: GET /api/kakao/free-trial → off 응답": {
+   "pass": true,
+   "detail": {
+    "resps": [
+     200,
+     200
+    ]
+   }
+  },
+  "D2 서버 OFF: 히어로 배지 숨김 · 첫 화면 무료 문구 0건": {
+   "pass": true,
+   "detail": {
+    "heroVis": "hidden",
+    "banned": []
+   }
+  },
+  "D2 서버 OFF: 팝업 미표시": {
+   "pass": true,
+   "detail": null
+  },
+  "D2 서버 OFF: 무료 카드·태그·작은 유료버튼 없음 · 「990원 결제하기」 · 무료 문구 0건": {
+   "pass": true,
+   "detail": {
+    "kf": false,
+    "tag": null,
+    "buy": "990원 결제하기",
+    "banned": []
+   }
+  }
+ },
+ "facts": {
+  "views": {
+   "360x560": {
+    "innerW": 360,
+    "innerH": 560,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 398.1,
+      "bottom": 424.4,
+      "left": 20,
+      "right": 236.9,
+      "width": 216.9,
+      "height": 26.3
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 68.2
+    },
+    "red": {
+     "rect": {
+      "top": 432.4,
+      "bottom": 480.4,
+      "left": 20,
+      "right": 202.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 12.2
+    },
+    "tab": {
+     "rect": {
+      "top": 492.6,
+      "bottom": 560,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 492.6
+   },
+   "390x664": {
+    "innerW": 390,
+    "innerH": 664,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 489.9,
+      "bottom": 517.5,
+      "left": 20,
+      "right": 263,
+      "width": 243,
+      "height": 27.6
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 79.1
+    },
+    "red": {
+     "rect": {
+      "top": 525.5,
+      "bottom": 573.5,
+      "left": 20,
+      "right": 202.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 23.1
+    },
+    "tab": {
+     "rect": {
+      "top": 596.6,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 596.6
+   },
+   "390x844": {
+    "innerW": 390,
+    "innerH": 844,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 665.9,
+      "bottom": 693.5,
+      "left": 20,
+      "right": 263,
+      "width": 243,
+      "height": 27.6
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 83.1
+    },
+    "red": {
+     "rect": {
+      "top": 701.5,
+      "bottom": 749.5,
+      "left": 20,
+      "right": 202.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 27.1
+    },
+    "tab": {
+     "rect": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 776.6
+   },
+   "360x640": {
+    "innerW": 360,
+    "innerH": 640,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 482.1,
+      "bottom": 508.4,
+      "left": 20,
+      "right": 236.9,
+      "width": 216.9,
+      "height": 26.3
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 64.2
+    },
+    "red": {
+     "rect": {
+      "top": 516.4,
+      "bottom": 564.4,
+      "left": 20,
+      "right": 202.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 8.2
+    },
+    "tab": {
+     "rect": {
+      "top": 572.6,
+      "bottom": 640,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 572.6
+   },
+   "412x915": {
+    "innerW": 412,
+    "innerH": 915,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 649.6,
+      "bottom": 677.2,
+      "left": 20,
+      "right": 263,
+      "width": 243,
+      "height": 27.6
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 170.4
+    },
+    "red": {
+     "rect": {
+      "top": 685.2,
+      "bottom": 733.2,
+      "left": 20,
+      "right": 202.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 114.4
+    },
+    "tab": {
+     "rect": {
+      "top": 847.6,
+      "bottom": 915,
+      "left": 0,
+      "right": 412,
+      "width": 412,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 847.6
+   },
+   "1280x800": {
+    "innerW": 1280,
+    "innerH": 800,
+    "hOverflow": 0,
+    "kfOpen": true,
+    "badge": {
+     "rect": {
+      "top": 506.4,
+      "bottom": 534,
+      "left": 50,
+      "right": 293,
+      "width": 243,
+      "height": 27.6
+     },
+     "text": "🎁 카카오 로그인하면 990원 맛보기 1회 무료",
+     "vis": "visible",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "pjHeroKf"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "pjHeroKf"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 198.6
+    },
+    "red": {
+     "rect": {
+      "top": 542,
+      "bottom": 590,
+      "left": 50,
+      "right": 232.7,
+      "width": 182.7,
+      "height": 48
+     },
+     "text": "무료로 내 사주 펼치기",
+     "display": "inline-flex",
+     "hitsOk": true,
+     "hits": [
+      {
+       "fx": 0.5,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.15,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.85,
+       "fy": 0.5,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.2,
+       "ok": true,
+       "hit": "heroGo2"
+      },
+      {
+       "fx": 0.5,
+       "fy": 0.8,
+       "ok": true,
+       "hit": "heroGo2"
+      }
+     ],
+     "overlapPx": 0,
+     "marginPx": 142.6
+    },
+    "tab": {
+     "rect": {
+      "top": 732.6,
+      "bottom": 800,
+      "left": 400,
+      "right": 880,
+      "width": 480,
+      "height": 67.4
+     },
+     "vis": true
+    },
+    "dockOn": false,
+    "coverTop": 732.6
+   }
+  },
+  "topic_wealth": {
+   "topic": "wealth",
+   "user": "wealthemail",
+   "result_initial": {
+    "topic": "wealth",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "false",
+    "dockLabel": null,
+    "buyText": "상품을 고르면 결제할 수 있어요",
+    "buyFont": "15.5px",
+    "paidExists": false,
+    "paidText": null,
+    "paidFont": null,
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open",
+    "heroBadgeVis": "visible"
+   },
+   "result_990": {
+    "topic": "wealth",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "true",
+    "dockLabel": "첫 1회 무료",
+    "buyText": "카카오로 무료로 받기",
+    "buyFont": "15.5px",
+    "paidExists": true,
+    "paidText": "로그인하지 않고 990원에 사기",
+    "paidFont": "14px",
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "heroBadgeVis": "visible"
+   },
+   "screen": {
+    "title": "팔자결 · 재물 · 핵심 한 장",
+    "h1": "재물 · 핵심 한 장",
+    "url": "http://127.0.0.1:8787/report/zWr1jqXgBvOpiqX1Ryj0u8LhfEM4vJYq/screen"
+   },
+   "requests": [
+    [
+     "POST",
+     "/api/drafts"
+    ],
+    [
+     "POST",
+     "/api/kakao/free-trial"
+    ]
+   ],
+   "free_post": [
+    {
+     "code": "Y7ZLSQ7D",
+     "email": ""
+    }
+   ],
+   "draft_post": [
+    {
+     "productId": "topic_990",
+     "topic": "wealth",
+     "name": "검수",
+     "birth": {
+      "y": 1997,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "14:30",
+     "unknownTime": false,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "statusLabel": "직장에서 월급 받아요",
+     "worries": [
+      "돈이 모이는 때는"
+     ]
+    }
+   ]
+  },
+  "topic_baby": {
+   "topic": "baby",
+   "user": "babyemail",
+   "result_initial": {
+    "topic": "baby",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "false",
+    "dockLabel": null,
+    "buyText": "상품을 고르면 결제할 수 있어요",
+    "buyFont": "15.5px",
+    "paidExists": false,
+    "paidText": null,
+    "paidFont": null,
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open",
+    "heroBadgeVis": "visible"
+   },
+   "result_990": {
+    "topic": "baby",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "true",
+    "dockLabel": "첫 1회 무료",
+    "buyText": "카카오로 무료로 받기",
+    "buyFont": "15.5px",
+    "paidExists": true,
+    "paidText": "로그인하지 않고 990원에 사기",
+    "paidFont": "14px",
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "heroBadgeVis": "visible"
+   },
+   "screen": {
+    "title": "팔자결 · 임신·아기 · 핵심 한 장",
+    "h1": "임신·아기 · 핵심 한 장",
+    "url": "http://127.0.0.1:8787/report/bEfF7Nf7GmA6sV_1fsUwvPk9BKidR2OC/screen"
+   },
+   "requests": [
+    [
+     "POST",
+     "/api/drafts"
+    ],
+    [
+     "POST",
+     "/api/kakao/free-trial"
+    ]
+   ],
+   "free_post": [
+    {
+     "code": "F5K4QHD2",
+     "email": ""
+    }
+   ],
+   "draft_post": [
+    {
+     "productId": "topic_990",
+     "topic": "baby",
+     "name": "검수",
+     "birth": {
+      "y": 1997,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "14:30",
+     "unknownTime": false,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": "임신 중",
+     "statusLabel": "임신 중",
+     "worries": [
+      "남은 기간 마음 편히 지내려면"
+     ],
+     "sensitiveConsentAt": "2026-12-30T15:09:18.692Z"
+    }
+   ]
+  },
+  "topic_love": {
+   "topic": "love",
+   "user": "loveemail",
+   "result_initial": {
+    "topic": "love",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "false",
+    "dockLabel": null,
+    "buyText": "상품을 고르면 결제할 수 있어요",
+    "buyFont": "15.5px",
+    "paidExists": false,
+    "paidText": null,
+    "paidFont": null,
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open",
+    "heroBadgeVis": "visible"
+   },
+   "result_990": {
+    "topic": "love",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "true",
+    "dockLabel": "첫 1회 무료",
+    "buyText": "카카오로 무료로 받기",
+    "buyFont": "15.5px",
+    "paidExists": true,
+    "paidText": "로그인하지 않고 990원에 사기",
+    "paidFont": "14px",
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "heroBadgeVis": "visible"
+   },
+   "screen": {
+    "title": "팔자결 · 연애 · 핵심 한 장",
+    "h1": "연애 · 핵심 한 장",
+    "url": "http://127.0.0.1:8787/report/qVEdQYUbQHO5CeyD4nAPeVGbv3AdMpQ9/screen"
+   },
+   "requests": [
+    [
+     "POST",
+     "/api/drafts"
+    ],
+    [
+     "POST",
+     "/api/kakao/free-trial"
+    ]
+   ],
+   "free_post": [
+    {
+     "code": "W6S9HSFQ",
+     "email": ""
+    }
+   ],
+   "draft_post": [
+    {
+     "productId": "topic_990",
+     "topic": "love",
+     "name": "검수",
+     "birth": {
+      "y": 1997,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "14:30",
+     "unknownTime": false,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "statusLabel": "솔로·썸",
+     "worries": [
+      "새 인연은 언제쯤"
+     ]
+    }
+   ]
+  },
+  "topic_work": {
+   "topic": "work",
+   "user": "workuser",
+   "result_initial": {
+    "topic": "work",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "false",
+    "dockLabel": null,
+    "buyText": "상품을 고르면 결제할 수 있어요",
+    "buyFont": "15.5px",
+    "paidExists": false,
+    "paidText": null,
+    "paidFont": null,
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open",
+    "heroBadgeVis": "visible"
+   },
+   "result_990": {
+    "topic": "work",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "true",
+    "dockLabel": "첫 1회 무료",
+    "buyText": "카카오로 무료로 받기",
+    "buyFont": "15.5px",
+    "paidExists": true,
+    "paidText": "로그인하지 않고 990원에 사기",
+    "paidFont": "14px",
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "heroBadgeVis": "visible"
+   },
+   "screen": {
+    "title": "팔자결 · 일 · 핵심 한 장",
+    "h1": "일 · 핵심 한 장",
+    "url": "http://127.0.0.1:8787/report/uXZfzdNYlEfXvJq0WgKIlmdw7YRDPlJ_/screen"
+   },
+   "requests": [
+    [
+     "POST",
+     "/api/drafts"
+    ],
+    [
+     "POST",
+     "/api/kakao/free-trial"
+    ]
+   ],
+   "free_post": [
+    {
+     "code": "EGE86SYU",
+     "email": "e2e.work@example.com"
+    }
+   ],
+   "draft_post": [
+    {
+     "productId": "topic_990",
+     "topic": "work",
+     "name": "검수",
+     "birth": {
+      "y": 1997,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "14:30",
+     "unknownTime": false,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "statusLabel": "재직·이직",
+     "worries": [
+      "언제 옮기면 좋을까"
+     ]
+    }
+   ]
+  },
+  "topic_relation": {
+   "topic": "relation",
+   "user": "relationemail",
+   "result_initial": {
+    "topic": "relation",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "false",
+    "dockLabel": null,
+    "buyText": "상품을 고르면 결제할 수 있어요",
+    "buyFont": "15.5px",
+    "paidExists": false,
+    "paidText": null,
+    "paidFont": null,
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open",
+    "heroBadgeVis": "visible"
+   },
+   "result_990": {
+    "topic": "relation",
+    "resultVisible": true,
+    "hasC0": true,
+    "tagText": "카카오 첫 1회 무료",
+    "c0Pressed": "true",
+    "dockLabel": "첫 1회 무료",
+    "buyText": "카카오로 무료로 받기",
+    "buyFont": "15.5px",
+    "paidExists": true,
+    "paidText": "로그인하지 않고 990원에 사기",
+    "paidFont": "14px",
+    "kfExists": true,
+    "kfData": "open",
+    "kfText": "첫 맛보기는 무료로 드려요 카카오로 로그인하면 990원 맛보기를 한 번 무료로 볼 수 있어요. 카카오로 무료로 보기 카드 정보는 받지 않아요. 한 사람에 한 번이에요. 어떤 정보를 쓰나요?",
+    "kfBtn": "카카오로 무료로 보기",
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "heroBadgeVis": "visible"
+   },
+   "screen": {
+    "title": "팔자결 · 인연 · 핵심 한 장",
+    "h1": "인연 · 핵심 한 장",
+    "url": "http://127.0.0.1:8787/report/3cD4qojaPzD2Q2kxTFRmJckHn5rSIGs8/screen"
+   },
+   "requests": [
+    [
+     "POST",
+     "/api/drafts"
+    ],
+    [
+     "POST",
+     "/api/kakao/free-trial"
+    ]
+   ],
+   "free_post": [
+    {
+     "code": "PQ5V6KAZ",
+     "email": ""
+    }
+   ],
+   "draft_post": [
+    {
+     "productId": "topic_990",
+     "topic": "relation",
+     "name": "검수",
+     "birth": {
+      "y": 1997,
+      "m": 9,
+      "d": 5
+     },
+     "lunar": false,
+     "leap": false,
+     "time": "14:30",
+     "unknownTime": false,
+     "city": "서울",
+     "gender": "female",
+     "babyStatus": null,
+     "statusLabel": "가족 사이가 고민이에요",
+     "worries": [
+      "가족과 편해지려면"
+     ]
+    }
+   ]
+  },
+  "topics": {
+   "wealth": {
+    "free_post": [
+     {
+      "code": "Y7ZLSQ7D",
+      "email": ""
+     }
+    ],
+    "screen": {
+     "title": "팔자결 · 재물 · 핵심 한 장",
+     "h1": "재물 · 핵심 한 장",
+     "url": "http://127.0.0.1:8787/report/zWr1jqXgBvOpiqX1Ryj0u8LhfEM4vJYq/screen"
+    }
+   },
+   "baby": {
+    "free_post": [
+     {
+      "code": "F5K4QHD2",
+      "email": ""
+     }
+    ],
+    "screen": {
+     "title": "팔자결 · 임신·아기 · 핵심 한 장",
+     "h1": "임신·아기 · 핵심 한 장",
+     "url": "http://127.0.0.1:8787/report/bEfF7Nf7GmA6sV_1fsUwvPk9BKidR2OC/screen"
+    }
+   },
+   "love": {
+    "free_post": [
+     {
+      "code": "W6S9HSFQ",
+      "email": ""
+     }
+    ],
+    "screen": {
+     "title": "팔자결 · 연애 · 핵심 한 장",
+     "h1": "연애 · 핵심 한 장",
+     "url": "http://127.0.0.1:8787/report/qVEdQYUbQHO5CeyD4nAPeVGbv3AdMpQ9/screen"
+    }
+   },
+   "work": {
+    "free_post": [
+     {
+      "code": "EGE86SYU",
+      "email": "e2e.work@example.com"
+     }
+    ],
+    "screen": {
+     "title": "팔자결 · 일 · 핵심 한 장",
+     "h1": "일 · 핵심 한 장",
+     "url": "http://127.0.0.1:8787/report/uXZfzdNYlEfXvJq0WgKIlmdw7YRDPlJ_/screen"
+    }
+   },
+   "relation": {
+    "free_post": [
+     {
+      "code": "PQ5V6KAZ",
+      "email": ""
+     }
+    ],
+    "screen": {
+     "title": "팔자결 · 인연 · 핵심 한 장",
+     "h1": "인연 · 핵심 한 장",
+     "url": "http://127.0.0.1:8787/report/3cD4qojaPzD2Q2kxTFRmJckHn5rSIGs8/screen"
+    }
+   }
+  }
+ }
+}

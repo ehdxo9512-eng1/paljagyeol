@@ -1,0 +1,5228 @@
+{
+ "at_kst": "2026-12-31 06:43:39",
+ "checks": {
+  "T-love 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+     "mail": "sent"
+    },
+    "tries": 28
+   }
+  },
+  "T-love 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-love /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-love 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     696620,
+     203217,
+     209298,
+     935061,
+     215264,
+     269801,
+     204312,
+     204986
+    ]
+   }
+  },
+  "T-love 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-love 이름·주제가 표지 본문에 정확히 반영(「김서윤님의 연애 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "丙 子 辛 卯 庚 戌 庚 辰 김서윤님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-love 고른 상황(「솔로·썸」) 본문 반영 마커 3/3": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   }
+  },
+  "T-love 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": []
+   }
+  },
+  "T-love 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/QuIMpb4e/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "mail": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "api": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "library": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+    "library_screen": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen"
+   }
+  },
+  "T-love 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "654c4881a1444b1f",
+     "email": "654c4881a1444b1f",
+     "free_api": "654c4881a1444b1f",
+     "library": "654c4881a1444b1f"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-love DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status_label": "지금은 혼자예요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-love DB 생년월일·시각·도시·성별이 입력과 일치(1996-03-14 08:20 서울 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-love 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-work 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+     "mail": "sent"
+    },
+    "tries": 26
+   }
+  },
+  "T-work 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-work /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 일 사주 한 판",
+     "타고난 일터 자리",
+     "내가 빛나는 자리",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 지원하고 제안하기 좋아요",
+     "자꾸 걸려 넘어지는 곳",
+     "내가 움직일 방향은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-work 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     925026,
+     199653,
+     211315,
+     959658,
+     200461,
+     271809,
+     191920,
+     205860
+    ]
+   }
+  },
+  "T-work 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-work 이름·주제가 표지 본문에 정확히 반영(「박도현님의 일 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "辛 未 戊 戌 丙 子 己 亥 박도현님의 일 이야기 일의 때와 자리를, 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-work 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": []
+   }
+  },
+  "T-work 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/g0Qdvi1J/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "mail": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "api": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "library": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+    "library_screen": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen"
+   }
+  },
+  "T-work 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "dcdf2071e776ba13",
+     "email": "dcdf2071e776ba13",
+     "free_api": "dcdf2071e776ba13",
+     "library": "dcdf2071e776ba13"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-work DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "work",
+    "customer_name": "박도현",
+    "status_label": "이직을 생각하고 있어요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-work DB 생년월일·시각·도시·성별이 입력과 일치(1991-11-02 22:10 부산 male)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1991,
+     "m": 11,
+     "d": 2,
+     "time": "22:10",
+     "unknownTime": false,
+     "leap": false,
+     "city": "부산",
+     "gender": "male"
+    }
+   }
+  },
+  "T-work 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-wealth 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+     "mail": "pending"
+    },
+    "tries": 39
+   }
+  },
+  "T-wealth 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-wealth /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 재물 사주 한 판",
+     "돈의 별",
+     "열두 달 돈의 흐름",
+     "등불 아래 한 해의 살림",
+     "2027년 1월 · 한 번 더 살피는 달",
+     "돈이 새는 이유",
+     "돈을 지키는 자리는 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-wealth 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     821633,
+     184037,
+     197100,
+     139462,
+     809868,
+     199543,
+     191267,
+     198654
+    ]
+   }
+  },
+  "T-wealth 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-wealth 이름·주제가 표지 본문에 정확히 반영(「이지아님의 재물 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "戊 辰 己 未 己 卯 辛 未 이지아님의 재물 이야기 내 돈의 그릇과 길, 열두 달의 흐름을 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-wealth 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 1건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+      "page": 5,
+      "head": "등불 아래 한 해의 살림",
+      "class": "content_advice_exception"
+     },
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": []
+   }
+  },
+  "T-wealth 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/wWzdaUiT/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "mail": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "api": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "library": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+    "library_screen": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen"
+   }
+  },
+  "T-wealth 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "adbc21b01f799daa",
+     "email": "adbc21b01f799daa",
+     "free_api": "adbc21b01f799daa",
+     "library": "adbc21b01f799daa"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-wealth DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "wealth",
+    "customer_name": "이지아",
+    "status_label": "직장에서 월급 받아요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-wealth DB 생년월일·시각·도시·성별이 입력과 일치(1988-07-23 14:45 대구 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1988,
+     "m": 7,
+     "d": 23,
+     "time": "14:45",
+     "unknownTime": false,
+     "leap": false,
+     "city": "대구",
+     "gender": "female"
+    }
+   }
+  },
+  "T-wealth 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "T-baby 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+     "mail": "sent"
+    },
+    "tries": 28
+   }
+  },
+  "T-baby 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-baby /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-baby 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     684888,
+     198066,
+     193225,
+     1098103,
+     261429,
+     202710,
+     195439,
+     205067
+    ]
+   }
+  },
+  "T-baby 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-baby 이름·주제가 표지 본문에 정확히 반영(「정하은님의 아이 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "壬 申 癸 丑 戊 戌 丁 巳 정하은님의 아이 이야기 아이의 별과 마음이 편해질 때를 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-baby 고른 상황(「자연 기다림」) 본문 반영 마커 1/1": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "서두르지"
+    ]
+   }
+  },
+  "T-baby 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": []
+   }
+  },
+  "T-baby 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/m4bzUVNV/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "mail": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "api": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "library": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+    "library_screen": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen"
+   }
+  },
+  "T-baby 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "df9efe738725f963",
+     "email": "df9efe738725f963",
+     "free_api": "df9efe738725f963",
+     "library": "df9efe738725f963"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-baby DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-baby DB 생년월일·시각·도시·성별이 입력과 일치(1993-01-17 11:30 서울 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-baby baby 민감정보 동의 시각 기록(sensitive_consent_at)": {
+   "pass": true,
+   "detail": {
+    "at": "2026-12-30T21:42:02.700Z"
+   }
+  },
+  "T-baby 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "생성 시간 6명(5주제 + 4글자 이름) 모두 측정 · 평균 7.33s (최소 6.21s · 최대 9.71s)": {
+   "pass": true,
+   "detail": {
+    "avg": 7.33,
+    "min": 6.21,
+    "max": 9.71,
+    "n": 4
+   }
+  },
+  "T-love4 무료 주문 생성(POST 200) → ready": {
+   "pass": true,
+   "detail": {
+    "post": 200,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+     "mail": "sent"
+    },
+    "tries": 29
+   }
+  },
+  "T-love4 완성 창 「지금 열어 보기」 · 「메일로도 보내 드렸어요」 표시": {
+   "pass": true,
+   "detail": {
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기"
+   }
+  },
+  "T-love4 /report/<token>/screen 열림 · 쪽 8/8": {
+   "pass": true,
+   "detail": {
+    "pages": 8,
+    "heads": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ]
+   }
+  },
+  "T-love4 8쪽 촬영 완료(390 뷰포트 · 쪽별 1장)": {
+   "pass": true,
+   "detail": {
+    "count": 8,
+    "bytes": [
+     692972,
+     195044,
+     214522,
+     1141974,
+     214487,
+     271052,
+     199576,
+     204986
+    ]
+   }
+  },
+  "T-love4 레이아웃: 쪽 넘침 0 · 잘림 0 · 깨진 그림 0 · 가운데정렬 이탈 0 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "hOverflow": 0,
+    "broken": [],
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "imgTotal": 2
+   }
+  },
+  "T-love4 이름·주제가 표지 본문에 정확히 반영(「황보민서님의 연애 이야기」)": {
+   "pass": true,
+   "detail": {
+    "p1": "乙 亥 甲 申 壬 午 丁 未 황보민서님의 연애 이야기 인연의 때와 사람을, 사주 근거와 함께 팔자결"
+   }
+  },
+  "T-love4 고른 상황(「솔로·썸」) 본문 반영 마커 3/3": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   }
+  },
+  "T-love4 무료 화면 유료 문구 스캔: 1~7쪽·chrome 결제요구 0건 (8쪽 CTA 예외 5건 · 본문조언 '큰 결제' 예외 0건)": {
+   "pass": true,
+   "detail": {
+    "defects": [],
+    "exceptions": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": []
+   }
+  },
+  "T-love4 완성 창 URL·메일 링크·무료 API·보관함이 같은 토큰(/report/CX1Ibo07/screen) 가리킴": {
+   "pass": true,
+   "detail": {
+    "go": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "mail": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "api": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "library": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+    "library_screen": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen"
+   }
+  },
+  "T-love4 세 경로 실_open 본문 동일(hash 4/4 같음)": {
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "completion": "a49d887fa1eea943",
+     "email": "a49d887fa1eea943",
+     "free_api": "a49d887fa1eea943",
+     "library": "a49d887fa1eea943"
+    },
+    "name_present": {
+     "completion": true,
+     "email": true,
+     "free_api": true,
+     "library": true
+    }
+   }
+  },
+  "T-love4 DB: amount=0 · status=paid · deliverable=screen · screen ready · email sent · 주제/이름/상태 일치": {
+   "pass": true,
+   "detail": {
+    "amount": 0,
+    "status": "paid",
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "email_status": "sent",
+    "topic": "love",
+    "customer_name": "황보민서",
+    "status_label": "지금은 혼자예요",
+    "screen_json_pages": 8,
+    "screen_error": null
+   }
+  },
+  "T-love4 DB 생년월일·시각·도시·성별이 입력과 일치(1995-08-19 15:20 서울 female)": {
+   "pass": true,
+   "detail": {
+    "birth": {
+     "calendar": "solar",
+     "y": 1995,
+     "m": 8,
+     "d": 19,
+     "time": "15:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    }
+   }
+  },
+  "T-love4 콘솔/페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "consoleErr": [
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  },
+  "생성 시간 6명(5주제 + 4글자 이름) 모두 측정 · 평균 7.27s (최소 6.21s · 최대 9.71s)": {
+   "pass": true,
+   "detail": {
+    "avg": 7.27,
+    "min": 6.21,
+    "max": 9.71,
+    "n": 5
+   }
+  }
+ },
+ "facts": {
+  "topic_love": {
+   "person": {
+    "topic": "love",
+    "label": "연애",
+    "name": "김서윤",
+    "gender": "female",
+    "seek": "m",
+    "y": 1996,
+    "m": 3,
+    "d": 14,
+    "time": "08:20",
+    "time_txt": "오전 8:20",
+    "city": "서울",
+    "status_key": "solo",
+    "status_txt": "솔로·썸",
+    "status_label": "지금은 혼자예요",
+    "mock_user": "love2email",
+    "email": "e2e.love.real@example.com",
+    "cover_marker": "김서윤님의 연애 이야기",
+    "status_markers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798666820.5527396,
+    "t_post_resp": 1798666820.713805
+   },
+   "poll": {
+    "tries": 28,
+    "t_ready": 1798666827.7208335,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_love_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798666820.553,
+    "t_post_resp": 1798666820.714,
+    "t_ready": 1798666827.721,
+    "t_done_modal": 1798666828.427,
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 7.17,
+    "click_to_done_modal_s": 7.87,
+    "post_resp_to_ready_s": 7.01
+   },
+   "go_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+   "token": "QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+   "bd_free": [
+    {
+     "pg": 2,
+     "head": "내 사주 한 판",
+     "bdFree": 23,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 3,
+     "head": "내 배우자 자리",
+     "bdFree": 14,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 5,
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "bdFree": 52,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 6,
+     "head": "이날 약속 잡아요",
+     "bdFree": 22,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 7,
+     "head": "연애에서 되풀이되는 일",
+     "bdFree": 10,
+     "over": 0,
+     "bdOver": 0
+    }
+   ],
+   "linecheck": [
+    {
+     "i": 1,
+     "head": ""
+    },
+    {
+     "i": 2,
+     "head": "내 사주 한 판",
+     "hd": {
+      "text": "짚고 넘어갈 점 겉으로 드러난 글자를 나누면 비겁 2, 식상 1, 재성 1, 관성 1, 인성 2이에요. 여기에 태어난 달의 힘을 더해서 보면 비겁 쪽으로 가장 크게 기울어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "겉으로 드러난 글자를 나누면 비겁 2, 식상 1, 재성 1, ",
+       "관성 1, 인성 2이에요. 여기에 태어난 달의 힘을 더해서 ",
+       "보면 비겁 쪽으로 가장 크게 기울어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 태어난 날의 두 글자에 금빛 테두리를 둘렀어요. 위 庚(경)이 나, 아래 戌(술)이 배우자 자리예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "태어난 날의 두 글자에 금빛 테두리를 둘렀어요. 위 庚(경)이",
+       " 나, 아래 戌(술)이 배우자 자리예요."
+      ]
+     },
+     "bdLines": [
+      "연애는 태어난 날 두 글자에서 시작해요. 위가 나, 아래가 내 ",
+      "곁에 앉는 사람이고, 나머지 글자는 두 사람을 밀어 주거나 ",
+      "흔드는 노릇을 해요.",
+      "내 사주에서는 내 뜻을 지키는 힘인 비겁이 사랑을 끌고 가요. ",
+      "사람을 끄는 것도, 다투게 하는 것도 대개 이 힘이에요.",
+      "반대로 마음을 표현하는 힘인 식상은 뒤에 처져 있어요. 좋은 ",
+      "사이가 이유 모르게 멀어졌다면 이쪽을 봐야 해요. 두 힘이 ",
+      "어떻게 엇갈리는지 하나씩 볼게요."
+     ]
+    },
+    {
+     "i": 3,
+     "head": "내 배우자 자리",
+     "hd": {
+      "text": "짚고 넘어갈 점 혼자만의 취미가 깊은 사람, 말수가 적고 분위기가 독특한 사람에게 끌려요. 연구나 기술, 예술처럼 한 분야를 파는 사람이 많고, 속을 여는 데 오래 걸려요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "혼자만의 취미가 깊은 사람, 말수가 적고 분위기가 독특한 ",
+       "사람에게 끌려요. 연구나 기술, 예술처럼 한 분야를 파는 ",
+       "사람이 많고, 속을 여는 데 오래 걸려요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 태어난 날 아래 글자 戌(술)이 배우자 자리예요. 庚(경) 입장에서 보면 편인이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "태어난 날 아래 글자 戌(술)이 배우자 자리예요.",
+       "庚(경) 입장에서 보면 편인이에요."
+      ]
+     },
+     "bdLines": [
+      "생각이 깊고 남다른 기운이 앉았어요. 흔하지 않은 사람, ",
+      "자기 세계가 있는 사람에게 끌리고 겉도는 대화에는 ",
+      "금방 지쳐요.",
+      "의심과 상상이 많아요. 상대가 한 말의 뒤를 캐다가, 있지도 ",
+      "않은 이유를 만들어 먼저 마음을 닫아요.",
+      "이 글자의 바탕은 흙 기운이에요. 어울리는 짝은 말이 ",
+      "느긋하고 한번 한 약속을 끝까지 지키는 사람이에요.",
+      "이 글자 속에는 辛(신), 겁재도 숨어 있어요. 나와 닮은 ",
+      "기운도 있어요. 결국 친구처럼 편해지는 사람에게 마음을 ",
+      "다 열어요."
+     ]
+    },
+    {
+     "i": 4,
+     "head": "인연이 있는 곳",
+     "phs": {
+      "text": "공연장처럼 함께 웃고 박수 치는 곳",
+      "lines": [
+       "공연장처럼 함께 웃고 박수 치는 곳"
+      ]
+     }
+    },
+    {
+     "i": 5,
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "hd": {
+      "text": "이런 일이 생기기 쉬워요 상대의 사진에 누가 댓글을 달았는지 자꾸 확인하게 돼요. 홧김에 옷이나 머리에 돈을 쓰는 달이에요.",
+      "lines": [
+       "이런 일이 생기기 쉬워요",
+       "상대의 사진에 누가 댓글을 달았는지 자꾸 확인하게 ",
+       "돼요. 홧김에 옷이나 머리에 돈을 쓰는 달이에요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요."
+      ]
+     },
+     "bdLines": [
+      "위 글자 辛(신)은 겁재예요. 내가 관심 있는 사람에게 ",
+      "다른 사람도 말을 걸어요. 만나는 사이라면 상대의 ",
+      "친구나 전 연인 이야기가 나와서 신경이 쓰여요.",
+      "아래 글자 丑(축)은 정인이에요. 이야기를 끝까지 들어 ",
+      "주는 사람에게 마음이 열려요. 집이나 조용한 곳에서 ",
+      "보내는 시간이 많아요.",
+      "배우자 자리 戌(술)과 서로 다듬어요. 형이라고 부르는 ",
+      "사이라, 습관과 말투를 두고 부딪쳐요."
+     ]
+    },
+    {
+     "i": 6,
+     "head": "이날 약속 잡아요",
+     "hd": {
+      "text": "피할 날 6월 6일(일), 6월 18일(금), 6월 30일(수). 辰(진)이 내 배우자 자리 戌(술)과 부딪쳐요(충). 서운한 이야기는 다른 날에 꺼내요.",
+      "lines": [
+       "피할 날 6월 6일(일), 6월 18일(금), 6월 30일(수). 辰(진)이 내 ",
+       "배우자 자리 戌(술)과 부딪쳐요(충). 서운한 이야기는 다른 ",
+       "날에 꺼내요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 인연의 별은 불 기운(관성), 배우자 자리는 戌(술)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 인연의 별은 불 기운(관성), 배우자 자리는 戌(술)이에요.",
+       "이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+      ]
+     },
+     "bdLines": [
+      "깊이 파고드는 힘6월 8일(화) 戊 편인",
+      "戊午",
+      "午(오)가 배우자 자리와 힘을 모아요무오일",
+      "속마음이 궁금해져요. 조용한 곳에서 오래 이야기하기",
+      "말하고 드러내는 힘6월 13일(일) 癸 상관",
+      "癸亥",
+      "아래 亥(해)에는 만드는 힘(식신)이 있어요계해일",
+      "웃기는 말이 술술 나와요. 좋아하는 마음 꺼내 보기",
+      "바로 세우는 힘6월 17일(목) 丁 정관",
+      "丁卯",
+      "卯(묘)가 배우자 자리와 짝을 이뤄요정묘일",
+      "반듯한 모습이 좋게 보여요. 소개받기, 첫 만남 갖기",
+      "받쳐 주는 힘6월 19일(토) 己 정인",
+      "己巳",
+      "아래 巳(사)에는 밀어붙이는 힘(편관)이 있어요기사일",
+      "챙김을 주고받아요. 상대가 고른 곳을 따라가기",
+      "밀어붙이는 힘6월 26일(토) 丙 편관",
+      "丙子",
+      "아래 子(자)에는 드러내는 힘(상관)이 있어요병자일",
+      "끌림이 세지는 날이에요. 짧게 만나고 여운 남기기"
+     ]
+    },
+    {
+     "i": 7,
+     "head": "연애에서 되풀이되는 일",
+     "hd": {
+      "text": "짚고 넘어갈 점 다투면 먼저 연락하는 일이 거의 없고, 여행 일정도 혼자 다 짜 놓고 알려 줘요. 이별의 말로 \"너는 혼자서도 잘 살잖아\"를 들어 본 적이 있을 거예요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "다투면 먼저 연락하는 일이 거의 없고, 여행 일정도 ",
+       "혼자 다 짜 놓고 알려 줘요. 이별의 말로 \"너는 ",
+       "혼자서도 잘 살잖아\"를 들어 본 적이 있을 거예요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 사주에서 가장 센 기운은 비겁이에요. 달 위 辛(신), 시 위 庚(경)에 모여 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 사주에서 가장 센 기운은 비겁이에요.",
+       "달 위 辛(신), 시 위 庚(경)에 모여 있어요."
+      ]
+     },
+     "bdLines": [
+      "나와 같은 기운이 가장 세요. 혼자서도 잘 ",
+      "지내고 줏대가 또렷해서, 연애를 해도 내 생활이 ",
+      "무너지지 않아요.",
+      "그 힘이 상대에게는 \"나 없어도 되는 사람\"으로 ",
+      "보여요. 함께 정해야 할 일을 혼자 정해 놓고 알려 ",
+      "주기만 해서, 상대는 손님처럼 겉돌아요.",
+      "고집은 센데 그 이유를 말하지 않아요. 상대는 벽과 ",
+      "이야기하는 기분이 들어요."
+     ]
+    },
+    {
+     "i": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "locks": [
+      "그 사람의 얼굴과 분위기 그림",
+      "마주치기 쉬운 동네와 방향",
+      "다시 끌리면 안 되는 사람의 표시"
+     ]
+    }
+   ],
+   "screen": {
+    "url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_love_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 696620
+    },
+    {
+     "i": 2,
+     "file": "real_love_p2_내사주한판.png",
+     "head": "내 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 203217
+    },
+    {
+     "i": 3,
+     "file": "real_love_p3_내배우자자리.png",
+     "head": "내 배우자 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 209298
+    },
+    {
+     "i": 4,
+     "file": "real_love_p4_인연이있는곳.png",
+     "head": "인연이 있는 곳",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 935061
+    },
+    {
+     "i": 5,
+     "file": "real_love_p5_2027년1월잠시지키는달.png",
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 215264
+    },
+    {
+     "i": 6,
+     "file": "real_love_p6_이날약속잡아요.png",
+     "head": "이날 약속 잡아요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 269801
+    },
+    {
+     "i": 7,
+     "file": "real_love_p7_연애에서되풀이되는일.png",
+     "head": "연애에서 되풀이되는 일",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 204312
+    },
+    {
+     "i": 8,
+     "file": "real_love_p8_그사람의얼굴은아직남아있어요.png",
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 204986
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "내 배우자 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "인연이 있는 곳",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 5,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "2027년 1월 · 잠시 지키는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "이날 약속 잡아요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 44,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "연애에서 되풀이되는 일",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "김서윤님의 연애 이야기",
+    "coverOk": true,
+    "statusMarkers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "statusMarkerHits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+    "completion_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "email_links": [
+     "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+     "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen"
+    ],
+    "email_subject": "[팔자결] 연애·결혼 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-064027-fcae722d.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "free_api_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "library_item": {
+     "id": 1,
+     "kind": "order",
+     "title": "연애·결혼 · 핵심 한 장",
+     "topic": "love",
+     "topicLabel": "연애·결혼",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+    "library_screen_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "654c4881a1444b1f",
+      "screen_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "654c4881a1444b1f",
+      "screen_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "654c4881a1444b1f",
+      "screen_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "654c4881a1444b1f",
+      "screen_url": "http://127.0.0.1:8788/report/QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "QuIMpb4e0Cw8i0rj5WwVgMrvSWNbXFcv",
+    "product_id": "topic_990",
+    "topic": "love",
+    "customer_name": "김서윤",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.3217b9@example.com",
+    "status_label": "지금은 혼자예요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1996,
+     "m": 3,
+     "d": 14,
+     "time": "08:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 159924,
+    "screen_json_pages": 8,
+    "screen_json_topic": "love",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T21:40:20+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "love",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T21:40:20+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T21:40:27+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6650
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T21:40:27+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T21:40:29+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T21:40:20+00:00",
+    "screen_ready_at": "2026-12-30T21:40:27+00:00",
+    "worker_elapsed_ms": 6650,
+    "email_sent_at": "2026-12-30T21:40:27+00:00"
+   }
+  },
+  "topic_work": {
+   "person": {
+    "topic": "work",
+    "label": "일",
+    "name": "박도현",
+    "gender": "male",
+    "y": 1991,
+    "m": 11,
+    "d": 2,
+    "time": "22:10",
+    "time_txt": "오후 10:10",
+    "city": "부산",
+    "status_key": "move",
+    "status_txt": "재직·이직",
+    "status_label": "이직을 생각하고 있어요",
+    "mock_user": "work2email",
+    "email": "e2e.work.real@example.com",
+    "cover_marker": "박도현님의 일 이야기",
+    "status_markers": []
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798666850.9482827,
+    "t_post_resp": 1798666851.1189537
+   },
+   "poll": {
+    "tries": 26,
+    "t_ready": 1798666857.6277504,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_work_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798666850.948,
+    "t_post_resp": 1798666851.119,
+    "t_ready": 1798666857.628,
+    "t_done_modal": 1798666858.843,
+    "click_to_post_resp_s": 0.17,
+    "click_to_ready_s": 6.68,
+    "click_to_done_modal_s": 7.89,
+    "post_resp_to_ready_s": 6.51
+   },
+   "go_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+   "token": "g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+   "bd_free": [
+    {
+     "pg": 2,
+     "head": "내 일 사주 한 판",
+     "bdFree": 1,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 3,
+     "head": "타고난 일터 자리",
+     "bdFree": 34,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 5,
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "bdFree": 71,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 6,
+     "head": "이날 지원하고 제안하기 좋아요",
+     "bdFree": 23,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 7,
+     "head": "자꾸 걸려 넘어지는 곳",
+     "bdFree": 10,
+     "over": 0,
+     "bdOver": 0
+    }
+   ],
+   "linecheck": [
+    {
+     "i": 1,
+     "head": ""
+    },
+    {
+     "i": 2,
+     "head": "내 일 사주 한 판",
+     "hd": {
+      "text": "짚고 넘어갈 점 겉으로 드러난 글자를 나누면 비겁 0, 식상 4, 재성 1, 관성 2, 인성 0이에요. 여기에 태어난 달의 힘을 더해서 보면 식상 쪽으로 가장 크게 기울어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "겉으로 드러난 글자를 나누면 비겁 0, 식상 4, 재성 1, ",
+       "관성 2, 인성 0이에요. 여기에 태어난 달의 힘을 더해서 ",
+       "보면 식상 쪽으로 가장 크게 기울어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 위 줄은 남이 보는 모습, 아래 줄은 실제로 일하는 힘이에요. 금빛 테두리가 나와, 일터를 뜻하는 자리예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "위 줄은 남이 보는 모습, 아래 줄은 실제로 일하는 힘이에요.",
+       "금빛 테두리가 나와, 일터를 뜻하는 자리예요."
+      ]
+     },
+     "bdLines": [
+      "일은 태어난 달의 아래 글자, 곧 일터 자리와 내가 얼마나 ",
+      "맞는지를 먼저 봐요. 그다음에 윗사람을 뜻하는 관성과 솜씨를 ",
+      "뜻하는 식상을 살펴요.",
+      "내가 일터에서 꺼내 쓰는 힘은 만들고 드러내는 힘, ",
+      "식상이에요. 버티고 밀고 가는 힘인 비겁은 약해서, 그쪽을 ",
+      "묻는 자리에서는 실력보다 낮게 평가받아요.",
+      "같은 회사에서도 누구는 펴지고 누구는 시들어요. 능력의 ",
+      "차이가 아니라 자리의 차이일 때가 많아서, 내 글자에 맞는 ",
+      "자리부터 볼게요."
+     ]
+    },
+    {
+     "i": 3,
+     "head": "타고난 일터 자리",
+     "hd": {
+      "text": "짚고 넘어갈 점 요리, 제작, 교육, 돌봄, 미용처럼 손에 익는 일이 맞아요. 점심시간이 일정하고 분위기가 편한 곳에서 오래 다녀요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "요리, 제작, 교육, 돌봄, 미용처럼 손에 익는 일이 맞아요. ",
+       "점심시간이 일정하고 분위기가 편한 곳에서 오래 다녀요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 태어난 달 아래 글자 戌(술)이 일터를 뜻해요. 丙(병) 입장에서 보면 식신이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "태어난 달 아래 글자 戌(술)이 일터를 뜻해요.",
+       "丙(병) 입장에서 보면 식신이에요."
+      ]
+     },
+     "bdLines": [
+      "일터 자리에 꾸준한 솜씨의 기운이 앉았어요. 만들고 ",
+      "가르치고 돌보는 일처럼, 할수록 느는 일에서 오래 가요.",
+      "편해지면 멈춰요. 익숙한 일을 놓기 싫어서 새로운 역할을 ",
+      "피하고, 후배가 먼저 올라가는 것을 보게 돼요.",
+      "이 기운이 내 사주에서 가장 센 기운이기도 해요. 맞는 ",
+      "일터를 만나면 남들보다 빨리 크고, 안 맞는 곳에서는 ",
+      "유난히 힘들어요.",
+      "이 글자 속에는 辛(신), 정재도 숨어 있어요. 결과를 챙기는 ",
+      "기운도 있어요. 일한 만큼 돌아오는지를 속으로 늘 따져 ",
+      "보고 있어요."
+     ]
+    },
+    {
+     "i": 4,
+     "head": "내가 빛나는 자리"
+    },
+    {
+     "i": 5,
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "hd": {
+      "text": "이런 일이 생기기 쉬워요 남이 놓친 숫자 하나를 찾아내요. 맡은 일의 범위와 보수를 정리하기 좋은 때예요.",
+      "lines": [
+       "이런 일이 생기기 쉬워요",
+       "남이 놓친 숫자 하나를 찾아내요. 맡은 일의 범위와 ",
+       "보수를 정리하기 좋은 때예요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요."
+      ]
+     },
+     "bdLines": [
+      "위 글자 辛(신)은 정재예요. 정산, 관리, 마무리처럼 ",
+      "빈틈없이 하는 일에서 믿음을 얻어요. 새 일보다 하던 ",
+      "일의 결과가 나와요.",
+      "아래 글자 丑(축)은 상관이에요. 낡은 절차를 고치자는 ",
+      "말을 하게 돼요. 재주는 인정받지만 말투 때문에 ",
+      "점수를 잃기 쉬워요.",
+      "일터 자리 戌(술)과 서로 다듬어요. 형이라고 부르는 ",
+      "사이라, 같은 자료를 두 번 세 번 고치게 돼요."
+     ]
+    },
+    {
+     "i": 6,
+     "head": "이날 지원하고 제안하기 좋아요",
+     "hd": {
+      "text": "피할 날 3월 14일(일), 3월 26일(금). 辰(진)이 내 일터 자리 戌(술)과 부딪쳐요(충). 큰 답과 약속은 다른 날로 잡아요.",
+      "lines": [
+       "피할 날 3월 14일(일), 3월 26일(금). 辰(진)이 내 일터 자리 ",
+       "戌(술)과 부딪쳐요(충). 큰 답과 약속은 다른 날로 잡아요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 일의 별은 물 기운(관성), 일터 자리는 戌(술)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 일의 별은 물 기운(관성), 일터 자리는 戌(술)이에요.",
+       "이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+      ]
+     },
+     "bdLines": [
+      "먹고 만드는 힘3월 10일(수) 戊 식신",
+      "戊子",
+      "아래 子(자)에는 바로 세우는 힘(정관)이 있어요무자일",
+      "솜씨가 드러나요. 만든 것, 해낸 것을 꺼내 보이기",
+      "밖에서 넓히는 힘3월 12일(금) 庚 편재",
+      "庚寅",
+      "아래 寅(인)에는 파고드는 힘(편인)이 있어요경인일",
+      "바깥일이 열려요. 새 회사, 새 거래처에 연락하기",
+      "깊이 파고드는 힘3월 16일(화) 甲 편인",
+      "甲午",
+      "午(오)가 일터 자리와 힘을 모아요갑오일",
+      "남이 못 본 것을 봐요. 깊이 묻는 시험과 상담 하기",
+      "바로 세우는 힘3월 25일(목) 癸 정관",
+      "癸卯",
+      "卯(묘)가 일터 자리와 짝을 이뤄요계묘일",
+      "자리와 직함이 가까워져요. 지원서 내기, 서류 매듭짓기",
+      "차곡차곡 쌓는 힘4월 2일(금) 辛 정재",
+      "辛亥",
+      "亥(해)는 나를 돕는 귀인 글자예요신해일",
+      "셈이 잘 맞아요. 연봉과 조건 이야기 꺼내기"
+     ]
+    },
+    {
+     "i": 7,
+     "head": "자꾸 걸려 넘어지는 곳",
+     "hd": {
+      "text": "짚고 넘어갈 점 연봉 협상에서 \"생각해 보겠습니다\"라고 하고 그대로 받아들여요. 내가 만든 자료에 다른 사람 이름이 적혀도 넘어간 적이 있어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "연봉 협상에서 \"생각해 보겠습니다\"라고 하고 그대로 ",
+       "받아들여요. 내가 만든 자료에 다른 사람 이름이 ",
+       "적혀도 넘어간 적이 있어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 겉으로 드러난 글자 가운데 비겁이 하나도 없어요. 땅 글자 속에는 2개가 숨어 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "겉으로 드러난 글자 가운데 비겁이 하나도 없어요.",
+       "땅 글자 속에는 2개가 숨어 있어요."
+      ]
+     },
+     "bdLines": [
+      "내 편이 되어 주는 글자가 모자라요. 의견이 부딪치면 ",
+      "먼저 물러나고, 내 공을 다른 사람이 가져가도 말을 ",
+      "못 해요.",
+      "혼자 맞서야 하는 협상과 평가 자리에서 손해를 봐요. ",
+      "돌아서서야 하고 싶던 말이 떠올라요.",
+      "숨은 글자는 급한 자리에서 안 나와요. 발표나 평가 ",
+      "전날에 미리 적어 보고 소리 내어 연습하면 제 ",
+      "몫을 해요."
+     ]
+    },
+    {
+     "i": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "locks": [
+      "기운이 맞는 회사 방향과 동네",
+      "일에서 꺼내 쓸 내 무기",
+      "자리가 움직이는 달, 지켜야 하는 달"
+     ]
+    }
+   ],
+   "screen": {
+    "url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 일·이직 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 일 사주 한 판",
+     "타고난 일터 자리",
+     "내가 빛나는 자리",
+     "2027년 1월 · 잠시 지키는 달",
+     "이날 지원하고 제안하기 좋아요",
+     "자꾸 걸려 넘어지는 곳",
+     "내가 움직일 방향은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_work_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 925026
+    },
+    {
+     "i": 2,
+     "file": "real_work_p2_내일사주한판.png",
+     "head": "내 일 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 199653
+    },
+    {
+     "i": 3,
+     "file": "real_work_p3_타고난일터자리.png",
+     "head": "타고난 일터 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 211315
+    },
+    {
+     "i": 4,
+     "file": "real_work_p4_내가빛나는자리.png",
+     "head": "내가 빛나는 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 959658
+    },
+    {
+     "i": 5,
+     "file": "real_work_p5_2027년1월잠시지키는달.png",
+     "head": "2027년 1월 · 잠시 지키는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 200461
+    },
+    {
+     "i": 6,
+     "file": "real_work_p6_이날지원하고제안하기좋아요.png",
+     "head": "이날 지원하고 제안하기 좋아요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 271809
+    },
+    {
+     "i": 7,
+     "file": "real_work_p7_자꾸걸려넘어지는곳.png",
+     "head": "자꾸 걸려 넘어지는 곳",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 191920
+    },
+    {
+     "i": 8,
+     "file": "real_work_p8_내가움직일방향은아직남아있어.png",
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 205860
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 일 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "타고난 일터 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "내가 빛나는 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 5,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "2027년 1월 · 잠시 지키는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "이날 지원하고 제안하기 좋아요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 48,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "자꾸 걸려 넘어지는 곳",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "박도현님의 일 이야기",
+    "coverOk": true,
+    "statusMarkers": [],
+    "statusMarkerHits": [],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "내가 움직일 방향은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵"
+     }
+    ]
+   },
+   "links": {
+    "token": "g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+    "completion_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "email_links": [
+     "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+     "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen"
+    ],
+    "email_subject": "[팔자결] 일·이직 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-064057-83c913d5.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "free_api_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "library_item": {
+     "id": 2,
+     "kind": "order",
+     "title": "일·이직 · 핵심 한 장",
+     "topic": "work",
+     "topicLabel": "일·이직",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+    "library_screen_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "dcdf2071e776ba13",
+      "screen_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "dcdf2071e776ba13",
+      "screen_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "dcdf2071e776ba13",
+      "screen_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "dcdf2071e776ba13",
+      "screen_url": "http://127.0.0.1:8788/report/g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj/screen",
+      "title": "팔자결 · 일·이직 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "g0Qdvi1JdUnyXbi9UDdePPOaBVB3Eajj",
+    "product_id": "topic_990",
+    "topic": "work",
+    "customer_name": "박도현",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.84563c@example.com",
+    "status_label": "이직을 생각하고 있어요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1991,
+     "m": 11,
+     "d": 2,
+     "time": "22:10",
+     "unknownTime": false,
+     "leap": false,
+     "city": "부산",
+     "gender": "male"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 161864,
+    "screen_json_pages": 8,
+    "screen_json_topic": "work",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T21:40:51+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "work",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T21:40:51+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T21:40:57+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6207
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T21:40:57+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T21:41:00+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T21:40:51+00:00",
+    "screen_ready_at": "2026-12-30T21:40:57+00:00",
+    "worker_elapsed_ms": 6207,
+    "email_sent_at": "2026-12-30T21:40:57+00:00"
+   }
+  },
+  "topic_wealth": {
+   "person": {
+    "topic": "wealth",
+    "label": "재물",
+    "name": "이지아",
+    "gender": "female",
+    "y": 1988,
+    "m": 7,
+    "d": 23,
+    "time": "14:45",
+    "time_txt": "오후 2:45",
+    "city": "대구",
+    "status_key": "salary",
+    "status_txt": "직장에서 월급 받아요",
+    "status_label": "직장에서 월급 받아요",
+    "mock_user": "wealth2email",
+    "email": "e2e.wealth.real@example.com",
+    "cover_marker": "이지아님의 재물 이야기",
+    "status_markers": []
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798666881.3430448,
+    "t_post_resp": 1798666881.5004656
+   },
+   "poll": {
+    "tries": 39,
+    "t_ready": 1798666891.359587,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+      "mail": "pending"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_wealth_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798666881.343,
+    "t_post_resp": 1798666881.5,
+    "t_ready": 1798666891.36,
+    "t_done_modal": 1798666891.795,
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 10.02,
+    "click_to_done_modal_s": 10.45,
+    "post_resp_to_ready_s": 9.86
+   },
+   "go_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+   "token": "wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+   "bd_free": [
+    {
+     "pg": 2,
+     "head": "내 재물 사주 한 판",
+     "bdFree": 23,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 3,
+     "head": "돈의 별",
+     "bdFree": 9,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 6,
+     "head": "2027년 1월 · 한 번 더 살피는 달",
+     "bdFree": 71,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 7,
+     "head": "돈이 새는 이유",
+     "bdFree": 32,
+     "over": 0,
+     "bdOver": 0
+    }
+   ],
+   "linecheck": [
+    {
+     "i": 1,
+     "head": ""
+    },
+    {
+     "i": 2,
+     "head": "내 재물 사주 한 판",
+     "hd": {
+      "text": "짚고 넘어갈 점 겉으로 드러난 글자를 나누면 비겁 5, 식상 1, 재성 0, 관성 1, 인성 0이에요. 여기에 태어난 달의 힘을 더해서 보면 비겁 쪽으로 가장 크게 기울어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "겉으로 드러난 글자를 나누면 비겁 5, 식상 1, 재성 0, ",
+       "관성 1, 인성 0이에요. 여기에 태어난 달의 힘을 더해서 ",
+       "보면 비겁 쪽으로 가장 크게 기울어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 금빛 테두리 둘을 봐 주세요. 己(기)는 돈을 쓰는 나, 未(미)는 돈이 들어오는 일터 자리예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "금빛 테두리 둘을 봐 주세요. 己(기)는 돈을 쓰는 나, 未(미)는",
+       " 돈이 들어오는 일터 자리예요."
+      ]
+     },
+     "bdLines": [
+      "돈은 태어난 달에서 들어와 태어난 날에 머물러요. 그래서 ",
+      "재물을 볼 때는 달의 아래 글자를 먼저 보고, 그 돈을 내가 ",
+      "감당하는지를 다음에 봐요.",
+      "내 벌이는 내 몫을 지키는 힘, 비겁에서 나와요. 그런데 돈을 ",
+      "다루는 힘인 재성이 약해서, 버는 만큼 남지 않는 달이 생겨요.",
+      "앞으로 돈이 들어오는 길과 나가는 구멍을 따로 볼 거예요. 두 ",
+      "가지가 다른 글자에 있어서, 벌이를 늘리는 법과 지키는 법도 ",
+      "서로 달라요."
+     ]
+    },
+    {
+     "i": 3,
+     "head": "돈의 별",
+     "hd": {
+      "text": "짚고 넘어갈 점 주변에서는 형편이 어려운 줄 아는데 조용히 모아 둔 것이 있어요. 예금, 보험, 집처럼 묶인 돈이 많아서 갑자기 쓸 현금은 늘 빠듯해요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "주변에서는 형편이 어려운 줄 아는데 조용히 모아 둔 ",
+       "것이 있어요. 예금, 보험, 집처럼 묶인 돈이 많아서 ",
+       "갑자기 쓸 현금은 늘 빠듯해요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 사주에서는 재성을 돈의 별로 봐요. 다달이 쌓이는 정재와 크게 움직이는 편재가 있어요. 겉 글자에는 없고 땅 글자 속에 숨어 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "사주에서는 재성을 돈의 별로 봐요. 다달이 쌓이는 정재와 ",
+       "크게 움직이는 편재가 있어요.",
+       "겉 글자에는 없고 땅 글자 속에 숨어 있어요."
+      ]
+     },
+     "bdLines": [
+      "겉으로는 돈이 없어 보여도 속으로 쌓이는 ",
+      "모양이에요. 남들 모르게 모아 둔 것이 있거나, 뒤늦게 ",
+      "드러나는 재산이 어울려요.",
+      "숨은 돈은 꺼내 쓰는 데 시간이 걸려요. 급할 때 ",
+      "바로 쓸 돈이 없어서, 가진 것이 있으면서도 빌리는 ",
+      "일이 생겨요.",
+      "이 사주에서 돈으로 가는 다리는 물 기운이에요. 그 ",
+      "기운이 들어오는 때와 자리에서 돈 이야기가 풀려요."
+     ]
+    },
+    {
+     "i": 4,
+     "head": "열두 달 돈의 흐름",
+     "hd": {
+      "text": "2027년 3월 6일~4월 4일 힘이 붙는 달",
+      "lines": [
+       "2027년 3월 6일~4월 4일힘이 붙는 달"
+      ]
+     }
+    },
+    {
+     "i": 5,
+     "head": "등불 아래 한 해의 살림"
+    },
+    {
+     "i": 6,
+     "head": "2027년 1월 · 한 번 더 살피는 달",
+     "hd": {
+      "text": "이런 일이 생기기 쉬워요 \"이것도 해 줄 수 있어요?\"라는 부탁을 받아요. 먹는 데 쓰는 돈도 함께 늘어요.",
+      "lines": [
+       "이런 일이 생기기 쉬워요",
+       "\"이것도 해 줄 수 있어요?\"라는 부탁을 받아요. 먹는 데 ",
+       "쓰는 돈도 함께 늘어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요."
+      ]
+     },
+     "bdLines": [
+      "위 글자 辛(신)은 식신이에요. 손재주, 요리, 글, ",
+      "상담처럼 내가 잘하는 일을 찾는 사람이 생겨요. ",
+      "큰돈은 아니어도 꾸준히 이어지는 벌이예요.",
+      "아래 글자 丑(축)은 비견이에요. 친구, 형제, 동료와 ",
+      "함께 내고 함께 받는 일이 많아요. 계산을 흐리게 하면 ",
+      "내가 더 내는 쪽이 돼요.",
+      "일터 자리 未(미)와 마주 부딪쳐요. 벌이 자리가 ",
+      "흔들려서 거래처, 일터, 수입의 날짜가 바뀌기 쉬워요."
+     ]
+    },
+    {
+     "i": 7,
+     "head": "돈이 새는 이유",
+     "hd": {
+      "text": "짚고 넘어갈 점 경조사비, 모임 회비, 먼저 낸 밥값이 한 달 지출의 앞자리를 차지해요. 못 받은 돈이 있는데 말을 못 꺼낸 사람이 한둘은 떠오를 거예요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "경조사비, 모임 회비, 먼저 낸 밥값이 한 달 지출의 ",
+       "앞자리를 차지해요. 못 받은 돈이 있는데 말을 못 꺼낸 ",
+       "사람이 한둘은 떠오를 거예요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 사주에서 가장 센 기운은 비겁이에요. 해 위 戊(무), 해 아래 辰(진), 달 위 己(기), 달 아래 未(미), 시 아래 未(미)에 모여 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 사주에서 가장 센 기운은 비겁이에요.",
+       "해 위 戊(무), 해 아래 辰(진), 달 위 己(기), 달 아래 未(미),",
+       " 시 아래 未(미)에 모여 있어요."
+      ]
+     },
+     "bdLines": [
+      "나와 같은 기운이 가장 세요. 스스로 벌어 스스로 쓰는 ",
+      "힘이 있고, 남에게 아쉬운 소리를 안 해요.",
+      "돈이 사람에게로 나가요. 모임, 경조사, 빌려준 돈, 먼저 ",
+      "낸 밥값이 가장 큰 구멍이에요. 셈을 따지면 쪼잔해 ",
+      "보일까 봐 그냥 넘겨요.",
+      "그래서 이 사주는 버는 힘보다 거절하는 힘이 재산을 ",
+      "정해요. 한 번 거절하면 그 뒤로는 부탁 자체가 줄어요."
+     ]
+    },
+    {
+     "i": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "locks": [
+      "내 돈의 그릇 그림과 담기는 크기",
+      "돈이 들어오는 길",
+      "나에게 되는 돈과 안 되는 돈"
+     ]
+    }
+   ],
+   "screen": {
+    "url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 재물 사주 한 판",
+     "돈의 별",
+     "열두 달 돈의 흐름",
+     "등불 아래 한 해의 살림",
+     "2027년 1월 · 한 번 더 살피는 달",
+     "돈이 새는 이유",
+     "돈을 지키는 자리는 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_wealth_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 821633
+    },
+    {
+     "i": 2,
+     "file": "real_wealth_p2_내재물사주한판.png",
+     "head": "내 재물 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 184037
+    },
+    {
+     "i": 3,
+     "file": "real_wealth_p3_돈의별.png",
+     "head": "돈의 별",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 197100
+    },
+    {
+     "i": 4,
+     "file": "real_wealth_p4_열두달돈의흐름.png",
+     "head": "열두 달 돈의 흐름",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 139462
+    },
+    {
+     "i": 5,
+     "file": "real_wealth_p5_등불아래한해의살림.png",
+     "head": "등불 아래 한 해의 살림",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 809868
+    },
+    {
+     "i": 6,
+     "file": "real_wealth_p6_2027년1월한번더살피는달.png",
+     "head": "2027년 1월 · 한 번 더 살피는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 199543
+    },
+    {
+     "i": 7,
+     "file": "real_wealth_p7_돈이새는이유.png",
+     "head": "돈이 새는 이유",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 191267
+    },
+    {
+     "i": 8,
+     "file": "real_wealth_p8_돈을지키는자리는아직남아있어.png",
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 198654
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 재물 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "돈의 별",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "열두 달 돈의 흐름",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 3,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "등불 아래 한 해의 살림",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 1,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "2027년 1월 · 한 번 더 살피는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "돈이 새는 이유",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "이지아님의 재물 이야기",
+    "coverOk": true,
+    "statusMarkers": [],
+    "statusMarkerHits": [],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+      "page": 5,
+      "head": "등불 아래 한 해의 살림",
+      "class": "content_advice_exception"
+     },
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "돈을 지키는 자리는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+    "completion_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "email_links": [
+     "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+     "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen"
+    ],
+    "email_subject": "[팔자결] 재물·돈길 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-064131-f68d8e07.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "free_api_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "library_item": {
+     "id": 3,
+     "kind": "order",
+     "title": "재물·돈길 · 핵심 한 장",
+     "topic": "wealth",
+     "topicLabel": "재물·돈길",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+    "library_screen_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "adbc21b01f799daa",
+      "screen_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "adbc21b01f799daa",
+      "screen_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "adbc21b01f799daa",
+      "screen_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "adbc21b01f799daa",
+      "screen_url": "http://127.0.0.1:8788/report/wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy/screen",
+      "title": "팔자결 · 재물·돈길 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "wWzdaUiTXWSEzTXQ6ZZ5qT22rjO5eqSy",
+    "product_id": "topic_990",
+    "topic": "wealth",
+    "customer_name": "이지아",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.48d407@example.com",
+    "status_label": "직장에서 월급 받아요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1988,
+     "m": 7,
+     "d": 23,
+     "time": "14:45",
+     "unknownTime": false,
+     "leap": false,
+     "city": "대구",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 327422,
+    "screen_json_pages": 8,
+    "screen_json_topic": "wealth",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T21:41:21+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "wealth",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T21:41:21+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T21:41:31+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 9707
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T21:41:31+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T21:41:33+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T21:41:21+00:00",
+    "screen_ready_at": "2026-12-30T21:41:31+00:00",
+    "worker_elapsed_ms": 9707,
+    "email_sent_at": "2026-12-30T21:41:31+00:00"
+   }
+  },
+  "topic_baby": {
+   "person": {
+    "topic": "baby",
+    "label": "임신·아기",
+    "name": "정하은",
+    "gender": "female",
+    "y": 1993,
+    "m": 1,
+    "d": 17,
+    "time": "11:30",
+    "time_txt": "오전 11:30",
+    "city": "서울",
+    "status_key": "wait",
+    "status_txt": "자연 기다림",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "mock_user": "baby2email",
+    "email": "e2e.baby.real@example.com",
+    "cover_marker": "정하은님의 아이 이야기",
+    "status_markers": [
+     "서두르지"
+    ]
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798666922.387751,
+    "t_post_resp": 1798666922.8652358
+   },
+   "poll": {
+    "tries": 28,
+    "t_ready": 1798666929.8680868,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_baby_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798666922.388,
+    "t_post_resp": 1798666922.865,
+    "t_ready": 1798666929.868,
+    "t_done_modal": 1798666930.574,
+    "click_to_post_resp_s": 0.48,
+    "click_to_ready_s": 7.48,
+    "click_to_done_modal_s": 8.19,
+    "post_resp_to_ready_s": 7.0
+   },
+   "go_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+   "token": "m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+   "bd_free": [
+    {
+     "pg": 2,
+     "head": "부모가 되는 내 마음",
+     "bdFree": 11,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 3,
+     "head": "자녀의 별로 본 마음",
+     "bdFree": 26,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 5,
+     "head": "둘이 쉬기 좋은 날",
+     "bdFree": 42,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 6,
+     "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "bdFree": 25,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 7,
+     "head": "내가 지치는 이유",
+     "bdFree": 5,
+     "over": 0,
+     "bdOver": 0
+    }
+   ],
+   "linecheck": [
+    {
+     "i": 1,
+     "head": ""
+    },
+    {
+     "i": 2,
+     "head": "부모가 되는 내 마음",
+     "hd": {
+      "text": "짚고 넘어갈 점 마음을 가장 많이 쓰는 곳은 스스로 해내는 일이에요. 부탁하기 전에 혼자 먼저 해 보고, 도와준다는 말에 괜찮다고 답하는 편이에요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "마음을 가장 많이 쓰는 곳은 스스로 해내는 일이에요. ",
+       "부탁하기 전에 혼자 먼저 해 보고, 도와준다는 말에 ",
+       "괜찮다고 답하는 편이에요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 금빛 테두리가 나와 배우자, 그리고 자녀의 자리예요. 사주는 아이가 오는 때나 성별, 건강을 알려 주지 않아요. 여기서는 마음의 결만 읽어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "금빛 테두리가 나와 배우자, 그리고 자녀의 자리예요.",
+       "사주는 아이가 오는 때나 성별, 건강을 알려 주지 않아요. ",
+       "여기서는 마음의 결만 읽어요."
+      ]
+     },
+     "bdLines": [
+      "아이를 생각하는 마음에도 저마다 결이 있어요. 어떤 ",
+      "사람은 서두르고, 어떤 사람은 참고, 어떤 사람은 말없이 ",
+      "준비해요. 내 글자를 보면 내가 어느 쪽인지 알 수 있어요.",
+      "내 사주에서는 비겁의 기운이 가장 두터워요. 애써 꺼내지 ",
+      "않아도 아이 앞에서 가장 먼저 나오는 힘이에요.",
+      "잘하고 있는지 채점하는 글이 아니에요. 천천히 읽고, ",
+      "마음에 닿는 쪽만 접어 두세요."
+     ]
+    },
+    {
+     "i": 3,
+     "head": "자녀의 별로 본 마음",
+     "hd": {
+      "text": "짚고 넘어갈 점 한 아이의 이름, 좋아하는 과자, 싫어하는 색까지 기억해요. 여럿과 노는 것보다 한 아이와 오래 노는 것이 편해요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "한 아이의 이름, 좋아하는 과자, 싫어하는 색까지 ",
+       "기억해요. 여럿과 노는 것보다 한 아이와 오래 노는 ",
+       "것이 편해요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 여자 사주에서는 식상을 자녀의 별로 봐요. 겉으로 드러난 글자 가운데 해 아래 申(신), 1개예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "여자 사주에서는 식상을 자녀의 별로 봐요.",
+       "겉으로 드러난 글자 가운데 해 아래 申(신), 1개예요."
+      ]
+     },
+     "bdLines": [
+      "별이 하나면 마음이 한곳으로 모여요. 아이에게 ",
+      "온 마음을 쏟고, 아이의 이야기를 깊이 들어 ",
+      "주는 모양이에요.",
+      "한곳에 모인 마음은 무거워지기도 해요. 아이 ",
+      "생각으로 하루가 가득 차면, 나와 두 사람의 시간이 ",
+      "조금씩 사라져요.",
+      "이 별은 아이를 대하는 마음의 모양을 보여 줄 뿐이에요. ",
+      "아이가 오는 때나 아이의 수, 건강과는 상관이 없어요."
+     ]
+    },
+    {
+     "i": 4,
+     "head": "삼신할머니의 한마디",
+     "phs": {
+      "text": "“서두르지 않아도 된단다. 오늘은 둘이 따뜻한 밥부터 먹으렴.” 전통 삼신 설화를 빌린 따뜻한 한마디예요. 등불을 밝힌 삼신할머니가 복주머니를 안고 웃고 있어요. 마음이 힘든 날 곁에 두고 한 번씩 읽어 보세요. 이렇게 해 봐요 이 말을 힘든 날 다시 꺼내 읽어요.",
+      "lines": [
+       "“서두르지 않아도 된단다. 오늘은 둘이 따뜻한 밥부터 먹으렴.”",
+       "전통 삼신 설화를 빌린 따뜻한 한마디예요.",
+       "등불을 밝힌 삼신할머니가 복주머니를 안고 웃고 있어요.",
+       "마음이 힘든 날 곁에 두고 한 번씩 읽어 보세요.",
+       "이렇게 해 봐요 이 말을 힘든 날 다시 꺼내 읽어요."
+      ]
+     }
+    },
+    {
+     "i": 5,
+     "head": "둘이 쉬기 좋은 날",
+     "hd": {
+      "text": "피할 날 1월 13일(수), 1월 25일(월). 辰(진)이 내 배우자 자리 戌(술)과 부딪쳐요(충). 무리한 약속을 넣지 않고 일찍 쉬어요.",
+      "lines": [
+       "피할 날 1월 13일(수), 1월 25일(월). 辰(진)이 내 배우자 자리 ",
+       "戌(술)과 부딪쳐요(충). 무리한 약속을 넣지 않고 일찍 쉬어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 편안함의 별은 쇠 기운(식상), 배우자 자리는 戌(술)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 편안함의 별은 쇠 기운(식상), 배우자 자리는 戌(술)이에요.",
+       "이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+      ]
+     },
+     "bdLines": [
+      "받쳐 주는 힘1월 8일(금) 丁 정인",
+      "丁亥",
+      "아래 亥(해)에는 넓히는 힘(편재)이 있어요정해일",
+      "돌봄을 받는 날이에요. 서로 어깨 주물러 주기",
+      "말하고 드러내는 힘1월 12일(화) 辛 상관",
+      "辛卯",
+      "卯(묘)가 배우자 자리와 짝을 이뤄요신묘일",
+      "마음이 말로 나와요. 미뤄 둔 이야기를 천천히 나누기",
+      "차곡차곡 쌓는 힘1월 14일(목) 癸 정재",
+      "癸巳",
+      "아래 巳(사)에는 파고드는 힘(편인)이 있어요계사일",
+      "살림이 편안해져요. 함께 쓸 돈과 살림 적어 보기",
+      "깊이 파고드는 힘1월 27일(수) 丙 편인",
+      "丙午",
+      "午(오)가 배우자 자리와 힘을 모아요병오일",
+      "조용히 있고 싶어져요. 한방에서 말없이 함께 쉬기",
+      "먹고 만드는 힘1월 31일(일) 庚 식신",
+      "庚戌",
+      "戌(술)이 배우자 자리와 같은 글자예요경술일",
+      "먹고 웃는 힘이 들어와요. 먹고 싶던 것을 함께 먹기"
+     ]
+    },
+    {
+     "i": 6,
+     "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "hd": {
+      "text": "이런 일이 생기기 쉬워요 웃다가 갑자기 눈물이 나기도 해요. 방을 꾸미거나 모양을 바꾸고 싶은 마음이 생겨요.",
+      "lines": [
+       "이런 일이 생기기 쉬워요",
+       "웃다가 갑자기 눈물이 나기도 해요. 방을 꾸미거나 ",
+       "모양을 바꾸고 싶은 마음이 생겨요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요."
+      ]
+     },
+     "bdLines": [
+      "위 글자 辛(신)은 상관이에요. 참았던 이야기를 꺼내게 ",
+      "돼요. 털어놓으면 가벼워지지만 말이 뾰족해지는 ",
+      "날도 있어요.",
+      "아래 글자 丑(축)은 겁재예요. 다른 집 이야기가 ",
+      "자주 들려요. 부러움과 걱정이 번갈아 와도 이상한 ",
+      "일이 아니에요.",
+      "배우자 자리 戌(술)과 서로 다듬어요. 서로 고쳐 주고 ",
+      "싶은 마음이 커져서, 사소한 집안일로 말이 길어질 ",
+      "수 있어요."
+     ]
+    },
+    {
+     "i": 7,
+     "head": "내가 지치는 이유",
+     "hd": {
+      "text": "짚고 넘어갈 점 도와주겠다는 말에 \"괜찮아요\"가 먼저 나와요. 무거운 짐도 혼자 들고, 아픈 것을 하루 지나서 말해요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "도와주겠다는 말에 \"괜찮아요\"가 먼저 나와요. 무거운 ",
+       "짐도 혼자 들고, 아픈 것을 하루 지나서 말해요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 사주에서 가장 두터운 기운은 비겁이에요. 달 아래 丑(축), 날 아래 戌(술)에 모여 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 사주에서 가장 두터운 기운은 비겁이에요.",
+       "달 아래 丑(축), 날 아래 戌(술)에 모여 있어요."
+      ]
+     },
+     "bdLines": [
+      "스스로 해내는 기운이 가장 세요. 도움을 받으면 ",
+      "미안하고, 내가 하는 편이 빠르다고 여겨요.",
+      "혼자 버티는 날이 길어지면 어느 순간 모든 것이 ",
+      "버거워져요. 그때는 약해진 것이 아니라 너무 오래 ",
+      "혼자였던 거예요.",
+      "지친 마음이 두 주 넘게 이어지거나 아무것도 ",
+      "하기 싫은 날이 많아지면, 혼자 견디지 말고 ",
+      "의사나 상담사에게 이야기해 주세요. 그것도 나를 ",
+      "돌보는 일이에요."
+     ]
+    },
+    {
+     "i": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "locks": [
+      "상상으로 그린 아이 그림",
+      "나는 어떤 부모가 될까",
+      "두 사람의 마음이 편해지는 때"
+     ]
+    }
+   ],
+   "screen": {
+    "url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 임신·아기 · 핵심 한 장",
+    "headers": [
+     "",
+     "부모가 되는 내 마음",
+     "자녀의 별로 본 마음",
+     "삼신할머니의 한마디",
+     "둘이 쉬기 좋은 날",
+     "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "내가 지치는 이유",
+     "나를 채워 주는 이야기는 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_baby_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 684888
+    },
+    {
+     "i": 2,
+     "file": "real_baby_p2_부모가되는내마음.png",
+     "head": "부모가 되는 내 마음",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 198066
+    },
+    {
+     "i": 3,
+     "file": "real_baby_p3_자녀의별로본마음.png",
+     "head": "자녀의 별로 본 마음",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 193225
+    },
+    {
+     "i": 4,
+     "file": "real_baby_p4_삼신할머니의한마디.png",
+     "head": "삼신할머니의 한마디",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 1098103
+    },
+    {
+     "i": 5,
+     "file": "real_baby_p5_둘이쉬기좋은날.png",
+     "head": "둘이 쉬기 좋은 날",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 261429
+    },
+    {
+     "i": 6,
+     "file": "real_baby_p6_2027년1월마음이편해지기.png",
+     "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 202710
+    },
+    {
+     "i": 7,
+     "file": "real_baby_p7_내가지치는이유.png",
+     "head": "내가 지치는 이유",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 195439
+    },
+    {
+     "i": 8,
+     "file": "real_baby_p8_나를채워주는이야기는아직남아.png",
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 205067
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "부모가 되는 내 마음",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "자녀의 별로 본 마음",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "삼신할머니의 한마디",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 6,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "둘이 쉬기 좋은 날",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 53,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "2027년 1월 · 마음이 편해지기 쉬운 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "내가 지치는 이유",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "정하은님의 아이 이야기",
+    "coverOk": true,
+    "statusMarkers": [
+     "서두르지"
+    ],
+    "statusMarkerHits": [
+     "서두르지"
+    ],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+    "completion_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "email_links": [
+     "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+     "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen"
+    ],
+    "email_subject": "[팔자결] 임신·아기 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-064209-63224120.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "free_api_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "library_item": {
+     "id": 4,
+     "kind": "order",
+     "title": "임신·아기 · 핵심 한 장",
+     "topic": "baby",
+     "topicLabel": "임신·아기",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+    "library_screen_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "df9efe738725f963",
+      "screen_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "df9efe738725f963",
+      "screen_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "df9efe738725f963",
+      "screen_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "df9efe738725f963",
+      "screen_url": "http://127.0.0.1:8788/report/m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-/screen",
+      "title": "팔자결 · 임신·아기 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "m4bzUVNVBfZSNtpvkZYZ-l0pgka5BSE-",
+    "product_id": "topic_990",
+    "topic": "baby",
+    "customer_name": "정하은",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.7c3145@example.com",
+    "status_label": "자연스럽게 기다리고 있어요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1993,
+     "m": 1,
+     "d": 17,
+     "time": "11:30",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": "2026-12-30T21:42:02.700Z",
+    "screen_json_bytes": 157128,
+    "screen_json_pages": 8,
+    "screen_json_topic": "baby",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T21:42:02+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "baby",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T21:42:02+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T21:42:09+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 6728
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T21:42:09+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T21:42:11+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T21:42:02+00:00",
+    "screen_ready_at": "2026-12-30T21:42:09+00:00",
+    "worker_elapsed_ms": 6728,
+    "email_sent_at": "2026-12-30T21:42:09+00:00"
+   }
+  },
+  "topic_love4": {
+   "person": {
+    "topic": "love",
+    "tag": "love4",
+    "label": "연애(4글자 이름)",
+    "name": "황보민서",
+    "gender": "female",
+    "seek": "m",
+    "y": 1995,
+    "m": 8,
+    "d": 19,
+    "time": "15:20",
+    "time_txt": "오후 3:20",
+    "city": "서울",
+    "status_key": "solo",
+    "status_txt": "솔로·썸",
+    "status_label": "지금은 혼자예요",
+    "mock_user": "love4email",
+    "email": "e2e.love4.real@example.com",
+    "cover_marker": "황보민서님의 연애 이야기",
+    "status_markers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ]
+   },
+   "post": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "state": "used",
+     "order": {
+      "status": "queued",
+      "openPath": null,
+      "mail": "pending"
+     }
+    },
+    "t_click": 1798667045.0858204,
+    "t_post_resp": 1798667045.2619443
+   },
+   "poll": {
+    "tries": 29,
+    "t_ready": 1798667052.5313199,
+    "free_trial": {
+     "state": "used",
+     "hasEmail": true,
+     "order": {
+      "status": "ready",
+      "openPath": "/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+      "mail": "sent"
+     }
+    }
+   },
+   "done": {
+    "ovHidden": false,
+    "kfH": "맛보기가 다 됐어요",
+    "kfP": "메일로도 보내 드렸어요. 보관함에서 30일 동안 다시 볼 수 있어요.",
+    "goText": "지금 열어 보기",
+    "goHidden": false
+   },
+   "finish_modal_shot": "real_love4_done_modal_390x664.png",
+   "timing": {
+    "t_click": 1798667045.086,
+    "t_post_resp": 1798667045.262,
+    "t_ready": 1798667052.531,
+    "t_done_modal": 1798667052.985,
+    "click_to_post_resp_s": 0.18,
+    "click_to_ready_s": 7.45,
+    "click_to_done_modal_s": 7.9,
+    "post_resp_to_ready_s": 7.27
+   },
+   "go_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+   "token": "CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+   "bd_free": [
+    {
+     "pg": 2,
+     "head": "내 사주 한 판",
+     "bdFree": 23,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 3,
+     "head": "내 배우자 자리",
+     "bdFree": 18,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 5,
+     "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "bdFree": 25,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 6,
+     "head": "이날 약속 잡아요",
+     "bdFree": 4,
+     "over": 0,
+     "bdOver": 0
+    },
+    {
+     "pg": 7,
+     "head": "연애에서 되풀이되는 일",
+     "bdFree": 10,
+     "over": 0,
+     "bdOver": 0
+    }
+   ],
+   "linecheck": [
+    {
+     "i": 1,
+     "head": ""
+    },
+    {
+     "i": 2,
+     "head": "내 사주 한 판",
+     "hd": {
+      "text": "짚고 넘어갈 점 겉으로 드러난 글자를 나누면 비겁 1, 식상 2, 재성 2, 관성 1, 인성 1이에요. 여기에 태어난 달의 힘을 더해서 보면 식상 쪽으로 가장 크게 기울어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "겉으로 드러난 글자를 나누면 비겁 1, 식상 2, 재성 2, ",
+       "관성 1, 인성 1이에요. 여기에 태어난 달의 힘을 더해서 ",
+       "보면 식상 쪽으로 가장 크게 기울어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 태어난 날의 두 글자에 금빛 테두리를 둘렀어요. 위 壬(임)이 나, 아래 午(오)가 배우자 자리예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "태어난 날의 두 글자에 금빛 테두리를 둘렀어요. 위 壬(임)이",
+       " 나, 아래 午(오)가 배우자 자리예요."
+      ]
+     },
+     "bdLines": [
+      "연애는 태어난 날 두 글자에서 시작해요. 위가 나, 아래가 내 ",
+      "곁에 앉는 사람이고, 나머지 글자는 두 사람을 밀어 주거나 ",
+      "흔드는 노릇을 해요.",
+      "내 사주에서는 마음을 표현하는 힘인 식상이 사랑을 끌고 ",
+      "가요. 사람을 끄는 것도, 다투게 하는 것도 대개 이 힘이에요.",
+      "반대로 내 뜻을 지키는 힘인 비겁은 뒤에 처져 있어요. 좋은 ",
+      "사이가 이유 모르게 멀어졌다면 이쪽을 봐야 해요. 두 힘이 ",
+      "어떻게 엇갈리는지 하나씩 볼게요."
+     ]
+    },
+    {
+     "i": 3,
+     "head": "내 배우자 자리",
+     "hd": {
+      "text": "짚고 넘어갈 점 월급과 저축이 일정하고 물건을 아껴 쓰는 사람이 맞아요. 소개로 만나 천천히 가까워지고, 기념일보다 평소에 챙겨 주는 것에서 사랑을 느껴요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "월급과 저축이 일정하고 물건을 아껴 쓰는 사람이 맞아요. ",
+       "소개로 만나 천천히 가까워지고, 기념일보다 평소에 챙겨 ",
+       "주는 것에서 사랑을 느껴요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 태어난 날 아래 글자 午(오)가 배우자 자리예요. 壬(임) 입장에서 보면 정재예요.",
+      "lines": [
+       "사주에서 본 근거",
+       "태어난 날 아래 글자 午(오)가 배우자 자리예요.",
+       "壬(임) 입장에서 보면 정재예요."
+      ]
+     },
+     "bdLines": [
+      "꾸준히 모으는 기운이 앉았어요. 약속을 지키고 생활이 ",
+      "단정한 사람이 맞고, 천천히 믿음을 쌓을 때 가장 안정돼요.",
+      "현실을 꼼꼼히 따지다 보니 마음까지 셈하게 돼요. 내가 해 ",
+      "준 것과 받은 것을 견주기 시작하면 설렘이 빠르게 식어요.",
+      "이 글자의 바탕은 불 기운이에요. 어울리는 짝은 표정이 ",
+      "밝고 마음을 바로 표현하는 사람이에요.",
+      "이 글자 속에는 己(기), 정관도 숨어 있어요. 틀을 지키는 ",
+      "기운도 있어요. 가볍게 만나자고 해 놓고도 마음속으로는 ",
+      "책임을 생각해요."
+     ]
+    },
+    {
+     "i": 4,
+     "head": "인연이 있는 곳",
+     "phs": {
+      "text": "동네 식당처럼 함께 한 끼 먹는 곳",
+      "lines": [
+       "동네 식당처럼 함께 한 끼 먹는 곳"
+      ]
+     }
+    },
+    {
+     "i": 5,
+     "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "hd": {
+      "text": "이런 일이 생기기 쉬워요 상대가 먼저 데리러 오고 밥도 골라 줘요. 어머니나 선배가 \"만나 볼래\" 하고 묻는 일이 생겨요.",
+      "lines": [
+       "이런 일이 생기기 쉬워요",
+       "상대가 먼저 데리러 오고 밥도 골라 줘요. 어머니나 ",
+       "선배가 \"만나 볼래\" 하고 묻는 일이 생겨요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요.",
+      "lines": [
+       "사주에서 본 근거",
+       "2027년 1월 5일~2월 3일까지, 辛(신)과 丑(축)의 달이에요."
+      ]
+     },
+     "bdLines": [
+      "위 글자 辛(신)은 정인이에요. 연상이나 어른스러운 ",
+      "사람, 윗사람의 소개로 이어지는 인연이 많아요. ",
+      "받는 만남이라 마음은 편하지만 내 쪽에서 ",
+      "움직임이 늦어요.",
+      "아래 글자 丑(축)은 정관이에요. 약속, 호칭, 앞날 ",
+      "이야기가 자연스러워요. 상대의 가족이나 친구에게 ",
+      "소개받기 쉬워요.",
+      "배우자 자리 午(오)와 살짝 어긋나요. 해라고 부르는 ",
+      "사이라, 좋은 뜻으로 한 말이 다르게 전해져요."
+     ]
+    },
+    {
+     "i": 6,
+     "head": "이날 약속 잡아요",
+     "hd": {
+      "text": "피할 날 7월 8일(목), 7월 20일(화), 8월 1일(일). 子(자)가 내 배우자 자리 午(오)와 부딪쳐요(충). 서운한 이야기는 다른 날에 꺼내요.",
+      "lines": [
+       "피할 날 7월 8일(목), 7월 20일(화), 8월 1일(일). 子(자)가 내 ",
+       "배우자 자리 午(오)와 부딪쳐요(충). 서운한 이야기는 다른 ",
+       "날에 꺼내요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 인연의 별은 흙 기운(관성), 배우자 자리는 午(오)예요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 인연의 별은 흙 기운(관성), 배우자 자리는 午(오)예요.",
+       "이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+      ]
+     },
+     "bdLines": [
+      "깊이 파고드는 힘7월 10일(토) 庚 편인",
+      "庚寅",
+      "寅(인)이 배우자 자리와 힘을 모아요경인일",
+      "속마음이 궁금해져요. 조용한 곳에서 오래 이야기하기",
+      "말하고 드러내는 힘7월 15일(목) 乙 상관",
+      "乙未",
+      "未(미)가 배우자 자리와 짝을 이뤄요을미일",
+      "웃기는 말이 술술 나와요. 좋아하는 마음 꺼내 보기",
+      "밀어붙이는 힘7월 18일(일) 戊 편관",
+      "戊戌",
+      "戌(술)이 배우자 자리와 힘을 모아요무술일",
+      "끌림이 세지는 날이에요. 짧게 만나고 여운 남기기",
+      "먹고 만드는 힘7월 24일(토) 甲 식신",
+      "甲辰",
+      "아래 辰(진)에는 밀어붙이는 힘(편관)이 있어요갑진일",
+      "말투가 부드러워져요. 맛있는 밥 한 끼 먹기",
+      "바로 세우는 힘7월 29일(목) 己 정관",
+      "己酉",
+      "아래 酉(유)에는 받쳐 주는 힘(정인)이 있어요기유일",
+      "반듯한 모습이 좋게 보여요. 소개받기, 첫 만남 갖기"
+     ]
+    },
+    {
+     "i": 7,
+     "head": "연애에서 되풀이되는 일",
+     "hd": {
+      "text": "짚고 넘어갈 점 처음 한 달은 하루 종일 떠들 만큼 뜨거워요. 다툴 때는 말이 빨라지고 상대의 말버릇까지 흉내 내서, \"말로는 너를 못 이기겠다\"는 말을 자주 들어요.",
+      "lines": [
+       "짚고 넘어갈 점",
+       "처음 한 달은 하루 종일 떠들 만큼 뜨거워요. 다툴 때는 ",
+       "말이 빨라지고 상대의 말버릇까지 흉내 내서, \"말로는 ",
+       "너를 못 이기겠다\"는 말을 자주 들어요."
+      ]
+     },
+     "wy": {
+      "text": "사주에서 본 근거 내 사주에서 가장 센 기운은 식상이에요. 해 위 乙(을), 달 위 甲(갑)에 모여 있어요.",
+      "lines": [
+       "사주에서 본 근거",
+       "내 사주에서 가장 센 기운은 식상이에요.",
+       "해 위 乙(을), 달 위 甲(갑)에 모여 있어요."
+      ]
+     },
+     "bdLines": [
+      "표현하는 기운이 가장 세요. 재미있고 솔직해서 처음 ",
+      "만난 자리의 분위기를 금방 풀고, 좋아하는 마음도 ",
+      "숨기지 않아요.",
+      "생각이 곧 말로 나와요. 다툴 때 상대의 아픈 곳을 ",
+      "정확히 찌르고, 본인은 다음 날 잊지만 상대는 그 ",
+      "한마디로 몇 달을 앓아요.",
+      "베푸는 힘은 센데 나를 지키는 힘이 여려요. 잘해 주고 ",
+      "나서 혼자 허탈해지는 날이 많아요."
+     ]
+    },
+    {
+     "i": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "locks": [
+      "그 사람의 얼굴과 분위기 그림",
+      "마주치기 쉬운 동네와 방향",
+      "다시 끌리면 안 되는 사람의 표시"
+     ]
+    }
+   ],
+   "screen": {
+    "url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "pageCount": 8,
+    "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+    "headers": [
+     "",
+     "내 사주 한 판",
+     "내 배우자 자리",
+     "인연이 있는 곳",
+     "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "이날 약속 잡아요",
+     "연애에서 되풀이되는 일",
+     "그 사람의 얼굴은 아직 남아 있어요"
+    ],
+    "rects": [
+     {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     }
+    ]
+   },
+   "shots": [
+    {
+     "i": 1,
+     "file": "real_love4_p1_표지.png",
+     "head": "",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 117.8
+     },
+     "bytes": 692972
+    },
+    {
+     "i": 2,
+     "file": "real_love4_p2_내사주한판.png",
+     "head": "내 사주 한 판",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 810.8
+     },
+     "bytes": 195044
+    },
+    {
+     "i": 3,
+     "file": "real_love4_p3_내배우자자리.png",
+     "head": "내 배우자 자리",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 1503.8
+     },
+     "bytes": 214522
+    },
+    {
+     "i": 4,
+     "file": "real_love4_p4_인연이있는곳.png",
+     "head": "인연이 있는 곳",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2196.8
+     },
+     "bytes": 1141974
+    },
+    {
+     "i": 5,
+     "file": "real_love4_p5_2027년1월힘은붙고흔들림.png",
+     "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 2889.8
+     },
+     "bytes": 214487
+    },
+    {
+     "i": 6,
+     "file": "real_love4_p6_이날약속잡아요.png",
+     "head": "이날 약속 잡아요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 3582.8
+     },
+     "bytes": 271052
+    },
+    {
+     "i": 7,
+     "file": "real_love4_p7_연애에서되풀이되는일.png",
+     "head": "연애에서 되풀이되는 일",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4275.8
+     },
+     "bytes": 199576
+    },
+    {
+     "i": 8,
+     "file": "real_love4_p8_그사람의얼굴은아직남아있어요.png",
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "rect": {
+      "w": 390,
+      "h": 693,
+      "top": 4968.8
+     },
+     "bytes": 204986
+    }
+   ],
+   "layout": {
+    "perPage": [
+     {
+      "i": 1,
+      "head": "",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 7,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 2,
+      "head": "내 사주 한 판",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 3,
+      "head": "내 배우자 자리",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 4,
+      "head": "인연이 있는 곳",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 5,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 5,
+      "head": "2027년 1월 · 힘은 붙고 흔들림도 있는 달",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 6,
+      "head": "이날 약속 잡아요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 47,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 7,
+      "head": "연애에서 되풀이되는 일",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 0,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     },
+     {
+      "i": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "outR": 0,
+      "outB": 0,
+      "outL": 0,
+      "outT": 0,
+      "clips": 0,
+      "broken": 0,
+      "centerChecked": 8,
+      "centerBad": [],
+      "ex": [],
+      "clipsDetail": []
+     }
+    ],
+    "hOverflow": 0,
+    "brokenImgs": [],
+    "pendingImgs": 0,
+    "fontsStatus": "loaded",
+    "fontChecks": {
+     "gowun": true,
+     "notoSerif": true,
+     "pretendard": true
+    },
+    "bodyFont": "\"Pretendard Variable\", Pretendard, \"Noto Sans CJK KR\", \"Noto Sans KR\", sans-serif",
+    "imgTotal": 2
+   },
+   "identity": {
+    "coverMarker": "황보민서님의 연애 이야기",
+    "coverOk": true,
+    "statusMarkers": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "statusMarkerHits": [
+     "인연이 있는 곳",
+     "연애에서 되풀이되는 일",
+     "인연의 때와 사람을"
+    ],
+    "nameInCover": true
+   },
+   "paid_scan": {
+    "pageHits": [
+     {
+      "word": "결제",
+      "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     },
+     {
+      "word": "9,900원",
+      "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+      "page": 8,
+      "head": "그 사람의 얼굴은 아직 남아 있어요",
+      "class": "ending_upsell_exception"
+     }
+    ],
+    "chromeHits": [],
+    "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+    "orderWordInfo": [
+     {
+      "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+     }
+    ]
+   },
+   "links": {
+    "token": "CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+    "completion_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "email_links": [
+     "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen"
+    ],
+    "email_text_links": [
+     "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+     "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen"
+    ],
+    "email_subject": "[팔자결] 연애·결혼 핵심 한 장이 준비됐어요",
+    "email_file": "20261231-064412-146bce69.eml",
+    "email_found": true,
+    "free_api_openPath": "/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "free_api_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "library_item": {
+     "id": 5,
+     "kind": "order",
+     "title": "연애·결혼 · 핵심 한 장",
+     "topic": "love",
+     "topicLabel": "연애·결혼",
+     "deliverable": "screen",
+     "amount": 0,
+     "openPath": "/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+     "claimMethod": "kakao_free",
+     "openable": true
+    },
+    "library_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+    "library_screen_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+    "fingerprints": {
+     "completion": {
+      "sha256": "a49d887fa1eea943",
+      "screen_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "email": {
+      "sha256": "a49d887fa1eea943",
+      "screen_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "free_api": {
+      "sha256": "a49d887fa1eea943",
+      "screen_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     },
+     "library": {
+      "sha256": "a49d887fa1eea943",
+      "screen_url": "http://127.0.0.1:8788/report/CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS/screen",
+      "title": "팔자결 · 연애·결혼 · 핵심 한 장",
+      "pages": 8,
+      "name_present": true,
+      "screenBtn": null
+     }
+    },
+    "all_same_hash": true,
+    "token_same": true
+   },
+   "db": {
+    "order_token": "CX1Ibo07GbGFWmTmOWnEJL_gErt-Z2SS",
+    "product_id": "topic_990",
+    "topic": "love",
+    "customer_name": "황보민서",
+    "status": "paid",
+    "amount": 0,
+    "deliverable_type": "screen",
+    "screen_status": "ready",
+    "screen_error": null,
+    "email_status": "sent",
+    "email_to": "mock.5e3ec0@example.com",
+    "status_label": "지금은 혼자예요",
+    "status_note": null,
+    "birth_json": {
+     "calendar": "solar",
+     "y": 1995,
+     "m": 8,
+     "d": 19,
+     "time": "15:20",
+     "unknownTime": false,
+     "leap": false,
+     "city": "서울",
+     "gender": "female"
+    },
+    "sensitive_consent_at": null,
+    "screen_json_bytes": 160209,
+    "screen_json_pages": 8,
+    "screen_json_topic": "love",
+    "screen_json_layout": "v18",
+    "events": {
+     "free_trial_created": {
+      "at": "2026-12-30T21:44:05+00:00",
+      "detail": {
+       "productId": "topic_990",
+       "amount": 0,
+       "topic": "love",
+       "deliverableType": "screen",
+       "kakaoFree": true
+      }
+     },
+     "screen_started": {
+      "at": "2026-12-30T21:44:05+00:00",
+      "detail": {
+       "attempt": 1
+      }
+     },
+     "screen_ready": {
+      "at": "2026-12-30T21:44:12+00:00",
+      "detail": {
+       "attempt": 1,
+       "screenType": "topic",
+       "sections": 0,
+       "elapsed_ms": 7034
+      }
+     },
+     "email_sent": {
+      "at": "2026-12-30T21:44:12+00:00",
+      "detail": {
+       "attempt": 1,
+       "provider": "sink",
+       "attachment": false
+      }
+     },
+     "content_first_opened": {
+      "at": "2026-12-30T21:44:14+00:00",
+      "detail": {
+       "via": "screen_page"
+      }
+     }
+    },
+    "screen_started_at": "2026-12-30T21:44:05+00:00",
+    "screen_ready_at": "2026-12-30T21:44:12+00:00",
+    "worker_elapsed_ms": 7034,
+    "email_sent_at": "2026-12-30T21:44:12+00:00"
+   }
+  }
+ },
+ "persons": [
+  {
+   "topic": "love",
+   "label": "연애",
+   "name": "김서윤",
+   "gender": "female",
+   "seek": "m",
+   "y": 1996,
+   "m": 3,
+   "d": 14,
+   "time": "08:20",
+   "time_txt": "오전 8:20",
+   "city": "서울",
+   "status_key": "solo",
+   "status_txt": "솔로·썸",
+   "status_label": "지금은 혼자예요",
+   "mock_user": "love2email",
+   "email": "e2e.love.real@example.com",
+   "cover_marker": "김서윤님의 연애 이야기",
+   "status_markers": [
+    "인연이 있는 곳",
+    "연애에서 되풀이되는 일",
+    "인연의 때와 사람을"
+   ]
+  },
+  {
+   "topic": "work",
+   "label": "일",
+   "name": "박도현",
+   "gender": "male",
+   "y": 1991,
+   "m": 11,
+   "d": 2,
+   "time": "22:10",
+   "time_txt": "오후 10:10",
+   "city": "부산",
+   "status_key": "move",
+   "status_txt": "재직·이직",
+   "status_label": "이직을 생각하고 있어요",
+   "mock_user": "work2email",
+   "email": "e2e.work.real@example.com",
+   "cover_marker": "박도현님의 일 이야기",
+   "status_markers": []
+  },
+  {
+   "topic": "wealth",
+   "label": "재물",
+   "name": "이지아",
+   "gender": "female",
+   "y": 1988,
+   "m": 7,
+   "d": 23,
+   "time": "14:45",
+   "time_txt": "오후 2:45",
+   "city": "대구",
+   "status_key": "salary",
+   "status_txt": "직장에서 월급 받아요",
+   "status_label": "직장에서 월급 받아요",
+   "mock_user": "wealth2email",
+   "email": "e2e.wealth.real@example.com",
+   "cover_marker": "이지아님의 재물 이야기",
+   "status_markers": []
+  },
+  {
+   "topic": "baby",
+   "label": "임신·아기",
+   "name": "정하은",
+   "gender": "female",
+   "y": 1993,
+   "m": 1,
+   "d": 17,
+   "time": "11:30",
+   "time_txt": "오전 11:30",
+   "city": "서울",
+   "status_key": "wait",
+   "status_txt": "자연 기다림",
+   "status_label": "자연스럽게 기다리고 있어요",
+   "mock_user": "baby2email",
+   "email": "e2e.baby.real@example.com",
+   "cover_marker": "정하은님의 아이 이야기",
+   "status_markers": [
+    "서두르지"
+   ]
+  },
+  {
+   "topic": "love",
+   "tag": "love4",
+   "label": "연애(4글자 이름)",
+   "name": "황보민서",
+   "gender": "female",
+   "seek": "m",
+   "y": 1995,
+   "m": 8,
+   "d": 19,
+   "time": "15:20",
+   "time_txt": "오후 3:20",
+   "city": "서울",
+   "status_key": "solo",
+   "status_txt": "솔로·썸",
+   "status_label": "지금은 혼자예요",
+   "mock_user": "love4email",
+   "email": "e2e.love4.real@example.com",
+   "cover_marker": "황보민서님의 연애 이야기",
+   "status_markers": [
+    "인연이 있는 곳",
+    "연애에서 되풀이되는 일",
+    "인연의 때와 사람을"
+   ]
+  }
+ ],
+ "paid_scan": {
+  "love": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+    }
+   ]
+  },
+  "work": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 방금 본 걸림돌을 넘어, 어느 쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "쪽 회사가 맞을지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 기운이 맞는 회사 방",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "· 앞으로 다섯 해 · 내 고민 1개 풀이까지 일 9,900원 · 약 31쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "내가 움직일 방향은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 일·이직 · 핵"
+    }
+   ]
+  },
+  "wealth": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": " 이야기를 이때 꺼내요 쉬는 달 4월, 10월 큰 결제를 비키고 있는 돈을 살펴요 벌이 자리 未(미)의 ",
+     "page": 5,
+     "head": "등불 아래 한 해의 살림",
+     "class": "content_advice_exception"
+    },
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "금 본 돈이 새는 이유, 어디를 막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "막고 어디서 벌지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 내 돈의 그릇 그림과",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 재물 9,900원 · 약 38쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "돈을 지키는 자리는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 재물·돈길 · "
+    }
+   ]
+  },
+  "baby": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "요 방금 본 지치는 이유, 무엇으로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 마음을 채울지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 상상으로 그린 아이 ",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "로 다섯 해 · 내 고민 1개 풀이까지 임신·자녀 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "나를 채워 주는 이야기는 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 임신·아기 · "
+    }
+   ]
+  },
+  "love4": {
+   "pageHits": [
+    {
+     "word": "결제",
+     "ctx": "9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 0",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 그 자리에서 마주칠 사람, 어느 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 지역에서 만날지 9,900원에서 바로 이어져요. 9,900원으로 이어서 보기 PDF 영구 소장 · 결제 즉시 ",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": "이어서 보기 PDF 영구 소장 · 결제 즉시 발송 9,900원 리포트에 더 담기는 것 01 그 사람의 얼굴과 분",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    },
+    {
+     "word": "9,900원",
+     "ctx": " 앞으로 다섯 해 · 내 고민 1개 풀이까지 연애 9,900원 · 약 33쪽 프리미엄 PDF",
+     "page": 8,
+     "head": "그 사람의 얼굴은 아직 남아 있어요",
+     "class": "ending_upsell_exception"
+    }
+   ],
+   "chromeHits": [],
+   "chromeText": "화면 열람 · 핵심 한 장 (화면으로 보기) PDF 없음 화면으로 보는 핵심 풀이예요. 이 상품은 PDF를 만들지 않아요. 다시 열어 보는 링크는 처음 받은 날부터 30일 동안 열려요. 기간이 지나면 입력값과 화면 데이터가 삭제돼요. 팔자결 · 방향을 살피는 이야기이며, 건강·법·돈 결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · 핵심 한 장",
+   "orderWordInfo": [
+    {
+     "ctx": "결정은 전문가와 상의해 주세요. 링크 복사 주문 재열람 페이지로 팔자결 · 연애·결혼 · "
+    }
+   ]
+  }
+ },
+ "timings": {
+  "perTopic": {
+   "love": {
+    "worker_elapsed_ms": 6650,
+    "worker_elapsed_s": 6.65,
+    "screen_started_at": "2026-12-30T21:40:20+00:00",
+    "screen_ready_at": "2026-12-30T21:40:27+00:00",
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 7.17,
+    "click_to_done_modal_s": 7.87,
+    "event_wall_s": 7.0
+   },
+   "work": {
+    "worker_elapsed_ms": 6207,
+    "worker_elapsed_s": 6.21,
+    "screen_started_at": "2026-12-30T21:40:51+00:00",
+    "screen_ready_at": "2026-12-30T21:40:57+00:00",
+    "click_to_post_resp_s": 0.17,
+    "click_to_ready_s": 6.68,
+    "click_to_done_modal_s": 7.89,
+    "event_wall_s": 6.0
+   },
+   "wealth": {
+    "worker_elapsed_ms": 9707,
+    "worker_elapsed_s": 9.71,
+    "screen_started_at": "2026-12-30T21:41:21+00:00",
+    "screen_ready_at": "2026-12-30T21:41:31+00:00",
+    "click_to_post_resp_s": 0.16,
+    "click_to_ready_s": 10.02,
+    "click_to_done_modal_s": 10.45,
+    "event_wall_s": 10.0
+   },
+   "baby": {
+    "worker_elapsed_ms": 6728,
+    "worker_elapsed_s": 6.73,
+    "screen_started_at": "2026-12-30T21:42:02+00:00",
+    "screen_ready_at": "2026-12-30T21:42:09+00:00",
+    "click_to_post_resp_s": 0.48,
+    "click_to_ready_s": 7.48,
+    "click_to_done_modal_s": 8.19,
+    "event_wall_s": 7.0
+   },
+   "love4": {
+    "worker_elapsed_ms": 7034,
+    "worker_elapsed_s": 7.03,
+    "screen_started_at": "2026-12-30T21:44:05+00:00",
+    "screen_ready_at": "2026-12-30T21:44:12+00:00",
+    "click_to_post_resp_s": 0.18,
+    "click_to_ready_s": 7.45,
+    "click_to_done_modal_s": 7.9,
+    "event_wall_s": 7.0
+   }
+  },
+  "worker_elapsed_s": {
+   "avg": 7.27,
+   "min": 6.21,
+   "max": 9.71,
+   "n": 5
+  }
+ },
+ "note_removed_exception_check": {
+  "removed": [
+   [
+    "T-love4 예외",
+    "TimeoutError('Page.expect_response: Timeout 30000ms exceeded while waiting for event \"response\"')"
+   ]
+  ],
+  "reason": "같은 mock 계정(love4email_2, 이메일 없음)으로 중복 재실행한 중간 시도의 실패 1줄 — 이후 원래 mock 계정(love4email)으로 love4 재실행 14/14 PASS. love4 체크 13종은 모두 PASS."
+ }
+}

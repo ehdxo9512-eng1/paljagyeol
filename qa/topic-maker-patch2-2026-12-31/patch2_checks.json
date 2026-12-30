@@ -1,0 +1,229 @@
+{
+ "checks": [
+  {
+   "name": "소스 new_cal_line — patched2에 있음, orig에 없음",
+   "pass": true,
+   "detail": {
+    "in_patched2": true,
+    "in_orig": false
+   }
+  },
+  {
+   "name": "소스 love_p3 — patched2에 있음, orig에 없음",
+   "pass": true,
+   "detail": {
+    "in_patched2": true,
+    "in_orig": false
+   }
+  },
+  {
+   "name": "소스 work_p3 — patched2에 있음, orig에 없음",
+   "pass": true,
+   "detail": {
+    "in_patched2": true,
+    "in_orig": false
+   }
+  },
+  {
+   "name": "소스 baby_p4 — patched2에 있음, orig에 없음",
+   "pass": true,
+   "detail": {
+    "in_patched2": true,
+    "in_orig": false
+   }
+  },
+  {
+   "name": "소스 pretty_css — patched2에 있음, orig에 없음",
+   "pass": true,
+   "detail": {
+    "in_patched2": true,
+    "in_orig": false
+   }
+  },
+  {
+   "name": "소스 — 옛 달력 근거 3번째 줄 제거(patched2에 없음)",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "소스 — 기존 ①③④ 유지 (관성 nbsp·돈이 들어오는 길·열두 달 문구)",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "patched2 스트레스 레코드 501건(500+fixed)",
+   "pass": true,
+   "detail": {
+    "n": 501
+   }
+  },
+  {
+   "name": "love 3쪽 근거 「내 배우자 자리」 + 조사 사주대로 — 101/101",
+   "pass": true,
+   "detail": {
+    "ok": 101,
+    "bad": 0,
+    "samples": [
+     "사주에서 본 근거 태어난 날 아래 글자 申(신)이 배우자 자리예요. 壬(임) 입장에서 보면 편인이에요.",
+     "사주에서 본 근거 태어난 날 아래 글자 辰(진)이 배우자 자리예요. 壬(임) 입장에서 보면 편관이에요.",
+     "사주에서 본 근거 태어난 날 아래 글자 子(자)가 배우자 자리예요. 甲(갑) 입장에서 보면 정인이에요."
+    ],
+    "bad_samples": []
+   }
+  },
+  {
+   "name": "work 3쪽 근거 「타고난 일터 자리」 + 조사 사주대로 — 100/100",
+   "pass": true,
+   "detail": {
+    "ok": 100,
+    "bad": 0,
+    "samples": [
+     "사주에서 본 근거 태어난 달 아래 글자 寅(인)이 일터를 뜻해요. 乙(을) 입장에서 보면 겁재예요.",
+     "사주에서 본 근거 태어난 달 아래 글자 寅(인)이 일터를 뜻해요. 癸(계) 입장에서 보면 상관이에요.",
+     "사주에서 본 근거 태어난 달 아래 글자 辰(진)이 일터를 뜻해요. 辛(신) 입장에서 보면 정인이에요."
+    ],
+    "bad_samples": []
+   }
+  },
+  {
+   "name": "love 달력 근거 — 「이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요」 2줄로 (3번째 줄 삭제) — 101/101",
+   "pass": true,
+   "detail": {
+    "ok": 101,
+    "bad": 0,
+    "no_page": 0,
+    "samples": [
+     "사주에서 본 근거 내 인연의 별은 흙 기운(관성), 배우자 자리는 申(신)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+     "사주에서 본 근거 내 인연의 별은 흙 기운(관성), 배우자 자리는 辰(진)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+    ],
+    "bads": []
+   }
+  },
+  {
+   "name": "work 달력 근거 — 「이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요」 2줄로 (3번째 줄 삭제) — 100/100",
+   "pass": true,
+   "detail": {
+    "ok": 100,
+    "bad": 0,
+    "no_page": 0,
+    "samples": [
+     "사주에서 본 근거 내 일의 별은 쇠 기운(관성), 일터 자리는 寅(인)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+     "사주에서 본 근거 내 일의 별은 흙 기운(관성), 일터 자리는 寅(인)이에요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+    ],
+    "bads": []
+   }
+  },
+  {
+   "name": "baby 달력 근거 — 「이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요」 2줄로 (3번째 줄 삭제) — 82/82",
+   "pass": true,
+   "detail": {
+    "ok": 82,
+    "bad": 0,
+    "no_page": 18,
+    "samples": [
+     "사주에서 본 근거 내 편안함의 별은 물 기운(식상), 배우자 자리는 子(자)예요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요.",
+     "사주에서 본 근거 내 편안함의 별은 쇠 기운(식상), 배우자 자리는 亥(해)예요. 이 둘과 맞는 날을 기운이 모이는 달에서 골랐어요."
+    ],
+    "bads": []
+   }
+  },
+  {
+   "name": "baby 4쪽 「등불을 밝힌 삼신할머니가 복주머니를 안고 웃고 있어요.」 — 12/12 (상태 4종)",
+   "pass": true,
+   "detail": {
+    "ok": 12,
+    "bad": 0,
+    "statuses": [
+     "시험관이나 인공수정을 준비해요",
+     "언젠가 아이를 갖고 싶어요",
+     "자연스럽게 기다리고 있어요",
+     "지금 임신 중이에요"
+    ],
+    "sample": "“서두르지 않아도 된단다. 오늘은 둘이 따뜻한 밥부터 먹으렴.” 전통 삼신 설화를 빌린 따뜻한 한마디예요. 등불을 밝힌 삼신할머니가 복주머니를 안고 웃고 있어요. 마음이 힘든 날 곁에 두고 한 번씩 읽어 보세요. 이렇게 해 봐요 이 말을 힘든 날 다시 꺼내 읽어요."
+   }
+  },
+  {
+   "name": "대조: orig 연애 3쪽은 옛 문구(『여기에 … 앉았어요』) — 101/101",
+   "pass": true,
+   "detail": {
+    "n": 101
+   }
+  },
+  {
+   "name": "스트레스 orig: 500+1건 생성 성공·넘침 0 — gen_ok 501/501 · PAGE.over 0건",
+   "pass": true,
+   "detail": {
+    "gen_ok": 501,
+    "records": 501,
+    "min_bd_free_px": -1,
+    "median": 1
+   }
+  },
+  {
+   "name": "스트레스 patched2: 500+1건 생성 성공·넘침 0 — gen_ok 501/501 · PAGE.over 0건",
+   "pass": true,
+   "detail": {
+    "gen_ok": 501,
+    "records": 501,
+    "min_bd_free_px": -1,
+    "median": 1
+   }
+  },
+  {
+   "name": "text-wrap:pretty 통제 비교(501건 · 문단 40071): 한 단어 낙하 6366→0 · 줄 수 증가 문단 0 · 줄 합계 112334→112334",
+   "pass": true,
+   "detail": {
+    "orphans_nopretty": 6366,
+    "orphans_pretty": 0,
+    "line_inc": 0
+   }
+  },
+  {
+   "name": "orig·patched2 같은 500건 명단(같은 seed/ID) — identical_sets True",
+   "pass": true,
+   "detail": {
+    "expected_ids": 501,
+    "orig_ids": 501,
+    "patched2_ids": 501,
+    "identical_sets": true,
+    "missing_in_orig": [],
+    "missing_in_patched2": []
+   }
+  }
+ ],
+ "summary": {
+  "pass": 19,
+  "total": 19
+ },
+ "stats": {
+  "p3": {
+   "love_p3": {
+    "checked": 101,
+    "ok": 101,
+    "bad": 0
+   },
+   "work_p3": {
+    "checked": 100,
+    "ok": 100,
+    "bad": 0
+   }
+  },
+  "calendar": {
+   "love": {
+    "ok": 101,
+    "bad": 0,
+    "no_page": 0
+   },
+   "work": {
+    "ok": 100,
+    "bad": 0,
+    "no_page": 0
+   },
+   "baby": {
+    "ok": 82,
+    "bad": 0,
+    "no_page": 18
+   }
+  }
+ }
+}

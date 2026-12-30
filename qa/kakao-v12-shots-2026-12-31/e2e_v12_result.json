@@ -1,0 +1,4345 @@
+{
+ "at_kst": "2026-12-31 03:42:36",
+ "checks": {
+  "H-320x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-320x664 노란 단추 보임·뷰포트 안·버튼태그 (280.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-320x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 280 / clientW 280 · lines 1 · white-space nowrap · 글자 12.3px · letter-spacing -0.4305px · padding 0px 9px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "12.3px",
+    "ls": "-0.4305px",
+    "padding": "0px 9px",
+    "gap": "5px",
+    "textRect": {
+     "left": 51.7,
+     "right": 264.3,
+     "width": 212.7,
+     "cy": 500.4,
+     "cx": 158,
+     "height": 12
+    },
+    "span": {
+     "top": 493.4,
+     "bottom": 508.8,
+     "left": 50,
+     "right": 266,
+     "width": 216,
+     "height": 15.4,
+     "cx": 158,
+     "cy": 501.1
+    }
+   }
+  },
+  "H-320x664 span 넘침 0 (span scrollW 216 / clientW 216 · 문구 212.7px · 여유 3.3px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 493.4,
+     "bottom": 508.8,
+     "left": 50,
+     "right": 266,
+     "width": 216,
+     "height": 15.4,
+     "cx": 158,
+     "cy": 501.1
+    },
+    "textRect": {
+     "left": 51.7,
+     "right": 264.3,
+     "width": 212.7,
+     "cy": 500.4,
+     "cx": 158,
+     "height": 12
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-320x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx -2.0px · text-in-span +0.0px · 상하 textCy -0.7px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": -2,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.7,
+    "spanCxDy": -2
+   }
+  },
+  "H-320x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 6.7px · 글자→화살표 11.7px · svg 16px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 493.1,
+      "bottom": 509.1,
+      "left": 29,
+      "right": 45,
+      "width": 16,
+      "height": 16,
+      "cx": 37,
+      "cy": 501.1
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "16px",
+     "h": "16px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 493.6,
+      "bottom": 508.6,
+      "left": 276,
+      "right": 291,
+      "width": 15,
+      "height": 15,
+      "cx": 283.5,
+      "cy": 501.1
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     6.7,
+     11.7
+    ]
+   }
+  },
+  "H-320x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=165 · tab y=0 x=280 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 165
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 280
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-320x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 160,
+     "cy": 501.1,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 102.5,
+     "cy": 564.1,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "H-345x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-345x664 노란 단추 보임·뷰포트 안·버튼태그 (305.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-345x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 305 / clientW 305 · lines 1 · white-space nowrap · 글자 12.3px · letter-spacing -0.4305px · padding 0px 9px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "12.3px",
+    "ls": "-0.4305px",
+    "padding": "0px 9px",
+    "gap": "5px",
+    "textRect": {
+     "left": 64.2,
+     "right": 276.8,
+     "width": 212.7,
+     "cy": 483.2,
+     "cx": 170.5,
+     "height": 12
+    },
+    "span": {
+     "top": 476.2,
+     "bottom": 491.5,
+     "left": 50,
+     "right": 291,
+     "width": 241,
+     "height": 15.4,
+     "cx": 170.5,
+     "cy": 483.9
+    }
+   }
+  },
+  "H-345x664 span 넘침 0 (span scrollW 241 / clientW 241 · 문구 212.7px · 여유 28.3px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 476.2,
+     "bottom": 491.5,
+     "left": 50,
+     "right": 291,
+     "width": 241,
+     "height": 15.4,
+     "cx": 170.5,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 64.2,
+     "right": 276.8,
+     "width": 212.7,
+     "cy": 483.2,
+     "cx": 170.5,
+     "height": 12
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-345x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx -2.0px · text-in-span +0.0px · 상하 textCy -0.7px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": -2,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.7,
+    "spanCxDy": -2
+   }
+  },
+  "H-345x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 19.2px · 글자→화살표 24.2px · svg 16px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 475.9,
+      "bottom": 491.9,
+      "left": 29,
+      "right": 45,
+      "width": 16,
+      "height": 16,
+      "cx": 37,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "16px",
+     "h": "16px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 301,
+      "right": 316,
+      "width": 15,
+      "height": 15,
+      "cx": 308.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     19.2,
+     24.2
+    ]
+   }
+  },
+  "H-345x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=165 · tab y=0 x=305 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 165
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 305
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-345x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 172.5,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 102.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "H-360x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-360x664 노란 단추 보임·뷰포트 안·버튼태그 (320.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-360x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 320 / clientW 320 · lines 1 · white-space nowrap · 글자 14px · letter-spacing -0.28px · padding 0px 9px 0px 11px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "14px",
+    "ls": "-0.28px",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "textRect": {
+     "left": 56,
+     "right": 306.3,
+     "width": 250.3,
+     "cy": 483.1,
+     "cx": 181.1,
+     "height": 14
+    },
+    "span": {
+     "top": 475.1,
+     "bottom": 492.6,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.5,
+     "cx": 181,
+     "cy": 483.9
+    }
+   }
+  },
+  "H-360x664 span 넘침 0 (span scrollW 250 / clientW 250 · 문구 250.3px · 여유 -0.3px · 넘침 0.3 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 475.1,
+     "bottom": 492.6,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.5,
+     "cx": 181,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 56,
+     "right": 306.3,
+     "width": 250.3,
+     "cy": 483.1,
+     "cx": 181.1,
+     "height": 14
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0.3
+   }
+  },
+  "H-360x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx +1.1px · text-in-span +0.1px · 상하 textCy -0.8px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": 1.1,
+    "textInnerCxDy": 0.1,
+    "textCyDy": -0.8,
+    "spanCxDy": 1
+   }
+  },
+  "H-360x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 5.0px · 글자→화살표 9.7px · svg 20px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 473.9,
+      "bottom": 493.9,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 316,
+      "right": 331,
+      "width": 15,
+      "height": 15,
+      "cx": 323.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     5,
+     9.7
+    ]
+   }
+  },
+  "H-360x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=193 · tab y=0 x=320 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 193
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 320
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-360x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "TD-320x664 오늘의 운세 단추 보임·뷰포트 안·한 줄 (90×48, h=48) · 문구 「오늘의 운세」 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "td": {
+     "exists": true,
+     "vis": true,
+     "rect": {
+      "top": 540.1,
+      "bottom": 588.1,
+      "left": 191,
+      "right": 281,
+      "width": 90,
+      "height": 48,
+      "cx": 236,
+      "cy": 564.1
+     },
+     "inView": true,
+     "text": "오늘의 운세",
+     "hit": {
+      "cx": 236,
+      "cy": 564.1,
+      "hit": "pjTd",
+      "ok": true
+     },
+     "h": 48,
+     "font": "13px",
+     "padding": "0px 10px",
+     "marginLeft": "6px",
+     "whiteSpace": "nowrap",
+     "textW": 68,
+     "lines": 1
+    },
+    "red": {
+     "vis": true,
+     "rect": {
+      "top": 540.1,
+      "bottom": 588.1,
+      "left": 20,
+      "right": 185,
+      "width": 165,
+      "height": 48,
+      "cx": 102.5,
+      "cy": 564.1
+     },
+     "inView": true,
+     "text": "무료로 내 사주 펼치기",
+     "hit": {
+      "cx": 102.5,
+      "cy": 564.1,
+      "hit": "heroGo2",
+      "ok": true
+     }
+    },
+    "badge": {
+     "vis": true,
+     "rect": {
+      "top": 476.1,
+      "bottom": 526.1,
+      "left": 20,
+      "right": 300,
+      "width": 280,
+      "height": 50,
+      "cx": 160,
+      "cy": 501.1
+     },
+     "inView": true,
+     "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+     "hit": {
+      "cx": 160,
+      "cy": 501.1,
+      "hit": "B",
+      "ok": true
+     }
+    }
+   }
+  },
+  "TD-320x664 겹침 0 (운세↔탭바 0/90 · 운세↔결제바 0 · 운세↔빨간 48/0 · 운세↔노란 0/90 · 빨간↔탭바 0/165 · 빨간↔결제바 0 · 노란↔탭바 0/280)": {
+   "pass": true,
+   "detail": {
+    "tdOverTab": {
+     "y": 0,
+     "x": 90
+    },
+    "tdOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "tdOverRed": {
+     "y": 48,
+     "x": 0
+    },
+    "tdOverBadge": {
+     "y": 0,
+     "x": 90
+    },
+    "redOverTab": {
+     "y": 0,
+     "x": 165
+    },
+    "redOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "badgeOverTab": {
+     "y": 0,
+     "x": 280
+    }
+   }
+  },
+  "TD-320x664 가운데 hit: 운세=pjTd(ok=True) · 빨간=heroGo2(ok=True) · 노란=B(ok=True) · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "tdHit": {
+     "cx": 236,
+     "cy": 564.1,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 102.5,
+     "cy": 564.1,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "badgeHit": {
+     "cx": 160,
+     "cy": 501.1,
+     "hit": "B",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "TD-345x664 오늘의 운세 단추 보임·뷰포트 안·한 줄 (90×48, h=48) · 문구 「오늘의 운세」 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "td": {
+     "exists": true,
+     "vis": true,
+     "rect": {
+      "top": 522.9,
+      "bottom": 570.9,
+      "left": 191,
+      "right": 281,
+      "width": 90,
+      "height": 48,
+      "cx": 236,
+      "cy": 546.9
+     },
+     "inView": true,
+     "text": "오늘의 운세",
+     "hit": {
+      "cx": 236,
+      "cy": 546.9,
+      "hit": "pjTd",
+      "ok": true
+     },
+     "h": 48,
+     "font": "13px",
+     "padding": "0px 10px",
+     "marginLeft": "6px",
+     "whiteSpace": "nowrap",
+     "textW": 68,
+     "lines": 1
+    },
+    "red": {
+     "vis": true,
+     "rect": {
+      "top": 522.9,
+      "bottom": 570.9,
+      "left": 20,
+      "right": 185,
+      "width": 165,
+      "height": 48,
+      "cx": 102.5,
+      "cy": 546.9
+     },
+     "inView": true,
+     "text": "무료로 내 사주 펼치기",
+     "hit": {
+      "cx": 102.5,
+      "cy": 546.9,
+      "hit": "heroGo2",
+      "ok": true
+     }
+    },
+    "badge": {
+     "vis": true,
+     "rect": {
+      "top": 458.9,
+      "bottom": 508.9,
+      "left": 20,
+      "right": 325,
+      "width": 305,
+      "height": 50,
+      "cx": 172.5,
+      "cy": 483.9
+     },
+     "inView": true,
+     "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+     "hit": {
+      "cx": 172.5,
+      "cy": 483.9,
+      "hit": "B",
+      "ok": true
+     }
+    }
+   }
+  },
+  "TD-345x664 겹침 0 (운세↔탭바 0/90 · 운세↔결제바 0 · 운세↔빨간 48/0 · 운세↔노란 0/90 · 빨간↔탭바 0/165 · 빨간↔결제바 0 · 노란↔탭바 0/305)": {
+   "pass": true,
+   "detail": {
+    "tdOverTab": {
+     "y": 0,
+     "x": 90
+    },
+    "tdOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "tdOverRed": {
+     "y": 48,
+     "x": 0
+    },
+    "tdOverBadge": {
+     "y": 0,
+     "x": 90
+    },
+    "redOverTab": {
+     "y": 0,
+     "x": 165
+    },
+    "redOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "badgeOverTab": {
+     "y": 0,
+     "x": 305
+    }
+   }
+  },
+  "TD-345x664 가운데 hit: 운세=pjTd(ok=True) · 빨간=heroGo2(ok=True) · 노란=B(ok=True) · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "tdHit": {
+     "cx": 236,
+     "cy": 546.9,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 102.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "badgeHit": {
+     "cx": 172.5,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "TD-360x664 오늘의 운세 단추 보임·뷰포트 안·한 줄 (97×48, h=48) · 문구 「오늘의 운세」 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "td": {
+     "exists": true,
+     "vis": true,
+     "rect": {
+      "top": 522.9,
+      "bottom": 570.9,
+      "left": 220,
+      "right": 317,
+      "width": 97,
+      "height": 48,
+      "cx": 268.5,
+      "cy": 546.9
+     },
+     "inView": true,
+     "text": "오늘의 운세",
+     "hit": {
+      "cx": 268.5,
+      "cy": 546.9,
+      "hit": "pjTd",
+      "ok": true
+     },
+     "h": 48,
+     "font": "14px",
+     "padding": "0px 11px",
+     "marginLeft": "7px",
+     "whiteSpace": "nowrap",
+     "textW": 73,
+     "lines": 1
+    },
+    "red": {
+     "vis": true,
+     "rect": {
+      "top": 522.9,
+      "bottom": 570.9,
+      "left": 20,
+      "right": 213,
+      "width": 193,
+      "height": 48,
+      "cx": 116.5,
+      "cy": 546.9
+     },
+     "inView": true,
+     "text": "무료로 내 사주 펼치기",
+     "hit": {
+      "cx": 116.5,
+      "cy": 546.9,
+      "hit": "heroGo2",
+      "ok": true
+     }
+    },
+    "badge": {
+     "vis": true,
+     "rect": {
+      "top": 458.9,
+      "bottom": 508.9,
+      "left": 20,
+      "right": 340,
+      "width": 320,
+      "height": 50,
+      "cx": 180,
+      "cy": 483.9
+     },
+     "inView": true,
+     "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+     "hit": {
+      "cx": 180,
+      "cy": 483.9,
+      "hit": "B",
+      "ok": true
+     }
+    }
+   }
+  },
+  "TD-360x664 겹침 0 (운세↔탭바 0/97 · 운세↔결제바 0 · 운세↔빨간 48/0 · 운세↔노란 0/97 · 빨간↔탭바 0/193 · 빨간↔결제바 0 · 노란↔탭바 0/320)": {
+   "pass": true,
+   "detail": {
+    "tdOverTab": {
+     "y": 0,
+     "x": 97
+    },
+    "tdOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "tdOverRed": {
+     "y": 48,
+     "x": 0
+    },
+    "tdOverBadge": {
+     "y": 0,
+     "x": 97
+    },
+    "redOverTab": {
+     "y": 0,
+     "x": 193
+    },
+    "redOverDock": {
+     "y": 0,
+     "x": 0
+    },
+    "badgeOverTab": {
+     "y": 0,
+     "x": 320
+    }
+   }
+  },
+  "TD-360x664 가운데 hit: 운세=pjTd(ok=True) · 빨간=heroGo2(ok=True) · 노란=B(ok=True) · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "tdHit": {
+     "cx": 268.5,
+     "cy": 546.9,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "badgeHit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "C-390 (기준) 990 카드 펼침 · 가격↔배지 12.9px · 배지↔pck 44.0px · 실글꼴 loaded": {
+   "pass": true,
+   "detail": {
+    "tag": "카카오 로그인 첫 1회 무료",
+    "gapPriceTag": 12.9,
+    "pckVsTagGap": 44
+   }
+  },
+  "B-wealth-loggedout-320 990 카드 노란 배지 「카카오 로그인 첫 1회 무료」 1줄 · 가격↔배지 11.9px(붙지 않음 4~16 · 기대 ~7) · 세로중심차 0.0px · 패딩 7px/7px · 좌우 7.0/7.0 · 넘침 0 · 글자 11.3px 69px": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 로그인 첫 1회 무료",
+     "rect": {
+      "top": 175.8,
+      "bottom": 199.4,
+      "left": 111,
+      "right": 247.2,
+      "width": 136.2,
+      "height": 23.7,
+      "cx": 179.1,
+      "cy": 187.6
+     },
+     "textRect": {
+      "left": 118,
+      "right": 240.2,
+      "width": 122.2,
+      "height": 11
+     },
+     "gapL": 7,
+     "gapR": 7,
+     "padL": "7px",
+     "padR": "7px",
+     "textW": 122.2,
+     "lines": 1,
+     "clientW": 136,
+     "scrollW": 136,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "69px",
+     "font": "11.3px",
+     "lineHeight": "14.69px",
+     "height": 23.7,
+     "whiteSpace": "normal"
+    },
+    "gapPriceTag": 11.9,
+    "centerDy": 0,
+    "tagInsideCardRight": 47.8,
+    "lines": 1,
+    "scrollW": 136,
+    "clientW": 136
+   }
+  },
+  "B-wealth-loggedout-320 그림 깨짐 0 · 가로 넘침 0 · kf-990 켜짐 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "hOverflow": 0,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic700": true
+    }
+   }
+  },
+  "B-wealth-loggedout-320 배지↔동그라미(.pck) 간격 10.8px · 겹침 y=20 x=0 (겹침 0 · 간격 >= 4px)": {
+   "pass": true,
+   "detail": {
+    "tagOverPck": {
+     "y": 20,
+     "x": 0
+    },
+    "pck": {
+     "top": 177.6,
+     "bottom": 197.6,
+     "left": 258,
+     "right": 278,
+     "width": 20,
+     "height": 20,
+     "cx": 268,
+     "cy": 187.6
+    },
+    "tag": {
+     "top": 175.8,
+     "bottom": 199.4,
+     "left": 111,
+     "right": 247.2,
+     "width": 136.2,
+     "height": 23.7,
+     "cx": 179.1,
+     "cy": 187.6
+    },
+    "gap": 10.8
+   }
+  },
+  "B-wealth-loggedout-345 990 카드 노란 배지 「카카오 로그인 첫 1회 무료」 1줄 · 가격↔배지 11.9px(붙지 않음 4~16 · 기대 ~7) · 세로중심차 0.0px · 패딩 7px/7px · 좌우 7.0/7.0 · 넘침 0 · 글자 11.3px 69px": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 로그인 첫 1회 무료",
+     "rect": {
+      "top": 175.7,
+      "bottom": 199.3,
+      "left": 111,
+      "right": 247.2,
+      "width": 136.2,
+      "height": 23.7,
+      "cx": 179.1,
+      "cy": 187.5
+     },
+     "textRect": {
+      "left": 118,
+      "right": 240.2,
+      "width": 122.2,
+      "height": 11
+     },
+     "gapL": 7,
+     "gapR": 7,
+     "padL": "7px",
+     "padR": "7px",
+     "textW": 122.2,
+     "lines": 1,
+     "clientW": 136,
+     "scrollW": 136,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "69px",
+     "font": "11.3px",
+     "lineHeight": "14.69px",
+     "height": 23.7,
+     "whiteSpace": "normal"
+    },
+    "gapPriceTag": 11.9,
+    "centerDy": 0,
+    "tagInsideCardRight": 72.8,
+    "lines": 1,
+    "scrollW": 136,
+    "clientW": 136
+   }
+  },
+  "B-wealth-loggedout-345 그림 깨짐 0 · 가로 넘침 0 · kf-990 켜짐 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "hOverflow": 0,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic700": true
+    }
+   }
+  },
+  "B-wealth-loggedout-345 배지↔동그라미(.pck) 간격 35.8px · 겹침 y=20 x=0 (겹침 0 · 간격 >= 4px)": {
+   "pass": true,
+   "detail": {
+    "tagOverPck": {
+     "y": 20,
+     "x": 0
+    },
+    "pck": {
+     "top": 177.5,
+     "bottom": 197.5,
+     "left": 283,
+     "right": 303,
+     "width": 20,
+     "height": 20,
+     "cx": 293,
+     "cy": 187.5
+    },
+    "tag": {
+     "top": 175.7,
+     "bottom": 199.3,
+     "left": 111,
+     "right": 247.2,
+     "width": 136.2,
+     "height": 23.7,
+     "cx": 179.1,
+     "cy": 187.5
+    },
+    "gap": 35.8
+   }
+  },
+  "B-wealth-loggedout-360 990 카드 노란 배지 「카카오 로그인 첫 1회 무료」 1줄 · 가격↔배지 12.9px(붙지 않음 4~16 · 기대 ~7) · 세로중심차 0.0px · 패딩 11px/11px · 좌우 11.0/11.0 · 넘침 0 · 글자 13px 70px": {
+   "pass": true,
+   "detail": {
+    "tag": {
+     "text": "카카오 로그인 첫 1회 무료",
+     "rect": {
+      "top": 174.3,
+      "bottom": 200.2,
+      "left": 112,
+      "right": 284,
+      "width": 172,
+      "height": 25.9,
+      "cx": 198,
+      "cy": 187.2
+     },
+     "textRect": {
+      "left": 123,
+      "right": 273,
+      "width": 150,
+      "height": 13
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 150,
+     "lines": 1,
+     "clientW": 172,
+     "scrollW": 172,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "height": 25.9,
+     "whiteSpace": "normal"
+    },
+    "gapPriceTag": 12.9,
+    "centerDy": 0,
+    "tagInsideCardRight": 51,
+    "lines": 1,
+    "scrollW": 172,
+    "clientW": 172
+   }
+  },
+  "B-wealth-loggedout-360 그림 깨짐 0 · 가로 넘침 0 · kf-990 켜짐 · 실글꼴 loaded ['Gothic A1']": {
+   "pass": true,
+   "detail": {
+    "broken": [],
+    "hOverflow": 0,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic700": true
+    }
+   }
+  },
+  "B-wealth-loggedout-360 배지↔동그라미(.pck) 간격 14.0px · 겹침 y=20 x=0 (겹침 0 · 간격 >= 4px)": {
+   "pass": true,
+   "detail": {
+    "tagOverPck": {
+     "y": 20,
+     "x": 0
+    },
+    "pck": {
+     "top": 177.2,
+     "bottom": 197.2,
+     "left": 298,
+     "right": 318,
+     "width": 20,
+     "height": 20,
+     "cx": 308,
+     "cy": 187.2
+    },
+    "tag": {
+     "top": 174.3,
+     "bottom": 200.2,
+     "left": 112,
+     "right": 284,
+     "width": 172,
+     "height": 25.9,
+     "cx": 198,
+     "cy": 187.2
+    },
+    "gap": 14
+   }
+  },
+  "C-320 결제칸 3칸 행 노출: [990원 / 로그인 1회 무료] · [9,900원 / 고민 1개] · [19,800원 / 고민 3개] · 버튼 「카카오 로그인하고 무료로 받기」 · 카드 좌우 뷰포트 안=True · 행 넘침 292/292": {
+   "pass": true,
+   "detail": {
+    "cards": [
+     {
+      "strong": "990원",
+      "span": "로그인 1회 무료",
+      "pressed": "true",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 14,
+       "right": 106,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     },
+     {
+      "strong": "9,900원",
+      "span": "고민 1개",
+      "pressed": "false",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 114,
+       "right": 206,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     },
+     {
+      "strong": "19,800원",
+      "span": "고민 3개",
+      "pressed": "false",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 214,
+       "right": 306,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     }
+    ],
+    "rowRect": {
+     "top": 516.2,
+     "bottom": 570.2,
+     "left": 14,
+     "right": 306,
+     "height": 54,
+     "width": 292
+    },
+    "rowScrollW": 292,
+    "rowClientW": 292
+   }
+  },
+  "C-320 결제칸 버튼 잘림 0·hit OK (goHit=pdk-go · go scrollW 290 / clientW 290 · dock bottom 664 / vh 664)": {
+   "pass": true,
+   "detail": {
+    "goHit": {
+     "hit": "pdk-go",
+     "ok": true
+    },
+    "goRect": {
+     "top": 604,
+     "bottom": 652,
+     "left": 14,
+     "right": 306,
+     "height": 48,
+     "width": 292
+    },
+    "rect": {
+     "top": 499.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 320,
+     "height": 164.8,
+     "width": 320
+    },
+    "vh": 664
+   }
+  },
+  "C-390/320/345/360 페이지 오류 0 (console errors 0)": {
+   "pass": true,
+   "detail": {
+    "pageerror": [],
+    "console": []
+   }
+  },
+  "P-320 주제 쪽 스크롤 시 팝업 노출 (로드 직후엔 미노출=True · 실글꼴 loaded)": {
+   "pass": true,
+   "detail": {
+    "topic": {
+     "found": true,
+     "top": 61.3,
+     "bottom": 506.5,
+     "height": 445.2,
+     "vh": 664,
+     "scrollY": 732,
+     "visRatio": 1
+    },
+    "atTop": {
+     "exists": false,
+     "visible": false
+    }
+   }
+  },
+  "P-320 팝업 문구·버튼 (h2 「카카오 로그인하면 첫 1회 무료예요」 · 버튼 「카카오 로그인하고 무료로 받기」 · 아이콘 #pj-ic-kakao · 닫기 h=44 · 로그인없이 h=44)": {
+   "pass": true,
+   "detail": {
+    "h2": "카카오 로그인하면 첫 1회 무료예요",
+    "p": "990원 맛보기를 무료로 드려요. 로그인한 뒤 주제를 고르면 돼요. 카드는 등록하지 않아요.",
+    "go": {
+     "text": "카카오 로그인하고 무료로 받기",
+     "rect": {
+      "top": 369.5,
+      "bottom": 421.5,
+      "left": 35,
+      "right": 285,
+      "width": 250,
+      "height": 52
+     },
+     "hit": {
+      "hit": "pkgo",
+      "ok": true
+     },
+     "h": 52,
+     "font": "14.5px",
+     "icon": "#pj-ic-kakao",
+     "iconSvg": true
+    },
+    "no": {
+     "text": "로그인 없이 그냥 볼게요",
+     "rect": {
+      "top": 427.5,
+      "bottom": 471.5,
+      "left": 67.5,
+      "right": 252.5,
+      "width": 185,
+      "height": 44
+     },
+     "hit": {
+      "hit": "pkno",
+      "ok": true
+     },
+     "h": 44
+    },
+    "x": {
+     "aria": "닫기",
+     "rect": {
+      "top": 180.5,
+      "bottom": 224.5,
+      "left": 249,
+      "right": 293,
+      "width": 44,
+      "height": 44
+     },
+     "hit": {
+      "hit": "pkx",
+      "ok": true
+     },
+     "h": 44
+    }
+   }
+  },
+  "P-320 팝업 잘림·넘침 0 (card={'top': 173.5, 'bottom': 490.5, 'left': 20, 'right': 300, 'width': 280, 'height': 317} · h2 0 · p 0 · go 0 · no 0 · hOverflow 0)": {
+   "pass": true,
+   "detail": {
+    "clip": {
+     "h2": {
+      "scrollW": 250,
+      "clientW": 250,
+      "over": 0
+     },
+     "p": {
+      "scrollW": 250,
+      "clientW": 250,
+      "over": 0
+     },
+     "go": {
+      "scrollW": 250,
+      "clientW": 250,
+      "over": 0
+     },
+     "no": {
+      "scrollW": 185,
+      "clientW": 185,
+      "over": 0
+     },
+     "card": {
+      "scrollW": 278,
+      "clientW": 278,
+      "over": 0
+     }
+    },
+    "cardRect": {
+     "top": 173.5,
+     "bottom": 490.5,
+     "left": 20,
+     "right": 300,
+     "width": 280,
+     "height": 317
+    }
+   }
+  },
+  "P-320 팝업 버튼 hit OK (go={'hit': 'pkgo', 'ok': True} · no={'hit': 'pkno', 'ok': True} · x={'hit': 'pkx', 'ok': True})": {
+   "pass": true,
+   "detail": {
+    "goHit": {
+     "hit": "pkgo",
+     "ok": true
+    },
+    "noHit": {
+     "hit": "pkno",
+     "ok": true
+    },
+    "xHit": {
+     "hit": "pkx",
+     "ok": true
+    }
+   }
+  },
+  "P-320 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  }
+ },
+ "facts": {
+  "hero_320x664": {
+   "vw": 320,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 476.1,
+     "bottom": 526.1,
+     "left": 20,
+     "right": 300,
+     "width": 280,
+     "height": 50,
+     "cx": 160,
+     "cy": 501.1
+    },
+    "inView": true,
+    "hit": {
+     "cx": 160,
+     "cy": 501.1,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "280px",
+    "maxWidth": "100%",
+    "fontSize": "12.3px",
+    "letterSpacing": "-0.4305px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 280,
+    "clientW": 280,
+    "whiteSpace": "nowrap",
+    "spanClientW": 216,
+    "spanScrollW": 216,
+    "icon1": {
+     "rect": {
+      "top": 493.1,
+      "bottom": 509.1,
+      "left": 29,
+      "right": 45,
+      "width": 16,
+      "height": 16,
+      "cx": 37,
+      "cy": 501.1
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "16px",
+     "h": "16px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 493.6,
+      "bottom": 508.6,
+      "left": 276,
+      "right": 291,
+      "width": 15,
+      "height": 15,
+      "cx": 283.5,
+      "cy": 501.1
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 493.4,
+     "bottom": 508.8,
+     "left": 50,
+     "right": 266,
+     "width": 216,
+     "height": 15.4,
+     "cx": 158,
+     "cy": 501.1
+    },
+    "textRect": {
+     "left": 51.7,
+     "right": 264.3,
+     "width": 212.7,
+     "cy": 500.4,
+     "cx": 158,
+     "height": 12
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.7,
+    "textCxDy": -2,
+    "spanCxDy": -2,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 6.7,
+    "gapTextToIcon2": 11.7,
+    "insetL": 9,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 540.1,
+     "bottom": 588.1,
+     "left": 20,
+     "right": 185,
+     "width": 165,
+     "height": 48,
+     "cx": 102.5,
+     "cy": 564.1
+    },
+    "inView": true,
+    "hit": {
+     "cx": 102.5,
+     "cy": 564.1,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 165
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 320,
+     "width": 320,
+     "height": 67.4,
+     "cx": 160,
+     "cy": 630.3
+    },
+    "left": "160px",
+    "width": 320
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 280
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 165
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 588.1,
+    "left": 20,
+    "right": 300,
+    "width": 280,
+    "height": 386.1,
+    "cx": 160,
+    "cy": 395.1
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 300,
+    "width": 280,
+    "height": 39.2,
+    "cx": 160,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_345x664": {
+   "vw": 345,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 458.9,
+     "bottom": 508.9,
+     "left": 20,
+     "right": 325,
+     "width": 305,
+     "height": 50,
+     "cx": 172.5,
+     "cy": 483.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 172.5,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "305px",
+    "maxWidth": "100%",
+    "fontSize": "12.3px",
+    "letterSpacing": "-0.4305px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 305,
+    "clientW": 305,
+    "whiteSpace": "nowrap",
+    "spanClientW": 241,
+    "spanScrollW": 241,
+    "icon1": {
+     "rect": {
+      "top": 475.9,
+      "bottom": 491.9,
+      "left": 29,
+      "right": 45,
+      "width": 16,
+      "height": 16,
+      "cx": 37,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "16px",
+     "h": "16px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 301,
+      "right": 316,
+      "width": 15,
+      "height": 15,
+      "cx": 308.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 476.2,
+     "bottom": 491.5,
+     "left": 50,
+     "right": 291,
+     "width": 241,
+     "height": 15.4,
+     "cx": 170.5,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 64.2,
+     "right": 276.8,
+     "width": 212.7,
+     "cy": 483.2,
+     "cx": 170.5,
+     "height": 12
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.7,
+    "textCxDy": -2,
+    "spanCxDy": -2,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 19.2,
+    "gapTextToIcon2": 24.2,
+    "insetL": 9,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 20,
+     "right": 185,
+     "width": 165,
+     "height": 48,
+     "cx": 102.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 102.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 165
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 345,
+     "width": 345,
+     "height": 67.4,
+     "cx": 172.5,
+     "cy": 630.3
+    },
+    "left": "172.5px",
+    "width": 345
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 305
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 165
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 570.9,
+    "left": 20,
+    "right": 325,
+    "width": 305,
+    "height": 368.9,
+    "cx": 172.5,
+    "cy": 386.4
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 325,
+    "width": 305,
+    "height": 39.2,
+    "cx": 172.5,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_360x664": {
+   "vw": 360,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 458.9,
+     "bottom": 508.9,
+     "left": 20,
+     "right": 340,
+     "width": 320,
+     "height": 50,
+     "cx": 180,
+     "cy": 483.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "320px",
+    "maxWidth": "100%",
+    "fontSize": "14px",
+    "letterSpacing": "-0.28px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 320,
+    "clientW": 320,
+    "whiteSpace": "nowrap",
+    "spanClientW": 250,
+    "spanScrollW": 250,
+    "icon1": {
+     "rect": {
+      "top": 473.9,
+      "bottom": 493.9,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 316,
+      "right": 331,
+      "width": 15,
+      "height": 15,
+      "cx": 323.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 475.1,
+     "bottom": 492.6,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.5,
+     "cx": 181,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 56,
+     "right": 306.3,
+     "width": 250.3,
+     "cy": 483.1,
+     "cx": 181.1,
+     "height": 14
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.8,
+    "textCxDy": 1.1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0.1,
+    "textOverflowSpan": 0.3,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 5,
+    "gapTextToIcon2": 9.7,
+    "insetL": 11,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 360,
+     "width": 360,
+     "height": 67.4,
+     "cx": 180,
+     "cy": 630.3
+    },
+    "left": "180px",
+    "width": 360
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 320
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 570.9,
+    "left": 20,
+    "right": 340,
+    "width": 320,
+    "height": 368.9,
+    "cx": 180,
+    "cy": 386.4
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 340,
+    "width": 320,
+    "height": 39.2,
+    "cx": 180,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_ref_375x664": {
+   "vw": 375,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 355,
+     "width": 335,
+     "height": 50,
+     "cx": 187.5,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 187.5,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "335px",
+    "maxWidth": "100%",
+    "fontSize": "14px",
+    "letterSpacing": "-0.28px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 335,
+    "clientW": 335,
+    "whiteSpace": "nowrap",
+    "spanClientW": 265,
+    "spanScrollW": 265,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 331,
+      "right": 346,
+      "width": 15,
+      "height": 15,
+      "cx": 338.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.9,
+     "bottom": 475.4,
+     "left": 56,
+     "right": 321,
+     "width": 265,
+     "height": 17.5,
+     "cx": 188.5,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 63.3,
+     "right": 313.6,
+     "width": 250.3,
+     "cy": 465.9,
+     "cx": 188.5,
+     "height": 14
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.7,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 12.3,
+    "gapTextToIcon2": 17.4,
+    "insetL": 11,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 375,
+     "width": 375,
+     "height": 67.4,
+     "cx": 187.5,
+     "cy": 630.3
+    },
+    "left": "187.5px",
+    "width": 375
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 335
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 355,
+    "width": 335,
+    "height": 351.6,
+    "cx": 187.5,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 355,
+    "width": 335,
+    "height": 39.2,
+    "cx": 187.5,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": []
+  },
+  "hero_ref_390x664": {
+   "vw": 390,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 50,
+     "cx": 195,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 195,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "350px",
+    "maxWidth": "100%",
+    "fontSize": "15px",
+    "letterSpacing": "-0.3px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 350,
+    "clientW": 350,
+    "whiteSpace": "nowrap",
+    "spanClientW": 270,
+    "spanScrollW": 274,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 341,
+      "right": 356,
+      "width": 15,
+      "height": 15,
+      "cx": 348.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.3,
+     "bottom": 476,
+     "left": 61,
+     "right": 331,
+     "width": 270,
+     "height": 18.8,
+     "cx": 196,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 61,
+     "right": 334.8,
+     "width": 273.8,
+     "cy": 465.8,
+     "cx": 197.9,
+     "height": 15
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.8,
+    "textCxDy": 2.9,
+    "spanCxDy": 1,
+    "textInnerCxDy": 1.9,
+    "textOverflowSpan": 3.8,
+    "spanOverflow": 4,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 5,
+    "gapTextToIcon2": 6.2,
+    "insetL": 16,
+    "insetR": 14
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 67.4,
+     "cx": 195,
+     "cy": 630.3
+    },
+    "left": "195px",
+    "width": 390
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 350
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 370,
+    "width": 350,
+    "height": 351.6,
+    "cx": 195,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 370,
+    "width": 350,
+    "height": 39.2,
+    "cx": 195,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": []
+  },
+  "hero_ref_412x664": {
+   "vw": 412,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 392,
+     "width": 372,
+     "height": 50,
+     "cx": 206,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 206,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "372px",
+    "maxWidth": "100%",
+    "fontSize": "15px",
+    "letterSpacing": "-0.3px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 372,
+    "clientW": 372,
+    "whiteSpace": "nowrap",
+    "spanClientW": 292,
+    "spanScrollW": 292,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 363,
+      "right": 378,
+      "width": 15,
+      "height": 15,
+      "cx": 370.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.3,
+     "bottom": 476,
+     "left": 61,
+     "right": 353,
+     "width": 292,
+     "height": 18.8,
+     "cx": 207,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 70.1,
+     "right": 343.9,
+     "width": 273.8,
+     "cy": 465.8,
+     "cx": 207,
+     "height": 15
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.8,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 14.1,
+    "gapTextToIcon2": 19.1,
+    "insetL": 16,
+    "insetR": 14
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 412,
+     "width": 412,
+     "height": 67.4,
+     "cx": 206,
+     "cy": 630.3
+    },
+    "left": "206px",
+    "width": 412
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 372
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 392,
+    "width": 372,
+    "height": 351.6,
+    "cx": 206,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 392,
+    "width": 372,
+    "height": 39.2,
+    "cx": 206,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": []
+  },
+  "hero_ref_430x664": {
+   "vw": 430,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 410,
+     "width": 390,
+     "height": 50,
+     "cx": 215,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 215,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "390px",
+    "maxWidth": "100%",
+    "fontSize": "15px",
+    "letterSpacing": "-0.3px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 390,
+    "clientW": 390,
+    "whiteSpace": "nowrap",
+    "spanClientW": 310,
+    "spanScrollW": 310,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 381,
+      "right": 396,
+      "width": 15,
+      "height": 15,
+      "cx": 388.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.3,
+     "bottom": 476,
+     "left": 61,
+     "right": 371,
+     "width": 310,
+     "height": 18.8,
+     "cx": 216,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 79.1,
+     "right": 352.9,
+     "width": 273.8,
+     "cy": 465.8,
+     "cx": 216,
+     "height": 15
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.8,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 23.1,
+    "gapTextToIcon2": 28.1,
+    "insetL": 16,
+    "insetR": 14
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 430,
+     "width": 430,
+     "height": 67.4,
+     "cx": 215,
+     "cy": 630.3
+    },
+    "left": "215px",
+    "width": 430
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 390
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 410,
+    "width": 390,
+    "height": 351.6,
+    "cx": 215,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 410,
+    "width": 390,
+    "height": 39.2,
+    "cx": 215,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": []
+  },
+  "today_320x664": {
+   "vw": 320,
+   "vh": 664,
+   "scrollY": 0,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   },
+   "td": {
+    "exists": true,
+    "vis": true,
+    "rect": {
+     "top": 540.1,
+     "bottom": 588.1,
+     "left": 191,
+     "right": 281,
+     "width": 90,
+     "height": 48,
+     "cx": 236,
+     "cy": 564.1
+    },
+    "inView": true,
+    "text": "오늘의 운세",
+    "hit": {
+     "cx": 236,
+     "cy": 564.1,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "h": 48,
+    "font": "13px",
+    "padding": "0px 10px",
+    "marginLeft": "6px",
+    "whiteSpace": "nowrap",
+    "textW": 68,
+    "lines": 1
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 540.1,
+     "bottom": 588.1,
+     "left": 20,
+     "right": 185,
+     "width": 165,
+     "height": 48,
+     "cx": 102.5,
+     "cy": 564.1
+    },
+    "inView": true,
+    "text": "무료로 내 사주 펼치기",
+    "hit": {
+     "cx": 102.5,
+     "cy": 564.1,
+     "hit": "heroGo2",
+     "ok": true
+    }
+   },
+   "badge": {
+    "vis": true,
+    "rect": {
+     "top": 476.1,
+     "bottom": 526.1,
+     "left": 20,
+     "right": 300,
+     "width": 280,
+     "height": 50,
+     "cx": 160,
+     "cy": 501.1
+    },
+    "inView": true,
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "hit": {
+     "cx": 160,
+     "cy": 501.1,
+     "hit": "B",
+     "ok": true
+    }
+   },
+   "tdOverTab": {
+    "y": 0,
+    "x": 90
+   },
+   "tdOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "tdOverRed": {
+    "y": 48,
+    "x": 0
+   },
+   "tdOverBadge": {
+    "y": 0,
+    "x": 90
+   },
+   "redOverTab": {
+    "y": 0,
+    "x": 165
+   },
+   "redOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "badgeOverTab": {
+    "y": 0,
+    "x": 280
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 320,
+     "width": 320,
+     "height": 67.4,
+     "cx": 160,
+     "cy": 630.3
+    },
+    "left": "160px"
+   },
+   "dock": {
+    "vis": false,
+    "rect": {
+     "top": 672.6,
+     "bottom": 758.6,
+     "left": 0,
+     "right": 320,
+     "width": 320,
+     "height": 86,
+     "cx": 160,
+     "cy": 715.6
+    }
+   },
+   "hOverflow": 0,
+   "broken": []
+  },
+  "today_345x664": {
+   "vw": 345,
+   "vh": 664,
+   "scrollY": 0,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   },
+   "td": {
+    "exists": true,
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 191,
+     "right": 281,
+     "width": 90,
+     "height": 48,
+     "cx": 236,
+     "cy": 546.9
+    },
+    "inView": true,
+    "text": "오늘의 운세",
+    "hit": {
+     "cx": 236,
+     "cy": 546.9,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "h": 48,
+    "font": "13px",
+    "padding": "0px 10px",
+    "marginLeft": "6px",
+    "whiteSpace": "nowrap",
+    "textW": 68,
+    "lines": 1
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 20,
+     "right": 185,
+     "width": 165,
+     "height": 48,
+     "cx": 102.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "text": "무료로 내 사주 펼치기",
+    "hit": {
+     "cx": 102.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    }
+   },
+   "badge": {
+    "vis": true,
+    "rect": {
+     "top": 458.9,
+     "bottom": 508.9,
+     "left": 20,
+     "right": 325,
+     "width": 305,
+     "height": 50,
+     "cx": 172.5,
+     "cy": 483.9
+    },
+    "inView": true,
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "hit": {
+     "cx": 172.5,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    }
+   },
+   "tdOverTab": {
+    "y": 0,
+    "x": 90
+   },
+   "tdOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "tdOverRed": {
+    "y": 48,
+    "x": 0
+   },
+   "tdOverBadge": {
+    "y": 0,
+    "x": 90
+   },
+   "redOverTab": {
+    "y": 0,
+    "x": 165
+   },
+   "redOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "badgeOverTab": {
+    "y": 0,
+    "x": 305
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 345,
+     "width": 345,
+     "height": 67.4,
+     "cx": 172.5,
+     "cy": 630.3
+    },
+    "left": "172.5px"
+   },
+   "dock": {
+    "vis": false,
+    "rect": {
+     "top": 672.6,
+     "bottom": 758.6,
+     "left": 0,
+     "right": 345,
+     "width": 345,
+     "height": 86,
+     "cx": 172.5,
+     "cy": 715.6
+    }
+   },
+   "hOverflow": 0,
+   "broken": []
+  },
+  "today_360x664": {
+   "vw": 360,
+   "vh": 664,
+   "scrollY": 0,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   },
+   "td": {
+    "exists": true,
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 220,
+     "right": 317,
+     "width": 97,
+     "height": 48,
+     "cx": 268.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "text": "오늘의 운세",
+    "hit": {
+     "cx": 268.5,
+     "cy": 546.9,
+     "hit": "pjTd",
+     "ok": true
+    },
+    "h": 48,
+    "font": "14px",
+    "padding": "0px 11px",
+    "marginLeft": "7px",
+    "whiteSpace": "nowrap",
+    "textW": 73,
+    "lines": 1
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "text": "무료로 내 사주 펼치기",
+    "hit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    }
+   },
+   "badge": {
+    "vis": true,
+    "rect": {
+     "top": 458.9,
+     "bottom": 508.9,
+     "left": 20,
+     "right": 340,
+     "width": 320,
+     "height": 50,
+     "cx": 180,
+     "cy": 483.9
+    },
+    "inView": true,
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "hit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    }
+   },
+   "tdOverTab": {
+    "y": 0,
+    "x": 97
+   },
+   "tdOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "tdOverRed": {
+    "y": 48,
+    "x": 0
+   },
+   "tdOverBadge": {
+    "y": 0,
+    "x": 97
+   },
+   "redOverTab": {
+    "y": 0,
+    "x": 193
+   },
+   "redOverDock": {
+    "y": 0,
+    "x": 0
+   },
+   "badgeOverTab": {
+    "y": 0,
+    "x": 320
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 360,
+     "width": 360,
+     "height": 67.4,
+     "cx": 180,
+     "cy": 630.3
+    },
+    "left": "180px"
+   },
+   "dock": {
+    "vis": false,
+    "rect": {
+     "top": 672.6,
+     "bottom": 758.6,
+     "left": 0,
+     "right": 360,
+     "width": 360,
+     "height": 86,
+     "cx": 180,
+     "cy": 715.6
+    }
+   },
+   "hOverflow": 0,
+   "broken": []
+  },
+  "card_320": {
+   "vw": 320,
+   "vh": 664,
+   "scrollY": 12833,
+   "bodyCls": "has-tabbar kf-open kf-990",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic700": true
+   },
+   "strongText": "990원",
+   "strong": {
+    "top": 173.8,
+    "bottom": 201.3,
+    "left": 42,
+    "right": 248,
+    "width": 206,
+    "height": 27.5,
+    "cx": 145,
+    "cy": 187.6
+   },
+   "strongTextR": {
+    "left": 42,
+    "right": 99.1,
+    "width": 57.1,
+    "cy": 186.8
+   },
+   "tag": {
+    "text": "카카오 로그인 첫 1회 무료",
+    "rect": {
+     "top": 175.8,
+     "bottom": 199.4,
+     "left": 111,
+     "right": 247.2,
+     "width": 136.2,
+     "height": 23.7,
+     "cx": 179.1,
+     "cy": 187.6
+    },
+    "textRect": {
+     "left": 118,
+     "right": 240.2,
+     "width": 122.2,
+     "height": 11
+    },
+    "gapL": 7,
+    "gapR": 7,
+    "padL": "7px",
+    "padR": "7px",
+    "textW": 122.2,
+    "lines": 1,
+    "clientW": 136,
+    "scrollW": 136,
+    "display": "block",
+    "justifySelf": "start",
+    "alignSelf": "center",
+    "gridRow": "1",
+    "gridColumn": "1",
+    "marginLeft": "69px",
+    "font": "11.3px",
+    "lineHeight": "14.69px",
+    "height": 23.7,
+    "whiteSpace": "normal"
+   },
+   "gapPriceTag": 11.9,
+   "tagInsideCardRight": 47.8,
+   "pck": {
+    "top": 177.6,
+    "bottom": 197.6,
+    "left": 258,
+    "right": 278,
+    "width": 20,
+    "height": 20,
+    "cx": 268,
+    "cy": 187.6
+   },
+   "tagOverPck": {
+    "y": 20,
+    "x": 0
+   },
+   "pckVsTagGap": 10.8,
+   "tagOverflowCard": 0,
+   "centerDy": 0,
+   "topDy": 2,
+   "bottomDy": -1.9,
+   "cardRect": {
+    "top": 156.8,
+    "bottom": 411.1,
+    "left": 25,
+    "right": 295,
+    "width": 270,
+    "height": 254.2,
+    "cx": 160,
+    "cy": 284
+   },
+   "buy": {
+    "text": "카카오 로그인하고 무료로 받기",
+    "rect": {
+     "top": 1493.4,
+     "bottom": 1545.4,
+     "left": 25,
+     "right": 295,
+     "width": 270,
+     "height": 52,
+     "cx": 160,
+     "cy": 1519.4
+    },
+    "inView": false,
+    "font": "14.5px",
+    "bg": "rgb(254, 229, 0)"
+   },
+   "paid": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1555.4,
+     "bottom": 1599.4,
+     "left": 60.5,
+     "right": 259.5,
+     "width": 199,
+     "height": 44,
+     "cx": 160,
+     "cy": 1577.4
+    },
+    "inView": false,
+    "display": "block",
+    "font": "14px"
+   },
+   "dock": {
+    "on": true,
+    "rect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 320,
+     "width": 320,
+     "height": 100.8,
+     "cx": 160,
+     "cy": 613.6
+    },
+    "pdkCards": [
+     {
+      "strong": "990원",
+      "span": "로그인 1회 무료",
+      "pressed": "true"
+     },
+     {
+      "strong": "9,900원",
+      "span": "고민 1개",
+      "pressed": "false"
+     },
+     {
+      "strong": "19,800원",
+      "span": "고민 3개",
+      "pressed": "false"
+     }
+    ],
+    "go": "카카오 로그인하고 무료로 받기",
+    "goRect": {
+     "top": 604,
+     "bottom": 652,
+     "left": 14,
+     "right": 306,
+     "width": 292,
+     "height": 48,
+     "cx": 160,
+     "cy": 628
+    }
+   },
+   "kfree": {
+    "b": "카카오 로그인 첫 1회 무료",
+    "p": "990원 맛보기를 한 번 무료로 볼 수 있어요.",
+    "btn": "카카오 로그인하고 무료로 보기",
+    "small": "카드 정보는 받지 않아요. 한 사람에 한 번이에요.",
+    "rect": {
+     "top": -2458,
+     "bottom": -2171.8,
+     "left": 25,
+     "right": 295,
+     "width": 270,
+     "height": 286.2,
+     "cx": 160,
+     "cy": -2314.9
+    },
+    "display": "block"
+   },
+   "hOverflow": 0,
+   "imgCount": 37,
+   "pendingLazy": 6,
+   "brokenImgs": [],
+   "kfOpen": true,
+   "kfNo": false
+  },
+  "card_345": {
+   "vw": 345,
+   "vh": 664,
+   "scrollY": 13551,
+   "bodyCls": "has-tabbar kf-open kf-990",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic700": true
+   },
+   "strongText": "990원",
+   "strong": {
+    "top": 173.8,
+    "bottom": 201.3,
+    "left": 42,
+    "right": 273,
+    "width": 231,
+    "height": 27.5,
+    "cx": 157.5,
+    "cy": 187.5
+   },
+   "strongTextR": {
+    "left": 42,
+    "right": 99.1,
+    "width": 57.1,
+    "cy": 186.8
+   },
+   "tag": {
+    "text": "카카오 로그인 첫 1회 무료",
+    "rect": {
+     "top": 175.7,
+     "bottom": 199.3,
+     "left": 111,
+     "right": 247.2,
+     "width": 136.2,
+     "height": 23.7,
+     "cx": 179.1,
+     "cy": 187.5
+    },
+    "textRect": {
+     "left": 118,
+     "right": 240.2,
+     "width": 122.2,
+     "height": 11
+    },
+    "gapL": 7,
+    "gapR": 7,
+    "padL": "7px",
+    "padR": "7px",
+    "textW": 122.2,
+    "lines": 1,
+    "clientW": 136,
+    "scrollW": 136,
+    "display": "block",
+    "justifySelf": "start",
+    "alignSelf": "center",
+    "gridRow": "1",
+    "gridColumn": "1",
+    "marginLeft": "69px",
+    "font": "11.3px",
+    "lineHeight": "14.69px",
+    "height": 23.7,
+    "whiteSpace": "normal"
+   },
+   "gapPriceTag": 11.9,
+   "tagInsideCardRight": 72.8,
+   "pck": {
+    "top": 177.5,
+    "bottom": 197.5,
+    "left": 283,
+    "right": 303,
+    "width": 20,
+    "height": 20,
+    "cx": 293,
+    "cy": 187.5
+   },
+   "tagOverPck": {
+    "y": 20,
+    "x": 0
+   },
+   "pckVsTagGap": 35.8,
+   "tagOverflowCard": 0,
+   "centerDy": 0,
+   "topDy": 1.9,
+   "bottomDy": -2,
+   "cardRect": {
+    "top": 156.8,
+    "bottom": 411,
+    "left": 25,
+    "right": 320,
+    "width": 295,
+    "height": 254.2,
+    "cx": 172.5,
+    "cy": 283.9
+   },
+   "buy": {
+    "text": "카카오 로그인하고 무료로 받기",
+    "rect": {
+     "top": 1355.6,
+     "bottom": 1407.6,
+     "left": 25,
+     "right": 320,
+     "width": 295,
+     "height": 52,
+     "cx": 172.5,
+     "cy": 1381.6
+    },
+    "inView": false,
+    "font": "14.5px",
+    "bg": "rgb(254, 229, 0)"
+   },
+   "paid": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1417.6,
+     "bottom": 1461.6,
+     "left": 73,
+     "right": 272,
+     "width": 199,
+     "height": 44,
+     "cx": 172.5,
+     "cy": 1439.6
+    },
+    "inView": false,
+    "display": "block",
+    "font": "14px"
+   },
+   "dock": {
+    "on": true,
+    "rect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 345,
+     "width": 345,
+     "height": 100.8,
+     "cx": 172.5,
+     "cy": 613.6
+    },
+    "pdkCards": [
+     {
+      "strong": "990원",
+      "span": "로그인 1회 무료",
+      "pressed": "true"
+     },
+     {
+      "strong": "9,900원",
+      "span": "고민 1개",
+      "pressed": "false"
+     },
+     {
+      "strong": "19,800원",
+      "span": "고민 3개",
+      "pressed": "false"
+     }
+    ],
+    "go": "카카오 로그인하고 무료로 받기",
+    "goRect": {
+     "top": 604,
+     "bottom": 652,
+     "left": 14,
+     "right": 331,
+     "width": 317,
+     "height": 48,
+     "cx": 172.5,
+     "cy": 628
+    }
+   },
+   "kfree": {
+    "b": "카카오 로그인 첫 1회 무료",
+    "p": "990원 맛보기를 한 번 무료로 볼 수 있어요.",
+    "btn": "카카오 로그인하고 무료로 보기",
+    "small": "카드 정보는 받지 않아요. 한 사람에 한 번이에요.",
+    "rect": {
+     "top": -2426.3,
+     "bottom": -2183.5,
+     "left": 25,
+     "right": 320,
+     "width": 295,
+     "height": 242.8,
+     "cx": 172.5,
+     "cy": -2304.9
+    },
+    "display": "block"
+   },
+   "hOverflow": 0,
+   "imgCount": 37,
+   "pendingLazy": 6,
+   "brokenImgs": [],
+   "kfOpen": true,
+   "kfNo": false
+  },
+  "card_360": {
+   "vw": 360,
+   "vh": 664,
+   "scrollY": 14093,
+   "bodyCls": "has-tabbar kf-open kf-990",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic700": true
+   },
+   "strongText": "990원",
+   "strong": {
+    "top": 173.5,
+    "bottom": 201,
+    "left": 42,
+    "right": 288,
+    "width": 246,
+    "height": 27.5,
+    "cx": 165,
+    "cy": 187.2
+   },
+   "strongTextR": {
+    "left": 42,
+    "right": 99.1,
+    "width": 57.1,
+    "cy": 186.5
+   },
+   "tag": {
+    "text": "카카오 로그인 첫 1회 무료",
+    "rect": {
+     "top": 174.3,
+     "bottom": 200.2,
+     "left": 112,
+     "right": 284,
+     "width": 172,
+     "height": 25.9,
+     "cx": 198,
+     "cy": 187.2
+    },
+    "textRect": {
+     "left": 123,
+     "right": 273,
+     "width": 150,
+     "height": 13
+    },
+    "gapL": 11,
+    "gapR": 11,
+    "padL": "11px",
+    "padR": "11px",
+    "textW": 150,
+    "lines": 1,
+    "clientW": 172,
+    "scrollW": 172,
+    "display": "block",
+    "justifySelf": "start",
+    "alignSelf": "center",
+    "gridRow": "1",
+    "gridColumn": "1",
+    "marginLeft": "70px",
+    "font": "13px",
+    "lineHeight": "16.9px",
+    "height": 25.9,
+    "whiteSpace": "normal"
+   },
+   "gapPriceTag": 12.9,
+   "tagInsideCardRight": 51,
+   "pck": {
+    "top": 177.2,
+    "bottom": 197.2,
+    "left": 298,
+    "right": 318,
+    "width": 20,
+    "height": 20,
+    "cx": 308,
+    "cy": 187.2
+   },
+   "tagOverPck": {
+    "y": 20,
+    "x": 0
+   },
+   "pckVsTagGap": 14,
+   "tagOverflowCard": 0,
+   "centerDy": 0,
+   "topDy": 0.8,
+   "bottomDy": -0.8,
+   "cardRect": {
+    "top": 156.5,
+    "bottom": 410.7,
+    "left": 25,
+    "right": 335,
+    "width": 310,
+    "height": 254.2,
+    "cx": 180,
+    "cy": 283.6
+   },
+   "buy": {
+    "text": "카카오 로그인하고 무료로 받기",
+    "rect": {
+     "top": 1355.4,
+     "bottom": 1407.4,
+     "left": 25,
+     "right": 335,
+     "width": 310,
+     "height": 52,
+     "cx": 180,
+     "cy": 1381.4
+    },
+    "inView": false,
+    "font": "15.5px",
+    "bg": "rgb(254, 229, 0)"
+   },
+   "paid": {
+    "text": "로그인하지 않고 990원에 사기",
+    "rect": {
+     "top": 1417.4,
+     "bottom": 1461.4,
+     "left": 80.5,
+     "right": 279.5,
+     "width": 199,
+     "height": 44,
+     "cx": 180,
+     "cy": 1439.4
+    },
+    "inView": false,
+    "display": "block",
+    "font": "14px"
+   },
+   "dock": {
+    "on": true,
+    "rect": {
+     "top": 563.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 360,
+     "width": 360,
+     "height": 100.8,
+     "cx": 180,
+     "cy": 613.6
+    },
+    "pdkCards": [
+     {
+      "strong": "990원",
+      "span": "로그인 1회 무료",
+      "pressed": "true"
+     },
+     {
+      "strong": "9,900원",
+      "span": "고민 1개",
+      "pressed": "false"
+     },
+     {
+      "strong": "19,800원",
+      "span": "고민 3개",
+      "pressed": "false"
+     }
+    ],
+    "go": "카카오 로그인하고 무료로 받기",
+    "goRect": {
+     "top": 604,
+     "bottom": 652,
+     "left": 14,
+     "right": 346,
+     "width": 332,
+     "height": 48,
+     "cx": 180,
+     "cy": 628
+    }
+   },
+   "kfree": {
+    "b": "카카오 로그인 첫 1회 무료",
+    "p": "990원 맛보기를 한 번 무료로 볼 수 있어요.",
+    "btn": "카카오 로그인하고 무료로 보기",
+    "small": "카드 정보는 받지 않아요. 한 사람에 한 번이에요.",
+    "rect": {
+     "top": -2469.2,
+     "bottom": -2226.4,
+     "left": 25,
+     "right": 335,
+     "width": 310,
+     "height": 242.8,
+     "cx": 180,
+     "cy": -2347.8
+    },
+    "display": "block"
+   },
+   "hOverflow": 0,
+   "imgCount": 37,
+   "pendingLazy": 6,
+   "brokenImgs": [],
+   "kfOpen": true,
+   "kfNo": false
+  },
+  "card_flow": {
+   "popup_shown": true,
+   "card_390": {
+    "vw": 390,
+    "vh": 664,
+    "scrollY": 15124,
+    "bodyCls": "has-tabbar kf-open kf-990",
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic700": true
+    },
+    "strongText": "990원",
+    "strong": {
+     "top": 173.9,
+     "bottom": 201.4,
+     "left": 42,
+     "right": 318,
+     "width": 276,
+     "height": 27.5,
+     "cx": 180,
+     "cy": 187.6
+    },
+    "strongTextR": {
+     "left": 42,
+     "right": 99.1,
+     "width": 57.1,
+     "cy": 186.9
+    },
+    "tag": {
+     "text": "카카오 로그인 첫 1회 무료",
+     "rect": {
+      "top": 174.7,
+      "bottom": 200.5,
+      "left": 112,
+      "right": 284,
+      "width": 172,
+      "height": 25.9,
+      "cx": 198,
+      "cy": 187.6
+     },
+     "textRect": {
+      "left": 123,
+      "right": 273,
+      "width": 150,
+      "height": 13
+     },
+     "gapL": 11,
+     "gapR": 11,
+     "padL": "11px",
+     "padR": "11px",
+     "textW": 150,
+     "lines": 1,
+     "clientW": 172,
+     "scrollW": 172,
+     "display": "block",
+     "justifySelf": "start",
+     "alignSelf": "center",
+     "gridRow": "1",
+     "gridColumn": "1",
+     "marginLeft": "70px",
+     "font": "13px",
+     "lineHeight": "16.9px",
+     "height": 25.9,
+     "whiteSpace": "normal"
+    },
+    "gapPriceTag": 12.9,
+    "tagInsideCardRight": 81,
+    "pck": {
+     "top": 177.6,
+     "bottom": 197.6,
+     "left": 328,
+     "right": 348,
+     "width": 20,
+     "height": 20,
+     "cx": 338,
+     "cy": 187.6
+    },
+    "tagOverPck": {
+     "y": 20,
+     "x": 0
+    },
+    "pckVsTagGap": 44,
+    "tagOverflowCard": 0,
+    "centerDy": 0,
+    "topDy": 0.8,
+    "bottomDy": -0.9,
+    "cardRect": {
+     "top": 156.9,
+     "bottom": 411.1,
+     "left": 25,
+     "right": 365,
+     "width": 340,
+     "height": 254.2,
+     "cx": 195,
+     "cy": 284
+    },
+    "buy": {
+     "text": "카카오 로그인하고 무료로 받기",
+     "rect": {
+      "top": 1333.3,
+      "bottom": 1385.3,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 52,
+      "cx": 195,
+      "cy": 1359.3
+     },
+     "inView": false,
+     "font": "15.5px",
+     "bg": "rgb(254, 229, 0)"
+    },
+    "paid": {
+     "text": "로그인하지 않고 990원에 사기",
+     "rect": {
+      "top": 1395.3,
+      "bottom": 1439.3,
+      "left": 95.5,
+      "right": 294.5,
+      "width": 199,
+      "height": 44,
+      "cx": 195,
+      "cy": 1417.3
+     },
+     "inView": false,
+     "display": "block",
+     "font": "14px"
+    },
+    "dock": {
+     "on": true,
+     "rect": {
+      "top": 563.2,
+      "bottom": 664,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 100.8,
+      "cx": 195,
+      "cy": 613.6
+     },
+     "pdkCards": [
+      {
+       "strong": "990원",
+       "span": "로그인 1회 무료",
+       "pressed": "true"
+      },
+      {
+       "strong": "9,900원",
+       "span": "고민 1개",
+       "pressed": "false"
+      },
+      {
+       "strong": "19,800원",
+       "span": "고민 3개",
+       "pressed": "false"
+      }
+     ],
+     "go": "카카오 로그인하고 무료로 받기",
+     "goRect": {
+      "top": 604,
+      "bottom": 652,
+      "left": 14,
+      "right": 376,
+      "width": 362,
+      "height": 48,
+      "cx": 195,
+      "cy": 628
+     }
+    },
+    "kfree": {
+     "b": "카카오 로그인 첫 1회 무료",
+     "p": "990원 맛보기를 한 번 무료로 볼 수 있어요.",
+     "btn": "카카오 로그인하고 무료로 보기",
+     "small": "카드 정보는 받지 않아요. 한 사람에 한 번이에요.",
+     "rect": {
+      "top": -2462.4,
+      "bottom": -2219.6,
+      "left": 25,
+      "right": 365,
+      "width": 340,
+      "height": 242.8,
+      "cx": 195,
+      "cy": -2341
+     },
+     "display": "block"
+    },
+    "hOverflow": 0,
+    "imgCount": 37,
+    "pendingLazy": 6,
+    "brokenImgs": [],
+    "kfOpen": true,
+    "kfNo": false
+   },
+   "dock_band_320": {
+    "on": true,
+    "mini": false,
+    "top": 499.2,
+    "scrollY": 12383,
+    "prTop": 606.8,
+    "p9": -7519,
+    "vh": 664
+   },
+   "dock_row_320": {
+    "on": true,
+    "mini": false,
+    "rect": {
+     "top": 499.2,
+     "bottom": 664,
+     "left": 0,
+     "right": 320,
+     "height": 164.8,
+     "width": 320
+    },
+    "rowVis": true,
+    "rowRect": {
+     "top": 516.2,
+     "bottom": 570.2,
+     "left": 14,
+     "right": 306,
+     "height": 54,
+     "width": 292
+    },
+    "rowScrollW": 292,
+    "rowClientW": 292,
+    "cards": [
+     {
+      "strong": "990원",
+      "span": "로그인 1회 무료",
+      "pressed": "true",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 14,
+       "right": 106,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     },
+     {
+      "strong": "9,900원",
+      "span": "고민 1개",
+      "pressed": "false",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 114,
+       "right": 206,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     },
+     {
+      "strong": "19,800원",
+      "span": "고민 3개",
+      "pressed": "false",
+      "rect": {
+       "top": 516.2,
+       "bottom": 570.2,
+       "left": 214,
+       "right": 306,
+       "width": 92,
+       "height": 54
+      },
+      "scrollW": 90,
+      "clientW": 90
+     }
+    ],
+    "go": "카카오 로그인하고 무료로 받기",
+    "goRect": {
+     "top": 604,
+     "bottom": 652,
+     "left": 14,
+     "right": 306,
+     "height": 48,
+     "width": 292
+    },
+    "goHit": {
+     "hit": "pdk-go",
+     "ok": true
+    },
+    "goScrollW": 290,
+    "goClientW": 290,
+    "status": "내 돈의 그릇 맛보기",
+    "vh": 664,
+    "vw": 320,
+    "scrollY": 12383
+   },
+   "pageerror": []
+  },
+  "popup_320": {
+   "exists": true,
+   "visible": true,
+   "cardRect": {
+    "top": 173.5,
+    "bottom": 490.5,
+    "left": 20,
+    "right": 300,
+    "width": 280,
+    "height": 317
+   },
+   "inView": true,
+   "h2": "카카오 로그인하면 첫 1회 무료예요",
+   "p": "990원 맛보기를 무료로 드려요. 로그인한 뒤 주제를 고르면 돼요. 카드는 등록하지 않아요.",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   },
+   "clip": {
+    "h2": {
+     "scrollW": 250,
+     "clientW": 250,
+     "over": 0
+    },
+    "p": {
+     "scrollW": 250,
+     "clientW": 250,
+     "over": 0
+    },
+    "go": {
+     "scrollW": 250,
+     "clientW": 250,
+     "over": 0
+    },
+    "no": {
+     "scrollW": 185,
+     "clientW": 185,
+     "over": 0
+    },
+    "card": {
+     "scrollW": 278,
+     "clientW": 278,
+     "over": 0
+    }
+   },
+   "go": {
+    "text": "카카오 로그인하고 무료로 받기",
+    "rect": {
+     "top": 369.5,
+     "bottom": 421.5,
+     "left": 35,
+     "right": 285,
+     "width": 250,
+     "height": 52
+    },
+    "hit": {
+     "hit": "pkgo",
+     "ok": true
+    },
+    "h": 52,
+    "font": "14.5px",
+    "icon": "#pj-ic-kakao",
+    "iconSvg": true
+   },
+   "no": {
+    "text": "로그인 없이 그냥 볼게요",
+    "rect": {
+     "top": 427.5,
+     "bottom": 471.5,
+     "left": 67.5,
+     "right": 252.5,
+     "width": 185,
+     "height": 44
+    },
+    "hit": {
+     "hit": "pkno",
+     "ok": true
+    },
+    "h": 44
+   },
+   "x": {
+    "aria": "닫기",
+    "rect": {
+     "top": 180.5,
+     "bottom": 224.5,
+     "left": 249,
+     "right": 293,
+     "width": 44,
+     "height": 44
+    },
+    "hit": {
+     "hit": "pkx",
+     "ok": true
+    },
+    "h": 44
+   },
+   "role": "dialog",
+   "modal": "true",
+   "scrollY": 732,
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "topic": {
+    "found": true,
+    "top": 61.3,
+    "bottom": 506.5,
+    "height": 445.2,
+    "vh": 664,
+    "scrollY": 732,
+    "visRatio": 1
+   },
+   "atTop": {
+    "exists": false,
+    "visible": false
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "v11": {
+  "file": "kakao-v11-e2e-2026-12-31/dist/index.html",
+  "bytes": 1166508,
+  "md5": "b9686fbbd9067a051392774712892fe6"
+ },
+ "v12": {
+  "file": "evidence/zipout_v12/index.html",
+  "bytes": 1166629,
+  "md5": "8c5d4fac16b0f4ff1b671098c68ace51"
+ },
+ "delta_bytes": 121,
+ "changed_lines": [
+  8428
+ ],
+ "common_prefix_chars": 861925,
+ "common_suffix_chars": 23890,
+ "changed_section": "line 8428 <style id=\"pjkfcss\"> 안 @media(max-width:345px){...} 만",
+ "changes": [
+  {
+   "what": "≤345px 히어로 노란 단추 #pjHeroKf — font-size 12.6px→12.3px · letter-spacing -.035em 추가 · padding 0 9px · gap 4px(computed 5px? see note) · svg 16px(카카오 아이콘) 추가",
+   "v11": "#app.landing #hero #pjHeroKf{font-size:12.6px!important}",
+   "v12": "#app.landing #hero #pjHeroKf{font-size:12.3px!important;letter-spacing:-.035em!important;padding:0 9px!important;gap:4px}#app.landing #hero #pjHeroKf svg{width:16px;height:16px}"
+  },
+  {
+   "what": "≤345px 990 카드 노란 배지 margin-left 62px→69px (+7px)",
+   "v11": "#prcards .kftag{margin-left:62px;padding:4px 7px 5px;font-size:11.3px;letter-spacing:-.04em}",
+   "v12": "#prcards .kftag{margin-left:69px;padding:4px 7px 5px;font-size:11.3px;letter-spacing:-.04em}"
+  }
+ ],
+ "unchanged_outside_345": true,
+ "note": "345px 초과 너비(360·375·390·412·430·PC) CSS·HTML·JS 변경 0 — 바뀐 줄은 8428 한 줄뿐이며 그 안에서도 @media(max-width:345px) 블록 두 규칙뿐. computed gap 은 v12 CSS gap:4px 이나 실측 5px(아이콘 16px flex gap 계산 — subpixel)."
+}

@@ -1,0 +1,16 @@
+{
+ "v10_md5": "8b1df76a6ff809c3d99f1b5b02d9be49",
+ "v10_bytes": 1165743,
+ "v11_md5": "b9686fbbd9067a051392774712892fe6",
+ "v11_bytes": 1166508,
+ "delta_bytes": 765,
+ "lines_total": 8448,
+ "lines_changed": [
+  8428,
+  8446,
+  8447
+ ],
+ "char_common_prefix": 860709,
+ "char_common_suffix": 667,
+ "summary": "v10→v11: 바뀐 곳 3줄(8428 pjkfcss·8446 pjkfjs·8447 pjherokfcss) 안뿐, 나머지 1,165,7xxB 동일 — ① (≤345px) 히어로 단추 글자 12.6px·패딩 9/11·gap 6, 빨간 버튼 패딩 14·글자 14, 오늘의 운세 단추 패딩 10·글자 13·margin 6, 팝업 카드 좌우 패딩 14, 990 카드 노란 배지 margin-left 62·패딩 4px 7px 5px·글자 11.3px·letter-spacing -.04em(동그라미 겹침 해소), 노란 버튼 글자 14.5px·패딩 8px, ② #kfree p/#kfree small/.nybr span{text-wrap:balance}, ③ 히어로 단추 문구 「카카오 로그인하고 990원 맛보기 1회 무료」(「1회」 추가), ④ #pjKfFoot 문구 「카카오 로그인하면 990원 맛보기도 첫 1회 무료예요.」(카카오 로그인 추가), ⑤ 로그인 취소 복귀(#pick): 로그인 안 됐으면 pj_kfpop_seen_v1=1 저장 후 주제 고르는 자리로 60ms 뒤 스크롤(팝업 재노출 0)"
+}

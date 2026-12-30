@@ -1,0 +1,5 @@
+https://paljagyeol.com/ → HTTP 200 · 1138637B · md5 1347eead4ae320fa5047d97e32eb3cc4 · ct text/html; charset=utf-8
+https://paljagyeol.com/privacy.html → HTTP 200 · 9294B · md5 df0ccbc42b931fd8b3636056cab4dc75 · ct text/html; charset=utf-8
+https://api.paljagyeol.com/api/kakao/free-trial → HTTP 404 · {"error":{"code":"NOT_FOUND","message":"없는 API입니다."}}
+
+checked_at_utc=2026-12-30T17:50:43Z

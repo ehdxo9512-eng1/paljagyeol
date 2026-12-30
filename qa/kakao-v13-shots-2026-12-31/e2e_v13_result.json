@@ -1,0 +1,2430 @@
+{
+ "at_kst": "2026-12-31 04:06:50",
+ "checks": {
+  "H-360x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-360x664 글자 크기 v13 기대값 13.7px (computed 13.7px)": {
+   "pass": true,
+   "detail": {
+    "fontSize": "13.7px",
+    "expected": "13.7px"
+   }
+  },
+  "H-360x664 노란 단추 보임·뷰포트 안·버튼태그 (320.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-360x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 320 / clientW 320 · lines 1 · white-space nowrap · 글자 13.7px · letter-spacing -0.274px · padding 0px 9px 0px 11px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "13.7px",
+    "ls": "-0.274px",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "textRect": {
+     "left": 59.8,
+     "right": 302.2,
+     "width": 242.4,
+     "cy": 483.3,
+     "cx": 181,
+     "height": 14
+    },
+    "span": {
+     "top": 475.3,
+     "bottom": 492.4,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.1,
+     "cx": 181,
+     "cy": 483.9
+    }
+   }
+  },
+  "H-360x664 span 넘침 0 (span scrollW 250 / clientW 250 · 문구 242.4px · 여유 7.6px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 475.3,
+     "bottom": 492.4,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.1,
+     "cx": 181,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 59.8,
+     "right": 302.2,
+     "width": 242.4,
+     "cy": 483.3,
+     "cx": 181,
+     "height": 14
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-360x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx +1.0px · text-in-span +0.0px · 상하 textCy -0.6px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": 1,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.6,
+    "spanCxDy": 1
+   }
+  },
+  "H-360x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 8.8px · 글자→화살표 13.8px · svg 20px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 473.9,
+      "bottom": 493.9,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 316,
+      "right": 331,
+      "width": 15,
+      "height": 15,
+      "cx": 323.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     8.8,
+     13.8
+    ]
+   }
+  },
+  "H-360x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=193 · tab y=0 x=320 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 193
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 320
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-360x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "H-375x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-375x664 글자 크기 v13 기대값 13.7px (computed 13.7px)": {
+   "pass": true,
+   "detail": {
+    "fontSize": "13.7px",
+    "expected": "13.7px"
+   }
+  },
+  "H-375x664 노란 단추 보임·뷰포트 안·버튼태그 (335.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-375x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 335 / clientW 335 · lines 1 · white-space nowrap · 글자 13.7px · letter-spacing -0.274px · padding 0px 9px 0px 11px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "13.7px",
+    "ls": "-0.274px",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "textRect": {
+     "left": 67.3,
+     "right": 309.7,
+     "width": 242.4,
+     "cy": 466.1,
+     "cx": 188.5,
+     "height": 14
+    },
+    "span": {
+     "top": 458.1,
+     "bottom": 475.2,
+     "left": 56,
+     "right": 321,
+     "width": 265,
+     "height": 17.1,
+     "cx": 188.5,
+     "cy": 466.6
+    }
+   }
+  },
+  "H-375x664 span 넘침 0 (span scrollW 265 / clientW 265 · 문구 242.4px · 여유 22.6px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 458.1,
+     "bottom": 475.2,
+     "left": 56,
+     "right": 321,
+     "width": 265,
+     "height": 17.1,
+     "cx": 188.5,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 67.3,
+     "right": 309.7,
+     "width": 242.4,
+     "cy": 466.1,
+     "cx": 188.5,
+     "height": 14
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-375x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx +1.0px · text-in-span +0.0px · 상하 textCy -0.5px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": 1,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.5,
+    "spanCxDy": 1
+   }
+  },
+  "H-375x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 16.3px · 글자→화살표 21.3px · svg 20px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 331,
+      "right": 346,
+      "width": 15,
+      "height": 15,
+      "cx": 338.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     16.3,
+     21.3
+    ]
+   }
+  },
+  "H-375x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=193 · tab y=0 x=335 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 193
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 335
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-375x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 187.5,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "H-390x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-390x664 글자 크기 v13 기대값 14.5px (computed 14.5px)": {
+   "pass": true,
+   "detail": {
+    "fontSize": "14.5px",
+    "expected": "14.5px"
+   }
+  },
+  "H-390x664 노란 단추 보임·뷰포트 안·버튼태그 (350.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-390x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 350 / clientW 350 · lines 1 · white-space nowrap · 글자 14.5px · letter-spacing -0.29px · padding 0px 14px 0px 16px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "14.5px",
+    "ls": "-0.29px",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "textRect": {
+     "left": 66.5,
+     "right": 325.5,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 196,
+     "height": 15
+    },
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 331,
+     "width": 270,
+     "height": 18.1,
+     "cx": 196,
+     "cy": 466.6
+    }
+   }
+  },
+  "H-390x664 span 넘침 0 (span scrollW 270 / clientW 270 · 문구 259.1px · 여유 10.9px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 331,
+     "width": 270,
+     "height": 18.1,
+     "cx": 196,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 66.5,
+     "right": 325.5,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 196,
+     "height": 15
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-390x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx +1.0px · text-in-span +0.0px · 상하 textCy -0.5px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": 1,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.5,
+    "spanCxDy": 1
+   }
+  },
+  "H-390x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 10.5px · 글자→화살표 15.5px · svg 20px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 341,
+      "right": 356,
+      "width": 15,
+      "height": 15,
+      "cx": 348.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     10.5,
+     15.5
+    ]
+   }
+  },
+  "H-390x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=193 · tab y=0 x=350 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 193
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 350
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-390x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 195,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "H-393x664 실글꼴 로드 (document.fonts.status=loaded · Gothic A1 ['Gothic A1'] · 500=True · 700=True · fontFamily=\"Gothic A1\", sans-serif)": {
+   "pass": true,
+   "detail": {
+    "fonts": {
+     "status": "loaded",
+     "gothic": [
+      "Gothic A1"
+     ],
+     "checkGothic500": true,
+     "checkGothic700": true
+    },
+    "computed": "\"Gothic A1\", sans-serif",
+    "loadedTotal": 8
+   }
+  },
+  "H-393x664 글자 크기 v13 기대값 14.5px (computed 14.5px)": {
+   "pass": true,
+   "detail": {
+    "fontSize": "14.5px",
+    "expected": "14.5px"
+   }
+  },
+  "H-393x664 노란 단추 보임·뷰포트 안·버튼태그 (353.0×50.0) · 문구 「카카오 로그인하고 990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "vis": true,
+    "inView": true,
+    "tag": "BUTTON",
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료"
+   }
+  },
+  "H-393x664 1줄 유지·단추 밖 잘림 0 (높이 50.0px · btn scrollW 353 / clientW 353 · lines 1 · white-space nowrap · 글자 14.5px · letter-spacing -0.29px · padding 0px 14px 0px 16px · gap 5px)": {
+   "pass": true,
+   "detail": {
+    "h": 50,
+    "font": "14.5px",
+    "ls": "-0.29px",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "textRect": {
+     "left": 68,
+     "right": 327,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 197.5,
+     "height": 15
+    },
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 334,
+     "width": 273,
+     "height": 18.1,
+     "cx": 197.5,
+     "cy": 466.6
+    }
+   }
+  },
+  "H-393x664 span 넘침 0 (span scrollW 273 / clientW 273 · 문구 259.1px · 여유 13.9px · 넘침 0 px)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 334,
+     "width": 273,
+     "height": 18.1,
+     "cx": 197.5,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 68,
+     "right": 327,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 197.5,
+     "height": 15
+    },
+    "spanOverflow": 0,
+    "textOverflowSpan": 0
+   }
+  },
+  "H-393x664 좌우 중심 밀림 |offset| <= 4px (뮤즈 기준) — textCx +1.0px · text-in-span +0.0px · 상하 textCy -0.5px": {
+   "pass": true,
+   "detail": {
+    "textCxDy": 1,
+    "textInnerCxDy": 0,
+    "textCyDy": -0.5,
+    "spanCxDy": 1
+   }
+  },
+  "H-393x664 카카오·화살표 아이콘 정렬·간격 (iconCy +0.0 · chevCy +0.0 · 카카오→span 5.0px · span→화살표 10.0px · 카카오→글자 12.0px · 글자→화살표 17.0px · svg 20px/15px)": {
+   "pass": true,
+   "detail": {
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 344,
+      "right": 359,
+      "width": 15,
+      "height": 15,
+      "cx": 351.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "gaps": [
+     5,
+     10,
+     12,
+     17
+    ]
+   }
+  },
+  "H-393x664 빨간 버튼·탭바·결제바 겹침 0 (red y=0 x=193 · tab y=0 x=353 · dock y=0) · 빨간버튼↔노란단추 14.0px": {
+   "pass": true,
+   "detail": {
+    "badgeOverRed": {
+     "y": 0,
+     "x": 193
+    },
+    "tabOverBadge": {
+     "y": 0,
+     "x": 353
+    },
+    "dockOverBadge": {
+     "y": 0,
+     "x": 0
+    },
+    "gapBadgeToRed": 14
+   }
+  },
+  "H-393x664 단추 가운데 hit=B · 빨간 버튼 hit=heroGo2 · 가로넘침 0 · 그림깨짐 0 · 오류 0": {
+   "pass": true,
+   "detail": {
+    "hit": {
+     "cx": 196.5,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "redHit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "F-360x664 무료 줄 보임·뷰포트 안·실글꼴 (문구 \"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\" · nbsp 2 · font 12.5px · lines 2 · word-break keep-all · text-wrap balance)": {
+   "pass": true,
+   "detail": {
+    "li": {
+     "top": 387.6,
+     "bottom": 423.9,
+     "left": 20,
+     "right": 340,
+     "width": 320,
+     "height": 36.3
+    },
+    "bText": "무료",
+    "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+    "style": {
+     "font": "12.5px",
+     "lineHeight": "18.125px",
+     "wordBreak": "keep-all",
+     "textWrap": "balance",
+     "whiteSpace": "normal",
+     "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+     "fontWeight": "400",
+     "gap": "7px",
+     "display": "flex"
+    },
+    "fontStatus": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   }
+  },
+  "F-360x664 「일간 풀이」 한 줄 (lines 1 · top [389] · 47px · raw \"일간 풀이\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   }
+  },
+  "F-360x664 「타고난 결」 한 줄 (lines 1 · top [407] · 47px · raw \"타고난 결\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     407
+    ],
+    "lines": 1,
+    "left": 61.5,
+    "right": 108.5,
+    "width": 47
+   }
+  },
+  "F-360x664 줄바꿈은 일반 공백에서만 (경계 1곳 [True] · nbsp 2 · 줄 ['정통 명식표 · 일간 풀이 · ', '타고난 결 · 앞으로의 흐름 맛보기'])": {
+   "pass": true,
+   "detail": {
+    "lines": [
+     "정통 명식표 · 일간 풀이 · ",
+     "타고난 결 · 앞으로의 흐름 맛보기"
+    ],
+    "breaks": [
+     {
+      "after": 16,
+      "before": 17,
+      "chAfter": "\" \"",
+      "chBefore": "\"타\"",
+      "spaceAdjacent": true
+     }
+    ],
+    "nbspCount": 2
+   }
+  },
+  "F-360x664 넘침 0 (span 279/279 · li 320/320 · 가로넘침 0 · 그림깨짐 0 · 오류 0)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 387.6,
+     "bottom": 423.9,
+     "left": 61.5,
+     "right": 340,
+     "width": 278.5,
+     "height": 36.3
+    },
+    "li": {
+     "top": 387.6,
+     "bottom": 423.9,
+     "left": 20,
+     "right": 340,
+     "width": 320,
+     "height": 36.3
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "F-375x664 무료 줄 보임·뷰포트 안·실글꼴 (문구 \"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\" · nbsp 2 · font 12.5px · lines 1 · word-break keep-all · text-wrap balance)": {
+   "pass": true,
+   "detail": {
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 355,
+     "width": 335,
+     "height": 19
+    },
+    "bText": "무료",
+    "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+    "style": {
+     "font": "12.5px",
+     "lineHeight": "18.125px",
+     "wordBreak": "keep-all",
+     "textWrap": "balance",
+     "whiteSpace": "normal",
+     "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+     "fontWeight": "400",
+     "gap": "7px",
+     "display": "flex"
+    },
+    "fontStatus": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   }
+  },
+  "F-375x664 「일간 풀이」 한 줄 (lines 1 · top [389] · 47px · raw \"일간 풀이\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   }
+  },
+  "F-375x664 「타고난 결」 한 줄 (lines 1 · top [389] · 47px · raw \"타고난 결\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   }
+  },
+  "F-375x664 줄바꿈은 일반 공백에서만 (경계 0곳 [] · nbsp 2 · 줄 ['정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기'])": {
+   "pass": true,
+   "detail": {
+    "lines": [
+     "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+    ],
+    "breaks": [],
+    "nbspCount": 2
+   }
+  },
+  "F-375x664 넘침 0 (span 284/284 · li 335/335 · 가로넘침 0 · 그림깨짐 0 · 오류 0)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 387.6,
+     "bottom": 405.8,
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284,
+     "height": 18.1
+    },
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 355,
+     "width": 335,
+     "height": 19
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "F-390x664 무료 줄 보임·뷰포트 안·실글꼴 (문구 \"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\" · nbsp 2 · font 12.5px · lines 1 · word-break keep-all · text-wrap balance)": {
+   "pass": true,
+   "detail": {
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 19
+    },
+    "bText": "무료",
+    "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+    "style": {
+     "font": "12.5px",
+     "lineHeight": "18.125px",
+     "wordBreak": "keep-all",
+     "textWrap": "balance",
+     "whiteSpace": "normal",
+     "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+     "fontWeight": "400",
+     "gap": "7px",
+     "display": "flex"
+    },
+    "fontStatus": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   }
+  },
+  "F-390x664 「일간 풀이」 한 줄 (lines 1 · top [389] · 47px · raw \"일간 풀이\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   }
+  },
+  "F-390x664 「타고난 결」 한 줄 (lines 1 · top [389] · 47px · raw \"타고난 결\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   }
+  },
+  "F-390x664 줄바꿈은 일반 공백에서만 (경계 0곳 [] · nbsp 2 · 줄 ['정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기'])": {
+   "pass": true,
+   "detail": {
+    "lines": [
+     "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+    ],
+    "breaks": [],
+    "nbspCount": 2
+   }
+  },
+  "F-390x664 넘침 0 (span 284/284 · li 350/350 · 가로넘침 0 · 그림깨짐 0 · 오류 0)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 387.6,
+     "bottom": 405.8,
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284,
+     "height": 18.1
+    },
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 19
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  },
+  "F-393x664 무료 줄 보임·뷰포트 안·실글꼴 (문구 \"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\" · nbsp 2 · font 12.5px · lines 1 · word-break keep-all · text-wrap balance)": {
+   "pass": true,
+   "detail": {
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 373,
+     "width": 353,
+     "height": 19
+    },
+    "bText": "무료",
+    "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+    "style": {
+     "font": "12.5px",
+     "lineHeight": "18.125px",
+     "wordBreak": "keep-all",
+     "textWrap": "balance",
+     "whiteSpace": "normal",
+     "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+     "fontWeight": "400",
+     "gap": "7px",
+     "display": "flex"
+    },
+    "fontStatus": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ]
+   }
+  },
+  "F-393x664 「일간 풀이」 한 줄 (lines 1 · top [389] · 47px · raw \"일간 풀이\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   }
+  },
+  "F-393x664 「타고난 결」 한 줄 (lines 1 · top [389] · 47px · raw \"타고난 결\")": {
+   "pass": true,
+   "detail": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   }
+  },
+  "F-393x664 줄바꿈은 일반 공백에서만 (경계 0곳 [] · nbsp 2 · 줄 ['정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기'])": {
+   "pass": true,
+   "detail": {
+    "lines": [
+     "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+    ],
+    "breaks": [],
+    "nbspCount": 2
+   }
+  },
+  "F-393x664 넘침 0 (span 284/284 · li 353/353 · 가로넘침 0 · 그림깨짐 0 · 오류 0)": {
+   "pass": true,
+   "detail": {
+    "span": {
+     "top": 387.6,
+     "bottom": 405.8,
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284,
+     "height": 18.1
+    },
+    "li": {
+     "top": 387.6,
+     "bottom": 406.6,
+     "left": 20,
+     "right": 373,
+     "width": 353,
+     "height": 19
+    },
+    "broken": [],
+    "pageerror": []
+   }
+  }
+ },
+ "facts": {
+  "hero_360x664": {
+   "vw": 360,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 458.9,
+     "bottom": 508.9,
+     "left": 20,
+     "right": 340,
+     "width": 320,
+     "height": 50,
+     "cx": 180,
+     "cy": 483.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 180,
+     "cy": 483.9,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "320px",
+    "maxWidth": "100%",
+    "fontSize": "13.7px",
+    "letterSpacing": "-0.274px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 320,
+    "clientW": 320,
+    "whiteSpace": "nowrap",
+    "spanClientW": 250,
+    "spanScrollW": 250,
+    "icon1": {
+     "rect": {
+      "top": 473.9,
+      "bottom": 493.9,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 476.4,
+      "bottom": 491.4,
+      "left": 316,
+      "right": 331,
+      "width": 15,
+      "height": 15,
+      "cx": 323.5,
+      "cy": 483.9
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 475.3,
+     "bottom": 492.4,
+     "left": 56,
+     "right": 306,
+     "width": 250,
+     "height": 17.1,
+     "cx": 181,
+     "cy": 483.9
+    },
+    "textRect": {
+     "left": 59.8,
+     "right": 302.2,
+     "width": 242.4,
+     "cy": 483.3,
+     "cx": 181,
+     "height": 14
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.6,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 8.8,
+    "gapTextToIcon2": 13.8,
+    "insetL": 11,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 522.9,
+     "bottom": 570.9,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 546.9
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 546.9,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 360,
+     "width": 360,
+     "height": 67.4,
+     "cx": 180,
+     "cy": 630.3
+    },
+    "left": "180px",
+    "width": 360
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 320
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 570.9,
+    "left": 20,
+    "right": 340,
+    "width": 320,
+    "height": 368.9,
+    "cx": 180,
+    "cy": 386.4
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 340,
+    "width": 320,
+    "height": 39.2,
+    "cx": 180,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_375x664": {
+   "vw": 375,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 355,
+     "width": 335,
+     "height": 50,
+     "cx": 187.5,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 187.5,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "335px",
+    "maxWidth": "100%",
+    "fontSize": "13.7px",
+    "letterSpacing": "-0.274px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 9px 0px 11px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 335,
+    "clientW": 335,
+    "whiteSpace": "nowrap",
+    "spanClientW": 265,
+    "spanScrollW": 265,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 31,
+      "right": 51,
+      "width": 20,
+      "height": 20,
+      "cx": 41,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 331,
+      "right": 346,
+      "width": 15,
+      "height": 15,
+      "cx": 338.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 458.1,
+     "bottom": 475.2,
+     "left": 56,
+     "right": 321,
+     "width": 265,
+     "height": 17.1,
+     "cx": 188.5,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 67.3,
+     "right": 309.7,
+     "width": 242.4,
+     "cy": 466.1,
+     "cx": 188.5,
+     "height": 14
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.5,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 16.3,
+    "gapTextToIcon2": 21.3,
+    "insetL": 11,
+    "insetR": 9
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 375,
+     "width": 375,
+     "height": 67.4,
+     "cx": 187.5,
+     "cy": 630.3
+    },
+    "left": "187.5px",
+    "width": 375
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 335
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 355,
+    "width": 335,
+    "height": 351.6,
+    "cx": 187.5,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 355,
+    "width": 335,
+    "height": 39.2,
+    "cx": 187.5,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_390x664": {
+   "vw": 390,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 370,
+     "width": 350,
+     "height": 50,
+     "cx": 195,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 195,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "350px",
+    "maxWidth": "100%",
+    "fontSize": "14.5px",
+    "letterSpacing": "-0.29px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 350,
+    "clientW": 350,
+    "whiteSpace": "nowrap",
+    "spanClientW": 270,
+    "spanScrollW": 270,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 341,
+      "right": 356,
+      "width": 15,
+      "height": 15,
+      "cx": 348.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 331,
+     "width": 270,
+     "height": 18.1,
+     "cx": 196,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 66.5,
+     "right": 325.5,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 196,
+     "height": 15
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.5,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 10.5,
+    "gapTextToIcon2": 15.5,
+    "insetL": 16,
+    "insetR": 14
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 390,
+     "width": 390,
+     "height": 67.4,
+     "cx": 195,
+     "cy": 630.3
+    },
+    "left": "195px",
+    "width": 390
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 350
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 370,
+    "width": 350,
+    "height": 351.6,
+    "cx": 195,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 370,
+    "width": 350,
+    "height": 39.2,
+    "cx": 195,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "hero_393x664": {
+   "vw": 393,
+   "vh": 664,
+   "scrollY": 0,
+   "kfOpen": true,
+   "bodyCls": "has-tabbar kf-open",
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "checkGothic500": true,
+    "checkGothic700": true
+   },
+   "badge": {
+    "vis": true,
+    "exists": true,
+    "tag": "BUTTON",
+    "rect": {
+     "top": 441.6,
+     "bottom": 491.6,
+     "left": 20,
+     "right": 373,
+     "width": 353,
+     "height": 50,
+     "cx": 196.5,
+     "cy": 466.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 196.5,
+     "cy": 466.6,
+     "hit": "B",
+     "ok": true
+    },
+    "text": "카카오 로그인하고 990원 맛보기 1회 무료",
+    "aria": "카카오 로그인하고 990원 맛보기 1회 무료로 받기",
+    "html": "<svg class=\"i1\" aria-hidden=\"true\"><use href=\"#pj-ic-kakao\"></use></svg><span>카카오 로그인하고 <b>990원 맛보기 1회 무료</b></span><svg class=\"i2\" aria-hidden=\"true\"><use href=\"#pj-ic-chev\"></use></svg>",
+    "display": "flex",
+    "minHeight": "50px",
+    "height": "50px",
+    "width": "353px",
+    "maxWidth": "100%",
+    "fontSize": "14.5px",
+    "letterSpacing": "-0.29px",
+    "fontFamily": "\"Gothic A1\", sans-serif",
+    "fontWeight": "500",
+    "padding": "0px 14px 0px 16px",
+    "gap": "5px",
+    "justifyContent": "center",
+    "alignItems": "center",
+    "borderRadius": "14px",
+    "background": "rgb(254, 229, 0)",
+    "scrollW": 353,
+    "clientW": 353,
+    "whiteSpace": "nowrap",
+    "spanClientW": 273,
+    "spanScrollW": 273,
+    "icon1": {
+     "rect": {
+      "top": 456.6,
+      "bottom": 476.6,
+      "left": 36,
+      "right": 56,
+      "width": 20,
+      "height": 20,
+      "cx": 46,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-kakao",
+     "vis": true,
+     "w": "20px",
+     "h": "20px"
+    },
+    "icon2": {
+     "rect": {
+      "top": 459.1,
+      "bottom": 474.1,
+      "left": 344,
+      "right": 359,
+      "width": 15,
+      "height": 15,
+      "cx": 351.5,
+      "cy": 466.6
+     },
+     "use": "#pj-ic-chev",
+     "vis": true,
+     "w": "15px",
+     "h": "15px"
+    },
+    "span": {
+     "top": 457.6,
+     "bottom": 475.7,
+     "left": 61,
+     "right": 334,
+     "width": 273,
+     "height": 18.1,
+     "cx": 197.5,
+     "cy": 466.6
+    },
+    "textRect": {
+     "left": 68,
+     "right": 327,
+     "width": 259.1,
+     "cy": 466.1,
+     "cx": 197.5,
+     "height": 15
+    },
+    "textLines": 1,
+    "iconCyDy": 0,
+    "chevCyDy": 0,
+    "textCyDy": -0.5,
+    "textCxDy": 1,
+    "spanCxDy": 1,
+    "textInnerCxDy": 0,
+    "textOverflowSpan": 0,
+    "spanOverflow": 0,
+    "gapIcon1ToSpan": 5,
+    "gapSpanToIcon2": 10,
+    "gapIcon1ToText": 12,
+    "gapTextToIcon2": 17,
+    "insetL": 16,
+    "insetR": 14
+   },
+   "red": {
+    "vis": true,
+    "rect": {
+     "top": 505.6,
+     "bottom": 553.6,
+     "left": 20,
+     "right": 213,
+     "width": 193,
+     "height": 48,
+     "cx": 116.5,
+     "cy": 529.6
+    },
+    "inView": true,
+    "hit": {
+     "cx": 116.5,
+     "cy": 529.6,
+     "hit": "heroGo2",
+     "ok": true
+    },
+    "text": "무료로 내 사주 펼치기"
+   },
+   "gapBadgeToRed": 14,
+   "badgeOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "tab": {
+    "vis": true,
+    "rect": {
+     "top": 596.6,
+     "bottom": 664,
+     "left": 0,
+     "right": 393,
+     "width": 393,
+     "height": 67.4,
+     "cx": 196.5,
+     "cy": 630.3
+    },
+    "left": "196.5px",
+    "width": 393
+   },
+   "tabOverBadge": {
+    "y": 0,
+    "x": 353
+   },
+   "tabOverRed": {
+    "y": 0,
+    "x": 193
+   },
+   "dockOverBadge": {
+    "y": 0,
+    "x": 0
+   },
+   "dockVis": false,
+   "hcopy": {
+    "top": 202,
+    "bottom": 553.6,
+    "left": 20,
+    "right": 373,
+    "width": 353,
+    "height": 351.6,
+    "cx": 196.5,
+    "cy": 377.8
+   },
+   "hsub": {
+    "top": 336.4,
+    "bottom": 375.6,
+    "left": 20,
+    "right": 373,
+    "width": 353,
+    "height": 39.2,
+    "cx": 196.5,
+    "cy": 356
+   },
+   "hsum": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "height": 0,
+    "cx": 0,
+    "cy": 0
+   },
+   "badgeLeftVsHcopy": 0,
+   "hOverflow": 0,
+   "imgCount": 30,
+   "brokenCount": 0,
+   "broken": [],
+   "popupAtLoad": false
+  },
+  "free_360x664": {
+   "vw": 360,
+   "vh": 664,
+   "exists": true,
+   "visible": true,
+   "tag": "LI",
+   "bText": "무료",
+   "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "textJson": "\"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\"",
+   "nbspCount": 2,
+   "li": {
+    "top": 387.6,
+    "bottom": 423.9,
+    "left": 20,
+    "right": 340,
+    "width": 320,
+    "height": 36.3
+   },
+   "b": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 54.5,
+    "width": 34.5,
+    "height": 19
+   },
+   "span": {
+    "top": 387.6,
+    "bottom": 423.9,
+    "left": 61.5,
+    "right": 340,
+    "width": 278.5,
+    "height": 36.3
+   },
+   "inView": true,
+   "style": {
+    "font": "12.5px",
+    "lineHeight": "18.125px",
+    "wordBreak": "keep-all",
+    "textWrap": "balance",
+    "whiteSpace": "normal",
+    "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+    "fontWeight": "400",
+    "gap": "7px",
+    "display": "flex"
+   },
+   "spanScrollW": 279,
+   "spanClientW": 279,
+   "spanScrollH": 36,
+   "spanClientH": 36,
+   "liScrollW": 320,
+   "liClientW": 320,
+   "liScrollH": 36,
+   "liClientH": 36,
+   "gapBText": 0,
+   "lines": [
+    {
+     "top": 389,
+     "bottom": 404,
+     "start": 0,
+     "end": 16,
+     "text": "정통 명식표 · 일간 풀이 · ",
+     "left": 61.5,
+     "right": 181.5,
+     "width": 120
+    },
+    {
+     "top": 407,
+     "bottom": 422,
+     "start": 17,
+     "end": 35,
+     "text": "타고난 결 · 앞으로의 흐름 맛보기",
+     "left": 61.5,
+     "right": 222.5,
+     "width": 161
+    }
+   ],
+   "lineCount": 2,
+   "breaks": [
+    {
+     "after": 16,
+     "before": 17,
+     "chAfter": "\" \"",
+     "chBefore": "\"타\"",
+     "spaceAdjacent": true
+    }
+   ],
+   "termIlgan": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   },
+   "termTagonan": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     407
+    ],
+    "lines": 1,
+    "left": 61.5,
+    "right": 108.5,
+    "width": 47
+   },
+   "termIlganWhole": true,
+   "termTagonanWhole": true,
+   "broken": [],
+   "hOverflow": 0,
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "check500": true,
+    "check700": true
+   }
+  },
+  "free_375x664": {
+   "vw": 375,
+   "vh": 664,
+   "exists": true,
+   "visible": true,
+   "tag": "LI",
+   "bText": "무료",
+   "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "textJson": "\"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\"",
+   "nbspCount": 2,
+   "li": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 355,
+    "width": 335,
+    "height": 19
+   },
+   "b": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 54.5,
+    "width": 34.5,
+    "height": 19
+   },
+   "span": {
+    "top": 387.6,
+    "bottom": 405.8,
+    "left": 61.5,
+    "right": 345.5,
+    "width": 284,
+    "height": 18.1
+   },
+   "inView": true,
+   "style": {
+    "font": "12.5px",
+    "lineHeight": "18.125px",
+    "wordBreak": "keep-all",
+    "textWrap": "balance",
+    "whiteSpace": "normal",
+    "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+    "fontWeight": "400",
+    "gap": "7px",
+    "display": "flex"
+   },
+   "spanScrollW": 284,
+   "spanClientW": 284,
+   "spanScrollH": 18,
+   "spanClientH": 18,
+   "liScrollW": 335,
+   "liClientW": 335,
+   "liScrollH": 19,
+   "liClientH": 19,
+   "gapBText": 0,
+   "lines": [
+    {
+     "top": 389,
+     "bottom": 404,
+     "start": 0,
+     "end": 35,
+     "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284
+    }
+   ],
+   "lineCount": 1,
+   "breaks": [],
+   "termIlgan": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   },
+   "termTagonan": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   },
+   "termIlganWhole": true,
+   "termTagonanWhole": true,
+   "broken": [],
+   "hOverflow": 0,
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "check500": true,
+    "check700": true
+   }
+  },
+  "free_390x664": {
+   "vw": 390,
+   "vh": 664,
+   "exists": true,
+   "visible": true,
+   "tag": "LI",
+   "bText": "무료",
+   "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "textJson": "\"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\"",
+   "nbspCount": 2,
+   "li": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 370,
+    "width": 350,
+    "height": 19
+   },
+   "b": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 54.5,
+    "width": 34.5,
+    "height": 19
+   },
+   "span": {
+    "top": 387.6,
+    "bottom": 405.8,
+    "left": 61.5,
+    "right": 345.5,
+    "width": 284,
+    "height": 18.1
+   },
+   "inView": true,
+   "style": {
+    "font": "12.5px",
+    "lineHeight": "18.125px",
+    "wordBreak": "keep-all",
+    "textWrap": "balance",
+    "whiteSpace": "normal",
+    "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+    "fontWeight": "400",
+    "gap": "7px",
+    "display": "flex"
+   },
+   "spanScrollW": 284,
+   "spanClientW": 284,
+   "spanScrollH": 18,
+   "spanClientH": 18,
+   "liScrollW": 350,
+   "liClientW": 350,
+   "liScrollH": 19,
+   "liClientH": 19,
+   "gapBText": 0,
+   "lines": [
+    {
+     "top": 389,
+     "bottom": 404,
+     "start": 0,
+     "end": 35,
+     "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284
+    }
+   ],
+   "lineCount": 1,
+   "breaks": [],
+   "termIlgan": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   },
+   "termTagonan": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   },
+   "termIlganWhole": true,
+   "termTagonanWhole": true,
+   "broken": [],
+   "hOverflow": 0,
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "check500": true,
+    "check700": true
+   }
+  },
+  "free_393x664": {
+   "vw": 393,
+   "vh": 664,
+   "exists": true,
+   "visible": true,
+   "tag": "LI",
+   "bText": "무료",
+   "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+   "textJson": "\"정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기\"",
+   "nbspCount": 2,
+   "li": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 373,
+    "width": 353,
+    "height": 19
+   },
+   "b": {
+    "top": 387.6,
+    "bottom": 406.6,
+    "left": 20,
+    "right": 54.5,
+    "width": 34.5,
+    "height": 19
+   },
+   "span": {
+    "top": 387.6,
+    "bottom": 405.8,
+    "left": 61.5,
+    "right": 345.5,
+    "width": 284,
+    "height": 18.1
+   },
+   "inView": true,
+   "style": {
+    "font": "12.5px",
+    "lineHeight": "18.125px",
+    "wordBreak": "keep-all",
+    "textWrap": "balance",
+    "whiteSpace": "normal",
+    "fontFamily": "\"Pretendard Variable\", Pretendard, \"Gothic A1\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+    "fontWeight": "400",
+    "gap": "7px",
+    "display": "flex"
+   },
+   "spanScrollW": 284,
+   "spanClientW": 284,
+   "spanScrollH": 18,
+   "spanClientH": 18,
+   "liScrollW": 353,
+   "liClientW": 353,
+   "liScrollH": 19,
+   "liClientH": 19,
+   "gapBText": 0,
+   "lines": [
+    {
+     "top": 389,
+     "bottom": 404,
+     "start": 0,
+     "end": 35,
+     "text": "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기",
+     "left": 61.5,
+     "right": 345.5,
+     "width": 284
+    }
+   ],
+   "lineCount": 1,
+   "breaks": [],
+   "termIlgan": {
+    "found": true,
+    "text": "일간 풀이",
+    "rawJson": "\"일간 풀이\"",
+    "start": 9,
+    "end": 14,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 128.5,
+    "right": 175.5,
+    "width": 47
+   },
+   "termTagonan": {
+    "found": true,
+    "text": "타고난 결",
+    "rawJson": "\"타고난 결\"",
+    "start": 17,
+    "end": 22,
+    "chars": 5,
+    "lineTops": [
+     389
+    ],
+    "lines": 1,
+    "left": 184.5,
+    "right": 231.5,
+    "width": 47
+   },
+   "termIlganWhole": true,
+   "termTagonanWhole": true,
+   "broken": [],
+   "hOverflow": 0,
+   "fonts": {
+    "status": "loaded",
+    "gothic": [
+     "Gothic A1"
+    ],
+    "check500": true,
+    "check700": true
+   }
+  }
+ }
+}

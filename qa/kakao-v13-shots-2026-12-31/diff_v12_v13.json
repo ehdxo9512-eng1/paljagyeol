@@ -1,0 +1,46 @@
+{
+ "v12": {
+  "file": "kakao-v12-e2e-2026-12-31/evidence/zipout_v12/index.html",
+  "bytes": 1166629,
+  "md5": "8c5d4fac16b0f4ff1b671098c68ace51"
+ },
+ "v13": {
+  "file": "evidence/zipout_v13/index.html",
+  "bytes": 1166714,
+  "md5": "60b6807de120861ed4e487cbb2797c6c"
+ },
+ "delta_bytes": 85,
+ "delta_chars": 83,
+ "changed_lines": [
+  2681,
+  8428
+ ],
+ "common_prefix_chars": 263662,
+ "common_suffix_chars": 24458,
+ "changed_section": "line 2681 히어로 무료 줄 HTML(공백 2곳 → NBSP) · line 8428 <style id=\"pjkfcss\"> 안 @media(max-width:404px) 추가 + @media(max-width:379px) font-size 14→13.7px",
+ "changes": [
+  {
+   "what": "380~404px 히어로 노란 단추 #pjHeroKf font-size 15px → 14.5px (새 @media(max-width:404px) 규칙)",
+   "v12": "@media(max-width:379px){#app.landing #hero #pjHeroKf{font-size:14px!important;padding:0 9px 0 11px!important;gap:6px}}",
+   "v13": "@media(max-width:404px){#app.landing #hero #pjHeroKf{font-size:14.5px!important}}@media(max-width:379px){#app.landing #hero #pjHeroKf{font-size:13.7px!important;padding:0 9px 0 11px!important;gap:6px}}"
+  },
+  {
+   "what": "346~379px 히어로 노란 단추 #pjHeroKf font-size 14px → 13.7px",
+   "v12": "@media(max-width:379px){#app.landing #hero #pjHeroKf{font-size:14px!important;...}}",
+   "v13": "@media(max-width:379px){#app.landing #hero #pjHeroKf{font-size:13.7px!important;...}}"
+  },
+  {
+   "what": "첫 화면 무료 줄(.hval 첫 li) — 「일간 풀이」·「타고난 결」 공백을 NBSP(U+00A0)로 묶어 줄갈림 방지 (word-break:keep-all · text-wrap:balance)",
+   "v12": "<li><b>무료</b><span>정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기</span></li>",
+   "v13": "<li><b>무료</b><span>정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기</span></li>"
+  }
+ ],
+ "effective_hero_font_size": {
+  "<=345": "12.3px (변경 없음)",
+  "346~379": "13.7px",
+  "380~404": "14.5px",
+  ">=405": "15px (변경 없음)"
+ },
+ "unchanged_outside_changed_lines": true,
+ "note": "바뀐 줄은 2681·8428 두 줄뿐(+85B). 8428 안에서는 @media(max-width:404px) 규칙 추가와 @media(max-width:379px) font-size 14→13.7px 두 곳. 2681 은 공백 2곳의 U+0020→U+00A0 치환(글자 수 변화 0). 그 밖의 CSS·HTML·JS 변경 0."
+}

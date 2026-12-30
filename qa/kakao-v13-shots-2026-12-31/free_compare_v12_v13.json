@@ -1,0 +1,100 @@
+{
+ "360x664": {
+  "v12": {
+   "lineCount": 2,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 ",
+    "결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 0,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 2,
+   "li_height": 36.3,
+   "spanWidth": 278.5
+  },
+  "v13": {
+   "lineCount": 2,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · ",
+    "타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 2,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 36.3,
+   "spanWidth": 278.5
+  }
+ },
+ "375x664": {
+  "v12": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 0,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  },
+  "v13": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 2,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  }
+ },
+ "390x664": {
+  "v12": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 0,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  },
+  "v13": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 2,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  }
+ },
+ "393x664": {
+  "v12": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 0,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  },
+  "v13": {
+   "lineCount": 1,
+   "lines": [
+    "정통 명식표 · 일간 풀이 · 타고난 결 · 앞으로의 흐름 맛보기"
+   ],
+   "nbspCount": 2,
+   "termIlgan_lines": 1,
+   "termTagonan_lines": 1,
+   "li_height": 19,
+   "spanWidth": 284
+  }
+ }
+}

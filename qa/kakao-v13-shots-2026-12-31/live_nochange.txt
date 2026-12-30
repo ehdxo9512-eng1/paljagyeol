@@ -1,0 +1,6 @@
+live no-change check @ 2026-12-30T19:07:39Z (UTC) / 2026-12-31 04:07:39 KST
+GET https://paljagyeol.com/ → 200 · 1138637B · md5 1347eead4ae320fa5047d97e32eb3cc4 (기준 1347eead4ae320fa5047d97e32eb3cc4) OK
+GET https://paljagyeol.com/privacy.html → 200 · 9294B · md5 df0ccbc42b931fd8b3636056cab4dc75 (기준 df0ccbc42b931fd8b3636056cab4dc75) OK
+GET https://api.paljagyeol.com/api/kakao/free-trial → 404 (기준 404) OK
+라이브 서버·DB·env·topic_maker_v2.html 변경 0 · 배포 실행 0 · 지출 0원
+이 작업의 외부 요청: Discord 메시지 1건 읽기(GET) · 첨부 zip GET(읽기) · GitHub qa 브랜치 푸시 · Discord #머니마니머니 보고 1건. paljagyeol.com 은 읽기 전용 GET 3건.

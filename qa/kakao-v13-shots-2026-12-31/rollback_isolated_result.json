@@ -1,0 +1,123 @@
+{
+ "checks": {
+  "1-1 샌드박스 라이브 기준 md5 = 배포 스크립트 BASE_MD5 (8파일)": {
+   "pass": true,
+   "detail": {
+    "app.py": "34c2fbeeac8b5781f70eca2d4f74196c",
+    "config.py": "a44cca80a1aebafcfedb622eb9de6d8f",
+    "db.py": "40b4f8c6fa3b0f4b84985b9c1fe2fccb",
+    "delivery.py": "547d52a959815152167dc510a6d5f305",
+    "kakao_auth.py": "35a96003f47d403a8c71b72fde766db9",
+    "kakao_schema.py": "c71b53790da1f0d7fd09df593684b02d",
+    "worker.py": "e9fcb3fc52e5e22cb6b9e4cda276de59"
+   }
+  },
+  "1-2 샌드박스 라이브 index 1347eead · privacy df0ccbc4 · env 0행": {
+   "pass": true,
+   "detail": {
+    "index": "1347eead4ae320fa5047d97e32eb3cc4",
+    "privacy": "df0ccbc42b931fd8b3636056cab4dc75"
+   }
+  },
+  "2-1 deploy.sh --dry-run RC=0 (preflight 통과 · root 불필요)": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": [
+     "[deploy 04:06:31]   ⑥ py_compile → systemctl restart paljagyeol-checkout → healthz → GET https://api.paljagyeol.com/api/kakao/free-trial → paljagyeol.com index md5 == 60b6807de120861ed4e487cbb2797c6c",
+     "[deploy 04:06:31]   ⑦ 실패 시 rollback.sh /workspace/work/paljagyeol/kakao-v13-e2e-2026-12-31/tmp_run/sandbox/live/backups/kakao-free-20261231-040631 자동",
+     "[deploy 04:06:31] DRY-RUN 통과"
+    ]
+   }
+  },
+  "2-2 dry-run 출력에 v13 md5·라이브 기준·DRY-RUN 통과": {
+   "pass": true,
+   "detail": null
+  },
+  "2-3 dry-run 후 샌드박스 라이브 변화 0 (백업 폴더 미생성 포함)": {
+   "pass": true,
+   "detail": null
+  },
+  "2-4 v12(8c5d4fac)·v11(b9686fbb)·v10(8b1df76a)·v9(611a3f21) payload 는 --dry-run 에서 거절 (md5 불일치 · '60b6807d… 만 허용' 문구)": {
+   "pass": true,
+   "detail": {
+    "v12": {
+     "rc": 1,
+     "err": "[deploy ERROR] payload index.html md5 != 60b6807de120861ed4e487cbb2797c6c (v13 60b6807d… 만 허용 · v12 8c5d4fac/v11 b9686fbb/v10 8b1df76a/v9 611a3f21/v7 24bd6c4d/v6 eb1cf022/v5 b75c4f60 금지!)"
+    },
+    "v11": {
+     "rc": 1,
+     "err": "[deploy ERROR] payload index.html md5 != 60b6807de120861ed4e487cbb2797c6c (v13 60b6807d… 만 허용 · v12 8c5d4fac/v11 b9686fbb/v10 8b1df76a/v9 611a3f21/v7 24bd6c4d/v6 eb1cf022/v5 b75c4f60 금지!)"
+    },
+    "v10": {
+     "rc": 1,
+     "err": "[deploy ERROR] payload index.html md5 != 60b6807de120861ed4e487cbb2797c6c (v13 60b6807d… 만 허용 · v12 8c5d4fac/v11 b9686fbb/v10 8b1df76a/v9 611a3f21/v7 24bd6c4d/v6 eb1cf022/v5 b75c4f60 금지!)"
+    },
+    "v9": {
+     "rc": 1,
+     "err": "[deploy ERROR] payload index.html md5 != 60b6807de120861ed4e487cbb2797c6c (v13 60b6807d… 만 허용 · v12 8c5d4fac/v11 b9686fbb/v10 8b1df76a/v9 611a3f21/v7 24bd6c4d/v6 eb1cf022/v5 b75c4f60 금지!)"
+    }
+   }
+  },
+  "3-1 배포 후 샌드박스 = v13 index 60b6807d · 서버 패치본 · env FREE_TRIAL_ENABLED=1": {
+   "pass": true,
+   "detail": null
+  },
+  "4-1 rollback.sh RC=0 (인자 없이 마지막 백업 사용)": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": [
+     "1347eead4ae320fa5047d97e32eb3cc4  /workspace/work/paljagyeol/kakao-v13-e2e-2026-12-31/tmp_run/sandbox/live/web/www/index.html",
+     "df0ccbc42b931fd8b3636056cab4dc75  /workspace/work/paljagyeol/kakao-v13-e2e-2026-12-31/tmp_run/sandbox/live/web/pages-repo/privacy.html",
+     "df0ccbc42b931fd8b3636056cab4dc75  /workspace/work/paljagyeol/kakao-v13-e2e-2026-12-31/tmp_run/sandbox/live/web/www/privacy.html"
+    ],
+    "err": ""
+   }
+  },
+  "4-2 rollback 후 index 2경로 = 1347eead 복귀": {
+   "pass": true,
+   "detail": {
+    "www": "1347eead4ae320fa5047d97e32eb3cc4"
+   }
+  },
+  "4-3 rollback 후 privacy 2경로 = df0ccbc4 복귀": {
+   "pass": true,
+   "detail": {
+    "www": "df0ccbc42b931fd8b3636056cab4dc75"
+   }
+  },
+  "4-4 rollback 후 서버 8파일 = 라이브 기준 md5 복귀": {
+   "pass": true,
+   "detail": {
+    "app.py": "34c2fbeeac8b5781f70eca2d4f74196c",
+    "config.py": "a44cca80a1aebafcfedb622eb9de6d8f",
+    "db.py": "40b4f8c6fa3b0f4b84985b9c1fe2fccb",
+    "delivery.py": "547d52a959815152167dc510a6d5f305",
+    "kakao_auth.py": "35a96003f47d403a8c71b72fde766db9",
+    "kakao_schema.py": "c71b53790da1f0d7fd09df593684b02d",
+    "worker.py": "e9fcb3fc52e5e22cb6b9e4cda276de59",
+    "templates/report.html": "74d0556fb741bf5b0b350a4bceed2261"
+   }
+  },
+  "4-5 rollback 후 env FREE_TRIAL_ENABLED=0 (마지막 줄 값 0)": {
+   "pass": true,
+   "detail": [
+    "FREE_TRIAL_ENABLED=0"
+   ]
+  },
+  "5-1 복원 코드: config.free_trial_enabled() == False": {
+   "pass": true,
+   "detail": "free_trial_enabled=False\nscope=profile_nickname"
+  },
+  "5-2 복원 코드: authorize scope 에 account_email 없음(카카오 메일 요청 꺼짐)": {
+   "pass": true,
+   "detail": [
+    "scope=profile_nickname"
+   ]
+  }
+ },
+ "fails": [],
+ "passed": 14,
+ "total": 14
+}

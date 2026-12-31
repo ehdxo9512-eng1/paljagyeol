@@ -1,0 +1,29 @@
+{
+ "src": "/workspace/work/paljagyeol/kakao-v18-2026-12-31/tmp/index_v17.html",
+ "src_md5": "1099953d3cb39357f9baeac5d28737b9",
+ "src_bytes": 1172072,
+ "dst": "/workspace/work/paljagyeol/kakao-v18-2026-12-31/dist/index.html",
+ "dst_md5": "b8239e85ee5550cc1b47dd52a4198b34",
+ "dst_bytes": 1172309,
+ "delta_bytes": 237,
+ "replacements": [
+  {
+   "i": 1,
+   "old_len": 90,
+   "new_len": 82,
+   "delta": -8
+  },
+  {
+   "i": 2,
+   "old_len": 233,
+   "new_len": 269,
+   "delta": 36
+  },
+  {
+   "i": 3,
+   "old_len": 180,
+   "new_len": 352,
+   "delta": 172
+  }
+ ]
+}

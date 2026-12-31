@@ -1,0 +1,2482 @@
+{
+ "at_kst": "2026-12-31 21:12:39",
+ "scenarios": {
+  "before_390": {
+   "mode": "before",
+   "width": "390",
+   "vw": 390,
+   "vh": 844,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 527.6,
+       "bottom": 579.6,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 239.4,
+      "bottom": 604.6,
+      "left": 20,
+      "right": 370,
+      "width": 350,
+      "height": 365.1
+     },
+     "tabbar": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 390,
+     "vh": 844,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 514.8,
+       "bottom": 566.8,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 252.2,
+      "bottom": 591.8,
+      "left": 20,
+      "right": 370,
+      "width": 350,
+      "height": 339.6
+     },
+     "tabbar": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 390,
+     "vh": 844,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "f_see",
+     "hq",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "after_390": {
+   "mode": "after",
+   "width": "390",
+   "vw": 390,
+   "vh": 844,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 527.6,
+       "bottom": 579.6,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": false,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "width": 0,
+       "height": 0
+      },
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "card": {
+      "top": 239.4,
+      "bottom": 604.6,
+      "left": 20,
+      "right": 370,
+      "width": 350,
+      "height": 365.1
+     },
+     "tabbar": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 390,
+     "vh": 844,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 484.8,
+       "bottom": 536.8,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": true,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 546.8,
+       "bottom": 596.8,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 50
+      },
+      "scrollW": 302,
+      "clientW": 302,
+      "lines": 1,
+      "textRect": {
+       "left": 76,
+       "right": 293,
+       "top": 564,
+       "bottom": 579
+      },
+      "svg": {
+       "left": 296,
+       "right": 314,
+       "width": 18,
+       "height": 18,
+       "use": "#pj-ic-chev"
+      },
+      "over": 0,
+      "unicodeOverflow": -33,
+      "insideCard": true,
+      "upFullyInView": true,
+      "hit": true
+     },
+     "card": {
+      "top": 222.2,
+      "bottom": 621.8,
+      "left": 20,
+      "right": 370,
+      "width": 350,
+      "height": 399.6
+     },
+     "tabbar": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 390,
+     "vh": 844,
+     "hOverflow": 0,
+     "cardFitsView": true,
+     "gap": 10,
+     "overlap": -10,
+     "upStyle": {
+      "fontSize": "15px",
+      "color": "rgb(244, 205, 136)",
+      "bgImg": "linear-gradient(rgb(29, 39, 72), rgb(12, 18, 41))",
+      "border": "1px rgb(244, 205, 136)",
+      "h": 50,
+      "gap": "3px"
+     },
+     "tabbarOverlap": -179.8,
+     "tabbarOverlapX": 304,
+     "upOverTabbar": false
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "f_see",
+     "hq",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "after_click": {
+     "draftHidden": false,
+     "ask": true,
+     "ok": false,
+     "bad": false,
+     "load": false,
+     "title": "고민 1개를 적어 주세요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": false,
+     "sheetHas9900": false,
+     "sheetText": "× 팔자결 · 내 고민 고민 1개를 적어 주세요 이 고민에 한 쪽을 써서 답해 드려요. 내 고민 새 만남을 넓히기 좋은 때를 날짜로 답해 드려요. 생각이 안 나면 눌러서 골라도 돼요 새 인연은 언제쯤 이 사람과 이어질까 나와 맞는 사람은 고백하기 좋은 때는 연락을 먼저 해도 될까 좋아요. 이 고민에 답해 드릴게요. 이 고민으로 계속하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": false,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "",
+     "hOverflow": 0
+    },
+    "click_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "f_see",
+     "hq",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done",
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_new_events": [
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_ev_resps": [
+     [
+      "upsell_9900",
+      204,
+      "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1"
+     ],
+     [
+      "pick",
+      204,
+      "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1"
+     ],
+     [
+      "pay_click",
+      204,
+      "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+     ]
+    ],
+    "click_ev_urls": [
+     "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+    ],
+    "after_code": {
+     "draftHidden": false,
+     "ask": false,
+     "ok": true,
+     "bad": false,
+     "load": false,
+     "title": "풀이 번호가 준비됐어요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": true,
+     "sheetHas9900": true,
+     "sheetText": "× 팔자결 · 풀이 번호 풀이 번호가 준비됐어요 고민 1개 리포트 · 9,900원 QZHVFAB4 복사됐어요 ✓ 번호는 이미 복사해 두었어요. 결제창의 '풀이 번호' 칸을 길게 눌러 붙여넣어 주세요. 입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요. 결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. 결제하면 바로 만들어 보내 드려서, 보내 드린 뒤에는 환불되지 않아요. 결제하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": true,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "QZHVFAB4",
+     "hOverflow": 0
+    },
+    "draft_post": [
+     [
+      "/api/drafts",
+      "{\"productId\":\"topic_9900\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1997,\"m\":9,\"d\":5},\"lunar\":false,\"leap\":false,\"time\":\"14:30\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+     ]
+    ],
+    "pay_opened": [
+     "https://www.latpeed.com/products/gm68X?draft=QZHVFAB4"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "upsell_9900",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pick",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pay_click",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "before_360": {
+   "mode": "before",
+   "width": "360",
+   "vw": 360,
+   "vh": 640,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 425.6,
+       "bottom": 477.6,
+       "left": 43,
+       "right": 317,
+       "width": 274,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 137.4,
+      "bottom": 502.6,
+      "left": 20,
+      "right": 340,
+      "width": 320,
+      "height": 365.1
+     },
+     "tabbar": {
+      "top": 572.6,
+      "bottom": 640,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 360,
+     "vh": 640,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 412.8,
+       "bottom": 464.8,
+       "left": 43,
+       "right": 317,
+       "width": 274,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 150.2,
+      "bottom": 489.8,
+      "left": 20,
+      "right": 340,
+      "width": 320,
+      "height": 339.6
+     },
+     "tabbar": {
+      "top": 572.6,
+      "bottom": 640,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 360,
+     "vh": 640,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "after_360": {
+   "mode": "after",
+   "width": "360",
+   "vw": 360,
+   "vh": 640,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 425.6,
+       "bottom": 477.6,
+       "left": 43,
+       "right": 317,
+       "width": 274,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": false,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "width": 0,
+       "height": 0
+      },
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "card": {
+      "top": 137.4,
+      "bottom": 502.6,
+      "left": 20,
+      "right": 340,
+      "width": 320,
+      "height": 365.1
+     },
+     "tabbar": {
+      "top": 572.6,
+      "bottom": 640,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 360,
+     "vh": 640,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 382.8,
+       "bottom": 434.8,
+       "left": 43,
+       "right": 317,
+       "width": 274,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": true,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 444.8,
+       "bottom": 494.8,
+       "left": 43,
+       "right": 317,
+       "width": 274,
+       "height": 50
+      },
+      "scrollW": 272,
+      "clientW": 272,
+      "lines": 1,
+      "textRect": {
+       "left": 70.8,
+       "right": 268.2,
+       "top": 462.5,
+       "bottom": 476.5
+      },
+      "svg": {
+       "left": 271.2,
+       "right": 289.2,
+       "width": 18,
+       "height": 18,
+       "use": "#pj-ic-chev"
+      },
+      "over": 0,
+      "unicodeOverflow": -27.8,
+      "insideCard": true,
+      "upFullyInView": true,
+      "hit": true
+     },
+     "card": {
+      "top": 120.2,
+      "bottom": 519.8,
+      "left": 20,
+      "right": 340,
+      "width": 320,
+      "height": 399.6
+     },
+     "tabbar": {
+      "top": 572.6,
+      "bottom": 640,
+      "left": 0,
+      "right": 360,
+      "width": 360,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 360,
+     "vh": 640,
+     "hOverflow": 0,
+     "cardFitsView": true,
+     "gap": 10,
+     "overlap": -10,
+     "upStyle": {
+      "fontSize": "14.2px",
+      "color": "rgb(244, 205, 136)",
+      "bgImg": "linear-gradient(rgb(29, 39, 72), rgb(12, 18, 41))",
+      "border": "1px rgb(244, 205, 136)",
+      "h": 50,
+      "gap": "3px"
+     },
+     "tabbarOverlap": -77.8,
+     "tabbarOverlapX": 274,
+     "upOverTabbar": false
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "after_click": {
+     "draftHidden": false,
+     "ask": true,
+     "ok": false,
+     "bad": false,
+     "load": false,
+     "title": "고민 1개를 적어 주세요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": false,
+     "sheetHas9900": false,
+     "sheetText": "× 팔자결 · 내 고민 고민 1개를 적어 주세요 이 고민에 한 쪽을 써서 답해 드려요. 내 고민 새 만남을 넓히기 좋은 때를 날짜로 답해 드려요. 생각이 안 나면 눌러서 골라도 돼요 새 인연은 언제쯤 이 사람과 이어질까 나와 맞는 사람은 고백하기 좋은 때는 연락을 먼저 해도 될까 좋아요. 이 고민에 답해 드릴게요. 이 고민으로 계속하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": false,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "",
+     "hOverflow": 0
+    },
+    "click_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done",
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_new_events": [
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_ev_resps": [
+     [
+      "upsell_9900",
+      204,
+      "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1"
+     ],
+     [
+      "pick",
+      204,
+      "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1"
+     ],
+     [
+      "pay_click",
+      204,
+      "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+     ]
+    ],
+    "click_ev_urls": [
+     "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+    ],
+    "after_code": {
+     "draftHidden": false,
+     "ask": false,
+     "ok": true,
+     "bad": false,
+     "load": false,
+     "title": "풀이 번호가 준비됐어요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": true,
+     "sheetHas9900": true,
+     "sheetText": "× 팔자결 · 풀이 번호 풀이 번호가 준비됐어요 고민 1개 리포트 · 9,900원 TY8RQVSQ 복사됐어요 ✓ 번호는 이미 복사해 두었어요. 결제창의 '풀이 번호' 칸을 길게 눌러 붙여넣어 주세요. 입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요. 결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. 결제하면 바로 만들어 보내 드려서, 보내 드린 뒤에는 환불되지 않아요. 결제하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": true,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "TY8RQVSQ",
+     "hOverflow": 0
+    },
+    "draft_post": [
+     [
+      "/api/drafts",
+      "{\"productId\":\"topic_9900\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1997,\"m\":9,\"d\":5},\"lunar\":false,\"leap\":false,\"time\":\"14:30\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+     ]
+    ],
+    "pay_opened": [
+     "https://www.latpeed.com/products/gm68X?draft=TY8RQVSQ"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "upsell_9900",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pick",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pay_click",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "before_320": {
+   "mode": "before",
+   "width": "320",
+   "vw": 320,
+   "vh": 568,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 404.8,
+       "bottom": 456.8,
+       "left": 43,
+       "right": 277,
+       "width": 234,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 86.2,
+      "bottom": 481.8,
+      "left": 20,
+      "right": 300,
+      "width": 280,
+      "height": 395.6
+     },
+     "tabbar": {
+      "top": 500.6,
+      "bottom": 568,
+      "left": 0,
+      "right": 320,
+      "width": 320,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 320,
+     "vh": 568,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 389.6,
+       "bottom": 441.6,
+       "left": 43,
+       "right": 277,
+       "width": 234,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": false,
+      "visible": false,
+      "text": null,
+      "rect": null,
+      "scrollW": null,
+      "clientW": null
+     },
+     "card": {
+      "top": 101.4,
+      "bottom": 466.6,
+      "left": 20,
+      "right": 300,
+      "width": 280,
+      "height": 365.1
+     },
+     "tabbar": {
+      "top": 500.6,
+      "bottom": 568,
+      "left": 0,
+      "right": 320,
+      "width": 320,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 320,
+     "vh": 568,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "after_320": {
+   "mode": "after",
+   "width": "320",
+   "vw": 320,
+   "vh": 568,
+   "steps": {
+    "q1_value": "새 인연은 언제쯤",
+    "offer_shown": true,
+    "offer_state": {
+     "ovHidden": false,
+     "h": "더 자세한 풀이도 무료예요",
+     "p": "만날 곳, 약속 잡기 좋은 날까지 담은\n990원 맛보기를 무료로 드려요.\n첫 1회, 카드 등록 없어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "무료로 받기",
+      "rect": {
+       "top": 404.8,
+       "bottom": 456.8,
+       "left": 43,
+       "right": 277,
+       "width": 234,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": false,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0,
+       "width": 0,
+       "height": 0
+      },
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "card": {
+      "top": 86.2,
+      "bottom": 481.8,
+      "left": 20,
+      "right": 300,
+      "width": 280,
+      "height": 395.6
+     },
+     "tabbar": {
+      "top": 500.6,
+      "bottom": 568,
+      "left": 0,
+      "right": 320,
+      "width": 320,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 320,
+     "vh": 568,
+     "hOverflow": 0,
+     "cardFitsView": true
+    },
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 359.6,
+       "bottom": 411.6,
+       "left": 43,
+       "right": 277,
+       "width": 234,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": true,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 421.6,
+       "bottom": 471.6,
+       "left": 43,
+       "right": 277,
+       "width": 234,
+       "height": 50
+      },
+      "scrollW": 232,
+      "clientW": 232,
+      "lines": 1,
+      "textRect": {
+       "left": 58.2,
+       "right": 244.8,
+       "top": 438.8,
+       "bottom": 452.8
+      },
+      "svg": {
+       "left": 245.8,
+       "right": 261.8,
+       "width": 16,
+       "height": 16,
+       "use": "#pj-ic-chev"
+      },
+      "over": 0,
+      "unicodeOverflow": -15.2,
+      "insideCard": true,
+      "upFullyInView": true,
+      "hit": true
+     },
+     "card": {
+      "top": 71.4,
+      "bottom": 496.6,
+      "left": 20,
+      "right": 300,
+      "width": 280,
+      "height": 425.1
+     },
+     "tabbar": {
+      "top": 500.6,
+      "bottom": 568,
+      "left": 0,
+      "right": 320,
+      "width": 320,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 320,
+     "vh": 568,
+     "hOverflow": 0,
+     "cardFitsView": true,
+     "gap": 10,
+     "overlap": -10,
+     "upStyle": {
+      "fontSize": "13.4px",
+      "color": "rgb(244, 205, 136)",
+      "bgImg": "linear-gradient(rgb(29, 39, 72), rgb(12, 18, 41))",
+      "border": "1px rgb(244, 205, 136)",
+      "h": 50,
+      "gap": "1px"
+     },
+     "tabbarOverlap": -29,
+     "tabbarOverlapX": 234,
+     "upOverTabbar": false
+    },
+    "done_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done"
+    ],
+    "after_click": {
+     "draftHidden": false,
+     "ask": true,
+     "ok": false,
+     "bad": false,
+     "load": false,
+     "title": "고민 1개를 적어 주세요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": false,
+     "sheetHas9900": false,
+     "sheetText": "× 팔자결 · 내 고민 고민 1개를 적어 주세요 이 고민에 한 쪽을 써서 답해 드려요. 내 고민 새 만남을 넓히기 좋은 때를 날짜로 답해 드려요. 생각이 안 나면 눌러서 골라도 돼요 새 인연은 언제쯤 이 사람과 이어질까 나와 맞는 사람은 고백하기 좋은 때는 연락을 먼저 해도 될까 좋아요. 이 고민에 답해 드릴게요. 이 고민으로 계속하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": false,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "",
+     "hOverflow": 0
+    },
+    "click_events": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done",
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_new_events": [
+     "upsell_9900",
+     "pick",
+     "pay_click"
+    ],
+    "click_ev_resps": [
+     [
+      "upsell_9900",
+      204,
+      "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1"
+     ],
+     [
+      "pick",
+      204,
+      "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1"
+     ],
+     [
+      "pay_click",
+      204,
+      "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+     ]
+    ],
+    "click_ev_urls": [
+     "http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pick&e=unknown&v=live1",
+     "http://127.0.0.1:8800/ev?s=pay_click&e=unknown&v=live1"
+    ],
+    "after_code": {
+     "draftHidden": false,
+     "ask": false,
+     "ok": true,
+     "bad": false,
+     "load": false,
+     "title": "풀이 번호가 준비됐어요",
+     "item": "고민 1개 리포트 · 9,900원",
+     "itemVisible": true,
+     "sheetHas9900": true,
+     "sheetText": "× 팔자결 · 풀이 번호 풀이 번호가 준비됐어요 고민 1개 리포트 · 9,900원 7HR8NNT8 복사됐어요 ✓ 번호는 이미 복사해 두었어요. 결제창의 '풀이 번호' 칸을 길게 눌러 붙여넣어 주세요. 입력하신 정보는 24시간 동안만 서버에 보관되고, 결제하지 않으면 자동으로 지워져요. 결제 뒤 '콘텐츠 열기'를 누르거나 곧 오는 이메일에서 바로 보실 수 있어요. 결제하면 바로 만들어 보내 드려서, 보내 드린 뒤에는 환불되지 않아요. 결제하기",
+     "need": "이 고민에 한 쪽을 써서 답해 드려요.",
+     "worry": "새 인연은 언제쯤",
+     "askN": "좋아요. 이 고민에 답해 드릴게요.",
+     "pjaGoDisabled": false,
+     "pjdGoVisible": true,
+     "pjdGoText": "결제하기",
+     "kfOvHidden": true,
+     "sel": "1",
+     "buyText": "9,900원 결제하기",
+     "buyUrl": "https://www.latpeed.com/products/gm68X",
+     "code": "7HR8NNT8",
+     "hOverflow": 0
+    },
+    "draft_post": [
+     [
+      "/api/drafts",
+      "{\"productId\":\"topic_9900\",\"topic\":\"love\",\"name\":\"검수\",\"birth\":{\"y\":1997,\"m\":9,\"d\":5},\"lunar\":false,\"leap\":false,\"time\":\"14:30\",\"unknownTime\":false,\"city\":\"서울\",\"gender\":\"female\",\"babyStatus\":null,\"statusLabel\":\"솔로·썸\",\"worries\":[\"새 인연은 언제쯤\"]}"
+     ]
+    ],
+    "pay_opened": [
+     "https://www.latpeed.com/products/gm68X?draft=7HR8NNT8"
+    ],
+    "hOverflow_final": 0,
+    "kfpop_ever": false,
+    "pageerror": [],
+    "console_js_errors": [],
+    "ev_resps_all_204": true,
+    "ev_reqs": [
+     {
+      "s": "arrive",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "kf_tap",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "direct",
+      "v": "live1"
+     },
+     {
+      "s": "login_ok",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hq",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_see",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_day",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_sex",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_city",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "f_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v3",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "hqr",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "r_tp",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_offer_go",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "v10",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "kf_done",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "upsell_9900",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pick",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     },
+     {
+      "s": "pay_click",
+      "keys": [
+       "e",
+       "s",
+       "v"
+      ],
+      "q": "unknown",
+      "v": "live1"
+     }
+    ]
+   }
+  },
+  "after_free_go_390": {
+   "mode": "after_free_go",
+   "vw": 390,
+   "vh": 844,
+   "steps": {
+    "offer_shown": true,
+    "done_state": {
+     "ovHidden": false,
+     "h": "맛보기가 다 됐어요",
+     "p": "메일로도 보내 드렸어요.\n보관함에서 30일 동안 다시 볼 수 있어요.",
+     "go": {
+      "exists": true,
+      "visible": true,
+      "text": "지금 열어 보기",
+      "rect": {
+       "top": 484.8,
+       "bottom": 536.8,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 52
+      },
+      "hit": true
+     },
+     "up": {
+      "exists": true,
+      "visible": true,
+      "text": "9,900원으로 더 자세히 이어 보기",
+      "rect": {
+       "top": 546.8,
+       "bottom": 596.8,
+       "left": 43,
+       "right": 347,
+       "width": 304,
+       "height": 50
+      },
+      "scrollW": 302,
+      "clientW": 302,
+      "lines": 1,
+      "textRect": {
+       "left": 76,
+       "right": 293,
+       "top": 564,
+       "bottom": 579
+      },
+      "svg": {
+       "left": 296,
+       "right": 314,
+       "width": 18,
+       "height": 18,
+       "use": "#pj-ic-chev"
+      },
+      "over": 0,
+      "unicodeOverflow": -33,
+      "insideCard": true,
+      "upFullyInView": true,
+      "hit": true
+     },
+     "card": {
+      "top": 222.2,
+      "bottom": 621.8,
+      "left": 20,
+      "right": 370,
+      "width": 350,
+      "height": 399.6
+     },
+     "tabbar": {
+      "top": 776.6,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 67.4
+     },
+     "tabbarVis": true,
+     "vw": 390,
+     "vh": 844,
+     "hOverflow": 0,
+     "cardFitsView": true,
+     "gap": 10,
+     "overlap": -10,
+     "upStyle": {
+      "fontSize": "15px",
+      "color": "rgb(244, 205, 136)",
+      "bgImg": "linear-gradient(rgb(29, 39, 72), rgb(12, 18, 41))",
+      "border": "1px rgb(244, 205, 136)",
+      "h": 50,
+      "gap": "3px"
+     },
+     "tabbarOverlap": -179.8,
+     "tabbarOverlapX": 304,
+     "upOverTabbar": false
+    },
+    "url_after_go": "http://127.0.0.1:8787/report/k42OP2nZZjyDUeknwhQr8HGJQYBKEsHV/screen",
+    "events_after_go": [
+     "arrive",
+     "tap",
+     "kf_tap",
+     "login_ok",
+     "f_see",
+     "hq",
+     "f_day",
+     "f_sex",
+     "f_city",
+     "f_go",
+     "v3",
+     "hqr",
+     "r_tp",
+     "kf_offer",
+     "kf_offer_go",
+     "v10",
+     "kf_done",
+     "kf_open"
+    ],
+    "upsell_not_fired": true,
+    "pageerror": [],
+    "console_js_errors": []
+   }
+  }
+ }
+}

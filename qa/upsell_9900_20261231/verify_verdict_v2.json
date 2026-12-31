@@ -1,0 +1,427 @@
+{
+ "total": 84,
+ "passed": 84,
+ "failed": [],
+ "checks": [
+  {
+   "name": "before_390_동일_완료창",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_390_업셀버튼_없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_390_오류0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_제안창땐_업셀숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_완료창_제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_1순위_지금열어보기_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_업셀버튼_노출_새문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_꺾쇠_아이콘_pj-ic-chev",
+   "ok": true,
+   "detail": "{'left': 296, 'right': 314, 'width': 18, 'height': 18, 'use': '#pj-ic-chev'}"
+  },
+  {
+   "name": "after_390_문구_1줄_중앙정렬",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "after_390_무료버튼_아래_10px",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "after_390_겹침0_카드내부",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_넘침0",
+   "ok": true,
+   "detail": "-33"
+  },
+  {
+   "name": "after_390_화면안_카드핏",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_탭바_가림0_탭바겹침0_hit",
+   "ok": true,
+   "detail": "(-179.8, True)"
+  },
+  {
+   "name": "after_390_딥네이비_금색",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_클릭_모달닫힘",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_클릭_9900_고민시트",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_시트_ask단계_가격줄_숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_시트_코드단계_9900원_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_클릭_9900_카드선택_기존buy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_upsell_9900_204",
+   "ok": true,
+   "detail": "[['upsell_9900', 204, 'http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1']]"
+  },
+  {
+   "name": "after_390_upsell_9900_키3개_PII0",
+   "ok": true,
+   "detail": "[{'s': 'upsell_9900', 'keys': ['e', 's', 'v'], 'q': 'unknown', 'v': 'live1'}]"
+  },
+  {
+   "name": "after_390_upsell_1회",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_풀이번호_8자리",
+   "ok": true,
+   "detail": "QZHVFAB4"
+  },
+  {
+   "name": "after_390_draft_topic_9900_love",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_390_결제창_래피드_gm68X_draft",
+   "ok": true,
+   "detail": "['https://www.latpeed.com/products/gm68X?draft=QZHVFAB4']"
+  },
+  {
+   "name": "after_390_오류0_204",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_360_동일_완료창",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_360_업셀버튼_없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_360_오류0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_제안창땐_업셀숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_완료창_제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_1순위_지금열어보기_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_업셀버튼_노출_새문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_꺾쇠_아이콘_pj-ic-chev",
+   "ok": true,
+   "detail": "{'left': 271.2, 'right': 289.2, 'width': 18, 'height': 18, 'use': '#pj-ic-chev'}"
+  },
+  {
+   "name": "after_360_문구_1줄_중앙정렬",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "after_360_무료버튼_아래_10px",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "after_360_겹침0_카드내부",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_넘침0",
+   "ok": true,
+   "detail": "-27.8"
+  },
+  {
+   "name": "after_360_화면안_카드핏",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_탭바_가림0_탭바겹침0_hit",
+   "ok": true,
+   "detail": "(-77.8, True)"
+  },
+  {
+   "name": "after_360_딥네이비_금색",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_클릭_모달닫힘",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_클릭_9900_고민시트",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_시트_ask단계_가격줄_숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_시트_코드단계_9900원_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_클릭_9900_카드선택_기존buy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_upsell_9900_204",
+   "ok": true,
+   "detail": "[['upsell_9900', 204, 'http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1']]"
+  },
+  {
+   "name": "after_360_upsell_9900_키3개_PII0",
+   "ok": true,
+   "detail": "[{'s': 'upsell_9900', 'keys': ['e', 's', 'v'], 'q': 'unknown', 'v': 'live1'}]"
+  },
+  {
+   "name": "after_360_upsell_1회",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_풀이번호_8자리",
+   "ok": true,
+   "detail": "TY8RQVSQ"
+  },
+  {
+   "name": "after_360_draft_topic_9900_love",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_360_결제창_래피드_gm68X_draft",
+   "ok": true,
+   "detail": "['https://www.latpeed.com/products/gm68X?draft=TY8RQVSQ']"
+  },
+  {
+   "name": "after_360_오류0_204",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_320_동일_완료창",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_320_업셀버튼_없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "before_320_오류0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_제안창땐_업셀숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_완료창_제목",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_1순위_지금열어보기_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_업셀버튼_노출_새문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_꺾쇠_아이콘_pj-ic-chev",
+   "ok": true,
+   "detail": "{'left': 245.8, 'right': 261.8, 'width': 16, 'height': 16, 'use': '#pj-ic-chev'}"
+  },
+  {
+   "name": "after_320_문구_1줄_중앙정렬",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "after_320_무료버튼_아래_10px",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "after_320_겹침0_카드내부",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_넘침0",
+   "ok": true,
+   "detail": "-15.2"
+  },
+  {
+   "name": "after_320_화면안_카드핏",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_탭바_가림0_탭바겹침0_hit",
+   "ok": true,
+   "detail": "(-29, True)"
+  },
+  {
+   "name": "after_320_딥네이비_금색",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_클릭_모달닫힘",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_클릭_9900_고민시트",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_시트_ask단계_가격줄_숨김",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_시트_코드단계_9900원_노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_클릭_9900_카드선택_기존buy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_upsell_9900_204",
+   "ok": true,
+   "detail": "[['upsell_9900', 204, 'http://127.0.0.1:8800/ev?s=upsell_9900&e=unknown&v=live1']]"
+  },
+  {
+   "name": "after_320_upsell_9900_키3개_PII0",
+   "ok": true,
+   "detail": "[{'s': 'upsell_9900', 'keys': ['e', 's', 'v'], 'q': 'unknown', 'v': 'live1'}]"
+  },
+  {
+   "name": "after_320_upsell_1회",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_풀이번호_8자리",
+   "ok": true,
+   "detail": "7HR8NNT8"
+  },
+  {
+   "name": "after_320_draft_topic_9900_love",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "after_320_결제창_래피드_gm68X_draft",
+   "ok": true,
+   "detail": "['https://www.latpeed.com/products/gm68X?draft=7HR8NNT8']"
+  },
+  {
+   "name": "after_320_오류0_204",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "free_go_390_1순위_무료화면_이동",
+   "ok": true,
+   "detail": "http://127.0.0.1:8787/report/k42OP2nZZjyDUeknwhQr8HGJQYBKEsHV/screen"
+  },
+  {
+   "name": "free_go_390_업셀_미발화",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "free_go_390_오류0",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "before": {
+  "bytes": 1185877,
+  "md5": "a694d8e2c9ba59996f1ddce71ed11549",
+  "lines": 8450
+ },
+ "after": {
+  "bytes": 1187110,
+  "md5": "dc4498c99e78dbbf9226a5212d1954cd",
+  "lines": 8450
+ },
+ "changed_lines": [
+  7994,
+  8429,
+  8447
+ ],
+ "line_count_equal": true,
+ "checks": {
+  "after_md5": true,
+  "kfUp_1": true,
+  "kfUp_label_v2": true,
+  "kfUp_old_label_gone": true,
+  "kfUp_chev": true,
+  "kfUp_no_arrow": true,
+  "chev_symbol_present": true,
+  "kfGo_kept": true,
+  "kfGo_before_kfUp": true,
+  "upsell_step_added": true,
+  "upsell_step_39": true,
+  "up_only_in_done": true,
+  "up_fn_once": true,
+  "up_click_wired": true,
+  "up_reuses_buy": true,
+  "css_kfup": true,
+  "css_kfup_chev": true,
+  "css_kfup_320": true,
+  "no_ai_added": true,
+  "hidden_rule_present": true,
+  "inv_f_see_1_same": true,
+  "inv_kf_offer_same": true,
+  "inv_kf_offer_go_same": true,
+  "inv_kf_offer_x_same": true,
+  "inv_pjGoBirth_same": true,
+  "inv_kf_tap_same": true,
+  "inv_kf_done_same": true,
+  "inv_kf_open_same": true,
+  "inv_PJEV_same": true
+ },
+ "all_pass": true,
+ "bytes_delta": 1233,
+ "diff_summary": [
+  {
+   "line": 7994,
+   "before_len": 342,
+   "after_len": 356,
+   "delta": 14
+  },
+  {
+   "line": 8429,
+   "before_len": 20161,
+   "after_len": 21301,
+   "delta": 1140
+  },
+  {
+   "line": 8447,
+   "before_len": 5216,
+   "after_len": 5273,
+   "delta": 57
+  }
+ ]
+}

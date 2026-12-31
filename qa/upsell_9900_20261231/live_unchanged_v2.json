@@ -1,0 +1,18 @@
+{
+ "at_kst": "2026-12-31 21:15:40",
+ "server_md5": [
+  "a694d8e2c9ba59996f1ddce71ed11549  /var/www/paljagyeol/index.html",
+  "a694d8e2c9ba59996f1ddce71ed11549  /opt/paljagyeol/pages-repo/index.html",
+  "effb11710f803cf7944b5942171749fa  /opt/paljagyeol/topic_maker_v2.html",
+  "1185877 2026-12-31 19:58:13.299668352 +0900 /var/www/paljagyeol/index.html",
+  "9131125 2026-12-31 19:58:13.313667841 +0900 /opt/paljagyeol/topic_maker_v2.html",
+  "2026-12-31 21:15:42 KST"
+ ],
+ "server_date": "2026-12-31 21:15:43 KST",
+ "external": {
+  "status": 200,
+  "bytes": 1185877,
+  "md5": "a694d8e2c9ba59996f1ddce71ed11549",
+  "last_modified": "Thu, 31 Dec 2026 10:58:13 GMT"
+ }
+}

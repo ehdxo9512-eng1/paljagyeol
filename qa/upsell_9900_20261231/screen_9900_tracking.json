@@ -1,0 +1,45 @@
+{
+ "at_kst": "2026-12-31 21:16 KST",
+ "conclusion": "11쪽 9,900원 버튼 클릭은 /ev 이벤트 없음 · DB 기록 없음. 클릭 시 location.href=paljagyeol.com/?from990=<token> → GET /api/orders/<token>/continue 뿐(로그로만 수동 확인 가능).",
+ "files": {
+  "topic_maker_v2.html": "effb11710f803cf7944b5942171749fa",
+  "templates/screen.html": "a6ee8c9279978c9b18093eb7a90de0c0",
+  "pdfgen.py": "63395fa7b10500fa957d061c5b9eaefd",
+  "app.py": "93d8b84f68d971b2f3e159dc08637a90"
+ },
+ "screen_html_click_handler": "templates/screen.html:308-318 — querySelectorAll('#strip .t990cta') → click → location.href='https://paljagyeol.com/?from990='+encodeURIComponent(token). no fetch/sendBeacon/XMLHttpRequest/ev.",
+ "homepage_from990": "index.html a694d8e2 from990 block → fetch('https://api.paljagyeol.com/api/orders/<token>/continue'), no ev() call",
+ "api_continue": "app.py:1609-1660 api_order_continue — returns JSON only, no db.add_event",
+ "logs_today": {
+  "nginx_access_log_ev_requests": 1087,
+  "nginx_access_log_from990": 0,
+  "nginx_access_log_continue": 0,
+  "journal_continue_today": 0,
+  "journal_continue_all_time": 25
+ },
+ "db_event_types": {
+  "email_sent": 14,
+  "content_first_opened": 14,
+  "screen_started": 13,
+  "screen_ready": 13,
+  "latpeed_webhook_received": 10,
+  "latpeed_order_created": 10,
+  "free_trial_created": 4,
+  "refund_failed": 2,
+  "pdf_downloaded": 2,
+  "pdf_started": 1,
+  "pdf_ready": 1,
+  "latpeed_webhook_duplicate": 1
+ },
+ "latest_free_order_screen": {
+  "product_id": "topic_990",
+  "topic": "love",
+  "screen_status": "ready",
+  "pages": 11,
+  "last_page_cls": "pg t990next",
+  "last_page_head": "이어지는 이야기",
+  "t990cta_present": true,
+  "t990cta_onclick_or_href": false
+ },
+ "fix_if_wanted": "screen.html go() 에 sendBeacon('/ev?s=...') 한 줄 + 별도 배포 (지금은 미실행, 라이브 무변경)"
+}

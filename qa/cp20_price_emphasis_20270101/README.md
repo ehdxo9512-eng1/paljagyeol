@@ -25,7 +25,7 @@
 - 캡처: `captures/before_after_ny_2392_390.png`, `before_after_topic_prices_390.png`, `before_after_none_ny_390.png`, `before_after_none_prices_390.png` (BEFORE=v36 `277a2fce`)
 
 ## 합친 곳 (v36 → 합본, 겹침은 `ny()` 한 곳)
-- 3435 `prUpd` `#buy` 문구 1곳 · 8454 앞 `<style id="cp20cmp">` · 8493 `window.__cpUrl` 아래 헬퍼(OLD/PCT·deal·cmpHtml·__cpLbl) · 8534 `cards()` 정리 · 8540–8542 `cards()` · **8543–8548 `ny()`**(v36 8488–8491의 `#cpny` 블록 유지 + 조건/할인 줄) · 8549–8554 `dock()` · 8555 `sheet()`
+- 3435 `prUpd` `#buy` 문구 1곳 · 8454 앞 `<style id="cp20cmp">` · 8511 `window.__cpUrl` 아래 헬퍼(8512–8519: OLD/PCT·deal·cmpHtml·__cpLbl) · 8534 `cards()` 정리 · 8540–8542 `cards()` · **8543–8548 `ny()`**(v36 8488–8491의 `#cpny` 블록 유지 + 조건/할인 줄) · 8549–8554 `dock()` · 8555 `sheet()`
 - v36 요소(5872 "한국에서 태어난 시각 기준" 1줄, 8453 끝 `#cpny` CSS, 8561 클릭 `#cpny .cpgo`, 8566 `__cpBack`)는 손대지 않음
 - `diff/cp20_on_v36.diff` 참조
 

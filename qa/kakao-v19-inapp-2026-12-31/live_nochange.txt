@@ -1,0 +1,4 @@
+live check 2026-12-31 11:41:43 KST (GET only)
+GET https://paljagyeol.com/  status=200 md5=b8239e85ee5550cc1b47dd52a4198b34 bytes=1172309
+GET https://api.paljagyeol.com/api/kakao/free-trial  {"status": 200, "body": {"state": "open", "hasEmail": false, "order": null}}
+GET https://paljagyeol.com/privacy.html  {"status": 200, "md5": "2b52a166c57542a22d1b7e5fc8b73074", "bytes": 11406, "has_nickname": true, "has_purpose": true, "has_retention": true}

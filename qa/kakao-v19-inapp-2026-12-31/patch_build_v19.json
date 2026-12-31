@@ -1,0 +1,41 @@
+{
+ "src": "/workspace/work/paljagyeol/kakao-v19-2026-12-31/tmp/v19b_x/index.html",
+ "src_md5": "be3102bbe35b6fa65291176a47bf4dbf",
+ "src_bytes": 1174839,
+ "dst": "/workspace/work/paljagyeol/kakao-v19-2026-12-31/dist/index.html",
+ "dst_md5": "6c5faa25584dc4a7ef6b1a775e822495",
+ "dst_bytes": 1176961,
+ "delta_bytes": 2122,
+ "common_prefix_chars": 1143033,
+ "common_suffix_chars": 15,
+ "replacements": [
+  {
+   "i": "R4-kfHint-css",
+   "count": 1,
+   "old_len": 189,
+   "new_len": 1576,
+   "delta": 1387
+  },
+  {
+   "i": "R5-kfHint-html",
+   "count": 1,
+   "old_len": 158,
+   "new_len": 472,
+   "delta": 314
+  },
+  {
+   "i": "R6-v19tone-kfIn-css",
+   "count": 1,
+   "old_len": 14,
+   "new_len": 478,
+   "delta": 464
+  },
+  {
+   "i": "R7-kfToast-house-tone",
+   "count": 1,
+   "old_len": 354,
+   "new_len": 223,
+   "delta": -131
+  }
+ ]
+}

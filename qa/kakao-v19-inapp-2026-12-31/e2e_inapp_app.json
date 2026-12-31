@@ -1,0 +1,3434 @@
+{
+ "phase": "app",
+ "at_kst": "2026-12-31 11:34:10",
+ "checks": {
+  "APP-cashwalk-android-390 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-android-390 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-android-390 안내창 버튼 = 크롬에서 열기 / 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "chrome",
+      "크롬에서 열기"
+     ],
+     [
+      "kfcp",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-cashwalk-android-390 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「크롬에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-cashwalk-android-390 안내창 카드 화면 안 (343×374.1) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 154.9,
+     "bottom": 529.1,
+     "left": 23.5,
+     "right": 366.5,
+     "width": 343,
+     "height": 374.1
+    },
+    "vw": 390,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-cashwalk-android-390 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 49, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     },
+     {
+      "cls": "kfcp",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 412.5,
+       "bottom": 461.5,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 49
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(255, 231, 107)",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "border": "1px solid rgb(244, 205, 136)",
+      "hit": {
+       "cx": 195,
+       "cy": 437,
+       "hit": "kfcp",
+       "ok": true
+      },
+      "scrollW": 302,
+      "clientW": 302,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 467.3,
+       "bottom": 510.5,
+       "left": 107.6,
+       "right": 282.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 195,
+       "cy": 488.9,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 161.8,
+       "bottom": 204.9,
+       "left": 316.5,
+       "right": 359.6,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 338.1,
+       "cy": 183.3,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-android-390 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「크롬에서 열기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-android-390 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-cashwalk-android-390 주소 복사하기 → 버튼 「복사했어요. 크롬에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "복사했어요. 크롬에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 403.9,
+      "bottom": 453.9,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 50
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 195,
+      "cy": 428.9,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 302,
+     "clientW": 302,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-cashwalk-android-390 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ1NSwici"
+   }
+  },
+  "APP-cashwalk-android-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-cashwalk-android-320 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-android-320 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-android-320 안내창 버튼 = 크롬에서 열기 / 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "chrome",
+      "크롬에서 열기"
+     ],
+     [
+      "kfcp",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-cashwalk-android-320 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「크롬에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-cashwalk-android-320 안내창 카드 화면 안 (274.4×374.1) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 154.9,
+     "bottom": 529.1,
+     "left": 22.8,
+     "right": 297.2,
+     "width": 274.4,
+     "height": 374.1
+    },
+    "vw": 320,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-cashwalk-android-320 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 49, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     },
+     {
+      "cls": "kfcp",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 412.5,
+       "bottom": 461.5,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 49
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(255, 231, 107)",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "border": "1px solid rgb(244, 205, 136)",
+      "hit": {
+       "cx": 160,
+       "cy": 437,
+       "hit": "kfcp",
+       "ok": true
+      },
+      "scrollW": 248,
+      "clientW": 248,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 467.3,
+       "bottom": 510.5,
+       "left": 72.6,
+       "right": 247.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 160,
+       "cy": 488.9,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 161.8,
+       "bottom": 204.9,
+       "left": 247.2,
+       "right": 290.3,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 268.8,
+       "cy": 183.3,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-android-320 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「크롬에서 열기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-android-320 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-cashwalk-android-320 주소 복사하기 → 버튼 「복사했어요. 크롬에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "복사했어요. 크롬에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 403.9,
+      "bottom": 453.9,
+      "left": 35,
+      "right": 285,
+      "width": 250,
+      "height": 50
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 160,
+      "cy": 428.9,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 248,
+     "clientW": 248,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-cashwalk-android-320 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ1OSwici"
+   }
+  },
+  "APP-cashwalk-android-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-cashwalk-ios-390 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-ios-390 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-ios-390 안내창 버튼 = 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-cashwalk-ios-390 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「사파리에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-cashwalk-ios-390 안내창 카드 화면 안 (343×315.3) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 184.3,
+     "bottom": 499.7,
+     "left": 23.5,
+     "right": 366.5,
+     "width": 343,
+     "height": 315.3
+    },
+    "vw": 390,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-cashwalk-ios-390 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 437.9,
+       "bottom": 481.1,
+       "left": 107.6,
+       "right": 282.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 195,
+       "cy": 459.5,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 191.2,
+       "bottom": 234.3,
+       "left": 316.5,
+       "right": 359.6,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 338.1,
+       "cy": 212.7,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-ios-390 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「주소 복사하기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-ios-390 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-cashwalk-ios-390 주소 복사하기 → 버튼 「복사했어요. 사파리에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "복사했어요. 사파리에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 371.9,
+      "bottom": 423.9,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 52
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 397.9,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-cashwalk-ios-390 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ2Mywici"
+   }
+  },
+  "APP-cashwalk-ios-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-cashwalk-ios-320 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-ios-320 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-cashwalk-ios-320 안내창 버튼 = 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-cashwalk-ios-320 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「사파리에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-cashwalk-ios-320 안내창 카드 화면 안 (274.4×315.3) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 184.3,
+     "bottom": 499.7,
+     "left": 22.8,
+     "right": 297.2,
+     "width": 274.4,
+     "height": 315.3
+    },
+    "vw": 320,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-cashwalk-ios-320 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 437.9,
+       "bottom": 481.1,
+       "left": 72.6,
+       "right": 247.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 160,
+       "cy": 459.5,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 191.2,
+       "bottom": 234.3,
+       "left": 247.2,
+       "right": 290.3,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 268.8,
+       "cy": 212.7,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-ios-320 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「주소 복사하기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-cashwalk-ios-320 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-cashwalk-ios-320 주소 복사하기 → 버튼 「복사했어요. 사파리에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "복사했어요. 사파리에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 371.9,
+      "bottom": 423.9,
+      "left": 35,
+      "right": 285,
+      "width": 250,
+      "height": 52
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 397.9,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-cashwalk-ios-320 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ2Nywici"
+   }
+  },
+  "APP-cashwalk-ios-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-karrot-android-390 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-android-390 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-android-390 안내창 버튼 = 크롬에서 열기 / 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "chrome",
+      "크롬에서 열기"
+     ],
+     [
+      "kfcp",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-karrot-android-390 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「크롬에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-karrot-android-390 안내창 카드 화면 안 (343×374.1) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 154.9,
+     "bottom": 529.1,
+     "left": 23.5,
+     "right": 366.5,
+     "width": 343,
+     "height": 374.1
+    },
+    "vw": 390,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-karrot-android-390 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 49, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     },
+     {
+      "cls": "kfcp",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 412.5,
+       "bottom": 461.5,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 49
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(255, 231, 107)",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "border": "1px solid rgb(244, 205, 136)",
+      "hit": {
+       "cx": 195,
+       "cy": 437,
+       "hit": "kfcp",
+       "ok": true
+      },
+      "scrollW": 302,
+      "clientW": 302,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 467.3,
+       "bottom": 510.5,
+       "left": 107.6,
+       "right": 282.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 195,
+       "cy": 488.9,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 161.8,
+       "bottom": 204.9,
+       "left": 316.5,
+       "right": 359.6,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 338.1,
+       "cy": 183.3,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-android-390 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「크롬에서 열기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-android-390 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-karrot-android-390 주소 복사하기 → 버튼 「복사했어요. 크롬에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "복사했어요. 크롬에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 403.9,
+      "bottom": 453.9,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 50
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 195,
+      "cy": 428.9,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 302,
+     "clientW": 302,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-karrot-android-390 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ3MSwici"
+   }
+  },
+  "APP-karrot-android-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-karrot-android-320 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-android-320 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-android-320 안내창 버튼 = 크롬에서 열기 / 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "chrome",
+      "크롬에서 열기"
+     ],
+     [
+      "kfcp",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-karrot-android-320 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「크롬에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-karrot-android-320 안내창 카드 화면 안 (274.4×374.1) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 154.9,
+     "bottom": 529.1,
+     "left": 22.8,
+     "right": 297.2,
+     "width": 274.4,
+     "height": 374.1
+    },
+    "vw": 320,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-karrot-android-320 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 49, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     },
+     {
+      "cls": "kfcp",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 412.5,
+       "bottom": 461.5,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 49
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(255, 231, 107)",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "border": "1px solid rgb(244, 205, 136)",
+      "hit": {
+       "cx": 160,
+       "cy": 437,
+       "hit": "kfcp",
+       "ok": true
+      },
+      "scrollW": 248,
+      "clientW": 248,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 467.3,
+       "bottom": 510.5,
+       "left": 72.6,
+       "right": 247.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 160,
+       "cy": 488.9,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 161.8,
+       "bottom": 204.9,
+       "left": 247.2,
+       "right": 290.3,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 268.8,
+       "cy": 183.3,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-android-320 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「크롬에서 열기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "chrome",
+      "text": "크롬에서 열기",
+      "aria": null,
+      "rect": {
+       "top": 351.7,
+       "bottom": 402.7,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 377.2,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-android-320 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-karrot-android-320 주소 복사하기 → 버튼 「복사했어요. 크롬에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "복사했어요. 크롬에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 403.9,
+      "bottom": 453.9,
+      "left": 35,
+      "right": 285,
+      "width": 250,
+      "height": 50
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 160,
+      "cy": 428.9,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 248,
+     "clientW": 248,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-karrot-android-320 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ3NCwici"
+   }
+  },
+  "APP-karrot-android-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-karrot-ios-390 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-ios-390 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-ios-390 안내창 버튼 = 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-karrot-ios-390 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「사파리에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-karrot-ios-390 안내창 카드 화면 안 (343×315.3) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 184.3,
+     "bottom": 499.7,
+     "left": 23.5,
+     "right": 366.5,
+     "width": 343,
+     "height": 315.3
+    },
+    "vw": 390,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-karrot-ios-390 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 437.9,
+       "bottom": 481.1,
+       "left": 107.6,
+       "right": 282.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 195,
+       "cy": 459.5,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 191.2,
+       "bottom": 234.3,
+       "left": 316.5,
+       "right": 359.6,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 338.1,
+       "cy": 212.7,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-ios-390 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「주소 복사하기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 46,
+       "right": 344,
+       "width": 297.9,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "16px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 195,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 304,
+      "clientW": 304,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-ios-390 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-karrot-ios-390 주소 복사하기 → 버튼 「복사했어요. 사파리에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "복사했어요. 사파리에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 371.9,
+      "bottom": 423.9,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 52
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 397.9,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-karrot-ios-390 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ3OCwici"
+   }
+  },
+  "APP-karrot-ios-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-karrot-ios-320 로드 직후 #kfIn 없음 · kf-open=True · kfIn(loggedIn)=0": {
+   "pass": true,
+   "detail": {
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-ios-320 히어로 노란 단추 탭 → #kfIn 안내창 보임 (로그인 요청 0건)": {
+   "pass": true,
+   "detail": {
+    "shown": true,
+    "login": 0,
+    "toastOn": false,
+    "bodyCls": "has-tabbar kf-open"
+   }
+  },
+  "APP-karrot-ios-320 안내창 버튼 = 주소 복사하기 / 그냥 여기서 로그인하기": {
+   "pass": true,
+   "detail": {
+    "got": [
+     [
+      "pkgo",
+      "copy",
+      "주소 복사하기"
+     ],
+     [
+      "pkno",
+      "go",
+      "그냥 여기서 로그인하기"
+     ]
+    ]
+   }
+  },
+  "APP-karrot-ios-320 안내창 문구 — h2 「이 앱에서는 로그인이 / 멈출 수 있어요」 · p 「사파리에서 열고 / 카카오 로그인을 이어 가 주세요.」 · kfnt 「옮긴 뒤에는 생일을 다시 적어 주세요.」": {
+   "pass": true,
+   "detail": {
+    "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+    "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+    "em": "멈출 수 있어요",
+    "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요."
+   }
+  },
+  "APP-karrot-ios-320 안내창 카드 화면 안 (274.4×315.3) · fixed z=2147482500 · flex=flex · role=dialog aria-modal=true": {
+   "pass": true,
+   "detail": {
+    "card": {
+     "top": 184.3,
+     "bottom": 499.7,
+     "left": 22.8,
+     "right": 297.2,
+     "width": 274.4,
+     "height": 315.3
+    },
+    "vw": 320,
+    "vh": 664,
+    "z": "2147482500",
+    "display": "flex"
+   }
+  },
+  "APP-karrot-ios-320 안내창 버튼 hit True · 넘침없음 True · 높이 [51, 43.1] · X(aria=닫기, 높이 43.1) · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "btns": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     },
+     {
+      "cls": "pkno",
+      "a": "go",
+      "text": "그냥 여기서 로그인하기",
+      "aria": null,
+      "rect": {
+       "top": 437.9,
+       "bottom": 481.1,
+       "left": 72.6,
+       "right": 247.4,
+       "width": 174.7,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(185, 173, 168)",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "border": "0px none rgb(185, 173, 168)",
+      "hit": {
+       "cx": 160,
+       "cy": 459.5,
+       "hit": "pkno",
+       "ok": true
+      },
+      "scrollW": 178,
+      "clientW": 178,
+      "vis": true
+     }
+    ],
+    "x": [
+     {
+      "cls": "pkx",
+      "a": null,
+      "text": "×",
+      "aria": "닫기",
+      "rect": {
+       "top": 191.2,
+       "bottom": 234.3,
+       "left": 247.2,
+       "right": 290.3,
+       "width": 43.1,
+       "height": 43.1
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "none",
+      "color": "rgb(217, 205, 194)",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "border": "0px none rgb(217, 205, 194)",
+      "hit": {
+       "cx": 268.8,
+       "cy": 212.7,
+       "hit": "pkx",
+       "ok": true
+      },
+      "scrollW": 44,
+      "clientW": 44,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-ios-320 노란 단추(pkgo) 금빛 그라데이션(#ffe76b→#f4cd88) · 글자 #231900 굵게 · 「주소 복사하기」": {
+   "pass": true,
+   "detail": {
+    "pkgo": [
+     {
+      "cls": "pkgo",
+      "a": "copy",
+      "text": "주소 복사하기",
+      "aria": null,
+      "rect": {
+       "top": 381.1,
+       "bottom": 432.1,
+       "left": 37.5,
+       "right": 282.5,
+       "width": 245,
+       "height": 51
+      },
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+      "color": "rgb(35, 25, 0)",
+      "fontSize": "14.5px",
+      "fontWeight": "800",
+      "border": "0px none rgb(35, 25, 0)",
+      "hit": {
+       "cx": 160,
+       "cy": 406.6,
+       "hit": "pkgo",
+       "ok": true
+      },
+      "scrollW": 250,
+      "clientW": 250,
+      "vis": true
+     }
+    ]
+   }
+  },
+  "APP-karrot-ios-320 한옥 톤 카드 — 테두리 1px solid rgb(244, 205, 136) · 배경 linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%) · 글로우 rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "em": "rgb(255, 231, 107)"
+   }
+  },
+  "APP-karrot-ios-320 주소 복사하기 → 버튼 「복사했어요. 사파리에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "복사했어요. 사파리에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 371.9,
+      "bottom": 423.9,
+      "left": 35,
+      "right": 285,
+      "width": 250,
+      "height": 52
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 397.9,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-karrot-ios-320 「그냥 여기서 로그인하기」 → /api/auth/kakao/login 정확히 1건 · next=%2F%23pick · 도착 mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "url": "/api/auth/kakao/login?next=%2F%23pick",
+    "n": 1,
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNwaWNrIiwidCI6MTc5ODY4NDQ4Miwici"
+   }
+  },
+  "APP-karrot-ios-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-close-reopen X(닫기 aria=닫기) → 안내창 hidden · 로그인 요청 0": {
+   "pass": true,
+   "detail": {
+    "hidden": true,
+    "xaria": "닫기"
+   }
+  },
+  "APP-close-reopen X 닫은 뒤 다시 누르면 안내창 다시 보임": {
+   "pass": true,
+   "detail": {
+    "again": true
+   }
+  },
+  "APP-close-reopen 배경 탭 → hidden": {
+   "pass": true,
+   "detail": {
+    "hidden": true
+   }
+  },
+  "APP-close-reopen 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-chrome-timeout 「크롬에서 열기」 탭 → intent None · 1.8초 뒤 단추 「안 열리면 주소를 복사해 주세요」 · 안내창 유지=False": {
+   "pass": true,
+   "detail": {
+    "intent": [],
+    "btn": "안 열리면 주소를 복사해 주세요",
+    "hidden": false,
+    "url": "http://127.0.0.1:8800/"
+   }
+  },
+  "APP-chrome-timeout 주소 복사하기 → 버튼 「복사했어요. 크롬에 붙여 넣어 주세요」 · 클립보드 https://127.0.0.1:8800/": {
+   "pass": true,
+   "detail": {
+    "btn": {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "복사했어요. 크롬에 붙여 넣어 주세요",
+     "aria": null,
+     "rect": {
+      "top": 403.9,
+      "bottom": 453.9,
+      "left": 43,
+      "right": 347,
+      "width": 304,
+      "height": 50
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 195,
+      "cy": 428.9,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 302,
+     "clientW": 302,
+     "vis": true
+    },
+    "clip": "https://127.0.0.1:8800/",
+    "hidden": false,
+    "login": 0
+   }
+  },
+  "APP-chrome-timeout 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "APP-pjkfpop-path 주제 팝업(#pjKfPop 보임=True) 「카카오 로그인하고 무료로 받기」 → #kfIn 보임=True · 로그인 요청 0": {
+   "pass": true,
+   "detail": {
+    "popup": true,
+    "shown": true,
+    "login": 0
+   }
+  },
+  "APP-pjkfpop-path 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  }
+ },
+ "facts": {
+  "APP-cashwalk-android-390": {
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5096,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 390,
+    "width": 390,
+    "height": 664
+   },
+   "card": {
+    "top": 154.9,
+    "bottom": 529.1,
+    "left": 23.5,
+    "right": 366.5,
+    "width": 343,
+    "height": 374.1
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 161.8,
+      "bottom": 204.9,
+      "left": 316.5,
+      "right": 359.6,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 338.1,
+      "cy": 183.3,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "chrome",
+     "text": "크롬에서 열기",
+     "aria": null,
+     "rect": {
+      "top": 351.7,
+      "bottom": 402.7,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 377.2,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 412.5,
+      "bottom": 461.5,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 49
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 195,
+      "cy": 437,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 302,
+     "clientW": 302,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 467.3,
+      "bottom": 510.5,
+      "left": 107.6,
+      "right": 282.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 195,
+      "cy": 488.9,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-cashwalk-android-320": {
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5253,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 320,
+    "width": 320,
+    "height": 664
+   },
+   "card": {
+    "top": 154.9,
+    "bottom": 529.1,
+    "left": 22.8,
+    "right": 297.2,
+    "width": 274.4,
+    "height": 374.1
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 161.8,
+      "bottom": 204.9,
+      "left": 247.2,
+      "right": 290.3,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 268.8,
+      "cy": 183.3,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "chrome",
+     "text": "크롬에서 열기",
+     "aria": null,
+     "rect": {
+      "top": 351.7,
+      "bottom": 402.7,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 377.2,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 412.5,
+      "bottom": 461.5,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 49
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 160,
+      "cy": 437,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 248,
+     "clientW": 248,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 467.3,
+      "bottom": 510.5,
+      "left": 72.6,
+      "right": 247.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 160,
+      "cy": 488.9,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-cashwalk-ios-390": {
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5096,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 390,
+    "width": 390,
+    "height": 664
+   },
+   "card": {
+    "top": 184.3,
+    "bottom": 499.7,
+    "left": 23.5,
+    "right": 366.5,
+    "width": 343,
+    "height": 315.3
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 191.2,
+      "bottom": 234.3,
+      "left": 316.5,
+      "right": 359.6,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 338.1,
+      "cy": 212.7,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 381.1,
+      "bottom": 432.1,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 406.6,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 437.9,
+      "bottom": 481.1,
+      "left": 107.6,
+      "right": 282.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 195,
+      "cy": 459.5,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-cashwalk-ios-320": {
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5253,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 320,
+    "width": 320,
+    "height": 664
+   },
+   "card": {
+    "top": 184.3,
+    "bottom": 499.7,
+    "left": 22.8,
+    "right": 297.2,
+    "width": 274.4,
+    "height": 315.3
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 191.2,
+      "bottom": 234.3,
+      "left": 247.2,
+      "right": 290.3,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 268.8,
+      "cy": 212.7,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 381.1,
+      "bottom": 432.1,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 406.6,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 437.9,
+      "bottom": 481.1,
+      "left": 72.6,
+      "right": 247.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 160,
+      "cy": 459.5,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-karrot-android-390": {
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5096,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 390,
+    "width": 390,
+    "height": 664
+   },
+   "card": {
+    "top": 154.9,
+    "bottom": 529.1,
+    "left": 23.5,
+    "right": 366.5,
+    "width": 343,
+    "height": 374.1
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 161.8,
+      "bottom": 204.9,
+      "left": 316.5,
+      "right": 359.6,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 338.1,
+      "cy": 183.3,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "chrome",
+     "text": "크롬에서 열기",
+     "aria": null,
+     "rect": {
+      "top": 351.7,
+      "bottom": 402.7,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 377.2,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 412.5,
+      "bottom": 461.5,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 49
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 195,
+      "cy": 437,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 302,
+     "clientW": 302,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 467.3,
+      "bottom": 510.5,
+      "left": 107.6,
+      "right": 282.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 195,
+      "cy": 488.9,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-karrot-android-320": {
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5253,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 320,
+    "width": 320,
+    "height": 664
+   },
+   "card": {
+    "top": 154.9,
+    "bottom": 529.1,
+    "left": 22.8,
+    "right": 297.2,
+    "width": 274.4,
+    "height": 374.1
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "크롬에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 161.8,
+      "bottom": 204.9,
+      "left": 247.2,
+      "right": 290.3,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 268.8,
+      "cy": 183.3,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "chrome",
+     "text": "크롬에서 열기",
+     "aria": null,
+     "rect": {
+      "top": 351.7,
+      "bottom": 402.7,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 377.2,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    {
+     "cls": "kfcp",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 412.5,
+      "bottom": 461.5,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 49
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "15px",
+     "fontWeight": "700",
+     "border": "1px solid rgb(244, 205, 136)",
+     "hit": {
+      "cx": 160,
+      "cy": 437,
+      "hit": "kfcp",
+      "ok": true
+     },
+     "scrollW": 248,
+     "clientW": 248,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 467.3,
+      "bottom": 510.5,
+      "left": 72.6,
+      "right": 247.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 160,
+      "cy": 488.9,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-karrot-ios-390": {
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5096,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 390,
+    "width": 390,
+    "height": 664
+   },
+   "card": {
+    "top": 184.3,
+    "bottom": 499.7,
+    "left": 23.5,
+    "right": 366.5,
+    "width": 343,
+    "height": 315.3
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 191.2,
+      "bottom": 234.3,
+      "left": 316.5,
+      "right": 359.6,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 338.1,
+      "cy": 212.7,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 381.1,
+      "bottom": 432.1,
+      "left": 46,
+      "right": 344,
+      "width": 297.9,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "16px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 195,
+      "cy": 406.6,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 304,
+     "clientW": 304,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 437.9,
+      "bottom": 481.1,
+      "left": 107.6,
+      "right": 282.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 195,
+      "cy": 459.5,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  },
+  "APP-karrot-ios-320": {
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "docH": 5253,
+   "bodyCls": "has-tabbar kf-open",
+   "kfIn": 0,
+   "toastOn": false,
+   "broken": 0,
+   "exists": true,
+   "hidden": false,
+   "display": "flex",
+   "vis": true,
+   "position": "fixed",
+   "zIndex": "2147482500",
+   "role": "dialog",
+   "ariaModal": "true",
+   "cls": "pkpop",
+   "rect": {
+    "top": 0,
+    "bottom": 664,
+    "left": 0,
+    "right": 320,
+    "width": 320,
+    "height": 664
+   },
+   "card": {
+    "top": 184.3,
+    "bottom": 499.7,
+    "left": 22.8,
+    "right": 297.2,
+    "width": 274.4,
+    "height": 315.3
+   },
+   "cardBg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "cardBorder": "1px solid rgb(244, 205, 136)",
+   "cardShadow": "rgba(0, 0, 0, 0.867) 0px 24px 64px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.19) 0px 0px 34px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "cardRadius": "22px",
+   "h2": "이 앱에서는 로그인이\n멈출 수 있어요",
+   "em": "멈출 수 있어요",
+   "emColor": "rgb(255, 231, 107)",
+   "h2Font": "Hahmlet, serif",
+   "p": "사파리에서 열고\n카카오 로그인을 이어 가 주세요.",
+   "pFont": "15px",
+   "kfnt": "옮긴 뒤에는 생일을 다시 적어 주세요.",
+   "kfntColor": "rgb(185, 173, 168)",
+   "btns": [
+    {
+     "cls": "pkx",
+     "a": null,
+     "text": "×",
+     "aria": "닫기",
+     "rect": {
+      "top": 191.2,
+      "bottom": 234.3,
+      "left": 247.2,
+      "right": 290.3,
+      "width": 43.1,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(217, 205, 194)",
+     "fontSize": "26px",
+     "fontWeight": "400",
+     "border": "0px none rgb(217, 205, 194)",
+     "hit": {
+      "cx": 268.8,
+      "cy": 212.7,
+      "hit": "pkx",
+      "ok": true
+     },
+     "scrollW": 44,
+     "clientW": 44,
+     "vis": true
+    },
+    {
+     "cls": "pkgo",
+     "a": "copy",
+     "text": "주소 복사하기",
+     "aria": null,
+     "rect": {
+      "top": 381.1,
+      "bottom": 432.1,
+      "left": 37.5,
+      "right": 282.5,
+      "width": 245,
+      "height": 51
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontSize": "14.5px",
+     "fontWeight": "800",
+     "border": "0px none rgb(35, 25, 0)",
+     "hit": {
+      "cx": 160,
+      "cy": 406.6,
+      "hit": "pkgo",
+      "ok": true
+     },
+     "scrollW": 250,
+     "clientW": 250,
+     "vis": true
+    },
+    {
+     "cls": "pkno",
+     "a": "go",
+     "text": "그냥 여기서 로그인하기",
+     "aria": null,
+     "rect": {
+      "top": 437.9,
+      "bottom": 481.1,
+      "left": 72.6,
+      "right": 247.4,
+      "width": 174.7,
+      "height": 43.1
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "none",
+     "color": "rgb(185, 173, 168)",
+     "fontSize": "14px",
+     "fontWeight": "500",
+     "border": "0px none rgb(185, 173, 168)",
+     "hit": {
+      "cx": 160,
+      "cy": 459.5,
+      "hit": "pkno",
+      "ok": true
+     },
+     "scrollW": 178,
+     "clientW": 178,
+     "vis": true
+    }
+   ]
+  }
+ },
+ "fail_count": 0,
+ "total": 97,
+ "pass_count": 97
+}

@@ -1,0 +1,224 @@
+{
+ "phase": "reg",
+ "at_kst": "2026-12-31 11:36:16",
+ "checks": {
+  "REG-kakaotalk-android 로드 직후 #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "exists": false
+   }
+  },
+  "REG-kakaotalk-android 히어로 → #kfIn 없이 바로 /api/auth/kakao/login 1건 → mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "arr": true,
+    "exists": false
+   }
+  },
+  "REG-kakaotalk-android 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-kakaotalk-android 2/17 카드 문구 「카카오 로그인하고 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "카카오 로그인하고 무료로 받기"
+   }
+  },
+  "REG-kakaotalk-android 카드 버튼 → draft 1건 → login 1건(next free) → mock-authorize · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "draft": 1,
+    "login": 1,
+    "url": "/api/auth/kakao/login?next=%2F%23free%3DPU63UE66",
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNmcmVlPVBVNjNVRTY2Iiwi"
+   }
+  },
+  "REG-kakaotalk-android 페이지 오류 0(카드)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-kakaotalk-android 로그인(모의 동의) → 힌트/토스트 표시 · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "exists": false
+   }
+  },
+  "REG-kakaotalk-android 로그인 후 2/17 카드 문구 「990원 맛보기 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "990원 맛보기 무료로 받기"
+   }
+  },
+  "REG-kakaotalk-android 로그인 후 하단 바 「990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "bar": "990원 맛보기 1회 무료"
+   }
+  },
+  "REG-kakaotalk-android 페이지 오류 0(로그인)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-kakaotalk-ios 로드 직후 #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "exists": false
+   }
+  },
+  "REG-kakaotalk-ios 히어로 → #kfIn 없이 바로 /api/auth/kakao/login 1건 → mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "arr": true,
+    "exists": false
+   }
+  },
+  "REG-kakaotalk-ios 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-kakaotalk-ios 2/17 카드 문구 「카카오 로그인하고 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "카카오 로그인하고 무료로 받기"
+   }
+  },
+  "REG-kakaotalk-ios 카드 버튼 → draft 1건 → login 1건(next free) → mock-authorize · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "draft": 1,
+    "login": 1,
+    "url": "/api/auth/kakao/login?next=%2F%23free%3DPK2TJ83N",
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNmcmVlPVBLMlRKODNOIiwi"
+   }
+  },
+  "REG-kakaotalk-ios 페이지 오류 0(카드)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-chrome-android 로드 직후 #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "exists": false
+   }
+  },
+  "REG-chrome-android 히어로 → #kfIn 없이 바로 /api/auth/kakao/login 1건 → mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "arr": true,
+    "exists": false
+   }
+  },
+  "REG-chrome-android 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-chrome-android 2/17 카드 문구 「카카오 로그인하고 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "카카오 로그인하고 무료로 받기"
+   }
+  },
+  "REG-chrome-android 카드 버튼 → draft 1건 → login 1건(next free) → mock-authorize · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "draft": 1,
+    "login": 1,
+    "url": "/api/auth/kakao/login?next=%2F%23free%3DJ8885UWS",
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNmcmVlPUo4ODg1VVdTIiwi"
+   }
+  },
+  "REG-chrome-android 페이지 오류 0(카드)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-chrome-android 로그인(모의 동의) → 힌트/토스트 표시 · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "exists": false
+   }
+  },
+  "REG-chrome-android 로그인 후 2/17 카드 문구 「990원 맛보기 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "990원 맛보기 무료로 받기"
+   }
+  },
+  "REG-chrome-android 로그인 후 하단 바 「990원 맛보기 1회 무료」": {
+   "pass": true,
+   "detail": {
+    "bar": "990원 맛보기 1회 무료"
+   }
+  },
+  "REG-chrome-android 페이지 오류 0(로그인)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-chrome-desktop 로드 직후 #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "exists": false
+   }
+  },
+  "REG-chrome-desktop 히어로 → #kfIn 없이 바로 /api/auth/kakao/login 1건 → mock-authorize=True": {
+   "pass": true,
+   "detail": {
+    "login": 1,
+    "arr": true,
+    "exists": false
+   }
+  },
+  "REG-chrome-desktop 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "REG-chrome-desktop 2/17 카드 문구 「카카오 로그인하고 무료로 받기」": {
+   "pass": true,
+   "detail": {
+    "text": "카카오 로그인하고 무료로 받기"
+   }
+  },
+  "REG-chrome-desktop 카드 버튼 → draft 1건 → login 1건(next free) → mock-authorize · #kfIn 없음": {
+   "pass": true,
+   "detail": {
+    "draft": 1,
+    "login": 1,
+    "url": "/api/auth/kakao/login?next=%2F%23free%3DEG3RA3WW",
+    "cur": "http://127.0.0.1:8787/api/auth/kakao/mock-authorize?state=eyJuIjoiLyNmcmVlPUVHM1JBM1dXIiwi"
+   }
+  },
+  "REG-chrome-desktop 페이지 오류 0(카드)": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  }
+ },
+ "facts": {},
+ "fail_count": 0,
+ "total": 32,
+ "pass_count": 32
+}

@@ -1,0 +1,883 @@
+{
+ "phase": "hint",
+ "at_kst": "2026-12-31 11:38:10",
+ "checks": {
+  "HINT-before-390 v18(전) 힌트 — bg rgb(28, 37, 70) · border 1px solid rgb(244, 205, 136) · 「로그인했어요. 주제를 고르고 생일을 넣으면 / 990원 맛보기를 한 번 무료로 받아요.」": {
+   "pass": true,
+   "detail": {
+    "bg": "rgb(28, 37, 70)",
+    "border": "1px solid rgb(244, 205, 136)",
+    "text": "로그인했어요. 주제를 고르고 생일을 넣으면\n990원 맛보기를 한 번 무료로 받아요."
+   }
+  },
+  "HINT-before-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-before-320 v18(전) 힌트 — bg rgb(28, 37, 70) · border 1px solid rgb(244, 205, 136) · 「로그인했어요. 주제를 고르고 생일을 넣으면 / 990원 맛보기를 한 번 무료로 받아요.」": {
+   "pass": true,
+   "detail": {
+    "bg": "rgb(28, 37, 70)",
+    "border": "1px solid rgb(244, 205, 136)",
+    "text": "로그인했어요. 주제를 고르고 생일을 넣으면\n990원 맛보기를 한 번 무료로 받아요."
+   }
+  },
+  "HINT-before-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-open-390 한옥 톤 배너 — 테두리 1px solid rgb(244, 205, 136) · 딥네이비 그라데이션 OK · 글로우 rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28p",
+    "rect": {
+     "top": 14.8,
+     "bottom": 142.8,
+     "left": 31,
+     "right": 359,
+     "width": 328,
+     "height": 128
+    }
+   }
+  },
+  "HINT-open-390 금빛 알약 배지 「🎁 로그인 완료 · 첫 1회 무료」 — bgImg gradient · color rgb(35, 25, 0) · w 800 · r 999px · 1줄": {
+   "pass": true,
+   "detail": {
+    "badge": {
+     "text": "🎁 로그인 완료 · 첫 1회 무료",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontWeight": "800",
+     "fontSize": "12.5px",
+     "display": "inline-flex",
+     "radius": "999px",
+     "rect": {
+      "top": 31.8,
+      "bottom": 58.4,
+      "left": 104.3,
+      "right": 285.7,
+      "width": 181.4,
+      "height": 26.6
+     },
+     "lines": 1
+    }
+   }
+  },
+  "HINT-open-390 본문 「990원 맛보기 1회 무료」 금빛 볼드 (rgb(255, 231, 107) · 21px · w 800 · 1줄)": {
+   "pass": true,
+   "detail": {
+    "main": {
+     "text": "990원 맛보기 1회 무료",
+     "cls": "kfh-main",
+     "color": "rgb(255, 231, 107)",
+     "fontWeight": "800",
+     "fontSize": "21px",
+     "lines": 1,
+     "rect": {
+      "top": 69.4,
+      "bottom": 97.8,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 28.3
+     },
+     "scrollW": 294,
+     "clientW": 294
+    }
+   }
+  },
+  "HINT-open-390 아래줄 「주제를 고르고 생일을 넣으면 바로 열려요.」 14px · 1줄 (≤2)": {
+   "pass": true,
+   "detail": {
+    "sub": {
+     "text": "주제를 고르고 생일을 넣으면 바로 열려요.",
+     "color": "rgb(228, 216, 203)",
+     "fontSize": "14px",
+     "lines": 1,
+     "rect": {
+      "top": 103.8,
+      "bottom": 124.8,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 21
+     },
+     "scrollW": 294,
+     "clientW": 294
+    }
+   }
+  },
+  "HINT-open-390 배너 화면 안 (328×128 · top 14.8) · 배지1+본문1+아래1 = 3줄 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "rect": {
+     "top": 14.8,
+     "bottom": 142.8,
+     "left": 31,
+     "right": 359,
+     "width": 328,
+     "height": 128
+    },
+    "lines": 3
+   }
+  },
+  "HINT-open-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-open-320 한옥 톤 배너 — 테두리 1px solid rgb(244, 205, 136) · 딥네이비 그라데이션 OK · 글로우 rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, ": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+    "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28p",
+    "rect": {
+     "top": 15.1,
+     "bottom": 132,
+     "left": 31,
+     "right": 289,
+     "width": 258,
+     "height": 116.9
+    }
+   }
+  },
+  "HINT-open-320 금빛 알약 배지 「🎁 로그인 완료 · 첫 1회 무료」 — bgImg gradient · color rgb(35, 25, 0) · w 800 · r 999px · 1줄": {
+   "pass": true,
+   "detail": {
+    "badge": {
+     "text": "🎁 로그인 완료 · 첫 1회 무료",
+     "bg": "rgba(0, 0, 0, 0)",
+     "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+     "color": "rgb(35, 25, 0)",
+     "fontWeight": "800",
+     "fontSize": "11.8px",
+     "display": "inline-flex",
+     "radius": "999px",
+     "rect": {
+      "top": 32.1,
+      "bottom": 55.9,
+      "left": 75.6,
+      "right": 244.4,
+      "width": 168.8,
+      "height": 23.7
+     },
+     "lines": 1
+    }
+   }
+  },
+  "HINT-open-320 본문 「990원 맛보기 1회 무료」 금빛 볼드 (rgb(255, 231, 107) · 19px · w 800 · 1줄)": {
+   "pass": true,
+   "detail": {
+    "main": {
+     "text": "990원 맛보기 1회 무료",
+     "cls": "kfh-main",
+     "color": "rgb(255, 231, 107)",
+     "fontWeight": "800",
+     "fontSize": "19px",
+     "lines": 1,
+     "rect": {
+      "top": 64.9,
+      "bottom": 90.5,
+      "left": 43,
+      "right": 277,
+      "width": 234,
+      "height": 25.6
+     },
+     "scrollW": 234,
+     "clientW": 234
+    }
+   }
+  },
+  "HINT-open-320 아래줄 「주제를 고르고 생일을 넣으면 바로 열려요.」 13px · 1줄 (≤2)": {
+   "pass": true,
+   "detail": {
+    "sub": {
+     "text": "주제를 고르고 생일을 넣으면 바로 열려요.",
+     "color": "rgb(228, 216, 203)",
+     "fontSize": "13px",
+     "lines": 1,
+     "rect": {
+      "top": 96.5,
+      "bottom": 116,
+      "left": 43,
+      "right": 277,
+      "width": 234,
+      "height": 19.5
+     },
+     "scrollW": 234,
+     "clientW": 234
+    }
+   }
+  },
+  "HINT-open-320 배너 화면 안 (258×116.9 · top 15.1) · 배지1+본문1+아래1 = 3줄 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "rect": {
+     "top": 15.1,
+     "bottom": 132,
+     "left": 31,
+     "right": 289,
+     "width": 258,
+     "height": 116.9
+    },
+    "lines": 3
+   }
+  },
+  "HINT-open-320 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-used-order-390 (준비) 무료 맛보기 받기 완료 창 「맛보기가 다 됐어요」": {
+   "pass": true,
+   "detail": {
+    "done": "맛보기가 다 됐어요"
+   }
+  },
+  "HINT-used-order-390 재로그인 후 서버 state=used · order=ready": {
+   "pass": true,
+   "detail": {
+    "state": "used",
+    "hasEmail": true,
+    "order": {
+     "status": "ready",
+     "openPath": "/report/LGcpqCtLR3kdRjvkKcIYZi7HPFg8WupG/screen",
+     "mail": "sent"
+    }
+   }
+  },
+  "HINT-used-order-390 used+order 힌트 「무료 맛보기는 이미 받으셨어요」 / 「보관함에서 다시 볼 수 있어요.」 (배지 없음=True)": {
+   "pass": true,
+   "detail": {
+    "main": {
+     "text": "무료 맛보기는 이미 받으셨어요",
+     "cls": "kfh-main",
+     "color": "rgb(255, 231, 107)",
+     "fontWeight": "800",
+     "fontSize": "21px",
+     "lines": 1,
+     "rect": {
+      "top": 31.8,
+      "bottom": 60.2,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 28.3
+     },
+     "scrollW": 294,
+     "clientW": 294
+    },
+    "sub": {
+     "text": "보관함에서 다시 볼 수 있어요.",
+     "color": "rgb(228, 216, 203)",
+     "fontSize": "14px",
+     "lines": 1,
+     "rect": {
+      "top": 66.2,
+      "bottom": 87.2,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 21
+     },
+     "scrollW": 294,
+     "clientW": 294
+    },
+    "badge": null
+   }
+  },
+  "HINT-used-order-390 used+order 배너 테두리 1px solid rgb(244, 205, 136) · bg 그라데이션 · 본문 1줄+아래 1줄": {
+   "pass": true,
+   "detail": {
+    "rect": {
+     "top": 14.8,
+     "bottom": 105.2,
+     "left": 31,
+     "right": 359,
+     "width": 328,
+     "height": 90.3
+    },
+    "lines": 4
+   }
+  },
+  "HINT-used-order-390 보관함 API /api/library 항목 1건 · amount=0 무료 맛보기 1건 (order/topic_990/0/kakao_free)": {
+   "pass": true,
+   "detail": {
+    "count": 1,
+    "free": [
+     {
+      "id": 1,
+      "kind": "order",
+      "title": "재물·돈길 · 핵심 한 장",
+      "productId": "topic_990",
+      "amount": 0,
+      "claimMethod": "kakao_free",
+      "openable": true
+     }
+    ]
+   }
+  },
+  "HINT-used-order-390 보관함 탭 화면 — 「팔자결 게스트hus390em님 보관함 내가 본 풀이를 한곳에 모아 뒀어요 결제한 풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요. 전체 1 화면 1 PDF 무료 내 풀이 내 보관」": {
+   "pass": true,
+   "detail": {
+    "txt": "팔자결 게스트hus390em님 보관함 내가 본 풀이를 한곳에 모아 뒀어요 결제한 풀이는 30일 동안 열 수 있어요. 카카오로 로그인하면 다른 기기에서도 볼 수 있어요. 전체 1 화면 1 PDF 무료 내 풀이 내 보관함 재물 재물·돈길 재물·돈길 · 핵심 한 장 화면 · 12월 31일 이어 보기 30일이 지난 풀이는 보관 기간이 끝나 안 보여요 다음에 볼 풀",
+    "empty": false
+   }
+  },
+  "HINT-used-order-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-used-noorder-390 (준비) 무료 맛보기 받기 완료 「맛보기가 다 됐어요」": {
+   "pass": true,
+   "detail": {
+    "done": "맛보기가 다 됐어요"
+   }
+  },
+  "HINT-used-noorder-390 POST /api/auth/unlink → 200 {'ok': True, 'unlinked': True}": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "body": {
+     "ok": true,
+     "unlinked": true
+    }
+   }
+  },
+  "HINT-used-noorder-390 재로그인 후 서버 state=used · order=None": {
+   "pass": true,
+   "detail": {
+    "state": "used",
+    "hasEmail": true,
+    "order": null
+   }
+  },
+  "HINT-used-noorder-390 used+noorder 문구 「카카오 990원 무료 맛보기는 이미 사용하셨어요.」 / 「연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.」 — 「보관함」 문구 없음=True": {
+   "pass": true,
+   "detail": {
+    "main": {
+     "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.",
+     "cls": "kfh-main kfh-long",
+     "color": "rgb(255, 231, 107)",
+     "fontWeight": "800",
+     "fontSize": "17.5px",
+     "lines": 2,
+     "rect": {
+      "top": 31.8,
+      "bottom": 80.8,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 49
+     },
+     "scrollW": 294,
+     "clientW": 294
+    },
+    "sub": {
+     "text": "연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+     "color": "rgb(228, 216, 203)",
+     "fontSize": "14px",
+     "lines": 2,
+     "rect": {
+      "top": 86.8,
+      "bottom": 128.8,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 42
+     },
+     "scrollW": 294,
+     "clientW": 294
+    }
+   }
+  },
+  "HINT-used-noorder-390 used+noorder 배너 328×132 · 본문 2줄+아래 2줄 · 가로넘침 0": {
+   "pass": true,
+   "detail": {
+    "rect": {
+     "top": 14.8,
+     "bottom": 146.8,
+     "left": 31,
+     "right": 359,
+     "width": 328,
+     "height": 132
+    },
+    "lines": 6,
+    "sub": {
+     "text": "연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+     "color": "rgb(228, 216, 203)",
+     "fontSize": "14px",
+     "lines": 2,
+     "rect": {
+      "top": 86.8,
+      "bottom": 128.8,
+      "left": 48,
+      "right": 342,
+      "width": 294,
+      "height": 42
+     },
+     "scrollW": 294,
+     "clientW": 294
+    }
+   }
+  },
+  "HINT-used-noorder-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  },
+  "HINT-used-noorder-toast-390 결과 화면 복귀(#xtp 없음=True) → #kfToast 폴백 「카카오 990원 무료 맛보기는 이미 사용하셨어요.」 / 「연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.」": {
+   "pass": true,
+   "detail": {
+    "cls": "on",
+    "xtp": false,
+    "main": {
+     "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "17.5px"
+    },
+    "sub": {
+     "text": "연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+     "color": "rgb(228, 216, 203)"
+    }
+   }
+  },
+  "HINT-used-noorder-toast-390 #kfToast 한옥 톤 — 테두리 1px solid rgb(244, 205, 136) · bg linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41 · 본문 금빛 rgb(255, 231, 107) · 화면 안 {'top': 461, 'left': 16, 'right': 374, 'bottom': 572}": {
+   "pass": true,
+   "detail": {
+    "border": "1px solid rgb(244, 205, 136)",
+    "rect": {
+     "top": 461,
+     "left": 16,
+     "right": 374,
+     "bottom": 572
+    },
+    "main": {
+     "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.",
+     "color": "rgb(255, 231, 107)",
+     "fontSize": "17.5px"
+    }
+   }
+  },
+  "HINT-used-noorder-toast-390 페이지 오류 0": {
+   "pass": true,
+   "detail": {
+    "pageerror": []
+   }
+  }
+ },
+ "facts": {
+  "HINT-before-390": {
+   "exists": true,
+   "rect": {
+    "top": 14.8,
+    "bottom": 89.3,
+    "left": 31,
+    "right": 359,
+    "width": 328,
+    "height": 74.5
+   },
+   "text": "로그인했어요. 주제를 고르고 생일을 넣으면\n990원 맛보기를 한 번 무료로 받아요.",
+   "html": "로그인했어요. 주제를 고르고 생일을 넣으면<br>990원 맛보기를 한 번 무료로 받아요.",
+   "bodyText": "로그인했어요. 주제를 고르고 생일을 넣으면990원 맛보기를 한 번 무료로 받아요.",
+   "bgImg": "none",
+   "bgColor": "rgb(28, 37, 70)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "14px",
+   "pad": "13px 14px",
+   "shadow": "none",
+   "lines": 2,
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": null,
+   "main": null,
+   "sub": null
+  },
+  "HINT-before-320": {
+   "exists": true,
+   "rect": {
+    "top": 15.1,
+    "bottom": 112.9,
+    "left": 31,
+    "right": 289,
+    "width": 258,
+    "height": 97.8
+   },
+   "text": "로그인했어요. 주제를 고르고 생일을 넣으면\n990원 맛보기를 한 번 무료로 받아요.",
+   "html": "로그인했어요. 주제를 고르고 생일을 넣으면<br>990원 맛보기를 한 번 무료로 받아요.",
+   "bodyText": "로그인했어요. 주제를 고르고 생일을 넣으면990원 맛보기를 한 번 무료로 받아요.",
+   "bgImg": "none",
+   "bgColor": "rgb(28, 37, 70)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "14px",
+   "pad": "13px 14px",
+   "shadow": "none",
+   "lines": 3,
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": null,
+   "main": null,
+   "sub": null
+  },
+  "HINT-open-390": {
+   "exists": true,
+   "rect": {
+    "top": 14.8,
+    "bottom": 142.8,
+    "left": 31,
+    "right": 359,
+    "width": 328,
+    "height": 128
+   },
+   "text": "🎁 로그인 완료 · 첫 1회 무료\n990원 맛보기 1회 무료\n주제를 고르고 생일을 넣으면 바로 열려요.",
+   "html": "<span class=\"kfh-badge\">🎁 로그인 완료 · 첫 1회 무료</span><span class=\"kfh-main\">990원 맛보기 1회 무료</span><span class=\"kfh-sub\">주제를 고르고 생일을 넣으면 바로 열려요.</span>",
+   "bodyText": "🎁 로그인 완료 · 첫 1회 무료990원 맛보기 1회 무료주제를 고르고 생일을 넣으면 바로 열려요.",
+   "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "18px",
+   "pad": "16px 16px 17px",
+   "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "lines": 6,
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": {
+    "text": "🎁 로그인 완료 · 첫 1회 무료",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+    "color": "rgb(35, 25, 0)",
+    "fontWeight": "800",
+    "fontSize": "12.5px",
+    "display": "inline-flex",
+    "radius": "999px",
+    "rect": {
+     "top": 31.8,
+     "bottom": 58.4,
+     "left": 104.3,
+     "right": 285.7,
+     "width": 181.4,
+     "height": 26.6
+    },
+    "lines": 1
+   },
+   "main": {
+    "text": "990원 맛보기 1회 무료",
+    "cls": "kfh-main",
+    "color": "rgb(255, 231, 107)",
+    "fontWeight": "800",
+    "fontSize": "21px",
+    "lines": 1,
+    "rect": {
+     "top": 69.4,
+     "bottom": 97.8,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 28.3
+    },
+    "scrollW": 294,
+    "clientW": 294
+   },
+   "sub": {
+    "text": "주제를 고르고 생일을 넣으면 바로 열려요.",
+    "color": "rgb(228, 216, 203)",
+    "fontSize": "14px",
+    "lines": 1,
+    "rect": {
+     "top": 103.8,
+     "bottom": 124.8,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 21
+    },
+    "scrollW": 294,
+    "clientW": 294
+   }
+  },
+  "HINT-open-320": {
+   "exists": true,
+   "rect": {
+    "top": 15.1,
+    "bottom": 132,
+    "left": 31,
+    "right": 289,
+    "width": 258,
+    "height": 116.9
+   },
+   "text": "🎁 로그인 완료 · 첫 1회 무료\n990원 맛보기 1회 무료\n주제를 고르고 생일을 넣으면 바로 열려요.",
+   "html": "<span class=\"kfh-badge\">🎁 로그인 완료 · 첫 1회 무료</span><span class=\"kfh-main\">990원 맛보기 1회 무료</span><span class=\"kfh-sub\">주제를 고르고 생일을 넣으면 바로 열려요.</span>",
+   "bodyText": "🎁 로그인 완료 · 첫 1회 무료990원 맛보기 1회 무료주제를 고르고 생일을 넣으면 바로 열려요.",
+   "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "16px",
+   "pad": "14px 11px 15px",
+   "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "lines": 6,
+   "vw": 320,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": {
+    "text": "🎁 로그인 완료 · 첫 1회 무료",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImg": "linear-gradient(rgb(255, 231, 107), rgb(244, 205, 136))",
+    "color": "rgb(35, 25, 0)",
+    "fontWeight": "800",
+    "fontSize": "11.8px",
+    "display": "inline-flex",
+    "radius": "999px",
+    "rect": {
+     "top": 32.1,
+     "bottom": 55.9,
+     "left": 75.6,
+     "right": 244.4,
+     "width": 168.8,
+     "height": 23.7
+    },
+    "lines": 1
+   },
+   "main": {
+    "text": "990원 맛보기 1회 무료",
+    "cls": "kfh-main",
+    "color": "rgb(255, 231, 107)",
+    "fontWeight": "800",
+    "fontSize": "19px",
+    "lines": 1,
+    "rect": {
+     "top": 64.9,
+     "bottom": 90.5,
+     "left": 43,
+     "right": 277,
+     "width": 234,
+     "height": 25.6
+    },
+    "scrollW": 234,
+    "clientW": 234
+   },
+   "sub": {
+    "text": "주제를 고르고 생일을 넣으면 바로 열려요.",
+    "color": "rgb(228, 216, 203)",
+    "fontSize": "13px",
+    "lines": 1,
+    "rect": {
+     "top": 96.5,
+     "bottom": 116,
+     "left": 43,
+     "right": 277,
+     "width": 234,
+     "height": 19.5
+    },
+    "scrollW": 234,
+    "clientW": 234
+   }
+  },
+  "HINT-used-order-390": {
+   "exists": true,
+   "rect": {
+    "top": 14.8,
+    "bottom": 105.2,
+    "left": 31,
+    "right": 359,
+    "width": 328,
+    "height": 90.3
+   },
+   "text": "무료 맛보기는 이미 받으셨어요\n보관함에서 다시 볼 수 있어요.",
+   "html": "<span class=\"kfh-main\">무료 맛보기는 이미 받으셨어요</span><span class=\"kfh-sub\">보관함에서 다시 볼 수 있어요.</span>",
+   "bodyText": "무료 맛보기는 이미 받으셨어요보관함에서 다시 볼 수 있어요.",
+   "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "18px",
+   "pad": "16px 16px 17px",
+   "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "lines": 4,
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": null,
+   "main": {
+    "text": "무료 맛보기는 이미 받으셨어요",
+    "cls": "kfh-main",
+    "color": "rgb(255, 231, 107)",
+    "fontWeight": "800",
+    "fontSize": "21px",
+    "lines": 1,
+    "rect": {
+     "top": 31.8,
+     "bottom": 60.2,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 28.3
+    },
+    "scrollW": 294,
+    "clientW": 294
+   },
+   "sub": {
+    "text": "보관함에서 다시 볼 수 있어요.",
+    "color": "rgb(228, 216, 203)",
+    "fontSize": "14px",
+    "lines": 1,
+    "rect": {
+     "top": 66.2,
+     "bottom": 87.2,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 21
+    },
+    "scrollW": 294,
+    "clientW": 294
+   }
+  },
+  "HINT-used-order-390_ft": {
+   "state": "used",
+   "hasEmail": true,
+   "order": {
+    "status": "ready",
+    "openPath": "/report/LGcpqCtLR3kdRjvkKcIYZi7HPFg8WupG/screen",
+    "mail": "sent"
+   }
+  },
+  "library_api": {
+   "loggedIn": true,
+   "items": [
+    {
+     "id": 1,
+     "kind": "order",
+     "title": "재물·돈길 · 핵심 한 장",
+     "topic": "wealth",
+     "topicLabel": "재물·돈길",
+     "productId": "topic_990",
+     "amount": 0,
+     "deliverable": "screen",
+     "pagesLabel": null,
+     "savedAt": "2026-12-31T02:38:42+00:00",
+     "lastOpenedAt": null,
+     "openable": true,
+     "reason": null,
+     "claimMethod": "kakao_free",
+     "openPath": "/report/LGcpqCtLR3kdRjvkKcIYZi7HPFg8WupG",
+     "pdfPath": null
+    }
+   ],
+   "counts": {
+    "all": 1,
+    "screen": 1,
+    "pdf": 0,
+    "free": 0
+   },
+   "retentionDays": 30
+  },
+  "HINT-used-noorder-390": {
+   "exists": true,
+   "rect": {
+    "top": 14.8,
+    "bottom": 146.8,
+    "left": 31,
+    "right": 359,
+    "width": 328,
+    "height": 132
+   },
+   "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.\n연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+   "html": "<span class=\"kfh-main kfh-long\">카카오 990원 무료 맛보기는 이미 사용하셨어요.</span><span class=\"kfh-sub\">연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.</span>",
+   "bodyText": "카카오 990원 무료 맛보기는 이미 사용하셨어요.연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+   "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "border": "1px solid rgb(244, 205, 136)",
+   "radius": "18px",
+   "pad": "16px 16px 17px",
+   "shadow": "rgba(0, 0, 0, 0.533) 0px 10px 26px 0px, rgba(244, 205, 136, 0.2) 0px 0px 0px 1px, rgba(244, 205, 136, 0.157) 0px 0px 28px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset",
+   "lines": 6,
+   "vw": 390,
+   "vh": 664,
+   "hOverflow": 0,
+   "badge": null,
+   "main": {
+    "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.",
+    "cls": "kfh-main kfh-long",
+    "color": "rgb(255, 231, 107)",
+    "fontWeight": "800",
+    "fontSize": "17.5px",
+    "lines": 2,
+    "rect": {
+     "top": 31.8,
+     "bottom": 80.8,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 49
+    },
+    "scrollW": 294,
+    "clientW": 294
+   },
+   "sub": {
+    "text": "연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+    "color": "rgb(228, 216, 203)",
+    "fontSize": "14px",
+    "lines": 2,
+    "rect": {
+     "top": 86.8,
+     "bottom": 128.8,
+     "left": 48,
+     "right": 342,
+     "width": 294,
+     "height": 42
+    },
+    "scrollW": 294,
+    "clientW": 294
+   }
+  },
+  "HINT-used-noorder-390_ft": {
+   "state": "used",
+   "hasEmail": true,
+   "order": null
+  },
+  "HINT-used-noorder-toast-390": {
+   "exists": true,
+   "cls": "on",
+   "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.\n연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+   "xtp": false,
+   "opacity": "1",
+   "display": "block",
+   "border": "1px solid rgb(244, 205, 136)",
+   "bgImg": "linear-gradient(rgb(29, 39, 72) 0%, rgb(12, 18, 41) 100%)",
+   "rect": {
+    "top": 461,
+    "left": 16,
+    "right": 374,
+    "bottom": 572
+   },
+   "main": {
+    "text": "카카오 990원 무료 맛보기는 이미 사용하셨어요.",
+    "color": "rgb(255, 231, 107)",
+    "fontSize": "17.5px"
+   },
+   "sub": {
+    "text": "연동 해제 시 기존 풀이 기록은 파기돼 다시 열 수 없어요.",
+    "color": "rgb(228, 216, 203)"
+   },
+   "badge": null
+  }
+ },
+ "fail_count": 0,
+ "total": 32,
+ "pass_count": 32
+}

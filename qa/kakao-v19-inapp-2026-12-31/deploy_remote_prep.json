@@ -1,0 +1,27 @@
+{
+ "at_kst": "2026-12-31 11:41:48",
+ "before": {
+  "rc": 0,
+  "out": "b8239e85ee5550cc1b47dd52a4198b34  /var/www/paljagyeol/index.html\nb8239e85ee5550cc1b47dd52a4198b34  /opt/paljagyeol/pages-repo/index.html\n1172309 644 root:www-data /var/www/paljagyeol/index.html\n1172309 644 root:root /opt/paljagyeol/pages-repo/index.html\n/opt/paljagyeol/backups/kakao-free-20261230-215114\n/opt/paljagyeol/backups/kakao-free-v13-20261231-081429\n/opt/paljagyeol/backups/kakao-v18-kfree-20261231-105136",
+  "err": ""
+ },
+ "mkdir": {
+  "rc": 0,
+  "out": "total 8\ndrwxr-xr-x  2 root root 4096 Dec 31 11:41 .\ndrwx------ 29 root root 4096 Dec 31 11:41 .."
+ },
+ "upload": {
+  "rc": 0,
+  "out": "6c5faa25584dc4a7ef6b1a775e822495  index.html\n254b93c0b0f63f36d18ccaa571d3090f  deploy.sh\n23c08cb50bd2da957be84f8f74d0505e  rollback.sh\nSYNTAX_OK",
+  "err": ""
+ },
+ "dry_run": {
+  "rc": 0,
+  "out": "[deploy 11:41:57] preflight — payload · md5 · 라이브 기준\n[deploy 11:41:57] preflight OK — index v19 6c5faa25584dc4a7ef6b1a775e822495 (1176961 B) · 라이브 기준 v18 b8239e85ee5550cc1b47dd52a4198b34\n[deploy 11:41:57] DRY-RUN — 라이브 변경 0건. 실행하면 이렇게 합니다:\n[deploy 11:41:57]   ① backup → /opt/paljagyeol/backups/kakao-v19-inapp-20261231-114157 (pages-repo-index.html · www-index.html · MD5SUMS) · /opt/paljagyeol/backups/.kakao-v19-inapp-last-backup 기록\n[deploy 11:41:57]   ② install index.html (6c5faa25584dc4a7ef6b1a775e822495) → /opt/paljagyeol/pages-repo/index.html (root:root 644)\n[deploy 11:41:57]   ③ install index.html (6c5faa25584dc4a7ef6b1a775e822495) → /var/www/paljagyeol/index.html (root:www-data 644)\n[deploy 11:41:57]   ④ GET https://paljagyeol.com/ md5 == 6c5faa25584dc4a7ef6b1a775e822495 확인\n[deploy 11:41:57]   ⑤ 실패 시 rollback.sh /opt/paljagyeol/backups/kakao-v19-inapp-20261231-114157 자동\n[deploy 11:41:57] DRY-RUN 통과",
+  "err": ""
+ },
+ "after": {
+  "rc": 0,
+  "out": "b8239e85ee5550cc1b47dd52a4198b34  /var/www/paljagyeol/index.html\nb8239e85ee5550cc1b47dd52a4198b34  /opt/paljagyeol/pages-repo/index.html\n1172309 644 root:www-data /var/www/paljagyeol/index.html\n1172309 644 root:root /opt/paljagyeol/pages-repo/index.html\n/opt/paljagyeol/backups/kakao-free-20261230-215114\n/opt/paljagyeol/backups/kakao-free-v13-20261231-081429\n/opt/paljagyeol/backups/kakao-v18-kfree-20261231-105136",
+  "err": ""
+ }
+}

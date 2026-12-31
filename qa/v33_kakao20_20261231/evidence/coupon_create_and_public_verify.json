@@ -1,0 +1,84 @@
+{
+ "captured_at_kst": "2026-12-31 22:45~22:47",
+ "coupon": {
+  "id": "6b365c9a945ebd78f61e54cc",
+  "code": "KAKAO20",
+  "name": "카카오 로그인 전 주제 20% 할인",
+  "discount": "20%",
+  "specific_product_benefit": false,
+  "all_products": true,
+  "valid_period": null,
+  "valid_period_note": "쿠폰 유효 기간 토글 OFF = 기간 제한 없음(무기한)",
+  "use_limit_per_person": 1,
+  "used_count": 0,
+  "used_customers": 0,
+  "status": "진행중",
+  "list_url": "https://www.latpeed.com/spaces/0/boosters/coupons",
+  "detail_url": "https://www.latpeed.com/spaces/0/boosters/coupons/6b365c9a945ebd78f61e54cc",
+  "created_via": "래피드 Pro 관리자 쿠폰 만들기 폼 저장하기 (browser_click e141 → 목록 복귀)"
+ },
+ "public_product_pages_with_coupon_code": [
+  {
+   "short": "nmmWR",
+   "product": "topic_990 [팔자결] 핵심 한 장",
+   "url": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20",
+   "regular": "990원",
+   "discount_badge": "20%",
+   "discounted": "792원",
+   "banner": "지금 구매하면 쿠폰 할인이 적용돼요."
+  },
+  {
+   "short": "edFxr",
+   "product": "newyear_990 2027 신년운세",
+   "url": "https://www.latpeed.com/products/edFxr?coupon_code=KAKAO20",
+   "regular": "2,990원",
+   "discount_badge": "20%",
+   "discounted": "2,392원",
+   "banner": "지금 구매하면 쿠폰 할인이 적용돼요."
+  },
+  {
+   "short": "gm68X",
+   "product": "topic_9900 9,900원 리포트 · 고민 1개 (PDF)",
+   "url": "https://www.latpeed.com/products/gm68X?coupon_code=KAKAO20",
+   "regular": "9,900원",
+   "discount_badge": "20%",
+   "discounted": "7,920원",
+   "banner": "지금 구매하면 쿠폰 할인이 적용돼요."
+  },
+  {
+   "short": "3yJN5",
+   "product": "topic_19800 19,800원 리포트 · 고민 3개 (PDF)",
+   "url": "https://www.latpeed.com/products/3yJN5?coupon_code=KAKAO20",
+   "regular": "19,800원",
+   "discount_badge": "20%",
+   "discounted": "15,840원",
+   "banner": "지금 구매하면 쿠폰 할인이 적용돼요."
+  }
+ ],
+ "pay_page_autocoupon_check": {
+  "from": "nmmWR 구매하기 클릭",
+  "url": "https://www.latpeed.com/products/nmmWR/pay?theme=dark&coupon_code=KAKAO20",
+  "shown": {
+   "price": "792원",
+   "badge": "20% 할인",
+   "상품금액": "990원",
+   "쿠폰적용": "-198원",
+   "총 결제금액": "792원"
+  },
+  "note": "결제 실행 0 (구매자 설문 '풀이 번호' 첫 질문에서 멈춤). 브라우저가 래피드 관리자 계정(ehdxo9512@gmail.com)에 로그인된 상태라 '내 정보'가 채워져 보임. 비로그인 손님의 자동 적용 여부는 미확인."
+ },
+ "draft_plus_coupon_coexist_check": {
+  "url_opened": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20&draft=V3H8HKXH",
+  "clicked": "할인받고 구매하기 (쿠폰 팝업) → /pay 이동",
+  "resulting_pay_url": "https://www.latpeed.com/products/nmmWR/pay?draft=V3H8HKXH&theme=dark&coupon_code=KAKAO20",
+  "shown": {
+   "price": "792원",
+   "badge": "20% 할인",
+   "상품금액": "990원",
+   "쿠폰적용": "-198원",
+   "총 결제금액": "792원",
+   "첫 설문": "1. 풀이 번호 (방금 자동 복사됐어요!...)"
+  },
+  "conclusion": "래피드 product→pay 가 coupon_code 와 draft 두 쿼리를 모두 승계하고, 결제 페이지에서 쿠폰이 자동 적용됨. 결제 실행 0(설문 첫 칸에서 멈춤)."
+ }
+}

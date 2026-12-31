@@ -1,0 +1,103 @@
+--- src/latpeed_live.py	2026-12-31 22:43:27.773023650 +0900
++++ latpeed.patched_v33.py	2026-12-31 22:48:32.165036489 +0900
+@@ -42,11 +42,31 @@
+ #   풀이 번호(초안) 경로(_order_from_draft)는 정가만 허용한다.
+ LEGACY_PRODUCT_PRICE = {"newyear_990": (990,)}
+ 
++# 2026-12-31 v33 — 카카오 로그인 20% 할인 쿠폰(KAKAO20)이 적용된 결제 금액.
++#   래피드가 쿠폰을 적용하면 payment.amount 가 정가의 80%(원 단위 그대로)로 내려온다.
++#   정가(PRODUCT_PRICE)는 그대로 두고, 아래 4개 할인가만 추가로 허용한다. 그 외 금액은 계속 거부.
++COUPON_DISCOUNT_PRICE = {
++    "topic_990": 792, "newyear_990": 2392, "topic_9900": 7920, "topic_19800": 15840,
++}
++COUPON_PRICE_TO_PRODUCT = {v: k for k, v in COUPON_DISCOUNT_PRICE.items()}
++
++
++def coupon_price_matches(product_id: str, amount: int) -> bool:
++    """2026-12-31 v33: 상품의 20% 할인 결제액(KAKAO20)과 일치하는가."""
++    return bool(product_id) and COUPON_DISCOUNT_PRICE.get(product_id) == amount
++
++
++def draft_price_matches(product_id: str, amount: int) -> bool:
++    """풀이 번호(초안) 경로 허용 금액 — 정가 또는 20% 할인가(legacy 990 은 제외)."""
++    return PRODUCT_PRICE.get(product_id) == amount or coupon_price_matches(product_id, amount)
++
+ 
+ def price_matches(product_id: str, amount: int) -> bool:
+-    """상품 가격 일치 여부 — 정가 또는 전환 전(legacy) 가격."""
++    """상품 가격 일치 여부 — 정가 또는 전환 전(legacy) 가격 또는 20% 쿠폰 할인가."""
+     if PRODUCT_PRICE.get(product_id) == amount:
+         return True
++    if coupon_price_matches(product_id, amount):
++        return True
+     return amount in LEGACY_PRODUCT_PRICE.get(product_id, ())
+ 
+ # topic_maker_v2.html·무료 화면(pages-repo/index.html)의 CITY 목록(73곳)과 같은 순서·같은 이름
+@@ -1118,6 +1138,9 @@
+ 
+ def resolve_product_id(amount: int, product_names: list, fields: dict, has_topic_question: bool):
+     name_txt = re.sub(r"\s+", "", " ".join(product_names or []))
++    # 2026-12-31 v33: 20% 쿠폰(KAKAO20)이 적용된 결제 금액 → 상품 id (정가 금액과 겹치지 않음)
++    if amount in COUPON_PRICE_TO_PRODUCT:
++        return COUPON_PRICE_TO_PRODUCT[amount]
+     if amount == 990:
+         if fields.get("topic_raw") and parse_topic_text(fields["topic_raw"]) == "newyear":
+             return "newyear_990"
+@@ -1604,7 +1627,8 @@
+     """
+     product_id = _s(d.get("productId"))
+     product = config.PRODUCTS.get(product_id)
+-    if not product or PRODUCT_PRICE.get(product_id) != amount:
++    # 2026-12-31 v33: 정가 또는 20% 쿠폰 할인가만 허용 (그 외 변조 금액 거부)
++    if not product or not draft_price_matches(product_id, amount):
+         raise PermanentError("PRODUCT_OR_AMOUNT_MISMATCH")
+     warnings = []
+     topic = "newyear" if product_id == "newyear_990" else (_s(d.get("topic")).lower() or None)
+@@ -1714,7 +1738,8 @@
+         "payload_hash": payload_hash,
+         "product_id": product_id,
+         "product_name": product["name"],
+-        "amount": int(product["price"]),
++        # 2026-12-31 v33: 20% 쿠폰 결제면 실제 결제액(792 등)을 저장 — 영수증·환불·매출집계 기준
++        "amount": amount,
+         "currency": "KRW",
+         "status": "paid",
+         "requested_pay_method": method_key,
+@@ -1798,7 +1823,7 @@
+                 d = json.loads(row.get("payload_json") or "{}")
+                 out["productId"] = d.get("productId")
+                 out["topic"] = d.get("topic")
+-                out["amountMatches"] = PRODUCT_PRICE.get(_s(d.get("productId"))) == amount
++                out["amountMatches"] = draft_price_matches(_s(d.get("productId")), amount)  # v33: 정가·20% 할인가
+             except Exception:
+                 out["draftStatus"] = "invalid"
+         return out
+@@ -1824,7 +1849,7 @@
+                 warnings.append(_amb)
+     else:
+         unk = True
+-    if product_id in ("topic_9900", "topic_19800") and topic == "newyear":
++    if (product_id in ("topic_9900", "topic_19800") and topic == "newyear") or (topic == "newyear" and coupon_price_matches(product_id, amount)):  # v33
+         warnings.append("TOPIC_NOT_SUPPORTED_FOR_PDF")
+     _em = normalize_email(fields.get("email_raw") or payment.get("email"))
+     if not _em:
+@@ -1913,6 +1938,9 @@
+             # 9,900·19,800원 설문 선택지에 '2027 신년'이 있으나 해당 갈래의 전체 리포트 제작기는 없다
+             if product_id in ("topic_9900", "topic_19800"):
+                 raise PermanentError("TOPIC_NOT_SUPPORTED_FOR_PDF")
++            # 2026-12-31 v33: 20% 쿠폰 할인가(792)로 2,990원 신년 상품으로 바꿔치기 금지
++            if coupon_price_matches(product_id, amount):
++                raise PermanentError("TOPIC_NOT_SUPPORTED_FOR_PDF")
+             product_id, product, topic = "newyear_990", config.PRODUCTS["newyear_990"], "newyear"
+         if topic not in config.ALLOWED_TOPICS:
+             raise PermanentError("TOPIC_UNKNOWN")
+@@ -2000,7 +2028,8 @@
+         "payload_hash": payload_hash,
+         "product_id": product_id,
+         "product_name": product["name"],
+-        "amount": int(product["price"]),
++        # 2026-12-31 v33: 20% 쿠폰 결제면 실제 결제액(792 등)을 저장 — 영수증·환불·매출집계 기준
++        "amount": amount,
+         "currency": "KRW",
+         "status": "paid",
+         "requested_pay_method": method_key,

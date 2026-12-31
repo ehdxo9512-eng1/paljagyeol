@@ -1,0 +1,31 @@
+{
+ "code": "V3H8HKXH",
+ "cases": [
+  {
+   "base": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20",
+   "payGo(pjDraftJoin)": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "draftSheet(goUrl)": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "ok": true
+  },
+  {
+   "base": "https://www.latpeed.com/products/gm68X?coupon_code=KAKAO20",
+   "payGo(pjDraftJoin)": "https://www.latpeed.com/products/gm68X?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "draftSheet(goUrl)": "https://www.latpeed.com/products/gm68X?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "ok": true
+  },
+  {
+   "base": "https://www.latpeed.com/products/3yJN5?coupon_code=KAKAO20",
+   "payGo(pjDraftJoin)": "https://www.latpeed.com/products/3yJN5?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "draftSheet(goUrl)": "https://www.latpeed.com/products/3yJN5?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "ok": true
+  },
+  {
+   "base": "https://www.latpeed.com/products/edFxr?coupon_code=KAKAO20",
+   "payGo(pjDraftJoin)": "https://www.latpeed.com/products/edFxr?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "draftSheet(goUrl)": "https://www.latpeed.com/products/edFxr?coupon_code=KAKAO20&draft=V3H8HKXH",
+   "ok": true
+  }
+ ],
+ "no_draft_code": "https://www.latpeed.com/products/nmmWR?coupon_code=KAKAO20",
+ "all_ok": true
+}

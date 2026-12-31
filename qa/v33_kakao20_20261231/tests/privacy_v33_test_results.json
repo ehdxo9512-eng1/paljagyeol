@@ -1,0 +1,54 @@
+{
+ "total": 9,
+ "passed": 9,
+ "verdict": "PASS",
+ "live_md5": "2b52a166c57542a22d1b7e5fc8b73074",
+ "v33_md5": "3af679d5f7e4457e4deee1d0586f4338",
+ "checks": [
+  {
+   "name": "무료 맛보기 0곳 (live 12곳 → v33 0곳)",
+   "ok": true,
+   "detail": "(12, 0)"
+  },
+  {
+   "name": "맛보기 단어 0곳",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "카카오 로그인 20% 할인 쿠폰 안내 존재",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "HTML 구조 유지 (h2 개수·태그 균형)",
+   "ok": true,
+   "detail": "(14, 14, 5, 5)"
+  },
+  {
+   "name": "링크·사업자 정보 무변경",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "무료 풀이(기기 안 계산) 문장 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "개정일 표기 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "새 스크립트·외부 링크 추가 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "바이트 크기 변화 2KB 이내",
+   "ok": true,
+   "detail": "(11406, 11208)"
+  }
+ ]
+}

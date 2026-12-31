@@ -1,0 +1,295 @@
+{
+ "total": 57,
+ "passed": 57,
+ "failed": 0,
+ "verdict": "PASS",
+ "patched_md5": "0d78d1d6deb3769a5e5b733212ca5756",
+ "tampered_amounts_tested": 56,
+ "results": [
+  {
+   "name": "A price_matches 정가 newyear_990 2990",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 정가 topic_990 990",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 정가 topic_9900 9900",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 정가 topic_19800 19800",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 할인가 newyear_990 2392",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 할인가 newyear_990 2392",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 정가 newyear_990 2990",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 할인가 topic_990 792",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 할인가 topic_990 792",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 정가 topic_990 990",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 할인가 topic_9900 7920",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 할인가 topic_9900 7920",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 정가 topic_9900 9900",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A price_matches 할인가 topic_19800 15840",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 할인가 topic_19800 15840",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A draft_price_matches 정가 topic_19800 19800",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A legacy newyear_990 990 유지(웹훅 경로)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A legacy 990 은 풀이번호 경로에서 제외",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A 모르는 상품 id 거부",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B price_matches/draft_price_matches 변조 금액 56종 × 4상품 전부 False",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B resolve_product_id 변조 금액 56종 전부 None",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B normalize 변조 금액 56종 × 갈래 2 전부 거부",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B inspect_payload 변조 금액 56종 전부 거부",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "C 할인가 4종 — 다른 상품 id 로는 전부 False",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "D normalize 990원·연애 → topic_990/love/amount=990",
+   "ok": true,
+   "detail": "{'product_id': 'topic_990', 'topic': 'love', 'amount': 990}"
+  },
+  {
+   "name": "D normalize 792원·연애 → topic_990/love/amount=792",
+   "ok": true,
+   "detail": "{'product_id': 'topic_990', 'topic': 'love', 'amount': 792}"
+  },
+  {
+   "name": "D normalize 2990원·2027 신년 → newyear_990/newyear/amount=2990",
+   "ok": true,
+   "detail": "{'product_id': 'newyear_990', 'topic': 'newyear', 'amount': 2990}"
+  },
+  {
+   "name": "D normalize 2392원·2027 신년 → newyear_990/newyear/amount=2392",
+   "ok": true,
+   "detail": "{'product_id': 'newyear_990', 'topic': 'newyear', 'amount': 2392}"
+  },
+  {
+   "name": "D normalize 2392원·연애 → newyear_990/newyear/amount=2392",
+   "ok": true,
+   "detail": "{'product_id': 'newyear_990', 'topic': 'newyear', 'amount': 2392}"
+  },
+  {
+   "name": "D normalize 9900원·재물 → topic_9900/wealth/amount=9900",
+   "ok": true,
+   "detail": "{'product_id': 'topic_9900', 'topic': 'wealth', 'amount': 9900}"
+  },
+  {
+   "name": "D normalize 7920원·재물 → topic_9900/wealth/amount=7920",
+   "ok": true,
+   "detail": "{'product_id': 'topic_9900', 'topic': 'wealth', 'amount': 7920}"
+  },
+  {
+   "name": "D normalize 19800원·재물 → topic_19800/wealth/amount=19800",
+   "ok": true,
+   "detail": "{'product_id': 'topic_19800', 'topic': 'wealth', 'amount': 19800}"
+  },
+  {
+   "name": "D normalize 15840원·재물 → topic_19800/wealth/amount=15840",
+   "ok": true,
+   "detail": "{'product_id': 'topic_19800', 'topic': 'wealth', 'amount': 15840}"
+  },
+  {
+   "name": "D normalize 7920원·연애 → topic_9900/love/amount=7920",
+   "ok": true,
+   "detail": "{'product_id': 'topic_9900', 'topic': 'love', 'amount': 7920}"
+  },
+  {
+   "name": "D normalize 15840원·인연·귀인 → topic_19800/relation/amount=15840",
+   "ok": true,
+   "detail": "{'product_id': 'topic_19800', 'topic': 'relation', 'amount': 15840}"
+  },
+  {
+   "name": "D legacy 990 + 2027 신년 → newyear_990 · amount 990 유지",
+   "ok": true,
+   "detail": "('newyear_990', 990)"
+  },
+  {
+   "name": "E normalize 792 + 2027 신년 → TOPIC_NOT_SUPPORTED_FOR_PDF",
+   "ok": true,
+   "detail": "TOPIC_NOT_SUPPORTED_FOR_PDF"
+  },
+  {
+   "name": "E inspect_payload 792 + 2027 신년 → 경고 TOPIC_NOT_SUPPORTED_FOR_PDF",
+   "ok": true,
+   "detail": "['TOPIC_NOT_SUPPORTED_FOR_PDF']"
+  },
+  {
+   "name": "E normalize 7920 + 2027 신년 → 거부(기존 규칙 유지)",
+   "ok": true,
+   "detail": "TOPIC_NOT_SUPPORTED_FOR_PDF"
+  },
+  {
+   "name": "F draft newyear_990 정가 2990원 → 통과 · amount=2990",
+   "ok": true,
+   "detail": "{'product_id': 'newyear_990', 'amount': 2990, 'draft_code': 'VZH8TYUY'}"
+  },
+  {
+   "name": "F draft newyear_990 할인가 2392원 → 통과 · amount=2392",
+   "ok": true,
+   "detail": "{'product_id': 'newyear_990', 'amount': 2392, 'draft_code': 'VZH8TYUY'}"
+  },
+  {
+   "name": "F draft topic_990 정가 990원 → 통과 · amount=990",
+   "ok": true,
+   "detail": "{'product_id': 'topic_990', 'amount': 990, 'draft_code': '7H33AEAK'}"
+  },
+  {
+   "name": "F draft topic_990 할인가 792원 → 통과 · amount=792",
+   "ok": true,
+   "detail": "{'product_id': 'topic_990', 'amount': 792, 'draft_code': '7H33AEAK'}"
+  },
+  {
+   "name": "F draft topic_9900 정가 9900원 → 통과 · amount=9900",
+   "ok": true,
+   "detail": "{'product_id': 'topic_9900', 'amount': 9900, 'draft_code': 'KWM8EFZG'}"
+  },
+  {
+   "name": "F draft topic_9900 할인가 7920원 → 통과 · amount=7920",
+   "ok": true,
+   "detail": "{'product_id': 'topic_9900', 'amount': 7920, 'draft_code': 'KWM8EFZG'}"
+  },
+  {
+   "name": "F draft topic_19800 정가 19800원 → 통과 · amount=19800",
+   "ok": true,
+   "detail": "{'product_id': 'topic_19800', 'amount': 19800, 'draft_code': 'NHXUBTFU'}"
+  },
+  {
+   "name": "F draft topic_19800 할인가 15840원 → 통과 · amount=15840",
+   "ok": true,
+   "detail": "{'product_id': 'topic_19800', 'amount': 15840, 'draft_code': 'NHXUBTFU'}"
+  },
+  {
+   "name": "F draft 변조·교차 금액 전부 거부",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "F inspect_payload draft newyear_990: 할인가 amountMatches True · 정가 True · 변조 False",
+   "ok": true,
+   "detail": "(True, True, False, 'newyear_990')"
+  },
+  {
+   "name": "F inspect_payload draft topic_990: 할인가 amountMatches True · 정가 True · 변조 False",
+   "ok": true,
+   "detail": "(True, True, False, 'topic_990')"
+  },
+  {
+   "name": "F inspect_payload draft topic_9900: 할인가 amountMatches True · 정가 True · 변조 False",
+   "ok": true,
+   "detail": "(True, True, False, 'topic_9900')"
+  },
+  {
+   "name": "F inspect_payload draft topic_19800: 할인가 amountMatches True · 정가 True · 변조 False",
+   "ok": true,
+   "detail": "(True, True, False, 'topic_19800')"
+  },
+  {
+   "name": "F _order_from_draft 신년 초안 + 792 → PRODUCT_OR_AMOUNT_MISMATCH",
+   "ok": true,
+   "detail": "PRODUCT_OR_AMOUNT_MISMATCH"
+  },
+  {
+   "name": "G newyear_990: 주문 생성 ok · orders.amount=2392 · product=newyear_990 · 번호 재사용 차단",
+   "ok": true,
+   "detail": "('ok', 2392, 'newyear_990', 'used')"
+  },
+  {
+   "name": "G topic_990: 주문 생성 ok · orders.amount=792 · product=topic_990 · 번호 재사용 차단",
+   "ok": true,
+   "detail": "('ok', 792, 'topic_990', 'used')"
+  },
+  {
+   "name": "G topic_9900: 주문 생성 ok · orders.amount=7920 · product=topic_9900 · 번호 재사용 차단",
+   "ok": true,
+   "detail": "('ok', 7920, 'topic_9900', 'used')"
+  },
+  {
+   "name": "G topic_19800: 주문 생성 ok · orders.amount=15840 · product=topic_19800 · 번호 재사용 차단",
+   "ok": true,
+   "detail": "('ok', 15840, 'topic_19800', 'used')"
+  }
+ ]
+}

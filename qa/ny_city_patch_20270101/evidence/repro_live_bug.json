@@ -1,0 +1,101 @@
+{
+ "서울": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "부산": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "제주": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "도쿄": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "뉴욕": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "(빈값)": {
+  "html_md5": "5b7baab752e5175479ac838b37d78d35",
+  "css_md5": "24433262606d2003ec2f0b4591c0c915",
+  "html_len": 31060,
+  "same_as_seoul": true,
+  "check": {
+   "two": 2,
+   "why": 6,
+   "steps": 0,
+   "rows": 12,
+   "flow": 24,
+   "bad": false
+  },
+  "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2"
+ },
+ "_birth_arg_with_city_busan": {
+  "y": 1995,
+  "m": 5,
+  "d": 15,
+  "time": "오후 11:10",
+  "unknownTime": false,
+  "lunar": false,
+  "leap": false
+ }
+}

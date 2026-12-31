@@ -1,0 +1,149 @@
+{
+ "module": "/workspace/work/paljagyeol/ny-city-patch-2027-01-01/test/sandbox_live/checkout/pdfgen.py",
+ "rows": [
+  {
+   "id": "seoul_default",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "no_city_key",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_none",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_empty",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_unknown",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "seoul_alias",
+   "html_md5": "20caa2879d637f9c016c618a5e2ad542",
+   "html_len": 31118,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "a45cd783c1c5770d11d6cb6043d8a1fe",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 壬(물) 기준"
+  },
+  {
+   "id": "unknown_time",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "lunar",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "busan_1430_same_chart",
+   "html_md5": "5b7baab752e5175479ac838b37d78d35",
+   "html_len": 31060,
+   "css_md5": "24433262606d2003ec2f0b4591c0c915",
+   "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+   "check": {
+    "two": 2,
+    "why": 6,
+    "steps": 0,
+    "rows": 12,
+    "flow": 24,
+    "bad": false
+   },
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  }
+ ]
+}

@@ -1,0 +1,2943 @@
+{
+ "ok": true,
+ "sections": {
+  "unit": {
+   "pass": true,
+   "n": 31,
+   "cases": {
+    "'부산'": {
+     "got": "부산",
+     "want": "부산",
+     "pass": true
+    },
+    "'부산광역시'": {
+     "got": "부산",
+     "want": "부산",
+     "pass": true
+    },
+    "'Busan'": {
+     "got": "부산",
+     "want": "부산",
+     "pass": true
+    },
+    "'  부산  '": {
+     "got": "부산",
+     "want": "부산",
+     "pass": true
+    },
+    "'제주'": {
+     "got": "제주",
+     "want": "제주",
+     "pass": true
+    },
+    "'제주도'": {
+     "got": "제주",
+     "want": "제주",
+     "pass": true
+    },
+    "'서귀포'": {
+     "got": "제주",
+     "want": "제주",
+     "pass": true
+    },
+    "'도쿄'": {
+     "got": "도쿄",
+     "want": "도쿄",
+     "pass": true
+    },
+    "'Tokyo'": {
+     "got": "도쿄",
+     "want": "도쿄",
+     "pass": true
+    },
+    "'osaka'": {
+     "got": "도쿄",
+     "want": "도쿄",
+     "pass": true
+    },
+    "'뉴욕'": {
+     "got": "뉴욕",
+     "want": "뉴욕",
+     "pass": true
+    },
+    "'New York'": {
+     "got": "뉴욕",
+     "want": "뉴욕",
+     "pass": true
+    },
+    "'newyork'": {
+     "got": "뉴욕",
+     "want": "뉴욕",
+     "pass": true
+    },
+    "'서울'": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "'서울특별시'": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "''": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "'   '": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "None": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "'아틀란티스'": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "'없는도시'": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "12345": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "birth=None": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "birth=[]": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "birth='부산'": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "birth=123": {
+     "got": "서울",
+     "want": "서울",
+     "pass": true
+    },
+    "arg:'부산'": {
+     "got": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "부산"
+     },
+     "want": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "부산"
+     },
+     "pass": true
+    },
+    "arg:None": {
+     "got": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "서울"
+     },
+     "want": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "서울"
+     },
+     "pass": true
+    },
+    "arg:'아틀란티스'": {
+     "got": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "서울"
+     },
+     "want": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "서울"
+     },
+     "pass": true
+    },
+    "arg:'부산광역시'": {
+     "got": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "부산"
+     },
+     "want": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": "오후 11:28",
+      "unknownTime": false,
+      "lunar": false,
+      "leap": false,
+      "city": "부산"
+     },
+     "pass": true
+    },
+    "arg:no_city_key": {
+     "got": {
+      "y": 1995,
+      "m": 5,
+      "d": 15,
+      "time": null,
+      "unknownTime": true,
+      "lunar": false,
+      "leap": false,
+      "city": "서울"
+     },
+     "pass": true
+    }
+   }
+  },
+  "instrumented": [
+   {
+    "id": "busan_day",
+    "city": "부산",
+    "time": "23:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "부산",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 32255,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丁未",
+     "hour": "庚子",
+     "seoul_day": "丙午",
+     "seoul_hour": "己亥"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "day_pillar_changed": true
+    },
+    "pass": true
+   },
+   {
+    "id": "busan_hour",
+    "city": "부산",
+    "time": "01:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "부산",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己丑",
+     "seoul_day": "丙午",
+     "seoul_hour": "戊子"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "hour_pillar_changed": true,
+     "day_pillar_same": true
+    },
+    "pass": true
+   },
+   {
+    "id": "busan_same",
+    "city": "부산",
+    "time": "14:30",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "부산",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "乙未",
+     "seoul_day": "丙午",
+     "seoul_hour": "乙未"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_day",
+    "city": "제주",
+    "time": "23:33",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "제주",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己亥",
+     "seoul_day": "丁未",
+     "seoul_hour": "庚子"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "day_pillar_changed": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_hour",
+    "city": "제주",
+    "time": "01:33",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "제주",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "戊子",
+     "seoul_day": "丙午",
+     "seoul_hour": "己丑"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "hour_pillar_changed": true,
+     "day_pillar_same": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_same",
+    "city": "제주",
+    "time": "14:30",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "제주",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "乙未",
+     "seoul_day": "丙午",
+     "seoul_hour": "乙未"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_day",
+    "city": "도쿄",
+    "time": "23:10",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "도쿄",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 32255,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丁未",
+     "hour": "庚子",
+     "seoul_day": "丙午",
+     "seoul_hour": "己亥"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "day_pillar_changed": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_hour",
+    "city": "도쿄",
+    "time": "00:55",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "도쿄",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己丑",
+     "seoul_day": "丙午",
+     "seoul_hour": "戊子"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "hour_pillar_changed": true,
+     "day_pillar_same": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_same",
+    "city": "도쿄",
+    "time": "14:30",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "도쿄",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "乙未",
+     "seoul_day": "丙午",
+     "seoul_hour": "乙未"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_day",
+    "city": "뉴욕",
+    "time": "23:45",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "뉴욕",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己亥",
+     "seoul_day": "丁未",
+     "seoul_hour": "庚子"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "day_pillar_changed": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_hour",
+    "city": "뉴욕",
+    "time": "01:40",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "뉴욕",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "戊子",
+     "seoul_day": "丙午",
+     "seoul_hour": "己丑"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "differs_from_seoul": true,
+     "hour_pillar_changed": true,
+     "day_pillar_same": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_same",
+    "city": "뉴욕",
+    "time": "14:30",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "뉴욕",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "乙未",
+     "seoul_day": "丙午",
+     "seoul_hour": "乙未"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "fallback_missing",
+    "city": "서울",
+    "time": "23:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "서울",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己亥",
+     "seoul_day": "丙午",
+     "seoul_hour": "己亥"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "fallback_empty",
+    "city": "서울",
+    "time": "23:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "서울",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己亥",
+     "seoul_day": "丙午",
+     "seoul_hour": "己亥"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "fallback_unknown",
+    "city": "서울",
+    "time": "23:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "서울",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_is_preview": true,
+    "py": {
+     "day": "丙午",
+     "hour": "己亥",
+     "seoul_day": "丙午",
+     "seoul_hour": "己亥"
+    },
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "pipeline_P_eq_oracle_city": true,
+     "py_day_pillar": true,
+     "py_hour_pillar": true,
+     "same_as_seoul": true
+    },
+    "pass": true
+   },
+   {
+    "id": "unknown_time_busan",
+    "city": "부산",
+    "time": null,
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "부산",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 31060,
+    "oracle_city_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "oracle_city_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "oracle_seoul_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "oracle_seoul_ch": {
+     "D": 2,
+     "DB": 6,
+     "help": 4,
+     "gi": 2
+    },
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "free_is_preview": true,
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "unknown_P_eq_seoul": true,
+     "no_hour_pillar": true
+    },
+    "pass": true
+   },
+   {
+    "id": "lunar_busan_day",
+    "city": "부산",
+    "time": "23:28",
+    "pipeline_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "pipeline_ch": {
+     "D": 3,
+     "DB": 7,
+     "help": 4,
+     "gi": 2
+    },
+    "selected_label": "부산",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "html_len": 32255,
+    "pipeline_P_seoul": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "free_P": [
+     [
+      1,
+      11
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "free_is_preview": true,
+    "note": "음력 1995-04-16 23:28 부산 — 부산 경도 선택 시 서울과 다른 4주",
+    "checks": {
+     "check_guard": true,
+     "selected_label": true,
+     "free_P_eq_pipeline_P": true,
+     "free_is_preview": true,
+     "lunar_city_differs_from_seoul": true,
+     "lunar_4_pillars": true
+    },
+    "pass": true
+   }
+  ],
+  "screen": [
+   {
+    "id": "busan_day",
+    "city": "부산",
+    "time": "23:28",
+    "html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "html_len": 32255,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "forline": "내 일간 丁(불) × 2027년 천간 丁(정화) = 비견, 나와 같은 기운",
+    "rows_md5": "e7e0d7bc8b21285bed1eba39f2a9aaf5",
+    "two_md5": "a2548b693c7355e28c052002515e115a",
+    "fields_md5": "25fc4719e93fd6681b090485952d30bf",
+    "pass": true
+   },
+   {
+    "id": "busan_hour",
+    "city": "부산",
+    "time": "01:28",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "busan_same",
+    "city": "부산",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "jeju_day",
+    "city": "제주",
+    "time": "23:33",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "jeju_hour",
+    "city": "제주",
+    "time": "01:33",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "jeju_same",
+    "city": "제주",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "tokyo_day",
+    "city": "도쿄",
+    "time": "23:10",
+    "html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "html_len": 32255,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "forline": "내 일간 丁(불) × 2027년 천간 丁(정화) = 비견, 나와 같은 기운",
+    "rows_md5": "e7e0d7bc8b21285bed1eba39f2a9aaf5",
+    "two_md5": "a2548b693c7355e28c052002515e115a",
+    "fields_md5": "25fc4719e93fd6681b090485952d30bf",
+    "pass": true
+   },
+   {
+    "id": "tokyo_hour",
+    "city": "도쿄",
+    "time": "00:55",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "tokyo_same",
+    "city": "도쿄",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "ny_day",
+    "city": "뉴욕",
+    "time": "23:45",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "ny_hour",
+    "city": "뉴욕",
+    "time": "01:40",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "ny_same",
+    "city": "뉴욕",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "fallback_missing",
+    "city": "서울",
+    "time": "23:28",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "fallback_empty",
+    "city": "서울",
+    "time": "23:28",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "fallback_unknown",
+    "city": "서울",
+    "time": "23:28",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "unknown_time_busan",
+    "city": "부산",
+    "time": null,
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_len": 31060,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "rows_md5": "469d81a8d7a689dbf519163e5d05235c",
+    "two_md5": "8aa1c2e19c20326fe7b6cc87d44700e2",
+    "fields_md5": "efb812f77ada65f7d7c8757ba4c84af2",
+    "pass": true
+   },
+   {
+    "id": "lunar_busan_day",
+    "city": "부산",
+    "time": "23:28",
+    "html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "html_len": 32255,
+    "css_md5": "24433262606d2003ec2f0b4591c0c915",
+    "check": {
+     "two": 2,
+     "why": 6,
+     "steps": 0,
+     "rows": 12,
+     "flow": 24,
+     "bad": false
+    },
+    "sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "forline": "내 일간 丁(불) × 2027년 천간 丁(정화) = 비견, 나와 같은 기운",
+    "rows_md5": "e7e0d7bc8b21285bed1eba39f2a9aaf5",
+    "two_md5": "a2548b693c7355e28c052002515e115a",
+    "fields_md5": "25fc4719e93fd6681b090485952d30bf",
+    "pass": true
+   }
+  ],
+  "compare_seoul": [
+   {
+    "id": "busan_day",
+    "kind": "day",
+    "city": "부산",
+    "time": "23:28",
+    "html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": true,
+    "fields_differs_from_seoul": true,
+    "sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丁(불) × 2027년 천간 丁(정화) = 비견, 나와 같은 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "day_kind_html_must_differ": true
+    },
+    "pass": true
+   },
+   {
+    "id": "busan_hour",
+    "kind": "hour",
+    "city": "부산",
+    "time": "01:28",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true
+    },
+    "pass": true
+   },
+   {
+    "id": "busan_same",
+    "kind": "same",
+    "city": "부산",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "same_kind_html_must_match": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_day",
+    "kind": "day",
+    "city": "제주",
+    "time": "23:33",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "html_differs_from_seoul": true,
+    "fields_differs_from_seoul": true,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "day_kind_html_must_differ": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_hour",
+    "kind": "hour",
+    "city": "제주",
+    "time": "01:33",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true
+    },
+    "pass": true
+   },
+   {
+    "id": "jeju_same",
+    "kind": "same",
+    "city": "제주",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "same_kind_html_must_match": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_day",
+    "kind": "day",
+    "city": "도쿄",
+    "time": "23:10",
+    "html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": true,
+    "fields_differs_from_seoul": true,
+    "sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丁(불) × 2027년 천간 丁(정화) = 비견, 나와 같은 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "day_kind_html_must_differ": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_hour",
+    "kind": "hour",
+    "city": "도쿄",
+    "time": "00:55",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true
+    },
+    "pass": true
+   },
+   {
+    "id": "tokyo_same",
+    "kind": "same",
+    "city": "도쿄",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "same_kind_html_must_match": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_day",
+    "kind": "day",
+    "city": "뉴욕",
+    "time": "23:45",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "e8a300b3d1be9a84f16a440b519af82f",
+    "html_differs_from_seoul": true,
+    "fields_differs_from_seoul": true,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丁(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "day_kind_html_must_differ": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_hour",
+    "kind": "hour",
+    "city": "뉴욕",
+    "time": "01:40",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true
+    },
+    "pass": true
+   },
+   {
+    "id": "ny_same",
+    "kind": "same",
+    "city": "뉴욕",
+    "time": "14:30",
+    "html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "seoul_html_md5": "5b7baab752e5175479ac838b37d78d35",
+    "html_differs_from_seoul": false,
+    "fields_differs_from_seoul": false,
+    "sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "seoul_sub": "정미(丁未)년 · 내 일간 丙(불) 기준",
+    "forline": "내 일간 丙(불) × 2027년 천간 丁(정화) = 겁재, 나와 닮았지만 겨루는 기운",
+    "checks": {
+     "html_change_matches_result_inputs": true,
+     "fields_change_matches_result_inputs": true,
+     "rows_change_matches_result_inputs": true,
+     "sub_day_stem_matches": true,
+     "seoul_sub_day_stem_matches": true,
+     "same_kind_html_must_match": true
+    },
+    "pass": true
+   }
+  ],
+  "fallback": [
+   {
+    "id": "fallback_missing",
+    "same_as_seoul_2328": true
+   },
+   {
+    "id": "fallback_empty",
+    "same_as_seoul_2328": true
+   },
+   {
+    "id": "fallback_unknown",
+    "same_as_seoul_2328": true
+   }
+  ],
+  "unknown_time_same_as_seoul": true
+ }
+}

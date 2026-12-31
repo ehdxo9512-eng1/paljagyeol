@@ -1,0 +1,59 @@
+--- a/checkout/pdfgen.py
++++ b/checkout/pdfgen.py
+@@ -210,7 +210,7 @@
+ #  입력·해제·클릭까지 한 번에 처리하고, 결제 뒤 화면에 그대로 넣을 html(#nyRes 클론: 👊/✋ 두 칸 +
+ #  열두 달 12행 [흐름·근거·해 볼 것])과 그 모양에 쓰인 css, 그리고 검증값(check)을 돌려받는다.
+ NEWYEAR_EXTRACT_JS = r"""/* 서버(Playwright)에서 index.html을 연 뒤 page.evaluate로 실행.
+-   b = {y,m,d,time:"14:30"|null,unknownTime,lunar,leap}  →  {html, css, check}
++   b = {y,m,d,time:"14:30"|null,unknownTime,lunar,leap,city:"부산"|null}  →  {html, css, check}
+    손님이 산 화면과 미리보기가 같은 코드에서 나오므로 서로 달라지지 않아요. */
+ (b)=>{
+   const q=i=>document.getElementById(i);
+@@ -220,6 +220,9 @@
+   q('nyU').checked=!!(b.unknownTime||!b.time);
+   if(q('nyTi'))q('nyTi').value=q('nyU').checked?'':b.time;
+   if(q('nyT'))q('nyT').value=q('nyU').checked?'':b.time;
++  /* 2027-01-01 ny-city — 출생 도시(#city) 선택: 무료 미리보기(chartOf→withBirth→k)와 같은 경로를 탄다.
++     b.city 라벨(서울·부산·제주·도쿄·뉴욕 …)로 옵션을 고르고, 없으면 라벨→값→'서울'→첫 옵션 순으로 폴백. */
++  (function(){var sel=q('city');if(!sel||!sel.options||!sel.options.length)return;var want=String(b.city==null?'':b.city).trim()||'서울',hit=null,i,o;for(i=0;i<sel.options.length;i++){o=sel.options[i];if(o.textContent.trim()===want){hit=o;break}}if(!hit){for(i=0;i<sel.options.length;i++){o=sel.options[i];if(o.value===want){hit=o;break}}}if(!hit){for(i=0;i<sel.options.length;i++){o=sel.options[i];if(o.textContent.trim()==='서울'){hit=o;break}}}if(!hit)hit=sel.options[0];sel.value=hit.value;var lab=hit.textContent.trim(),xp=q('xp');if(xp&&xp.options&&xp.options.length&&xp.value!=='')xp.value=sel.value;var nc=q('nyCity');if(nc){if(nc.options&&nc.options.length){for(i=0;i<nc.options.length;i++){if(nc.options[i].textContent.trim()===lab){nc.value=nc.options[i].value;break}}}else{nc.value=lab}}})();
+   window.pjNewYearUnlock();q('nyGo').click();
+   const src=q('nyRes');if(!src||!src.querySelector('.ny-two'))throw new Error('신년 결과를 만들지 못했어요');
+   const e=src.cloneNode(true);e.hidden=false;e.removeAttribute('hidden');
+@@ -758,8 +761,28 @@
+     return page.evaluate(EXTRACT_NEWYEAR_FIELDS_JS)
+ 
+ 
++# 2027-01-01 ny-city — 신년 결 계산 출생 도시. 주문 birth_json.city 는 latpeed.parse_city_text 가
++#   73개 도시 라벨로 정규화한 값(서울·부산·제주·도쿄·뉴욕 …). 미전달·빈값·None·모르는 도시는 '서울'(기존 주문 100% 하위호환).
++_NEWYEAR_DEFAULT_CITY = "서울"
++
++
++def _newyear_city(birth):
++    """신년 결 계산에 쓸 출생 도시 라벨(73개 중 하나). 못 알아보면 '서울'."""
++    raw = str((birth.get("city") if isinstance(birth, dict) else "") or "").strip()[:30]
++    if not raw:
++        return _NEWYEAR_DEFAULT_CITY
++    try:
++        from . import latpeed
++        name, matched = latpeed.parse_city_text(raw)
++        if matched and name:
++            return name
++    except Exception:
++        pass
++    return _NEWYEAR_DEFAULT_CITY
++
++
+ def _newyear_birth_arg(birth: dict) -> dict:
+-    """fin4 newyear_extract.js 로 넘길 생년월일 인자."""
++    """fin4 newyear_extract.js 로 넘길 생년월일 인자(2027-01-01 ny-city: city 포함)."""
+     # 2026-12-25 nyv7 — index(fc811d1 이후 v6/v7)의 nyAmbigT 가드: HH:MM(1~12시)은 오전/오후가 없으면 거부하므로
+     #   저장된 주문의 24시간 HH:MM 을 '오전/오후 H:MM'으로 바꿔 넘긴다. (이미 오전/오후가 있거나 빈 값·unknownTime은 그대로)
+     t = birth.get("time") or None
+@@ -774,6 +797,7 @@
+         "unknownTime": bool(birth.get("unknownTime")),
+         "lunar": birth.get("calendar") == "lunar",
+         "leap": bool(birth.get("leap")),
++        "city": _newyear_city(birth),
+     }
+ 
+ 

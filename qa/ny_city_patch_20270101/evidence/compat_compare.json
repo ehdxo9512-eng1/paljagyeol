@@ -1,0 +1,68 @@
+{
+ "ok": true,
+ "rows": [
+  {
+   "id": "seoul_default",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "no_city_key",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_none",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_empty",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "city_unknown",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "seoul_alias",
+   "identical": true,
+   "live": "20caa2879d637f9c016c618a5e2ad542",
+   "patched": "20caa2879d637f9c016c618a5e2ad542",
+   "sub": "정미(丁未)년 · 내 일간 壬(물) 기준"
+  },
+  {
+   "id": "unknown_time",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "lunar",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  },
+  {
+   "id": "busan_1430_same_chart",
+   "identical": true,
+   "live": "5b7baab752e5175479ac838b37d78d35",
+   "patched": "5b7baab752e5175479ac838b37d78d35",
+   "sub": "정미(丁未)년 · 내 일간 丙(불) 기준"
+  }
+ ]
+}

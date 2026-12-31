@@ -1,0 +1,141 @@
+{
+ "html_md5": "73ffc8eb4e5c5820ff1f065a3db0b5c5",
+ "html_bytes": 1211826,
+ "checks": {
+  "merged.v36_고유줄_포함": {
+   "pass": true,
+   "detail": {
+    "v36line": 1,
+    "cpny": 1
+   }
+  },
+  "merged.ready.390.ny_강조·v36로그인박스없음": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "hidden": false,
+     "text": "2,990원 → 2,392원 20% 할인 −598원",
+     "h": 23,
+     "w": 292,
+     "sw": 292,
+     "cw": 292,
+     "old": "2,990원",
+     "now": "2,392원",
+     "bdg": "20% 할인",
+     "save": "−598원",
+     "oldDeco": "line-through"
+    },
+    "st": {
+     "cpny": false,
+     "nNy": 1,
+     "beforeBuy": true,
+     "cond": false
+    }
+   }
+  },
+  "merged.ready.390.가격표·paydock_강조": {
+   "pass": true,
+   "detail": {
+    "buy": "20% 할인가 7,920원 결제하기",
+    "go": "20% 할인가 7,920원 결제하러 가기",
+    "dk": {
+     "hidden": false,
+     "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    },
+    "pe": []
+   }
+  },
+  "merged.ready.320.ny_강조·v36로그인박스없음": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "hidden": false,
+     "text": "2,990원 → 2,392원 20% 할인 −598원",
+     "h": 22,
+     "w": 222,
+     "sw": 222,
+     "cw": 222,
+     "old": "2,990원",
+     "now": "2,392원",
+     "bdg": "20% 할인",
+     "save": "−598원",
+     "oldDeco": "line-through"
+    },
+    "st": {
+     "cpny": false,
+     "nNy": 1,
+     "beforeBuy": true,
+     "cond": false
+    }
+   }
+  },
+  "merged.ready.320.가격표·paydock_강조": {
+   "pass": true,
+   "detail": {
+    "buy": "20% 할인가 7,920원 결제하기",
+    "go": "20% 할인가 7,920원 결제하러 가기",
+    "dk": {
+     "hidden": false,
+     "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+     "h": 20,
+     "w": 288,
+     "sw": 288,
+     "cw": 288
+    },
+    "pe": []
+   }
+  },
+  "merged.none.v36_cpny_유지·조건줄_위치": {
+   "pass": true,
+   "detail": {
+    "info": {
+     "cpny": "카카오 로그인하면 20% 할인 보던 풀이는 그대로 있어요. 로그인하고 할인받기",
+     "nCpny": 1,
+     "nNy": 1,
+     "order": true,
+     "buy": "2,990원으로 열두 달 펼쳐 보기"
+    },
+    "block": {
+     "hidden": false,
+     "text": "2,990원 → 로그인하면 2,392원 20% 할인",
+     "h": 23,
+     "w": 292,
+     "sw": 292,
+     "cw": 292,
+     "old": "2,990원",
+     "now": "2,392원",
+     "bdg": "20% 할인",
+     "save": null,
+     "oldDeco": "line-through"
+    },
+    "pe": []
+   }
+  },
+  "merged.none.가격표_조건안내·버튼_정가": {
+   "pass": true,
+   "detail": {
+    "texts": [
+     "990원 → 로그인하면 792원 20% 할인",
+     "9,900원 → 로그인하면 7,920원 20% 할인",
+     "19,800원 → 로그인하면 15,840원 20% 할인"
+    ],
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": {
+     "hidden": false,
+     "text": "990원 → 로그인하면 792원 20% 할인",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    }
+   }
+  }
+ },
+ "fails": [],
+ "verdict": "PASS"
+}

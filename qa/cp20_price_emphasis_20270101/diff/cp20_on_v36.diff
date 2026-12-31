@@ -1,0 +1,86 @@
+--- v36_index.html(277a2fce)
++++ variant_cp20_price_emphasis_on_v36.html
+@@ -3435 +3435 @@
+-let prSel=-1,prTO=0;const PCHK='<span class="pck" aria-hidden="true"><svg viewBox="0 0 14 14" focusable="false"><path d="M2.5 7.4l3 3 6-6.3"/></svg></span>';const prT=["990","9,900","19,800"],prN=["990원 맛보기","9,900원 고민 1개 리포트","19,800원 고민 3개 리포트"],prU=["https://www.latpeed.com/products/nmmWR","https://www.latpeed.com/products/gm68X","https://www.latpeed.com/products/3yJN5"],PAYNOTE="결제하기를 누르면 8자리 '풀이 번호'가 자동으로 복사돼요. 래피드 결제 화면의 '풀이 번호' 한 칸에 붙여넣기만 하면 돼요.";function prUpd(){const L=m("lock");if(!L)return;for(const c of L.querySelectorAll(".pc")){const o=+c.dataset.i===prSel;c.setAttribute("aria-pressed",o);c.classList.toggle("hot",o)}const b=m("buy");if(b){if(prSel<0){b.textContent="상품을 고르면 결제할 수 있어요";b.disabled=true;b.removeAttribute("data-url");}else{b.textContent=(window.__cpAmt&&window.__cpAmt(prU[prSel])||prT[prSel])+"원 결제하기";b.disabled=false;b.setAttribute("data-url",prU[prSel]);}}const pk=m("pickedVal");if(pk)pk.textContent=prSel<0?"아직 고르지 않았어요":prN[prSel];}function prToast(t){var st=document.querySelector("#strip .stat");if(st&&m("result")&&!m("result").hidden){var sm=st.querySelector(".st-msg");if(!sm){sm=document.createElement("p");sm.className="st-msg";sm.setAttribute("role","status");sm.setAttribute("aria-live","polite");var ac=st.querySelector(".st-acts");ac?ac.after(sm):st.appendChild(sm);}sm.textContent=t;sm.classList.add("on");clearTimeout(prTO);prTO=setTimeout(function(){sm.classList.remove("on");},2600);return;}var lk=m("lock");if(lk&&m("result")&&!m("result").hidden){var pn=m("paynote");if(pn){pn.textContent=t;clearTimeout(prTO);prTO=setTimeout(function(){if(pn.textContent===t)pn.textContent=PAYNOTE;},2600);}return;}let e=m("pToast");e||(e=document.createElement("div"),e.id="pToast",e.className="toast",e.setAttribute("role","status"),document.body.append(e));e.textContent=t;e.classList.add("on");clearTimeout(prTO);prTO=setTimeout(()=>e.classList.remove("on"),2600)}document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#strip .mz-cta");if(!b)return;const pr=+b.dataset.mz,idx=pr===990?0:pr===9900?1:2;prSel=idx;prUpd();for(const c of document.querySelectorAll("#strip .mz-cta")){const on=+c.dataset.mz===pr;c.setAttribute("aria-pressed",on?"true":"false");}setTimeout(()=>{const go=m("prcards")||m("lock");try{go.scrollIntoView({behavior:"smooth",block:"start"})}catch(err){try{go.scrollIntoView()}catch(e2){}}},60);});
++let prSel=-1,prTO=0;const PCHK='<span class="pck" aria-hidden="true"><svg viewBox="0 0 14 14" focusable="false"><path d="M2.5 7.4l3 3 6-6.3"/></svg></span>';const prT=["990","9,900","19,800"],prN=["990원 맛보기","9,900원 고민 1개 리포트","19,800원 고민 3개 리포트"],prU=["https://www.latpeed.com/products/nmmWR","https://www.latpeed.com/products/gm68X","https://www.latpeed.com/products/3yJN5"],PAYNOTE="결제하기를 누르면 8자리 '풀이 번호'가 자동으로 복사돼요. 래피드 결제 화면의 '풀이 번호' 한 칸에 붙여넣기만 하면 돼요.";function prUpd(){const L=m("lock");if(!L)return;for(const c of L.querySelectorAll(".pc")){const o=+c.dataset.i===prSel;c.setAttribute("aria-pressed",o);c.classList.toggle("hot",o)}const b=m("buy");if(b){if(prSel<0){b.textContent="상품을 고르면 결제할 수 있어요";b.disabled=true;b.removeAttribute("data-url");}else{b.textContent=(window.__cpLbl&&window.__cpLbl(prU[prSel])||window.__cpAmt&&window.__cpAmt(prU[prSel])||prT[prSel])+"원 결제하기";b.disabled=false;b.setAttribute("data-url",prU[prSel]);}}const pk=m("pickedVal");if(pk)pk.textContent=prSel<0?"아직 고르지 않았어요":prN[prSel];}function prToast(t){var st=document.querySelector("#strip .stat");if(st&&m("result")&&!m("result").hidden){var sm=st.querySelector(".st-msg");if(!sm){sm=document.createElement("p");sm.className="st-msg";sm.setAttribute("role","status");sm.setAttribute("aria-live","polite");var ac=st.querySelector(".st-acts");ac?ac.after(sm):st.appendChild(sm);}sm.textContent=t;sm.classList.add("on");clearTimeout(prTO);prTO=setTimeout(function(){sm.classList.remove("on");},2600);return;}var lk=m("lock");if(lk&&m("result")&&!m("result").hidden){var pn=m("paynote");if(pn){pn.textContent=t;clearTimeout(prTO);prTO=setTimeout(function(){if(pn.textContent===t)pn.textContent=PAYNOTE;},2600);}return;}let e=m("pToast");e||(e=document.createElement("div"),e.id="pToast",e.className="toast",e.setAttribute("role","status"),document.body.append(e));e.textContent=t;e.classList.add("on");clearTimeout(prTO);prTO=setTimeout(()=>e.classList.remove("on"),2600)}document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#strip .mz-cta");if(!b)return;const pr=+b.dataset.mz,idx=pr===990?0:pr===9900?1:2;prSel=idx;prUpd();for(const c of document.querySelectorAll("#strip .mz-cta")){const on=+c.dataset.mz===pr;c.setAttribute("aria-pressed",on?"true":"false");}setTimeout(()=>{const go=m("prcards")||m("lock");try{go.scrollIntoView({behavior:"smooth",block:"start"})}catch(err){try{go.scrollIntoView()}catch(e2){}}},60);});
+@@ -8453,0 +8454,47 @@
++<style id="cp20cmp">
++/* 20% 할인가 강조 — 원가 취소선 → 할인가 + N% 할인 배지 + 절약 금액 (쿠폰 ready/로그인 전 조건 안내에서만 JS가 붙인다) */
++.cp20,.cp20ny,.cp20dk{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;min-width:0}
++#lock #prcards .cp20 .cp20-old,#nyRes .cp20ny .cp20-old,#paydock .cp20dk .cp20-old{font:600 13px/1.2 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:#a99c94;text-decoration:line-through;text-decoration-thickness:1px;white-space:nowrap;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
++#lock #prcards .cp20 .cp20-arr,#nyRes .cp20ny .cp20-arr,#paydock .cp20dk .cp20-arr{flex:none;font-size:11px;line-height:1;color:#b7a48b;font-style:normal}
++#lock #prcards .cp20 .cp20-cond,#nyRes .cp20ny .cp20-cond,#paydock .cp20dk .cp20-cond{font:700 12.5px/1.2 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:#f4cd88;letter-spacing:-.02em;white-space:nowrap}
++#lock #prcards .cp20 .cp20-now,#nyRes .cp20ny .cp20-now,#paydock .cp20dk .cp20-now{font:800 20px/1.15 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:#ffe3a6;letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
++#lock #prcards .cp20 .cp20-bdg,#nyRes .cp20ny .cp20-bdg,#paydock .cp20dk .cp20-bdg{flex:none;display:inline-flex;align-items:center;justify-content:center;height:20px;padding:1px 7px 0;box-sizing:border-box;border-radius:999px;background:linear-gradient(180deg,#f8de9f 0%,#e5bf87 100%);color:#1a1408;font:800 10.5px/1 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;font-style:normal;letter-spacing:-.02em;white-space:nowrap}
++#lock #prcards .cp20 .cp20-bdg .cp20-pc,#nyRes .cp20ny .cp20-bdg .cp20-pc,#paydock .cp20dk .cp20-bdg .cp20-pc{letter-spacing:-.08em}
++#lock #prcards .cp20 .cp20-bdg .cp20-bt,#nyRes .cp20ny .cp20-bdg .cp20-bt,#paydock .cp20dk .cp20-bdg .cp20-bt{letter-spacing:0;white-space:nowrap}
++#lock #prcards .cp20 .cp20-save,#nyRes .cp20ny .cp20-save,#paydock .cp20dk .cp20-save{font:700 12px/1.2 "Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:#f4cd88;letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
++#lock #prcards .pc.cp20on>strong{display:none!important}
++#lock #prcards .pc.cp20on>b .prec{position:static!important;left:auto!important;top:auto!important;margin:0 0 0 6px!important;vertical-align:middle!important}
++#lock #prcards .cp20{grid-area:price;gap:3px}
++#lock #prcards .cp20 .cp20-old{font-size:12.5px}
++#nyRes .cp20ny{justify-content:center;gap:5px;margin:12px 0 0;padding:0}
++#nyRes .cp20ny.cp20cond{margin:10px 0 2px}
++#nyRes .cp20ny .cp20-bdg{padding-top:2px}
++#paydock .cp20dk{justify-content:center;gap:4px;margin:7px 2px 0}
++#paydock .cp20dk[hidden]{display:none}
++#paydock .pdk-c strong.cp20cs{line-height:1.16}
++#paydock .pdk-c strong.cp20cs s{display:block;margin:0 0 1px;font-size:10.5px;font-weight:600;line-height:1.2;color:#b7a89f;text-decoration:line-through;letter-spacing:-.01em}
++@media(max-width:345px){
++ #lock #prcards .cp20{gap:3px;flex-wrap:wrap;row-gap:2px}
++ #lock #prcards .cp20 .cp20-old{font-size:11.5px}
++ #lock #prcards .cp20 .cp20-cond{font-size:11px}
++ #lock #prcards .cp20 .cp20-now{font-size:18px}
++ #lock #prcards .cp20 .cp20-bdg{height:18px;font-size:9.5px;padding:1px 6px 0}
++ #lock #prcards .cp20 .cp20-save{font-size:10.5px}
++ #nyRes .cp20ny{gap:2px}
++ #nyRes .cp20ny.cp20cond{flex-wrap:wrap;row-gap:2px}
++ #nyRes .cp20ny .cp20-old{font-size:11.5px}
++ #nyRes .cp20ny .cp20-arr{font-size:10px}
++ #nyRes .cp20ny .cp20-cond{font-size:10.5px}
++ #nyRes .cp20ny .cp20-now{font-size:19px}
++ #nyRes .cp20ny .cp20-bdg{height:18px;font-size:9.5px;padding:1px 6px 0}
++ #nyRes .cp20ny .cp20-save{font-size:10.5px}
++ #paydock .cp20dk{gap:3px}
++ #paydock .cp20dk .cp20-old{font-size:11.5px}
++ #paydock .cp20dk .cp20-cond{font-size:11px}
++ #paydock .cp20dk .cp20-now{font-size:17px}
++ #paydock .cp20dk .cp20-bdg{height:18px;font-size:9.5px;padding:1px 6px 0}
++ #paydock .cp20dk .cp20-save{font-size:10.5px}
++ #paydock .pdk-c strong.cp20cs{font-size:13.5px}
++ #paydock .pdk-c strong.cp20cs s{font-size:10px}
++}
++</style>
+@@ -8464,0 +8512,8 @@
++var OLD={"topic_990":990,"topic_9900":9900,"topic_19800":19800,"newyear_990":2990},PCT=20;
++/* deal(): ready=서버가 준 할인가(확정) · none=로그인 전 조건 안내(정가×20%, "로그인하면" 문구 필수) · 그 외=null */
++function deal(u){var k=(u&&OLD[u])?u:pid(u),o=OLD[k];if(!o||!C)return null;
++ if(C.state==="ready"){var t=C.items&&C.items[k];if(!t||!(t.amount>0)||t.amount>=o||!/^https:\/\/www\.latpeed\.com\//.test(t.url||""))return null;return {o:o,n:t.amount,s:o-t.amount,p:Math.round((o-t.amount)/o*100)}}
++ if(C.state==="none"){var n=Math.round(o*(100-PCT)/100);return {o:o,n:n,s:o-n,p:PCT,cond:1}}
++ return null}
++function cmpHtml(d){return '<s class="cp20-old">'+won(d.o)+'원</s><span class="cp20-arr" aria-hidden="true">→</span>'+(d.cond?'<span class="cp20-cond">로그인하면</span>':'')+'<span class="cp20-now">'+won(d.n)+'원</span><em class="cp20-bdg"><span class="cp20-bt"><span class="cp20-pc">'+d.p+'%</span> 할인</span></em>'+(d.cond?'':'<span class="cp20-save">−'+won(d.s)+'원</span>')}
++window.__cpLbl=function(u){var t=item(u);if(!t)return "";var d=deal(u);return (d&&!d.cond?d.p+'% 할인가 ':"")+won(t.amount)};
+@@ -8479 +8534 @@
+- if(!P||!on()){if(b)b.remove();return}
++ if(!P||!on()){if(b)b.remove();if(P)[].forEach.call(P.querySelectorAll(".pc.cp20on"),function(c){c.classList.remove("cp20on");var g=c.querySelector(".cp20");if(g)g.remove()});return}
+@@ -8485,3 +8540,3 @@
+- [].forEach.call(P.querySelectorAll(".pc"),function(c){var t=item(U[+c.getAttribute("data-i")]),g=c.querySelector(".cpamt"),w=t?"쿠폰가 "+won(t.amount)+"원":"";
+-  if(!w){if(g)g.remove();return}if(!g){g=document.createElement("span");g.className="cpamt";c.querySelector("strong").insertAdjacentElement("afterend",g)}if(g.textContent!==w)g.textContent=w});
+- var B=$("buy"),z=B&&B.getAttribute("data-url"),v=z&&item(z);if(v&&!B.disabled){var x=won(v.amount)+"원 결제하기";if(/결제하기$/.test(B.textContent)&&B.textContent!==x)B.textContent=x}}
++ [].forEach.call(P.querySelectorAll(".pc"),function(c){var u=U[+c.getAttribute("data-i")],d=deal(u),g=c.querySelector(".cp20");
++  if(!d){c.classList.remove("cp20on");if(g)g.remove();return}c.classList.add("cp20on");if(!g){g=document.createElement("span");g.className="cp20";c.querySelector("strong").insertAdjacentElement("afterend",g)}var w=cmpHtml(d);if(g.innerHTML!==w)g.innerHTML=w;g.className="cp20"+(d.cond?" cp20cond":"")});
++ var B=$("buy"),z=B&&B.getAttribute("data-url"),v=z&&item(z);if(v&&!B.disabled){var x=((window.__cpLbl&&window.__cpLbl(z))||won(v.amount))+"원 결제하기";if(/결제하기$/.test(B.textContent)&&B.textContent!==x)B.textContent=x}}
+@@ -8491,3 +8546,10 @@
+- var t=B&&item(B.getAttribute("data-url"));if(!t)return;var x="쿠폰가 "+won(t.amount)+"원으로 펼쳐 보기";if(B.textContent!==x)B.textContent=x;var d=$("nyDockGo"),y=won(t.amount)+"원 내용 보기";if(d&&/내용 보기$/.test(d.textContent)&&d.textContent!==y)d.textContent=y}
+-function dock(){var P=$("prcards"),D=document.querySelector("#paydock .pdk-go"),s=P&&P.querySelector('.pc[aria-pressed="true"]');if(!D||!s)return;var g=s.querySelector(".cpamt");if(!g)return;var x=g.textContent.replace("쿠폰가 ","")+" 결제하러 가기";if(/결제하러 가기$/.test(D.textContent)&&D.textContent!==x)D.textContent=x}
+-function sheet(){var e=$("pjdItem");if(!e||!C||C.state!=="ready")return;var m={"맛보기":"topic_990","고민 1개 리포트":"topic_9900","고민 3개 리포트":"topic_19800","2027 신년 결":"newyear_990"},n=e.textContent.split(" · ")[0],t=C.items&&C.items[m[n]];if(t&&t.amount>0&&t.url){var x=n+" · 쿠폰가 "+won(t.amount)+"원";if(e.textContent!==x)e.textContent=x}}
++ if(!B)return;var u=B.getAttribute("data-url"),t=item(u),d=deal(u),p=B.parentNode&&B.parentNode.querySelector(".cp20ny"),anchor=(C&&C.state==="none"&&L)||B;
++ if(d&&d.cond){if(!p){p=document.createElement("p");p.setAttribute("role","note");B.parentNode.insertBefore(p,anchor)}p.className="cp20ny cp20cond";if(p.nextElementSibling!==anchor)B.parentNode.insertBefore(p,anchor);var h=cmpHtml(d);if(p.innerHTML!==h)p.innerHTML=h;if(p.hidden)p.hidden=false;return}
++ if(!t){if(p)p.hidden=true;return}var x=(d?d.p+"% 할인가 ":"쿠폰가 ")+won(t.amount)+"원으로 펼쳐 보기";if(B.textContent!==x)B.textContent=x;if(!p){p=document.createElement("p");p.setAttribute("role","note");B.parentNode.insertBefore(p,B)}p.className="cp20ny";if(p.nextElementSibling!==B)B.parentNode.insertBefore(p,B);var h2=cmpHtml(d);if(p.innerHTML!==h2)p.innerHTML=h2;if(p.hidden)p.hidden=false;var k=$("nyDockGo"),y=won(t.amount)+"원 내용 보기";if(k&&/내용 보기$/.test(k.textContent)&&k.textContent!==y)k.textContent=y}
++function dock(){var P=$("prcards"),pd=$("paydock");if(!P||!pd)return;var D=pd.querySelector(".pdk-go"),s=P.querySelector('.pc[aria-pressed="true"]'),ready=C&&C.state==="ready";
++ var U=["https://www.latpeed.com/products/nmmWR","https://www.latpeed.com/products/gm68X","https://www.latpeed.com/products/3yJN5"];
++ [].forEach.call(pd.querySelectorAll(".pdk-c"),function(b,i){var d=ready?deal(U[i]):null,nm=["맛보기","고민 1개","고민 3개"][i],rec=b.querySelector("i")?"<i>추천</i>":"";
++  var h=d?'<strong class="cp20cs"><s class="cp20-old">'+won(d.o)+'원</s>'+won(d.n)+'원</strong><span>'+nm+'</span>'+rec:'<strong>'+won(OLD[pid(U[i])])+'원</strong><span>'+nm+'</span>'+rec;if(b.getAttribute("data-cp")!==h){b.setAttribute("data-cp",h);b.innerHTML=h}});
++ var dk=pd.querySelector(".cp20dk"),d=s?deal(U[+s.getAttribute("data-i")]):null;
++ if(D&&d){if(!dk){dk=document.createElement("p");dk.setAttribute("role","note");pd.insertBefore(dk,D)}dk.className="cp20dk"+(d.cond?" cp20cond":"");var h2=cmpHtml(d);if(dk.innerHTML!==h2)dk.innerHTML=h2;if(dk.hidden)dk.hidden=false;if(!d.cond){var x=d.p+"% 할인가 "+won(d.n)+"원 결제하러 가기";if(/결제하러 가기$/.test(D.textContent)&&D.textContent!==x)D.textContent=x}}else if(dk)dk.hidden=true}
++function sheet(){var e=$("pjdItem");if(!e||!C||C.state!=="ready")return;var m={"맛보기":"topic_990","고민 1개 리포트":"topic_9900","고민 3개 리포트":"topic_19800","2027 신년 결":"newyear_990"},n=e.textContent.split(" · ")[0],t=C.items&&C.items[m[n]];if(t&&t.amount>0&&t.url){var dd=deal(m[n]),x=n+" · "+(dd&&!dd.cond?dd.p+"% 할인가 "+won(t.amount)+"원":"쿠폰가 "+won(t.amount)+"원");if(e.textContent!==x)e.textContent=x}}

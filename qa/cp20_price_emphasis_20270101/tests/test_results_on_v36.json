@@ -1,0 +1,2011 @@
+{
+ "started_at": "2027-01-01 01:44:40 KST",
+ "checks": {
+  "ready.390.cpbar": {
+   "pass": true,
+   "detail": null
+  },
+  "ready.390.ny.비교블록": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "2,990원 → 2,392원 20% 할인 −598원",
+    "h": 23,
+    "w": 292,
+    "sw": 292,
+    "cw": 292,
+    "old": "2,990원",
+    "now": "2,392원",
+    "bdg": "20% 할인",
+    "save": "−598원",
+    "oldDeco": "line-through"
+   }
+  },
+  "ready.390.ny.버튼문구": {
+   "pass": true,
+   "detail": "20% 할인가 2,392원으로 펼쳐 보기"
+  },
+  "ready.390.ny.비교블록_한줄·넘침0": {
+   "pass": true,
+   "detail": {
+    "h": 23,
+    "sw": 292,
+    "cw": 292
+   }
+  },
+  "ready.390.ny.가로넘침0·pageerror0": {
+   "pass": true,
+   "detail": {
+    "ov": false,
+    "doc": false,
+    "pe": []
+   }
+  },
+  "ready.390.ny.버튼_한줄": {
+   "pass": true,
+   "detail": {
+    "h": 54,
+    "fs": "17px",
+    "note": ""
+   }
+  },
+  "ready.390.ny.pageerror0": {
+   "pass": true,
+   "detail": []
+  },
+  "ready.390.ny.조건1·3": {
+   "pass": true,
+   "detail": {
+    "txt": "2,990원 → 2,392원 20% 할인 −598원 20% 할인가 2,392원으로 펼쳐 보기"
+   }
+  },
+  "ready.390.card0.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "990원 → 792원 20% 할인 −198원",
+    "old": "990원",
+    "now": "792원",
+    "bdg": "20% 할인",
+    "save": "−198원"
+   }
+  },
+  "ready.390.card0.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "990원",
+    "disp": "none"
+   }
+  },
+  "ready.390.card0.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 318,
+    "cardL": 25,
+    "cardR": 365,
+    "sw": 276,
+    "cw": 276,
+    "top": 15198,
+    "bottom": 15221,
+    "bTop": 15224,
+    "markL": 328
+   }
+  },
+  "ready.390.card1.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+    "old": "9,900원",
+    "now": "7,920원",
+    "bdg": "20% 할인",
+    "save": "−1,980원"
+   }
+  },
+  "ready.390.card1.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "9,900원",
+    "disp": "none"
+   }
+  },
+  "ready.390.card1.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 318,
+    "cardL": 25,
+    "cardR": 365,
+    "sw": 276,
+    "cw": 276,
+    "top": 15547,
+    "bottom": 15570,
+    "bTop": 15573,
+    "markL": 328
+   }
+  },
+  "ready.390.card2.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+    "old": "19,800원",
+    "now": "15,840원",
+    "bdg": "20% 할인",
+    "save": "−3,960원"
+   }
+  },
+  "ready.390.card2.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "19,800원",
+    "disp": "none"
+   }
+  },
+  "ready.390.card2.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 318,
+    "cardL": 25,
+    "cardR": 365,
+    "sw": 276,
+    "cw": 276,
+    "top": 15887,
+    "bottom": 15910,
+    "bTop": 15913,
+    "markL": 328
+   }
+  },
+  "ready.390.card2.추천_겹침0": {
+   "pass": true,
+   "detail": {
+    "pos": "static",
+    "r": [
+     248,
+     282,
+     15919,
+     15939
+    ]
+   }
+  },
+  "ready.390.가격표.가로넘침0·pageerror0": {
+   "pass": true,
+   "detail": {
+    "doc": false,
+    "pe": [],
+    "iw": 390
+   }
+  },
+  "ready.390.cpbox_유지": {
+   "pass": true,
+   "detail": "20% 쿠폰이 적용됐어요 한 번만 쓸 수 있어요. 9,900원에 쓰면 1,980원 할인돼요. 새 소식은 카카오톡 채널에서 볼 수 있어요."
+  },
+  "ready.390.가격표.조건1·3": {
+   "pass": true,
+   "detail": {
+    "struck": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ]
+   }
+  },
+  "ready.390.sheet_문구": {
+   "pass": true,
+   "detail": "맛보기 · 20% 할인가 792원"
+  },
+  "ready.390.paydock.칩_취소선·할인가": {
+   "pass": true,
+   "detail": {
+    "cls": "on",
+    "on": true,
+    "docOverflow": false,
+    "chips": [
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">990원</s>792원</strong><span>맛보기</span>",
+      "txt": "990원 792원 맛보기",
+      "sw": 113,
+      "cw": 113
+     },
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">9,900원</s>7,920원</strong><span>고민 1개</span>",
+      "txt": "9,900원 7,920원 고민 1개",
+      "sw": 113,
+      "cw": 113
+     },
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">19,800원</s>15,840원</strong><span>고민 3개</span><i>추천</i>",
+      "txt": "19,800원 15,840원 고민 3개 추천",
+      "sw": 113,
+      "cw": 113
+     }
+    ]
+   }
+  },
+  "ready.390.sel0.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 792원 결제하기"
+  },
+  "ready.390.sel0.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 792원 결제하러 가기"
+  },
+  "ready.390.sel0.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "990원 → 792원 20% 할인 −198원",
+    "h": 23,
+    "w": 358,
+    "sw": 358,
+    "cw": 358
+   }
+  },
+  "ready.390.sel0.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.390.paydock.조건1·3": {
+   "pass": true,
+   "detail": "990원 → 792원 20% 할인 −198원 20% 할인가 792원 결제하러 가기 20% 할인가 792원 결제하기"
+  },
+  "ready.390.sel1.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 7,920원 결제하기"
+  },
+  "ready.390.sel1.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 7,920원 결제하러 가기"
+  },
+  "ready.390.sel1.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+    "h": 23,
+    "w": 358,
+    "sw": 358,
+    "cw": 358
+   }
+  },
+  "ready.390.sel1.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.390.sel2.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 15,840원 결제하기"
+  },
+  "ready.390.sel2.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 15,840원 결제하러 가기"
+  },
+  "ready.390.sel2.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+    "h": 23,
+    "w": 358,
+    "sw": 358,
+    "cw": 358
+   }
+  },
+  "ready.390.sel2.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.390.paydock.pageerror0": {
+   "pass": true,
+   "detail": []
+  },
+  "ready.320.cpbar": {
+   "pass": true,
+   "detail": null
+  },
+  "ready.320.ny.비교블록": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "2,990원 → 2,392원 20% 할인 −598원",
+    "h": 22,
+    "w": 222,
+    "sw": 222,
+    "cw": 222,
+    "old": "2,990원",
+    "now": "2,392원",
+    "bdg": "20% 할인",
+    "save": "−598원",
+    "oldDeco": "line-through"
+   }
+  },
+  "ready.320.ny.버튼문구": {
+   "pass": true,
+   "detail": "20% 할인가 2,392원으로 펼쳐 보기"
+  },
+  "ready.320.ny.비교블록_한줄·넘침0": {
+   "pass": true,
+   "detail": {
+    "h": 22,
+    "sw": 222,
+    "cw": 222
+   }
+  },
+  "ready.320.ny.가로넘침0·pageerror0": {
+   "pass": true,
+   "detail": {
+    "ov": false,
+    "doc": false,
+    "pe": []
+   }
+  },
+  "ready.320.ny.버튼_한줄": {
+   "pass": true,
+   "detail": {
+    "h": 62,
+    "fs": "17px",
+    "note": "320은 2줄 허용(라이브도 2줄)"
+   }
+  },
+  "ready.320.ny.pageerror0": {
+   "pass": true,
+   "detail": []
+  },
+  "ready.320.ny.조건1·3": {
+   "pass": true,
+   "detail": {
+    "txt": "2,990원 → 2,392원 20% 할인 −598원 20% 할인가 2,392원으로 펼쳐 보기"
+   }
+  },
+  "ready.320.card0.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "990원 → 792원 20% 할인 −198원",
+    "old": "990원",
+    "now": "792원",
+    "bdg": "20% 할인",
+    "save": "−198원"
+   }
+  },
+  "ready.320.card0.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "990원",
+    "disp": "none"
+   }
+  },
+  "ready.320.card0.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 248,
+    "cardL": 25,
+    "cardR": 295,
+    "sw": 206,
+    "cw": 206,
+    "top": 12934,
+    "bottom": 12955,
+    "bTop": 12958,
+    "markL": 258
+   }
+  },
+  "ready.320.card1.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+    "old": "9,900원",
+    "now": "7,920원",
+    "bdg": "20% 할인",
+    "save": "−1,980원"
+   }
+  },
+  "ready.320.card1.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "9,900원",
+    "disp": "none"
+   }
+  },
+  "ready.320.card1.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 248,
+    "cardL": 25,
+    "cardR": 295,
+    "sw": 206,
+    "cw": 206,
+    "top": 13281,
+    "bottom": 13316,
+    "bTop": 13319,
+    "markL": 258
+   }
+  },
+  "ready.320.card2.비교줄": {
+   "pass": true,
+   "detail": {
+    "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+    "old": "19,800원",
+    "now": "15,840원",
+    "bdg": "20% 할인",
+    "save": "−3,960원"
+   }
+  },
+  "ready.320.card2.원가_strong_숨김": {
+   "pass": true,
+   "detail": {
+    "strong": "19,800원",
+    "disp": "none"
+   }
+  },
+  "ready.320.card2.카드안_넘침0": {
+   "pass": true,
+   "detail": {
+    "l": 42,
+    "r": 248,
+    "cardL": 25,
+    "cardR": 295,
+    "sw": 206,
+    "cw": 206,
+    "top": 13725,
+    "bottom": 13761,
+    "bTop": 13764,
+    "markL": 258
+   }
+  },
+  "ready.320.card2.추천_겹침0": {
+   "pass": true,
+   "detail": {
+    "pos": "static",
+    "r": [
+     102,
+     136,
+     13795,
+     13815
+    ]
+   }
+  },
+  "ready.320.가격표.가로넘침0·pageerror0": {
+   "pass": true,
+   "detail": {
+    "doc": false,
+    "pe": [],
+    "iw": 320
+   }
+  },
+  "ready.320.cpbox_유지": {
+   "pass": true,
+   "detail": "20% 쿠폰이 적용됐어요 한 번만 쓸 수 있어요. 9,900원에 쓰면 1,980원 할인돼요. 새 소식은 카카오톡 채널에서 볼 수 있어요."
+  },
+  "ready.320.가격표.조건1·3": {
+   "pass": true,
+   "detail": {
+    "struck": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ]
+   }
+  },
+  "ready.320.sheet_문구": {
+   "pass": true,
+   "detail": "맛보기 · 20% 할인가 792원"
+  },
+  "ready.320.paydock.칩_취소선·할인가": {
+   "pass": true,
+   "detail": {
+    "cls": "on",
+    "on": true,
+    "docOverflow": false,
+    "chips": [
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">990원</s>792원</strong><span>맛보기</span>",
+      "txt": "990원 792원 맛보기",
+      "sw": 90,
+      "cw": 90
+     },
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">9,900원</s>7,920원</strong><span>고민 1개</span>",
+      "txt": "9,900원 7,920원 고민 1개",
+      "sw": 90,
+      "cw": 90
+     },
+     {
+      "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">19,800원</s>15,840원</strong><span>고민 3개</span><i>추천</i>",
+      "txt": "19,800원 15,840원 고민 3개 추천",
+      "sw": 90,
+      "cw": 90
+     }
+    ]
+   }
+  },
+  "ready.320.sel0.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 792원 결제하기"
+  },
+  "ready.320.sel0.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 792원 결제하러 가기"
+  },
+  "ready.320.sel0.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "990원 → 792원 20% 할인 −198원",
+    "h": 20,
+    "w": 288,
+    "sw": 288,
+    "cw": 288
+   }
+  },
+  "ready.320.sel0.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.320.paydock.조건1·3": {
+   "pass": true,
+   "detail": "990원 → 792원 20% 할인 −198원 20% 할인가 792원 결제하러 가기 20% 할인가 792원 결제하기"
+  },
+  "ready.320.sel1.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 7,920원 결제하기"
+  },
+  "ready.320.sel1.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 7,920원 결제하러 가기"
+  },
+  "ready.320.sel1.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+    "h": 20,
+    "w": 288,
+    "sw": 288,
+    "cw": 288
+   }
+  },
+  "ready.320.sel1.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.320.sel2.buy문구": {
+   "pass": true,
+   "detail": "20% 할인가 15,840원 결제하기"
+  },
+  "ready.320.sel2.pdkgo문구": {
+   "pass": true,
+   "detail": "20% 할인가 15,840원 결제하러 가기"
+  },
+  "ready.320.sel2.비교줄": {
+   "pass": true,
+   "detail": {
+    "hidden": false,
+    "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+    "h": 20,
+    "w": 288,
+    "sw": 288,
+    "cw": 288
+   }
+  },
+  "ready.320.sel2.가로넘침0": {
+   "pass": true,
+   "detail": false
+  },
+  "ready.320.paydock.pageerror0": {
+   "pass": true,
+   "detail": []
+  },
+  "none.390.ny.로그인하면_조건가": {
+   "pass": true,
+   "detail": {
+    "block": {
+     "hidden": false,
+     "text": "2,990원 → 로그인하면 2,392원 20% 할인",
+     "h": 23,
+     "w": 292,
+     "sw": 292,
+     "cw": 292,
+     "old": "2,990원",
+     "now": "2,392원",
+     "bdg": "20% 할인",
+     "save": null,
+     "oldDeco": "line-through"
+    },
+    "btn": "2,990원으로 열두 달 펼쳐 보기"
+   }
+  },
+  "none.390.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "none.390.가격표.로그인하면_조건가": {
+   "pass": true,
+   "detail": {
+    "texts": [
+     "990원 → 로그인하면 792원 20% 할인",
+     "9,900원 → 로그인하면 7,920원 20% 할인",
+     "19,800원 → 로그인하면 15,840원 20% 할인"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "doc": false
+   }
+  },
+  "none.390.990_버튼은_정가·조건줄": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": {
+     "hidden": false,
+     "text": "990원 → 로그인하면 792원 20% 할인",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    }
+   }
+  },
+  "none.390.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "none.320.ny.로그인하면_조건가": {
+   "pass": true,
+   "detail": {
+    "block": {
+     "hidden": false,
+     "text": "2,990원 → 로그인하면 2,392원 20% 할인",
+     "h": 42,
+     "w": 222,
+     "sw": 222,
+     "cw": 222,
+     "old": "2,990원",
+     "now": "2,392원",
+     "bdg": "20% 할인",
+     "save": null,
+     "oldDeco": "line-through"
+    },
+    "btn": "2,990원으로 열두 달 펼쳐 보기"
+   }
+  },
+  "none.320.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "none.320.가격표.로그인하면_조건가": {
+   "pass": true,
+   "detail": {
+    "texts": [
+     "990원 → 로그인하면 792원 20% 할인",
+     "9,900원 → 로그인하면 7,920원 20% 할인",
+     "19,800원 → 로그인하면 15,840원 20% 할인"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "doc": false
+   }
+  },
+  "none.320.990_버튼은_정가·조건줄": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": {
+     "hidden": false,
+     "text": "990원 → 로그인하면 792원 20% 할인",
+     "h": 20,
+     "w": 288,
+     "sw": 288,
+     "cw": 288
+    }
+   }
+  },
+  "none.320.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "used.390.ny.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "text": "2,990원으로 열두 달 펼쳐 보기",
+    "block": null
+   }
+  },
+  "used.390.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "used.390.가격표.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "strong": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "cp20": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "used.390.990_정가_유지": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": null
+   }
+  },
+  "used.390.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "used.320.ny.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "text": "2,990원으로 열두 달 펼쳐 보기",
+    "block": null
+   }
+  },
+  "used.320.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "used.320.가격표.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "strong": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "cp20": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "used.320.990_정가_유지": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": null
+   }
+  },
+  "used.320.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "off.390.ny.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "text": "2,990원으로 열두 달 펼쳐 보기",
+    "block": null
+   }
+  },
+  "off.390.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "off.390.가격표.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "strong": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "cp20": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "off.390.990_정가_유지": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": null
+   }
+  },
+  "off.390.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "off.320.ny.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "text": "2,990원으로 열두 달 펼쳐 보기",
+    "block": null
+   }
+  },
+  "off.320.ny.가로넘침0·pe0": {
+   "pass": true,
+   "detail": []
+  },
+  "off.320.가격표.정가_그대로": {
+   "pass": true,
+   "detail": {
+    "strong": [
+     "990원",
+     "9,900원",
+     "19,800원"
+    ],
+    "buy": "상품을 고르면 결제할 수 있어요",
+    "cp20": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "off.320.990_정가_유지": {
+   "pass": true,
+   "detail": {
+    "buy": "990원 결제하기",
+    "go": "990원 결제하러 가기",
+    "dk": null
+   }
+  },
+  "off.320.pe0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "doc": false
+   }
+  },
+  "pill.ny.390": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 9.67,
+    "ink_w": 41.33,
+    "dx": -0.1,
+    "dy": 0.21,
+    "top_gap": 5.38,
+    "bot_gap": 4.95,
+    "left_gap": 7.48,
+    "right_gap": 7.67,
+    "text": "20% 할인",
+    "box_w": 56.48,
+    "box_h": 20,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_ny_390.png"
+   }
+  },
+  "pill.card0.390": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 9.67,
+    "ink_w": 41.67,
+    "dx": -0.11,
+    "dy": -0.54,
+    "top_gap": 4.63,
+    "bot_gap": 5.7,
+    "left_gap": 7.3,
+    "right_gap": 7.52,
+    "text": "20% 할인",
+    "box_w": 56.48,
+    "box_h": 20,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card0_390.png"
+   }
+  },
+  "pill.card1.390": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 9.67,
+    "ink_w": 41.67,
+    "dx": -0.14,
+    "dy": -0.66,
+    "top_gap": 4.51,
+    "bot_gap": 5.83,
+    "left_gap": 7.27,
+    "right_gap": 7.55,
+    "text": "20% 할인",
+    "box_w": 56.48,
+    "box_h": 20,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card1_390.png"
+   }
+  },
+  "pill.card2.390": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 9.67,
+    "ink_w": 41.67,
+    "dx": -0.14,
+    "dy": -0.32,
+    "top_gap": 4.85,
+    "bot_gap": 5.48,
+    "left_gap": 7.27,
+    "right_gap": 7.55,
+    "text": "20% 할인",
+    "box_w": 56.48,
+    "box_h": 20,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card2_390.png"
+   }
+  },
+  "pill.paydock.390": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 9.67,
+    "ink_w": 41.67,
+    "dx": -0.09,
+    "dy": -0.33,
+    "top_gap": 4.83,
+    "bot_gap": 5.5,
+    "left_gap": 7.32,
+    "right_gap": 7.5,
+    "text": "20% 할인",
+    "box_w": 56.48,
+    "box_h": 20,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_pdk_390.png"
+   }
+  },
+  "pill.ny.320": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 8.67,
+    "ink_w": 38.0,
+    "dx": 0.04,
+    "dy": 0.62,
+    "top_gap": 5.29,
+    "bot_gap": 4.05,
+    "left_gap": 6.41,
+    "right_gap": 6.33,
+    "text": "20% 할인",
+    "box_w": 50.73,
+    "box_h": 18,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_ny_320.png"
+   }
+  },
+  "pill.card0.320": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 8.67,
+    "ink_w": 38.33,
+    "dx": -0.03,
+    "dy": 0.43,
+    "top_gap": 5.1,
+    "bot_gap": 4.23,
+    "left_gap": 6.17,
+    "right_gap": 6.23,
+    "text": "20% 할인",
+    "box_w": 50.73,
+    "box_h": 18,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card0_320.png"
+   }
+  },
+  "pill.card1.320": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 8.67,
+    "ink_w": 38.0,
+    "dx": 0.07,
+    "dy": 0.62,
+    "top_gap": 5.29,
+    "bot_gap": 4.05,
+    "left_gap": 6.43,
+    "right_gap": 6.3,
+    "text": "20% 할인",
+    "box_w": 50.73,
+    "box_h": 18,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card1_320.png"
+   }
+  },
+  "pill.card2.320": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 8.67,
+    "ink_w": 38.0,
+    "dx": 0.01,
+    "dy": 0.9,
+    "top_gap": 5.57,
+    "bot_gap": 3.77,
+    "left_gap": 6.38,
+    "right_gap": 6.35,
+    "text": "20% 할인",
+    "box_w": 50.73,
+    "box_h": 18,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card2_320.png"
+   }
+  },
+  "pill.paydock.320": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ink_h": 8.67,
+    "ink_w": 38.0,
+    "dx": 0.03,
+    "dy": 0.45,
+    "top_gap": 5.11,
+    "bot_gap": 4.22,
+    "left_gap": 6.4,
+    "right_gap": 6.34,
+    "text": "20% 할인",
+    "box_w": 50.73,
+    "box_h": 18,
+    "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_pdk_320.png"
+   }
+  }
+ },
+ "shots": [
+  "after_ny_2392_390.png",
+  "after_topic_prices_390.png",
+  "after_ny_2392_320.png",
+  "after_topic_prices_320.png"
+ ],
+ "pills": {
+  "ny_390": {
+   "ok": true,
+   "ink_h": 9.67,
+   "ink_w": 41.33,
+   "dx": -0.1,
+   "dy": 0.21,
+   "top_gap": 5.38,
+   "bot_gap": 4.95,
+   "left_gap": 7.48,
+   "right_gap": 7.67,
+   "text": "20% 할인",
+   "box_w": 56.48,
+   "box_h": 20,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_ny_390.png"
+  },
+  "card0_390": {
+   "ok": true,
+   "ink_h": 9.67,
+   "ink_w": 41.67,
+   "dx": -0.11,
+   "dy": -0.54,
+   "top_gap": 4.63,
+   "bot_gap": 5.7,
+   "left_gap": 7.3,
+   "right_gap": 7.52,
+   "text": "20% 할인",
+   "box_w": 56.48,
+   "box_h": 20,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card0_390.png"
+  },
+  "card1_390": {
+   "ok": true,
+   "ink_h": 9.67,
+   "ink_w": 41.67,
+   "dx": -0.14,
+   "dy": -0.66,
+   "top_gap": 4.51,
+   "bot_gap": 5.83,
+   "left_gap": 7.27,
+   "right_gap": 7.55,
+   "text": "20% 할인",
+   "box_w": 56.48,
+   "box_h": 20,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card1_390.png"
+  },
+  "card2_390": {
+   "ok": true,
+   "ink_h": 9.67,
+   "ink_w": 41.67,
+   "dx": -0.14,
+   "dy": -0.32,
+   "top_gap": 4.85,
+   "bot_gap": 5.48,
+   "left_gap": 7.27,
+   "right_gap": 7.55,
+   "text": "20% 할인",
+   "box_w": 56.48,
+   "box_h": 20,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card2_390.png"
+  },
+  "pdk_390": {
+   "ok": true,
+   "ink_h": 9.67,
+   "ink_w": 41.67,
+   "dx": -0.09,
+   "dy": -0.33,
+   "top_gap": 4.83,
+   "bot_gap": 5.5,
+   "left_gap": 7.32,
+   "right_gap": 7.5,
+   "text": "20% 할인",
+   "box_w": 56.48,
+   "box_h": 20,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_pdk_390.png"
+  },
+  "ny_320": {
+   "ok": true,
+   "ink_h": 8.67,
+   "ink_w": 38.0,
+   "dx": 0.04,
+   "dy": 0.62,
+   "top_gap": 5.29,
+   "bot_gap": 4.05,
+   "left_gap": 6.41,
+   "right_gap": 6.33,
+   "text": "20% 할인",
+   "box_w": 50.73,
+   "box_h": 18,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_ny_320.png"
+  },
+  "card0_320": {
+   "ok": true,
+   "ink_h": 8.67,
+   "ink_w": 38.33,
+   "dx": -0.03,
+   "dy": 0.43,
+   "top_gap": 5.1,
+   "bot_gap": 4.23,
+   "left_gap": 6.17,
+   "right_gap": 6.23,
+   "text": "20% 할인",
+   "box_w": 50.73,
+   "box_h": 18,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card0_320.png"
+  },
+  "card1_320": {
+   "ok": true,
+   "ink_h": 8.67,
+   "ink_w": 38.0,
+   "dx": 0.07,
+   "dy": 0.62,
+   "top_gap": 5.29,
+   "bot_gap": 4.05,
+   "left_gap": 6.43,
+   "right_gap": 6.3,
+   "text": "20% 할인",
+   "box_w": 50.73,
+   "box_h": 18,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card1_320.png"
+  },
+  "card2_320": {
+   "ok": true,
+   "ink_h": 8.67,
+   "ink_w": 38.0,
+   "dx": 0.01,
+   "dy": 0.9,
+   "top_gap": 5.57,
+   "bot_gap": 3.77,
+   "left_gap": 6.38,
+   "right_gap": 6.35,
+   "text": "20% 할인",
+   "box_w": 50.73,
+   "box_h": 18,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_card2_320.png"
+  },
+  "pdk_320": {
+   "ok": true,
+   "ink_h": 8.67,
+   "ink_w": 38.0,
+   "dx": 0.03,
+   "dy": 0.45,
+   "top_gap": 5.11,
+   "bot_gap": 4.22,
+   "left_gap": 6.4,
+   "right_gap": 6.34,
+   "text": "20% 할인",
+   "box_w": 50.73,
+   "box_h": 18,
+   "shot": "/workspace/work/paljagyeol/cp20-price-emphasis-2027-01-01/shots/_tmp_pill_pdk_320.png"
+  }
+ },
+ "html_md5": "73ffc8eb4e5c5820ff1f065a3db0b5c5",
+ "html_bytes": 1211826,
+ "ny": {
+  "390": {
+   "text": "20% 할인가 2,392원으로 펼쳐 보기",
+   "h": 54,
+   "w": 292,
+   "fs": "17px",
+   "oneLine": true,
+   "nyBuyScrollW": 290,
+   "nyBuyClientW": 290,
+   "block": {
+    "hidden": false,
+    "text": "2,990원 → 2,392원 20% 할인 −598원",
+    "h": 23,
+    "w": 292,
+    "sw": 292,
+    "cw": 292,
+    "old": "2,990원",
+    "now": "2,392원",
+    "bdg": "20% 할인",
+    "save": "−598원",
+    "oldDeco": "line-through"
+   },
+   "dock": "2,392원 내용 보기",
+   "ovOverflow": false,
+   "docOverflow": false,
+   "iw": 390
+  },
+  "320": {
+   "text": "20% 할인가 2,392원으로 펼쳐 보기",
+   "h": 62,
+   "w": 222,
+   "fs": "17px",
+   "oneLine": false,
+   "nyBuyScrollW": 220,
+   "nyBuyClientW": 220,
+   "block": {
+    "hidden": false,
+    "text": "2,990원 → 2,392원 20% 할인 −598원",
+    "h": 22,
+    "w": 222,
+    "sw": 222,
+    "cw": 222,
+    "old": "2,990원",
+    "now": "2,392원",
+    "bdg": "20% 할인",
+    "save": "−598원",
+    "oldDeco": "line-through"
+   },
+   "dock": "",
+   "ovOverflow": false,
+   "docOverflow": false,
+   "iw": 320
+  }
+ },
+ "ny_btn_h": {
+  "390": 54,
+  "320": 62
+ },
+ "cards": {
+  "390": {
+   "cards": [
+    {
+     "i": "0",
+     "cls": "pc cp20on",
+     "strong": "990원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "990원 → 792원 20% 할인 −198원",
+      "w": 276,
+      "h": 23,
+      "sw": 276,
+      "cw": 276,
+      "left": 42,
+      "right": 318,
+      "top": 15198,
+      "bottom": 15221,
+      "old": "990원",
+      "now": "792원",
+      "bdg": "20% 할인",
+      "save": "−198원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "990원",
+        "l": 42,
+        "r": 77,
+        "t2": 15202,
+        "b": 15217,
+        "fs": "12.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 80,
+        "r": 90,
+        "t2": 15204,
+        "b": 15215,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "792원",
+        "l": 93,
+        "r": 149,
+        "t2": 15198,
+        "b": 15221,
+        "fs": "20px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 152,
+        "r": 208,
+        "t2": 15200,
+        "b": 15220,
+        "fs": "10.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−198원",
+        "l": 211,
+        "r": 252,
+        "t2": 15203,
+        "b": 15217,
+        "fs": "12px"
+       }
+      ]
+     },
+     "bTop": 15224,
+     "bLeft": 42,
+     "bRight": 348,
+     "cardL": 25,
+     "cardR": 365,
+     "cardT": 15181,
+     "markL": 328,
+     "markR": 348,
+     "prec": null,
+     "cpamt": false
+    },
+    {
+     "i": "1",
+     "cls": "pc cp20on",
+     "strong": "9,900원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+      "w": 276,
+      "h": 23,
+      "sw": 276,
+      "cw": 276,
+      "left": 42,
+      "right": 318,
+      "top": 15547,
+      "bottom": 15570,
+      "old": "9,900원",
+      "now": "7,920원",
+      "bdg": "20% 할인",
+      "save": "−1,980원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "9,900원",
+        "l": 42,
+        "r": 87,
+        "t2": 15551,
+        "b": 15566,
+        "fs": "12.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 90,
+        "r": 100,
+        "t2": 15553,
+        "b": 15564,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "7,920원",
+        "l": 103,
+        "r": 179,
+        "t2": 15547,
+        "b": 15570,
+        "fs": "20px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 182,
+        "r": 239,
+        "t2": 15549,
+        "b": 15569,
+        "fs": "10.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−1,980원",
+        "l": 242,
+        "r": 293,
+        "t2": 15552,
+        "b": 15566,
+        "fs": "12px"
+       }
+      ]
+     },
+     "bTop": 15573,
+     "bLeft": 42,
+     "bRight": 348,
+     "cardL": 25,
+     "cardR": 365,
+     "cardT": 15530,
+     "markL": 328,
+     "markR": 348,
+     "prec": null,
+     "cpamt": false
+    },
+    {
+     "i": "2",
+     "cls": "pc cp20on",
+     "strong": "19,800원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+      "w": 276,
+      "h": 23,
+      "sw": 276,
+      "cw": 276,
+      "left": 42,
+      "right": 318,
+      "top": 15887,
+      "bottom": 15910,
+      "old": "19,800원",
+      "now": "15,840원",
+      "bdg": "20% 할인",
+      "save": "−3,960원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "19,800원",
+        "l": 42,
+        "r": 95,
+        "t2": 15891,
+        "b": 15906,
+        "fs": "12.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 98,
+        "r": 108,
+        "t2": 15893,
+        "b": 15904,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "15,840원",
+        "l": 111,
+        "r": 200,
+        "t2": 15887,
+        "b": 15910,
+        "fs": "20px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 203,
+        "r": 259,
+        "t2": 15888,
+        "b": 15908,
+        "fs": "10.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−3,960원",
+        "l": 262,
+        "r": 313,
+        "t2": 15891,
+        "b": 15906,
+        "fs": "12px"
+       }
+      ]
+     },
+     "bTop": 15913,
+     "bLeft": 42,
+     "bRight": 348,
+     "cardL": 25,
+     "cardR": 365,
+     "cardT": 15870,
+     "markL": 328,
+     "markR": 348,
+     "prec": {
+      "pos": "static",
+      "r": [
+       248,
+       282,
+       15919,
+       15939
+      ]
+     },
+     "cpamt": false
+    }
+   ],
+   "docOverflow": false,
+   "iw": 390,
+   "buy": "상품을 고르면 결제할 수 있어요",
+   "buyDisabled": true,
+   "cpbox": "20% 쿠폰이 적용됐어요 한 번만 쓸 수 있어요. 9,900원에 쓰면 1,980원 할인돼요. 새 소식은 카카오톡 채널에서 볼 수 있어요.",
+   "pdCls": "",
+   "chips": []
+  },
+  "320": {
+   "cards": [
+    {
+     "i": "0",
+     "cls": "pc cp20on",
+     "strong": "990원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "990원 → 792원 20% 할인 −198원",
+      "w": 206,
+      "h": 21,
+      "sw": 206,
+      "cw": 206,
+      "left": 42,
+      "right": 248,
+      "top": 12934,
+      "bottom": 12955,
+      "old": "990원",
+      "now": "792원",
+      "bdg": "20% 할인",
+      "save": "−198원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "990원",
+        "l": 42,
+        "r": 76,
+        "t2": 12937,
+        "b": 12951,
+        "fs": "11.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 79,
+        "r": 89,
+        "t2": 12939,
+        "b": 12950,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "792원",
+        "l": 92,
+        "r": 141,
+        "t2": 12934,
+        "b": 12955,
+        "fs": "18px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 144,
+        "r": 195,
+        "t2": 12935,
+        "b": 12953,
+        "fs": "9.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−198원",
+        "l": 198,
+        "r": 235,
+        "t2": 12938,
+        "b": 12951,
+        "fs": "10.5px"
+       }
+      ]
+     },
+     "bTop": 12958,
+     "bLeft": 42,
+     "bRight": 278,
+     "cardL": 25,
+     "cardR": 295,
+     "cardT": 12917,
+     "markL": 258,
+     "markR": 278,
+     "prec": null,
+     "cpamt": false
+    },
+    {
+     "i": "1",
+     "cls": "pc cp20on",
+     "strong": "9,900원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+      "w": 206,
+      "h": 35,
+      "sw": 206,
+      "cw": 206,
+      "left": 42,
+      "right": 248,
+      "top": 13281,
+      "bottom": 13316,
+      "old": "9,900원",
+      "now": "7,920원",
+      "bdg": "20% 할인",
+      "save": "−1,980원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "9,900원",
+        "l": 42,
+        "r": 86,
+        "t2": 13284,
+        "b": 13298,
+        "fs": "11.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 89,
+        "r": 99,
+        "t2": 13286,
+        "b": 13297,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "7,920원",
+        "l": 102,
+        "r": 169,
+        "t2": 13281,
+        "b": 13301,
+        "fs": "18px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 172,
+        "r": 223,
+        "t2": 13282,
+        "b": 13300,
+        "fs": "9.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−1,980원",
+        "l": 42,
+        "r": 90,
+        "t2": 13303,
+        "b": 13316,
+        "fs": "10.5px"
+       }
+      ]
+     },
+     "bTop": 13319,
+     "bLeft": 42,
+     "bRight": 278,
+     "cardL": 25,
+     "cardR": 295,
+     "cardT": 13264,
+     "markL": 258,
+     "markR": 278,
+     "prec": null,
+     "cpamt": false
+    },
+    {
+     "i": "2",
+     "cls": "pc cp20on",
+     "strong": "19,800원",
+     "strongDisp": "none",
+     "strongVisible": false,
+     "cp20": {
+      "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+      "w": 206,
+      "h": 35,
+      "sw": 206,
+      "cw": 206,
+      "left": 42,
+      "right": 248,
+      "top": 13725,
+      "bottom": 13761,
+      "old": "19,800원",
+      "now": "15,840원",
+      "bdg": "20% 할인",
+      "save": "−3,960원",
+      "oldDeco": "line-through",
+      "oldColor": "rgb(169, 156, 148)",
+      "nowColor": "rgb(255, 227, 166)",
+      "children": [
+       {
+        "c": "cp20-old",
+        "t": "19,800원",
+        "l": 42,
+        "r": 93,
+        "t2": 13729,
+        "b": 13743,
+        "fs": "11.5px"
+       },
+       {
+        "c": "cp20-arr",
+        "t": "→",
+        "l": 96,
+        "r": 106,
+        "t2": 13730,
+        "b": 13741,
+        "fs": "11px"
+       },
+       {
+        "c": "cp20-now",
+        "t": "15,840원",
+        "l": 109,
+        "r": 190,
+        "t2": 13725,
+        "b": 13746,
+        "fs": "18px"
+       },
+       {
+        "c": "cp20-bdg",
+        "t": "20% 할인",
+        "l": 193,
+        "r": 244,
+        "t2": 13727,
+        "b": 13745,
+        "fs": "9.5px"
+       },
+       {
+        "c": "cp20-save",
+        "t": "−3,960원",
+        "l": 42,
+        "r": 91,
+        "t2": 13748,
+        "b": 13761,
+        "fs": "10.5px"
+       }
+      ]
+     },
+     "bTop": 13764,
+     "bLeft": 42,
+     "bRight": 278,
+     "cardL": 25,
+     "cardR": 295,
+     "cardT": 13708,
+     "markL": 258,
+     "markR": 278,
+     "prec": {
+      "pos": "static",
+      "r": [
+       102,
+       136,
+       13795,
+       13815
+      ]
+     },
+     "cpamt": false
+    }
+   ],
+   "docOverflow": false,
+   "iw": 320,
+   "buy": "상품을 고르면 결제할 수 있어요",
+   "buyDisabled": true,
+   "cpbox": "20% 쿠폰이 적용됐어요 한 번만 쓸 수 있어요. 9,900원에 쓰면 1,980원 할인돼요. 새 소식은 카카오톡 채널에서 볼 수 있어요.",
+   "pdCls": "",
+   "chips": []
+  }
+ },
+ "paydock_full": {
+  "390": {
+   "cls": "",
+   "on": false,
+   "r": 852.5999755859375,
+   "chips": []
+  },
+  "320": {
+   "cls": "",
+   "on": false,
+   "r": 576.5999755859375,
+   "chips": []
+  }
+ },
+ "paydock_chips_on": {
+  "390": {
+   "cls": "on",
+   "on": true,
+   "docOverflow": false,
+   "chips": [
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">990원</s>792원</strong><span>맛보기</span>",
+     "txt": "990원 792원 맛보기",
+     "sw": 113,
+     "cw": 113
+    },
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">9,900원</s>7,920원</strong><span>고민 1개</span>",
+     "txt": "9,900원 7,920원 고민 1개",
+     "sw": 113,
+     "cw": 113
+    },
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">19,800원</s>15,840원</strong><span>고민 3개</span><i>추천</i>",
+     "txt": "19,800원 15,840원 고민 3개 추천",
+     "sw": 113,
+     "cw": 113
+    }
+   ]
+  },
+  "320": {
+   "cls": "on",
+   "on": true,
+   "docOverflow": false,
+   "chips": [
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">990원</s>792원</strong><span>맛보기</span>",
+     "txt": "990원 792원 맛보기",
+     "sw": 90,
+     "cw": 90
+    },
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">9,900원</s>7,920원</strong><span>고민 1개</span>",
+     "txt": "9,900원 7,920원 고민 1개",
+     "sw": 90,
+     "cw": 90
+    },
+    {
+     "html": "<strong class=\"cp20cs\"><s class=\"cp20-old\">19,800원</s>15,840원</strong><span>고민 3개</span><i>추천</i>",
+     "txt": "19,800원 15,840원 고민 3개 추천",
+     "sw": 90,
+     "cw": 90
+    }
+   ]
+  }
+ },
+ "paydock_sel": {
+  "390": {
+   "0": {
+    "cls": "on mini",
+    "go": "20% 할인가 792원 결제하러 가기",
+    "goH": 48,
+    "goW": 362,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "내 돈의 그릇 맛보기",
+    "pdH": 131,
+    "sText": "내 돈의 그릇 맛보기",
+    "dk": {
+     "hidden": false,
+     "text": "990원 → 792원 20% 할인 −198원",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    },
+    "buy": "20% 할인가 792원 결제하기",
+    "docOverflow": false
+   },
+   "1": {
+    "cls": "on mini",
+    "go": "20% 할인가 7,920원 결제하러 가기",
+    "goH": 48,
+    "goW": 362,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "고민 1개 답 · PDF 약 42쪽",
+    "pdH": 131,
+    "sText": "고민 1개 답 · PDF 약 42쪽",
+    "dk": {
+     "hidden": false,
+     "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    },
+    "buy": "20% 할인가 7,920원 결제하기",
+    "docOverflow": false
+   },
+   "2": {
+    "cls": "on mini",
+    "go": "20% 할인가 15,840원 결제하러 가기",
+    "goH": 48,
+    "goW": 362,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "고민 3개 답 · PDF 약 48~50쪽",
+    "pdH": 131,
+    "sText": "고민 3개 답 · PDF 약 48~50쪽",
+    "dk": {
+     "hidden": false,
+     "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+     "h": 23,
+     "w": 358,
+     "sw": 358,
+     "cw": 358
+    },
+    "buy": "20% 할인가 15,840원 결제하기",
+    "docOverflow": false
+   }
+  },
+  "320": {
+   "0": {
+    "cls": "on mini",
+    "go": "20% 할인가 792원 결제하러 가기",
+    "goH": 48,
+    "goW": 292,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "내 돈의 그릇 맛보기",
+    "pdH": 127,
+    "sText": "내 돈의 그릇 맛보기",
+    "dk": {
+     "hidden": false,
+     "text": "990원 → 792원 20% 할인 −198원",
+     "h": 20,
+     "w": 288,
+     "sw": 288,
+     "cw": 288
+    },
+    "buy": "20% 할인가 792원 결제하기",
+    "docOverflow": false
+   },
+   "1": {
+    "cls": "on mini",
+    "go": "20% 할인가 7,920원 결제하러 가기",
+    "goH": 48,
+    "goW": 292,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "고민 1개 답 · PDF 약 42쪽",
+    "pdH": 127,
+    "sText": "고민 1개 답 · PDF 약 42쪽",
+    "dk": {
+     "hidden": false,
+     "text": "9,900원 → 7,920원 20% 할인 −1,980원",
+     "h": 20,
+     "w": 288,
+     "sw": 288,
+     "cw": 288
+    },
+    "buy": "20% 할인가 7,920원 결제하기",
+    "docOverflow": false
+   },
+   "2": {
+    "cls": "on mini",
+    "go": "20% 할인가 15,840원 결제하러 가기",
+    "goH": 48,
+    "goW": 292,
+    "goScrollH": 46,
+    "goClientH": 46,
+    "s": "고민 3개 답 · PDF 약 48~50쪽",
+    "pdH": 127,
+    "sText": "고민 3개 답 · PDF 약 48~50쪽",
+    "dk": {
+     "hidden": false,
+     "text": "19,800원 → 15,840원 20% 할인 −3,960원",
+     "h": 20,
+     "w": 288,
+     "sw": 288,
+     "cw": 288
+    },
+    "buy": "20% 할인가 15,840원 결제하기",
+    "docOverflow": false
+   }
+  }
+ },
+ "fails": [],
+ "verdict": "PASS"
+}

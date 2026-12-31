@@ -1003,7 +1003,7 @@
     } catch (e) { }
     if (pending) {
       try { if (window.PJEV) window.PJEV(state.me ? 'login_ok' : 'login_no'); } catch (e) { }
-      if (state.me) toast('카카오로 로그인했어요 · ' + (state.me.nickname || '') + '님');
+      if (state.me) toast('카카오로 로그인했어요');
       else toast('로그인하지 않아도 보던 풀이는 그대로 볼 수 있어요.');
       /* 2026-12-26 night P0: 로그인 복귀(성공·취소·뒤로 가기 모두) → 묻지 않고 보던 결과를 바로 펴고 보던 자리로 */
       try { if (typeof window.__pjAutoRestore === 'function') window.__pjAutoRestore(); } catch (e) { }

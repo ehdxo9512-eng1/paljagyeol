@@ -1,0 +1,60 @@
+{
+ "total": 500,
+ "ok": 500,
+ "fail": 0,
+ "page_over_cases": 0,
+ "dp_over_cases": 0,
+ "trim_over_cases": 0,
+ "trim_dp_over_cases": 0,
+ "pg_wrapper_over_cases": 21,
+ "str_three_way_match": 500,
+ "str_conflict_cases": 0,
+ "str_single_mismatch_cases": 0,
+ "str_nocat_cases": 0,
+ "undef_cases": 0,
+ "base5_err_cases": 0,
+ "label_dist": {
+  "약": 175,
+  "중": 192,
+  "강": 133
+ },
+ "pick_dist": {
+  "11쪽": 482,
+  "10쪽": 18
+ },
+ "pick_mismatch": [],
+ "trim_mismatch": [],
+ "full_sets": {
+  "wealth": {
+   "(False, 49)": 59,
+   "(False, 50)": 18,
+   "(True, 48)": 18,
+   "(True, 49)": 5
+  },
+  "relation": {
+   "(False, 43)": 81,
+   "(True, 43)": 19
+  },
+  "baby": {
+   "(False, 30)": 12,
+   "(False, 46)": 61,
+   "(True, 29)": 6,
+   "(True, 45)": 21
+  },
+  "love": {
+   "(False, 45)": 5,
+   "(False, 46)": 74,
+   "(True, 45)": 3,
+   "(True, 46)": 18
+  },
+  "work": {
+   "(False, 46)": 76,
+   "(True, 46)": 24
+  }
+ },
+ "basekeys_all": 500,
+ "trim_hasSe": 0,
+ "tocBase_counts": {
+  "4": 500
+ }
+}

@@ -1,0 +1,11 @@
+--- a/metrics_lib.py
++++ b/metrics_lib.py
+@@ -202,7 +202,7 @@
+     return 'O'
+ 
+ 
+-STEPS = ['arrive', 'hq', 'hqr', 'price', 'pay_click', 'r_tp', 'r_td', 'r_ny', 'r_dr', 'ny_dock', 'bk_open', 'bk_res', 'kf_tap', 'kf_done', 'kf_open', 'kf_offer', 'kf_offer_go', 'kf_offer_x', 'f_day', 'f_sex', 'f_city', 'f_go', 'e_day', 'e_sex', 'e_like', 'e_city', 'e_time', 'f_see', 'f_day', 'f_sex', 'f_city', 'f_go', 'e_go', 'upsell_9900']
++STEPS = ['arrive', 'hq', 'hqr', 'price', 'pay_click', 'r_tp', 'r_td', 'r_ny', 'r_dr', 'ny_dock', 'bk_open', 'bk_res', 'kf_tap', 'kf_done', 'kf_open', 'kf_offer', 'kf_offer_go', 'kf_offer_x', 'f_day', 'f_sex', 'f_city', 'f_go', 'e_day', 'e_sex', 'e_like', 'e_city', 'e_time', 'f_see', 'f_day', 'f_sex', 'f_city', 'f_go', 'e_go', 'upsell_9900', 'f_more', 'cp_see', 'cp_tap', 'cp_ready', 'cp_x', 'ch_add']
+ EV7_STEPS = ['r_tp', 'r_td', 'r_ny', 'r_dr', 'ny_dock', 'bk_open', 'bk_res']
+ EV7_FUNNEL = ['r_td', 'r_ny', 'ny_dock', 'price', 'pay_click']
+ NY_STEPS = ('r_ny', 'ny_dock')

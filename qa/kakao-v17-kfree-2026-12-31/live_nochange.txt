@@ -1,0 +1,21 @@
+{
+ "index": {
+  "status": 200,
+  "bytes": 1166714,
+  "md5": "60b6807de120861ed4e487cbb2797c6c",
+  "body": null
+ },
+ "privacy": {
+  "status": 200,
+  "bytes": 10952,
+  "md5": "78835bc274975fde84090e50e9614255",
+  "body": null
+ },
+ "free_trial_api": {
+  "status": 200,
+  "bytes": 47,
+  "md5": null,
+  "body": "{\"state\":\"open\",\"hasEmail\":false,\"order\":null}\n"
+ },
+ "at": "2026-12-31 10:10:19 KST"
+}

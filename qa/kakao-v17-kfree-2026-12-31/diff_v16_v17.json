@@ -1,0 +1,13 @@
+{
+ "base": "v16",
+ "base_md5": "4f8c2cc6633f01fcc7ee585b87700d7c",
+ "base_bytes": 1168003,
+ "candidate": "v17",
+ "candidate_md5": "1099953d3cb39357f9baeac5d28737b9",
+ "candidate_bytes": 1172072,
+ "common_prefix_chars": 860927,
+ "common_suffix_chars": 8445,
+ "a_mid_chars": 18068,
+ "b_mid_chars": 22030,
+ "delta_bytes": 4069
+}

@@ -1,0 +1,69 @@
+{
+ "checks": {
+  "dry-run RC0 · DRY-RUN 통과 · 라이브(가짜) 무변경": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": "ml (root:www-data 644)\n[deploy 10:09:50]   ④ GET https://paljagyeol.com/ md5 == 1099953d3cb39357f9baeac5d28737b9 확인\n[deploy 10:09:50]   ⑤ 실패 시 rollback.sh /workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/backups/kakao-v17-kfree-20261231-100950 자동\n[deploy 10:09:50] DRY-RUN 통과\n",
+    "md5_1": "60b6807de120861ed4e487cbb2797c6c"
+   }
+  },
+  "배포(가짜 live) RC0 · 두 index v17 md5 · 백업 폴더 생성 · last-backup 기록": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": "/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/backups/kakao-v17-kfree-20261231-100950\n롤백: sudo bash /workspace/work/paljagyeol/kfree-top-move-2026-12-31/dist/rollback.sh /workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/backups/kakao-v17-kfree-20261231-100950\n",
+    "backups": [
+     "kakao-v17-kfree-20261231-100950"
+    ],
+    "md5_1": "1099953d3cb39357f9baeac5d28737b9"
+   }
+  },
+  "이미 적용된 뒤 dry-run 재실행 RC0 (idempotent)": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": "eac5d28737b9 확인\n[deploy 10:09:50]   ⑤ 실패 시 rollback.sh /workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/backups/kakao-v17-kfree-20261231-100950 자동\n[deploy 10:09:50] DRY-RUN 통과\n"
+   }
+  },
+  "rollback RC0 · 두 index v13 md5 복원": {
+   "pass": true,
+   "detail": {
+    "rc": 0,
+    "tail": "[rollback 10:09:50] 백업: /workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/backups/kakao-v17-kfree-20261231-100950\n[rollback 10:09:50] 롤백 완료 — index.html v13 60b6807de120861ed4e487cbb2797c6c (두 곳 모두) · 서버·topic·privacy·env 는 이 배포에서 바뀐 것이 없음\n",
+    "md5_1": "60b6807de120861ed4e487cbb2797c6c"
+   }
+  },
+  "payload v16(4f8c2cc6…) 거절": {
+   "pass": true,
+   "detail": {
+    "rc": 1,
+    "tail": " 라이브 기준\n[deploy ERROR] payload index.html md5 != 1099953d3cb39357f9baeac5d28737b9 (v17 1099953d… 만 허용 · v16 4f8c2cc6633f01fcc7ee585b87700d7c / v14 de475009c84cb7939d071e20c2c0f170 / v13 60b6807d 금지!)\n"
+   }
+  },
+  "라이브(가짜)가 v16 인 경우 거절": {
+   "pass": true,
+   "detail": {
+    "rc": 1,
+    "tail": " · md5 · 라이브 기준\n[deploy ERROR] 라이브 index(/workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/web/pages/index.html) 가 v16/v14(4f8c2cc6633f01fcc7ee585b87700d7c) 입니다 — v17 은 v16(4f8c2cc6…) 위 패치라 이 스크립트로는 올리지 않습니다(먼저 확인!).\n"
+   }
+  },
+  "라이브(가짜)가 v14 인 경우 거절": {
+   "pass": true,
+   "detail": {
+    "rc": 1,
+    "tail": "(/workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp_run/deploy_test/web/pages/index.html) 가 v16/v14(de475009c84cb7939d071e20c2c0f170) 입니다 — v17 은 v16(4f8c2cc6…) 위 패치라 이 스크립트로는 올리지 않습니다(먼저 확인!).\n"
+   }
+  },
+  "dist/index.html == v17 1099953d… · 1172072B": {
+   "pass": true,
+   "detail": {
+    "md5": "1099953d3cb39357f9baeac5d28737b9",
+    "size": 1172072
+   }
+  }
+ },
+ "fails": [],
+ "pass": 8,
+ "total": 8
+}

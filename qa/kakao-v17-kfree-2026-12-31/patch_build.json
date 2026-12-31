@@ -1,0 +1,53 @@
+{
+ "src": "/workspace/work/paljagyeol/kfree-top-move-2026-12-31/tmp/index_v16.html",
+ "src_md5": "4f8c2cc6633f01fcc7ee585b87700d7c",
+ "src_bytes": 1168003,
+ "dst": "/workspace/work/paljagyeol/kfree-top-move-2026-12-31/dist/index.html",
+ "dst_md5": "1099953d3cb39357f9baeac5d28737b9",
+ "dst_bytes": 1172072,
+ "delta_bytes": 4069,
+ "replacements": [
+  {
+   "i": 1,
+   "old_len": 56,
+   "new_len": 122,
+   "delta": 66
+  },
+  {
+   "i": 2,
+   "old_len": 121,
+   "new_len": 1472,
+   "delta": 1351
+  },
+  {
+   "i": 3,
+   "old_len": 85,
+   "new_len": 102,
+   "delta": 17
+  },
+  {
+   "i": 4,
+   "old_len": 84,
+   "new_len": 101,
+   "delta": 17
+  },
+  {
+   "i": 5,
+   "old_len": 95,
+   "new_len": 102,
+   "delta": 7
+  },
+  {
+   "i": 6,
+   "old_len": 47,
+   "new_len": 2334,
+   "delta": 2287
+  },
+  {
+   "i": 7,
+   "old_len": 167,
+   "new_len": 384,
+   "delta": 217
+  }
+ ]
+}

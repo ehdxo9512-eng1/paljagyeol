@@ -1,0 +1,85 @@
+{# 2027-01-01 — 결제·열람 후 리뷰 작성 팝업 (형준님 #50619 승인 · 시안 work/paljagyeol/review-popup-2027-01-01/mock/report_review_mock.html)
+   서버(app.py _review_ctx)가 유료(amount>0)·결제완료·후기 미작성 주문에만 rv={orderId,hash,topicLabel} 를 넘긴다.
+   무료(amount==0)·이미 후기 쓴 주문·미결제 주문이면 rv=None → 이 블록 전체가 렌더되지 않는다. #}
+{% if rv %}
+<link rel="stylesheet" href="/static/review_popup.css?v=20270101b">
+<section class="rvf" id="rvf" aria-labelledby="rvfT">
+  <div class="rvf-orn" aria-hidden="true"><i></i><span>✦</span><i></i></div>
+  <p class="rvf-eb">실제 구매 후기</p>
+  <h2 class="rvf-t" id="rvfT">이 풀이, 어떠셨나요?</h2>
+  <p class="rvf-s">결제하신 분만 남길 수 있어요. 한 줄이면 충분해요.</p>
+  <button type="button" class="rvf-btn" id="rvOpenBtn">후기 작성하기</button>
+  <p class="rvf-note">작성한 후기는 팔자결 후기에 바로 보여요.</p>
+</section>
+
+<!-- ─────────── 리뷰 남기기 바텀시트 ─────────── -->
+<div id="rvSheet" hidden role="dialog" aria-modal="true" aria-labelledby="rvTitle" data-hash="{{ rv.hash }}" data-auto="{{ '1' if (rv_auto is not defined or rv_auto) else '0' }}">
+  <div class="rv-dim" id="rvDim"></div>
+  <div class="rv-panel" role="document" tabindex="-1">
+    <div class="rv-handle" aria-hidden="true"></div>
+    <button type="button" class="rv-x" id="rvX" aria-label="닫기">×</button>
+
+    <form id="rvForm" novalidate>
+      <input type="hidden" id="rvOrderId" name="orderId" value="{{ rv.orderId }}">
+      <div class="rv-chips">
+        <span class="rv-badge">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 6.3l2.3 2.3 4.9-5" fill="none" stroke="#8fe3b6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          실구매 인증
+        </span>
+        {% if rv.topicLabel %}<span class="rv-topic" id="rvTopic">{{ rv.topicLabel }}</span>{% endif %}
+      </div>
+      <h3 class="rv-title" id="rvTitle">리뷰 남기기</h3>
+      <p class="rv-sub">끝까지 읽어 주셔서 고마워요. 한 줄이면 충분해요.</p>
+
+      <fieldset class="rv-f">
+        <legend class="rv-lb"><span>별점</span><span class="rv-lb-r" id="rvRateTxt">눌러서 골라 주세요</span></legend>
+        <div class="rv-stars" id="rvStars" role="radiogroup" aria-label="별점 (1점~5점)">
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="1" aria-label="1점 아쉬워요">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="2" aria-label="2점 그저 그래요">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="3" aria-label="3점 괜찮아요">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="4" aria-label="4점 좋아요">★</button>
+          <button type="button" class="rv-star" role="radio" aria-checked="false" data-score="5" aria-label="5점 아주 좋아요">★</button>
+        </div>
+        <p class="rv-err" id="rvErrRating" hidden></p>
+      </fieldset>
+
+      <div class="rv-f">
+        <label class="rv-lb" for="rvText"><span>후기</span><span class="rv-len" id="rvLen">0 / 300</span></label>
+        <textarea class="rv-in rv-ta" id="rvText" name="body" maxlength="300"
+          placeholder="한 줄이면 충분해요 (10자 이상)"></textarea>
+        <p class="rv-err" id="rvErrText" hidden></p>
+      </div>
+
+      <div class="rv-f">
+        <label class="rv-lb" for="rvNick"><span>별명</span><span class="rv-opt">선택</span></label>
+        <input class="rv-in" id="rvNick" name="nickname" type="text" maxlength="10" autocomplete="off" placeholder="예: 홍길동">
+        <p class="rv-hint">가운데 글자를 가려서 보여요 (홍길동 → 홍*동 님) · 비우면 익명 님</p>
+      </div>
+
+      <label class="rv-consent" for="rvConsent">
+        <input type="checkbox" id="rvConsent">
+        <span>이 후기를 팔자결 사이트에 공개하는 데 동의해요.</span>
+      </label>
+      <p class="rv-err" id="rvErrConsent" hidden></p>
+      <p class="rv-err" id="rvErrGeneral" hidden style="text-align:center"></p>
+
+      <div class="rv-subbar">
+        <button type="submit" class="rv-submit is-off" id="rvSubmit" data-ready="0">등록하기</button>
+      </div>
+      <button type="button" class="rv-later" id="rvLater">다음에 할게요</button>
+      <p class="rv-note">낮은 별점도 숨기지 않고 그대로 게시돼요.</p>
+
+      <!-- 봇 허니팟 (사람에게는 보이지 않음) -->
+      <input class="rv-hp" type="text" id="rvHp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </form>
+
+    <div class="rv-done" id="rvDone" hidden>
+      <div class="rv-done-ic" aria-hidden="true">✓</div>
+      <p class="rv-done-t" id="rvDoneT" role="status">후기가 게시됐어요.</p>
+      <p class="rv-done-s" id="rvDoneS">작성한 후기는 팔자결 후기 섹션에 보여요.</p>
+      <button type="button" class="rv-submit" id="rvDoneClose" style="margin-top:16px">닫기</button>
+    </div>
+  </div>
+</div>
+<script src="/static/review_popup.js?v=20270101b" defer></script>
+{% endif %}

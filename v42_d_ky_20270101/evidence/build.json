@@ -1,0 +1,31 @@
+{
+ "built_at": "2027-01-01 09:12:06 KST",
+ "src": {
+  "path": "/workspace/work/paljagyeol/v42-d-kakao-yellow-2027-01-01/src/index.html",
+  "md5": "3338c5a9f8d9a50dd715916db226ecb1",
+  "bytes": 1215352
+ },
+ "banner_patch": {
+  "old": "<span class=\"cpex\">모든 주제, 신년운세는 <em>'+won(deal(\"newyear_990\").n)+'원</em></span>",
+  "new": "<span class=\"cpex\">모든 주제에 바로 적용돼요</span>",
+  "count": 1
+ },
+ "banner_base": {
+  "path": "/workspace/work/paljagyeol/v42-d-kakao-yellow-2027-01-01/src/index_v42_banner.html",
+  "md5": "c9be4a70d39d9e41468e6f13e19e2ffe",
+  "bytes": 1215315,
+  "delta_bytes": -37
+ },
+ "out": {
+  "path": "/workspace/work/paljagyeol/v42-d-kakao-yellow-2027-01-01/index_v42_d_ky.html",
+  "md5": "866115957ee46ffd33a52e242e72cfd7",
+  "bytes": 1220943,
+  "delta_bytes": 5591,
+  "style_block_bytes": 5628,
+  "style_start": 1215300
+ },
+ "reversibility": {
+  "block_removed_equals_banner_base": true,
+  "banner_reverted_equals_v42_src": true
+ }
+}

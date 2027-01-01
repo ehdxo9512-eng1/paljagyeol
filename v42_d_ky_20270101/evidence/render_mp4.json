@@ -1,0 +1,49 @@
+{
+ "at": "2027-01-01 09:27:43 KST",
+ "dsf": 2,
+ "fps": 30,
+ "dur_ms": 4000,
+ "candidate_md5": "866115957ee46ffd33a52e242e72cfd7",
+ "clip": {
+  "x": 0,
+  "y": 293.2,
+  "width": 390,
+  "height": 186.0
+ },
+ "panel": [
+  585,
+  279
+ ],
+ "video": [
+  1234,
+  454
+ ],
+ "frames": 120,
+ "render_sec": 24.3,
+ "errors": {
+  "none": {
+   "pageerror": [],
+   "console": []
+  },
+  "ready": {
+   "pageerror": [],
+   "console": []
+  }
+ },
+ "mp4_bytes": 129740,
+ "ffprobe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1234,
+    "height": 454,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "4.000000",
+    "nb_frames": "120"
+   }
+  ]
+ }
+}

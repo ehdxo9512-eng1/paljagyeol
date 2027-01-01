@@ -1,0 +1,1512 @@
+{
+ "candidate": {
+  "path": "/workspace/work/paljagyeol/v42-d-kakao-yellow-2027-01-01/index_v42_d_ky.html",
+  "md5": "866115957ee46ffd33a52e242e72cfd7",
+  "bytes": 1220943
+ },
+ "state": "none",
+ "w": 320,
+ "h": 568,
+ "dsf": 3,
+ "checks": {
+  "none.320.서빙_로컬후보_md5": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "866115957ee46ffd33a52e242e72cfd7",
+    "bytes": 1220943,
+    "url": "https://paljagyeol.com/?_cb=v42dky_none_320_1798762774857"
+   }
+  },
+  "none.320.띠_1줄_2027_로그인하면20%할인": {
+   "pass": true,
+   "detail": {
+    "text": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요",
+    "span1": "2027로그인하면 20% 할인"
+   }
+  },
+  "none.320.띠_2줄_모든주제에_바로적용돼요": {
+   "pass": true,
+   "detail": {
+    "text": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요",
+    "spanRects": [
+     "2027로그인하면 20% 할인",
+     "모든 주제에 바로 적용돼요"
+    ]
+   }
+  },
+  "none.320.띠_가격숫자_0건": {
+   "pass": true,
+   "detail": {
+    "text": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요"
+   }
+  },
+  "none.320.띠_버튼_카톡로그인": {
+   "pass": true,
+   "detail": {
+    "go": "카톡 로그인"
+   }
+  },
+  "none.320.띠_스팬2개": {
+   "pass": true,
+   "detail": [
+    "2027로그인하면 20% 할인",
+    "모든 주제에 바로 적용돼요"
+   ]
+  },
+  "none.320.띠_겹침0·잘림0·가로넘침0": {
+   "pass": true,
+   "detail": {
+    "pClip": {
+     "sw": 184,
+     "cw": 184,
+     "sh": 36,
+     "ch": 36,
+     "clipW": false,
+     "clipH": false
+    },
+    "spans": [
+     {
+      "t": "2027로그인하면 20% 할인",
+      "d": "block",
+      "rect": {
+       "l": 10,
+       "t": 8.3,
+       "r": 173,
+       "b": 25,
+       "w": 163,
+       "h": 16.8
+      },
+      "clip": {
+       "sw": 184,
+       "cw": 184,
+       "sh": 18,
+       "ch": 18,
+       "clipW": false,
+       "clipH": false
+      },
+      "inBar": true
+     },
+     {
+      "t": "모든 주제에 바로 적용돼요",
+      "d": "block",
+      "rect": {
+       "l": 10,
+       "t": 27.4,
+       "r": 132.1,
+       "b": 42.4,
+       "w": 122.1,
+       "h": 15
+      },
+      "clip": {
+       "sw": 184,
+       "cw": 184,
+       "sh": 17,
+       "ch": 17,
+       "clipW": false,
+       "clipH": false
+      },
+      "inBar": true
+     }
+    ],
+    "ov": {
+     "ov_p_go": null,
+     "ov_p_pill": null,
+     "ov_go_cx": null,
+     "ov_pill_cx": null,
+     "ov_p_cx": null
+    },
+    "docOverflow": false,
+    "barH": 52
+   }
+  },
+  "none.320.A_인연_안골랐음": {
+   "pass": true,
+   "detail": {
+    "xiPressed": [],
+    "xliHidden": false
+   }
+  },
+  "none.320.A_힌트_안고르면서울_노출": {
+   "pass": true,
+   "detail": {
+    "hint": "안 고르면 서울로 봐요. 다른 도시나 해외는 여기서 검색해 주세요",
+    "hintVis": true
+   }
+  },
+  "none.320.A_시각14:30_반영": {
+   "pass": true,
+   "detail": {
+    "xti": "14:30",
+    "tt(pre)": "14:30",
+    "tt(post)": "14:30",
+    "xt(pre)": "오후 2:30",
+    "xu(pre)": false
+   }
+  },
+  "none.320.A_도시미선택_오류없이_서울자동선택": {
+   "pass": true,
+   "detail": {
+    "preXp": "",
+    "xpChangeEvt": {
+     "v": "0",
+     "t": "서울",
+     "idx": 1
+    },
+    "autoCity(pre)": null,
+    "autoCity(post)": true,
+    "errZone": null,
+    "errs": [],
+    "hq1Reached": true
+   }
+  },
+  "none.320.A_결과_도달": {
+   "pass": true,
+   "detail": {
+    "reached": true
+   }
+  },
+  "none.320.A_결과_payload_서울·시각14:30": {
+   "pass": true,
+   "detail": {
+    "city": "서울",
+    "time": "14:30",
+    "unknownTime": false,
+    "topic": "love",
+    "payloadKeys": [
+     "babyStatus",
+     "birth",
+     "city",
+     "gender",
+     "leap",
+     "lunar",
+     "name",
+     "productId",
+     "statusLabel",
+     "time",
+     "topic",
+     "unknownTime",
+     "worries"
+    ]
+   }
+  },
+  "none.320.A_결과_prevBirth_citytxt빈값_auto": {
+   "pass": true,
+   "detail": {
+    "prevBirth": {
+     "y": "1997",
+     "mo": "9",
+     "d": "5",
+     "cal": "sol",
+     "leap": false,
+     "t": "14:30",
+     "unk": false,
+     "sex": "m",
+     "lik": "",
+     "city": "",
+     "citytxt": ""
+    }
+   }
+  },
+  "none.320.r_p2_보이기전0": {
+   "pass": true,
+   "detail": {
+    "vis": {
+     "top": 844,
+     "bottom": 887,
+     "h": 43,
+     "vp": 568,
+     "ratio": 0,
+     "scrollY": 0
+    },
+    "n": 0
+   }
+  },
+  "none.320.r_p2_보인뒤1": {
+   "pass": true,
+   "detail": {
+    "n": 1,
+    "steps": [
+     "arrive",
+     "cp_see",
+     "v3",
+     "tap",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_more",
+     "f_go",
+     "v10",
+     "hqr",
+     "r_tp",
+     "r_p2"
+    ]
+   }
+  },
+  "none.320.r_p2_재진입_중복0": {
+   "pass": true,
+   "detail": {
+    "n": 1
+   }
+  },
+  "none.320.둘째쪽_존재": {
+   "pass": true,
+   "detail": {
+    "exists": true,
+    "nCta": 2
+   }
+  },
+  "none.320.9900_문구": {
+   "pass": true,
+   "detail": "이 고민에 따로 쓴 답 보기 · 9,900원"
+  },
+  "none.320.990_문구": {
+   "pass": true,
+   "detail": "핵심 한 장 먼저 보기 · 990원"
+  },
+  "none.320.로그인버튼_문구·위치·개수": {
+   "pass": true,
+   "detail": {
+    "text": "카카오 로그인하면 20% 할인",
+    "after990": true,
+    "nCpaf": 1,
+    "svg": {
+     "w": 14.77,
+     "h": 14.77,
+     "x": 72.3,
+     "y": 382.31,
+     "color": "rgb(25, 25, 25)",
+     "href": "#pj-ic-kakao"
+    }
+   }
+  },
+  "none.320.로그인버튼_말풍선아이콘_18px(zoom보정)·한줄·잘림0": {
+   "pass": true,
+   "detail": {
+    "svg": {
+     "w": 14.77,
+     "h": 14.77,
+     "x": 72.3,
+     "y": 382.31,
+     "color": "rgb(25, 25, 25)",
+     "href": "#pj-ic-kakao"
+    },
+    "expect": 14.77,
+    "zoom": 0.820513,
+    "lines": 1,
+    "clipped": false,
+    "sw": 344,
+    "cw": 344
+   }
+  },
+  "none.320.9900_한줄·잘림0": {
+   "pass": true,
+   "detail": {
+    "lines": 1,
+    "clipped": false,
+    "sw": 344,
+    "cw": 344,
+    "h": 42.66
+   }
+  },
+  "none.320.990_한줄·잘림0": {
+   "pass": true,
+   "detail": {
+    "lines": 1,
+    "clipped": false,
+    "sw": 341,
+    "cw": 341,
+    "h": 42.66
+   }
+  },
+  "none.320.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "doc": 0,
+    "strip": 0,
+    "iw": 320
+   }
+  },
+  "none.320.GothicA1_실제로드": {
+   "pass": true,
+   "detail": {
+    "check": true,
+    "loaded": 27,
+    "total": 297,
+    "ff": "\"Gothic A1\", \"Noto Sans KR\", sans-serif",
+    "weight": "700",
+    "sample": "이 고민에 따로 쓴 답 보기 · 9,900원"
+   }
+  },
+  "none.320.화살표_없음": {
+   "pass": true,
+   "detail": {
+    "arrow": false
+   }
+  },
+  "none.320.주력_D안_크림슨_적용": {
+   "pass": true,
+   "detail": {
+    "bg": "linear-gradient(rgba(255, 235, 240, 0.18) 0%, rgba(255, 235, 240, 0) 36%), linear-gradient(rgb(179, 37, 66) 0%, rgb(154, 28, 55) 46%, rgb(126, 21, 44) 100%)",
+    "color": "rgb(255, 255, 255)",
+    "bt": "0px none rgb(255, 255, 255)",
+    "radius": "14px",
+    "overflow": "hidden",
+    "isolation": "isolate",
+    "boxShadow": "rgba(255, 237, 242, 0.494) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0.44) 0px 10px 24px 0px, rgba(255, 181, 198, 0.204"
+   }
+  },
+  "none.320.990_보조_와인글래스·실버로즈_아웃라인_적용": {
+   "pass": true,
+   "detail": {
+    "bg": "linear-gradient(rgba(54, 26, 44, 0.58) 0%, rgba(18, 14, 30, 0.62) 100%)",
+    "color": "rgb(245, 234, 239)",
+    "bt": "1.21875px solid rgba(232, 170, 190, 0.38)"
+   }
+  },
+  "none.320.카톡로그인_정통노랑_FEE500·191919_적용": {
+   "pass": true,
+   "detail": {
+    "bgColor": "rgb(254, 229, 0)",
+    "bgImage": "none",
+    "color": "rgb(25, 25, 25)",
+    "svg": {
+     "w": 14.77,
+     "h": 14.77,
+     "x": 72.3,
+     "y": 382.31,
+     "color": "rgb(25, 25, 25)",
+     "href": "#pj-ic-kakao"
+    },
+    "boxShadow": "rgba(0, 0, 0, 0.3) 0px 6px 16px 0px, rgba(255, 255, 255, 0.32) 0px 1px 0px 0px inset",
+    "bt": "0px none rgb(25, 25, 25)"
+   }
+  },
+  "none.320.카톡로그인_과한글로우없음(그림자_간결)": {
+   "pass": true,
+   "detail": {
+    "boxShadow": "rgba(0, 0, 0, 0.3) 0px 6px 16px 0px, rgba(255, 255, 255, 0.32) 0px 1px 0px 0px inset"
+   }
+  },
+  "none.320.대비_WCAG_AA이상": {
+   "pass": true,
+   "detail": {
+    "main_on_B32542": 6.44,
+    "main_on_9A1C37": 8.09,
+    "main_on_7E152C": 10.34,
+    "gh_on_glass": 14.69,
+    "kakao_191919_on_FEE500": 13.75
+   }
+  },
+  "none.320.애니_D안_빛스윕_running(주력만3개)": {
+   "pass": true,
+   "detail": {
+    "n": 3,
+    "names": [
+     "luxAuraD",
+     "luxGlowD",
+     "luxSweepD"
+    ],
+    "states": [
+     "running",
+     "running",
+     "running"
+    ],
+    "who": [
+     "main",
+     "main",
+     "main"
+    ],
+    "ps": [
+     null,
+     "::before",
+     "::after"
+    ]
+   }
+  },
+  "none.320.990보조·카톡로그인은_정적(애니0)": {
+   "pass": true,
+   "detail": {
+    "ghAnim": "none",
+    "cpafAnim": "none",
+    "cpafBefore": "none",
+    "cpafAfter": "none"
+   }
+  },
+  "none.320.시간에따라_실제로_변함": {
+   "pass": true,
+   "detail": {
+    "changed": [
+     "sweep_position",
+     "glow_opacity",
+     "box_shadow_breath"
+    ],
+    "ct_moved": true,
+    "s1": {
+     "swPos": "27.9943% 0px",
+     "swO": "1",
+     "aftO": "0.478112",
+     "sh": "rgba(255, 236, 241, 0.47) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55)"
+    },
+    "s2": {
+     "swPos": "200.079% 0px",
+     "swO": "1",
+     "aftO": "0.75087",
+     "sh": "rgba(255, 239, 243, 0.518) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55"
+    }
+   }
+  },
+  "none.320.버튼_잉크_정중앙_|dx|,|dy|≤1": {
+   "pass": true,
+   "detail": {
+    "b9900": {
+     "ok": true,
+     "n": 6788,
+     "ink_w": 200.33,
+     "ink_h": 13.0,
+     "dx": 0.16,
+     "dy": 0.22,
+     "left_gap": 40.95,
+     "right_gap": 40.63,
+     "top_gap": 15.05,
+     "bot_gap": 14.61,
+     "edge_px": 0,
+     "thr": 560,
+     "text": "이 고민에 따로 쓴 답 보기 · 9,900원"
+    },
+    "b990": {
+     "ok": true,
+     "n": 6287,
+     "ink_w": 159.67,
+     "ink_h": 12.67,
+     "dx": 0.16,
+     "dy": -0.31,
+     "left_gap": 61.28,
+     "right_gap": 60.96,
+     "top_gap": 14.69,
+     "bot_gap": 15.31,
+     "edge_px": 0,
+     "thr": 300,
+     "text": "핵심 한 장 먼저 보기 · 990원"
+    },
+    "cpaf": {
+     "ok": true,
+     "n": 6004,
+     "ink_w": 173.0,
+     "ink_h": 12.0,
+     "dx": 0.16,
+     "dy": 0.29,
+     "left_gap": 54.62,
+     "right_gap": 54.29,
+     "top_gap": 13.98,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "cpaf_icon": {
+     "ok": true,
+     "n": 737,
+     "ink_w": 11.33,
+     "ink_h": 10.33,
+     "dx": -80.67,
+     "dy": -0.54,
+     "left_gap": 54.62,
+     "right_gap": 215.96,
+     "top_gap": 13.98,
+     "bot_gap": 15.07,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "cpaf_text": {
+     "ok": true,
+     "n": 5267,
+     "ink_w": 152.0,
+     "ink_h": 11.67,
+     "dx": 10.66,
+     "dy": 0.46,
+     "left_gap": 75.62,
+     "right_gap": 54.29,
+     "top_gap": 14.31,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "cpaf_span": {
+     "ok": true,
+     "n": 5267,
+     "ink_w": 152.0,
+     "ink_h": 11.67,
+     "dx": 0.01,
+     "dy": -1.0,
+     "left_gap": 75.62,
+     "right_gap": 54.29,
+     "top_gap": 14.31,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    }
+   }
+  },
+  "none.320.카톡_span_잉크_정중앙_|dy|≤0.5": {
+   "pass": true,
+   "detail": {
+    "cpaf_full": {
+     "ok": true,
+     "n": 6004,
+     "ink_w": 173.0,
+     "ink_h": 12.0,
+     "dx": 0.16,
+     "dy": 0.29,
+     "left_gap": 54.62,
+     "right_gap": 54.29,
+     "top_gap": 13.98,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "text_ink": {
+     "ok": true,
+     "n": 5267,
+     "ink_w": 152.0,
+     "ink_h": 11.67,
+     "dx": 10.66,
+     "dy": 0.46,
+     "left_gap": 75.62,
+     "right_gap": 54.29,
+     "top_gap": 14.31,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "icon_ink": {
+     "ok": true,
+     "n": 737,
+     "ink_w": 11.33,
+     "ink_h": 10.33,
+     "dx": -80.67,
+     "dy": -0.54,
+     "left_gap": 54.62,
+     "right_gap": 215.96,
+     "top_gap": 13.98,
+     "bot_gap": 15.07,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "span_box_ref(info)": {
+     "ok": true,
+     "n": 5267,
+     "ink_w": 152.0,
+     "ink_h": 11.67,
+     "dx": 0.01,
+     "dy": -1.0,
+     "left_gap": 75.62,
+     "right_gap": 54.29,
+     "top_gap": 14.31,
+     "bot_gap": 13.4,
+     "edge_px": 0,
+     "thr": 260,
+     "text": "카카오 로그인하면 20% 할인"
+    },
+    "dom_textBox": {
+     "l": 93.63,
+     "r": 247.69,
+     "t": 385.17,
+     "b": 397.17,
+     "dx": 10.66,
+     "dy": 1.47
+    }
+   }
+  },
+  "none.320.잉크_가장자리_오염0": {
+   "pass": true,
+   "detail": {
+    "edge_px_max": 0
+   }
+  },
+  "none.320.r_dock_발화(1)": {
+   "pass": true,
+   "detail": {
+    "dock_on": true,
+    "r_dock": 1,
+    "steps": [
+     "arrive",
+     "cp_see",
+     "v3",
+     "tap",
+     "hq",
+     "f_see",
+     "f_day",
+     "f_sex",
+     "f_more",
+     "f_go",
+     "v10",
+     "hqr",
+     "r_tp",
+     "r_p2",
+     "r_dock"
+    ]
+   }
+  },
+  "none.320.pageerror0·콘솔오류0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "ce": []
+   }
+  },
+  "none.320.POST0": {
+   "pass": true,
+   "detail": {
+    "posts": []
+   }
+  },
+  "none.320.ev_키_s/e/v만": {
+   "pass": true,
+   "detail": {
+    "keys": [
+     "e",
+     "s",
+     "v"
+    ],
+    "n": 15
+   }
+  },
+  "none.320.B_부산_선택유지_폼": {
+   "pass": true,
+   "detail": {
+    "preXp": "5",
+    "preXpText": "부산",
+    "xph": "✓ 부산광역시 선택됨 · 이 도시 기준으로 시각을 맞춰요",
+    "preTt": "14:30",
+    "autoCity(post)": false,
+    "xpEvt": null
+   }
+  },
+  "none.320.B_부산_결과도달": {
+   "pass": true,
+   "detail": {
+    "reached": true
+   }
+  },
+  "none.320.B_부산_payload_city_부산": {
+   "pass": true,
+   "detail": {
+    "city": "부산",
+    "time": "14:30",
+    "prevBirth": {
+     "city": "5",
+     "citytxt": "부산광역시",
+     "t": "14:30"
+    }
+   }
+  },
+  "none.320.B_부산_오류0·POST0": {
+   "pass": true,
+   "detail": {
+    "pe": [],
+    "ce": [],
+    "posts": []
+   }
+  }
+ },
+ "shots": [
+  "banner_none_320.png",
+  "v42_d_ky_banner_none_320.png",
+  "result_love_nolike_none_320.png",
+  "shot_none_320.png"
+ ],
+ "at": "2027-01-01 09:19:32 KST",
+ "hero": {
+  "found": true,
+  "hidden": false,
+  "vis": true,
+  "bar": {
+   "l": 0,
+   "t": 0,
+   "r": 320,
+   "b": 52,
+   "w": 320,
+   "h": 52
+  },
+  "barTop": 0,
+  "docOverflow": false,
+  "text": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요",
+  "go": "카톡 로그인",
+  "goVis": true,
+  "pBox": {
+   "l": 10,
+   "t": 8.3,
+   "r": 194,
+   "b": 43.8,
+   "w": 184,
+   "h": 35.5
+  },
+  "goBox": {
+   "l": 198,
+   "t": 4,
+   "r": 278,
+   "b": 48,
+   "w": 80,
+   "h": 44
+  },
+  "gbBox": {
+   "l": 199,
+   "t": 10.2,
+   "r": 277,
+   "b": 41.8,
+   "w": 78,
+   "h": 31.6
+  },
+  "cxBox": {
+   "l": 276,
+   "t": 4,
+   "r": 320,
+   "b": 48,
+   "w": 44,
+   "h": 44
+  },
+  "pR": {
+   "l": 10,
+   "t": 8.3,
+   "r": 194,
+   "b": 43.8,
+   "w": 184,
+   "h": 35.5
+  },
+  "goR": {
+   "l": 209,
+   "t": 18.2,
+   "r": 267,
+   "b": 33.2,
+   "w": 58,
+   "h": 15
+  },
+  "cxR": {
+   "l": 291.5,
+   "t": 14,
+   "r": 304.5,
+   "b": 38,
+   "w": 13,
+   "h": 24
+  },
+  "spanRects": [
+   {
+    "t": "2027로그인하면 20% 할인",
+    "d": "block",
+    "rect": {
+     "l": 10,
+     "t": 8.3,
+     "r": 173,
+     "b": 25,
+     "w": 163,
+     "h": 16.8
+    },
+    "clip": {
+     "sw": 184,
+     "cw": 184,
+     "sh": 18,
+     "ch": 18,
+     "clipW": false,
+     "clipH": false
+    },
+    "inBar": true
+   },
+   {
+    "t": "모든 주제에 바로 적용돼요",
+    "d": "block",
+    "rect": {
+     "l": 10,
+     "t": 27.4,
+     "r": 132.1,
+     "b": 42.4,
+     "w": 122.1,
+     "h": 15
+    },
+    "clip": {
+     "sw": 184,
+     "cw": 184,
+     "sh": 17,
+     "ch": 17,
+     "clipW": false,
+     "clipH": false
+    },
+    "inBar": true
+   }
+  ],
+  "pClip": {
+   "sw": 184,
+   "cw": 184,
+   "sh": 36,
+   "ch": 36,
+   "clipW": false,
+   "clipH": false
+  },
+  "pInBar": true,
+  "goTextInBar": true,
+  "cxTextInBar": true,
+  "goTextInPill": true,
+  "cxTextInBox": true,
+  "allBoxInBar": true,
+  "ov_p_go": null,
+  "ov_p_pill": null,
+  "ov_go_cx": null,
+  "ov_pill_cx": null,
+  "ov_p_cx": null,
+  "w": 320
+ },
+ "flowA": {
+  "pre": {
+   "xp": "",
+   "xpText": "도시 선택",
+   "xpq": "",
+   "hint": "안 고르면 서울로 봐요. 다른 도시나 해외는 여기서 검색해 주세요",
+   "hintVis": true,
+   "xph": "태어난 곳을 고르면 그 동네 기준으로 시각을 맞춰요",
+   "xmoreHidden": false,
+   "xmoreExpanded": "false",
+   "tt": "14:30",
+   "xt": "오후 2:30",
+   "xti": "14:30",
+   "xu": false,
+   "autoCity": null,
+   "xiPressed": [],
+   "xliHidden": false,
+   "xpcityreqDisp": "none",
+   "errs": [],
+   "errZone": null,
+   "xpEvt": null,
+   "stepVisible": true
+  },
+  "postSubmit": {
+   "xp": null,
+   "xpText": null,
+   "xpq": null,
+   "hint": null,
+   "hintVis": null,
+   "xph": null,
+   "xmoreHidden": null,
+   "xmoreExpanded": null,
+   "tt": "14:30",
+   "xt": null,
+   "xti": null,
+   "xu": null,
+   "autoCity": true,
+   "xiPressed": null,
+   "xliHidden": null,
+   "xpcityreqDisp": null,
+   "errs": [],
+   "errZone": null,
+   "xpEvt": {
+    "v": "0",
+    "t": "서울",
+    "idx": 1
+   },
+   "stepVisible": true
+  },
+  "reached": true,
+  "payload": {
+   "payload": {
+    "productId": "topic_990",
+    "topic": "love",
+    "name": "",
+    "birth": {
+     "y": 1997,
+     "m": 9,
+     "d": 5
+    },
+    "lunar": false,
+    "leap": false,
+    "time": "14:30",
+    "unknownTime": false,
+    "city": "서울",
+    "gender": "male",
+    "babyStatus": null,
+    "statusLabel": "솔로·썸",
+    "worries": [
+     "새 인연은 언제쯤"
+    ]
+   },
+   "prevBirth": {
+    "y": "1997",
+    "mo": "9",
+    "d": "5",
+    "cal": "sol",
+    "leap": false,
+    "t": "14:30",
+    "unk": false,
+    "sex": "m",
+    "lik": "",
+    "city": "",
+    "citytxt": ""
+   },
+   "resultHidden": false,
+   "lockKids": 20,
+   "title": "당신의 인연 이야기"
+  }
+ },
+ "payloadA": {
+  "city": "서울",
+  "time": "14:30",
+  "unknownTime": false,
+  "topic": "love",
+  "gender": "male"
+ },
+ "vis0": {
+  "top": 844,
+  "bottom": 887,
+  "h": 43,
+  "vp": 568,
+  "ratio": 0,
+  "scrollY": 0
+ },
+ "pjaf": {
+  "exists": true,
+  "b9900": {
+   "text": "이 고민에 따로 쓴 답 보기 · 9,900원",
+   "lines": 1,
+   "rect": {
+    "x": 19.05,
+    "y": 269.95,
+    "w": 281.91,
+    "h": 42.66
+   },
+   "sw": 344,
+   "cw": 344,
+   "sh": 52,
+   "ch": 52,
+   "fs": "16px",
+   "fw": "700",
+   "ff": "\"Gothic A1\", \"Noto Sans KR\", sans-serif",
+   "ls": "-0.16px",
+   "lh": "20.8px",
+   "color": "rgb(255, 255, 255)",
+   "bgImage": "linear-gradient(rgba(255, 235, 240, 0.18) 0%, rgba(255, 235, 240, 0) 36%), linear-gradient(rgb(179, 37, 66) 0%, rgb(154, 28, 55) 46%, rgb(126, 21, 44) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "bt": "0px none rgb(255, 255, 255)",
+   "radius": "14px",
+   "boxShadow": "rgba(255, 237, 242, 0.494) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0.44) 0px 10px 24px 0px, rgba(255, 181, 198, 0.204) 0px 0px 0px 1px, rgba(199, 53, 85, 0.41) 0px 0px 24.8591px 0px",
+   "display": "flex",
+   "align": "center",
+   "justify": "center",
+   "overflow": "hidden",
+   "isolation": "isolate",
+   "anim": "luxAuraD",
+   "transition": "transform 0.08s",
+   "spanRect": null,
+   "svg": null,
+   "textRects": [
+    {
+     "l": 58.56,
+     "r": 261.42,
+     "t": 285.98,
+     "b": 298.98,
+     "w": 202.86,
+     "h": 13
+    }
+   ],
+   "textBox": {
+    "l": 58.56,
+    "r": 261.42,
+    "t": 285.98,
+    "b": 298.98,
+    "dx": -0.01,
+    "dy": 1.2
+   },
+   "clipped": false
+  },
+  "b990": {
+   "text": "핵심 한 장 먼저 보기 · 990원",
+   "lines": 1,
+   "rect": {
+    "x": 19.05,
+    "y": 319.98,
+    "w": 281.91,
+    "h": 42.66
+   },
+   "sw": 341,
+   "cw": 341,
+   "sh": 50,
+   "ch": 50,
+   "fs": "16px",
+   "fw": "700",
+   "ff": "\"Gothic A1\", \"Noto Sans KR\", sans-serif",
+   "ls": "-0.16px",
+   "lh": "20.8px",
+   "color": "rgb(245, 234, 239)",
+   "bgImage": "linear-gradient(rgba(54, 26, 44, 0.58) 0%, rgba(18, 14, 30, 0.62) 100%)",
+   "bgColor": "rgba(0, 0, 0, 0)",
+   "bt": "1.21875px solid rgba(232, 170, 190, 0.38)",
+   "radius": "14px",
+   "boxShadow": "rgba(255, 235, 240, 0.1) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.32) 0px 6px 16px 0px",
+   "display": "flex",
+   "align": "center",
+   "justify": "center",
+   "overflow": "hidden",
+   "isolation": "isolate",
+   "anim": "none",
+   "transition": "transform 0.08s",
+   "spanRect": null,
+   "svg": null,
+   "textRects": [
+    {
+     "l": 79.23,
+     "r": 240.75,
+     "t": 336.02,
+     "b": 349.02,
+     "w": 161.52,
+     "h": 13
+    }
+   ],
+   "textBox": {
+    "l": 79.23,
+    "r": 240.75,
+    "t": 336.02,
+    "b": 349.02,
+    "dx": -0.01,
+    "dy": 1.21
+   },
+   "clipped": false
+  },
+  "cpaf": {
+   "text": "카카오 로그인하면 20% 할인",
+   "lines": 1,
+   "rect": {
+    "x": 19.05,
+    "y": 370.02,
+    "w": 281.91,
+    "h": 39.38
+   },
+   "sw": 344,
+   "cw": 344,
+   "sh": 48,
+   "ch": 48,
+   "fs": "15px",
+   "fw": "700",
+   "ff": "\"Gothic A1\", \"Noto Sans KR\", sans-serif",
+   "ls": "-0.15px",
+   "lh": "19.5px",
+   "color": "rgb(25, 25, 25)",
+   "bgImage": "none",
+   "bgColor": "rgb(254, 229, 0)",
+   "bt": "0px none rgb(25, 25, 25)",
+   "radius": "14px",
+   "boxShadow": "rgba(0, 0, 0, 0.3) 0px 6px 16px 0px, rgba(255, 255, 255, 0.32) 0px 1px 0px 0px inset",
+   "display": "flex",
+   "align": "center",
+   "justify": "center",
+   "overflow": "hidden",
+   "isolation": "isolate",
+   "anim": "none",
+   "transition": "transform 0.08s",
+   "spanRect": {
+    "x": 93.63,
+    "y": 383.17,
+    "w": 154.06,
+    "h": 16
+   },
+   "svg": {
+    "w": 14.77,
+    "h": 14.77,
+    "x": 72.3,
+    "y": 382.31,
+    "color": "rgb(25, 25, 25)",
+    "href": "#pj-ic-kakao"
+   },
+   "textRects": [
+    {
+     "l": 93.63,
+     "r": 194.41,
+     "t": 385.17,
+     "b": 397.17,
+     "w": 100.78,
+     "h": 12
+    },
+    {
+     "l": 194.41,
+     "r": 221.05,
+     "t": 385.17,
+     "b": 397.17,
+     "w": 26.64,
+     "h": 12
+    },
+    {
+     "l": 194.41,
+     "r": 221.05,
+     "t": 385.17,
+     "b": 397.17,
+     "w": 26.64,
+     "h": 12
+    },
+    {
+     "l": 221.05,
+     "r": 247.69,
+     "t": 385.17,
+     "b": 397.17,
+     "w": 26.64,
+     "h": 12
+    }
+   ],
+   "textBox": {
+    "l": 93.63,
+    "r": 247.69,
+    "t": 385.17,
+    "b": 397.17,
+    "dx": 10.66,
+    "dy": 1.47
+   },
+   "clipped": false
+  },
+  "nCpaf": 1,
+  "nCta": 2,
+  "after990": true,
+  "arrow": false,
+  "secRect": {
+   "x": 0,
+   "y": -0.47,
+   "w": 320,
+   "h": 459.09
+  },
+  "stripZoom": "0.820513",
+  "hOverflow": 0,
+  "iw": 320,
+  "stripOverflow": 0,
+  "text": "고민에 먼저 답할게요 「새 인연은 언제쯤」 앞으로 열두 달 가운데 사람 쪽으로 힘이 붙는 달이 3달 있어요. 그때는 새 자리에 한 번 더 나가 보세요. 가만히 기다리는 것보다 만남이 늘어요. 언제, 어떻게 하면 좋은지는 리포트에서 달마다 짚어 드려요 이 고민에 따로 쓴 답 보기 · 9,900원 핵심 한 장 먼저 보기 · 990원 카카오 로그인하면 20% 할인 무료 풀이는 아래로 계속 이어져요"
+ },
+ "font": {
+  "check": true,
+  "loaded": 27,
+  "total": 297,
+  "ff": "\"Gothic A1\", \"Noto Sans KR\", sans-serif",
+  "weight": "700",
+  "sample": "이 고민에 따로 쓴 답 보기 · 9,900원"
+ },
+ "contrast": {
+  "main_on_B32542": 6.44,
+  "main_on_9A1C37": 8.09,
+  "main_on_7E152C": 10.34,
+  "gh_on_glass": 14.69,
+  "kakao_191919_on_FEE500": 13.75
+ },
+ "anim": {
+  "a1": {
+   "ok": true,
+   "n": 3,
+   "list": [
+    {
+     "name": "luxAuraD",
+     "who": "main",
+     "ps": null,
+     "st": "running",
+     "ct": 5800,
+     "dur": 3200,
+     "iter": Infinity
+    },
+    {
+     "name": "luxSweepD",
+     "who": "main",
+     "ps": "::before",
+     "st": "running",
+     "ct": 5800,
+     "dur": 3200,
+     "iter": Infinity
+    },
+    {
+     "name": "luxGlowD",
+     "who": "main",
+     "ps": "::after",
+     "st": "running",
+     "ct": 5800,
+     "dur": 3200,
+     "iter": Infinity
+    }
+   ],
+   "snap": {
+    "swPos": "230% 0px",
+    "swO": "0",
+    "aftO": "0.525799",
+    "sh": "rgba(255, 237, 241, 0.48) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0",
+    "ghAnim": "none",
+    "ghBefore": "none",
+    "ghAfter": "none",
+    "mainAnim": "luxAuraD",
+    "cpafAnim": "none",
+    "cpafBefore": "none",
+    "cpafAfter": "none"
+   }
+  },
+  "a2": {
+   "ok": true,
+   "n": 3,
+   "list": [
+    {
+     "name": "luxAuraD",
+     "who": "main",
+     "ps": null,
+     "st": "running",
+     "ct": 6433,
+     "dur": 3200,
+     "iter": Infinity
+    },
+    {
+     "name": "luxSweepD",
+     "who": "main",
+     "ps": "::before",
+     "st": "running",
+     "ct": 6433,
+     "dur": 3200,
+     "iter": Infinity
+    },
+    {
+     "name": "luxGlowD",
+     "who": "main",
+     "ps": "::after",
+     "st": "running",
+     "ct": 6433,
+     "dur": 3200,
+     "iter": Infinity
+    }
+   ],
+   "snap": {
+    "swPos": "-129.658% 0px",
+    "swO": "0.047778",
+    "aftO": "0.350492",
+    "sh": "rgba(255, 235, 240, 0.45) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0",
+    "ghAnim": "none",
+    "ghBefore": "none",
+    "ghAfter": "none",
+    "mainAnim": "luxAuraD",
+    "cpafAnim": "none",
+    "cpafBefore": "none",
+    "cpafAfter": "none"
+   }
+  },
+  "s1": {
+   "n": 3,
+   "swPos": "27.9943% 0px",
+   "swO": "1",
+   "aftO": "0.478112",
+   "sh": "rgba(255, 236, 241, 0.47) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0",
+   "mainAnim": "luxAuraD"
+  },
+  "s2": {
+   "n": 3,
+   "swPos": "200.079% 0px",
+   "swO": "1",
+   "aftO": "0.75087",
+   "sh": "rgba(255, 239, 243, 0.518) 0px 1px 0px 0px inset, rgba(46, 6, 16, 0.55) 0px -1px 0px 0px inset, rgba(0, 0, 0, ",
+   "mainAnim": "luxAuraD"
+  },
+  "names": [
+   "luxAuraD",
+   "luxGlowD",
+   "luxSweepD"
+  ]
+ },
+ "centerT": {
+  "t": 540,
+  "score": -5.678178239999994,
+  "e": 73.25557176000001,
+  "w": 124.03875,
+  "bw": 281.90625,
+  "op": 1,
+  "center": 135.27494676
+ },
+ "shotT": 540,
+ "ink": {
+  "b9900": {
+   "ok": true,
+   "n": 6788,
+   "ink_w": 200.33,
+   "ink_h": 13.0,
+   "dx": 0.16,
+   "dy": 0.22,
+   "left_gap": 40.95,
+   "right_gap": 40.63,
+   "top_gap": 15.05,
+   "bot_gap": 14.61,
+   "edge_px": 0,
+   "thr": 560,
+   "text": "이 고민에 따로 쓴 답 보기 · 9,900원"
+  },
+  "b990": {
+   "ok": true,
+   "n": 6287,
+   "ink_w": 159.67,
+   "ink_h": 12.67,
+   "dx": 0.16,
+   "dy": -0.31,
+   "left_gap": 61.28,
+   "right_gap": 60.96,
+   "top_gap": 14.69,
+   "bot_gap": 15.31,
+   "edge_px": 0,
+   "thr": 300,
+   "text": "핵심 한 장 먼저 보기 · 990원"
+  },
+  "cpaf": {
+   "ok": true,
+   "n": 6004,
+   "ink_w": 173.0,
+   "ink_h": 12.0,
+   "dx": 0.16,
+   "dy": 0.29,
+   "left_gap": 54.62,
+   "right_gap": 54.29,
+   "top_gap": 13.98,
+   "bot_gap": 13.4,
+   "edge_px": 0,
+   "thr": 260,
+   "text": "카카오 로그인하면 20% 할인"
+  },
+  "cpaf_icon": {
+   "ok": true,
+   "n": 737,
+   "ink_w": 11.33,
+   "ink_h": 10.33,
+   "dx": -80.67,
+   "dy": -0.54,
+   "left_gap": 54.62,
+   "right_gap": 215.96,
+   "top_gap": 13.98,
+   "bot_gap": 15.07,
+   "edge_px": 0,
+   "thr": 260,
+   "text": "카카오 로그인하면 20% 할인"
+  },
+  "cpaf_text": {
+   "ok": true,
+   "n": 5267,
+   "ink_w": 152.0,
+   "ink_h": 11.67,
+   "dx": 10.66,
+   "dy": 0.46,
+   "left_gap": 75.62,
+   "right_gap": 54.29,
+   "top_gap": 14.31,
+   "bot_gap": 13.4,
+   "edge_px": 0,
+   "thr": 260,
+   "text": "카카오 로그인하면 20% 할인"
+  },
+  "cpaf_span": {
+   "ok": true,
+   "n": 5267,
+   "ink_w": 152.0,
+   "ink_h": 11.67,
+   "dx": 0.01,
+   "dy": -1.0,
+   "left_gap": 75.62,
+   "right_gap": 54.29,
+   "top_gap": 14.31,
+   "bot_gap": 13.4,
+   "edge_px": 0,
+   "thr": 260,
+   "text": "카카오 로그인하면 20% 할인"
+  }
+ },
+ "dock": {
+  "on": true,
+  "r_dock": 1
+ },
+ "flowB": {
+  "pre": {
+   "xp": "5",
+   "xpText": "부산",
+   "xpq": "부산광역시",
+   "hint": "안 고르면 서울로 봐요. 다른 도시나 해외는 여기서 검색해 주세요",
+   "hintVis": true,
+   "xph": "✓ 부산광역시 선택됨 · 이 도시 기준으로 시각을 맞춰요",
+   "xmoreHidden": false,
+   "xmoreExpanded": "false",
+   "tt": "14:30",
+   "xt": "오후 2:30",
+   "xti": "오후 2:30",
+   "xu": false,
+   "autoCity": null,
+   "xiPressed": [],
+   "xliHidden": false,
+   "xpcityreqDisp": "none",
+   "errs": [],
+   "errZone": null,
+   "xpEvt": null,
+   "stepVisible": true
+  },
+  "postSubmit": {
+   "xp": null,
+   "xpText": null,
+   "xpq": null,
+   "hint": null,
+   "hintVis": null,
+   "xph": null,
+   "xmoreHidden": null,
+   "xmoreExpanded": null,
+   "tt": "14:30",
+   "xt": null,
+   "xti": null,
+   "xu": null,
+   "autoCity": false,
+   "xiPressed": null,
+   "xliHidden": null,
+   "xpcityreqDisp": null,
+   "errs": [],
+   "errZone": null,
+   "xpEvt": null,
+   "stepVisible": true
+  },
+  "reached": true,
+  "payload": {
+   "payload": {
+    "productId": "topic_990",
+    "topic": "love",
+    "name": "",
+    "birth": {
+     "y": 1997,
+     "m": 9,
+     "d": 5
+    },
+    "lunar": false,
+    "leap": false,
+    "time": "14:30",
+    "unknownTime": false,
+    "city": "부산",
+    "gender": "male",
+    "babyStatus": null,
+    "statusLabel": "솔로·썸",
+    "worries": [
+     "새 인연은 언제쯤"
+    ]
+   },
+   "prevBirth": {
+    "y": "1997",
+    "mo": "9",
+    "d": "5",
+    "cal": "sol",
+    "leap": false,
+    "t": "14:30",
+    "unk": false,
+    "sex": "m",
+    "lik": "",
+    "city": "5",
+    "citytxt": "부산광역시"
+   },
+   "resultHidden": false,
+   "lockKids": 20,
+   "title": "당신의 인연 이야기"
+  }
+ },
+ "fails": [],
+ "verdict": "PASS",
+ "summary": {
+  "pass": 46,
+  "total": 46
+ },
+ "finished_at": "2027-01-01 09:20:33 KST"
+}

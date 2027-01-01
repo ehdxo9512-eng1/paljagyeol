@@ -1,0 +1,234 @@
+{
+ "at": "2027-01-01 09:25:56 KST",
+ "checks": {
+  "후보_md5_파일일치": {
+   "pass": true,
+   "detail": {
+    "md5": "866115957ee46ffd33a52e242e72cfd7",
+    "bytes": 1220943
+   }
+  },
+  "v42원본_md5": {
+   "pass": true,
+   "detail": {
+    "md5": "3338c5a9f8d9a50dd715916db226ecb1",
+    "bytes": 1215352
+   }
+  },
+  "pjluxfx_블록_정확히1개": {
+   "pass": true,
+   "detail": {
+    "n": 1
+   }
+  },
+  "pjluxfx_</body>_바로앞": {
+   "pass": true,
+   "detail": {
+    "tail": ",.26),0 0 34px rgba(214,64,98,.56)}}</style>\n</body></html>\n"
+   }
+  },
+  "블록제거→베이스_바이트동일": {
+   "pass": true,
+   "detail": {
+    "base_md5": "c9be4a70d39d9e41468e6f13e19e2ffe",
+    "base_bytes": 1215315,
+    "stripped_md5": "c9be4a70d39d9e41468e6f13e19e2ffe"
+   }
+  },
+  "변경A_되돌리면_v42_원본과_바이트동일": {
+   "pass": true,
+   "detail": null
+  },
+  "띠_옛문구_0건": {
+   "pass": true,
+   "detail": {
+    "v42": 1,
+    "cand": 0
+   }
+  },
+  "띠_새문구_1건": {
+   "pass": true,
+   "detail": {
+    "n": 1
+   }
+  },
+  "띠_가격표현_제거": {
+   "pass": true,
+   "detail": {
+    "n": 0
+   }
+  },
+  "띠_2줄·버튼_유지": {
+   "pass": true,
+   "detail": null
+  },
+  "베이스는_v42와_띠1곳만_다름": {
+   "pass": true,
+   "detail": {
+    "delta_bytes": -39
+   }
+  },
+  "블록_스크립트·외부요청0": {
+   "pass": true,
+   "detail": null
+  },
+  "블록_!important_0": {
+   "pass": true,
+   "detail": {
+    "n": 0
+   }
+  },
+  "추가_style태그_1개만": {
+   "pass": true,
+   "detail": {
+    "v42": 35,
+    "cand": 36
+   }
+  },
+  "HTTP_URL_개수_동일": {
+   "pass": true,
+   "detail": {
+    "v42": 42,
+    "cand": 42
+   }
+  },
+  "script_태그_개수_동일": {
+   "pass": true,
+   "detail": {
+    "v42": 32,
+    "cand": 32
+   }
+  },
+  "keyframes_3개_D안": {
+   "pass": true,
+   "detail": [
+    "luxSweepD",
+    "luxGlowD",
+    "luxAuraD"
+   ]
+  },
+  "animation_전부_reduced-motion_no-preference_안": {
+   "pass": true,
+   "detail": {
+    "all": 3,
+    "in_media": 3
+   }
+  },
+  "reduced-motion_밖_animation_0": {
+   "pass": true,
+   "detail": null
+  },
+  "선택자_전부_#strip_.pg.pjaf_한정": {
+   "pass": true,
+   "detail": {
+    "n_selectors": 13,
+    "bad": []
+   }
+  },
+  "전역선택자·body·html·*_없음": {
+   "pass": true,
+   "detail": null
+  },
+  "hex_색_허용목록만": {
+   "pass": true,
+   "detail": {
+    "hex": [
+     "191919",
+     "7e152c",
+     "9a1c37",
+     "b32542",
+     "f5eaef",
+     "fee500",
+     "ffd9e2",
+     "ffffff"
+    ]
+   }
+  },
+  "노랑계열_색은_카카오_FEE500_하나뿐": {
+   "pass": true,
+   "detail": [
+    [
+     "fee500",
+     54.1,
+     1.0
+    ]
+   ]
+  },
+  "금색_금지목록_0": {
+   "pass": true,
+   "detail": null
+  },
+  "카톡노랑_규칙_존재": {
+   "pass": true,
+   "detail": {
+    "bg_fee500": 4,
+    "col_191919": 5
+   }
+  },
+  "카톡_애니메이션_0": {
+   "pass": true,
+   "detail": null
+  },
+  "라이브_무변경_v41그대로": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "1ca91add481e4795723a2fc63b08d199",
+    "bytes": 1215364,
+    "has_pjluxfx": false,
+    "has_v42_d": false
+   }
+  },
+  "GitHub_main_무변경_v41그대로": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "1ca91add481e4795723a2fc63b08d199",
+    "bytes": 1215364,
+    "has_pjluxfx": false
+   }
+  }
+ },
+ "candidate": {
+  "path": "/workspace/work/paljagyeol/v42-d-kakao-yellow-2027-01-01/index_v42_d_ky.html",
+  "md5": "866115957ee46ffd33a52e242e72cfd7",
+  "bytes": 1220943,
+  "style_block_bytes": 5628,
+  "banner_base_md5": "c9be4a70d39d9e41468e6f13e19e2ffe",
+  "banner_base_bytes": 1215315
+ },
+ "selectors": [
+  "#strip .pg.pjaf .mz-cta:active",
+  "#strip .pg.pjaf .mz-cta:focus-visible",
+  "#strip .pg.pjaf .cpaf",
+  "#strip .pg.pjaf .cpaf svg",
+  "#strip .pg.pjaf .cpaf>span",
+  "#strip .pg.pjaf .cpaf b",
+  "#strip .pg.pjaf .cpaf:active",
+  "#strip .pg.pjaf .cpaf:focus-visible",
+  "#strip .pg.pjaf .cpaf svg",
+  "#strip .pg.pjaf .cpaf b",
+  "#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::before",
+  "#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::after",
+  "#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)"
+ ],
+ "live": {
+  "status": 200,
+  "md5": "1ca91add481e4795723a2fc63b08d199",
+  "bytes": 1215364,
+  "has_pjluxfx": false,
+  "has_v42_d": false
+ },
+ "github_main": {
+  "status": 200,
+  "md5": "1ca91add481e4795723a2fc63b08d199",
+  "bytes": 1215364,
+  "has_pjluxfx": false
+ },
+ "fails": [],
+ "verdict": "PASS",
+ "summary": {
+  "pass": 28,
+  "total": 28
+ }
+}

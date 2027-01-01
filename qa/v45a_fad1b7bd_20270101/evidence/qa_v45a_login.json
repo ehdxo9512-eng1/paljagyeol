@@ -1,0 +1,218 @@
+{
+ "started_at": "2027-01-01 20:55:15 KST",
+ "checks": {
+  "meta.v45a_md5_일치": {
+   "pass": true,
+   "detail": {
+    "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+    "v45a_size": 1229048,
+    "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+    "live_size": 1229018
+   }
+  },
+  "meta.live_md5_0ccccb4d": {
+   "pass": true,
+   "detail": {
+    "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+    "v45a_size": 1229048,
+    "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+    "live_size": 1229018
+   }
+  },
+  "390.login.상단_카톡로그인_보임": {
+   "pass": true,
+   "detail": {
+    "vis": true
+   }
+  },
+  "390.login.kakao_login_이동": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_390_1798804517517%23pick"
+    ],
+    "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_390_1798804517517%23pick",
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ],
+    "pageerror": []
+   }
+  },
+  "390.login.ev_kf_tap": {
+   "pass": true,
+   "detail": {
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ]
+   }
+  },
+  "390.login.next_파라미터": {
+   "pass": true,
+   "detail": {
+    "next": [
+     "/?_cb=q45_login_390_1798804517517#pick"
+    ]
+   }
+  },
+  "390.login.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.login.상단_카톡로그인_보임": {
+   "pass": true,
+   "detail": {
+    "vis": true
+   }
+  },
+  "320.login.kakao_login_이동": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_320_1798804520513%23pick"
+    ],
+    "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_320_1798804520513%23pick",
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ],
+    "pageerror": []
+   }
+  },
+  "320.login.ev_kf_tap": {
+   "pass": true,
+   "detail": {
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ]
+   }
+  },
+  "320.login.next_파라미터": {
+   "pass": true,
+   "detail": {
+    "next": [
+     "/?_cb=q45_login_320_1798804520513#pick"
+    ]
+   }
+  },
+  "320.login.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "1536.login.상단_카톡로그인_보임": {
+   "pass": true,
+   "detail": {
+    "vis": true
+   }
+  },
+  "1536.login.kakao_login_이동": {
+   "pass": true,
+   "detail": {
+    "hits": [
+     "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_1536_1798804523398%23pick"
+    ],
+    "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_1536_1798804523398%23pick",
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ],
+    "pageerror": []
+   }
+  },
+  "1536.login.ev_kf_tap": {
+   "pass": true,
+   "detail": {
+    "evs": [
+     "arrive",
+     "cp_see",
+     "tap",
+     "cp_tap",
+     "kf_tap"
+    ]
+   }
+  },
+  "1536.login.next_파라미터": {
+   "pass": true,
+   "detail": {
+    "next": [
+     "/?_cb=q45_login_1536_1798804523398#pick"
+    ]
+   }
+  },
+  "1536.login.pageerror_0": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "fails": [],
+ "cases": {
+  "390.login": {
+   "hits": [
+    "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_390_1798804517517%23pick"
+   ],
+   "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_390_1798804517517%23pick",
+   "evs": [
+    "arrive",
+    "cp_see",
+    "tap",
+    "cp_tap",
+    "kf_tap"
+   ],
+   "pageerror": []
+  },
+  "320.login": {
+   "hits": [
+    "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_320_1798804520513%23pick"
+   ],
+   "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_320_1798804520513%23pick",
+   "evs": [
+    "arrive",
+    "cp_see",
+    "tap",
+    "cp_tap",
+    "kf_tap"
+   ],
+   "pageerror": []
+  },
+  "1536.login": {
+   "hits": [
+    "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_1536_1798804523398%23pick"
+   ],
+   "url": "https://api.paljagyeol.com/api/auth/kakao/login?next=%2F%3F_cb%3Dq45_login_1536_1798804523398%23pick",
+   "evs": [
+    "arrive",
+    "cp_see",
+    "tap",
+    "cp_tap",
+    "kf_tap"
+   ],
+   "pageerror": []
+  }
+ },
+ "meta": {
+  "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+  "v45a_size": 1229048,
+  "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+  "live_size": 1229018
+ },
+ "finished_at": "2027-01-01 20:55:26 KST",
+ "n_pass": 17,
+ "n_total": 17
+}

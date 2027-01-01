@@ -1,0 +1,1233 @@
+{
+ "started_at": "2027-01-01 20:54:42 KST",
+ "checks": {
+  "meta.v45a_md5_일치": {
+   "pass": true,
+   "detail": {
+    "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+    "v45a_size": 1229048,
+    "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+    "live_size": 1229018
+   }
+  },
+  "meta.live_md5_0ccccb4d": {
+   "pass": true,
+   "detail": {
+    "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+    "v45a_size": 1229048,
+    "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+    "live_size": 1229018
+   }
+  },
+  "390.newyear.none.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "390.newyear.none.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "390.newyear.none.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "390.newyear.none.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 18
+   }
+  },
+  "390.newyear.none.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "390.newyear.none.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.none.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.none.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.none.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "390.newyear.none.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "390.newyear.none.none_가격_2,990원": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "dock": {
+     "txt": "2,990원 내용 보기",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.none.none_조건부_2,392": {
+   "pass": true,
+   "detail": {
+    "cp20ny": "2,990원 로그인하면 2,392원 20% 할인",
+    "cpny": "카카오 로그인하면 20% 할인 보던 풀이는 그대로 있어요. 로그인하고 할인받기"
+   }
+  },
+  "390.newyear.none.none_792없음": {
+   "pass": true,
+   "detail": {
+    "c792": 0
+   }
+  },
+  "390.newyear.none.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.ready.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "390.newyear.ready.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "390.newyear.ready.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "390.newyear.ready.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 17
+   }
+  },
+  "390.newyear.ready.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "390.newyear.ready.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.ready.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.ready.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.ready.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "390.newyear.ready.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "390.newyear.ready.ready_nyBuy_할인가": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.ready.ready_nyDockGo_2,392": {
+   "pass": true,
+   "detail": {
+    "d": {
+     "txt": "2,392원 내용 보기",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.ready.ready_nyDockGo_2,392_old792없음": {
+   "pass": true,
+   "detail": {
+    "c792": 0
+   }
+  },
+  "390.newyear.ready.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.used.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "390.newyear.used.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "390.newyear.used.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "390.newyear.used.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 17
+   }
+  },
+  "390.newyear.used.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "390.newyear.used.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.used.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.used.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.newyear.used.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "390.newyear.used.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "390.newyear.used.used_정가_2,990원": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "390.newyear.used.used_2392없음": {
+   "pass": true,
+   "detail": {
+    "c2392": 0,
+    "c792": 0
+   }
+  },
+  "390.newyear.used.used_cp20ny없음": {
+   "pass": true,
+   "detail": {
+    "cpny": null
+   }
+  },
+  "390.newyear.used.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.none.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "320.newyear.none.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "320.newyear.none.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "320.newyear.none.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 18
+   }
+  },
+  "320.newyear.none.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "320.newyear.none.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "320.newyear.none.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.none.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.none.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "320.newyear.none.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "320.newyear.none.none_가격_2,990원": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "dock": {
+     "txt": "2,990원 내용 보기",
+     "vis": false
+    }
+   }
+  },
+  "320.newyear.none.none_조건부_2,392": {
+   "pass": true,
+   "detail": {
+    "cp20ny": "2,990원 로그인하면 2,392원 20% 할인",
+    "cpny": "카카오 로그인하면 20% 할인 보던 풀이는 그대로 있어요. 로그인하고 할인받기"
+   }
+  },
+  "320.newyear.none.none_792없음": {
+   "pass": true,
+   "detail": {
+    "c792": 0
+   }
+  },
+  "320.newyear.none.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.ready.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "320.newyear.ready.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "320.newyear.ready.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "320.newyear.ready.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 17
+   }
+  },
+  "320.newyear.ready.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "320.newyear.ready.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "320.newyear.ready.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.ready.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.ready.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "320.newyear.ready.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "320.newyear.ready.ready_nyBuy_할인가": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "320.newyear.ready.ready_nyDockGo_2,392": {
+   "pass": true,
+   "detail": {
+    "d": {
+     "txt": "2,392원 내용 보기",
+     "vis": false
+    }
+   }
+  },
+  "320.newyear.ready.ready_nyDockGo_2,392_old792없음": {
+   "pass": true,
+   "detail": {
+    "c792": 0
+   }
+  },
+  "320.newyear.ready.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.used.문구_2027열두달": {
+   "pass": true,
+   "detail": {
+    "html_2027ny": 1,
+    "naenae": 0
+   }
+  },
+  "320.newyear.used.문구_내년0": {
+   "pass": true,
+   "detail": {
+    "naenae": 0,
+    "html_naenae": 0
+   }
+  },
+  "320.newyear.used.footer_2027": {
+   "pass": true,
+   "detail": {
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "copy2027": 2,
+    "copy2026": 0
+   }
+  },
+  "320.newyear.used.본문_2026_0": {
+   "pass": true,
+   "detail": {
+    "c2026": 0,
+    "c2027": 17
+   }
+  },
+  "320.newyear.used.옛제목_0": {
+   "pass": true,
+   "detail": {
+    "old1": 0,
+    "old2": 0
+   }
+  },
+  "320.newyear.used.결과도달": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "320.newyear.used.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.used.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.newyear.used.paydock_미노출": {
+   "pass": true,
+   "detail": {
+    "cls": ""
+   }
+  },
+  "320.newyear.used.가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflow": 0
+   }
+  },
+  "320.newyear.used.used_정가_2,990원": {
+   "pass": true,
+   "detail": {
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    }
+   }
+  },
+  "320.newyear.used.used_2392없음": {
+   "pass": true,
+   "detail": {
+    "c2392": 0,
+    "c792": 0
+   }
+  },
+  "320.newyear.used.used_cp20ny없음": {
+   "pass": true,
+   "detail": {
+    "cpny": null
+   }
+  },
+  "320.newyear.used.POST_0": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "fails": [],
+ "cases": {
+  "390.newyear.none": {
+   "state": {
+    "cpbox": null,
+    "cpbar": {
+     "hidden": false,
+     "vis": true,
+     "txt": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요 카톡 로그인 ×"
+    },
+    "cpny": "카카오 로그인하면 20% 할인 보던 풀이는 그대로 있어요. 로그인하고 할인받기",
+    "cp20ny": "2,990원 로그인하면 2,392원 20% 할인",
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,990원 내용 보기",
+     "vis": true
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 852.7,
+      "b": 939.7,
+      "l": 0,
+      "r": 390,
+      "w": 390,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 1,
+    "has20": 3,
+    "hasCouponWord": 0,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 390,
+   "h": 844,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 18,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "shot": "v45a_newyear_none_390.png",
+   "evs": [
+    "arrive",
+    "cp_see",
+    "tap",
+    "f_city",
+    "hq",
+    "hqr",
+    "r_ny",
+    "v3",
+    "ny_dock"
+   ],
+   "posts": []
+  },
+  "390.newyear.ready": {
+   "state": {
+    "cpbox": null,
+    "cpbar": {
+     "hidden": false,
+     "vis": true,
+     "txt": "20% 쿠폰을 받았어요 결제할 때 자동으로 적용돼요 ×"
+    },
+    "cpny": null,
+    "cp20ny": "2,990원 2,392원 20% 할인 −598원",
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,392원 내용 보기",
+     "vis": true
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 852.7,
+      "b": 939.7,
+      "l": 0,
+      "r": 390,
+      "w": 390,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 3,
+    "has20": 2,
+    "hasCouponWord": 1,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 390,
+   "h": 844,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 17,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "shot": "v45a_newyear_ready_390.png",
+   "evs": [
+    "arrive",
+    "cp_ready",
+    "cp_see",
+    "tap",
+    "f_city",
+    "hq",
+    "hqr",
+    "r_ny",
+    "v3",
+    "ny_dock"
+   ],
+   "posts": []
+  },
+  "390.newyear.used": {
+   "state": {
+    "cpbox": null,
+    "cpbar": null,
+    "cpny": null,
+    "cp20ny": null,
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,990원 내용 보기",
+     "vis": true
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 852.7,
+      "b": 939.7,
+      "l": 0,
+      "r": 390,
+      "w": 390,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 0,
+    "has20": 0,
+    "hasCouponWord": 0,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 390,
+   "h": 844,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 17,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "shot": "v45a_newyear_used_390.png",
+   "evs": [
+    "arrive",
+    "tap",
+    "f_city",
+    "v3",
+    "hq",
+    "hqr",
+    "r_ny",
+    "ny_dock"
+   ],
+   "posts": []
+  },
+  "320.newyear.none": {
+   "state": {
+    "cpbox": null,
+    "cpbar": {
+     "hidden": false,
+     "vis": true,
+     "txt": "2027로그인하면 20% 할인 모든 주제에 바로 적용돼요 카톡 로그인 ×"
+    },
+    "cpny": "카카오 로그인하면 20% 할인 보던 풀이는 그대로 있어요. 로그인하고 할인받기",
+    "cp20ny": "2,990원 로그인하면 2,392원 20% 할인",
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,990원 내용 보기",
+     "vis": false
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 576.7,
+      "b": 663.7,
+      "l": 0,
+      "r": 320,
+      "w": 320,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 1,
+    "has20": 3,
+    "hasCouponWord": 0,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 320,
+   "h": 568,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 18,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "evs": [
+    "arrive",
+    "cp_see",
+    "tap",
+    "f_city",
+    "v3",
+    "hq",
+    "hqr",
+    "r_ny"
+   ],
+   "posts": []
+  },
+  "320.newyear.ready": {
+   "state": {
+    "cpbox": null,
+    "cpbar": {
+     "hidden": false,
+     "vis": true,
+     "txt": "20% 쿠폰을 받았어요 결제할 때 자동으로 적용돼요 ×"
+    },
+    "cpny": null,
+    "cp20ny": "2,990원 2,392원 20% 할인 −598원",
+    "ny": {
+     "txt": "20% 할인가 2,392원으로 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,392원 내용 보기",
+     "vis": false
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 576.7,
+      "b": 663.7,
+      "l": 0,
+      "r": 320,
+      "w": 320,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 2,
+    "has20": 2,
+    "hasCouponWord": 1,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 320,
+   "h": 568,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 17,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "evs": [
+    "arrive",
+    "cp_ready",
+    "cp_see",
+    "tap",
+    "f_city",
+    "v3",
+    "hq",
+    "hqr",
+    "r_ny"
+   ],
+   "posts": []
+  },
+  "320.newyear.used": {
+   "state": {
+    "cpbox": null,
+    "cpbar": null,
+    "cpny": null,
+    "cp20ny": null,
+    "ny": {
+     "txt": "2,990원으로 열두 달 펼쳐 보기",
+     "url": "https://www.latpeed.com/products/edFxr",
+     "vis": true
+    },
+    "nyDockGo": {
+     "txt": "2,990원 내용 보기",
+     "vis": false
+    },
+    "nyChip": {
+     "txt": "2027 신년 결",
+     "vis": true
+    },
+    "nyRes": true,
+    "paydock": {
+     "cls": "",
+     "on": false,
+     "box": {
+      "t": 576.7,
+      "b": 663.7,
+      "l": 0,
+      "r": 320,
+      "w": 320,
+      "h": 87
+     },
+     "h": "",
+     "s": "",
+     "btns": [],
+     "go": {
+      "txt": "",
+      "bgImg": "none",
+      "bgColor": "rgb(27, 34, 56)",
+      "color": "rgb(201, 191, 196)"
+     },
+     "dk": null
+    },
+    "has792": 0,
+    "has2392": 0,
+    "has20": 0,
+    "hasCouponWord": 0,
+    "overflow": 0,
+    "imgsBad": [
+     "assets/popular/icon_newyear.webp",
+     "assets/popular/icon_love.webp",
+     "assets/popular/icon_work.webp",
+     "assets/popular/icon_wealth.webp",
+     "assets/popular/icon_relation.webp",
+     "assets/popular/icon_baby.webp"
+    ]
+   },
+   "topic": "newyear",
+   "w": 320,
+   "h": 568,
+   "texts": {
+    "naenae": 0,
+    "ny2027": 0,
+    "c2026": 0,
+    "c2026biz": 0,
+    "c2027": 17,
+    "old1": 0,
+    "old2": 0,
+    "new1": 0,
+    "new2": 0,
+    "foot": [
+     {
+      "txt": "© 2027 팔자결. All rights reserved.",
+      "vis": true
+     }
+    ],
+    "nyb": null,
+    "html_naenae": 0,
+    "html_2027ny": 1,
+    "html_copy2027": 2,
+    "html_copy2026": 0
+   },
+   "strip_ny": {
+    "nybr": []
+   },
+   "evs": [
+    "arrive",
+    "tap",
+    "f_city",
+    "v3",
+    "hq",
+    "hqr",
+    "r_ny"
+   ],
+   "posts": []
+  }
+ },
+ "meta": {
+  "v45a_md5": "fad1b7bd95a639f690013ad1c3de75dd",
+  "v45a_size": 1229048,
+  "live_md5": "0ccccb4d6a8ffb572e2c8c2a19a8ce3d",
+  "live_size": 1229018
+ },
+ "finished_at": "2027-01-01 20:55:15 KST",
+ "n_pass": 86,
+ "n_total": 86
+}

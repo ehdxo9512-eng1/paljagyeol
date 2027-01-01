@@ -3491,7 +3491,7 @@ const Ae=e=>"love"===e||"wealth"===e||"relation"===e||ie("guide_"+e),eeList=()=>
   <div class="grow" id="xpcity">
    <label class="glb" for="xpq">태어난 도시 <small class="req" id="xpcityreq" aria-label="꼭 필요한 칸"></small></label>
    <div class="gcityrow" id="xpwrap">
-    <p class="gcityhint" id="xgcityhint">위에 없는 도시나 해외는 여기서 검색해 주세요</p>
+    <p class="gcityhint" id="xgcityhint">안 고르면 서울로 봐요. 다른 도시나 해외는 여기서 검색해 주세요</p>
     <div class="gcity-ac"><input class="gin" id="xpq" type="search" autocomplete="off" placeholder="예: 서울, 부산, 대구" aria-label="태어난 도시 검색" role="combobox" aria-expanded="false" aria-controls="xpl" aria-autocomplete="list" aria-haspopup="listbox"><span class="gcity-ck" id="xpck" aria-hidden="true" hidden>✓</span></div>
     <select class="gin" id="xp" hidden aria-hidden="true" tabindex="-1"><option value="">도시 선택</option>${m("city").innerHTML}</select>
    </div>
@@ -3626,7 +3626,7 @@ v(){
  bdPaint(["xy","xm","xd"],"");
  if(!m("fem").checked&&!m("mal").checked){window.__errZone="sex";return"성별을 골라 주세요.";}
  
- var _unkT=m("xu").checked||!((m("xti")&&String(m("xti").value||"").trim())||String(m("xt").value||"").trim());if(!m("xp").value&&!_unkT)return"태어난 도시를 눌러 주세요.";window.__pjAutoCity=!m("xp").value;if(!m("xp").value){m("xp").value="0";m("xp").dispatchEvent(new Event("change",{bubbles:true}));}
+ var _unkT=m("xu").checked||!((m("xti")&&String(m("xti").value||"").trim())||String(m("xt").value||"").trim());window.__pjAutoCity=!m("xp").value;if(!m("xp").value){m("xp").value="0";m("xp").dispatchEvent(new Event("change",{bubbles:true}));}
  if(!m("xu").checked){const rawi=m("xti")?String(m("xti").value||"").trim():"";const raw=rawi||String(m("xt").value||"").trim();if(raw){const nt=normTime24(raw);if(!nt)return"태어난 시각은 '오후 2:30' 또는 '14:30'처럼 적어 주세요. 모르시면 '태어난 시각을 몰라요'를 체크해 주세요.";m("xt").value=koTime(nt);if(m("xti"))m("xti").value=koTime(nt);m("tt").value=nt;m("tt").disabled=false;}else{m("xu").checked=true;m("xt").value="";if(m("xti"))m("xti").value="";m("tt").value="";m("unk").checked=true;}}
  try{clkSync("xt");}catch(err){}
  m("unk").checked=m("xu").checked;
@@ -8043,7 +8043,7 @@ if(typeof module!=='undefined')module.exports=WARM;
      if(ms>=10000){ fire("v10"); clearInterval(t); }
     }catch(e){ clearInterval(t); }
    },500);
-   /* 손가락이나 바퀴로 움직인 뒤에만 센다(주소의 # 때문에 저절로 내려가는 것은 빼려고) */
+   /* 손가락이나 바퀴로 움직인 뒤에만 센다(주소의 # 때문에 자동으로 내려가는 것은 빼려고) */
    var g=false,on=function(){ g=true; },b=new Map(),pos=function(x){ return (x===document||x===window||!x)?(window.pageYOffset||0):(x.scrollTop||0); };
    var sc=function(ev){ try{ var x=ev.target,y=pos(x); if(!g||!b.has(x)){ b.set(x,y); return; } if(Math.abs(y-b.get(x))>=150){ fire("sc"); removeEventListener("scroll",sc,true); } }catch(e){} };
    var tp=function(){ fire("tap"); removeEventListener("click",tp,true); };
@@ -8475,6 +8475,7 @@ function start(b){if(busy)return;var lab=b.lastElementChild||b,was=lab.textConte
 #paydock .cp20dk.cp20cond .cp20-cond{text-decoration:underline;text-underline-offset:3px}
 #paydock .pdk-c strong.cp20cs{line-height:1.16}
 @media(max-width:345px){#cpbar .cpgo{padding:0 1px}#cpbar .cpgo b{padding:7px 9px}#cpbar .cpx{margin-left:-6px}#cpbar p{letter-spacing:-.045em}#cpbar .cp27{margin-right:3px!important}}
+#xpcityreq{display:none!important}
 .pg.pjaf .cpaf{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:9px 0 0;padding:0 10px;box-sizing:border-box;border:0;border-radius:14px;background:#fee500;color:#191600;font:700 15px/1.3 "Gothic A1","Noto Sans KR",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .pg.pjaf .cpaf svg{flex:none;width:18px;height:18px}
 .pg.pjaf .cpaf b{font-weight:800}
@@ -8539,7 +8540,7 @@ function bar(){
  if(!b){b=document.createElement("div");b.id="cpbar";b.setAttribute("role","region");b.setAttribute("aria-label","20% 할인 쿠폰");a.parentNode.insertBefore(b,a);ev("cp_see")}
  var k=C.state+until();
  if(b.getAttribute("data-k")!==k){b.setAttribute("data-k",k);
-  b.innerHTML='<div class="cpin">'+(C.state==="ready"?'<p><span><em>20%</em> 쿠폰을 받았어요</span> <span>결제할 때 저절로 적용돼요</span></p>':'<p><span><i class="cp27" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1c.8 6 4.2 9.4 11 11-6.8 1.6-10.2 5-11 11-.8-6-4.2-9.4-11-11 6.8-1.6 10.2-5 11-11Z"/></svg>2027</i>로그인하면 <em>20% 할인</em></span> <span class="cpex">모든 주제, 신년운세는 <em>'+won(deal("newyear_990").n)+'원</em></span></p><button type="button" class="cpgo" aria-label="카카오톡 로그인하고 쿠폰 받기"><b>카톡 로그인</b></button>')+'<button type="button" class="cpx" aria-label="쿠폰 안내 닫기">×</button></div>'}
+  b.innerHTML='<div class="cpin">'+(C.state==="ready"?'<p><span><em>20%</em> 쿠폰을 받았어요</span> <span>결제할 때 자동으로 적용돼요</span></p>':'<p><span><i class="cp27" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1c.8 6 4.2 9.4 11 11-6.8 1.6-10.2 5-11 11-.8-6-4.2-9.4-11-11 6.8-1.6 10.2-5 11-11Z"/></svg>2027</i>로그인하면 <em>20% 할인</em></span> <span class="cpex">모든 주제에 바로 적용돼요</span></p><button type="button" class="cpgo" aria-label="카카오톡 로그인하고 쿠폰 받기"><b>카톡 로그인</b></button>')+'<button type="button" class="cpx" aria-label="쿠폰 안내 닫기">×</button></div>'}
  b.hidden=false}
 function cards(){
  var P=$("prcards"),b=$("cpbox");
@@ -8573,7 +8574,7 @@ function af(){[].forEach.call(document.querySelectorAll("#strip .mz-cta[data-mz]
 function sheet(){var e=$("pjdItem");if(!e||!C||C.state!=="ready")return;var m={"맛보기":"topic_990","고민 1개 리포트":"topic_9900","고민 3개 리포트":"topic_19800","2027 신년 결":"newyear_990"},n=e.textContent.split(" · ")[0],t=C.items&&C.items[m[n]];if(t&&t.amount>0&&t.url){var dd=deal(m[n]),x=n+" · "+(dd&&!dd.cond?dd.p+"% 할인가 "+won(t.amount)+"원":"쿠폰가 "+won(t.amount)+"원");if(e.textContent!==x)e.textContent=x}}
 var q=0;function draw(){if(q)return;q=requestAnimationFrame(function(){q=0;try{bar();cards();ny();dock();af();sheet()}catch(e){}})}
 function load(){return fetch(API+"/api/kakao/coupon",{credentials:"include",cache:"no-store",headers:{"Accept":"application/json"}}).then(function(r){return r.ok?r.json():null}).then(function(d){C=d&&d.state?d:null;if(C&&C.state==="ready")ev("cp_ready");draw();return C}).catch(function(){C=null;return null})}
-function got(){load().then(function(c){if(window.__pjSay&&c&&c.state==="ready")window.__pjSay('<span class="kfh-badge">로그인 완료</span><span class="kfh-main">20% 쿠폰을 받았어요</span><span class="kfh-sub">결제할 때 저절로 적용돼요.</span>')})}
+function got(){load().then(function(c){if(window.__pjSay&&c&&c.state==="ready")window.__pjSay('<span class="kfh-badge">로그인 완료</span><span class="kfh-main">20% 쿠폰을 받았어요</span><span class="kfh-sub">결제할 때 자동으로 적용돼요.</span>')})}
 document.addEventListener("click",function(e){var t=e.target&&e.target.closest?e.target:null;if(!t)return;
  if(t.closest(".chadd"))ev("ch_add");if(t.closest("#cpbar .cpx")){try{sessionStorage.setItem(X,"1")}catch(_){}ev("cp_x");bar();return}
  var g=t.closest("#cpbar .cpgo,#cpbox .cpgo,#cpny .cpgo");if(g&&window.__pjKfLogin){ev("cp_tap");window.__pjKfLogin(g.closest("#cpbox,#cpny")?"#cp":"#pick",got)}});
@@ -8585,4 +8586,44 @@ load().then(function(c){
  else if(window.__kfPick&&c&&c.state==="ready"&&window.__pjSay){var s=$("xtp");s=s&&s.closest(".gsec");window.__pjSay('<span class="kfh-badge">로그인 완료</span><span class="kfh-main">20% 쿠폰을 받았어요</span><span class="kfh-sub">주제를 고르고 풀이를 보면 할인된 값이 보여요.</span>');if(s)setTimeout(function(){s.scrollIntoView({behavior:"smooth",block:"start"})},60)}
 });
 })();</script>
+
+<style id="pjluxfx">/* ══════════════════════════════════════════════════════════════════════
+   v42 둘째 쪽(#pjaf) 버튼 — D안 · 로열 크림슨 빛 스윕 + 카톡 로그인 노랑
+   - 주력 9,900원(.mz-cta)        : 벨벳 크림슨 #B32542→#7E152C + 진주빛 상단 하이라이트
+                                     + 대각선 실크 화이트 빛 스윕(3.2s) + 크림슨 아우라 호흡(3.2s) · 순백 글자
+   - 보조 990원(.mz-cta.gh)        : 슬레이트-와인 반투명 글래스 + 실버로즈 아웃라인 · 애니메이션 0 · #F5EAEF
+   - 카카오 로그인(.cpaf)          : 정통 카카오 노랑 #FEE500 + #191919 글자 · 카카오 말풍선 SVG · 애니 0
+   범위: 이 pjluxfx 스타일 블록 하나만 추가. JS·DOM·이벤트·문구·가격 로직 무변경.
+   ══════════════════════════════════════════════════════════════════════ */
+#strip .pg.pjaf .mz-cta{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:9px 0 0;padding:9.8px 10px 8.2px;border-radius:14px;text-align:center;font:700 16px/1.3 "Gothic A1","Noto Sans KR",sans-serif;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:hidden;isolation:isolate;transition:transform .08s ease}
+#strip .pg.pjaf .mz-cta:active{transform:translateY(1px)}
+#strip .pg.pjaf .mz-cta:focus-visible{outline:2px solid #FFD9E2;outline-offset:2px}
+#strip .pg.pjaf .cpaf{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:9px 0 0;padding:0 10px;border-radius:14px;font:700 15px/1.3 "Gothic A1","Noto Sans KR",sans-serif;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:hidden;isolation:isolate;transition:transform .08s ease}
+#strip .pg.pjaf .cpaf svg{flex:none;width:18px;height:18px}
+#strip .pg.pjaf .cpaf>span{position:relative;top:1.8px}
+#strip .pg.pjaf .cpaf b{font-weight:800}
+#strip .pg.pjaf .cpaf:active{transform:translateY(1px)}
+#strip .pg.pjaf .cpaf:focus-visible{outline:2px solid #FEE500;outline-offset:2px}
+/* 330px 미만: #strip 이 zoom(폭/390)으로 축소돼 글자 힌팅이 ~1px 위로 붙는 현상 보정 */
+@media(max-width:329px){#strip .pg.pjaf .mz-cta{padding-top:10.5px;padding-bottom:7.5px}}
+/* ── 주력 CTA(9,900원) — D안 · 벨벳 버건디→크림슨 (#paydock 빨간 알약과 통일) ── */
+#strip .pg.pjaf .mz-cta{color:#FFFFFF;border:0;background:linear-gradient(180deg,rgba(255,235,240,.18) 0%,rgba(255,235,240,0) 36%),linear-gradient(180deg,#B32542 0%,#9A1C37 46%,#7E152C 100%);box-shadow:inset 0 1px 0 rgba(255,235,240,.45),inset 0 -1px 0 rgba(46,6,16,.55),0 10px 24px rgba(0,0,0,.44),0 0 0 1px rgba(255,170,190,.16),0 0 20px rgba(179,37,66,.34)}
+/* ── 보조 CTA(990원) — 딥 슬레이트-와인 반투명 글래스 + 실버로즈 보더 (정적) ── */
+#strip .pg.pjaf .mz-cta.gh{color:#F5EAEF;border:1px solid rgba(232,170,190,.38);background:linear-gradient(180deg,rgba(54,26,44,.58) 0%,rgba(18,14,30,.62) 100%);box-shadow:inset 0 1px 0 rgba(255,235,240,.10),0 6px 16px rgba(0,0,0,.32)}
+/* ── 카카오 로그인(.cpaf) — 정통 카카오 노랑 #FEE500 + #191919 글자 · 과한 글로우/그림자 없이 깔끔하게 · 애니 0 ── */
+#strip .pg.pjaf .cpaf{color:#191919;border:0;background:#FEE500;box-shadow:0 6px 16px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.32)}
+#strip .pg.pjaf .cpaf svg{color:#191919;opacity:1}
+#strip .pg.pjaf .cpaf b{color:#191919;font-weight:800}
+/* ── 대각선 실크 화이트 빛 스윕 (주력 9,900원만) ── */
+#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,240,245,.04) 12%,rgba(255,236,242,.14) 30%,rgba(255,255,255,.52) 50%,rgba(255,236,242,.14) 70%,rgba(255,240,245,.04) 88%,rgba(255,255,255,0) 100%);background-size:44% 100%;background-repeat:no-repeat;background-position:-130% 0;opacity:0}
+/* ── 은은한 펄 글로우(숨쉬기, 주력 9,900원만) ── */
+#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;background:radial-gradient(110% 130% at 24% 0%,rgba(255,236,242,.26) 0%,rgba(255,236,242,0) 62%);opacity:.5}
+@media (prefers-reduced-motion: no-preference){
+#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::before{animation:luxSweepD 3.2s cubic-bezier(.45,0,.25,1) infinite}
+#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree)::after{animation:luxGlowD 3.2s ease-in-out infinite}
+#strip .pg.pjaf .mz-cta:not(.gh):not(.kffree){animation:luxAuraD 3.2s ease-in-out infinite}
+}
+@keyframes luxSweepD{0%{background-position:-130% 0;opacity:0}7%{opacity:1}44%{background-position:230% 0;opacity:1}48%,100%{background-position:230% 0;opacity:0}}
+@keyframes luxGlowD{0%,100%{opacity:.35}50%{opacity:.95}}
+@keyframes luxAuraD{0%,100%{box-shadow:inset 0 1px 0 rgba(255,235,240,.45),inset 0 -1px 0 rgba(46,6,16,.55),0 10px 24px rgba(0,0,0,.44),0 0 0 1px rgba(255,170,190,.16),0 0 18px rgba(179,37,66,.30)}50%{box-shadow:inset 0 1px 0 rgba(255,240,244,.55),inset 0 -1px 0 rgba(46,6,16,.55),0 10px 24px rgba(0,0,0,.44),0 0 0 1px rgba(255,190,205,.26),0 0 34px rgba(214,64,98,.56)}}</style>
 </body></html>

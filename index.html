@@ -6199,30 +6199,36 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
 #paydock button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 #paydock .pdk-s{margin:8px 2px 0;font-size:12px;line-height:1.4;color:#e4d8cf;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #paydock .pdk-s:empty{display:none}
-#paydock.mini .pdk-r{display:none}#paydock.mini{padding-top:6px}
+#paydock .pdk-h{margin:0 4px 1px;font-size:16px;line-height:1.35;font-weight:700;color:#fff;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#paydock .pdk-s{margin:0 2px 10px;font-size:13px;color:#f4cd88;letter-spacing:-.02em}
+#paydock.mini .pdk-h,#paydock.mini .pdk-s,#paydock.mini .pdk-r{display:none}#paydock.mini{padding-top:6px}
 #paydock.need .pdk-c{border-color:#f4cd88;animation:pdkN .5s ease 2}
 @keyframes pdkN{50%{background:#33406c;box-shadow:0 0 0 3px #f4cd8855}}
 @media(prefers-reduced-motion:reduce){#paydock,#paydock.on{transition:none}#paydock.need .pdk-c{animation:none}}
 </style>
-<div id="paydock" role="region" aria-label="풀이 고르고 결제하기"><div class="pdk-r"></div><p class="pdk-s" role="status" aria-live="polite"></p><button type="button" class="pdk-go">풀이를 먼저 골라 주세요</button></div>
+<div id="paydock" role="region" aria-label="풀이 고르고 결제하기"><p class="pdk-h"></p><p class="pdk-s" role="status" aria-live="polite"></p><div class="pdk-r"></div><button type="button" class="pdk-go">990원으로 핵심 한 장 보기</button></div>
 <script>
+/* 결제 줄 글: 990원은 고민의 답이 없어요(카드 목록 그대로). 쪽수는 가격 카드에서 읽어요 */
+window.pjDk={pg:function(i){var c=document.querySelector('#prcards .pc[data-i="'+i+'"] .pgs'),m=/약 ([\d~]+쪽)/.exec((c||{}).textContent||"");return m?m[1]:""},
+ nm:function(i){return i===0?"핵심 한 장":this.pg(i)?this.pg(i)+" 책":["","고민 1개","고민 3개"][i]},
+ q:function(){var h=[].filter.call(document.querySelectorAll("#strip .pg.pjaf h2,#strip .pg.pjaf h3"),function(e){return /「.+」/.test(e.textContent)})[0];return h?(/「.+」/.exec(h.textContent)||[""])[0]:""},
+ t:function(){var x=((document.querySelector("#prcards .pc")||{}).textContent||"");return /연애/.test(x)?"내 연애 사주":/자리/.test(x)?"내 일 사주":/돈/.test(x)?"내 재물 사주":/사람들/.test(x)?"내 사람 사주":"우리 아이 이야기"},
+ s:function(n){return n===0?(this.q()?"핵심만 먼저 봐요. 고민 답은 9,900원부터예요":"타고난 나와 사주 한 판을 먼저 봐요"):[,"고민 답 1개","고민 답 3개"][n]+", 열두 달 흐름"+(this.pg(n)?", PDF "+this.pg(n):"")},
+ go:function(n,p){return p+"으로 "+["핵심 한 장 보기","고민 답 받기","고민 답 3개 받기"][n]}};
 (function(){
- var D=document.getElementById("paydock"),R=D.querySelector(".pdk-r"),G=D.querySelector(".pdk-go"),S=D.querySelector(".pdk-s"),need=0,key="",tick=0;
+ var D=document.getElementById("paydock"),R=D.querySelector(".pdk-r"),G=D.querySelector(".pdk-go"),S=D.querySelector(".pdk-s"),H=D.querySelector(".pdk-h"),need=0,key="",tick=0;
  function vis(e){return e&&e.offsetParent}
  function cards(){return [].slice.call(document.querySelectorAll("#prcards .pc"))}
  function build(){
   var c=cards(),k=c.map(function(x){return x.textContent}).join("|");if(k===key)return;key=k;R.textContent="";
   c.forEach(function(x,i){
-   var b=document.createElement("button"),s=document.createElement("strong"),n=document.createElement("span"),nm=["맛보기","고민 1개","고민 3개"][i];
+   var b=document.createElement("button"),s=document.createElement("strong"),n=document.createElement("span"),nm=window.pjDk.nm(i);
    b.type="button";b.className="pdk-c";s.textContent=x.querySelector("strong").textContent.trim();n.textContent=nm;b.append(s,n);
-   if(x.querySelector(".prec")){var t=document.createElement("i");t.textContent="추천";b.append(t)}
    b.onclick=function(){cards()[i].click();sync()};R.append(b)});
  }
  function sel(){return cards().findIndex(function(x){return x.getAttribute("aria-pressed")==="true"})}
- function sync(){var n=sel();[].forEach.call(R.children,function(b,i){b.setAttribute("aria-pressed",i===n)});
-  if(n>=0){need=0;D.classList.remove("need")}
-  G.textContent=n>=0?cards()[n].querySelector("strong").textContent.trim()+" 결제하러 가기":need?"가격을 먼저 골라 주세요":"풀이를 먼저 골라 주세요";
-  S.textContent=n<0?"":n===0?cards()[0].querySelector("b").textContent.trim():["","고민 1개 답","고민 3개 답"][n]+((/약 [\d~]+쪽/.exec((cards()[n].querySelector(".pgs")||{}).textContent||"")||[""])[0]).replace(/^(.)/," · PDF $1")}
+ function sync(){var n=sel(),K=window.pjDk,w;if(n<0)n=0;[].forEach.call(R.children,function(b,i){b.setAttribute("aria-pressed",i===n)});
+  var c=cards()[n];if(!c)return;w=K.go(n,(window.__pjDkP&&window.__pjDkP(n))||c.querySelector("strong").textContent.trim());if(G.textContent!==w)G.textContent=w;
+  w=K.q()||K.t();if(H.textContent!==w)H.textContent=w;w=K.s(n);if(S.textContent!==w)S.textContent=w}
  function upd(){tick=0;
   var p=[].filter.call(document.querySelectorAll('#strip .pg[data-n="9"]'),vis)[0],pr=document.getElementById("prcards"),h=innerHeight,on=false;
   if(p&&vis(pr)){build();sync();on=p.getBoundingClientRect().top<h*.55&&pr.getBoundingClientRect().top>h-60;
@@ -6231,9 +6237,7 @@ f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.k
    if(mini)on=true;D.classList.toggle("mini",mini)}
   D.classList.toggle("on",on)}
  function ask(){if(!tick)tick=requestAnimationFrame(upd)}
- G.onclick=function(){var n=sel();
-  if(n>=0){var b=document.getElementById("buy");if(b&&!b.disabled){b.click();return}}
-  D.classList.remove("need");void D.offsetWidth;need=1;D.classList.add("need");sync()};
+ G.onclick=function(){var n=sel(),b;if(n<0&&cards()[0])cards()[0].click();b=document.getElementById("buy");if(b&&!b.disabled)b.click()};
  addEventListener("scroll",ask,{passive:true});addEventListener("resize",ask);
  document.addEventListener("click",function(){setTimeout(ask,60)});
 })();
@@ -8610,12 +8614,13 @@ function ny(){var B=$("nyBuy"),L=$("cpny");
  if(!B)return;var u=B.getAttribute("data-url"),t=item(u),d=deal(u),p=B.parentNode&&B.parentNode.querySelector(".cp20ny"),anchor=(C&&C.state==="none"&&L)||B;
  if(d&&d.cond){if(!p){p=document.createElement("p");p.setAttribute("role","note");B.parentNode.insertBefore(p,anchor)}p.className="cp20ny cp20cond";if(p.nextElementSibling!==anchor)B.parentNode.insertBefore(p,anchor);var h=cmpHtml(d);if(p.innerHTML!==h)p.innerHTML=h;if(p.hidden)p.hidden=false;return}
  if(!t){if(p)p.hidden=true;return}var x=(d?d.p+"% 할인가 ":"쿠폰가 ")+won(t.amount)+"원으로 펼쳐 보기";if(B.textContent!==x)B.textContent=x;if(!p){p=document.createElement("p");p.setAttribute("role","note");B.parentNode.insertBefore(p,B)}p.className="cp20ny";if(p.nextElementSibling!==B)B.parentNode.insertBefore(p,B);var h2=cmpHtml(d);if(p.innerHTML!==h2)p.innerHTML=h2;if(p.hidden)p.hidden=false;var k=$("nyDockGo"),y=won(t.amount)+"원 내용 보기";if(k&&/내용 보기$/.test(k.textContent)&&k.textContent!==y)k.textContent=y}
-function dock(){var P=$("prcards"),pd=$("paydock");if(!P||!pd)return;if(pd.classList.contains("on"))ev("r_dock");var D=pd.querySelector(".pdk-go"),s=P.querySelector('.pc[aria-pressed="true"]'),ready=C&&C.state==="ready";
+window.__pjDkP=function(i){if(!C||C.state!=="ready")return"";var d=deal(["https://www.latpeed.com/products/nmmWR","https://www.latpeed.com/products/gm68X","https://www.latpeed.com/products/3yJN5"][i]);return d?won(d.n)+"원":""};
+function dock(){var P=$("prcards"),pd=$("paydock");if(!P||!pd)return;if(pd.classList.contains("on"))ev("r_dock");var D=pd.querySelector(".pdk-go"),s=P.querySelector('.pc[aria-pressed="true"]')||P.querySelector('.pc[data-i="0"]'),ready=C&&C.state==="ready";
  var U=["https://www.latpeed.com/products/nmmWR","https://www.latpeed.com/products/gm68X","https://www.latpeed.com/products/3yJN5"];
- [].forEach.call(pd.querySelectorAll(".pdk-c"),function(b,i){var d=ready?deal(U[i]):null,nm=["맛보기","고민 1개","고민 3개"][i],rec=b.querySelector("i")?"<i>추천</i>":"";
+ [].forEach.call(pd.querySelectorAll(".pdk-c"),function(b,i){var d=ready?deal(U[i]):null,nm=window.pjDk.nm(i),rec="";
   var h=d?'<strong class="cp20cs"><s class="cp20-old">'+won(d.o)+'원</s>'+won(d.n)+'원</strong><span>'+nm+'</span>'+rec:'<strong>'+won(OLD[pid(U[i])])+'원</strong><span>'+nm+'</span>'+rec;if(b.getAttribute("data-cp")!==h){b.setAttribute("data-cp",h);b.innerHTML=h}});
  var dk=pd.querySelector(".cp20dk"),d=s?deal(U[+s.getAttribute("data-i")]):null;
- if(D&&d){if(!dk){dk=document.createElement("p");dk.setAttribute("role","note");pd.insertBefore(dk,D)}dk.className="cp20dk"+(d.cond?" cp20cond":"");dk.setAttribute("role",d.cond?"button":"note");if(d.cond)dk.tabIndex=0;else dk.removeAttribute("tabindex");dk.onclick=d.cond?function(){var g=document.querySelector("#cpbox .cpgo");if(g)g.click()}:null;dk.onkeydown=d.cond?function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();dk.onclick()}}:null;var h2=cmpHtml(d);if(dk.innerHTML!==h2)dk.innerHTML=h2;if(dk.hidden)dk.hidden=false;if(!d.cond){var x=d.p+"% 할인가 "+won(d.n)+"원 결제하러 가기";if(/결제하러 가기$/.test(D.textContent)&&D.textContent!==x)D.textContent=x}}else if(D&&!s&&C&&C.state==="none"){if(!dk){dk=document.createElement("p");pd.insertBefore(dk,D)}dk.className="cp20dk cp20cond";dk.setAttribute("role","button");dk.tabIndex=0;var h3='<span class="cp20-cond">카카오 로그인하면 20% 할인</span>';if(dk.innerHTML!==h3)dk.innerHTML=h3;dk.onclick=login;dk.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();login()}};if(dk.hidden)dk.hidden=false}else if(dk)dk.hidden=true}
+ if(D&&d){if(!dk){dk=document.createElement("p");dk.setAttribute("role","note");pd.insertBefore(dk,D)}dk.className="cp20dk"+(d.cond?" cp20cond":"");dk.setAttribute("role",d.cond?"button":"note");if(d.cond)dk.tabIndex=0;else dk.removeAttribute("tabindex");dk.onclick=d.cond?function(){var g=document.querySelector("#cpbox .cpgo");if(g)g.click()}:null;dk.onkeydown=d.cond?function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();dk.onclick()}}:null;var h2=cmpHtml(d);if(dk.innerHTML!==h2)dk.innerHTML=h2;if(dk.hidden)dk.hidden=false;if(!d.cond){var x=window.pjDk.go(+s.getAttribute("data-i"),won(d.n)+"원");if(D.textContent!==x)D.textContent=x}}else if(D&&!s&&C&&C.state==="none"){if(!dk){dk=document.createElement("p");pd.insertBefore(dk,D)}dk.className="cp20dk cp20cond";dk.setAttribute("role","button");dk.tabIndex=0;var h3='<span class="cp20-cond">카카오 로그인하면 20% 할인</span>';if(dk.innerHTML!==h3)dk.innerHTML=h3;dk.onclick=login;dk.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();login()}};if(dk.hidden)dk.hidden=false}else if(dk)dk.hidden=true}
 var P2=null,IO=null;try{IO=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)ev("r_p2")})},{threshold:.6})}catch(e){}
 function login(){var g=document.querySelector("#cpbox .cpgo");if(g)g.click()}
 /* 앞쪽 「따로 쓴 답」 버튼에도 할인을 보여 준다: ready=할인가, 로그인 전=버튼 아래 로그인 한 줄 */

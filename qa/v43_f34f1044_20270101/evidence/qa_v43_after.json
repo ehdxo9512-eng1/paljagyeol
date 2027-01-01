@@ -1,0 +1,2614 @@
+{
+ "mode": "after",
+ "started_at": "2027-01-01 13:20:52 KST",
+ "candidate_md5": "f34f104402de1f46e3a62a57975ef473",
+ "candidate_size": 1224835,
+ "checks": {
+  "390.love.서빙_md5_f34f1044": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   }
+  },
+  "390.love.라벨_태어난도시_선택": {
+   "pass": true,
+   "detail": "태어난 도시 선택"
+  },
+  "390.love.선택_알약_4곳(시각·이름·도시·인연)": {
+   "pass": true,
+   "detail": [
+    "선택",
+    "선택",
+    "선택",
+    "선택"
+   ]
+  },
+  "390.love.2월30일_일칸_비움": {
+   "pass": true,
+   "detail": {
+    "xd": ""
+   }
+  },
+  "390.love.2월30일_안내문": {
+   "pass": true,
+   "detail": {
+    "text": "2월은 28일까지 있어요. 일을 다시 적어 주세요",
+    "hidden": false,
+    "f": "xd",
+    "vis": true,
+    "role": "status"
+   }
+  },
+  "390.love.2월30일_aria-invalid": {
+   "pass": true,
+   "detail": "true"
+  },
+  "390.love.2월28일_다시적기_통과": {
+   "pass": true,
+   "detail": {
+    "xd": "28",
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    }
+   }
+  },
+  "390.love.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "390.love.견본_19,800_문구": {
+   "pass": true,
+   "detail": {
+    "has198": true
+   }
+  },
+  "390.love.견본_19,800_3쪽_존재": {
+   "pass": true,
+   "detail": [
+    "bkp_love_36",
+    "bkp_love_40",
+    "bkp_love_43"
+   ]
+  },
+  "390.love.견본_19,800_3쪽_src·lazy": {
+   "pass": true,
+   "detail": [
+    [
+     "img/bkp_love_36_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_love_40_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_love_43_360.webp",
+     "lazy"
+    ]
+   ]
+  },
+  "390.love.견본_19,800_3쪽_라이트박스역할": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_love_36",
+     "내가 가진 매력의 별 크게 보기",
+     "내가 가진 매력의 별"
+    ],
+    [
+     "bkp_love_40",
+     "그때 조심할 장면 크게 보기",
+     "그때 조심할 장면"
+    ],
+    [
+     "bkp_love_43",
+     "두 번째 고민의 답 크게 보기",
+     "두 번째 고민의 답"
+    ]
+   ]
+  },
+  "390.love.견본_19,800_실제책문구": {
+   "pass": true,
+   "detail": [
+    "가상 인물로 만든 실제 책이에요"
+   ]
+  },
+  "390.love.가로넘침_0(문서)": {
+   "pass": true,
+   "detail": {
+    "docOverflow": 0,
+    "iw": 390
+   }
+  },
+  "390.love.가로넘침_0(견본영역)": {
+   "pass": true,
+   "detail": []
+  },
+  "390.love.견본_19,800_3쪽_스크롤후_로드": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_love_36",
+     360,
+     640
+    ],
+    [
+     "bkp_love_40",
+     360,
+     640
+    ],
+    [
+     "bkp_love_43",
+     360,
+     640
+    ]
+   ]
+  },
+  "390.love.견본_확대_열림_1000이미지": {
+   "pass": true,
+   "detail": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_love_36_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   }
+  },
+  "390.love.견본_확대_가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflowX": 0,
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "ovY": "auto",
+    "scrollable": false
+   }
+  },
+  "390.love.견본_확대_닫기": {
+   "pass": true,
+   "detail": null
+  },
+  "390.love.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.love.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.love.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.wealth.서빙_md5_f34f1044": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   }
+  },
+  "320.wealth.라벨_태어난도시_선택": {
+   "pass": true,
+   "detail": "태어난 도시 선택"
+  },
+  "320.wealth.선택_알약_4곳(시각·이름·도시·인연)": {
+   "pass": true,
+   "detail": [
+    "선택",
+    "선택",
+    "선택",
+    "선택"
+   ]
+  },
+  "320.wealth.2월30일_일칸_비움": {
+   "pass": true,
+   "detail": {
+    "xd": ""
+   }
+  },
+  "320.wealth.2월30일_안내문": {
+   "pass": true,
+   "detail": {
+    "text": "2월은 28일까지 있어요. 일을 다시 적어 주세요",
+    "hidden": false,
+    "f": "xd",
+    "vis": true,
+    "role": "status"
+   }
+  },
+  "320.wealth.2월30일_aria-invalid": {
+   "pass": true,
+   "detail": "true"
+  },
+  "320.wealth.2월28일_다시적기_통과": {
+   "pass": true,
+   "detail": {
+    "xd": "28",
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    }
+   }
+  },
+  "320.wealth.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "320.wealth.견본_19,800_문구": {
+   "pass": true,
+   "detail": {
+    "has198": true
+   }
+  },
+  "320.wealth.견본_19,800_3쪽_존재": {
+   "pass": true,
+   "detail": [
+    "bkp_wealth_20",
+    "bkp_wealth_41",
+    "bkp_wealth_45"
+   ]
+  },
+  "320.wealth.견본_19,800_3쪽_src·lazy": {
+   "pass": true,
+   "detail": [
+    [
+     "img/bkp_wealth_20_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_wealth_41_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_wealth_45_360.webp",
+     "lazy"
+    ]
+   ]
+  },
+  "320.wealth.견본_19,800_3쪽_라이트박스역할": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_wealth_20",
+     "돈을 넣어 두는 창고 크게 보기",
+     "돈을 넣어 두는 창고"
+    ],
+    [
+     "bkp_wealth_41",
+     "2027년의 돈 크게 보기",
+     "2027년의 돈"
+    ],
+    [
+     "bkp_wealth_45",
+     "첫 번째 고민의 답 크게 보기",
+     "첫 번째 고민의 답"
+    ]
+   ]
+  },
+  "320.wealth.견본_19,800_실제책문구": {
+   "pass": true,
+   "detail": [
+    "가상 인물로 만든 실제 책이에요"
+   ]
+  },
+  "320.wealth.가로넘침_0(문서)": {
+   "pass": true,
+   "detail": {
+    "docOverflow": 0,
+    "iw": 320
+   }
+  },
+  "320.wealth.가로넘침_0(견본영역)": {
+   "pass": true,
+   "detail": []
+  },
+  "320.wealth.견본_19,800_3쪽_스크롤후_로드": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_wealth_20",
+     360,
+     640
+    ],
+    [
+     "bkp_wealth_41",
+     360,
+     640
+    ],
+    [
+     "bkp_wealth_45",
+     360,
+     640
+    ]
+   ]
+  },
+  "320.wealth.견본_확대_열림_1000이미지": {
+   "pass": true,
+   "detail": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_wealth_20_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 9.6,
+     "r": 310.4,
+     "t": 88.8,
+     "b": 623.6,
+     "w": 300.8,
+     "h": 534.8
+    },
+    "overflowX": 0,
+    "overflowBottom": 56,
+    "ovY": "auto",
+    "scrollable": true,
+    "sh": 652,
+    "ch": 568
+   }
+  },
+  "320.wealth.견본_확대_가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflowX": 0,
+    "rect": {
+     "l": 9.6,
+     "r": 310.4,
+     "t": 88.8,
+     "b": 623.6,
+     "w": 300.8,
+     "h": 534.8
+    },
+    "ovY": "auto",
+    "scrollable": true
+   }
+  },
+  "320.wealth.견본_확대_닫기": {
+   "pass": true,
+   "detail": null
+  },
+  "320.wealth.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.wealth.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.wealth.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.work.서빙_md5_f34f1044": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   }
+  },
+  "390.work.라벨_태어난도시_선택": {
+   "pass": true,
+   "detail": "태어난 도시 선택"
+  },
+  "390.work.선택_알약_4곳(시각·이름·도시·인연)": {
+   "pass": true,
+   "detail": [
+    "선택",
+    "선택",
+    "선택",
+    "선택"
+   ]
+  },
+  "390.work.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "390.work.견본_19,800_문구": {
+   "pass": true,
+   "detail": {
+    "has198": true
+   }
+  },
+  "390.work.견본_19,800_3쪽_존재": {
+   "pass": true,
+   "detail": [
+    "bkp_work_14",
+    "bkp_work_17",
+    "bkp_work_43"
+   ]
+  },
+  "390.work.견본_19,800_3쪽_src·lazy": {
+   "pass": true,
+   "detail": [
+    [
+     "img/bkp_work_14_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_work_17_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_work_43_360.webp",
+     "lazy"
+    ]
+   ]
+  },
+  "390.work.견본_19,800_3쪽_라이트박스역할": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_work_14",
+     "처음 만나는 자리의 나 크게 보기",
+     "처음 만나는 자리의 나"
+    ],
+    [
+     "bkp_work_17",
+     "조직과 윗사람 크게 보기",
+     "조직과 윗사람"
+    ],
+    [
+     "bkp_work_43",
+     "두 번째 고민의 답 크게 보기",
+     "두 번째 고민의 답"
+    ]
+   ]
+  },
+  "390.work.견본_19,800_실제책문구": {
+   "pass": true,
+   "detail": [
+    "가상 인물로 만든 실제 책이에요"
+   ]
+  },
+  "390.work.가로넘침_0(문서)": {
+   "pass": true,
+   "detail": {
+    "docOverflow": 0,
+    "iw": 390
+   }
+  },
+  "390.work.가로넘침_0(견본영역)": {
+   "pass": true,
+   "detail": []
+  },
+  "390.work.견본_19,800_3쪽_스크롤후_로드": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_work_14",
+     360,
+     640
+    ],
+    [
+     "bkp_work_17",
+     360,
+     640
+    ],
+    [
+     "bkp_work_43",
+     360,
+     640
+    ]
+   ]
+  },
+  "390.work.견본_확대_열림_1000이미지": {
+   "pass": true,
+   "detail": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_work_14_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   }
+  },
+  "390.work.견본_확대_가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflowX": 0,
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "ovY": "auto",
+    "scrollable": false
+   }
+  },
+  "390.work.견본_확대_닫기": {
+   "pass": true,
+   "detail": null
+  },
+  "390.work.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.work.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.work.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.relation.서빙_md5_f34f1044": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   }
+  },
+  "390.relation.라벨_태어난도시_선택": {
+   "pass": true,
+   "detail": "태어난 도시 선택"
+  },
+  "390.relation.선택_알약_4곳(시각·이름·도시·인연)": {
+   "pass": true,
+   "detail": [
+    "선택",
+    "선택",
+    "선택",
+    "선택"
+   ]
+  },
+  "390.relation.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "390.relation.견본_19,800_문구": {
+   "pass": true,
+   "detail": {
+    "has198": true
+   }
+  },
+  "390.relation.견본_19,800_3쪽_존재": {
+   "pass": true,
+   "detail": [
+    "bkp_relation_17",
+    "bkp_relation_37",
+    "bkp_relation_40"
+   ]
+  },
+  "390.relation.견본_19,800_3쪽_src·lazy": {
+   "pass": true,
+   "detail": [
+    [
+     "img/bkp_relation_17_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_relation_37_360.webp",
+     "lazy"
+    ],
+    [
+     "img/bkp_relation_40_360.webp",
+     "lazy"
+    ]
+   ]
+  },
+  "390.relation.견본_19,800_3쪽_라이트박스역할": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_relation_17",
+     "가족과 나 크게 보기",
+     "가족과 나"
+    ],
+    [
+     "bkp_relation_37",
+     "부딪히기 쉬운 때 크게 보기",
+     "부딪히기 쉬운 때"
+    ],
+    [
+     "bkp_relation_40",
+     "두 번째 고민의 답 크게 보기",
+     "두 번째 고민의 답"
+    ]
+   ]
+  },
+  "390.relation.견본_19,800_실제책문구": {
+   "pass": true,
+   "detail": [
+    "가상 인물로 만든 실제 책이에요"
+   ]
+  },
+  "390.relation.가로넘침_0(문서)": {
+   "pass": true,
+   "detail": {
+    "docOverflow": 0,
+    "iw": 390
+   }
+  },
+  "390.relation.가로넘침_0(견본영역)": {
+   "pass": true,
+   "detail": []
+  },
+  "390.relation.견본_19,800_3쪽_스크롤후_로드": {
+   "pass": true,
+   "detail": [
+    [
+     "bkp_relation_17",
+     360,
+     640
+    ],
+    [
+     "bkp_relation_37",
+     360,
+     640
+    ],
+    [
+     "bkp_relation_40",
+     360,
+     640
+    ]
+   ]
+  },
+  "390.relation.견본_확대_열림_1000이미지": {
+   "pass": true,
+   "detail": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_relation_17_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   }
+  },
+  "390.relation.견본_확대_가로넘침0": {
+   "pass": true,
+   "detail": {
+    "overflowX": 0,
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "ovY": "auto",
+    "scrollable": false
+   }
+  },
+  "390.relation.견본_확대_닫기": {
+   "pass": true,
+   "detail": null
+  },
+  "390.relation.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.relation.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.relation.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.전24장_브라우저_디코드": {
+   "pass": true,
+   "detail": {
+    "n": 24,
+    "bad": []
+   }
+  },
+  "390.네주제_19,800_3쪽씩": {
+   "pass": true,
+   "detail": {
+    "love": [
+     "bkp_love_36",
+     "bkp_love_40",
+     "bkp_love_43"
+    ],
+    "wealth": [
+     "bkp_wealth_20",
+     "bkp_wealth_41",
+     "bkp_wealth_45"
+    ],
+    "work": [
+     "bkp_work_14",
+     "bkp_work_17",
+     "bkp_work_43"
+    ],
+    "relation": [
+     "bkp_relation_17",
+     "bkp_relation_37",
+     "bkp_relation_40"
+    ]
+   }
+  },
+  "390.임신_preg_견본없음": {
+   "pass": true,
+   "detail": {
+    "len": 0,
+    "bkp": [],
+    "has198": false,
+    "has99": false
+   }
+  },
+  "390.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.전24장_브라우저_디코드": {
+   "pass": true,
+   "detail": {
+    "n": 24,
+    "bad": []
+   }
+  },
+  "320.네주제_19,800_3쪽씩": {
+   "pass": true,
+   "detail": {
+    "love": [
+     "bkp_love_36",
+     "bkp_love_40",
+     "bkp_love_43"
+    ],
+    "wealth": [
+     "bkp_wealth_20",
+     "bkp_wealth_41",
+     "bkp_wealth_45"
+    ],
+    "work": [
+     "bkp_work_14",
+     "bkp_work_17",
+     "bkp_work_43"
+    ],
+    "relation": [
+     "bkp_relation_17",
+     "bkp_relation_37",
+     "bkp_relation_40"
+    ]
+   }
+  },
+  "320.임신_preg_견본없음": {
+   "pass": true,
+   "detail": {
+    "len": 0,
+    "bkp": [],
+    "has198": false,
+    "has99": false
+   }
+  },
+  "320.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "shots": [
+  "v43_date_error_390.png",
+  "v43_date_fixed_390.png",
+  "v43_samples_love_390.png",
+  "v43_lightbox_love_390.png",
+  "v43_date_error_320.png",
+  "v43_date_fixed_320.png",
+  "v43_samples_wealth_320.png",
+  "v43_lightbox_wealth_320.png",
+  "v43_samples_work_390.png",
+  "v43_lightbox_work_390.png",
+  "v43_samples_relation_390.png",
+  "v43_lightbox_relation_390.png"
+ ],
+ "console": [],
+ "pageerrors": [],
+ "posts": [],
+ "detail": {
+  "390_love": {
+   "topic": "love",
+   "width": 390,
+   "height": 844,
+   "served": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "date_30": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요. 일을 다시 적어 주세요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "date_28": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 8,
+    "nBase": 5,
+    "bkp": [
+     {
+      "bk": "bkp_love_36",
+      "label": "내가 가진 매력의 별",
+      "aria": "내가 가진 매력의 별 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_36_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 14152,
+       "b": 14332,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_love_40",
+      "label": "그때 조심할 장면",
+      "aria": "그때 조심할 장면 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_40_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 14152,
+       "b": 14332,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_love_43",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_43_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 14152,
+       "b": 14332,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 5,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 8,
+    "nBase": 5,
+    "bkp": [
+     {
+      "bk": "bkp_love_36",
+      "label": "내가 가진 매력의 별",
+      "aria": "내가 가진 매력의 별 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_36_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 32,
+       "b": 212,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_love_40",
+      "label": "그때 조심할 장면",
+      "aria": "그때 조심할 장면 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_40_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 32,
+       "b": 212,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_love_43",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_love_43_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 32,
+       "b": 212,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 5,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "lightbox": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_love_36_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   },
+   "console_all": []
+  },
+  "320_wealth": {
+   "topic": "wealth",
+   "width": 320,
+   "height": 568,
+   "served": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "date_30": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요. 일을 다시 적어 주세요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "date_28": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_wealth_20",
+      "label": "돈을 넣어 두는 창고",
+      "aria": "돈을 넣어 두는 창고 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_20_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 109.7,
+       "t": 11871.3,
+       "b": 12012.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     },
+     {
+      "bk": "bkp_wealth_41",
+      "label": "2027년의 돈",
+      "aria": "2027년의 돈 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_41_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 117.7,
+       "r": 202.3,
+       "t": 11871.3,
+       "b": 12012.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     },
+     {
+      "bk": "bkp_wealth_45",
+      "label": "첫 번째 고민의 답",
+      "aria": "첫 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_45_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 210.3,
+       "r": 295,
+       "t": 11871.3,
+       "b": 12012.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 320,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_wealth_20",
+      "label": "돈을 넣어 두는 창고",
+      "aria": "돈을 넣어 두는 창고 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_20_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 109.7,
+       "t": 32.3,
+       "b": 173.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     },
+     {
+      "bk": "bkp_wealth_41",
+      "label": "2027년의 돈",
+      "aria": "2027년의 돈 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_41_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 117.7,
+       "r": 202.3,
+       "t": 32.3,
+       "b": 173.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     },
+     {
+      "bk": "bkp_wealth_45",
+      "label": "첫 번째 고민의 답",
+      "aria": "첫 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_wealth_45_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 210.3,
+       "r": 295,
+       "t": 32.3,
+       "b": 173.4,
+       "w": 84.7,
+       "h": 141.1
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 320,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "lightbox": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_wealth_20_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 9.6,
+     "r": 310.4,
+     "t": 88.8,
+     "b": 623.6,
+     "w": 300.8,
+     "h": 534.8
+    },
+    "overflowX": 0,
+    "overflowBottom": 56,
+    "ovY": "auto",
+    "scrollable": true,
+    "sh": 652,
+    "ch": 568
+   },
+   "console_all": []
+  },
+  "390_work": {
+   "topic": "work",
+   "width": 390,
+   "height": 844,
+   "served": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_work_14",
+      "label": "처음 만나는 자리의 나",
+      "aria": "처음 만나는 자리의 나 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_14_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 14119.6,
+       "b": 14299.6,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_work_17",
+      "label": "조직과 윗사람",
+      "aria": "조직과 윗사람 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_17_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 14119.6,
+       "b": 14299.6,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_work_43",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_43_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 14119.6,
+       "b": 14299.6,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_work_14",
+      "label": "처음 만나는 자리의 나",
+      "aria": "처음 만나는 자리의 나 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_14_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 31.6,
+       "b": 211.6,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_work_17",
+      "label": "조직과 윗사람",
+      "aria": "조직과 윗사람 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_17_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 31.6,
+       "b": 211.6,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_work_43",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_work_43_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 31.6,
+       "b": 211.6,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "lightbox": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_work_14_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   },
+   "console_all": []
+  },
+  "390_relation": {
+   "topic": "relation",
+   "width": 390,
+   "height": 844,
+   "served": {
+    "status": 200,
+    "md5": "f34f104402de1f46e3a62a57975ef473",
+    "size": 1224835
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시 선택",
+    "xpcityOpt": "선택",
+    "xpcityOptVis": true,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "28",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": "",
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_relation_17",
+      "label": "가족과 나",
+      "aria": "가족과 나 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_17_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 14058.9,
+       "b": 14238.9,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_relation_37",
+      "label": "부딪히기 쉬운 때",
+      "aria": "부딪히기 쉬운 때 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_37_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 14058.9,
+       "b": 14238.9,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_relation_40",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_40_360.webp",
+      "nw": 0,
+      "nh": 0,
+      "complete": false,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 14058.9,
+       "b": 14238.9,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 9,
+    "nBase": 6,
+    "bkp": [
+     {
+      "bk": "bkp_relation_17",
+      "label": "가족과 나",
+      "aria": "가족과 나 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_17_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 25,
+       "r": 133,
+       "t": 31.9,
+       "b": 211.9,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_relation_37",
+      "label": "부딪히기 쉬운 때",
+      "aria": "부딪히기 쉬운 때 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_37_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 141,
+       "r": 249,
+       "t": 31.9,
+       "b": 211.9,
+       "w": 108,
+       "h": 180
+      }
+     },
+     {
+      "bk": "bkp_relation_40",
+      "label": "두 번째 고민의 답",
+      "aria": "두 번째 고민의 답 크게 보기",
+      "role": "button",
+      "tabindex": "0",
+      "src": "img/bkp_relation_40_360.webp",
+      "nw": 360,
+      "nh": 640,
+      "complete": true,
+      "lazy": "lazy",
+      "rect": {
+       "l": 257,
+       "r": 365,
+       "t": 31.9,
+       "b": 211.9,
+       "w": 108,
+       "h": 180
+      }
+     }
+    ],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 6,
+      "bkp": 0
+     },
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 3,
+      "bkp": 3
+     }
+    ],
+    "has198": true,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "lightbox": {
+    "open": true,
+    "cls": "samp-lb pjbk-lb",
+    "role": "dialog",
+    "aria": "책 견본 크게 보기",
+    "src": "img/bkp_relation_17_1000.webp",
+    "nw": 1000,
+    "nh": 1778,
+    "label": "가상 인물의 책이에요",
+    "btn": "닫기 ✕",
+    "rect": {
+     "l": 11.7,
+     "r": 378.3,
+     "t": 88.8,
+     "b": 740.6,
+     "w": 366.6,
+     "h": 651.8
+    },
+    "overflowX": 0,
+    "overflowBottom": -103,
+    "ovY": "auto",
+    "scrollable": false,
+    "sh": 844,
+    "ch": 844
+   },
+   "console_all": []
+  },
+  "global_390": {
+   "imgs": [
+    {
+     "u": "img/bkp_love_36_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_40_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_43_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_20_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_41_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_45_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_14_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_17_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_43_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_17_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_37_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_40_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_36_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_40_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_43_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_20_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_41_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_45_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_14_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_17_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_43_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_17_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_37_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_40_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    }
+   ],
+   "rows": {
+    "love": {
+     "len": 2202,
+     "bkp": [
+      "bkp_love_36",
+      "bkp_love_40",
+      "bkp_love_43"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "wealth": {
+     "len": 2469,
+     "bkp": [
+      "bkp_wealth_20",
+      "bkp_wealth_41",
+      "bkp_wealth_45"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "work": {
+     "len": 2417,
+     "bkp": [
+      "bkp_work_14",
+      "bkp_work_17",
+      "bkp_work_43"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "relation": {
+     "len": 2466,
+     "bkp": [
+      "bkp_relation_17",
+      "bkp_relation_37",
+      "bkp_relation_40"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "preg": {
+     "len": 0,
+     "bkp": [],
+     "has198": false,
+     "has99": false
+    }
+   }
+  },
+  "global_320": {
+   "imgs": [
+    {
+     "u": "img/bkp_love_36_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_40_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_43_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_20_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_41_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_45_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_14_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_17_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_43_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_17_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_37_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_40_360.webp",
+     "w": 360,
+     "h": 640,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_36_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_40_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_love_43_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_20_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_41_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_wealth_45_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_14_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_17_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_work_43_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_17_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_37_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    },
+    {
+     "u": "img/bkp_relation_40_1000.webp",
+     "w": 1000,
+     "h": 1778,
+     "ok": true
+    }
+   ],
+   "rows": {
+    "love": {
+     "len": 2202,
+     "bkp": [
+      "bkp_love_36",
+      "bkp_love_40",
+      "bkp_love_43"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "wealth": {
+     "len": 2469,
+     "bkp": [
+      "bkp_wealth_20",
+      "bkp_wealth_41",
+      "bkp_wealth_45"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "work": {
+     "len": 2417,
+     "bkp": [
+      "bkp_work_14",
+      "bkp_work_17",
+      "bkp_work_43"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "relation": {
+     "len": 2466,
+     "bkp": [
+      "bkp_relation_17",
+      "bkp_relation_37",
+      "bkp_relation_40"
+     ],
+     "has198": true,
+     "has99": true
+    },
+    "preg": {
+     "len": 0,
+     "bkp": [],
+     "has198": false,
+     "has99": false
+    }
+   }
+  }
+ },
+ "finished_at": "2027-01-01 13:22:03 KST",
+ "n_pass": 90,
+ "n_total": 90,
+ "fails": []
+}

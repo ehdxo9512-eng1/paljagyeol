@@ -1,0 +1,568 @@
+{
+ "mode": "before",
+ "started_at": "2027-01-01 13:22:06 KST",
+ "candidate_md5": "66bc26a0e344c1bf2ab68400cb3c62ce",
+ "candidate_size": 1223925,
+ "checks": {
+  "390.love.서빙_md5_66bc26a0": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "66bc26a0e344c1bf2ab68400cb3c62ce",
+    "size": 1223925
+   }
+  },
+  "390.love.(before)_라벨_선택없음": {
+   "pass": true,
+   "detail": "태어난 도시"
+  },
+  "390.love.(before)_2월30일_3남음+짧은안내": {
+   "pass": true,
+   "detail": {
+    "xd": "3",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    }
+   }
+  },
+  "390.love.(before)_2월30일_재입력_3남음": {
+   "pass": true,
+   "detail": {
+    "xd": "3",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    }
+   }
+  },
+  "390.love.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "390.love.견본_19,800_문구": {
+   "pass": false,
+   "detail": {
+    "has198": false
+   }
+  },
+  "390.love.(before)_19,800_견본없음": {
+   "pass": true,
+   "detail": {
+    "nAll": 5,
+    "nBase": 5
+   }
+  },
+  "390.love.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.love.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "390.love.POST_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.love.서빙_md5_66bc26a0": {
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "md5": "66bc26a0e344c1bf2ab68400cb3c62ce",
+    "size": 1223925
+   }
+  },
+  "320.love.(before)_라벨_선택없음": {
+   "pass": true,
+   "detail": "태어난 도시"
+  },
+  "320.love.(before)_2월30일_3남음+짧은안내": {
+   "pass": true,
+   "detail": {
+    "xd": "3",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    }
+   }
+  },
+  "320.love.(before)_2월30일_재입력_3남음": {
+   "pass": true,
+   "detail": {
+    "xd": "3",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    }
+   }
+  },
+  "320.love.결과도달": {
+   "pass": true,
+   "detail": {
+    "resultHidden": true
+   }
+  },
+  "320.love.견본_19,800_문구": {
+   "pass": false,
+   "detail": {
+    "has198": false
+   }
+  },
+  "320.love.(before)_19,800_견본없음": {
+   "pass": true,
+   "detail": {
+    "nAll": 5,
+    "nBase": 5
+   }
+  },
+  "320.love.pageerror_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.love.콘솔오류_0": {
+   "pass": true,
+   "detail": []
+  },
+  "320.love.POST_0": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "shots": [
+  "before_date_error_390.png",
+  "before_samples_love_390.png",
+  "before_date_error_320.png",
+  "before_samples_love_320.png"
+ ],
+ "console": [],
+ "pageerrors": [],
+ "posts": [],
+ "detail": {
+  "390_love": {
+   "topic": "love",
+   "width": 390,
+   "height": 844,
+   "served": {
+    "status": 200,
+    "md5": "66bc26a0e344c1bf2ab68400cb3c62ce",
+    "size": 1223925
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "date_30": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "date_again": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 390,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 5,
+    "nBase": 5,
+    "bkp": [],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 5,
+      "bkp": 0
+     }
+    ],
+    "has198": false,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 5,
+    "nBase": 5,
+    "bkp": [],
+    "rows": [
+     {
+      "sw": 340,
+      "cw": 340,
+      "fig": 5,
+      "bkp": 0
+     }
+    ],
+    "has198": false,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 390,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "console_all": []
+  },
+  "320_love": {
+   "topic": "love",
+   "width": 320,
+   "height": 568,
+   "served": {
+    "status": 200,
+    "md5": "66bc26a0e344c1bf2ab68400cb3c62ce",
+    "size": 1223925
+   },
+   "form0": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "",
+    "xm": "",
+    "xd": "",
+    "xdInvalid": null,
+    "note": {
+     "text": "",
+     "hidden": true,
+     "f": null,
+     "vis": false,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 사주 펼치기"
+   },
+   "date_30": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "date_again": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여섯 글자 펼치기"
+   },
+   "preSubmit": {
+    "xpcityLabel": "태어난 도시",
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [
+     "선택",
+     "선택",
+     "선택"
+    ],
+    "xy": "1997",
+    "xm": "2",
+    "xd": "3",
+    "xdInvalid": "true",
+    "note": {
+     "text": "2월은 28일까지 있어요",
+     "hidden": false,
+     "f": "xd",
+     "vis": true,
+     "role": "status"
+    },
+    "er": {
+     "text": "",
+     "hidden": true
+    },
+    "stepVisible": true,
+    "hq1": null,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "무료로 내 여덟 글자 펼치기"
+   },
+   "postSubmit": {
+    "xpcityLabel": null,
+    "xpcityOpt": null,
+    "xpcityOptVis": null,
+    "opts": [],
+    "xy": null,
+    "xm": null,
+    "xd": null,
+    "xdInvalid": null,
+    "note": null,
+    "er": null,
+    "stepVisible": true,
+    "hq1": true,
+    "resultHidden": true,
+    "docOverflow": 0,
+    "iw": 320,
+    "cta": "내 여덟 글자 펼치기"
+   },
+   "reached": true,
+   "samples": {
+    "lock": true,
+    "nAll": 5,
+    "nBase": 5,
+    "bkp": [],
+    "rows": [
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 5,
+      "bkp": 0
+     }
+    ],
+    "has198": false,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 320,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "samples_after_scroll": {
+    "lock": true,
+    "nAll": 5,
+    "nBase": 5,
+    "bkp": [],
+    "rows": [
+     {
+      "sw": 270,
+      "cw": 270,
+      "fig": 5,
+      "bkp": 0
+     }
+    ],
+    "has198": false,
+    "has99": true,
+    "note": [
+     "가상 인물로 만든 실제 책이에요"
+    ],
+    "docOverflow": 0,
+    "iw": 320,
+    "overCount": 0,
+    "over": [],
+    "bkpOver": []
+   },
+   "console_all": []
+  }
+ },
+ "finished_at": "2027-01-01 13:22:52 KST",
+ "n_pass": 18,
+ "n_total": 20,
+ "fails": [
+  "390.love.견본_19,800_문구",
+  "320.love.견본_19,800_문구"
+ ]
+}

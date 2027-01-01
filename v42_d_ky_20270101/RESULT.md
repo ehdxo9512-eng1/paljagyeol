@@ -173,7 +173,9 @@
 ## 7. GitHub `qa` 브랜치 업로드
 
 - `qa` 브랜치 폴더 `v42_d_ky_20270101/` — `index_v42_d_ky.html`(+`.md5`) · `RESULT.md` · `evidence/*.json` · 핵심 캡처(후보 화면 3장 · 띠 3장 · MP4 · 키프레임). `main`·라이브 무변경.
-- 커밋: (아래 "qa 업로드 기록" 참조)
+- **커밋 `ee39f202b94b04fae43a46258c553f5a915ae6bf`** (09:32:02 KST · 부모 `40a3c760…` → qa 갱신 · 파일 21개 · https://github.com/ehdxo9512-eng1/paljagyeol/commit/ee39f202b94b04fae43a46258c553f5a915ae6bf)
+- 읽기 검증: qa 의 `v42_d_ky_20270101/index_v42_d_ky.html` blob → md5 **`866115957ee46ffd33a52e242e72cfd7`** · 1,220,943B 일치 (`evidence/github_qa_upload.json`)
+- `main` = `9011102e…` 그대로(변경 0) · 라이브 무변경.
 
 ## 8. 재현
 
@@ -182,4 +184,5 @@
 - `python3 scripts/verify_v42_d_ky.py none 390` / `none 320` / `none 1536` / `ready 390` / `ready 320` / `ready 1536` — 각 `evidence/verify_{state}_{w}.json` (reduced 390 은 none 390 실행에 포함)
 - `python3 scripts/render_mp4_v42_d_ky.py` — MP4 4초 (`evidence/render_mp4.json`)
 - `scripts/probe_xp.py` — 도시 미선택 시 `#xp` change 이벤트(`0`/`서울`) 단독 확인용
+- `python3 scripts/upload_qa_v42_d_ky.py` — qa 브랜치 업로드(Git Data API · `evidence/github_qa_upload.json`)
 - md5: `src/index.html` `3338c5a9…`(v42) · `src/index_v42_banner.html` `c9be4a70…` · **`index_v42_d_ky.html` `866115957ee46ffd33a52e242e72cfd7`**

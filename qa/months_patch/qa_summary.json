@@ -1,0 +1,388 @@
+{
+ "title": "T0+10*864e5 1-line patch isolated test books — Claude 4-item verification",
+ "checked_at": "2027-01-02 16:52 KST",
+ "patch": {
+  "file": "topic_maker_v2.html",
+  "live_md5": "f77f1edecf371ddfc499f78dbd608aaa",
+  "patched_md5": "0d728fc7bf9123dfbf9b102d58f9754c",
+  "line": 2476,
+  "from": "T0+864e5",
+  "to": "T0+10*864e5"
+ },
+ "virtual_person": {
+  "name": "가상검수",
+  "gender": "female",
+  "birth": "1988-05-14 14:30",
+  "city": "서울"
+ },
+ "verdict": {
+  "1": "PASS 6/6",
+  "2": "FAIL 6/6",
+  "3": "PASS 6/6",
+  "4": "PASS 6/6",
+  "defect_types": 1,
+  "defect_pages": 6
+ },
+ "books": [
+  {
+   "case": "love_19800_0104",
+   "label": "연애·결혼 19,800",
+   "book_date": "2027-01-04",
+   "topic": "love",
+   "kind": "topic_19800",
+   "pdf_pages": 46,
+   "pdf_bytes": 2953870,
+   "pdf_md5": "7b0491f9fcbfbc95ff6457020ae75730",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "1 월",
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-01-05",
+     "phrase_count": 1,
+     "phrase_pages": [
+      18
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 6,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [
+      15
+     ],
+     "answer_pages": [
+      42,
+      43,
+      44
+     ],
+     "date_count": 16,
+     "min_date": "2027-01-05",
+     "max_date": "2027-09-07",
+     "not_after_book_date": []
+    }
+   }
+  },
+  {
+   "case": "wealth_19800_0104",
+   "label": "재물·돈길 19,800",
+   "book_date": "2027-01-04",
+   "topic": "wealth",
+   "kind": "topic_19800",
+   "pdf_pages": 50,
+   "pdf_bytes": 3015474,
+   "pdf_md5": "1a09443e36caaaee9b9ea2f892c60999",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "1 월",
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-01-05",
+     "phrase_count": 1,
+     "phrase_pages": [
+      25
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 7,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [],
+     "answer_pages": [
+      46,
+      47,
+      48
+     ],
+     "date_count": 2,
+     "min_date": "2027-01-05",
+     "max_date": "2027-02-03",
+     "not_after_book_date": []
+    }
+   }
+  },
+  {
+   "case": "love_19800_0126",
+   "label": "연애·결혼 19,800",
+   "book_date": "2027-01-26",
+   "topic": "love",
+   "kind": "topic_19800",
+   "pdf_pages": 46,
+   "pdf_bytes": 2963424,
+   "pdf_md5": "f1c4c41a36e5999809dad6d505f1e354",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월",
+      "1 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-02-04",
+     "phrase_count": 1,
+     "phrase_pages": [
+      18
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 7,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [
+      15
+     ],
+     "answer_pages": [
+      42,
+      43,
+      44
+     ],
+     "date_count": 16,
+     "min_date": "2027-02-04",
+     "max_date": "2027-09-07",
+     "not_after_book_date": []
+    }
+   }
+  },
+  {
+   "case": "wealth_19800_0126",
+   "label": "재물·돈길 19,800",
+   "book_date": "2027-01-26",
+   "topic": "wealth",
+   "kind": "topic_19800",
+   "pdf_pages": 50,
+   "pdf_bytes": 3024177,
+   "pdf_md5": "a4038f95a87e5660833dda74be4346ec",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월",
+      "1 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-02-04",
+     "phrase_count": 1,
+     "phrase_pages": [
+      25
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 8,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [],
+     "answer_pages": [
+      46,
+      47,
+      48
+     ],
+     "date_count": 2,
+     "min_date": "2027-08-08",
+     "max_date": "2027-09-07",
+     "not_after_book_date": []
+    }
+   }
+  },
+  {
+   "case": "love_09900_0126",
+   "label": "연애·결혼 9,900",
+   "book_date": "2027-01-26",
+   "topic": "love",
+   "kind": "topic_9900",
+   "pdf_pages": 37,
+   "pdf_bytes": 2398421,
+   "pdf_md5": "b68bbd24b76fe256e113501043f76982",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월",
+      "1 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-02-04",
+     "phrase_count": 1,
+     "phrase_pages": [
+      17
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 7,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [
+      14
+     ],
+     "answer_pages": [
+      35
+     ],
+     "date_count": 10,
+     "min_date": "2027-04-05",
+     "max_date": "2027-09-05",
+     "not_after_book_date": []
+    }
+   }
+  },
+  {
+   "case": "baby_19800_0126",
+   "label": "임신·아이 19,800(기다림)",
+   "book_date": "2027-01-26",
+   "topic": "baby",
+   "kind": "topic_19800",
+   "pdf_pages": 46,
+   "pdf_bytes": 3616958,
+   "pdf_md5": "01c4488b760917e3d252add30ec3ed07",
+   "checks": {
+    "1": {
+     "pass": true,
+     "month_pages": 12,
+     "duplicate_ym": 0,
+     "month_early_count": 0,
+     "chart_labels": [
+      "2 월",
+      "3 월",
+      "4 월",
+      "5 월",
+      "6 월",
+      "7 월",
+      "8 월",
+      "9 월",
+      "10 월",
+      "11 월",
+      "12 월",
+      "1 월"
+     ]
+    },
+    "2": {
+     "pass": false,
+     "first_month_start": "2027-02-04",
+     "phrase_count": 1,
+     "phrase_pages": [
+      23
+     ]
+    },
+    "3": {
+     "pass": true,
+     "refs": 7,
+     "bad_refs": [],
+     "out_of_book_ym": []
+    },
+    "4": {
+     "pass": true,
+     "calendar_pages": [
+      17
+     ],
+     "answer_pages": [
+      42,
+      43,
+      44
+     ],
+     "date_count": 7,
+     "min_date": "2027-02-07",
+     "max_date": "2027-02-26",
+     "not_after_book_date": []
+    }
+   }
+  }
+ ]
+}
